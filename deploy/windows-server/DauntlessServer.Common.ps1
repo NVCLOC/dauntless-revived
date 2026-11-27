@@ -11,10 +11,10 @@ $script:DRPinned = @{
     # The verified Dauntless 1.4.4 build (roadmap decision 9) and its main executable.
     GameZipSha256   = '556B9A648A5E5E7E11B6F8DD3D80FF8E88FCEB0D3448297AAF47CE7BF756BC6D'
     GameZipBytes    = 10479214119
-    ExeSha256       = 'D3D41E614908D2BEFD518B27046D9822D6130EF12BA3504BABBDB786BEF9CFF4'
+    ExeSha256       = 'BDDDA722F3AD253DD11461DFDC8C80A2F512281C19C7DBFDA6DC9BBCE7471B8E'
     ExeRelative     = 'Archon\Binaries\Win64\Dauntless-Win64-Shipping.exe'
-    Build           = 'dauntless_rel-1.4.4_Shipping_2020-10-28_20-11-15_239827'
-    Changelist      = '239827'
+    Build           = 'dauntless_rel-1.4.3_Shipping_237438'
+    Changelist      = '237438'
     # Undaunted's prebuilt DLLs, kept in UndauntedLauncher/assets/ (same pins as friend-kit/).
     Dlls            = [ordered]@{
         'dxgi.dll'                    = '9A431D7B6FD20C43FA92BEBD91C3BC023EC7A3FCBC52871C41F4DF293D4B0D1F'

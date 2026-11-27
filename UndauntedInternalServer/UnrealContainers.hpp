@@ -9,6 +9,7 @@
 // Container implementations with iterators. See https://github.com/Fischsalat/UnrealContainers
 
 #include <string>
+#include <cstdlib>
 #include <stdexcept>
 #include <iostream>
 #include <optional>
@@ -37,19 +38,21 @@ namespace UC
 			EngineRealloc = reinterpret_cast<decltype(EngineRealloc)>(ReallocAddress);
 		}
 
+		// 1.4.3 build: fall back to the CRT allocator when the engine FMemory RVA is
+		// unavailable, so SDK containers work without an unverified 1.4.4 address.
 		[[nodiscard]] inline void* Malloc(uint64 Size, uint32 Alignment = 0x0 /* auto */)
 		{
-			return EngineRealloc(nullptr, Size, Alignment);
+			return EngineRealloc ? EngineRealloc(nullptr, Size, Alignment) : std::malloc(Size);
 		}
 
 		[[nodiscard]] inline void* Realloc(void* Ptr, uint64 Size, uint32 Alignment = 0x0 /* auto */)
 		{
-			return EngineRealloc(Ptr, Size, Alignment);
+			return EngineRealloc ? EngineRealloc(Ptr, Size, Alignment) : std::realloc(Ptr, Size);
 		}
 
 		inline void Free(void* Ptr)
 		{
-			EngineRealloc(Ptr, 0x0, 0x0);
+			if (EngineRealloc) EngineRealloc(Ptr, 0x0, 0x0); else std::free(Ptr);
 		}
 	}
 

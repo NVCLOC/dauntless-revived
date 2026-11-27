@@ -629,13 +629,48 @@ EFunctionCallspace GetActorCallspace(AActor* Actor, UFunction* Function, void* S
 
 void* OrigPostLogin = nullptr;
 
+void ProcessEventHook(UObject* Object, UFunction* Function, void* Parms);
+static void* OrigProcessEvent = nullptr;
+static bool ProcessEventServerHooked = false;
+
+static void InstallRuntimeProcessEventServerHook(UObject* Object) {
+    if (ProcessEventServerHooked || !Object) return;
+    void** VTable = *reinterpret_cast<void***>(Object);
+    void* Target = VTable[0x42];
+    if (!Target) return;
+    if (MH_CreateHook(Target, reinterpret_cast<void*>(ProcessEventHook), &OrigProcessEvent) == MH_OK) {
+        MH_EnableHook(Target);
+        ProcessEventServerHooked = true;
+    }
+}
+
 void PostLoginHook(void* a1, AArchonPlayerController* a2) {
+    InstallRuntimeProcessEventServerHook(reinterpret_cast<UObject*>(a2));
     reinterpret_cast<void(*)(void*, void*)>(OrigPostLogin)(a1, a2);
 }
 
 void* OrigHasFinishedLoading = nullptr;
 
+// 1.4.3: UObject::ProcessEvent lives at vtable slot 0x42 (SDK::Offsets::ProcessEventIdx).
+// Install the client ProcessEvent hook lazily from the first live UObject we see,
+// instead of relying on an unverified 1.4.4 RVA.
+void ProcessEventClientHook(UObject* Object, UFunction* Function, void* Parms);
+static void* OrigProcessEventClient = nullptr;
+static bool ProcessEventClientHooked = false;
+
+static void InstallRuntimeProcessEventClientHook(UObject* Object) {
+    if (ProcessEventClientHooked || !Object) return;
+    void** VTable = *reinterpret_cast<void***>(Object);
+    void* Target = VTable[0x42];
+    if (!Target) return;
+    if (MH_CreateHook(Target, reinterpret_cast<void*>(ProcessEventClientHook), &OrigProcessEventClient) == MH_OK) {
+        MH_EnableHook(Target);
+        ProcessEventClientHooked = true;
+    }
+}
+
 bool HasFinishedLoadingHook(UObject* a1) {
+    InstallRuntimeProcessEventClientHook(a1);
     bool Ret = reinterpret_cast<bool(*)(UObject*)>(OrigHasFinishedLoading)(a1);
 
     if (!Ret) {
@@ -775,8 +810,6 @@ bool MakeDoDamageHook(void* a1, void* a2, void* a3) {
 
 #include <fstream>
 
-void* OrigProcessEventClient = nullptr;
-
 static bool IsPurchasableTonic(const UEquipmentItemViewModel* Item) {
     if (!Item || Item->PurchaseItemId.ToString() != "CURRENCY_NOTES" || Item->PurchaseCost <= 0 || Item->MaxCanPurchase <= 0)
         return false;
@@ -854,8 +887,6 @@ void ProcessEventClientHook(UObject* Object, UFunction* Function, void* Parms) {
 
 static int NumTimesOnAirshipUpdated = 0;
 bool DidDoTravelReset = false;
-
-void* OrigProcessEvent = nullptr;
 
 void ProcessEventHook(UObject* Object, UFunction* Function, void* Parms) {
     // This hook is installed only in game servers. Never inspect RPC arguments
@@ -976,30 +1007,30 @@ void EACClientInitHook(void* a1) {
 
 void InitClientHooks() {
     MH_Initialize();
-    GrannyPurchaseTabs::Install(Globals::BaseAddress);
-
-    RamsStorePilot::Install(Globals::BaseAddress);
+    // 1.4.3: optional QoL byte-pattern patches disabled until their offsets are verified.
+    // GrannyPurchaseTabs::Install(Globals::BaseAddress);
+    // RamsStorePilot::Install(Globals::BaseAddress);
 
     DualSense::Install();
-    DualSenseIcons::Install(Globals::BaseAddress);
+    // DualSenseIcons::Install(Globals::BaseAddress);
 
 #if DR_SKIP_EAC_CLIENT_INIT
-    MH_CreateHook((void*)(Globals::BaseAddress + 0xEF2440), EACClientInitHook, &OrigEACClientInit);
+    MH_CreateHook((void*)(Globals::BaseAddress + 0xA7F5C0), EACClientInitHook, &OrigEACClientInit);
 
-    MH_EnableHook((void*)(Globals::BaseAddress + 0xEF2440));
+    MH_EnableHook((void*)(Globals::BaseAddress + 0xA7F5C0));
 #endif
 
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x1528000), HasFinishedLoadingHook, &OrigHasFinishedLoading);
+    // 1.4.3 verified mapping (1.4.4 RVA -> 1.4.3 RVA).
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x102BF80), HasFinishedLoadingHook, &OrigHasFinishedLoading);
 
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x1528000));
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x102BF80));
 
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x1D09D50), ConfigCacheInitGetStringHook, &OrigConfigCacheIniGetString);
+    // 1.4.3: ConfigCacheIni::GetString not located with high confidence - disabled for first boot.
+    // MH_CreateHook((void*)(Globals::BaseAddress + 0x1D09D50), ConfigCacheInitGetStringHook, &OrigConfigCacheIniGetString);
 
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x1D09D50));
+    MH_CreateHook((void*)(Globals::BaseAddress + 0xFF1000), GetEscalationSeason, &OrigGetEscalationSeason);
 
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x14F2A30), GetEscalationSeason, &OrigGetEscalationSeason);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x14F2A30));
+    MH_EnableHook((void*)(Globals::BaseAddress + 0xFF1000));
 
     //
 
@@ -1014,9 +1045,7 @@ void InitClientHooks() {
 
     //MH_EnableHook((void*)(Globals::BaseAddress + 0x347E110));
 
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x1F61820), ProcessEventClientHook, &OrigProcessEventClient);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x1F61820));
+    // ProcessEventClientHook is installed lazily from the UObject vtable in HasFinishedLoadingHook.
 
    // MH_CreateHook((void*)(Globals::BaseAddress + 0x3077710), GetActorCallspace, &OrigGetActorCallspace);
 
@@ -1037,201 +1066,44 @@ int NetModeHook(void* a1) { //char __fastcall UArchonStaminaComponent_TryConsume
 
 void InitServerHooks() {
     MH_Initialize();
-    GrannyPurchaseTabs::Install(Globals::BaseAddress);
-
-    Networking::InitChannelTracking(Globals::BaseAddress);
+    // 1.4.3: optional QoL byte-pattern patches disabled until their offsets are verified.
+    // GrannyPurchaseTabs::Install(Globals::BaseAddress);
+    // Networking::InitChannelTracking is offset-driven; disabled until Networking RVAs are verified.
+    // Networking::InitChannelTracking(Globals::BaseAddress);
 
     // SYSTEM and service accounts do not inherit a launcher-generated Game.ini.
-    // The worker reaches the same backend through its loopback SSH tunnel.
     Globals::MetagameAddress = L"127.0.0.1:61000";
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x1D09D50), ConfigCacheInitGetStringHook, &OrigConfigCacheIniGetString);
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x1D09D50));
 
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x25A37C0), GetGameDefaultMap, &OrigGetDefaultMap);
+    // 1.4.3 verified / candidate mappings. Unverified hooks are disabled for first boot.
+    // ConfigCacheInitGetString, GetGameDefaultMap, GetCommandLine, ServerBootCrash,
+    // EncounterableSetup, GameEngineTick, FixupNetworkNotify, ProcessRequest,
+    // IsNetReady, SetReplicationDriver, GetNetDriverInternal, IsLevelInitForActor,
+    // NetMode, and all binary byte patches are NOT installed on 1.4.3 yet.
 
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x25A37C0));
+    MH_CreateHook((void*)(Globals::BaseAddress + 0xE51230), PostLoginHook, &OrigPostLogin);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0xE51230));
 
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x1D06D40), GetCommandLineHook, &OrigGetCommandLine);
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x102BF80), HasFinishedLoadingHook, &OrigHasFinishedLoading);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x102BF80));
 
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x1D06D40));
+    MH_CreateHook((void*)(Globals::BaseAddress + 0xFF1000), GetEscalationSeason, &OrigGetEscalationSeason);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0xFF1000));
 
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x2E4D7F0), ServerBootCrash, &OrigServerBootCrash);
+    // GetPlayerStartForPlayer: medium-confidence candidate (0x1368660 -> 0xE55380).
+    MH_CreateHook((void*)(Globals::BaseAddress + 0xE55380), GetStartSpotHook, &OrigGetStartSpot);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0xE55380));
 
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x2E4D7F0));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x1658f90), EncounterableSetupHook, &OrigEncounterableSetup);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x1658f90));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x3307100), GameEngineTickHook, &OrigGameEngineTick);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x3307100));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x820120), FixupNetworkNotifyHook, &OrigFixupNetworkNotify);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x820120));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x28A76C0), ProcessRequest, &OrigProcessRequest);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x28A76C0));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x1390300), EncounterableSetupHook, &OrigEncounterableSetup); // TODO: Rename to combat text
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x1390300));
-
-    //MH_CreateHook((void*)(Globals::BaseAddress + 0x3077710), GetActorCallspace, &OrigGetActorCallspace);
-
-    //MH_EnableHook((void*)(Globals::BaseAddress + 0x3077710));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x14B7460), PostLoginHook, &OrigPostLogin);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x14B7460));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x1528000), HasFinishedLoadingHook, &OrigHasFinishedLoading);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x1528000));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x347E110), IsNetReadyHook, &OrigIsNetReady);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x347E110));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x3491720), SetReplicationDriverHook, &OrigSetReplicationDriver);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x3491720));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x3078AF0), GetNetDriverInternalHook, &OrigGetNetDriverInternal);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x3078AF0));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x3458780), IsLevelInitForActorHook, &OrigIsLevelInitForActor);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x3458780));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x1368660), GetStartSpotHook, &OrigGetStartSpot);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x1368660));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x1F61820), ProcessEventHook, &OrigProcessEvent);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x1F61820));
-
-    //MH_CreateHook((void*)(Globals::BaseAddress + 0x35996D0), MakeDoDamageHook, &OrigMakeDoDamage);
-
-    //MH_EnableHook((void*)(Globals::BaseAddress + 0x35996D0));
-
-    //MH_CreateHook((void*)(Globals::BaseAddress + 0x137A800), SprintHook, &OrigSprint);
-
-    //MH_EnableHook((void*)(Globals::BaseAddress + 0x137A800));
-
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x378BDA0), NetModeHook, &OrigNetModeHook);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x378BDA0));
-
-    //MH_CreateHook((void*)(Globals::BaseAddress + 0x1469E00), GetTrackProgress, &OrigGetTrackProgress);
-
-   // MH_EnableHook((void*)(Globals::BaseAddress + 0x1469E00));
-
-    
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x14F2A30), GetEscalationSeason, &OrigGetEscalationSeason);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x14F2A30));
-
-    //
-
-    //13CA280
-
-    //GetStartSpotHook
-
-    // Fixup Listen failure
-    DWORD oldProtect;
-    VirtualProtect((void*)(Globals::BaseAddress + 0x372E746), 0x5, PAGE_READWRITE, &oldProtect);
-
-    *(uint8_t*)(Globals::BaseAddress + 0x372E746 + 0x0) = 0xB0;
-    *(uint8_t*)(Globals::BaseAddress + 0x372E746 + 0x1) = 0x01;
-    *(uint8_t*)(Globals::BaseAddress + 0x372E746 + 0x2) = 0x90;
-    *(uint8_t*)(Globals::BaseAddress + 0x372E746 + 0x3) = 0x90;
-    *(uint8_t*)(Globals::BaseAddress + 0x372E746 + 0x4) = 0x90;
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x372E746), 0x5, oldProtect, &oldProtect);
-
-    // Fixup Ramsgate Crash
-    VirtualProtect((void*)(Globals::BaseAddress + 0x1346A98), 0x7, PAGE_READWRITE, &oldProtect);
-
-    *(uint8_t*)(Globals::BaseAddress + 0x1346A98 + 0x0) = 0x33;
-    *(uint8_t*)(Globals::BaseAddress + 0x1346A98 + 0x1) = 0xF6;
-    *(uint8_t*)(Globals::BaseAddress + 0x1346A98 + 0x2) = 0x33;
-    *(uint8_t*)(Globals::BaseAddress + 0x1346A98 + 0x3) = 0xC0;
-    *(uint8_t*)(Globals::BaseAddress + 0x1346A98 + 0x4) = 0x90;
-    *(uint8_t*)(Globals::BaseAddress + 0x1346A98 + 0x5) = 0x90;
-    *(uint8_t*)(Globals::BaseAddress + 0x1346A98 + 0x6) = 0x90;
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x1346A98), 0x7, oldProtect, &oldProtect);
-
-    //GIsServer and GIsClient
-    VirtualProtect((void*)(Globals::BaseAddress + 0x7961AE), 0x9, PAGE_READWRITE, &oldProtect);
-
-    *(uint8_t*)(Globals::BaseAddress + 0x7961AE + 0x0) = 0xC6;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961AE + 0x1) = 0x05;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961AE + 0x2) = 0x84;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961AE + 0x3) = 0x5A;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961AE + 0x4) = 0x6B;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961AE + 0x5) = 0x05;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961AE + 0x6) = 0x00;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961AE + 0x7) = 0x90;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961AE + 0x8) = 0x90;
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x7961AE), 0x9, oldProtect, &oldProtect);
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x7961BB), 0x9, PAGE_READWRITE, &oldProtect);
-
-    *(uint8_t*)(Globals::BaseAddress + 0x7961BB + 0x0) = 0xC6;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961BB + 0x1) = 0x05;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961BB + 0x2) = 0x78;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961BB + 0x3) = 0x5A;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961BB + 0x4) = 0x6B;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961BB + 0x5) = 0x05;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961BB + 0x6) = 0x01;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961BB + 0x7) = 0x90;
-    *(uint8_t*)(Globals::BaseAddress + 0x7961BB + 0x8) = 0x90;
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x7961BB), 0x9, oldProtect, &oldProtect);
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x79A81B), 0x7, PAGE_READWRITE, &oldProtect);
-
-    *(uint8_t*)(Globals::BaseAddress + 0x79A81B + 0x0) = 0xC6;
-    *(uint8_t*)(Globals::BaseAddress + 0x79A81B + 0x1) = 0x05;
-    *(uint8_t*)(Globals::BaseAddress + 0x79A81B + 0x2) = 0x17;
-    *(uint8_t*)(Globals::BaseAddress + 0x79A81B + 0x3) = 0x14;
-    *(uint8_t*)(Globals::BaseAddress + 0x79A81B + 0x4) = 0x6B;
-    *(uint8_t*)(Globals::BaseAddress + 0x79A81B + 0x5) = 0x05;
-    *(uint8_t*)(Globals::BaseAddress + 0x79A81B + 0x6) = 0x00;
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x79A81B), 0x7, oldProtect, &oldProtect);
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x79A680), 0x1, PAGE_READWRITE, &oldProtect);
-
-    *(uint8_t*)(Globals::BaseAddress + 0x79A680 + 0x0) = 0x00;
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x79A680), 0x1, oldProtect, &oldProtect);
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x79A815), 0x1, PAGE_READWRITE, &oldProtect);
-
-    *(uint8_t*)(Globals::BaseAddress + 0x79A815 + 0x0) = 0x01;
-
-    VirtualProtect((void*)(Globals::BaseAddress + 0x79A815), 0x1, oldProtect, &oldProtect);
+    // ProcessEventHook is installed lazily from the UObject vtable in PostLoginHook.
 }
-
 void Init() {
 
     Globals::AmServer = std::string(GetCommandLineA()).contains("-server");
     Globals::BaseAddress = (uintptr_t)GetModuleHandleA(nullptr);
 
-    if (Globals::AmServer) {
-        *(uint8_t*)(Globals::BaseAddress + 0x5E4BC3A) = 0x1; // GIsServer
-        *(uint8_t*)(Globals::BaseAddress + 0x5E4BC39) = 0x0; // GIsClient
-    }
+    // 1.4.3: GIsServer/GIsClient byte globals and FMemory::Realloc RVA are unverified.
+    // The SDK falls back to the CRT allocator, and server role is set through UE args.
 
-    UC::FMemory::Init((void*)(Globals::BaseAddress + 0x1C8EE00));
+    // UC::FMemory::Init((void*)(Globals::BaseAddress + 0x1C8EE00));
 
     if (Globals::AmServer) {
         int NumArgs = 0;
@@ -1346,4 +1218,5 @@ BOOL APIENTRY DllMain( HMODULE hModule,
     }
     return TRUE;
 }
+
 
