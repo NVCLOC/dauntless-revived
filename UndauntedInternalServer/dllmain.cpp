@@ -670,7 +670,8 @@ static void InstallRuntimeProcessEventClientHook(UObject* Object) {
 }
 
 bool HasFinishedLoadingHook(UObject* a1) {
-    InstallRuntimeProcessEventClientHook(a1);
+    // Runtime ProcessEvent hook temporarily disabled for isolation.
+    // InstallRuntimeProcessEventClientHook(a1);
     bool Ret = reinterpret_cast<bool(*)(UObject*)>(OrigHasFinishedLoading)(a1);
 
     if (!Ret) {
@@ -991,7 +992,7 @@ __int64 GetTrackProgress(void* a1, FName* a2, void* a3) {
 }
 
 // Set to 0 to drop the EAC client init hook below (and its two lines in InitClientHooks).
-#define DR_SKIP_EAC_CLIENT_INIT 1
+#define DR_SKIP_EAC_CLIENT_INIT 0
 
 #if DR_SKIP_EAC_CLIENT_INIT
 void* OrigEACClientInit = nullptr;
@@ -1011,7 +1012,7 @@ void InitClientHooks() {
     // GrannyPurchaseTabs::Install(Globals::BaseAddress);
     // RamsStorePilot::Install(Globals::BaseAddress);
 
-    DualSense::Install();
+    // DualSense::Install();  // disabled on 1.4.3: unverified runtime patching
     // DualSenseIcons::Install(Globals::BaseAddress);
 
 #if DR_SKIP_EAC_CLIENT_INIT
@@ -1020,17 +1021,14 @@ void InitClientHooks() {
     MH_EnableHook((void*)(Globals::BaseAddress + 0xA7F5C0));
 #endif
 
-    // 1.4.3 verified mapping (1.4.4 RVA -> 1.4.3 RVA).
-    MH_CreateHook((void*)(Globals::BaseAddress + 0x102BF80), HasFinishedLoadingHook, &OrigHasFinishedLoading);
-
-    MH_EnableHook((void*)(Globals::BaseAddress + 0x102BF80));
+    // 1.4.3: HasFinishedLoading hook disabled for isolation testing.
 
     // 1.4.3: ConfigCacheIni::GetString not located with high confidence - disabled for first boot.
     // MH_CreateHook((void*)(Globals::BaseAddress + 0x1D09D50), ConfigCacheInitGetStringHook, &OrigConfigCacheIniGetString);
 
-    MH_CreateHook((void*)(Globals::BaseAddress + 0xFF1000), GetEscalationSeason, &OrigGetEscalationSeason);
+    // MH_CreateHook((void*)(Globals::BaseAddress + 0xFF1000), GetEscalationSeason, &OrigGetEscalationSeason);
 
-    MH_EnableHook((void*)(Globals::BaseAddress + 0xFF1000));
+    // MH_EnableHook((void*)(Globals::BaseAddress + 0xFF1000));
 
     //
 
@@ -1086,8 +1084,8 @@ void InitServerHooks() {
     MH_CreateHook((void*)(Globals::BaseAddress + 0x102BF80), HasFinishedLoadingHook, &OrigHasFinishedLoading);
     MH_EnableHook((void*)(Globals::BaseAddress + 0x102BF80));
 
-    MH_CreateHook((void*)(Globals::BaseAddress + 0xFF1000), GetEscalationSeason, &OrigGetEscalationSeason);
-    MH_EnableHook((void*)(Globals::BaseAddress + 0xFF1000));
+    // MH_CreateHook((void*)(Globals::BaseAddress + 0xFF1000), GetEscalationSeason, &OrigGetEscalationSeason);
+    // MH_EnableHook((void*)(Globals::BaseAddress + 0xFF1000));
 
     // GetPlayerStartForPlayer: medium-confidence candidate (0x1368660 -> 0xE55380).
     MH_CreateHook((void*)(Globals::BaseAddress + 0xE55380), GetStartSpotHook, &OrigGetStartSpot);
@@ -1197,8 +1195,10 @@ void Init() {
         InitClientHooks();
     }
 
-    DWORD threadId;
-    CreateThread(nullptr, 0x1000, (LPTHREAD_START_ROUTINE)MainThread, nullptr, 0, &threadId);
+    // 1.4.3: MainThread uses 1.4.4 GWorld/GObjects offsets from the SDK; disabled
+    // until those globals are relocated.
+    // DWORD threadId;
+    // CreateThread(nullptr, 0x1000, (LPTHREAD_START_ROUTINE)MainThread, nullptr, 0, &threadId);
 }
 
 BOOL APIENTRY DllMain( HMODULE hModule,
@@ -1218,5 +1218,6 @@ BOOL APIENTRY DllMain( HMODULE hModule,
     }
     return TRUE;
 }
+
 
 
