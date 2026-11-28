@@ -1019,7 +1019,7 @@ __int64 GetTrackProgress(void* a1, FName* a2, void* a3) {
 }
 
 // Set to 0 to drop the EAC client init hook below (and its two lines in InitClientHooks).
-#define DR_SKIP_EAC_CLIENT_INIT 0
+#define DR_SKIP_EAC_CLIENT_INIT 1
 
 #if DR_SKIP_EAC_CLIENT_INIT
 void* OrigEACClientInit = nullptr;
@@ -1044,8 +1044,9 @@ void InitClientHooks() {
     // DualSenseIcons::Install(Globals::BaseAddress);
 
 #if DR_SKIP_EAC_CLIENT_INIT
+    BootLog("before MH_CreateHook EAC");
     MH_CreateHook((void*)(Globals::BaseAddress + 0xA7F5C0), EACClientInitHook, &OrigEACClientInit);
-
+    BootLog("after MH_CreateHook EAC");
     MH_EnableHook((void*)(Globals::BaseAddress + 0xA7F5C0));
 #endif
 
