@@ -433,9 +433,11 @@ internal sealed class BackendManager : IDisposable
         // First-time user: register a local account against 127.0.0.1:61000 (REGISTRATION_MODE=OPEN)
         var username = string.IsNullOrWhiteSpace(config.Username) ? "Slayer" : config.Username.Trim();
         EmitLog("Launcher", $"No local account key found; registering local account '{username}'...");
-        using var resp = await _http.PostAsJsonAsync(
+        var payload = JsonSerializer.Serialize(new { Username = username });
+        using var reqContent = new StringContent(payload, Encoding.UTF8, "application/json");
+        using var resp = await _http.PostAsync(
             $"http://127.0.0.1:{MetagamePort}/undaunted/api/Register",
-            new { Username = username },
+            reqContent,
             ct);
 
         if (!resp.IsSuccessStatusCode)
