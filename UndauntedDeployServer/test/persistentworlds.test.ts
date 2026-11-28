@@ -111,7 +111,7 @@ after(() => {
 });
 
 describe("Ramsgate", () => {
-    it('preserves legacy server visibility unless Deploy explicitly hides or shows consoles', async () => {
+    it('hides every spawned server console unless DR_SHOW_CONSOLE=1 is explicitly set', async () => {
         const original = process.env.DR_SHOW_CONSOLE;
         try {
             for (const diagnostic of [undefined, '0', '1', 'invalid']) {
@@ -123,10 +123,10 @@ describe("Ramsgate", () => {
                 await GetTrainingDojoConnectionDetails();
                 await StartupGameserverWithArgs(TUTORIAL_ARGS);
                 assert.equal(Spawned.length, 3);
-                for (const [index, child] of Spawned.entries()) {
-                    const expected = diagnostic === '0' ? true : diagnostic === '1' ? false : index === 2;
-                    assert.equal(child.windowsHide, expected);
-                    assert.equal(child.console, diagnostic);
+                for (const child of Spawned) {
+                    const show = diagnostic === '1';
+                    assert.equal(child.windowsHide, !show);
+                    assert.equal(child.console, show ? '1' : '0');
                 }
             }
         } finally {

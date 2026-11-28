@@ -175,11 +175,18 @@ namespace Networking {
     }
 
     static void NetBootLog(const char* Msg) {
+#ifdef _DEBUG
+        char LogPath[MAX_PATH] = {};
+        const DWORD Len = GetEnvironmentVariableA("DR_BOOT_LOG", LogPath, MAX_PATH);
+        if (Len == 0 || Len >= MAX_PATH) return;
         FILE* F = nullptr;
-        if (fopen_s(&F, "D:/Dauntless_1.4.3/undaunted_boot.log", "a") == 0 && F) {
+        if (fopen_s(&F, LogPath, "a") == 0 && F) {
             fprintf(F, "%s\n", Msg);
             fclose(F);
         }
+#else
+        (void)Msg;
+#endif
     }
 
     bool Listen(UEngine* Engine, int Port) {

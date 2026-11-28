@@ -54,68 +54,18 @@ static bool IsRunningUnderWine() {
 #include <cstdio>
 
 static void BootLog(const char* Msg) {
+#ifdef _DEBUG
+    char LogPath[MAX_PATH] = {};
+    const DWORD Len = GetEnvironmentVariableA("DR_BOOT_LOG", LogPath, MAX_PATH);
+    if (Len == 0 || Len >= MAX_PATH) return;
     FILE* F = nullptr;
-    if (fopen_s(&F, "D:/Dauntless_1.4.3/undaunted_boot.log", "a") == 0 && F) {
+    if (fopen_s(&F, LogPath, "a") == 0 && F) {
         fprintf(F, "%s\n", Msg);
         fclose(F);
     }
-}
-
-// 1.4.3 runtime vtable probe: logs the image-base-relative RVAs of live UE4
-// object vtables, bypassing the missing RTTI in the static binary.
-static void LogObjectVTable(const char* Name, UObject* Object, uintptr_t ImageBase) {
-    if (!Object) { char Line[128]; snprintf(Line,sizeof(Line),"%s: null",Name); BootLog(Line); return; }
-    uintptr_t V = *reinterpret_cast<uintptr_t*>(Object);
-    char Line[160];
-    snprintf(Line,sizeof(Line),"%s vtable RVA=0x%llX",Name,(unsigned long long)(V>=ImageBase?V-ImageBase:0));
-    BootLog(Line);
-}
-
-static void VtableProbeThread() {
-    uintptr_t ImageBase = InSDKUtils::GetImageBase();
-    BootLog("VtableProbe start");
-    char Line[256];
-
-    // Wait for GWorld to become non-null.
-    UWorld* World = nullptr;
-    for (int Attempt = 0; Attempt < 120; ++Attempt) {
-        World = *reinterpret_cast<UWorld**>(ImageBase + Offsets::GWorld);
-        if (World) break;
-        Sleep(1000);
-    }
-    if (!World) { BootLog("VtableProbe: no GWorld"); return; }
-
-    snprintf(Line, sizeof(Line), "ImageBase=0x%llX", (unsigned long long)ImageBase); BootLog(Line);
-    LogObjectVTable("GWorld live", World, ImageBase);
-
-    // DAT_1454D94E0: the GEngine candidate that calls virtual slot 0x288 with XMM1 float.
-    void* P1 = *reinterpret_cast<void**>(ImageBase + 0x54D94E0);
-    snprintf(Line, sizeof(Line), "DAT_1454D94E0=0x%llX", (unsigned long long)P1); BootLog(Line);
-    if (P1) {
-        uintptr_t V = *reinterpret_cast<uintptr_t*>(P1);
-        snprintf(Line, sizeof(Line), "DAT_1454D94E0 vtable RVA=0x%llX slot0x288=0x%llX", (unsigned long long)(V - ImageBase), (unsigned long long)(*(uintptr_t*)(V + 0x288) - ImageBase)); BootLog(Line);
-    }
-
-    // DAT_145463A78: the GEngine candidate that calls virtual slot 0x3E8 with XMM1 float.
-    void* P2 = *reinterpret_cast<void**>(ImageBase + 0x5463A78);
-    snprintf(Line, sizeof(Line), "DAT_145463A78=0x%llX", (unsigned long long)P2); BootLog(Line);
-    if (P2) {
-        uintptr_t V = *reinterpret_cast<uintptr_t*>(P2);
-        snprintf(Line, sizeof(Line), "DAT_145463A78 vtable RVA=0x%llX slot0x3E8=0x%llX", (unsigned long long)(V - ImageBase), (unsigned long long)(*(uintptr_t*)(V + 0x3E8) - ImageBase)); BootLog(Line);
-    }
-
-    // OwningGameInstance->Outer as a cross-check.
-    if (World->OwningGameInstance) {
-        void* Engine = World->OwningGameInstance->Outer;
-        snprintf(Line, sizeof(Line), "OwningGameInstance->Outer=0x%llX", (unsigned long long)Engine); BootLog(Line);
-        if (Engine) LogObjectVTable("UGameEngine via GI", (UObject*)Engine, ImageBase);
-    }
-
-    if (World->NetDriver) {
-        LogObjectVTable("GWorld.NetDriver", World->NetDriver, ImageBase);
-    }
-
-    BootLog("VtableProbe: done");
+#else
+    (void)Msg;
+#endif
 }
 namespace Globals {
     static bool AmServer = false;
@@ -1093,25 +1043,7 @@ bool ConfigCacheInitGetStringHook(void* a1, const wchar_t* Section, const wchar_
     return reinterpret_cast<bool(*)(void* a1, const wchar_t* Section, const wchar_t* Key, FString * Value, FString * Filename)>(OrigConfigCacheIniGetString)(a1, Section, Key, Value, Filename);
 }
 
-// 1.4.3 config wrapper hook: FUN_140784330 (RVA 0x784330).
-// Signature: void(this, FString* Section, const wchar_t* Key, FString* OutValue).
-static void* OrigConfigWrapper = nullptr;
 
-void ConfigCacheWrapperHook(void* a1, FString* Section, const wchar_t* Key, FString* OutValue) {
-    BootLog("ConfigCacheWrapperHook entered");
-    EvalEndpointMap();
-
-    if (Key && EndpointMap.contains(Key)) {
-        const auto& Endpoint = EndpointMap.at(Key);
-        *OutValue = FString(Endpoint.c_str());
-        BootLog("ConfigCacheWrapperHook override hit");
-        return;
-    }
-
-    if (Section && Key && OutValue && OrigConfigWrapper) {
-        reinterpret_cast<void(*)(void*, FString*, const wchar_t*, FString*)>(OrigConfigWrapper)(a1, Section, Key, OutValue);
-    }
-}
 
 void* OrigGetEscalationSeason = nullptr;
 
@@ -1458,26 +1390,16 @@ void Init() {
 
         if (Globals::EnableLogging) {
             if (!IsRunningUnderWine()) {
-                AllocConsole();
-                // Players don't need the log window: keep it hidden, off the screen and the taskbar, so
-                // it never covers the game and can't be closed by mistake (closing it ends the game).
-                // DR_SHOW_CONSOLE=1 in the environment keeps it visible for troubleshooting.
-                // The console host shows the window a moment after AllocConsole returns, and the game
-                // shows it again whenever it changes screens (loading into the world, display mode
-                // changes), so a small thread keeps it hidden for the whole session.
+                // Only allocate a client debug console when DR_SHOW_CONSOLE=1 is set so
+                // normal launches never flash a stray console window.
                 char ShowConsole[2] = {};
-                if (GetEnvironmentVariableA("DR_SHOW_CONSOLE", ShowConsole, sizeof(ShowConsole)) != 1 || ShowConsole[0] != '1') {
-                    CreateThread(nullptr, 0, [](LPVOID) -> DWORD {
-                        for (;;) {
-                            HWND Console = GetConsoleWindow();
-                            if (Console && IsWindowVisible(Console)) ShowWindow(Console, SW_HIDE);
-                            Sleep(50);
-                        }
-                    }, nullptr, 0, nullptr);
+                if (GetEnvironmentVariableA("DR_SHOW_CONSOLE", ShowConsole, sizeof(ShowConsole)) == 1 && ShowConsole[0] == '1') {
+                    AllocConsole();
+                    FILE* Dummy = nullptr;
+                    freopen_s(&Dummy, "CONOUT$", "w", stdout);
+                    freopen_s(&Dummy, "CONOUT$", "w", stderr);
+                    freopen_s(&Dummy, "CONIN$", "r", stdin);
                 }
-                FILE* Dummy;
-                freopen_s(&Dummy, "CONOUT$", "w", stdout);
-                freopen_s(&Dummy, "CONIN$", "r", stdin);
             }
 
             std::cout << "Welcome to Undaunted v" << UNDAUNTED_INTERNAL_VERSION << "!" << std::endl;

@@ -1,6 +1,8 @@
 # Local Dauntless client files (copyrighted; never commit)
 /BaseGame144/
 /BaseGame144.zip
+/BaseGame143/
+/BaseGame143.zip
 
 # Local development environments and caches
 /.venv/
@@ -15,7 +17,21 @@
 *.log
 performance*.csv
 
-# Runtime secrets and generated data
+# Build artifacts & release zips
+**/x64/
+**/bin/
+**/obj/
+UndauntedInternalServer/Undaunte.*/
+*.pdb
+*.iobj
+*.ipdb
+*.exp
+*.lib
+*.dmp
+/release/
+
+# Local launcher configuration & runtime secrets / generated data
+launcher_config.json
 **/.env
 **/.env.*
 !**/.env.example
