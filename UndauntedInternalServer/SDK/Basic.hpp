@@ -59,11 +59,12 @@ using namespace UC;
 */
 namespace Offsets
 {
-	constexpr int32 GObjects          = 0x05EA7180;
-	constexpr int32 AppendString      = 0x01D6BB30;
-	constexpr int32 GNames            = 0x05E8C240;
-	constexpr int32 GWorld            = 0x0601EA88;
-	constexpr int32 ProcessEvent      = 0x01F61820;
+	// 1.4.3 (build 237438) RVAs, dumped with Dumper-7 v7.1.0 from the live client.
+	constexpr int32 GObjects          = 0x053C22B0;
+	constexpr int32 AppendString      = 0x0182B560;
+	constexpr int32 GNames            = 0x053A8780;
+	constexpr int32 GWorld            = 0x054DD610;
+	constexpr int32 ProcessEvent      = 0x019EE800;
 	constexpr int32 ProcessEventIdx   = 0x00000042;
 }
 

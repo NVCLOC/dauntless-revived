@@ -1086,7 +1086,11 @@ void InitClientHooks() {
 
     //MH_EnableHook((void*)(Globals::BaseAddress + 0x347E110));
 
-    // ProcessEventClientHook is installed lazily from the UObject vtable in HasFinishedLoadingHook.
+    // 1.4.3 UObject::ProcessEvent RVA from Dumper-7 (ProcessEventIdx 0x42 confirmed).
+    BootLog("before MH_CreateHook ProcessEvent");
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x19EE800), reinterpret_cast<void*>(ProcessEventClientHook), &OrigProcessEventClient);
+    BootLog("after MH_CreateHook ProcessEvent");
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x19EE800));
 
    // MH_CreateHook((void*)(Globals::BaseAddress + 0x3077710), GetActorCallspace, &OrigGetActorCallspace);
 
