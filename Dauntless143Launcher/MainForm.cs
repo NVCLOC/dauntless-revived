@@ -116,9 +116,9 @@ internal sealed class MainForm : Form
             Location = new Point(14, 10),
             AutoSize = true
         };
-        _metaBadge = new StatusBadge("Metagame (61000)", new Point(14, 34), new Size(184, 28));
-        _deployBadge = new StatusBadge("Deploy Server (61001)", new Point(206, 34), new Size(194, 28));
-        _clientBadge = new StatusBadge("Game Client", new Point(408, 34), new Size(174, 28));
+        _metaBadge = new StatusBadge("Metagame (61000)", new Point(14, 34), new Size(188, 28));
+        _deployBadge = new StatusBadge("Deploy (61001)", new Point(210, 34), new Size(188, 28));
+        _clientBadge = new StatusBadge("Game Client", new Point(406, 34), new Size(176, 28));
         statusCard.Controls.AddRange(new Control[] { statusHeader, _metaBadge, _deployBadge, _clientBadge });
         Controls.Add(statusCard);
 
@@ -256,15 +256,16 @@ internal sealed class MainForm : Form
     {
         using var dialog = new FolderBrowserDialog
         {
-            Description = "Select your Dauntless 1.4.3 installation folder (containing Archon\\Binaries\\Win64)",
+            Description = "Select your Dauntless 1.4.3 folder (or its Archon\\Binaries\\Win64 folder)",
             UseDescriptionForTitle = true,
             SelectedPath = Directory.Exists(_gameDirBox.Text) ? _gameDirBox.Text : string.Empty
         };
 
         if (dialog.ShowDialog(this) == DialogResult.OK)
         {
-            _gameDirBox.Text = dialog.SelectedPath;
-            _config.GameDirectory = dialog.SelectedPath;
+            var normalized = LauncherConfig.NormalizeGameDirectory(dialog.SelectedPath);
+            _gameDirBox.Text = normalized;
+            _config.GameDirectory = normalized;
             _config.Save();
             RefreshGameDirStatus(trySyncDll: true);
         }
@@ -272,9 +273,16 @@ internal sealed class MainForm : Form
 
     private void OnGameDirectoryChanged()
     {
-        _config.GameDirectory = _gameDirBox.Text.Trim();
-        if (LauncherConfig.IsValidGameDirectory(_config.GameDirectory))
+        var normalized = LauncherConfig.NormalizeGameDirectory(_gameDirBox.Text);
+        _config.GameDirectory = normalized;
+        if (LauncherConfig.IsValidGameDirectory(normalized))
         {
+            if (!_gameDirBox.Text.Equals(normalized, StringComparison.OrdinalIgnoreCase))
+            {
+                _gameDirBox.Text = normalized;
+                _gameDirBox.SelectionStart = _gameDirBox.TextLength;
+                return;
+            }
             _config.Save();
             RefreshGameDirStatus(trySyncDll: true);
         }
@@ -284,17 +292,24 @@ internal sealed class MainForm : Form
         }
     }
 
+    private void SetPlayEnabled(bool enabled)
+    {
+        _playButton.Enabled = enabled;
+        _playButton.BackColor = enabled ? AccentBlue : Color.FromArgb(51, 65, 85);
+        _playButton.ForeColor = enabled ? Color.White : TextMuted;
+    }
+
     private void RefreshGameDirStatus(bool trySyncDll)
     {
         if (!LauncherConfig.IsValidGameDirectory(_config.GameDirectory))
         {
             _dllStatusLabel.ForeColor = StateStarting;
-            _dllStatusLabel.Text = "Select your Dauntless 1.4.3 folder (Archon\\Binaries\\Win64\\Dauntless-Win64-Shipping.exe).";
-            _playButton.Enabled = false;
+            _dllStatusLabel.Text = "Select your Dauntless 1.4.3 root folder (or Archon\\Binaries\\Win64).";
+            SetPlayEnabled(false);
             return;
         }
 
-        _playButton.Enabled = true;
+        SetPlayEnabled(true);
         try
         {
             if (trySyncDll)
@@ -314,7 +329,7 @@ internal sealed class MainForm : Form
 
     private async Task HandlePlayClickedAsync()
     {
-        _playButton.Enabled = false;
+        SetPlayEnabled(false);
         _playButton.Text = "Starting...";
         _launchCts?.Cancel();
         _launchCts = new CancellationTokenSource();
@@ -336,7 +351,7 @@ internal sealed class MainForm : Form
         finally
         {
             _playButton.Text = "Play";
-            _playButton.Enabled = LauncherConfig.IsValidGameDirectory(_config.GameDirectory);
+            SetPlayEnabled(LauncherConfig.IsValidGameDirectory(_config.GameDirectory));
         }
     }
 

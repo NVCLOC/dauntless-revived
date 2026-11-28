@@ -219,7 +219,7 @@ internal sealed class BackendManager : IDisposable
         }
         UpdateStates(deploy: ServiceState.Running);
 
-        var accountKey = await EnsureAccountKeyAsync(config, dataDir, ct);
+        var accountKey = await EnsureAccountKeyAsync(config, metaDir, dataDir, ct);
         LaunchGameClient(config, accountKey);
     }
 
@@ -329,11 +329,29 @@ internal sealed class BackendManager : IDisposable
         }
     }
 
-    private async Task<string> EnsureAccountKeyAsync(LauncherConfig config, string dataDir, CancellationToken ct)
+    private async Task<string> EnsureAccountKeyAsync(LauncherConfig config, string metaDir, string dataDir, CancellationToken ct)
     {
         var keyCandidates = new List<string>();
         if (!string.IsNullOrWhiteSpace(config.AccountKeyFile))
             keyCandidates.Add(config.AccountKeyFile);
+
+        // If UndauntedMetagame\.env already points DB_FILENAME at an existing data directory, check owner.key there too.
+        var metaEnvPath = Path.Combine(metaDir, ".env");
+        if (File.Exists(metaEnvPath))
+        {
+            foreach (var rawLine in File.ReadAllLines(metaEnvPath))
+            {
+                var line = rawLine.Trim();
+                if (line.StartsWith("DB_FILENAME=", StringComparison.OrdinalIgnoreCase))
+                {
+                    var dbFile = line["DB_FILENAME=".Length..].Trim().Trim('"');
+                    var dbDir = Path.GetDirectoryName(dbFile);
+                    if (!string.IsNullOrWhiteSpace(dbDir))
+                        keyCandidates.Add(Path.Combine(dbDir, "owner.key"));
+                }
+            }
+        }
+
         keyCandidates.Add(Path.Combine(dataDir, "owner.key"));
         keyCandidates.Add(Path.Combine(AppContext.BaseDirectory, "owner.key"));
 
