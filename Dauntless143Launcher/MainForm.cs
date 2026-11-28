@@ -329,6 +329,29 @@ internal sealed class MainForm : Form
 
     private async Task HandlePlayClickedAsync()
     {
+        if (!HasBuiltBackends(_config.ServerRootDirectory))
+        {
+            using var dlg = new FolderBrowserDialog
+            {
+                Description = "Select your server folder (containing UndauntedMetagame and UndauntedDeployServer)",
+                UseDescriptionForTitle = true,
+                SelectedPath = Directory.Exists(_config.ServerRootDirectory) ? _config.ServerRootDirectory : string.Empty
+            };
+            if (dlg.ShowDialog(this) != DialogResult.OK || !HasBuiltBackends(dlg.SelectedPath))
+            {
+                MessageBox.Show(
+                    this,
+                    "Built backend servers (UndauntedMetagame\\dist\\server.js and UndauntedDeployServer\\dist\\server.js) were not found in the selected folder.",
+                    "Dauntless 1.4.3 Launcher",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+                return;
+            }
+            _config.ServerRootDirectory = dlg.SelectedPath;
+            _config.Save();
+            RefreshGameDirStatus(trySyncDll: true);
+        }
+
         SetPlayEnabled(false);
         _playButton.Text = "Starting...";
         _launchCts?.Cancel();
@@ -354,6 +377,11 @@ internal sealed class MainForm : Form
             SetPlayEnabled(LauncherConfig.IsValidGameDirectory(_config.GameDirectory));
         }
     }
+
+    private static bool HasBuiltBackends(string? root) =>
+        !string.IsNullOrWhiteSpace(root) &&
+        File.Exists(Path.Combine(root, "UndauntedMetagame", "dist", "server.js")) &&
+        File.Exists(Path.Combine(root, "UndauntedDeployServer", "dist", "server.js"));
 
     private void HandleStopClicked()
     {

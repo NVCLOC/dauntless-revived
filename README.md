@@ -33,17 +33,12 @@ Built on **[dauntless-revived](https://github.com/mixutin/dauntless-revived)** (
 - A DLL loader proxy (`dxgi.dll`) placed in `Archon\Binaries\Win64\` alongside `UndauntedInternalServer.dll`.
 
 ### Steps
-1. Build the Node backend services once (from the repository root):
-   ```powershell
-   cd UndauntedMetagame; npm ci; npm run build; cd ..
-   cd UndauntedDeployServer; npm ci; npm run build; cd ..
-   ```
-2. Extract the release zip (`Dauntless143Launcher.exe` + `UndauntedInternalServer.dll`) into the repository root (or run `Dauntless143Launcher.exe` from its build folder).
-3. Launch **`Dauntless143Launcher.exe`**:
-   - Click **Browse...** and select your **Dauntless 1.4.3** folder (the directory containing `Archon\Binaries\Win64\Dauntless-Win64-Shipping.exe`). The path is saved in `launcher_config.json`.
+1. Download and extract **`Dauntless-1.4.3-v1.0.0-win-x64.zip`** from the [Releases](https://github.com/NVCLOC/dauntless-revived/releases) page to any folder (it already includes `Dauntless143Launcher.exe`, `UndauntedInternalServer.dll`, and prebuilt `UndauntedMetagame` + `UndauntedDeployServer`).
+2. Launch **`Dauntless143Launcher.exe`**:
+   - Click **Browse...** and select your **Dauntless 1.4.3** folder (the root folder or `Archon\Binaries\Win64`). The path is saved in `launcher_config.json`.
    - The launcher automatically verifies and copies `UndauntedInternalServer.dll` into `Archon\Binaries\Win64\` if missing or outdated.
    - Click **Play**. On first run, the launcher automatically generates localhost-only `.env` configs (`127.0.0.1:61000` / `127.0.0.1:61001`), seeds a gameserver API key, registers a local player account, starts `UndauntedMetagame` and `UndauntedDeployServer` completely hidden in the background, waits for both ports, and launches the Dauntless 1.4.3 client.
-4. Click **Logs ▾** anytime to view redirected output from the hidden background servers, or **Stop All** (or close the launcher) to cleanly terminate every backend process and spawned headless server via a Windows Job Object.
+3. Click **Logs ▾** anytime to view redirected output from the hidden background servers, or **Stop All** (or close the launcher) to cleanly terminate every backend process and spawned headless server via a Windows Job Object.
 
 > **Diagnostics:** Set `DR_SHOW_CONSOLE=1` in the environment if you explicitly want to view spawned game server console windows. In Debug builds (`_DEBUG`), set `DR_BOOT_LOG=<path>` to write detailed hook/boot diagnostics.
 
