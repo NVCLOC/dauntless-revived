@@ -63,29 +63,32 @@ static void BootLog(const char* Msg) {
 
 // 1.4.3 runtime vtable probe: logs the image-base-relative RVAs of live UE4
 // object vtables, bypassing the missing RTTI in the static binary.
+static void LogObjectVTable(const char* Name, UObject* Object, uintptr_t ImageBase) {
+    if (!Object) { char Line[128]; snprintf(Line,sizeof(Line),"%s: null",Name); BootLog(Line); return; }
+    uintptr_t V = *reinterpret_cast<uintptr_t*>(Object);
+    char Line[160];
+    snprintf(Line,sizeof(Line),"%s vtable RVA=0x%llX",Name,(unsigned long long)(V>=ImageBase?V-ImageBase:0));
+    BootLog(Line);
+}
+
 static void VtableProbeThread() {
-    UGameEngine* Engine = nullptr;
-    UWorld* World = nullptr;
+    uintptr_t ImageBase = InSDKUtils::GetImageBase();
+    BootLog("VtableProbe start");
+
+    // CDOs share the exact vtable of live instances and are always present.
+    LogObjectVTable("UGameEngine CDO", UGameEngine::GetDefaultObj(), ImageBase);
+    LogObjectVTable("UWorld CDO", UWorld::GetDefaultObj(), ImageBase);
+    LogObjectVTable("UNetDriver CDO", UNetDriver::GetDefaultObj(), ImageBase);
+    LogObjectVTable("UIpNetDriver CDO", UIpNetDriver::GetDefaultObj(), ImageBase);
+
+    // GWorld directly from the 1.4.3 SDK offset.
     for (int Attempt = 0; Attempt < 120; ++Attempt) {
-        Engine = UGameEngine::GetEngine();
-        World = UWorld::GetWorld();
-        if (Engine && World) break;
+        UWorld* World = *reinterpret_cast<UWorld**>(ImageBase + Offsets::GWorld);
+        if (World) { LogObjectVTable("GWorld live", World, ImageBase); LogObjectVTable("GWorld.NetDriver", World->NetDriver, ImageBase); break; }
         Sleep(1000);
     }
-    uintptr_t ImageBase = InSDKUtils::GetImageBase();
-    char Line[160];
-    if (Engine) {
-        uintptr_t V = *reinterpret_cast<uintptr_t*>(Engine);
-        snprintf(Line, sizeof(Line), "UGameEngine vtable RVA=0x%llX", (unsigned long long)(V - ImageBase)); BootLog(Line);
-    } else BootLog("UGameEngine not found");
-    if (World) {
-        uintptr_t V = *reinterpret_cast<uintptr_t*>(World);
-        snprintf(Line, sizeof(Line), "UWorld vtable RVA=0x%llX", (unsigned long long)(V - ImageBase)); BootLog(Line);
-        if (World->NetDriver) {
-            V = *reinterpret_cast<uintptr_t*>(World->NetDriver);
-            snprintf(Line, sizeof(Line), "UNetDriver vtable RVA=0x%llX", (unsigned long long)(V - ImageBase)); BootLog(Line);
-        } else BootLog("UNetDriver null");
-    } else BootLog("UWorld not found");
+
+    BootLog("VtableProbe: skipping full GObjects scan (too slow); using GWorld fields");
     BootLog("VtableProbe: done");
 }
 namespace Globals {
@@ -1303,6 +1306,9 @@ BOOL APIENTRY DllMain( HMODULE hModule,
     }
     return TRUE;
 }
+
+
+
 
 
 
