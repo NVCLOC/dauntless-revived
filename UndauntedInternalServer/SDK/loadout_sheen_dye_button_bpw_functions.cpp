@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uloadout_sheen_dye_button_bpw_C::ExecuteUbergraph_loadout_sheen_dye_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loadout_sheen_dye_button_bpw_C", "ExecuteUbergraph_loadout_sheen_dye_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "loadout_sheen_dye_button_bpw_C", "ExecuteUbergraph_loadout_sheen_dye_button_bpw", FuncInfo);
 
 	Params::loadout_sheen_dye_button_bpw_C_ExecuteUbergraph_loadout_sheen_dye_button_bpw Parms{};
 
@@ -36,29 +34,13 @@ void Uloadout_sheen_dye_button_bpw_C::ExecuteUbergraph_loadout_sheen_dye_button_
 }
 
 
-// Function loadout_sheen_dye_button_bpw.loadout_sheen_dye_button_bpw_C.BndEvt__FocusButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature
+// Function loadout_sheen_dye_button_bpw.loadout_sheen_dye_button_bpw_C.BndEvt__FocusButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uloadout_sheen_dye_button_bpw_C::BndEvt__FocusButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature()
+void Uloadout_sheen_dye_button_bpw_C::BndEvt__FocusButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loadout_sheen_dye_button_bpw_C", "BndEvt__FocusButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function loadout_sheen_dye_button_bpw.loadout_sheen_dye_button_bpw_C.BndEvt__FocusButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uloadout_sheen_dye_button_bpw_C::BndEvt__FocusButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loadout_sheen_dye_button_bpw_C", "BndEvt__FocusButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,24 +51,32 @@ void Uloadout_sheen_dye_button_bpw_C::BndEvt__FocusButton_K2Node_ComponentBoundE
 
 void Uloadout_sheen_dye_button_bpw_C::BndEvt__FocusButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loadout_sheen_dye_button_bpw_C", "BndEvt__FocusButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function loadout_sheen_dye_button_bpw.loadout_sheen_dye_button_bpw_C.BndEvt__FocusButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
+// Function loadout_sheen_dye_button_bpw.loadout_sheen_dye_button_bpw_C.BndEvt__FocusButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uloadout_sheen_dye_button_bpw_C::BndEvt__FocusButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
+void Uloadout_sheen_dye_button_bpw_C::BndEvt__FocusButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("loadout_sheen_dye_button_bpw_C", "BndEvt__FocusButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function loadout_sheen_dye_button_bpw.loadout_sheen_dye_button_bpw_C.BndEvt__FocusButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uloadout_sheen_dye_button_bpw_C::BndEvt__FocusButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

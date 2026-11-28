@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UConfirmPopup_bpw_C::ExecuteUbergraph_ConfirmPopup_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "ExecuteUbergraph_ConfirmPopup_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ConfirmPopup_bpw_C", "ExecuteUbergraph_ConfirmPopup_bpw", FuncInfo);
 
 	Params::ConfirmPopup_bpw_C_ExecuteUbergraph_ConfirmPopup_bpw Parms{};
 
@@ -41,10 +39,8 @@ void UConfirmPopup_bpw_C::ExecuteUbergraph_ConfirmPopup_bpw(int32 EntryPoint)
 
 void UConfirmPopup_bpw_C::BndEvt__CancelButton_K2Node_ComponentBoundEvent_25_OnClicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "BndEvt__CancelButton_K2Node_ComponentBoundEvent_25_OnClicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__CancelButton_K2Node_ComponentBoundEvent_25_OnClicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void UConfirmPopup_bpw_C::BndEvt__CancelButton_K2Node_ComponentBoundEvent_25_OnC
 
 void UConfirmPopup_bpw_C::BndEvt__ConfirmButton_K2Node_ComponentBoundEvent_13_OnClicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "BndEvt__ConfirmButton_K2Node_ComponentBoundEvent_13_OnClicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ConfirmButton_K2Node_ComponentBoundEvent_13_OnClicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void UConfirmPopup_bpw_C::BndEvt__ConfirmButton_K2Node_ComponentBoundEvent_13_On
 
 void UConfirmPopup_bpw_C::Confirm()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "Confirm");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Confirm", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void UConfirmPopup_bpw_C::Confirm()
 
 void UConfirmPopup_bpw_C::Cancel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "Cancel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cancel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void UConfirmPopup_bpw_C::Cancel()
 
 void UConfirmPopup_bpw_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::ConfirmPopup_bpw_C_Input_Swap Parms{};
 
@@ -117,10 +105,8 @@ void UConfirmPopup_bpw_C::Input_Swap(bool Using_Gamepad)
 
 void UConfirmPopup_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -135,10 +121,8 @@ void UConfirmPopup_bpw_C::Construct()
 
 struct FEventReply UConfirmPopup_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::ConfirmPopup_bpw_C_OnKeyDown Parms{};
 
@@ -158,10 +142,8 @@ struct FEventReply UConfirmPopup_bpw_C::OnKeyDown(const struct FGeometry& MyGeom
 
 void UConfirmPopup_bpw_C::Show_Popup(const class FText& Message_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "Show Popup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Popup", FnName));
 
 	Params::ConfirmPopup_bpw_C_Show_Popup Parms{};
 
@@ -178,10 +160,8 @@ void UConfirmPopup_bpw_C::Show_Popup(const class FText& Message_0)
 
 void UConfirmPopup_bpw_C::Enabled_for_Gamepad(bool* Return_Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "Enabled for Gamepad");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Enabled for Gamepad", FnName));
 
 	Params::ConfirmPopup_bpw_C_Enabled_for_Gamepad Parms{};
 
@@ -199,10 +179,8 @@ void UConfirmPopup_bpw_C::Enabled_for_Gamepad(bool* Return_Value)
 
 void UConfirmPopup_bpw_C::Enabled_for_Keyboard(bool* Return_Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "Enabled for Keyboard");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Enabled for Keyboard", FnName));
 
 	Params::ConfirmPopup_bpw_C_Enabled_for_Keyboard Parms{};
 
@@ -220,10 +198,8 @@ void UConfirmPopup_bpw_C::Enabled_for_Keyboard(bool* Return_Value)
 
 void UConfirmPopup_bpw_C::Visible_for_Gamepad(ESlateVisibility* Return_Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "Visible for Gamepad");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Visible for Gamepad", FnName));
 
 	Params::ConfirmPopup_bpw_C_Visible_for_Gamepad Parms{};
 
@@ -241,10 +217,8 @@ void UConfirmPopup_bpw_C::Visible_for_Gamepad(ESlateVisibility* Return_Value)
 
 void UConfirmPopup_bpw_C::Visible_for_Keyboard(ESlateVisibility* Return_Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "Visible for Keyboard");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Visible for Keyboard", FnName));
 
 	Params::ConfirmPopup_bpw_C_Visible_for_Keyboard Parms{};
 
@@ -252,6 +226,24 @@ void UConfirmPopup_bpw_C::Visible_for_Keyboard(ESlateVisibility* Return_Value)
 
 	if (Return_Value != nullptr)
 		*Return_Value = Parms.Return_Value;
+}
+
+
+// Function ConfirmPopup_bpw.ConfirmPopup_bpw_C.GetDefaultFocusedWidget
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UWidget*                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+class UWidget* UConfirmPopup_bpw_C::GetDefaultFocusedWidget()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
+
+	Params::ConfirmPopup_bpw_C_GetDefaultFocusedWidget Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 
@@ -263,10 +255,8 @@ void UConfirmPopup_bpw_C::Visible_for_Keyboard(ESlateVisibility* Return_Value)
 
 void UConfirmPopup_bpw_C::Set_Button_Labels(const class FText& Confirm, const class FText& Cancel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "Set Button Labels");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Button Labels", FnName));
 
 	Params::ConfirmPopup_bpw_C_Set_Button_Labels Parms{};
 
@@ -274,26 +264,6 @@ void UConfirmPopup_bpw_C::Set_Button_Labels(const class FText& Confirm, const cl
 	Parms.Cancel = std::move(Cancel);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function ConfirmPopup_bpw.ConfirmPopup_bpw_C.GetDefaultFocusedWidget
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UWidget*                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-class UWidget* UConfirmPopup_bpw_C::GetDefaultFocusedWidget()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ConfirmPopup_bpw_C", "GetDefaultFocusedWidget");
-
-	Params::ConfirmPopup_bpw_C_GetDefaultFocusedWidget Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
 }
 
 

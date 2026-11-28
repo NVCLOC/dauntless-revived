@@ -23,30 +23,14 @@ SDK_NAMESPACE_START
 
 void Uaggro_bpc_C::ExecuteUbergraph_aggro_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "ExecuteUbergraph_aggro_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "aggro_bpc_C", "ExecuteUbergraph_aggro_bpc", FuncInfo);
 
 	Params::aggro_bpc_C_ExecuteUbergraph_aggro_bpc Parms{};
 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function aggro_bpc.aggro_bpc_C.RefreshTargetAggroEvent
-// (BlueprintCallable, BlueprintEvent)
-
-void Uaggro_bpc_C::RefreshTargetAggroEvent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "RefreshTargetAggroEvent");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -58,10 +42,8 @@ void Uaggro_bpc_C::RefreshTargetAggroEvent()
 
 void Uaggro_bpc_C::OnActivated(class UActorComponent* Component, bool bReset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "OnActivated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivated", FnName));
 
 	Params::aggro_bpc_C_OnActivated Parms{};
 
@@ -77,10 +59,8 @@ void Uaggro_bpc_C::OnActivated(class UActorComponent* Component, bool bReset)
 
 void Uaggro_bpc_C::RefreshTargetVisibilityEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "RefreshTargetVisibilityEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshTargetVisibilityEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -94,10 +74,8 @@ void Uaggro_bpc_C::RefreshTargetVisibilityEvent()
 
 void Uaggro_bpc_C::OnQueryFinishedEvent_Event_0(class UEnvQueryInstanceBlueprintWrapper* QueryInstance, EEnvQueryStatus QueryStatus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "OnQueryFinishedEvent_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnQueryFinishedEvent_Event_0", FnName));
 
 	Params::aggro_bpc_C_OnQueryFinishedEvent_Event_0 Parms{};
 
@@ -113,10 +91,8 @@ void Uaggro_bpc_C::OnQueryFinishedEvent_Event_0(class UEnvQueryInstanceBlueprint
 
 void Uaggro_bpc_C::RefreshAndScoreTargets()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "RefreshAndScoreTargets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshAndScoreTargets", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +103,8 @@ void Uaggro_bpc_C::RefreshAndScoreTargets()
 
 void Uaggro_bpc_C::CalculatePathCosts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "CalculatePathCosts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculatePathCosts", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -143,10 +117,8 @@ void Uaggro_bpc_C::CalculatePathCosts()
 
 void Uaggro_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::aggro_bpc_C_ReceiveTick Parms{};
 
@@ -161,10 +133,8 @@ void Uaggro_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uaggro_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -178,10 +148,8 @@ void Uaggro_bpc_C::ReceiveBeginPlay()
 
 void Uaggro_bpc_C::IncreaseFrustration(float Amount, EBehemothFrustrationReason Reason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "IncreaseFrustration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IncreaseFrustration", FnName));
 
 	Params::aggro_bpc_C_IncreaseFrustration Parms{};
 
@@ -201,10 +169,8 @@ void Uaggro_bpc_C::IncreaseFrustration(float Amount, EBehemothFrustrationReason 
 
 void Uaggro_bpc_C::ThisActorTookDamage(float DamageAmount, class AActor* DamageInstigator, struct FGameplayTagContainer& InstigatorAndDamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "ThisActorTookDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ThisActorTookDamage", FnName));
 
 	Params::aggro_bpc_C_ThisActorTookDamage Parms{};
 
@@ -228,10 +194,8 @@ void Uaggro_bpc_C::ThisActorTookDamage(float DamageAmount, class AActor* DamageI
 
 void Uaggro_bpc_C::GetOrAddTargetData(class AActor* Target, bool RefreshCachedData, struct FTargetData* TargetData_0, int32* DataIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "GetOrAddTargetData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetOrAddTargetData", FnName));
 
 	Params::aggro_bpc_C_GetOrAddTargetData Parms{};
 
@@ -256,10 +220,8 @@ void Uaggro_bpc_C::GetOrAddTargetData(class AActor* Target, bool RefreshCachedDa
 
 void Uaggro_bpc_C::CanTargetActor(class AActor* Actor, bool* CanTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "CanTargetActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanTargetActor", FnName));
 
 	Params::aggro_bpc_C_CanTargetActor Parms{};
 
@@ -276,14 +238,12 @@ void Uaggro_bpc_C::CanTargetActor(class AActor* Actor, bool* CanTarget)
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // ETargetAccessRequirement                Accessibility_Requirement                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FTargetData>*             Matching_Target_Datas                                  (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FTargetData>*             Matching_Target_Datas                                  (Parm, OutParm, ZeroConstructor)
 
 void Uaggro_bpc_C::GetTargets(ETargetAccessRequirement Accessibility_Requirement, TArray<struct FTargetData>* Matching_Target_Datas)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "GetTargets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTargets", FnName));
 
 	Params::aggro_bpc_C_GetTargets Parms{};
 
@@ -301,10 +261,8 @@ void Uaggro_bpc_C::GetTargets(ETargetAccessRequirement Accessibility_Requirement
 
 void Uaggro_bpc_C::CacheComponentsBP()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "CacheComponentsBP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CacheComponentsBP", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -317,10 +275,8 @@ void Uaggro_bpc_C::CacheComponentsBP()
 
 void Uaggro_bpc_C::IsAbleToBuildFrustration(bool* AbleToBuildFrustration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "IsAbleToBuildFrustration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsAbleToBuildFrustration", FnName));
 
 	Params::aggro_bpc_C_IsAbleToBuildFrustration Parms{};
 
@@ -342,10 +298,8 @@ void Uaggro_bpc_C::IsAbleToBuildFrustration(bool* AbleToBuildFrustration) const
 
 void Uaggro_bpc_C::CalculateAccessiblity(class AActor* Target, const struct FTargetData& TargetData_0, ETargetAccessibilityType* TargetIsAccessible, bool* PathExists, float* PathCostIfPathExists) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "CalculateAccessiblity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateAccessiblity", FnName));
 
 	Params::aggro_bpc_C_CalculateAccessiblity Parms{};
 
@@ -362,26 +316,6 @@ void Uaggro_bpc_C::CalculateAccessiblity(class AActor* Target, const struct FTar
 
 	if (PathCostIfPathExists != nullptr)
 		*PathCostIfPathExists = Parms.PathCostIfPathExists;
-}
-
-
-// Function aggro_bpc.aggro_bpc_C.GetEnterCombatRange
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-float Uaggro_bpc_C::GetEnterCombatRange() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aggro_bpc_C", "GetEnterCombatRange");
-
-	Params::aggro_bpc_C_GetEnterCombatRange Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
 }
 
 

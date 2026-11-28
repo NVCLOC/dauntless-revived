@@ -27,10 +27,8 @@ SDK_NAMESPACE_START
 
 void Uend_of_match_rank_bpc_C::CalculateRankForPlayer(class AArchonPlayerState* PlayerState, float TotalDamageFromEveryone, int32 ValidPlayerCount, float* Score, Erankings_enum* Ranking)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("end_of_match_rank_bpc_C", "CalculateRankForPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateRankForPlayer", FnName));
 
 	Params::end_of_match_rank_bpc_C_CalculateRankForPlayer Parms{};
 
@@ -59,10 +57,8 @@ void Uend_of_match_rank_bpc_C::CalculateRankForPlayer(class AArchonPlayerState* 
 
 void Uend_of_match_rank_bpc_C::CalculateTeamAndSoloRank(int32 TotalBleedouts, float TotalDamageTaken, int32 NumPlayers, float Danger, float* Score)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("end_of_match_rank_bpc_C", "CalculateTeamAndSoloRank");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateTeamAndSoloRank", FnName));
 
 	Params::end_of_match_rank_bpc_C_CalculateTeamAndSoloRank Parms{};
 
@@ -79,18 +75,16 @@ void Uend_of_match_rank_bpc_C::CalculateTeamAndSoloRank(int32 TotalBleedouts, fl
 
 
 // Function end_of_match_rank_bpc.end_of_match_rank_bpc_C.CalculateMatchRanks
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float                                   TotalDangerAccrued                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  TeamScore                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fplayer_score_info>*      PlayerIndividualScores                                 (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fplayer_score_info>*      PlayerIndividualScores                                 (Parm, OutParm, ZeroConstructor)
 
 void Uend_of_match_rank_bpc_C::CalculateMatchRanks(float TotalDangerAccrued, float* TeamScore, TArray<struct Fplayer_score_info>* PlayerIndividualScores)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("end_of_match_rank_bpc_C", "CalculateMatchRanks");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateMatchRanks", FnName));
 
 	Params::end_of_match_rank_bpc_C_CalculateMatchRanks Parms{};
 
@@ -109,15 +103,13 @@ void Uend_of_match_rank_bpc_C::CalculateMatchRanks(float TotalDangerAccrued, flo
 // Function end_of_match_rank_bpc.end_of_match_rank_bpc_C.CalculateBadges
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fbadge_infos>*            BadgeInfos                                             (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct Fplayer_highlight_info>*  PlayerHighlightInfos                                   (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fbadge_infos>*            BadgeInfos                                             (Parm, OutParm, ZeroConstructor)
+// TArray<struct Fplayer_highlight_info>*  PlayerHighlightInfos                                   (Parm, OutParm, ZeroConstructor)
 
 void Uend_of_match_rank_bpc_C::CalculateBadges(TArray<struct Fbadge_infos>* BadgeInfos, TArray<struct Fplayer_highlight_info>* PlayerHighlightInfos)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("end_of_match_rank_bpc_C", "CalculateBadges");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateBadges", FnName));
 
 	Params::end_of_match_rank_bpc_C_CalculateBadges Parms{};
 

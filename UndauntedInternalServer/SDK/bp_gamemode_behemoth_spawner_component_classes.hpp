@@ -34,7 +34,7 @@ public:
 	bool                                          SpawnedBehemothsShouldEndMission;                  // 0x00EC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_ED[0x3];                                       // 0x00ED(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	TMulticastInlineDelegate<void(class AArchonBehemoth* TrackedBehemoth)> OnSpawnedGameModeTrackedBehemoth; // 0x00F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TMap<TSoftClassPtr<class UClass>, TSoftClassPtr<class UClass>> BehemothToCinematicMarkerClass;   // 0x0100(0x0050)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance)
+	TMap<TSoftClassPtr<class UClass>, TSoftClassPtr<class UClass>> BehemothToCinematicMarkerClass;   // 0x0100(0x0050)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance)
 	float                                         PatrolPointOffsetAngle;                            // 0x0150(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

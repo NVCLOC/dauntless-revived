@@ -95,9 +95,12 @@ public:
 DUMPER7_ASSERTS_UCharacterInfo;
 
 // Class LocalizationFramework.DialogLocalizationAsset
-// 0x0000 (0x0000 - 0x0000)
-class IDialogLocalizationAsset final
+// 0x0008 (0x0008 - 0x0000)
+class IDialogLocalizationAsset
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void CollectLinesToTranslateBlueprint(TArray<struct FDialogTextForTranslation>& ToTranslate) const;
 
@@ -150,9 +153,12 @@ public:
 DUMPER7_ASSERTS_UDialogLocalizationAssetLibrary;
 
 // Class LocalizationFramework.DialogLocalizationContextCollector
-// 0x0000 (0x0000 - 0x0000)
-class IDialogLocalizationContextCollector final
+// 0x0008 (0x0008 - 0x0000)
+class IDialogLocalizationContextCollector
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void CollectContextBlueprint(const class UObject* TargetObject, TMap<class FString, class FString>* LocalizationContext);
 
@@ -235,7 +241,7 @@ DUMPER7_ASSERTS_UDialogStatics;
 class ULocalizationFrameworkSettings final : public UObject
 {
 public:
-	TMap<class FName, struct FStringTableDefinition> StringTables;                                   // 0x0028(0x0050)(Edit, Config, Protected, NativeAccessSpecifierProtected)
+	TMap<class FName, struct FStringTableDefinition> StringTables;                                   // 0x0028(0x0050)(Edit, ZeroConstructor, Config, Protected, NativeAccessSpecifierProtected)
 
 public:
 	static class UClass* StaticClass()

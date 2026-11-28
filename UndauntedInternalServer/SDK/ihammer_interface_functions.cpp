@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 bool Iihammer_interface_C::PrimeAmmoShell()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("ihammer_interface_C", "PrimeAmmoShell");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PrimeAmmoShell", FnName));
 
 	Params::ihammer_interface_C_PrimeAmmoShell Parms{};
 
@@ -43,10 +41,8 @@ bool Iihammer_interface_C::PrimeAmmoShell()
 
 bool Iihammer_interface_C::RemovePrimedAmmoShell()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("ihammer_interface_C", "RemovePrimedAmmoShell");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RemovePrimedAmmoShell", FnName));
 
 	Params::ihammer_interface_C_RemovePrimedAmmoShell Parms{};
 
@@ -63,10 +59,8 @@ bool Iihammer_interface_C::RemovePrimedAmmoShell()
 
 void Iihammer_interface_C::IsAmmoShellPrimed(bool* IsPrimed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("ihammer_interface_C", "IsAmmoShellPrimed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsAmmoShellPrimed", FnName));
 
 	Params::ihammer_interface_C_IsAmmoShellPrimed Parms{};
 
@@ -82,10 +76,8 @@ void Iihammer_interface_C::IsAmmoShellPrimed(bool* IsPrimed)
 
 void Iihammer_interface_C::ReloadVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("ihammer_interface_C", "ReloadVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ReloadVFX", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -96,10 +88,8 @@ void Iihammer_interface_C::ReloadVFX()
 
 void Iihammer_interface_C::AuthBroadcastInstantReloadEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("ihammer_interface_C", "AuthBroadcastInstantReloadEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthBroadcastInstantReloadEffects", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -112,10 +102,8 @@ void Iihammer_interface_C::AuthBroadcastInstantReloadEffects()
 
 void Iihammer_interface_C::GetClipMeshComponent(class UMeshComponent** ClipMesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("ihammer_interface_C", "GetClipMeshComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetClipMeshComponent", FnName));
 
 	Params::ihammer_interface_C_GetClipMeshComponent Parms{};
 

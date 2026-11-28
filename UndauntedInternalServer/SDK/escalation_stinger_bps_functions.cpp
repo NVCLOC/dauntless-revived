@@ -23,66 +23,12 @@ SDK_NAMESPACE_START
 
 void Uescalation_stinger_bps_C::ExecuteUbergraph_escalation_stinger_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_stinger_bps_C", "ExecuteUbergraph_escalation_stinger_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_stinger_bps_C", "ExecuteUbergraph_escalation_stinger_bps", FuncInfo);
 
 	Params::escalation_stinger_bps_C_ExecuteUbergraph_escalation_stinger_bps Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function escalation_stinger_bps.escalation_stinger_bps_C.OnIntroFinished
-// (BlueprintCallable, BlueprintEvent)
-
-void Uescalation_stinger_bps_C::OnIntroFinished()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_stinger_bps_C", "OnIntroFinished");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function escalation_stinger_bps.escalation_stinger_bps_C.OnHeroicDailyChallengeCompleted
-// (Event, Protected, BlueprintEvent)
-
-void Uescalation_stinger_bps_C::OnHeroicDailyChallengeCompleted()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_stinger_bps_C", "OnHeroicDailyChallengeCompleted");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function escalation_stinger_bps.escalation_stinger_bps_C.OnCreatePlayerBuffReportItem
-// (Event, Protected, HasOutParams, BlueprintEvent)
-// Parameters:
-// const class FText&                      PlayerName                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const class FText&                      BuffXP                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const class UTexture2D*                 PlatformIconTexture                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uescalation_stinger_bps_C::OnCreatePlayerBuffReportItem(const class FText& PlayerName, const class FText& BuffXP, const class UTexture2D* PlatformIconTexture)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_stinger_bps_C", "OnCreatePlayerBuffReportItem");
-
-	Params::escalation_stinger_bps_C_OnCreatePlayerBuffReportItem Parms{};
-
-	Parms.PlayerName = std::move(PlayerName);
-	Parms.BuffXP = std::move(BuffXP);
-	Parms.PlatformIconTexture = PlatformIconTexture;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -93,10 +39,8 @@ void Uescalation_stinger_bps_C::OnCreatePlayerBuffReportItem(const class FText& 
 
 void Uescalation_stinger_bps_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_stinger_bps_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,16 +53,36 @@ void Uescalation_stinger_bps_C::Construct()
 
 class UWidget* Uescalation_stinger_bps_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_stinger_bps_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::escalation_stinger_bps_C_GetDefaultFocusedWidget Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function escalation_stinger_bps.escalation_stinger_bps_C.OnCreatePlayerBuffReportItem
+// (Event, Protected, HasOutParams, BlueprintEvent)
+// Parameters:
+// const class FText&                      PlayerName                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const class FText&                      BuffXP                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const class UTexture2D*                 PlatformIconTexture                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uescalation_stinger_bps_C::OnCreatePlayerBuffReportItem(const class FText& PlayerName, const class FText& BuffXP, const class UTexture2D* PlatformIconTexture)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCreatePlayerBuffReportItem", FnName));
+
+	Params::escalation_stinger_bps_C_OnCreatePlayerBuffReportItem Parms{};
+
+	Parms.PlayerName = std::move(PlayerName);
+	Parms.BuffXP = std::move(BuffXP);
+	Parms.PlatformIconTexture = PlatformIconTexture;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

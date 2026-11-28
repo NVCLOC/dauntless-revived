@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UQuickCuriosityRadialMenu_bpw_C::ExecuteUbergraph_QuickCuriosityRadialMenu_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosityRadialMenu_bpw_C", "ExecuteUbergraph_QuickCuriosityRadialMenu_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "QuickCuriosityRadialMenu_bpw_C", "ExecuteUbergraph_QuickCuriosityRadialMenu_bpw", FuncInfo);
 
 	Params::QuickCuriosityRadialMenu_bpw_C_ExecuteUbergraph_QuickCuriosityRadialMenu_bpw Parms{};
 
@@ -44,10 +42,8 @@ void UQuickCuriosityRadialMenu_bpw_C::ExecuteUbergraph_QuickCuriosityRadialMenu_
 
 void UQuickCuriosityRadialMenu_bpw_C::BndEvt__RadialMenu_K2Node_ComponentBoundEvent_0_OnRadialMenuCursurVisibility__DelegateSignature(bool bVisible, float CancelingPercent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosityRadialMenu_bpw_C", "BndEvt__RadialMenu_K2Node_ComponentBoundEvent_0_OnRadialMenuCursurVisibility__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__RadialMenu_K2Node_ComponentBoundEvent_0_OnRadialMenuCursurVisibility__DelegateSignature", FnName));
 
 	Params::QuickCuriosityRadialMenu_bpw_C_BndEvt__RadialMenu_K2Node_ComponentBoundEvent_0_OnRadialMenuCursurVisibility__DelegateSignature Parms{};
 
@@ -65,10 +61,8 @@ void UQuickCuriosityRadialMenu_bpw_C::BndEvt__RadialMenu_K2Node_ComponentBoundEv
 
 class UWidget* UQuickCuriosityRadialMenu_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosityRadialMenu_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::QuickCuriosityRadialMenu_bpw_C_GetDefaultFocusedWidget Parms{};
 

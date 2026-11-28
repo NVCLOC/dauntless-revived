@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aglobal_overwolf_listener_C::ExecuteUbergraph_global_overwolf_listener(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "ExecuteUbergraph_global_overwolf_listener");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "global_overwolf_listener_C", "ExecuteUbergraph_global_overwolf_listener", FuncInfo);
 
 	Params::global_overwolf_listener_C_ExecuteUbergraph_global_overwolf_listener Parms{};
 
@@ -41,10 +39,8 @@ void Aglobal_overwolf_listener_C::ExecuteUbergraph_global_overwolf_listener(int3
 
 void Aglobal_overwolf_listener_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Aglobal_overwolf_listener_C::ReceiveBeginPlay()
 
 void Aglobal_overwolf_listener_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::global_overwolf_listener_C_ReceiveEndPlay Parms{};
 
@@ -75,10 +69,8 @@ void Aglobal_overwolf_listener_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void Aglobal_overwolf_listener_C::OnLanternUsed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "OnLanternUsed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLanternUsed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Aglobal_overwolf_listener_C::OnLanternUsed()
 
 void Aglobal_overwolf_listener_C::OnFlareFired()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "OnFlareFired");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFlareFired", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Aglobal_overwolf_listener_C::OnFlareFired()
 
 void Aglobal_overwolf_listener_C::OnBehemothKilled()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "OnBehemothKilled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBehemothKilled", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -120,10 +108,8 @@ void Aglobal_overwolf_listener_C::OnBehemothKilled()
 
 void Aglobal_overwolf_listener_C::OnEndOfMatchRank(Erankings_enum Team_Rank, Erankings_enum Player_Rank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "OnEndOfMatchRank");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEndOfMatchRank", FnName));
 
 	Params::global_overwolf_listener_C_OnEndOfMatchRank Parms{};
 
@@ -141,10 +127,8 @@ void Aglobal_overwolf_listener_C::OnEndOfMatchRank(Erankings_enum Team_Rank, Era
 
 void Aglobal_overwolf_listener_C::OnBehemothSpawned(class AArchonBehemoth* Spawned_Behemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "OnBehemothSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBehemothSpawned", FnName));
 
 	Params::global_overwolf_listener_C_OnBehemothSpawned Parms{};
 
@@ -159,10 +143,8 @@ void Aglobal_overwolf_listener_C::OnBehemothSpawned(class AArchonBehemoth* Spawn
 
 void Aglobal_overwolf_listener_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "ReceiveGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -175,10 +157,8 @@ void Aglobal_overwolf_listener_C::ReceiveGameplayStart()
 
 void Aglobal_overwolf_listener_C::OnPlayerKnockedout(TScriptInterface<class Iplayer_controller_interface_C> Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "OnPlayerKnockedout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerKnockedout", FnName));
 
 	Params::global_overwolf_listener_C_OnPlayerKnockedout Parms{};
 
@@ -195,10 +175,8 @@ void Aglobal_overwolf_listener_C::OnPlayerKnockedout(TScriptInterface<class Ipla
 
 void Aglobal_overwolf_listener_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::global_overwolf_listener_C_ReceiveTick Parms{};
 
@@ -213,10 +191,8 @@ void Aglobal_overwolf_listener_C::ReceiveTick(float DeltaSeconds)
 
 void Aglobal_overwolf_listener_C::SetInfoPlayerName()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "SetInfoPlayerName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInfoPlayerName", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -227,10 +203,8 @@ void Aglobal_overwolf_listener_C::SetInfoPlayerName()
 
 void Aglobal_overwolf_listener_C::SetInfoGameMode()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "SetInfoGameMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInfoGameMode", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -244,10 +218,8 @@ void Aglobal_overwolf_listener_C::SetInfoGameMode()
 
 void Aglobal_overwolf_listener_C::TriggerEventMatchSummary(Erankings_enum TeamRank, Erankings_enum PlayerRank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "TriggerEventMatchSummary");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEventMatchSummary", FnName));
 
 	Params::global_overwolf_listener_C_TriggerEventMatchSummary Parms{};
 
@@ -265,10 +237,8 @@ void Aglobal_overwolf_listener_C::TriggerEventMatchSummary(Erankings_enum TeamRa
 
 void Aglobal_overwolf_listener_C::SetInfoBehemothName(class AArchonBehemoth* Behemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "SetInfoBehemothName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInfoBehemothName", FnName));
 
 	Params::global_overwolf_listener_C_SetInfoBehemothName Parms{};
 
@@ -283,10 +253,8 @@ void Aglobal_overwolf_listener_C::SetInfoBehemothName(class AArchonBehemoth* Beh
 
 void Aglobal_overwolf_listener_C::TriggerEventBehemothSlain()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "TriggerEventBehemothSlain");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEventBehemothSlain", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -299,10 +267,8 @@ void Aglobal_overwolf_listener_C::TriggerEventBehemothSlain()
 
 void Aglobal_overwolf_listener_C::TriggerEventDeathKnockedOut(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "TriggerEventDeathKnockedOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEventDeathKnockedOut", FnName));
 
 	Params::global_overwolf_listener_C_TriggerEventDeathKnockedOut Parms{};
 
@@ -317,24 +283,20 @@ void Aglobal_overwolf_listener_C::TriggerEventDeathKnockedOut(TScriptInterface<c
 
 void Aglobal_overwolf_listener_C::SetInfoPlayerLocation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "SetInfoPlayerLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInfoPlayerLocation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function global_overwolf_listener.global_overwolf_listener_C.SetInfoTeamLocation
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Aglobal_overwolf_listener_C::SetInfoTeamLocation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "SetInfoTeamLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInfoTeamLocation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -345,10 +307,8 @@ void Aglobal_overwolf_listener_C::SetInfoTeamLocation()
 
 void Aglobal_overwolf_listener_C::SetInfoTeam()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "SetInfoTeam");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInfoTeam", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -359,10 +319,8 @@ void Aglobal_overwolf_listener_C::SetInfoTeam()
 
 void Aglobal_overwolf_listener_C::TriggerEventUsedAbilitiesFlare()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "TriggerEventUsedAbilitiesFlare");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEventUsedAbilitiesFlare", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -373,10 +331,8 @@ void Aglobal_overwolf_listener_C::TriggerEventUsedAbilitiesFlare()
 
 void Aglobal_overwolf_listener_C::TriggerEventUsedAbilitiesLantern()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "TriggerEventUsedAbilitiesLantern");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEventUsedAbilitiesLantern", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -387,10 +343,8 @@ void Aglobal_overwolf_listener_C::TriggerEventUsedAbilitiesLantern()
 
 void Aglobal_overwolf_listener_C::TriggerEventMatchStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "TriggerEventMatchStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEventMatchStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -401,10 +355,8 @@ void Aglobal_overwolf_listener_C::TriggerEventMatchStart()
 
 void Aglobal_overwolf_listener_C::TriggerEventMatchEnd()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "TriggerEventMatchEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEventMatchEnd", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -415,10 +367,8 @@ void Aglobal_overwolf_listener_C::TriggerEventMatchEnd()
 
 void Aglobal_overwolf_listener_C::SetInfoPlayerHealth()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "SetInfoPlayerHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInfoPlayerHealth", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -429,10 +379,8 @@ void Aglobal_overwolf_listener_C::SetInfoPlayerHealth()
 
 void Aglobal_overwolf_listener_C::SetInfoPlayerStamina()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "SetInfoPlayerStamina");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInfoPlayerStamina", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -443,10 +391,8 @@ void Aglobal_overwolf_listener_C::SetInfoPlayerStamina()
 
 void Aglobal_overwolf_listener_C::SetInfoPlayerDanger()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_overwolf_listener_C", "SetInfoPlayerDanger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInfoPlayerDanger", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

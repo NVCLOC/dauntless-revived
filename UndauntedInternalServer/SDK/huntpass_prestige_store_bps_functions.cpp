@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function huntpass_prestige_store_bps.huntpass_prestige_store_bps_C.ExecuteUbergraph_huntpass_prestige_store_bps
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uhuntpass_prestige_store_bps_C::ExecuteUbergraph_huntpass_prestige_store_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_bps_C", "ExecuteUbergraph_huntpass_prestige_store_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_prestige_store_bps_C", "ExecuteUbergraph_huntpass_prestige_store_bps", FuncInfo);
 
 	Params::huntpass_prestige_store_bps_C_ExecuteUbergraph_huntpass_prestige_store_bps Parms{};
 
@@ -43,10 +41,8 @@ void Uhuntpass_prestige_store_bps_C::ExecuteUbergraph_huntpass_prestige_store_bp
 
 void Uhuntpass_prestige_store_bps_C::OnViewPortResizedEvent(const struct FIntPoint& Size)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_bps_C", "OnViewPortResizedEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewPortResizedEvent", FnName));
 
 	Params::huntpass_prestige_store_bps_C_OnViewPortResizedEvent Parms{};
 
@@ -61,10 +57,8 @@ void Uhuntpass_prestige_store_bps_C::OnViewPortResizedEvent(const struct FIntPoi
 
 void Uhuntpass_prestige_store_bps_C::OnStoreItemsUpdated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_bps_C", "OnStoreItemsUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStoreItemsUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uhuntpass_prestige_store_bps_C::OnStoreItemsUpdated()
 
 void Uhuntpass_prestige_store_bps_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_bps_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uhuntpass_prestige_store_bps_C::Construct()
 
 void Uhuntpass_prestige_store_bps_C::OnShowStoreItemDetailWidget(bool bShowed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_bps_C", "OnShowStoreItemDetailWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowStoreItemDetailWidget", FnName));
 
 	Params::huntpass_prestige_store_bps_C_OnShowStoreItemDetailWidget Parms{};
 
@@ -109,10 +99,8 @@ void Uhuntpass_prestige_store_bps_C::OnShowStoreItemDetailWidget(bool bShowed)
 
 void Uhuntpass_prestige_store_bps_C::OnUpdatedStoreItem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_bps_C", "OnUpdatedStoreItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedStoreItem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Uhuntpass_prestige_store_bps_C::OnUpdatedStoreItem()
 
 void Uhuntpass_prestige_store_bps_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_bps_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void Uhuntpass_prestige_store_bps_C::OnScreenHideBeginEvent()
 
 class FText Uhuntpass_prestige_store_bps_C::Get_DescriptionTextBlock_Text()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_bps_C", "Get_DescriptionTextBlock_Text");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_DescriptionTextBlock_Text", FnName));
 
 	Params::huntpass_prestige_store_bps_C_Get_DescriptionTextBlock_Text Parms{};
 
@@ -159,10 +143,8 @@ class FText Uhuntpass_prestige_store_bps_C::Get_DescriptionTextBlock_Text()
 
 void Uhuntpass_prestige_store_bps_C::UpdateLegendButton(bool DetailItemShowed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_bps_C", "UpdateLegendButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateLegendButton", FnName));
 
 	Params::huntpass_prestige_store_bps_C_UpdateLegendButton Parms{};
 

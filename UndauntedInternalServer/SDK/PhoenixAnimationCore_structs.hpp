@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
 #include "AnimGraphRuntime_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "PhoenixGameplayBase_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -207,6 +207,38 @@ enum class EPhxSyncedAnimationActorRole : uint8
 	EPhxSyncedAnimationActorRole_MAX         = 2,
 };
 
+// ScriptStruct PhoenixAnimationCore.PhxSyncedAnimInstanceSelection
+// 0x0008 (0x0008 - 0x0000)
+struct FPhxSyncedAnimInstanceSelection final
+{
+public:
+	TSubclassOf<class UPhxBaseSyncedAnimInstance> AnimClass;                                         // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxSyncedAnimInstanceSelection;
+
+// ScriptStruct PhoenixAnimationCore.PhxRelativeAlignmentPointDescription
+// 0x0020 (0x0020 - 0x0000)
+struct FPhxRelativeAlignmentPointDescription final
+{
+public:
+	class FName                                   Socket;                                            // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FRotator                               LocalOffsetRotation;                               // 0x0008(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	struct FVector                                LocalOffsetTranslation;                            // 0x0014(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxRelativeAlignmentPointDescription;
+
+// ScriptStruct PhoenixAnimationCore.PhxRelativeAlignmentPoint
+// 0x0040 (0x0040 - 0x0000)
+struct FPhxRelativeAlignmentPoint
+{
+public:
+	class USceneComponent*                        ReferenceComponent;                                // 0x0000(0x0008)(Edit, BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FPhxRelativeAlignmentPointDescription  Description;                                       // 0x0008(0x0020)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+	struct FRotator                               RootOffsetRotation;                                // 0x0028(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+	struct FVector                                RootOffsetTranslation;                             // 0x0034(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxRelativeAlignmentPoint;
+
 // ScriptStruct PhoenixAnimationCore.PhxAnimNodeBone
 // 0x0018 (0x0018 - 0x0000)
 struct alignas(0x08) FPhxAnimNodeBone
@@ -292,9 +324,9 @@ DUMPER7_ASSERTS_FPhxBonePinningBoneData;
 struct FAnimNode_PhxBonePinning final : public FAnimNode_SkeletalControlBase
 {
 public:
-	TArray<struct FPhxBonePinningBone>            Bones;                                             // 0x00C8(0x0010)(Edit, ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxBonePinningBone>            Bones;                                             // 0x00C8(0x0010)(Edit, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	struct FPhxBonePinningParameters              BonePinningParameters;                             // 0x00D8(0x0048)(Edit, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	TArray<struct FPhxBonePinningBoneData>        PinningBones;                                      // 0x0120(0x0010)(ZeroConstructor, Transient, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxBonePinningBoneData>        PinningBones;                                      // 0x0120(0x0010)(ZeroConstructor, Transient, Protected, NativeAccessSpecifierProtected)
 	float                                         AccumulatedDeltaTime;                              // 0x0130(0x0004)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bHasCompletedInitialEvaluate;                      // 0x0134(0x0001)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	uint8                                         Pad_135[0x3];                                      // 0x0135(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
@@ -309,6 +341,41 @@ public:
 	float                                         Time;                                              // 0x0000(0x0004)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FPhxPoseMatchingSeriesPoseDescription;
+
+// ScriptStruct PhoenixAnimationCore.PhxAnimMontageSelection
+// 0x0018 (0x0018 - 0x0000)
+struct FPhxAnimMontageSelection
+{
+public:
+	class UAnimMontage*                           Montage;                                           // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         PlayRate;                                          // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         StartTime;                                         // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FName                                   StartSection;                                      // 0x0010(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxAnimMontageSelection;
+
+// ScriptStruct PhoenixAnimationCore.PhxSplineCurvingBoneData
+// 0x0030 (0x00B0 - 0x0080)
+struct FPhxSplineCurvingBoneData final : public FPhxAnimNodeBoneData
+{
+public:
+	struct FTransform                             SplineOffsetTransform;                             // 0x0080(0x0030)(Transient, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxSplineCurvingBoneData;
+
+// ScriptStruct PhoenixAnimationCore.PhxSplineCurvingParameters
+// 0x0010 (0x0010 - 0x0000)
+struct FPhxSplineCurvingParameters final
+{
+public:
+	EAxis                                         SplineAxis;                                        // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EPhxSplineCurvingSplineLengthMode             SplineLengthMode;                                  // 0x0001(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_2[0x2];                                        // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         NumControlPoints;                                  // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         MinCurvingRadius;                                  // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         SplineLengthPaddingScale;                          // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxSplineCurvingParameters;
 
 // ScriptStruct PhoenixAnimationCore.PhxPoseMatchingResult
 // 0x0004 (0x0004 - 0x0000)
@@ -329,16 +396,34 @@ public:
 };
 DUMPER7_ASSERTS_FPhxPoseMatchingSeriesPoseResult;
 
-// ScriptStruct PhoenixAnimationCore.PhxRelativeAlignmentPointDescription
-// 0x0020 (0x0020 - 0x0000)
-struct FPhxRelativeAlignmentPointDescription final
+// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingSeriesResult
+// 0x0010 (0x0010 - 0x0000)
+struct FPhxPoseMatchingSeriesResult final
 {
 public:
-	class FName                                   Socket;                                            // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FRotator                               LocalOffsetRotation;                               // 0x0008(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	struct FVector                                LocalOffsetTranslation;                            // 0x0014(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FPhxPoseMatchingSeriesPoseResult> PoseResults;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, EditConst, NativeAccessSpecifierPublic)
 };
-DUMPER7_ASSERTS_FPhxRelativeAlignmentPointDescription;
+DUMPER7_ASSERTS_FPhxPoseMatchingSeriesResult;
+
+// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingAnimSequenceData
+// 0x0010 (0x0010 - 0x0000)
+struct FPhxPoseMatchingAnimSequenceData final
+{
+public:
+	class UAnimSequence*                          AnimSequence;                                      // 0x0000(0x0008)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FDateTime                              ImportTimestamp;                                   // 0x0008(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxPoseMatchingAnimSequenceData;
+
+// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingAnimData
+// 0x0018 (0x0018 - 0x0000)
+struct FPhxPoseMatchingAnimData final
+{
+public:
+	class UAnimSequenceBase*                      AnimAsset;                                         // 0x0000(0x0008)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FPhxPoseMatchingAnimSequenceData> AnimSequences;                                   // 0x0008(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxPoseMatchingAnimData;
 
 // ScriptStruct PhoenixAnimationCore.PhxAlignmentKinematicProperties
 // 0x0008 (0x0008 - 0x0000)
@@ -368,66 +453,37 @@ public:
 };
 DUMPER7_ASSERTS_FPhxBaseCompositeAlignmentTaskDescription;
 
-// ScriptStruct PhoenixAnimationCore.PhxWorldCompositeAlignmentTaskDescription
-// 0x0000 (0x0044 - 0x0044)
-struct FPhxWorldCompositeAlignmentTaskDescription final : public FPhxBaseCompositeAlignmentTaskDescription
-{
-};
-DUMPER7_ASSERTS_FPhxWorldCompositeAlignmentTaskDescription;
-
-// ScriptStruct PhoenixAnimationCore.PhxBaseSyncedAnimationTaskDescription
-// 0x0008 (0x0008 - 0x0000)
-struct FPhxBaseSyncedAnimationTaskDescription
+// ScriptStruct PhoenixAnimationCore.PhxActorCompositeAlignmentTaskDescription
+// 0x0020 (0x0064 - 0x0044)
+struct FPhxActorCompositeAlignmentTaskDescription final : public FPhxBaseCompositeAlignmentTaskDescription
 {
 public:
-	class UPhxBaseSyncedAnimationControllerTask*  ControllerTask;                                    // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FPhxRelativeAlignmentPointDescription  TargetAlignmentPoint;                              // 0x0044(0x0020)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
 };
-DUMPER7_ASSERTS_FPhxBaseSyncedAnimationTaskDescription;
+DUMPER7_ASSERTS_FPhxActorCompositeAlignmentTaskDescription;
 
-// ScriptStruct PhoenixAnimationCore.PhxChildSyncedAnimationTaskDescription
-// 0x0008 (0x0010 - 0x0008)
-struct FPhxChildSyncedAnimationTaskDescription : public FPhxBaseSyncedAnimationTaskDescription
-{
-public:
-	EPhxChildSyncedAnimationCollisionMode         CollisionMode;                                     // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_9[0x3];                                        // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         DefaultAlignmentDuration;                          // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxChildSyncedAnimationTaskDescription;
-
-// ScriptStruct PhoenixAnimationCore.PhxChildWorldSyncedAnimationTaskDescription
-// 0x0048 (0x0058 - 0x0010)
-struct FPhxChildWorldSyncedAnimationTaskDescription final : public FPhxChildSyncedAnimationTaskDescription
-{
-public:
-	struct FPhxWorldCompositeAlignmentTaskDescription AlignmentDescription;                          // 0x0010(0x0044)(NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_54[0x4];                                       // 0x0054(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FPhxChildWorldSyncedAnimationTaskDescription;
-
-// ScriptStruct PhoenixAnimationCore.PhxRelativeAlignmentPoint
-// 0x0040 (0x0040 - 0x0000)
-struct FPhxRelativeAlignmentPoint
-{
-public:
-	class USceneComponent*                        ReferenceComponent;                                // 0x0000(0x0008)(Edit, BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FPhxRelativeAlignmentPointDescription  Description;                                       // 0x0008(0x0020)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	struct FRotator                               RootOffsetRotation;                                // 0x0028(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-	struct FVector                                RootOffsetTranslation;                             // 0x0034(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxRelativeAlignmentPoint;
-
-// ScriptStruct PhoenixAnimationCore.PhxAnimMontageSelection
+// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingSeries
 // 0x0018 (0x0018 - 0x0000)
-struct FPhxAnimMontageSelection
+struct FPhxPoseMatchingSeries final
 {
 public:
-	class UAnimMontage*                           Montage;                                           // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         PlayRate;                                          // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         StartTime;                                         // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FName                                   StartSection;                                      // 0x0010(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UAnimSequenceBase*                      AnimSequence;                                      // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_8[0x10];                                       // 0x0008(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
-DUMPER7_ASSERTS_FPhxAnimMontageSelection;
+DUMPER7_ASSERTS_FPhxPoseMatchingSeries;
+
+// ScriptStruct PhoenixAnimationCore.PhxHierarchicalBonePlacementParameters
+// 0x0010 (0x0010 - 0x0000)
+struct FPhxHierarchicalBonePlacementParameters final
+{
+public:
+	EAxis                                         BonePlacementAxis;                                 // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1[0x3];                                        // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         MaxBoneOffsetDistance;                             // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         BonePlacementSpeed;                                // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         BoneRotationSpeed;                                 // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxHierarchicalBonePlacementParameters;
 
 // ScriptStruct PhoenixAnimationCore.PhxEvaluatedRetargetingSourceBone
 // 0x0020 (0x0020 - 0x0000)
@@ -444,7 +500,7 @@ DUMPER7_ASSERTS_FPhxEvaluatedRetargetingSourceBone;
 struct FAnimNode_PhxEvaluateRetargetingSourceBoneTransforms final : public FAnimNode_SkeletalControlBase
 {
 public:
-	TArray<struct FPhxEvaluatedRetargetingSourceBone> Bones;                                         // 0x00C8(0x0010)(Edit, ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxEvaluatedRetargetingSourceBone> Bones;                                         // 0x00C8(0x0010)(Edit, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	uint8                                         Pad_D8[0x10];                                      // 0x00D8(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FAnimNode_PhxEvaluateRetargetingSourceBoneTransforms;
@@ -536,7 +592,7 @@ struct FAnimNode_PhxFootPlacement final : public FAnimNode_SkeletalControlBase
 public:
 	uint8                                         Pad_C8[0x8];                                       // 0x00C8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPhxFootPlacementPelvis                Pelvis;                                            // 0x00D0(0x0140)(Edit, Protected, NativeAccessSpecifierProtected)
-	TArray<struct FPhxFootPlacementLimb>          Limbs;                                             // 0x0210(0x0010)(Edit, ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxFootPlacementLimb>          Limbs;                                             // 0x0210(0x0010)(Edit, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	struct FPhxFootPlacementParameters            FootPlacementParameters;                           // 0x0220(0x001C)(Edit, NoDestructor, Protected, NativeAccessSpecifierProtected)
 	uint8                                         Pad_23C[0x4];                                      // 0x023C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPhxFootPlacementCollisionParameters   CollisionParameters;                               // 0x0240(0x0018)(Edit, NoDestructor, Protected, NativeAccessSpecifierProtected)
@@ -558,6 +614,28 @@ public:
 };
 DUMPER7_ASSERTS_FPhxCommonFootPlacementOffsets;
 
+// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingDataAssetRange
+// 0x0020 (0x0020 - 0x0000)
+struct FPhxPoseMatchingDataAssetRange final
+{
+public:
+	struct FFloatRange                            R1;                                                // 0x0000(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FFloatRange                            R2;                                                // 0x0010(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxPoseMatchingDataAssetRange;
+
+// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingDataEntry
+// 0x0028 (0x0028 - 0x0000)
+struct FPhxPoseMatchingDataEntry final
+{
+public:
+	int32                                         I1;                                                // 0x0000(0x0004)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         I2;                                                // 0x0004(0x0004)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FPhxPoseMatchingSeriesResult           PoseMatchingResults;                               // 0x0008(0x0010)(Edit, EditConst, NativeAccessSpecifierPublic)
+	TArray<struct FPhxPoseMatchingDataAssetRange> PoseMatchingRanges;                                // 0x0018(0x0010)(Edit, ZeroConstructor, EditConst, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxPoseMatchingDataEntry;
+
 // ScriptStruct PhoenixAnimationCore.PhxHierarchicalBonePlacementSupportBoneReference
 // 0x0010 (0x0010 - 0x0000)
 struct FPhxHierarchicalBonePlacementSupportBoneReference final
@@ -572,26 +650,13 @@ DUMPER7_ASSERTS_FPhxHierarchicalBonePlacementSupportBoneReference;
 struct FPhxHierarchicalBonePlacementBone final : public FPhxAnimNodeIKBone
 {
 public:
-	TArray<struct FPhxHierarchicalBonePlacementSupportBoneReference> SupportingBones;                // 0x0038(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FPhxHierarchicalBonePlacementSupportBoneReference> SupportingBones;                // 0x0038(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	struct FPhxCollisionShape                     CollisionShape;                                    // 0x0048(0x0010)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 	EPhxHierarchicalBonePlacementRotationMode     RotationMode;                                      // 0x0058(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_59[0x3];                                       // 0x0059(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         RotationChannels;                                  // 0x005C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FPhxHierarchicalBonePlacementBone;
-
-// ScriptStruct PhoenixAnimationCore.PhxHierarchicalBonePlacementParameters
-// 0x0010 (0x0010 - 0x0000)
-struct FPhxHierarchicalBonePlacementParameters final
-{
-public:
-	EAxis                                         BonePlacementAxis;                                 // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1[0x3];                                        // 0x0001(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         MaxBoneOffsetDistance;                             // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         BonePlacementSpeed;                                // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         BoneRotationSpeed;                                 // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxHierarchicalBonePlacementParameters;
 
 // ScriptStruct PhoenixAnimationCore.PhxHierarchicalBonePlacementCollisionParameters
 // 0x0002 (0x0002 - 0x0000)
@@ -630,82 +695,15 @@ DUMPER7_ASSERTS_FPhxHierarchicalBonePlacementBoneData;
 struct FAnimNode_PhxHierarchicalBonePlacement final : public FAnimNode_SkeletalControlBase
 {
 public:
-	TArray<struct FPhxHierarchicalBonePlacementBone> Bones;                                          // 0x00C8(0x0010)(Edit, ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxHierarchicalBonePlacementBone> Bones;                                          // 0x00C8(0x0010)(Edit, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	struct FPhxHierarchicalBonePlacementParameters BonePlacementParameters;                          // 0x00D8(0x0010)(Edit, NoDestructor, Protected, NativeAccessSpecifierProtected)
 	struct FPhxHierarchicalBonePlacementCollisionParameters CollisionParameters;                     // 0x00E8(0x0002)(Edit, NoDestructor, Protected, NativeAccessSpecifierProtected)
 	uint8                                         Pad_EA[0x6];                                       // 0x00EA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FPhxHierarchicalBonePlacementBoneData> PlacementBones;                             // 0x00F0(0x0010)(ZeroConstructor, Transient, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxHierarchicalBonePlacementBoneData> PlacementBones;                             // 0x00F0(0x0010)(ZeroConstructor, Transient, Protected, NativeAccessSpecifierProtected)
 	float                                         AccumulatedDeltaTime;                              // 0x0100(0x0004)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	uint8                                         Pad_104[0x4];                                      // 0x0104(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FAnimNode_PhxHierarchicalBonePlacement;
-
-// ScriptStruct PhoenixAnimationCore.PhxSplineCurvingBone
-// 0x0000 (0x0018 - 0x0018)
-struct FPhxSplineCurvingBone final : public FPhxAnimNodeBone
-{
-};
-DUMPER7_ASSERTS_FPhxSplineCurvingBone;
-
-// ScriptStruct PhoenixAnimationCore.PhxSplineCurvingParameters
-// 0x0010 (0x0010 - 0x0000)
-struct FPhxSplineCurvingParameters final
-{
-public:
-	EAxis                                         SplineAxis;                                        // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EPhxSplineCurvingSplineLengthMode             SplineLengthMode;                                  // 0x0001(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_2[0x2];                                        // 0x0002(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         NumControlPoints;                                  // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         MinCurvingRadius;                                  // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         SplineLengthPaddingScale;                          // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxSplineCurvingParameters;
-
-// ScriptStruct PhoenixAnimationCore.PhxSplineCurvingBoneData
-// 0x0030 (0x00B0 - 0x0080)
-struct FPhxSplineCurvingBoneData final : public FPhxAnimNodeBoneData
-{
-public:
-	struct FTransform                             SplineOffsetTransform;                             // 0x0080(0x0030)(Transient, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxSplineCurvingBoneData;
-
-// ScriptStruct PhoenixAnimationCore.PhxSplineCurvingSpline
-// 0x0078 (0x0078 - 0x0000)
-struct FPhxSplineCurvingSpline final
-{
-public:
-	struct FSplineCurves                          SplineCurves;                                      // 0x0000(0x0068)(Transient, Protected, NativeAccessSpecifierProtected)
-	struct FFloatRange                            InputRange;                                        // 0x0068(0x0010)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-};
-DUMPER7_ASSERTS_FPhxSplineCurvingSpline;
-
-// ScriptStruct PhoenixAnimationCore.AnimNode_PhxSplineCurving
-// 0x00F8 (0x01C0 - 0x00C8)
-struct FAnimNode_PhxSplineCurving final : public FAnimNode_SkeletalControlBase
-{
-public:
-	TArray<struct FPhxSplineCurvingBone>          Bones;                                             // 0x00C8(0x0010)(Edit, ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	struct FPhxSplineCurvingParameters            SplineCurvingParameters;                           // 0x00D8(0x0010)(Edit, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	bool                                          bDebugRender;                                      // 0x00E8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_E9[0x7];                                       // 0x00E9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FPhxSplineCurvingBoneData>      SplineBones;                                       // 0x00F0(0x0010)(ZeroConstructor, Transient, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	struct FPhxSplineCurvingSpline                Spline;                                            // 0x0100(0x0078)(Transient, Protected, NativeAccessSpecifierProtected)
-	uint8                                         Pad_178[0x8];                                      // 0x0178(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             PrevComponentTransform;                            // 0x0180(0x0030)(Transient, IsPlainOldData, NoDestructor, Protected, NativeAccessSpecifierProtected)
-	bool                                          bHasCompletedInitialUpdate;                        // 0x01B0(0x0001)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_1B1[0xF];                                      // 0x01B1(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FAnimNode_PhxSplineCurving;
-
-// ScriptStruct PhoenixAnimationCore.PhxActorCompositeAlignmentTaskDescription
-// 0x0020 (0x0064 - 0x0044)
-struct FPhxActorCompositeAlignmentTaskDescription final : public FPhxBaseCompositeAlignmentTaskDescription
-{
-public:
-	struct FPhxRelativeAlignmentPointDescription  TargetAlignmentPoint;                              // 0x0044(0x0020)(Edit, BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxActorCompositeAlignmentTaskDescription;
 
 // ScriptStruct PhoenixAnimationCore.PhxBaseAlignmentTaskDescription
 // 0x002C (0x002C - 0x0000)
@@ -729,6 +727,66 @@ public:
 	int32                                         AlignmentChannelFlags;                             // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FPhxBaseLocationAlignmentTaskDescription;
+
+// ScriptStruct PhoenixAnimationCore.PhxSplineCurvingBone
+// 0x0000 (0x0018 - 0x0018)
+struct FPhxSplineCurvingBone final : public FPhxAnimNodeBone
+{
+};
+DUMPER7_ASSERTS_FPhxSplineCurvingBone;
+
+// ScriptStruct PhoenixAnimationCore.PhxSplineCurvingSpline
+// 0x0078 (0x0078 - 0x0000)
+struct FPhxSplineCurvingSpline final
+{
+public:
+	struct FSplineCurves                          SplineCurves;                                      // 0x0000(0x0068)(Transient, Protected, NativeAccessSpecifierProtected)
+	struct FFloatRange                            InputRange;                                        // 0x0068(0x0010)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+};
+DUMPER7_ASSERTS_FPhxSplineCurvingSpline;
+
+// ScriptStruct PhoenixAnimationCore.AnimNode_PhxSplineCurving
+// 0x00F8 (0x01C0 - 0x00C8)
+struct FAnimNode_PhxSplineCurving final : public FAnimNode_SkeletalControlBase
+{
+public:
+	TArray<struct FPhxSplineCurvingBone>          Bones;                                             // 0x00C8(0x0010)(Edit, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	struct FPhxSplineCurvingParameters            SplineCurvingParameters;                           // 0x00D8(0x0010)(Edit, NoDestructor, Protected, NativeAccessSpecifierProtected)
+	bool                                          bDebugRender;                                      // 0x00E8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_E9[0x7];                                       // 0x00E9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FPhxSplineCurvingBoneData>      SplineBones;                                       // 0x00F0(0x0010)(ZeroConstructor, Transient, Protected, NativeAccessSpecifierProtected)
+	struct FPhxSplineCurvingSpline                Spline;                                            // 0x0100(0x0078)(Transient, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_178[0x8];                                      // 0x0178(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             PrevComponentTransform;                            // 0x0180(0x0030)(Transient, IsPlainOldData, NoDestructor, Protected, NativeAccessSpecifierProtected)
+	bool                                          bHasCompletedInitialUpdate;                        // 0x01B0(0x0001)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_1B1[0xF];                                      // 0x01B1(0x000F)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FAnimNode_PhxSplineCurving;
+
+// ScriptStruct PhoenixAnimationCore.PhxBaseSyncedAnimationControllerTaskDescription
+// 0x0008 (0x0008 - 0x0000)
+struct FPhxBaseSyncedAnimationControllerTaskDescription final
+{
+public:
+	class UPhxBaseSyncedAnimationTask*            SyncedAnimationTask;                               // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxBaseSyncedAnimationControllerTaskDescription;
+
+// ScriptStruct PhoenixAnimationCore.PhxBaseSyncedAnimationTaskDescription
+// 0x0008 (0x0008 - 0x0000)
+struct FPhxBaseSyncedAnimationTaskDescription
+{
+public:
+	class UPhxBaseSyncedAnimationControllerTask*  ControllerTask;                                    // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxBaseSyncedAnimationTaskDescription;
+
+// ScriptStruct PhoenixAnimationCore.PhxParentSyncedAnimationTaskDescription
+// 0x0000 (0x0008 - 0x0008)
+struct FPhxParentSyncedAnimationTaskDescription final : public FPhxBaseSyncedAnimationTaskDescription
+{
+};
+DUMPER7_ASSERTS_FPhxParentSyncedAnimationTaskDescription;
 
 // ScriptStruct PhoenixAnimationCore.PhxActorLocationAlignmentTaskDescription
 // 0x0020 (0x0054 - 0x0034)
@@ -779,23 +837,25 @@ public:
 };
 DUMPER7_ASSERTS_FPhxBaseAnimatedCameraTaskDescription;
 
-// ScriptStruct PhoenixAnimationCore.PhxBaseSyncedAnimationControllerTaskDescription
-// 0x0008 (0x0008 - 0x0000)
-struct FPhxBaseSyncedAnimationControllerTaskDescription final
+// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingPose
+// 0x0010 (0x0010 - 0x0000)
+struct alignas(0x08) FPhxPoseMatchingPose final
 {
 public:
-	class UPhxBaseSyncedAnimationTask*            SyncedAnimationTask;                               // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_0[0x10];                                       // 0x0000(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
-DUMPER7_ASSERTS_FPhxBaseSyncedAnimationControllerTaskDescription;
+DUMPER7_ASSERTS_FPhxPoseMatchingPose;
 
-// ScriptStruct PhoenixAnimationCore.PhxSyncedAnimInstanceSelection
-// 0x0008 (0x0008 - 0x0000)
-struct FPhxSyncedAnimInstanceSelection final
+// ScriptStruct PhoenixAnimationCore.PhxChildSyncedAnimationTaskDescription
+// 0x0008 (0x0010 - 0x0008)
+struct FPhxChildSyncedAnimationTaskDescription : public FPhxBaseSyncedAnimationTaskDescription
 {
 public:
-	TSubclassOf<class UPhxBaseSyncedAnimInstance> AnimClass;                                         // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EPhxChildSyncedAnimationCollisionMode         CollisionMode;                                     // 0x0008(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_9[0x3];                                        // 0x0009(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         DefaultAlignmentDuration;                          // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
-DUMPER7_ASSERTS_FPhxSyncedAnimInstanceSelection;
+DUMPER7_ASSERTS_FPhxChildSyncedAnimationTaskDescription;
 
 // ScriptStruct PhoenixAnimationCore.PhxChildActorSyncedAnimationTaskDescription
 // 0x0068 (0x0078 - 0x0010)
@@ -808,15 +868,22 @@ public:
 };
 DUMPER7_ASSERTS_FPhxChildActorSyncedAnimationTaskDescription;
 
-// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingRigPoseExtractionParameters
-// 0x0008 (0x0008 - 0x0000)
-struct FPhxPoseMatchingRigPoseExtractionParameters final
+// ScriptStruct PhoenixAnimationCore.PhxWorldCompositeAlignmentTaskDescription
+// 0x0000 (0x0044 - 0x0044)
+struct FPhxWorldCompositeAlignmentTaskDescription final : public FPhxBaseCompositeAlignmentTaskDescription
+{
+};
+DUMPER7_ASSERTS_FPhxWorldCompositeAlignmentTaskDescription;
+
+// ScriptStruct PhoenixAnimationCore.PhxChildWorldSyncedAnimationTaskDescription
+// 0x0048 (0x0058 - 0x0010)
+struct FPhxChildWorldSyncedAnimationTaskDescription final : public FPhxChildSyncedAnimationTaskDescription
 {
 public:
-	float                                         BoneVelocitySampleTimestep;                        // 0x0000(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         MinPoseSeriesSampleTimestep;                       // 0x0004(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FPhxWorldCompositeAlignmentTaskDescription AlignmentDescription;                          // 0x0010(0x0044)(NoDestructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_54[0x4];                                       // 0x0054(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
-DUMPER7_ASSERTS_FPhxPoseMatchingRigPoseExtractionParameters;
+DUMPER7_ASSERTS_FPhxChildWorldSyncedAnimationTaskDescription;
 
 // ScriptStruct PhoenixAnimationCore.PhxFollowActorCameraTaskDescription
 // 0x0074 (0x0084 - 0x0010)
@@ -829,15 +896,6 @@ public:
 };
 DUMPER7_ASSERTS_FPhxFollowActorCameraTaskDescription;
 
-// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingPose
-// 0x0010 (0x0010 - 0x0000)
-struct alignas(0x08) FPhxPoseMatchingPose final
-{
-public:
-	uint8                                         Pad_0[0x10];                                       // 0x0000(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FPhxPoseMatchingPose;
-
 // ScriptStruct PhoenixAnimationCore.PhxMontageRootMotionAlignmentTaskDescription
 // 0x0010 (0x0010 - 0x0000)
 struct FPhxMontageRootMotionAlignmentTaskDescription final
@@ -849,73 +907,15 @@ public:
 };
 DUMPER7_ASSERTS_FPhxMontageRootMotionAlignmentTaskDescription;
 
-// ScriptStruct PhoenixAnimationCore.PhxParentSyncedAnimationTaskDescription
-// 0x0000 (0x0008 - 0x0008)
-struct FPhxParentSyncedAnimationTaskDescription final : public FPhxBaseSyncedAnimationTaskDescription
-{
-};
-DUMPER7_ASSERTS_FPhxParentSyncedAnimationTaskDescription;
-
-// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingSeriesResult
-// 0x0010 (0x0010 - 0x0000)
-struct FPhxPoseMatchingSeriesResult final
+// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingRigPoseExtractionParameters
+// 0x0008 (0x0008 - 0x0000)
+struct FPhxPoseMatchingRigPoseExtractionParameters final
 {
 public:
-	TArray<struct FPhxPoseMatchingSeriesPoseResult> PoseResults;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, EditConst, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         BoneVelocitySampleTimestep;                        // 0x0000(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         MinPoseSeriesSampleTimestep;                       // 0x0004(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
-DUMPER7_ASSERTS_FPhxPoseMatchingSeriesResult;
-
-// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingDataAssetRange
-// 0x0020 (0x0020 - 0x0000)
-struct FPhxPoseMatchingDataAssetRange final
-{
-public:
-	struct FFloatRange                            R1;                                                // 0x0000(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FFloatRange                            R2;                                                // 0x0010(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxPoseMatchingDataAssetRange;
-
-// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingDataEntry
-// 0x0028 (0x0028 - 0x0000)
-struct FPhxPoseMatchingDataEntry final
-{
-public:
-	int32                                         I1;                                                // 0x0000(0x0004)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         I2;                                                // 0x0004(0x0004)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FPhxPoseMatchingSeriesResult           PoseMatchingResults;                               // 0x0008(0x0010)(Edit, EditConst, NativeAccessSpecifierPublic)
-	TArray<struct FPhxPoseMatchingDataAssetRange> PoseMatchingRanges;                                // 0x0018(0x0010)(Edit, ZeroConstructor, EditConst, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxPoseMatchingDataEntry;
-
-// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingAnimSequenceData
-// 0x0010 (0x0010 - 0x0000)
-struct FPhxPoseMatchingAnimSequenceData final
-{
-public:
-	class UAnimSequence*                          AnimSequence;                                      // 0x0000(0x0008)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FDateTime                              ImportTimestamp;                                   // 0x0008(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxPoseMatchingAnimSequenceData;
-
-// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingAnimData
-// 0x0018 (0x0018 - 0x0000)
-struct FPhxPoseMatchingAnimData final
-{
-public:
-	class UAnimSequenceBase*                      AnimAsset;                                         // 0x0000(0x0008)(Edit, ZeroConstructor, EditConst, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FPhxPoseMatchingAnimSequenceData> AnimSequences;                                   // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxPoseMatchingAnimData;
-
-// ScriptStruct PhoenixAnimationCore.PhxPoseMatchingSeries
-// 0x0018 (0x0018 - 0x0000)
-struct FPhxPoseMatchingSeries final
-{
-public:
-	class UAnimSequenceBase*                      AnimSequence;                                      // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_8[0x10];                                       // 0x0008(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FPhxPoseMatchingSeries;
+DUMPER7_ASSERTS_FPhxPoseMatchingRigPoseExtractionParameters;
 
 // ScriptStruct PhoenixAnimationCore.PhxPoseMatchingRigBaseWeightedProperty
 // 0x0004 (0x0004 - 0x0000)

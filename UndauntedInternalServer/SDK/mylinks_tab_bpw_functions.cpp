@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umylinks_tab_bpw_C::ExecuteUbergraph_mylinks_tab_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mylinks_tab_bpw_C", "ExecuteUbergraph_mylinks_tab_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mylinks_tab_bpw_C", "ExecuteUbergraph_mylinks_tab_bpw", FuncInfo);
 
 	Params::mylinks_tab_bpw_C_ExecuteUbergraph_mylinks_tab_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Umylinks_tab_bpw_C::ExecuteUbergraph_mylinks_tab_bpw(int32 EntryPoint)
 
 void Umylinks_tab_bpw_C::BndEvt__LinkInviteMemberButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mylinks_tab_bpw_C", "BndEvt__LinkInviteMemberButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__LinkInviteMemberButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Umylinks_tab_bpw_C::BndEvt__LinkInviteMemberButton_K2Node_ComponentBoundEve
 
 void Umylinks_tab_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mylinks_tab_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::mylinks_tab_bpw_C_PreConstruct Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ashiny_drop_base_bp_C::ExecuteUbergraph_shiny_drop_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "ExecuteUbergraph_shiny_drop_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "shiny_drop_base_bp_C", "ExecuteUbergraph_shiny_drop_base_bp", FuncInfo);
 
 	Params::shiny_drop_base_bp_C_ExecuteUbergraph_shiny_drop_base_bp Parms{};
 
@@ -43,30 +41,14 @@ void Ashiny_drop_base_bp_C::ExecuteUbergraph_shiny_drop_base_bp(int32 EntryPoint
 
 void Ashiny_drop_base_bp_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::shiny_drop_base_bp_C_ReceiveEndPlay Parms{};
 
 	Parms.EndPlayReason = EndPlayReason;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function shiny_drop_base_bp.shiny_drop_base_bp_C.BeginPlayFromPool
-// (Event, Public, BlueprintEvent)
-
-void Ashiny_drop_base_bp_C::BeginPlayFromPool()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "BeginPlayFromPool");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -79,10 +61,8 @@ void Ashiny_drop_base_bp_C::BeginPlayFromPool()
 
 void Ashiny_drop_base_bp_C::Load_Shiny_Mesh(TSoftObjectPtr<class UObject> MeshAsset, TSoftObjectPtr<class UObject> Material_Asset, const struct FTransform& NewTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "Load Shiny Mesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Load Shiny Mesh", FnName));
 
 	Params::shiny_drop_base_bp_C_Load_Shiny_Mesh Parms{};
 
@@ -101,10 +81,8 @@ void Ashiny_drop_base_bp_C::Load_Shiny_Mesh(TSoftObjectPtr<class UObject> MeshAs
 
 void Ashiny_drop_base_bp_C::ShinyCollected(class AActor* Collector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "ShinyCollected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShinyCollected", FnName));
 
 	Params::shiny_drop_base_bp_C_ShinyCollected Parms{};
 
@@ -126,10 +104,8 @@ void Ashiny_drop_base_bp_C::ShinyCollected(class AActor* Collector)
 
 void Ashiny_drop_base_bp_C::BndEvt__PlayerAutoCollectRadius_K2Node_ComponentBoundEvent_1_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "BndEvt__PlayerAutoCollectRadius_K2Node_ComponentBoundEvent_1_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PlayerAutoCollectRadius_K2Node_ComponentBoundEvent_1_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::shiny_drop_base_bp_C_BndEvt__PlayerAutoCollectRadius_K2Node_ComponentBoundEvent_1_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -149,10 +125,8 @@ void Ashiny_drop_base_bp_C::BndEvt__PlayerAutoCollectRadius_K2Node_ComponentBoun
 
 void Ashiny_drop_base_bp_C::CleanUpSoonSinceWeHaveNoLootToGiveAnymore()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "CleanUpSoonSinceWeHaveNoLootToGiveAnymore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CleanUpSoonSinceWeHaveNoLootToGiveAnymore", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -163,10 +137,8 @@ void Ashiny_drop_base_bp_C::CleanUpSoonSinceWeHaveNoLootToGiveAnymore()
 
 void Ashiny_drop_base_bp_C::DisableShiny()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "DisableShiny");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableShiny", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -177,10 +149,8 @@ void Ashiny_drop_base_bp_C::DisableShiny()
 
 void Ashiny_drop_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -194,10 +164,8 @@ void Ashiny_drop_base_bp_C::ReceiveBeginPlay()
 
 void Ashiny_drop_base_bp_C::SetMesh(TSoftObjectPtr<class UStaticMesh> Mesh, TSoftObjectPtr<class UParticleSystem> VFX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "SetMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMesh", FnName));
 
 	Params::shiny_drop_base_bp_C_SetMesh Parms{};
 
@@ -218,10 +186,8 @@ void Ashiny_drop_base_bp_C::SetMesh(TSoftObjectPtr<class UStaticMesh> Mesh, TSof
 
 void Ashiny_drop_base_bp_C::SpawnShinyLoot(class FName LootID, const struct Feqs_lobbed_projectile_data& ShinyInfo, class UEnvQuery* ShinyEQS, float LifeTime_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "SpawnShinyLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnShinyLoot", FnName));
 
 	Params::shiny_drop_base_bp_C_SpawnShinyLoot Parms{};
 
@@ -241,10 +207,8 @@ void Ashiny_drop_base_bp_C::SpawnShinyLoot(class FName LootID, const struct Feqs
 
 void Ashiny_drop_base_bp_C::OnLoaded_267A00A8405FB467C655939BDB8DF3EE(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "OnLoaded_267A00A8405FB467C655939BDB8DF3EE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939BDB8DF3EE", FnName));
 
 	Params::shiny_drop_base_bp_C_OnLoaded_267A00A8405FB467C655939BDB8DF3EE Parms{};
 
@@ -261,10 +225,8 @@ void Ashiny_drop_base_bp_C::OnLoaded_267A00A8405FB467C655939BDB8DF3EE(class UObj
 
 void Ashiny_drop_base_bp_C::OnLoaded_267A00A8405FB467C655939BE39F747A(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "OnLoaded_267A00A8405FB467C655939BE39F747A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939BE39F747A", FnName));
 
 	Params::shiny_drop_base_bp_C_OnLoaded_267A00A8405FB467C655939BE39F747A Parms{};
 
@@ -281,10 +243,8 @@ void Ashiny_drop_base_bp_C::OnLoaded_267A00A8405FB467C655939BE39F747A(class UObj
 
 void Ashiny_drop_base_bp_C::GrantItem(class AActor* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "GrantItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GrantItem", FnName));
 
 	Params::shiny_drop_base_bp_C_GrantItem Parms{};
 
@@ -295,17 +255,15 @@ void Ashiny_drop_base_bp_C::GrantItem(class AActor* Player)
 
 
 // Function shiny_drop_base_bp.shiny_drop_base_bp_C.AuthSetPlayerLootInstances
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fplayer_loot_instance>&   NewPlayerLootInstances                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fplayer_loot_instance>&   NewPlayerLootInstances                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class FName                             LootCategory_0                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ashiny_drop_base_bp_C::AuthSetPlayerLootInstances(TArray<struct Fplayer_loot_instance>& NewPlayerLootInstances, class FName LootCategory_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "AuthSetPlayerLootInstances");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetPlayerLootInstances", FnName));
 
 	Params::shiny_drop_base_bp_C_AuthSetPlayerLootInstances Parms{};
 
@@ -319,14 +277,12 @@ void Ashiny_drop_base_bp_C::AuthSetPlayerLootInstances(TArray<struct Fplayer_loo
 
 
 // Function shiny_drop_base_bp.shiny_drop_base_bp_C.OnRep_PlayerLootInstances
-// (HasDefaults, BlueprintCallable, BlueprintEvent)
+// (BlueprintCallable, BlueprintEvent)
 
 void Ashiny_drop_base_bp_C::OnRep_PlayerLootInstances()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "OnRep_PlayerLootInstances");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_PlayerLootInstances", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -339,10 +295,8 @@ void Ashiny_drop_base_bp_C::OnRep_PlayerLootInstances()
 
 void Ashiny_drop_base_bp_C::SetLocalRarity(EItemRarityLevelType NewLocalRarity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "SetLocalRarity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLocalRarity", FnName));
 
 	Params::shiny_drop_base_bp_C_SetLocalRarity Parms{};
 
@@ -357,10 +311,8 @@ void Ashiny_drop_base_bp_C::SetLocalRarity(EItemRarityLevelType NewLocalRarity)
 
 void Ashiny_drop_base_bp_C::OnRep_LootCategory()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "OnRep_LootCategory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_LootCategory", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -371,10 +323,8 @@ void Ashiny_drop_base_bp_C::OnRep_LootCategory()
 
 void Ashiny_drop_base_bp_C::UpdatePlayerAutoCollectCollision()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "UpdatePlayerAutoCollectCollision");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePlayerAutoCollectCollision", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -385,10 +335,8 @@ void Ashiny_drop_base_bp_C::UpdatePlayerAutoCollectCollision()
 
 void Ashiny_drop_base_bp_C::OnRep_CanDrivebyPickup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "OnRep_CanDrivebyPickup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CanDrivebyPickup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -403,10 +351,8 @@ void Ashiny_drop_base_bp_C::OnRep_CanDrivebyPickup()
 
 void Ashiny_drop_base_bp_C::SetupShinyMesh(class UStaticMesh* NewMesh, class UMaterialInterface* Material, const struct FTransform& NewTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "SetupShinyMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupShinyMesh", FnName));
 
 	Params::shiny_drop_base_bp_C_SetupShinyMesh Parms{};
 
@@ -428,10 +374,8 @@ void Ashiny_drop_base_bp_C::SetupShinyMesh(class UStaticMesh* NewMesh, class UMa
 
 void Ashiny_drop_base_bp_C::AddBonusToLoot(const class FString& ItemId, class AArchonCharacter* PlayerCharacter, int32 Amount, int32* FinalAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "AddBonusToLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddBonusToLoot", FnName));
 
 	Params::shiny_drop_base_bp_C_AddBonusToLoot Parms{};
 
@@ -447,17 +391,15 @@ void Ashiny_drop_base_bp_C::AddBonusToLoot(const class FString& ItemId, class AA
 
 
 // Function shiny_drop_base_bp.shiny_drop_base_bp_C.RollBonusLootChance
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonCharacter*                 Player                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   RollSucceeded                                          (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Ashiny_drop_base_bp_C::RollBonusLootChance(class AArchonCharacter* Player, bool* RollSucceeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "RollBonusLootChance");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RollBonusLootChance", FnName));
 
 	Params::shiny_drop_base_bp_C_RollBonusLootChance Parms{};
 
@@ -478,10 +420,8 @@ void Ashiny_drop_base_bp_C::RollBonusLootChance(class AArchonCharacter* Player, 
 
 void Ashiny_drop_base_bp_C::SetGrantItemID(const class FString& GatherID, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "SetGrantItemID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGrantItemID", FnName));
 
 	Params::shiny_drop_base_bp_C_SetGrantItemID Parms{};
 
@@ -502,10 +442,8 @@ void Ashiny_drop_base_bp_C::SetGrantItemID(const class FString& GatherID, bool* 
 
 void Ashiny_drop_base_bp_C::EnableHighlightForDuration(float Duration, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "EnableHighlightForDuration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableHighlightForDuration", FnName));
 
 	Params::shiny_drop_base_bp_C_EnableHighlightForDuration Parms{};
 
@@ -518,6 +456,18 @@ void Ashiny_drop_base_bp_C::EnableHighlightForDuration(float Duration, bool* Out
 }
 
 
+// Function shiny_drop_base_bp.shiny_drop_base_bp_C.BeginPlayFromPool
+// (Event, Public, BlueprintEvent)
+
+void Ashiny_drop_base_bp_C::BeginPlayFromPool()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginPlayFromPool", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function shiny_drop_base_bp.shiny_drop_base_bp_C.SetTrackingID
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -526,10 +476,8 @@ void Ashiny_drop_base_bp_C::EnableHighlightForDuration(float Duration, bool* Out
 
 void Ashiny_drop_base_bp_C::SetTrackingID(const struct FGuid& TrackingId, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "SetTrackingID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTrackingID", FnName));
 
 	Params::shiny_drop_base_bp_C_SetTrackingID Parms{};
 
@@ -549,10 +497,8 @@ void Ashiny_drop_base_bp_C::SetTrackingID(const struct FGuid& TrackingId, bool* 
 
 void Ashiny_drop_base_bp_C::GetTrackingID(struct FGuid* TrackingId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "GetTrackingID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTrackingID", FnName));
 
 	Params::shiny_drop_base_bp_C_GetTrackingID Parms{};
 
@@ -571,10 +517,8 @@ void Ashiny_drop_base_bp_C::GetTrackingID(struct FGuid* TrackingId)
 
 bool Ashiny_drop_base_bp_C::SetGatherableVisible(bool IsVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "SetGatherableVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGatherableVisible", FnName));
 
 	Params::shiny_drop_base_bp_C_SetGatherableVisible Parms{};
 
@@ -591,10 +535,8 @@ bool Ashiny_drop_base_bp_C::SetGatherableVisible(bool IsVisible)
 
 void Ashiny_drop_base_bp_C::OnProjectileStopped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "OnProjectileStopped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileStopped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -605,10 +547,8 @@ void Ashiny_drop_base_bp_C::OnProjectileStopped()
 
 void Ashiny_drop_base_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shiny_drop_base_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "base_play_synced_animation_bpo_classes.hpp"
 #include "PhoenixAnimationCore_structs.hpp"
+#include "base_play_synced_animation_bpo_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -29,8 +29,8 @@ public:
 
 public:
 	void ExecuteUbergraph_play_synced_animation_hit_reaction_bpo(int32 EntryPoint);
-	void OnTick(const struct FArchonGameplayOperationTickArgs& Args);
 	void OnStart(const struct FArchonGameplayOperationArgs& Args);
+	void OnTick(const struct FArchonGameplayOperationTickArgs& Args);
 
 public:
 	static class UClass* StaticClass()

@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -82,7 +82,7 @@ public:
 	class FString                                 LProcessedText;                                    // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 LToken;                                            // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                LRegexMatches;                                     // 0x0048(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x0050(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x0050(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_ReplaceTokens_ReturnValue;                // 0x0060(0x0018)()
 };
 DUMPER7_ASSERTS_lantern_radio_prototype_bpw_C_ProcessInputMappingTextTokens;
@@ -110,8 +110,8 @@ public:
 	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x0061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          Temp_bool_Variable_1;                              // 0x0062(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_63[0x5];                                       // 0x0063(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class FName, class FText>                K2Node_Select_Default;                             // 0x0068(0x0050)()
-	TMap<class FName, class FText>                K2Node_Select_Default_1;                           // 0x00B8(0x0050)()
+	TMap<class FName, class FText>                K2Node_Select_Default;                             // 0x0068(0x0050)(ZeroConstructor)
+	TMap<class FName, class FText>                K2Node_Select_Default_1;                           // 0x00B8(0x0050)(ZeroConstructor)
 	class FText                                   CallFunc_Map_Find_Value;                           // 0x0108(0x0018)()
 	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0120(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_121[0x7];                                      // 0x0121(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -141,7 +141,7 @@ public:
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_41[0x7];                                       // 0x0041(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping;    // 0x0048(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping;    // 0x0048(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FInputActionKeyMapping                 CallFunc_Array_Get_Item;                           // 0x0058(0x0028)()
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0080(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0084(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -152,7 +152,7 @@ public:
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x00A0(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x00B8(0x0040)(HasGetValueTypeHash)
 	class FText                                   CallFunc_GetInputKeyDisplayName_Display_Name;      // 0x00F8(0x0018)()
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0110(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0110(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsGamepadKey_ReturnValue;                 // 0x0120(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_121[0x7];                                      // 0x0121(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0128(0x0018)()
@@ -173,15 +173,15 @@ public:
 	bool                                          UseSubstitution;                                   // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_19[0x3];                                       // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         IterationCount;                                    // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FString>                         AxesValues;                                        // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class FString>                         CallFunc_GetAxisTokens_AxesValues;                 // 0x0030(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         AxesValues;                                        // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class FString>                         CallFunc_GetAxisTokens_AxesValues;                 // 0x0030(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0040(0x0018)()
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x0058(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0070(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x00B0(0x0040)(HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_F4[0x4];                                       // 0x00F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x00F8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x00F8(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          K2Node_SwitchInteger_CmpSuccess;                   // 0x0108(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_109[0x7];                                      // 0x0109(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0110(0x0018)()
@@ -195,9 +195,9 @@ struct lantern_radio_prototype_bpw_C_GetMoveTokenSubstitution final
 {
 public:
 	class FString                                 Substitution;                                      // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
-	TArray<class FString>                         Result;                                            // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class FString>                         RightAxes;                                         // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class FString>                         ForwardAxes;                                       // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FString>                         Result;                                            // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class FString>                         RightAxes;                                         // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class FString>                         ForwardAxes;                                       // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_JoinStringArray_ReturnValue;              // 0x0048(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -212,8 +212,8 @@ public:
 	uint8                                         Pad_6D[0x3];                                       // 0x006D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_74[0x4];                                       // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         CallFunc_GetAxisTokens_AxesValues;                 // 0x0078(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class FString>                         CallFunc_GetAxisTokens_AxesValues_1;               // 0x0088(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         CallFunc_GetAxisTokens_AxesValues;                 // 0x0078(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class FString>                         CallFunc_GetAxisTokens_AxesValues_1;               // 0x0088(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_lantern_radio_prototype_bpw_C_GetMoveTokenSubstitution;
 
@@ -225,9 +225,9 @@ public:
 	class FName                                   Token;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ReverseOrder;                                      // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_9[0x7];                                        // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         AxesValues;                                        // 0x0010(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<float>                                 AxesDirections;                                    // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class FString>                         AxesNames;                                         // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FString>                         AxesValues;                                        // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<float>                                 AxesDirections;                                    // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class FString>                         AxesNames;                                         // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         IterationCount;                                    // 0x0040(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Temp_bool_True_if_break_was_hit_Variable;          // 0x0044(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_45[0x3];                                       // 0x0045(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -235,9 +235,9 @@ public:
 	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x004C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4D[0x3];                                       // 0x004D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FInputAxisKeyMapping>           CallFunc_FindAxisMappingByName_AxisMapping;        // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FInputAxisKeyMapping>           CallFunc_FindAxisMappingByName_AxisMapping;        // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FInputAxisKeyMapping                   CallFunc_Array_Get_Item;                           // 0x0068(0x0030)()
-	TArray<class FString>                         K2Node_MakeArray_Array;                            // 0x0098(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         K2Node_MakeArray_Array;                            // 0x0098(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x00A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_A9[0x7];                                       // 0x00A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_GetInputKeyDisplayName_Display_Name;      // 0x00B0(0x0018)()

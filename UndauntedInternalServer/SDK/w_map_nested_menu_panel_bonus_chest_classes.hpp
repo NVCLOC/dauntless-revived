@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_map_nested_menu_panel_bonus_chest.w_map_nested_menu_panel_bonus_chest_C
-// 0x0000 (0x03D8 - 0x03D8)
+// 0x0000 (0x03D0 - 0x03D0)
 class Uw_map_nested_menu_panel_bonus_chest_C final : public UMapBonusChestWidget
 {
 public:

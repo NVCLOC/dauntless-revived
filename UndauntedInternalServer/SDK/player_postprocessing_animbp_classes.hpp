@@ -10,111 +10,110 @@
 
 #include "Basic.hpp"
 
+#include "LocalizationFramework_structs.hpp"
 #include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "LocalizationFramework_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // AnimBlueprintGeneratedClass player_postprocessing_animbp.player_postprocessing_animbp_C
-// 0xC590 (0xC810 - 0x0280)
+// 0xC580 (0xC800 - 0x0280)
 class Uplayer_postprocessing_animbp_C final : public UAnimInstance
 {
 public:
 	uint8                                         Pad_278[0x8];                                      // 0x0278(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0280(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FAnimNode_UseCachedPose                AnimGraphNode_UseCachedPose_1;                     // 0x0288(0x0028)()
-	struct FAnimNode_BlendListByBool              AnimGraphNode_BlendListByBool;                     // 0x02B0(0x00A0)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_41;                     // 0x0350(0x0440)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_4;                        // 0x0790(0x0108)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_3;                        // 0x0898(0x0108)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_2;                        // 0x09A0(0x0108)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_1;                        // 0x0AA8(0x0108)()
-	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_9;              // 0x0BB0(0x0118)()
-	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_8;              // 0x0CC8(0x0118)()
-	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_7;              // 0x0DE0(0x0118)()
-	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_6;              // 0x0EF8(0x0118)()
-	struct FAnimNode_LinkedInputPose              AnimGraphNode_SubInput;                            // 0x1010(0x0078)()
-	uint8                                         Pad_1088[0x8];                                     // 0x1088(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_40;                     // 0x1090(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_39;                     // 0x14D0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_38;                     // 0x1910(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_37;                     // 0x1D50(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_36;                     // 0x2190(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_35;                     // 0x25D0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_34;                     // 0x2A10(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_33;                     // 0x2E50(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_32;                     // 0x3290(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_31;                     // 0x36D0(0x0440)()
-	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_5;              // 0x3B10(0x0118)()
-	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_4;              // 0x3C28(0x0118)()
-	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace;               // 0x3D40(0x0020)()
-	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_3;              // 0x3D60(0x0118)()
-	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_2;              // 0x3E78(0x0118)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_30;                     // 0x3F90(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_29;                     // 0x43D0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_28;                     // 0x4810(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_27;                     // 0x4C50(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_26;                     // 0x5090(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_25;                     // 0x54D0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_24;                     // 0x5910(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_23;                     // 0x5D50(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_22;                     // 0x6190(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_21;                     // 0x65D0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_20;                     // 0x6A10(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_19;                     // 0x6E50(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_18;                     // 0x7290(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_17;                     // 0x76D0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_16;                     // 0x7B10(0x0440)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone;                          // 0x7F50(0x0108)()
-	struct FAnimNode_SaveCachedPose               AnimGraphNode_SaveCachedPose;                      // 0x8058(0x00B8)()
-	struct FAnimNode_UseCachedPose                AnimGraphNode_UseCachedPose;                       // 0x8110(0x0028)()
-	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_1;              // 0x8138(0x0118)()
-	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController;                // 0x8250(0x0118)()
-	uint8                                         Pad_8368[0x8];                                     // 0x8368(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_15;                     // 0x8370(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_14;                     // 0x87B0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_13;                     // 0x8BF0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_12;                     // 0x9030(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_11;                     // 0x9470(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_10;                     // 0x98B0(0x0440)()
-	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;               // 0x9CF0(0x0020)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_9;                      // 0x9D10(0x0440)()
-	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0xA150(0x0030)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_8;                      // 0xA180(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_7;                      // 0xA5C0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_6;                      // 0xAA00(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_5;                      // 0xAE40(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_4;                      // 0xB280(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_3;                      // 0xB6C0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_2;                      // 0xBB00(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_1;                      // 0xBF40(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics;                        // 0xC380(0x0440)()
-	float                                         eblade_back_alpha;                                 // 0xC7C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         HipArmourAlpha;                                    // 0xC7C4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         ShoulderPadAlpha;                                  // 0xC7C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         ShoulderPadOffsetAlpha;                            // 0xC7CC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         SkirtHeavyAlpha;                                   // 0xC7D0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         SkirtLightAlpha;                                   // 0xC7D4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          IsClient;                                          // 0xC7D8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          IsUsingIdleCache;                                  // 0xC7D9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          IsZeroVelocity;                                    // 0xC7DA(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_C7DB[0x1];                                     // 0xC7DB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         hip_jiggle_r_rotz_alpha;                           // 0xC7DC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Global_Alpha;                                      // 0xC7E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         bangs_alpha;                                       // 0xC7E4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         linear_damping_override;                           // 0xC7E8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Feminine_lantern_offset;                           // 0xC7EC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         FeminineLanternOffsetGlobalAlpha;                  // 0xC7F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          HasHeavySkirt;                                     // 0xC7F4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          HasLightSkirt;                                     // 0xC7F5(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          HasShoulderPads;                                   // 0xC7F6(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          HasTabard;                                         // 0xC7F7(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	float                                         TabardAdjustAlpha;                                 // 0xC7F8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         BangsAlpha;                                        // 0xC7FC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         PonytailAlpha;                                     // 0xC800(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FAnimNode_UseCachedPose                AnimGraphNode_UseCachedPose_8C502A4D4F7633B5C7B339B75D072417; // 0x0288(0x0028)()
+	struct FAnimNode_BlendListByBool              AnimGraphNode_BlendListByBool_F1FB8086446FA71D0349EEAD4DB7BEC4; // 0x02B0(0x00A0)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_E3A41E7A462238D4E8787D91CE3E8A22; // 0x0350(0x0440)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_AD726B604ED046D49519E5B1F4F314A6; // 0x0790(0x0108)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_CEFC908743CE8FDDE56CEE8FB1051EDC; // 0x0898(0x0108)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_9C046A484F831DC66FA5149223CC4D77; // 0x09A0(0x0108)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_F8F122F949E38D343CE6B1AA783FAB43; // 0x0AA8(0x0108)()
+	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_AAA8FAB54BD3586B8EAAAB991D9AA65F; // 0x0BB0(0x0118)()
+	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_931D93BC4E030E664BAEE190C6BA8FC3; // 0x0CC8(0x0118)()
+	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_AED39C8F40F3B4F4262B149EE54BE6D6; // 0x0DE0(0x0118)()
+	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_F378BCDE4EDDD4A5C632BBAD6287FF79; // 0x0EF8(0x0118)()
+	struct FAnimNode_LinkedInputPose              AnimGraphNode_SubInput_1FCA6B1941FE524E8211878021F2F284; // 0x1010(0x0070)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_F06010BC43122D7FC29F09A340F72ECE; // 0x1080(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_CEE2BCB147998EA3EB857D9616C52DD2; // 0x14C0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_F267CFE54B5108445A8275A31923370D; // 0x1900(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_092F499A44E06C908B89909FD0A88F78; // 0x1D40(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_C3AD77324DDC34C16C257CA9002EEE2F; // 0x2180(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_75205F5B44FF3C645262B49FE2A5DF55; // 0x25C0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_90823BD7499549AF28D317B259E29DB0; // 0x2A00(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_1CB307314A675FE93FC73BABF84AD83F; // 0x2E40(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_5F4B995A4B79FCC7C60E5EB0EE2DB2EF; // 0x3280(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_FEB20038435F5D6AFC2249AD074910B6; // 0x36C0(0x0440)()
+	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_2183C1414B474D2A31C901BBC35C73A8; // 0x3B00(0x0118)()
+	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_9E2D4D4042D893A4E247BA911E48B6A1; // 0x3C18(0x0118)()
+	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_7D03A0B54B263956929A7D9F8CBA7B41; // 0x3D30(0x0020)()
+	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_EB67795942572863632E5FB3A92E84B2; // 0x3D50(0x0118)()
+	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_E7079335421C1A31C7C22780BD74D4DC; // 0x3E68(0x0118)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_C964500943EBF9690F7D7098B2013E88; // 0x3F80(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_9416FEC44D681EAF065E80B70B19DA08; // 0x43C0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_FF6057574BBCE789C53A9C9106FDE5D7; // 0x4800(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_461A1FA24E947D587F846C95E9BB81B9; // 0x4C40(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_01967D4347E640D1711C94B81EF0A929; // 0x5080(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_41FC9D0041B40C8749BBC89B4C6DC038; // 0x54C0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_E27DE33D4D641F303DD72A8BE9F731D0; // 0x5900(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_7E493B824BCB2CFCCC4F6AB9BCB8C52A; // 0x5D40(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_FBF1CE3947118731A2A8269EF1B6EABF; // 0x6180(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_EB27D61B4C65F01E96FB48B43158F41E; // 0x65C0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_307FDBCD4F6EB7450D89A8B385EC8495; // 0x6A00(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_A75B97414077C2E80D2B7CA024A90A5A; // 0x6E40(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_6B95FABA4BECC18AD5B72E8A74BC0D43; // 0x7280(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_999F20F64527328C94A834A6F38A62E1; // 0x76C0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_C70EA47147E6C24B8D3455AE9884AE0D; // 0x7B00(0x0440)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_239992334BFBEE8B61BE39AC37B34E19; // 0x7F40(0x0108)()
+	struct FAnimNode_SaveCachedPose               AnimGraphNode_SaveCachedPose_3B8D5D2B46D2273E8E32418AA61FCF83; // 0x8048(0x00B8)()
+	struct FAnimNode_UseCachedPose                AnimGraphNode_UseCachedPose_C46287BF43650DBC73A63080482D0131; // 0x8100(0x0028)()
+	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_A7B3CDEC4C8E1E39E03646990B25A7F2; // 0x8128(0x0118)()
+	struct FAnimNode_BoneDrivenController         AnimGraphNode_BoneDrivenController_68ED8A4849CB0D9994C2ECAD241A7B0D; // 0x8240(0x0118)()
+	uint8                                         Pad_8358[0x8];                                     // 0x8358(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_274FE9274A4085DB750759A030DE0E1F; // 0x8360(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_2C39D04D447A4E07E458D398E3A2DCF7; // 0x87A0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_A9B2A79A438A85305B63FC97DA0265A4; // 0x8BE0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_5375999F4BA885B7DEED27839F990845; // 0x9020(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_44FE14654635C3AD66FC65BF5F6A7152; // 0x9460(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_3D34514B44F96D1C7B246CBEF3759CED; // 0x98A0(0x0440)()
+	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_08EB9D9A4CDEC1CFE676E79261CAEE69; // 0x9CE0(0x0020)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_04161D324720E98FBA73FEBE80A59B68; // 0x9D00(0x0440)()
+	struct FAnimNode_Root                         AnimGraphNode_Root_857923E44CC339CF311440B4D3B0E044; // 0xA140(0x0030)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_33C8CCD0494D1DDBF7161BA3A6E9382F; // 0xA170(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_439F35D44089B660D1358398B7BAF57C; // 0xA5B0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_5BE735874651BA77BA5DBDA6C8680936; // 0xA9F0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_B97E25244935A803D27D45BA9D6FCA5F; // 0xAE30(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_4E33632147F24BB034EC7DBE2024E4B3; // 0xB270(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_72F6099D4364F79FD0985FA9C2492F8D; // 0xB6B0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_0DB040064072E0700366C2A0E0650B71; // 0xBAF0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_6E24709447134BF45C85F0A8E115146E; // 0xBF30(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_2D3C35B74E415FF075AFFBBFD05E353E; // 0xC370(0x0440)()
+	float                                         eblade_back_alpha;                                 // 0xC7B0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         HipArmourAlpha;                                    // 0xC7B4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         ShoulderPadAlpha;                                  // 0xC7B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         ShoulderPadOffsetAlpha;                            // 0xC7BC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         SkirtHeavyAlpha;                                   // 0xC7C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         SkirtLightAlpha;                                   // 0xC7C4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          IsClient;                                          // 0xC7C8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          IsUsingIdleCache;                                  // 0xC7C9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          IsZeroVelocity;                                    // 0xC7CA(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_C7CB[0x1];                                     // 0xC7CB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         hip_jiggle_r_rotz_alpha;                           // 0xC7CC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Global_Alpha;                                      // 0xC7D0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         bangs_alpha;                                       // 0xC7D4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         linear_damping_override;                           // 0xC7D8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Feminine_lantern_offset;                           // 0xC7DC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         FeminineLanternOffsetGlobalAlpha;                  // 0xC7E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          HasHeavySkirt;                                     // 0xC7E4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          HasLightSkirt;                                     // 0xC7E5(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          HasShoulderPads;                                   // 0xC7E6(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          HasTabard;                                         // 0xC7E7(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	float                                         TabardAdjustAlpha;                                 // 0xC7E8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         BangsAlpha;                                        // 0xC7EC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         PonytailAlpha;                                     // 0xC7F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_player_postprocessing_animbp(int32 EntryPoint);
@@ -132,34 +131,34 @@ public:
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_439F35D44089B660D1358398B7BAF57C();
 	void SetWeaponOnBack(bool OnBack);
 	void SetCBladePullAttachTarget(class UPrimitiveComponent* AttachTarget, const struct FVector& ImpactPoint);
-	void SetCBladeEnablePullAim(bool enable);
+	void SetCBladeEnablePullAim(bool Enable);
 	void SetCBladePullAimTarget(class UPrimitiveComponent* AimTarget);
 	void SetCBladePullAimRotation(const struct FRotator& Rotation);
 	void EnableAiming(const struct Fplayer_aim_request& AimRequest);
 	void UpdateAimOffsetTarget(const struct FVector& Target);
 	void SetIsClient(bool IsClient_0);
+	void AnimGraph(const struct FPoseLink& InPose, struct FPoseLink* AnimGraph_0);
 	void DisableAiming();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_E3A41E7A462238D4E8787D91CE3E8A22();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_ModifyBone_AD726B604ED046D49519E5B1F4F314A6();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_F06010BC43122D7FC29F09A340F72ECE();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_CEE2BCB147998EA3EB857D9616C52DD2();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_33C8CCD0494D1DDBF7161BA3A6E9382F();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_F267CFE54B5108445A8275A31923370D();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_092F499A44E06C908B89909FD0A88F78();
+	void DisableDynamics();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_04161D324720E98FBA73FEBE80A59B68();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_C3AD77324DDC34C16C257CA9002EEE2F();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_75205F5B44FF3C645262B49FE2A5DF55();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_90823BD7499549AF28D317B259E29DB0();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_092F499A44E06C908B89909FD0A88F78();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_1CB307314A675FE93FC73BABF84AD83F();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_5F4B995A4B79FCC7C60E5EB0EE2DB2EF();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_274FE9274A4085DB750759A030DE0E1F();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_2C39D04D447A4E07E458D398E3A2DCF7();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_33C8CCD0494D1DDBF7161BA3A6E9382F();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_3D34514B44F96D1C7B246CBEF3759CED();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_44FE14654635C3AD66FC65BF5F6A7152();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_A9B2A79A438A85305B63FC97DA0265A4();
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_5375999F4BA885B7DEED27839F990845();
-	void DisableDynamics();
-	void AnimGraph(const struct FPoseLink& InPose, struct FPoseLink* AnimGraph_0);
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_5F4B995A4B79FCC7C60E5EB0EE2DB2EF();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_75205F5B44FF3C645262B49FE2A5DF55();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_90823BD7499549AF28D317B259E29DB0();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_A9B2A79A438A85305B63FC97DA0265A4();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_C3AD77324DDC34C16C257CA9002EEE2F();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_CEE2BCB147998EA3EB857D9616C52DD2();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_E3A41E7A462238D4E8787D91CE3E8A22();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_F06010BC43122D7FC29F09A340F72ECE();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_AnimDynamics_F267CFE54B5108445A8275A31923370D();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_player_postprocessing_animbp_AnimGraphNode_ModifyBone_AD726B604ED046D49519E5B1F4F314A6();
 
 public:
 	static class UClass* StaticClass()

@@ -16,12 +16,15 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass eb_weapon_bpi.eb_weapon_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Ieb_weapon_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Ieb_weapon_bpi_C
 {
 public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
+public:
 	void Evaluate_Ember_Charge();
-	void EnableSuperModeEffects(bool enable);
+	void EnableSuperModeEffects(bool Enable);
 	void GetMeterCharge(float* CurrentCharge);
 	void GetMaxMeterCharge(float* MaxCharge);
 

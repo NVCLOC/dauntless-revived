@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UQuickEmoji_Item_bpw_C::ExecuteUbergraph_QuickEmoji_Item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickEmoji_Item_bpw_C", "ExecuteUbergraph_QuickEmoji_Item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "QuickEmoji_Item_bpw_C", "ExecuteUbergraph_QuickEmoji_Item_bpw", FuncInfo);
 
 	Params::QuickEmoji_Item_bpw_C_ExecuteUbergraph_QuickEmoji_Item_bpw Parms{};
 
@@ -36,57 +34,13 @@ void UQuickEmoji_Item_bpw_C::ExecuteUbergraph_QuickEmoji_Item_bpw(int32 EntryPoi
 }
 
 
-// Function QuickEmoji_Item_bpw.QuickEmoji_Item_bpw_C.HandleActionFinished
-// (BlueprintCallable, BlueprintEvent)
+// Function QuickEmoji_Item_bpw.QuickEmoji_Item_bpw_C.AnimationCompleted
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void UQuickEmoji_Item_bpw_C::HandleActionFinished()
+void UQuickEmoji_Item_bpw_C::AnimationCompleted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickEmoji_Item_bpw_C", "HandleActionFinished");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function QuickEmoji_Item_bpw.QuickEmoji_Item_bpw_C.HandleAction
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void UQuickEmoji_Item_bpw_C::HandleAction()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickEmoji_Item_bpw_C", "HandleAction");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function QuickEmoji_Item_bpw.QuickEmoji_Item_bpw_C.Selected
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void UQuickEmoji_Item_bpw_C::Selected()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickEmoji_Item_bpw_C", "Selected");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function QuickEmoji_Item_bpw.QuickEmoji_Item_bpw_C.UnSelected
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void UQuickEmoji_Item_bpw_C::UnSelected()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickEmoji_Item_bpw_C", "UnSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimationCompleted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,24 +51,44 @@ void UQuickEmoji_Item_bpw_C::UnSelected()
 
 void UQuickEmoji_Item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickEmoji_Item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function QuickEmoji_Item_bpw.QuickEmoji_Item_bpw_C.AnimationCompleted
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function QuickEmoji_Item_bpw.QuickEmoji_Item_bpw_C.HandleAction
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-void UQuickEmoji_Item_bpw_C::AnimationCompleted()
+void UQuickEmoji_Item_bpw_C::HandleAction()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleAction", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickEmoji_Item_bpw_C", "AnimationCompleted");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function QuickEmoji_Item_bpw.QuickEmoji_Item_bpw_C.HandleActionFinished
+// (BlueprintCallable, BlueprintEvent)
+
+void UQuickEmoji_Item_bpw_C::HandleActionFinished()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleActionFinished", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function QuickEmoji_Item_bpw.QuickEmoji_Item_bpw_C.Selected
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void UQuickEmoji_Item_bpw_C::Selected()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Selected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +99,20 @@ void UQuickEmoji_Item_bpw_C::AnimationCompleted()
 
 void UQuickEmoji_Item_bpw_C::SequenceEvent__ENTRYPOINTQuickEmoji_Item_bpw_0()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SequenceEvent__ENTRYPOINTQuickEmoji_Item_bpw_0", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickEmoji_Item_bpw_C", "SequenceEvent__ENTRYPOINTQuickEmoji_Item_bpw_0");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function QuickEmoji_Item_bpw.QuickEmoji_Item_bpw_C.UnSelected
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void UQuickEmoji_Item_bpw_C::UnSelected()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnSelected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

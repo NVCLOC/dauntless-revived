@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABP_MusicSystem_C::ExecuteUbergraph_BP_MusicSystem(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "ExecuteUbergraph_BP_MusicSystem");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_MusicSystem_C", "ExecuteUbergraph_BP_MusicSystem", FuncInfo);
 
 	Params::BP_MusicSystem_C_ExecuteUbergraph_BP_MusicSystem Parms{};
 
@@ -41,10 +39,8 @@ void ABP_MusicSystem_C::ExecuteUbergraph_BP_MusicSystem(int32 EntryPoint)
 
 void ABP_MusicSystem_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void ABP_MusicSystem_C::ReceiveBeginPlay()
 
 void ABP_MusicSystem_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::BP_MusicSystem_C_ReceiveTick Parms{};
 
@@ -75,10 +69,8 @@ void ABP_MusicSystem_C::ReceiveTick(float DeltaSeconds)
 
 void ABP_MusicSystem_C::Evaluate_Music_State()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "Evaluate Music State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate Music State", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void ABP_MusicSystem_C::Evaluate_Music_State()
 
 void ABP_MusicSystem_C::OnRep_BehemothsState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "OnRep_BehemothsState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_BehemothsState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void ABP_MusicSystem_C::OnRep_BehemothsState()
 
 void ABP_MusicSystem_C::OnRep_MatchState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "OnRep_MatchState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_MatchState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void ABP_MusicSystem_C::OnRep_MatchState()
 
 void ABP_MusicSystem_C::OnRep_MusicState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "OnRep_MusicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_MusicState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -133,10 +119,8 @@ void ABP_MusicSystem_C::OnRep_MusicState()
 
 void ABP_MusicSystem_C::SetBehemothState(Ebehemoth_states_enum State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "SetBehemothState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBehemothState", FnName));
 
 	Params::BP_MusicSystem_C_SetBehemothState Parms{};
 
@@ -151,10 +135,8 @@ void ABP_MusicSystem_C::SetBehemothState(Ebehemoth_states_enum State)
 
 void ABP_MusicSystem_C::OnRep_MaxDangerActive()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "OnRep_MaxDangerActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_MaxDangerActive", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +149,8 @@ void ABP_MusicSystem_C::OnRep_MaxDangerActive()
 
 void ABP_MusicSystem_C::AuthAddMusicOverride(class FName StateName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "AuthAddMusicOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthAddMusicOverride", FnName));
 
 	Params::BP_MusicSystem_C_AuthAddMusicOverride Parms{};
 
@@ -187,10 +167,8 @@ void ABP_MusicSystem_C::AuthAddMusicOverride(class FName StateName)
 
 void ABP_MusicSystem_C::AuthRemoveMusicOverride(class FName StateToRemove)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "AuthRemoveMusicOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthRemoveMusicOverride", FnName));
 
 	Params::BP_MusicSystem_C_AuthRemoveMusicOverride Parms{};
 
@@ -205,26 +183,22 @@ void ABP_MusicSystem_C::AuthRemoveMusicOverride(class FName StateToRemove)
 
 void ABP_MusicSystem_C::OnRep_MusicOverrideStatesStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "OnRep_MusicOverrideStatesStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_MusicOverrideStatesStack", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BP_MusicSystem.BP_MusicSystem_C.GetClosestBehemothDistance
-// (Protected, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Protected, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float*                                  ClosestDistance                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABP_MusicSystem_C::GetClosestBehemothDistance(float* ClosestDistance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "GetClosestBehemothDistance");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClosestBehemothDistance", FnName));
 
 	Params::BP_MusicSystem_C_GetClosestBehemothDistance Parms{};
 
@@ -242,10 +216,8 @@ void ABP_MusicSystem_C::GetClosestBehemothDistance(float* ClosestDistance)
 
 void ABP_MusicSystem_C::NotifyIntroCinematicCompleted(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "NotifyIntroCinematicCompleted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NotifyIntroCinematicCompleted", FnName));
 
 	Params::BP_MusicSystem_C_NotifyIntroCinematicCompleted Parms{};
 
@@ -263,10 +235,8 @@ void ABP_MusicSystem_C::NotifyIntroCinematicCompleted(bool* Success)
 
 void ABP_MusicSystem_C::NotifyIntroCinematicStarted(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "NotifyIntroCinematicStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NotifyIntroCinematicStarted", FnName));
 
 	Params::BP_MusicSystem_C_NotifyIntroCinematicStarted Parms{};
 
@@ -284,10 +254,8 @@ void ABP_MusicSystem_C::NotifyIntroCinematicStarted(bool* Success)
 
 void ABP_MusicSystem_C::ToggleDebugMusicSystem(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_MusicSystem_C", "ToggleDebugMusicSystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleDebugMusicSystem", FnName));
 
 	Params::BP_MusicSystem_C_ToggleDebugMusicSystem Parms{};
 

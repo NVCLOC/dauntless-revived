@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "Struct_ElementToAKEvent_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "Struct_ElementToAKEvent_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -46,14 +46,14 @@ public:
 	class UAkAudioEventBase*                      PersistentAudio;                                   // 0x02A8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAkComponent*                           StartAudioComponent;                               // 0x02B0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAkComponent*                           PersistentAudioComponent;                          // 0x02B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToAKEvent>       Persistent_AK_Start;                               // 0x02C0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToAKEvent>       Persistent_AK_Start;                               // 0x02C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UClass*                                 AoeClass;                                          // 0x02D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TimeToDamage;                                      // 0x02D8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          DamageOnStart;                                     // 0x02DC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_2DD[0x3];                                      // 0x02DD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UParticleSystemComponent*               NewVar_0;                                          // 0x02E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToAKEvent>       BurstAKEvent;                                      // 0x02E8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TMap<EArchonElementType, class UParticleSystem*> ElementToParticle;                              // 0x02F8(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TArray<struct FStruct_ElementToAKEvent>       BurstAKEvent;                                      // 0x02E8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TMap<EArchonElementType, class UParticleSystem*> ElementToParticle;                              // 0x02F8(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void ExecuteUbergraph_eb_ground_persistent_attack_bp(int32 EntryPoint);

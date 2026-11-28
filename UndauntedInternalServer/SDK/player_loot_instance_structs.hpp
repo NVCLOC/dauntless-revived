@@ -22,7 +22,7 @@ struct Fplayer_loot_instance final
 {
 public:
 	class APlayerState*                           PlayerState_2_C39AD04E463302159D4C34A1BB1A11B1;    // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FGiveItemInfo>                  Items_14_B70BCE4340721B30A9F74D9B5928E6CB;         // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FGiveItemInfo>                  Items_14_B70BCE4340721B30A9F74D9B5928E6CB;         // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	EItemRarityLevelType                          MaxRarity_15_3F3B201B423DA984B93F46A2290DA969;     // 0x0018(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ShouldAutoGrant_17_C826BA3741064EA7A8FEABA5EA20E81C; // 0x0019(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 };

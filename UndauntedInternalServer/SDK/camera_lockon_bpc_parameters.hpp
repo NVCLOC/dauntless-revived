@@ -84,7 +84,7 @@ public:
 	TScriptInterface<class Igame_entity_interface_C> K2Node_DynamicCast_AsGame_Entity_Interface;     // 0x0020(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetLockOnSockets_SocketNames;             // 0x0038(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetLockOnSockets_SocketNames;             // 0x0038(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_camera_lockon_bpc_C_RefreshLockOnSocketList;
 

@@ -17,12 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPGS_ArchonTrainingGrounds_GameState.BPGS_ArchonTrainingGrounds_GameState_C
-// 0x0010 (0x04B8 - 0x04A8)
+// 0x0010 (0x04A8 - 0x0498)
 class ABPGS_ArchonTrainingGrounds_GameState_C final : public ABPGS_Archon_GameState_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BPGS_ArchonTrainingGrounds_GameState_C; // 0x04A8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	bool                                          ShouldShowTrainingGroundsUI;                       // 0x04B0(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BPGS_ArchonTrainingGrounds_GameState_C; // 0x0498(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	bool                                          ShouldShowTrainingGroundsUI;                       // 0x04A0(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
 	void ExecuteUbergraph_BPGS_ArchonTrainingGrounds_GameState(int32 EntryPoint);

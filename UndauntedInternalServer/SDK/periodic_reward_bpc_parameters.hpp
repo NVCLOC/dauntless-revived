@@ -43,7 +43,7 @@ public:
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0068(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FPlayFabCatalogItemQuantity            K2Node_MakeStruct_PlayFabCatalogItemQuantity;      // 0x0078(0x0018)()
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x0090(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct FPlayFabCatalogItemQuantity>    K2Node_MakeArray_Array;                            // 0x00A0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FPlayFabCatalogItemQuantity>    K2Node_MakeArray_Array;                            // 0x00A0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_2;              // 0x00B0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          K2Node_SwitchString_CmpSuccess;                    // 0x00C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_C1[0x3];                                       // 0x00C1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -102,7 +102,7 @@ public:
 	uint8                                         Pad_281[0x7];                                      // 0x0281(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AArchonInventory*                       CallFunc_GetInventory_ReturnValue_1;               // 0x0288(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FPlayFabCatalogItemQuantity            K2Node_MakeStruct_PlayFabCatalogItemQuantity_1;    // 0x0290(0x0018)()
-	TArray<struct FPlayFabCatalogItemQuantity>    K2Node_MakeArray_Array_1;                          // 0x02A8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FPlayFabCatalogItemQuantity>    K2Node_MakeArray_Array_1;                          // 0x02A8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_periodic_reward_bpc_C_ExecuteUbergraph_periodic_reward_bpc;
 

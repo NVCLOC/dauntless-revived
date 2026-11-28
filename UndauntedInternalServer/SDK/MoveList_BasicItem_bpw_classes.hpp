@@ -10,26 +10,26 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass MoveList_BasicItem_bpw.MoveList_BasicItem_bpw_C
-// 0x0010 (0x04C8 - 0x04B8)
+// 0x0010 (0x04C0 - 0x04B0)
 class UMoveList_BasicItem_bpw_C final : public UMoveListBasicItem
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x04B8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UImage*                                 SelectionImageComponent;                           // 0x04C0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x04B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UImage*                                 SelectionImageComponent;                           // 0x04B8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_MoveList_BasicItem_bpw(int32 EntryPoint);
-	void BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature();
-	void BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature();
 	void BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature();
+	void BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature();
+	void BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature();
 
 public:
 	static class UClass* StaticClass()

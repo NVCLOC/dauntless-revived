@@ -33,10 +33,8 @@ SDK_NAMESPACE_START
 
 void Uranged_weapon_function_library_C::AuthOnHitRangedTarget(class AActor* HitActor, class UPrimitiveComponent* HitComponent, const struct FHitResult& HitResult, class AActor* InstigatorActor, class AActor* DamageCauser, class FName DamageRowName, float DamageScale, const struct FVector& ImpactDirection, const struct FGameplayTagContainer& TagsToIgnore, const struct FGuid& AttackGUID, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("ranged_weapon_function_library_C", "AuthOnHitRangedTarget");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "ranged_weapon_function_library_C", "AuthOnHitRangedTarget", FuncInfo);
 
 	Params::ranged_weapon_function_library_C_AuthOnHitRangedTarget Parms{};
 

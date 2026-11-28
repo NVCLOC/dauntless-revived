@@ -21,11 +21,11 @@ SDK_NAMESPACE_START
 struct Fpart_requirement final
 {
 public:
-	TArray<class FName>                           PartNamesToCheck_15_7F441CB14937D498C032AAB259F9B4CE; // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FName>                           PartNamesToCheck_15_7F441CB14937D498C032AAB259F9B4CE; // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	Eboolean_combine_type                         PartListRequirementType_18_85F4C6AC4D1885E0952F5AB96D33C7BD; // 0x0010(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<Ebehemoth_part_type>                   PartStateRequirements_11_E1D6F52549FFF776C34A26A856FECC78; // 0x0018(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<Ebehemoth_part_type>                   PartStateExclusions_10_ECC759B7463D0C437D2D099DFB238F9A; // 0x0028(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<Ebehemoth_part_type>                   PartStateRequirements_11_E1D6F52549FFF776C34A26A856FECC78; // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<Ebehemoth_part_type>                   PartStateExclusions_10_ECC759B7463D0C437D2D099DFB238F9A; // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fpart_requirement;
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umax_danger_reached_bpw_C::ExecuteUbergraph_max_danger_reached_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("max_danger_reached_bpw_C", "ExecuteUbergraph_max_danger_reached_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "max_danger_reached_bpw_C", "ExecuteUbergraph_max_danger_reached_bpw", FuncInfo);
 
 	Params::max_danger_reached_bpw_C_ExecuteUbergraph_max_danger_reached_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Umax_danger_reached_bpw_C::ExecuteUbergraph_max_danger_reached_bpw(int32 En
 
 void Umax_danger_reached_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("max_danger_reached_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Umax_danger_reached_bpw_C::Construct()
 
 class FText Umax_danger_reached_bpw_C::Get_Crew_Lives_Remaining_Text_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("max_danger_reached_bpw_C", "Get_Crew Lives Remaining_Text_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_Crew Lives Remaining_Text_0", FnName));
 
 	Params::max_danger_reached_bpw_C_Get_Crew_Lives_Remaining_Text_0 Parms{};
 
@@ -77,10 +71,8 @@ class FText Umax_danger_reached_bpw_C::Get_Crew_Lives_Remaining_Text_0()
 
 ESlateVisibility Umax_danger_reached_bpw_C::Get_TextBlock_1_Visibility_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("max_danger_reached_bpw_C", "Get_TextBlock_1_Visibility_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_TextBlock_1_Visibility_0", FnName));
 
 	Params::max_danger_reached_bpw_C_Get_TextBlock_1_Visibility_0 Parms{};
 

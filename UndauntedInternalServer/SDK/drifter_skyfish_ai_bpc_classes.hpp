@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -29,9 +29,9 @@ public:
 public:
 	void ExecuteUbergraph_drifter_skyfish_ai_bpc(int32 EntryPoint);
 	void ReceiveTick(float DeltaSeconds);
-	void ReceiveBeginPlay();
-	void GetSourceName(class FString* OutText);
 	void GetCurrentVelocity(struct FVector2D* OutCurrentVelocity);
+	void GetSourceName(class FString* OutText);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

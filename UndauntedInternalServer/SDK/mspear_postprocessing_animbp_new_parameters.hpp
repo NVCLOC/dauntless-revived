@@ -16,15 +16,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function mspear_postprocessing_animbp_new.mspear_postprocessing_animbp_new_C.ExecuteUbergraph_mspear_postprocessing_animbp_new
-// 0x0004 (0x0004 - 0x0000)
-struct mspear_postprocessing_animbp_new_C_ExecuteUbergraph_mspear_postprocessing_animbp_new final
-{
-public:
-	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_mspear_postprocessing_animbp_new_C_ExecuteUbergraph_mspear_postprocessing_animbp_new;
-
 // Function mspear_postprocessing_animbp_new.mspear_postprocessing_animbp_new_C.AnimGraph
 // 0x0020 (0x0020 - 0x0000)
 struct mspear_postprocessing_animbp_new_C_AnimGraph final
@@ -34,6 +25,15 @@ public:
 	struct FPoseLink                              AnimGraph_0;                                       // 0x0010(0x0010)(Parm, OutParm, NoDestructor)
 };
 DUMPER7_ASSERTS_mspear_postprocessing_animbp_new_C_AnimGraph;
+
+// Function mspear_postprocessing_animbp_new.mspear_postprocessing_animbp_new_C.ExecuteUbergraph_mspear_postprocessing_animbp_new
+// 0x0004 (0x0004 - 0x0000)
+struct mspear_postprocessing_animbp_new_C_ExecuteUbergraph_mspear_postprocessing_animbp_new final
+{
+public:
+	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_mspear_postprocessing_animbp_new_C_ExecuteUbergraph_mspear_postprocessing_animbp_new;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

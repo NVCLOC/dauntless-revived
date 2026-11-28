@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
+#include "AnimGraphRuntime_structs.hpp"
 #include "PhoenixAnimationCore_structs.hpp"
 #include "PhoenixAnimationCore_classes.hpp"
 
@@ -24,30 +24,30 @@ class Uplayer_base_mounted_creature_animbp_C : public UPhxBaseSyncedAnimInstance
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02E0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x02E8(0x0030)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_3;                  // 0x0318(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_2;                  // 0x0340(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_3;                    // 0x0368(0x0078)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_5;                       // 0x03E0(0x0030)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_2;                    // 0x0410(0x0078)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_4;                       // 0x0488(0x0030)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_2;                      // 0x04B8(0x00B0)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_3;                       // 0x0568(0x0030)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_1;                  // 0x0598(0x0028)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult;                    // 0x05C0(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_1;                    // 0x05E8(0x0078)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_2;                       // 0x0660(0x0030)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer;                      // 0x0690(0x0078)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_1;                       // 0x0708(0x0030)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_1;                      // 0x0738(0x00B0)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult;                         // 0x07E8(0x0030)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine;                        // 0x0818(0x00B0)()
-	struct FAnimNode_Slot                         AnimGraphNode_Slot;                                // 0x08C8(0x0048)()
-	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;               // 0x0910(0x0020)()
-	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace;               // 0x0930(0x0020)()
-	struct FAnimNode_PhxFootPlacement             AnimGraphNode_PhxFootPlacement;                    // 0x0950(0x0260)()
-	struct FAnimNode_LegIK                        AnimGraphNode_LegIK;                               // 0x0BB0(0x00F8)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone;                          // 0x0CA8(0x0108)()
+	struct FAnimNode_Root                         AnimGraphNode_Root_EAE5184344C236BA08D0549A275D77D1; // 0x02E8(0x0030)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_8BE9D2C34EB755BE68302990B5D03508; // 0x0318(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_3C56440745ABE5270F3D7DB23CCF6888; // 0x0340(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_E900B9F84F53C8D7F4E8C79098007011; // 0x0368(0x0078)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_4FD8B43E480A2FB1394533BA8FD3F109; // 0x03E0(0x0030)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_5359E9A1494FD9A082C148BAB696F389; // 0x0410(0x0078)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_2AC47DF6414950BCDA5ACF90A6046B6E; // 0x0488(0x0030)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_D5CFA02647CD4E2B497B7AB6F34AB64D; // 0x04B8(0x00B0)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_0968CD814314406D74827F8F3D896D10; // 0x0568(0x0030)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_E84D0763415D90CA5590A695C524E99E; // 0x0598(0x0028)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_D4332D15490041ADBCF273A908CC7E4F; // 0x05C0(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_9D8D7E954846FE7906A5BC948C6A472C; // 0x05E8(0x0078)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_7B911B7543899A98CBAA8C8469A36DCB; // 0x0660(0x0030)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_BF66FD6843FF4CA3DCB8A38BA68FCBCB; // 0x0690(0x0078)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_CD3D5FA44544FDEFEA9F06B41500708F; // 0x0708(0x0030)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_6606DC5942E32DC20544A1841114097F; // 0x0738(0x00B0)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_D076255A4B776283F664DFA72E761305; // 0x07E8(0x0030)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_192140B043B2C3226D43128942F397DC; // 0x0818(0x00B0)()
+	struct FAnimNode_Slot                         AnimGraphNode_Slot_47D4389C4A3A2490EC4807B36ABE9E23; // 0x08C8(0x0048)()
+	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_D422839444C8B4E92586D083B5A0883D; // 0x0910(0x0020)()
+	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_D9B6C5EC46A35A27E17ED589524B5097; // 0x0930(0x0020)()
+	struct FAnimNode_PhxFootPlacement             AnimGraphNode_PhxFootPlacement_DF566CE2497479C54E1C9CB3F0C9156F; // 0x0950(0x0260)()
+	struct FAnimNode_LegIK                        AnimGraphNode_LegIK_2E0C31E4456115505288528F739C8938; // 0x0BB0(0x00F8)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_3335558746DEEAA3B99FE9A904540A8A; // 0x0CA8(0x0108)()
 	EPhxSyncedAnimationAlignmentState             CurrentAlignmentState;                             // 0x0DB0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bHasEnteredLandingState;                           // 0x0DB1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          PendingDecisionStop;                               // 0x0DB2(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)

@@ -21,7 +21,7 @@ struct Fbadge_infos final
 {
 public:
 	class UClass*                                 BadgeClass_2_28448B7A4343835B74ED809AEE0EDC82;     // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fbadge_score_data>              BadgeScoreData_8_C54EE551473C85A04F44719C1E27451E; // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbadge_score_data>              BadgeScoreData_8_C54EE551473C85A04F44719C1E27451E; // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fbadge_infos;
 

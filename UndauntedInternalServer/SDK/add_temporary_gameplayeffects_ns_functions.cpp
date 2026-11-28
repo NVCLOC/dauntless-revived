@@ -17,7 +17,7 @@
 SDK_NAMESPACE_START
 
 // Function add_temporary_gameplayeffects_ns.add_temporary_gameplayeffects_ns_C.Received_NotifyBegin
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // class USkeletalMeshComponent*           MeshComp                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UAnimSequenceBase*                Animation                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 bool Uadd_temporary_gameplayeffects_ns_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("add_temporary_gameplayeffects_ns_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::add_temporary_gameplayeffects_ns_C_Received_NotifyBegin Parms{};
 
@@ -52,10 +50,8 @@ bool Uadd_temporary_gameplayeffects_ns_C::Received_NotifyBegin(class USkeletalMe
 
 bool Uadd_temporary_gameplayeffects_ns_C::Received_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("add_temporary_gameplayeffects_ns_C", "Received_NotifyEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyEnd", FnName));
 
 	Params::add_temporary_gameplayeffects_ns_C_Received_NotifyEnd Parms{};
 

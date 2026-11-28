@@ -24,7 +24,7 @@ public:
 	class FName                                   RequirePartName_12_2319684840C901D34BDB05BD6DD2C45E; // 0x0008(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	Edirection_enum                               RequireForceDirection_15_39DFABB1472574BD4B10A8AF965B682E; // 0x0010(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UAnimMontage*>                   MontageSequence_19_FA6D616341FA9942558B409DE33DBD0D; // 0x0018(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UAnimMontage*>                   MontageSequence_19_FA6D616341FA9942558B409DE33DBD0D; // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fstagger_option;
 

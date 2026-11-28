@@ -107,7 +107,7 @@ public:
 	class UMediaSource*                           MediaSource_0;                                     // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bDidInsert;                                        // 0x0008(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_9[0x7];                                        // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<float>                                 SortedMediaSizes;                                  // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<float>                                 SortedMediaSizes;                                  // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         NearestResolution;                                 // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_fullscreen_movieplayer_bpw_C_Get_Media_Source_for_Viewport_Size;

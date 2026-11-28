@@ -23,34 +23,12 @@ SDK_NAMESPACE_START
 
 void URadialMenu_bpw_C::ExecuteUbergraph_RadialMenu_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("RadialMenu_bpw_C", "ExecuteUbergraph_RadialMenu_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "RadialMenu_bpw_C", "ExecuteUbergraph_RadialMenu_bpw", FuncInfo);
 
 	Params::RadialMenu_bpw_C_ExecuteUbergraph_RadialMenu_bpw Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function RadialMenu_bpw.RadialMenu_bpw_C.OnItemSelected
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// int32                                   ItemIndex                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void URadialMenu_bpw_C::OnItemSelected(int32 ItemIndex)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("RadialMenu_bpw_C", "OnItemSelected");
-
-	Params::RadialMenu_bpw_C_OnItemSelected Parms{};
-
-	Parms.ItemIndex = ItemIndex;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -61,12 +39,28 @@ void URadialMenu_bpw_C::OnItemSelected(int32 ItemIndex)
 
 void URadialMenu_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("RadialMenu_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function RadialMenu_bpw.RadialMenu_bpw_C.OnItemSelected
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// int32                                   ItemIndex                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void URadialMenu_bpw_C::OnItemSelected(int32 ItemIndex)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemSelected", FnName));
+
+	Params::RadialMenu_bpw_C_OnItemSelected Parms{};
+
+	Parms.ItemIndex = ItemIndex;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

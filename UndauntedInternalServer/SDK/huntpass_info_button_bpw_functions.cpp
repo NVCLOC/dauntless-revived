@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntpass_info_button_bpw_C::ExecuteUbergraph_huntpass_info_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "ExecuteUbergraph_huntpass_info_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_info_button_bpw_C", "ExecuteUbergraph_huntpass_info_button_bpw", FuncInfo);
 
 	Params::huntpass_info_button_bpw_C_ExecuteUbergraph_huntpass_info_button_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uhuntpass_info_button_bpw_C::ExecuteUbergraph_huntpass_info_button_bpw(int3
 
 void Uhuntpass_info_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uhuntpass_info_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEven
 
 void Uhuntpass_info_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uhuntpass_info_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEven
 
 void Uhuntpass_info_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Uhuntpass_info_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEven
 
 void Uhuntpass_info_button_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::huntpass_info_button_bpw_C_PreConstruct Parms{};
 
@@ -103,10 +93,8 @@ void Uhuntpass_info_button_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uhuntpass_info_button_bpw_C::LoadIcon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "LoadIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadIcon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Uhuntpass_info_button_bpw_C::LoadIcon()
 
 void Uhuntpass_info_button_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -133,10 +119,8 @@ void Uhuntpass_info_button_bpw_C::Construct()
 
 void Uhuntpass_info_button_bpw_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::huntpass_info_button_bpw_C_Input_Swap Parms{};
 
@@ -155,10 +139,8 @@ void Uhuntpass_info_button_bpw_C::Input_Swap(bool Using_Gamepad)
 
 struct FEventReply Uhuntpass_info_button_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::huntpass_info_button_bpw_C_OnFocusReceived Parms{};
 
@@ -176,10 +158,8 @@ struct FEventReply Uhuntpass_info_button_bpw_C::OnFocusReceived(const struct FGe
 
 void Uhuntpass_info_button_bpw_C::LabelTextUpdated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "LabelTextUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LabelTextUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -194,10 +174,8 @@ void Uhuntpass_info_button_bpw_C::LabelTextUpdated()
 
 void Uhuntpass_info_button_bpw_C::UpdateButton(bool IsPurchased, const class FText& Price, bool HasEnoughCoins)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_button_bpw_C", "UpdateButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateButton", FnName));
 
 	Params::huntpass_info_button_bpw_C_UpdateButton Parms{};
 

@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass creature_bpi.creature_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Icreature_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Icreature_bpi_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void SetLocoState(Ebehemoth_loco_type LocoState);
 	void GetLocoState(Ebehemoth_loco_type* LocoState);

@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void Uscore_giver_bpc_C::CalculateScoreForHit(float DamageAmount, float* DamageScore)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("score_giver_bpc_C", "CalculateScoreForHit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateScoreForHit", FnName));
 
 	Params::score_giver_bpc_C_CalculateScoreForHit Parms{};
 

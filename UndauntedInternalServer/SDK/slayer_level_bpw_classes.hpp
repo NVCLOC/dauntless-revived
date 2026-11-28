@@ -16,12 +16,9 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass slayer_level_bpw.slayer_level_bpw_C
-// 0x0008 (0x0398 - 0x0390)
+// 0x0000 (0x0388 - 0x0388)
 class Uslayer_level_bpw_C final : public USlayerLevelWidget
 {
-public:
-	class UImage*                                 Image_200;                                         // 0x0390(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-
 public:
 	static class UClass* StaticClass()
 	{

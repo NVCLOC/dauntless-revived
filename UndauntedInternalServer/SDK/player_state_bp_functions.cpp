@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aplayer_state_bp_C::ExecuteUbergraph_player_state_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "ExecuteUbergraph_player_state_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_state_bp_C", "ExecuteUbergraph_player_state_bp", FuncInfo);
 
 	Params::player_state_bp_C_ExecuteUbergraph_player_state_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aplayer_state_bp_C::ExecuteUbergraph_player_state_bp(int32 EntryPoint)
 
 void Aplayer_state_bp_C::ClientOnBehemothInterrupted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "ClientOnBehemothInterrupted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientOnBehemothInterrupted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Aplayer_state_bp_C::ClientOnBehemothInterrupted()
 
 void Aplayer_state_bp_C::AuthModifyInjuryCount(int32 Delta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "AuthModifyInjuryCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthModifyInjuryCount", FnName));
 
 	Params::player_state_bp_C_AuthModifyInjuryCount Parms{};
 
@@ -75,10 +69,8 @@ void Aplayer_state_bp_C::AuthModifyInjuryCount(int32 Delta)
 
 void Aplayer_state_bp_C::ApplyEliteHuntPassRewards()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "ApplyEliteHuntPassRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyEliteHuntPassRewards", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -92,10 +84,8 @@ void Aplayer_state_bp_C::ApplyEliteHuntPassRewards()
 
 void Aplayer_state_bp_C::Exposed_Part(class AActor* Behemoth, class AMonsterPartActor* MonsterPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "Exposed Part");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Exposed Part", FnName));
 
 	Params::player_state_bp_C_Exposed_Part Parms{};
 
@@ -113,10 +103,8 @@ void Aplayer_state_bp_C::Exposed_Part(class AActor* Behemoth, class AMonsterPart
 
 void Aplayer_state_bp_C::OnOwnerSetPawn(class APawn* InPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "OnOwnerSetPawn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOwnerSetPawn", FnName));
 
 	Params::player_state_bp_C_OnOwnerSetPawn Parms{};
 
@@ -133,10 +121,8 @@ void Aplayer_state_bp_C::OnOwnerSetPawn(class APawn* InPawn)
 
 void Aplayer_state_bp_C::AuthClearBonusLoot(Eloot_roll_source ClearOnlyFromThisSource)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "AuthClearBonusLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthClearBonusLoot", FnName));
 
 	Params::player_state_bp_C_AuthClearBonusLoot Parms{};
 
@@ -154,10 +140,8 @@ void Aplayer_state_bp_C::AuthClearBonusLoot(Eloot_roll_source ClearOnlyFromThisS
 
 void Aplayer_state_bp_C::IncrementInterruptCount(class AActor* Behemoth, const struct FGameplayTagContainer& InstigatingAttackDamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "IncrementInterruptCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IncrementInterruptCount", FnName));
 
 	Params::player_state_bp_C_IncrementInterruptCount Parms{};
 
@@ -176,10 +160,8 @@ void Aplayer_state_bp_C::IncrementInterruptCount(class AActor* Behemoth, const s
 
 void Aplayer_state_bp_C::IncrementPartBreakCount(class AActor* Behemoth, class AMonsterPartActor* MonsterPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "IncrementPartBreakCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IncrementPartBreakCount", FnName));
 
 	Params::player_state_bp_C_IncrementPartBreakCount Parms{};
 
@@ -201,10 +183,8 @@ void Aplayer_state_bp_C::IncrementPartBreakCount(class AActor* Behemoth, class A
 
 void Aplayer_state_bp_C::Any(class AActor* DamagedActor, float Damage, const class UDamageType* DamageType, class AController* InstigatedBy, class AActor* DamageCauser)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "Any");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Any", FnName));
 
 	Params::player_state_bp_C_Any Parms{};
 
@@ -225,10 +205,8 @@ void Aplayer_state_bp_C::Any(class AActor* DamagedActor, float Damage, const cla
 
 void Aplayer_state_bp_C::SetInCity_Deprecated(bool InCity_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "SetInCity-Deprecated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInCity-Deprecated", FnName));
 
 	Params::player_state_bp_C_SetInCity_Deprecated Parms{};
 
@@ -246,10 +224,8 @@ void Aplayer_state_bp_C::SetInCity_Deprecated(bool InCity_0)
 
 void Aplayer_state_bp_C::IncrementStaggerCount(class AActor* Behemoth, bool WasInterrupt)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "IncrementStaggerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IncrementStaggerCount", FnName));
 
 	Params::player_state_bp_C_IncrementStaggerCount Parms{};
 
@@ -270,10 +246,8 @@ void Aplayer_state_bp_C::IncrementStaggerCount(class AActor* Behemoth, bool WasI
 
 void Aplayer_state_bp_C::OnPlayergiveDamage(float Damage, const class UDamageType* DamageType, class AActor* DamagedActor, class AActor* DamageCauser)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "OnPlayergiveDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayergiveDamage", FnName));
 
 	Params::player_state_bp_C_OnPlayergiveDamage Parms{};
 
@@ -291,10 +265,8 @@ void Aplayer_state_bp_C::OnPlayergiveDamage(float Damage, const class UDamageTyp
 
 void Aplayer_state_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -307,10 +279,8 @@ void Aplayer_state_bp_C::ReceiveBeginPlay()
 
 void Aplayer_state_bp_C::SelectQuickslot(int32 SlotID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "SelectQuickslot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectQuickslot", FnName));
 
 	Params::player_state_bp_C_SelectQuickslot Parms{};
 
@@ -325,10 +295,8 @@ void Aplayer_state_bp_C::SelectQuickslot(int32 SlotID)
 
 void Aplayer_state_bp_C::SelectPreviousQuickslotItem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "SelectPreviousQuickslotItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectPreviousQuickslotItem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -339,10 +307,8 @@ void Aplayer_state_bp_C::SelectPreviousQuickslotItem()
 
 void Aplayer_state_bp_C::SelectNextQuickslotItem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "SelectNextQuickslotItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectNextQuickslotItem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -355,10 +321,8 @@ void Aplayer_state_bp_C::SelectNextQuickslotItem()
 
 void Aplayer_state_bp_C::SetInAirship(bool InAirship_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "SetInAirship");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInAirship", FnName));
 
 	Params::player_state_bp_C_SetInAirship Parms{};
 
@@ -373,10 +337,8 @@ void Aplayer_state_bp_C::SetInAirship(bool InAirship_0)
 
 void Aplayer_state_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -389,10 +351,8 @@ void Aplayer_state_bp_C::UserConstructionScript()
 
 void Aplayer_state_bp_C::Get_Debug_Color(struct FLinearColor* Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "Get Debug Color");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Debug Color", FnName));
 
 	Params::player_state_bp_C_Get_Debug_Color Parms{};
 
@@ -408,10 +368,8 @@ void Aplayer_state_bp_C::Get_Debug_Color(struct FLinearColor* Color)
 
 void Aplayer_state_bp_C::Setup_Player_Inventory()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "Setup Player Inventory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Player Inventory", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -422,10 +380,8 @@ void Aplayer_state_bp_C::Setup_Player_Inventory()
 
 void Aplayer_state_bp_C::OnRep_Is_Talking()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "OnRep_Is Talking");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_Is Talking", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -438,10 +394,8 @@ void Aplayer_state_bp_C::OnRep_Is_Talking()
 
 void Aplayer_state_bp_C::Use_Currently_Selected_Quickslot_Item(bool* Started_Use)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "Use Currently Selected Quickslot Item");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Use Currently Selected Quickslot Item", FnName));
 
 	Params::player_state_bp_C_Use_Currently_Selected_Quickslot_Item Parms{};
 
@@ -459,10 +413,8 @@ void Aplayer_state_bp_C::Use_Currently_Selected_Quickslot_Item(bool* Started_Use
 
 void Aplayer_state_bp_C::GetSelectedSlotFName(class FName* Name_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "GetSelectedSlotFName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSelectedSlotFName", FnName));
 
 	Params::player_state_bp_C_GetSelectedSlotFName Parms{};
 
@@ -484,10 +436,8 @@ void Aplayer_state_bp_C::GetSelectedSlotFName(class FName* Name_0)
 
 void Aplayer_state_bp_C::GetRankingData(float* DamageGiven_0, float* DamageTaken_0, int32* BleedoutCount_0, int32* NumRevivesPerformed_0, int32* StaggerCount_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "GetRankingData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRankingData", FnName));
 
 	Params::player_state_bp_C_GetRankingData Parms{};
 
@@ -515,10 +465,8 @@ void Aplayer_state_bp_C::GetRankingData(float* DamageGiven_0, float* DamageTaken
 
 void Aplayer_state_bp_C::SetupCombatText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "SetupCombatText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupCombatText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -531,10 +479,8 @@ void Aplayer_state_bp_C::SetupCombatText()
 
 void Aplayer_state_bp_C::GetEndOfGameRankingValue(float* RankingValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "GetEndOfGameRankingValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetEndOfGameRankingValue", FnName));
 
 	Params::player_state_bp_C_GetEndOfGameRankingValue Parms{};
 
@@ -554,10 +500,8 @@ void Aplayer_state_bp_C::GetEndOfGameRankingValue(float* RankingValue)
 
 void Aplayer_state_bp_C::GetBonusLootRolls(Eloot_roll_source OnlyThisSource, int32* NumLootRolls, int32* LootEntryIndex_IfFound_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "GetBonusLootRolls");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBonusLootRolls", FnName));
 
 	Params::player_state_bp_C_GetBonusLootRolls Parms{};
 
@@ -582,10 +526,8 @@ void Aplayer_state_bp_C::GetBonusLootRolls(Eloot_roll_source OnlyThisSource, int
 
 void Aplayer_state_bp_C::AuthModifyBonusLoot(int32 NumToAdd, Eloot_roll_source Source, int32* NewAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "AuthModifyBonusLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthModifyBonusLoot", FnName));
 
 	Params::player_state_bp_C_AuthModifyBonusLoot Parms{};
 
@@ -602,14 +544,12 @@ void Aplayer_state_bp_C::AuthModifyBonusLoot(int32 NumToAdd, Eloot_roll_source S
 // Function player_state_bp.player_state_bp_C.GetBonusRollInfo
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Flootroll_info>*          LootRollInfo                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Flootroll_info>*          LootRollInfo                                           (Parm, OutParm, ZeroConstructor)
 
 void Aplayer_state_bp_C::GetBonusRollInfo(TArray<struct Flootroll_info>* LootRollInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "GetBonusRollInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBonusRollInfo", FnName));
 
 	Params::player_state_bp_C_GetBonusRollInfo Parms{};
 
@@ -627,10 +567,8 @@ void Aplayer_state_bp_C::GetBonusRollInfo(TArray<struct Flootroll_info>* LootRol
 
 bool Aplayer_state_bp_C::HasFinishedLoading() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "HasFinishedLoading");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasFinishedLoading", FnName));
 
 	Params::player_state_bp_C_HasFinishedLoading Parms{};
 
@@ -647,10 +585,8 @@ bool Aplayer_state_bp_C::HasFinishedLoading() const
 
 int32 Aplayer_state_bp_C::GetNumBleedouts() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "GetNumBleedouts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumBleedouts", FnName));
 
 	Params::player_state_bp_C_GetNumBleedouts Parms{};
 
@@ -667,10 +603,8 @@ int32 Aplayer_state_bp_C::GetNumBleedouts() const
 
 void Aplayer_state_bp_C::GetInjuryCount(int32* PlayerInjuryCount_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_bp_C", "GetInjuryCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInjuryCount", FnName));
 
 	Params::player_state_bp_C_GetInjuryCount Parms{};
 

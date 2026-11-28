@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_archon_hold_inputkey_bpw_C::ExecuteUbergraph_w_archon_hold_inputkey_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_archon_hold_inputkey_bpw_C", "ExecuteUbergraph_w_archon_hold_inputkey_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_archon_hold_inputkey_bpw_C", "ExecuteUbergraph_w_archon_hold_inputkey_bpw", FuncInfo);
 
 	Params::w_archon_hold_inputkey_bpw_C_ExecuteUbergraph_w_archon_hold_inputkey_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_archon_hold_inputkey_bpw_C::ExecuteUbergraph_w_archon_hold_inputkey_bpw(
 
 void Uw_archon_hold_inputkey_bpw_C::UpdateKey(const struct FKey& InKey)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_archon_hold_inputkey_bpw_C", "UpdateKey");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateKey", FnName));
 
 	Params::w_archon_hold_inputkey_bpw_C_UpdateKey Parms{};
 
@@ -61,10 +57,8 @@ void Uw_archon_hold_inputkey_bpw_C::UpdateKey(const struct FKey& InKey)
 
 void Uw_archon_hold_inputkey_bpw_C::Setup_Empty_Key()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_archon_hold_inputkey_bpw_C", "Setup Empty Key");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Empty Key", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -78,10 +72,8 @@ void Uw_archon_hold_inputkey_bpw_C::Setup_Empty_Key()
 
 void Uw_archon_hold_inputkey_bpw_C::SetupKey(const struct FKeyInfo& InKeyInfo, bool bShowLabelIn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_archon_hold_inputkey_bpw_C", "SetupKey");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupKey", FnName));
 
 	Params::w_archon_hold_inputkey_bpw_C_SetupKey Parms{};
 
@@ -99,10 +91,8 @@ void Uw_archon_hold_inputkey_bpw_C::SetupKey(const struct FKeyInfo& InKeyInfo, b
 
 void Uw_archon_hold_inputkey_bpw_C::OnLoaded_267A00A8405FB467C655939BD0B7959E(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_archon_hold_inputkey_bpw_C", "OnLoaded_267A00A8405FB467C655939BD0B7959E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939BD0B7959E", FnName));
 
 	Params::w_archon_hold_inputkey_bpw_C_OnLoaded_267A00A8405FB467C655939BD0B7959E Parms{};
 

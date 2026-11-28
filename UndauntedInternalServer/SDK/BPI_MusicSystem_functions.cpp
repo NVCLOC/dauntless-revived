@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IBPI_MusicSystem_C::ToggleDebugMusicSystem(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_MusicSystem_C", "ToggleDebugMusicSystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ToggleDebugMusicSystem", FnName));
 
 	Params::BPI_MusicSystem_C_ToggleDebugMusicSystem Parms{};
 
@@ -44,10 +42,8 @@ void IBPI_MusicSystem_C::ToggleDebugMusicSystem(bool* Success)
 
 void IBPI_MusicSystem_C::NotifyIntroCinematicStarted(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_MusicSystem_C", "NotifyIntroCinematicStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"NotifyIntroCinematicStarted", FnName));
 
 	Params::BPI_MusicSystem_C_NotifyIntroCinematicStarted Parms{};
 
@@ -65,10 +61,8 @@ void IBPI_MusicSystem_C::NotifyIntroCinematicStarted(bool* Success)
 
 void IBPI_MusicSystem_C::NotifyIntroCinematicCompleted(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_MusicSystem_C", "NotifyIntroCinematicCompleted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"NotifyIntroCinematicCompleted", FnName));
 
 	Params::BPI_MusicSystem_C_NotifyIntroCinematicCompleted Parms{};
 

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "behemoth_metadata_structs.hpp"
 #include "Archon_structs.hpp"
 #include "element_float_pair_structs.hpp"
+#include "behemoth_metadata_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -91,8 +91,8 @@ public:
 	float                                         CallFunc_GetResistsForResistPowerType_TerraResistMult; // 0x0674(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GetResistsForResistPowerType_CustomResists_SetByHand_; // 0x0678(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_679[0x7];                                      // 0x0679(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Felement_float_pair>            CallFunc_BuildElementalFloatArray_ElementalFloatArray; // 0x0680(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Felement_float_pair>            CallFunc_SortElementFloatPairs_SortedElementFloatPairs; // 0x0690(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Felement_float_pair>            CallFunc_BuildElementalFloatArray_ElementalFloatArray; // 0x0680(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct Felement_float_pair>            CallFunc_SortElementFloatPairs_SortedElementFloatPairs; // 0x0690(0x0010)(ZeroConstructor, ReferenceParm)
 	class UHuntCatalog*                           CallFunc_GetHunts_ReturnValue_2;                   // 0x06A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct Felement_float_pair                    CallFunc_Array_Get_Item;                           // 0x06A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x06B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -106,7 +106,7 @@ public:
 	class AArchonPlayerController*                K2Node_DynamicCast_AsArchon_Player_Controller;     // 0x0890(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0898(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_899[0x7];                                      // 0x0899(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetUnlockedMatchmakingOptions_ReturnValue; // 0x08A0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetUnlockedMatchmakingOptions_ReturnValue; // 0x08A0(0x0010)(ZeroConstructor, ReferenceParm)
 	class FName                                   CallFunc_Array_Get_Item_1;                         // 0x08B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x08B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x08BC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

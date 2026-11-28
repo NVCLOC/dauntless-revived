@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udismount_player_from_creature_bpo_C::ExecuteUbergraph_dismount_player_from_creature_bpo(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dismount_player_from_creature_bpo_C", "ExecuteUbergraph_dismount_player_from_creature_bpo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "dismount_player_from_creature_bpo_C", "ExecuteUbergraph_dismount_player_from_creature_bpo", FuncInfo);
 
 	Params::dismount_player_from_creature_bpo_C_ExecuteUbergraph_dismount_player_from_creature_bpo Parms{};
 
@@ -43,10 +41,8 @@ void Udismount_player_from_creature_bpo_C::ExecuteUbergraph_dismount_player_from
 
 void Udismount_player_from_creature_bpo_C::OnTick(const struct FArchonGameplayOperationTickArgs& Args)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dismount_player_from_creature_bpo_C", "OnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTick", FnName));
 
 	Params::dismount_player_from_creature_bpo_C_OnTick Parms{};
 
@@ -63,10 +59,8 @@ void Udismount_player_from_creature_bpo_C::OnTick(const struct FArchonGameplayOp
 
 void Udismount_player_from_creature_bpo_C::OnStart(const struct FArchonGameplayOperationArgs& Args)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dismount_player_from_creature_bpo_C", "OnStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStart", FnName));
 
 	Params::dismount_player_from_creature_bpo_C_OnStart Parms{};
 
@@ -83,10 +77,8 @@ void Udismount_player_from_creature_bpo_C::OnStart(const struct FArchonGameplayO
 
 void Udismount_player_from_creature_bpo_C::Internal_OnStart(const struct FArchonGameplayOperationArgs& Args)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dismount_player_from_creature_bpo_C", "Internal_OnStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnStart", FnName));
 
 	Params::dismount_player_from_creature_bpo_C_Internal_OnStart Parms{};
 
@@ -103,10 +95,8 @@ void Udismount_player_from_creature_bpo_C::Internal_OnStart(const struct FArchon
 
 void Udismount_player_from_creature_bpo_C::Internal_OnTick(const struct FArchonGameplayOperationTickArgs& Args)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dismount_player_from_creature_bpo_C", "Internal_OnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnTick", FnName));
 
 	Params::dismount_player_from_creature_bpo_C_Internal_OnTick Parms{};
 

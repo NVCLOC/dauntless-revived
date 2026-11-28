@@ -28,10 +28,8 @@ SDK_NAMESPACE_START
 
 void Ubase_play_synced_animation_bpo_C::TryStartSyncedAnimation(class AActor* Parent, class AActor* Child, class UClass* ParentControllerClass, class UClass* ChildControllerClass, const struct FPhxActorSyncedAnimationDescription& Description, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_play_synced_animation_bpo_C", "TryStartSyncedAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryStartSyncedAnimation", FnName));
 
 	Params::base_play_synced_animation_bpo_C_TryStartSyncedAnimation Parms{};
 

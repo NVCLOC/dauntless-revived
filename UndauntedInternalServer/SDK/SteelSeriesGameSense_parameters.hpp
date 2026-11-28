@@ -129,7 +129,7 @@ DUMPER7_ASSERTS_SSGS_ColorEffectSpecificationRanges_MakeGradientColorRange;
 struct SSGS_ColorEffectSpecificationRanges_MakeRangeColorEffect final
 {
 public:
-	TArray<struct FSSGS_ColorRange>               V;                                                 // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_ColorRange>               V;                                                 // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	class USSGS_ColorEffectSpecificationRanges*   ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_ColorEffectSpecificationRanges_MakeRangeColorEffect;
@@ -406,7 +406,7 @@ DUMPER7_ASSERTS_SSGS_IlluminationDeviceZoneFactory_make_rgbperkeyzones_arrows;
 struct SSGS_IlluminationDeviceZoneFactory_make_rgbperkeyzones_custom final
 {
 public:
-	TArray<uint8>                                 V;                                                 // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<uint8>                                 V;                                                 // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	struct FSSGS_IlluminationDeviceZone           ReturnValue;                                       // 0x0010(0x0038)(ConstParm, Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_IlluminationDeviceZoneFactory_make_rgbperkeyzones_custom;
@@ -561,7 +561,7 @@ DUMPER7_ASSERTS_SSGS_ImageDataTexture2D_MakeImageDataFromTexture;
 struct SSGS_ImageDataArray_MakeImageDataFromArray final
 {
 public:
-	TArray<uint8>                                 packedBinaryImage;                                 // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<uint8>                                 packedBinaryImage;                                 // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	class USSGS_ImageDataArray*                   ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_ImageDataArray_MakeImageDataFromArray;
@@ -571,7 +571,7 @@ DUMPER7_ASSERTS_SSGS_ImageDataArray_MakeImageDataFromArray;
 struct SSGS_FrameObject_MakeFrameObject final
 {
 public:
-	TArray<struct FSSGS_KeyValuePair>             properties_0;                                      // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_KeyValuePair>             properties_0;                                      // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	class USSGS_FrameObject*                      ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_FrameObject_MakeFrameObject;
@@ -594,7 +594,7 @@ struct SSGS_FrameObject_MakePropertyBoolArray final
 {
 public:
 	class FString                                 Name_0;                                            // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<bool>                                  Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<bool>                                  Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	struct FSSGS_KeyValuePair                     ReturnValue;                                       // 0x0020(0x0040)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_FrameObject_MakePropertyBoolArray;
@@ -617,7 +617,7 @@ struct SSGS_FrameObject_MakePropertyByteArray final
 {
 public:
 	class FString                                 Name_0;                                            // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<uint8>                                 Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<uint8>                                 Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	struct FSSGS_KeyValuePair                     ReturnValue;                                       // 0x0020(0x0040)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_FrameObject_MakePropertyByteArray;
@@ -640,7 +640,7 @@ struct SSGS_FrameObject_MakePropertyFloatArray final
 {
 public:
 	class FString                                 Name_0;                                            // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<float>                                 Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<float>                                 Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	struct FSSGS_KeyValuePair                     ReturnValue;                                       // 0x0020(0x0040)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_FrameObject_MakePropertyFloatArray;
@@ -663,7 +663,7 @@ struct SSGS_FrameObject_MakePropertyIntArray final
 {
 public:
 	class FString                                 Name_0;                                            // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<int32>                                 Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<int32>                                 Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	struct FSSGS_KeyValuePair                     ReturnValue;                                       // 0x0020(0x0040)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_FrameObject_MakePropertyIntArray;
@@ -674,7 +674,7 @@ struct SSGS_FrameObject_MakePropertyObject final
 {
 public:
 	class FString                                 Name_0;                                            // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FSSGS_KeyValuePair>             objectProperties;                                  // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_KeyValuePair>             objectProperties;                                  // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	struct FSSGS_KeyValuePair                     ReturnValue;                                       // 0x0020(0x0040)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_FrameObject_MakePropertyObject;
@@ -685,7 +685,7 @@ struct SSGS_FrameObject_MakePropertyObjectArray final
 {
 public:
 	class FString                                 Name_0;                                            // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FSSGS_PropertyContainer>        Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_PropertyContainer>        Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	struct FSSGS_KeyValuePair                     ReturnValue;                                       // 0x0020(0x0040)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_FrameObject_MakePropertyObjectArray;
@@ -707,7 +707,7 @@ struct SSGS_FrameObject_MakePropertyStringArray final
 {
 public:
 	class FString                                 Name_0;                                            // 0x0000(0x0010)(Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class FString>                         Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class FString>                         Value;                                             // 0x0010(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	struct FSSGS_KeyValuePair                     ReturnValue;                                       // 0x0020(0x0040)(Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_FrameObject_MakePropertyStringArray;
@@ -1867,7 +1867,7 @@ DUMPER7_ASSERTS_SSGS_PredefinedTactilePatternFactory_pattern_tripleclick_100;
 struct SSGS_RateSpecification_MakeRangedRate final
 {
 public:
-	TArray<struct FSSGS_FrequencyRepeatLimitPair> V;                                                 // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_FrequencyRepeatLimitPair> V;                                                 // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	class USSGS_RateSpecification*                ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_RateSpecification_MakeRangedRate;
@@ -1954,7 +1954,7 @@ DUMPER7_ASSERTS_SSGS_ScreenDataSpecification_MakeImageFrameData;
 struct SSGS_ScreenDataSpecification_MakeMultiLineFrameData final
 {
 public:
-	TArray<struct FSSGS_LineData>                 lines;                                             // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_LineData>                 lines;                                             // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	struct FSSGS_FrameModifiers                   frameModifiers;                                    // 0x0010(0x0018)(Parm, NativeAccessSpecifierPublic)
 	ESSGS_EventIconId                             icon_id;                                           // 0x0028(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_29[0x7];                                       // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -2001,7 +2001,7 @@ DUMPER7_ASSERTS_SSGS_ScreenDataSpecification_MakeTextLineData;
 struct SSGS_ScreenDataSpecificationRanges_MakeScreenDataRanges final
 {
 public:
-	TArray<struct FSSGS_FrameDataRange>           datas_0;                                           // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_FrameDataRange>           datas_0;                                           // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	class USSGS_ScreenDataSpecificationRanges*    ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_ScreenDataSpecificationRanges_MakeScreenDataRanges;
@@ -2011,7 +2011,7 @@ DUMPER7_ASSERTS_SSGS_ScreenDataSpecificationRanges_MakeScreenDataRanges;
 struct SSGS_ScreenDataSpecificationStatic_MakeStaticScreenData final
 {
 public:
-	TArray<struct FSSGS_FrameData>                datas_0;                                           // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_FrameData>                datas_0;                                           // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	class USSGS_ScreenDataSpecificationStatic*    ReturnValue;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_ScreenDataSpecificationStatic_MakeStaticScreenData;
@@ -2021,7 +2021,7 @@ DUMPER7_ASSERTS_SSGS_ScreenDataSpecificationStatic_MakeStaticScreenData;
 struct SSGS_TactilePatternSpecificationRanges_MakeRangedTactilePattern final
 {
 public:
-	TArray<struct FSSGS_TactilePatternRange>      Ranges;                                            // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_TactilePatternRange>      Ranges;                                            // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	class USSGS_TactilePatternSpecificationRanges* ReturnValue;                                      // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_TactilePatternSpecificationRanges_MakeRangedTactilePattern;
@@ -2031,7 +2031,7 @@ DUMPER7_ASSERTS_SSGS_TactilePatternSpecificationRanges_MakeRangedTactilePattern;
 struct SSGS_TactilePatternSpecificationStatic_MakeStaticEmptyPattern final
 {
 public:
-	TArray<struct FSSGS_TactilePatternStatic>     ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_TactilePatternStatic>     ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_TactilePatternSpecificationStatic_MakeStaticEmptyPattern;
 
@@ -2040,7 +2040,7 @@ DUMPER7_ASSERTS_SSGS_TactilePatternSpecificationStatic_MakeStaticEmptyPattern;
 struct SSGS_TactilePatternSpecificationStatic_MakeStaticTactilePattern final
 {
 public:
-	TArray<struct FSSGS_TactilePatternStatic>     pattern;                                           // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_TactilePatternStatic>     pattern;                                           // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 	class USSGS_TactilePatternSpecificationStatic* ReturnValue;                                      // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_SSGS_TactilePatternSpecificationStatic_MakeStaticTactilePattern;

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UUMG_GatherableItemHighlight_C::ExecuteUbergraph_UMG_GatherableItemHighlight(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_GatherableItemHighlight_C", "ExecuteUbergraph_UMG_GatherableItemHighlight");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "UMG_GatherableItemHighlight_C", "ExecuteUbergraph_UMG_GatherableItemHighlight", FuncInfo);
 
 	Params::UMG_GatherableItemHighlight_C_ExecuteUbergraph_UMG_GatherableItemHighlight Parms{};
 
@@ -44,10 +42,8 @@ void UUMG_GatherableItemHighlight_C::ExecuteUbergraph_UMG_GatherableItemHighligh
 
 void UUMG_GatherableItemHighlight_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_GatherableItemHighlight_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::UMG_GatherableItemHighlight_C_Tick Parms{};
 
@@ -63,10 +59,8 @@ void UUMG_GatherableItemHighlight_C::Tick(const struct FGeometry& MyGeometry, fl
 
 void UUMG_GatherableItemHighlight_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_GatherableItemHighlight_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

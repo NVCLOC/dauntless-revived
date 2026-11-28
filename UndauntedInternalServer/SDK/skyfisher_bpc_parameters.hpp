@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "kite_struct_structs.hpp"
 #include "bait_struct_structs.hpp"
+#include "kite_struct_structs.hpp"
+#include "PlaneBounds_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "skyfish_species_enum_structs.hpp"
-#include "PlaneBounds_structs.hpp"
 #include "Archon_structs.hpp"
 
 

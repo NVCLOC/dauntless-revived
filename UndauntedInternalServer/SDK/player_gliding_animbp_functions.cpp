@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_gliding_animbp_C::ExecuteUbergraph_player_gliding_animbp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gliding_animbp_C", "ExecuteUbergraph_player_gliding_animbp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_gliding_animbp_C", "ExecuteUbergraph_player_gliding_animbp", FuncInfo);
 
 	Params::player_gliding_animbp_C_ExecuteUbergraph_player_gliding_animbp Parms{};
 
@@ -41,10 +39,8 @@ void Uplayer_gliding_animbp_C::ExecuteUbergraph_player_gliding_animbp(int32 Entr
 
 void Uplayer_gliding_animbp_C::BlueprintInitializeAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gliding_animbp_C", "BlueprintInitializeAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintInitializeAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uplayer_gliding_animbp_C::BlueprintInitializeAnimation()
 
 void Uplayer_gliding_animbp_C::BlueprintUpdateAnimation(float DeltaTimeX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gliding_animbp_C", "BlueprintUpdateAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintUpdateAnimation", FnName));
 
 	Params::player_gliding_animbp_C_BlueprintUpdateAnimation Parms{};
 
@@ -77,10 +71,8 @@ void Uplayer_gliding_animbp_C::BlueprintUpdateAnimation(float DeltaTimeX)
 
 void Uplayer_gliding_animbp_C::UpdateBlendSpaceControls(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gliding_animbp_C", "UpdateBlendSpaceControls");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBlendSpaceControls", FnName));
 
 	Params::player_gliding_animbp_C_UpdateBlendSpaceControls Parms{};
 
@@ -97,10 +89,8 @@ void Uplayer_gliding_animbp_C::UpdateBlendSpaceControls(float DeltaTime)
 
 void Uplayer_gliding_animbp_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gliding_animbp_C", "AnimGraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
 
 	Params::player_gliding_animbp_C_AnimGraph Parms{};
 

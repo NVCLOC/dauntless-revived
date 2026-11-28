@@ -12,12 +12,12 @@
 
 #include "CoreUObject_structs.hpp"
 #include "LocalizationFramework_structs.hpp"
+#include "emitter_options_struct_structs.hpp"
+#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "emitter_options_array_struct_structs.hpp"
-#include "Archon_structs.hpp"
-#include "element_emitter_struct_structs.hpp"
-#include "emitter_options_struct_structs.hpp"
 #include "Struct_ElementToVector_structs.hpp"
+#include "element_emitter_struct_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -34,9 +34,9 @@ public:
 	class USkeletalMeshComponent*                 K2Node_Event_RootWeaponMesh;                       // 0x0010(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_Event_InCombat;                             // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UPoseableMeshComponent*>         K2Node_Event_PartMeshComponents;                   // 0x0020(0x0010)(ConstParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<struct FEquippedWeaponPartData>        K2Node_Event_EquippedWeaponParts;                  // 0x0030(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<class FString>                         K2Node_Event_Parts;                                // 0x0040(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UPoseableMeshComponent*>         K2Node_Event_PartMeshComponents;                   // 0x0020(0x0010)(ConstParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	TArray<struct FEquippedWeaponPartData>        K2Node_Event_EquippedWeaponParts;                  // 0x0030(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
+	TArray<class FString>                         K2Node_Event_Parts;                                // 0x0040(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class AActor*                                 CallFunc_GetOwner_ReturnValue;                     // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonWeapon*                          CallFunc_GetWeapon_ReturnValue;                    // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 CallFunc_GetOwner_ReturnValue_1;                   // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -98,7 +98,7 @@ DUMPER7_ASSERTS_weapon_part_base_bpc_C_ActivateWeaponPartGameplay;
 struct weapon_part_base_bpc_C_LoadMeshAssetsByStringArray final
 {
 public:
-	TArray<class FString>                         Parts;                                             // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         Parts;                                             // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_weapon_part_base_bpc_C_LoadMeshAssetsByStringArray;
 
@@ -107,7 +107,7 @@ DUMPER7_ASSERTS_weapon_part_base_bpc_C_LoadMeshAssetsByStringArray;
 struct weapon_part_base_bpc_C_LoadMeshAssets final
 {
 public:
-	TArray<struct FEquippedWeaponPartData>        EquippedWeaponParts;                               // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FEquippedWeaponPartData>        EquippedWeaponParts;                               // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_weapon_part_base_bpc_C_LoadMeshAssets;
 
@@ -122,17 +122,17 @@ public:
 	class USkeletalMeshComponent*                 RootWeaponMesh;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          InCombat;                                          // 0x0018(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UPoseableMeshComponent*>         PartMeshComponents;                                // 0x0020(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UPoseableMeshComponent*>         PartMeshComponents;                                // 0x0020(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 };
 DUMPER7_ASSERTS_weapon_part_base_bpc_C_ExternalUpdateMeshes;
 
 // Function weapon_part_base_bpc.weapon_part_base_bpc_C.SetWeaponPartData
-// 0x05E8 (0x05E8 - 0x0000)
+// 0x05C8 (0x05C8 - 0x0000)
 struct weapon_part_base_bpc_C_SetWeaponPartData final
 {
 public:
 	class FString                                 WeaponPartID_0;                                    // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	struct FPlayFabWeaponPartCatalogTableData     WeaponPartData_0;                                  // 0x0010(0x05D8)(BlueprintVisible, BlueprintReadOnly, Parm)
+	struct FPlayFabWeaponPartCatalogTableData     WeaponPartData_0;                                  // 0x0010(0x05B8)(BlueprintVisible, BlueprintReadOnly, Parm)
 };
 DUMPER7_ASSERTS_weapon_part_base_bpc_C_SetWeaponPartData;
 
@@ -161,7 +161,7 @@ public:
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x0038(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0050(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0050(0x0010)(ZeroConstructor, ReferenceParm)
 	EArchonElementType                            CallFunc_GetWeaponElement_ElementType;             // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EArchonElementType                            CallFunc_GetWeaponElement_ElementType_1;           // 0x0061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_62[0x2];                                       // 0x0062(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
@@ -182,7 +182,7 @@ public:
 	struct Felement_emitter_struct                CallFunc_Map_Find_Value;                           // 0x00E0(0x0058)(HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0138(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_139[0x7];                                      // 0x0139(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Femitter_options_array_struct          CallFunc_Map_Find_Value_1;                         // 0x0140(0x0010)(HasGetValueTypeHash)
+	struct Femitter_options_array_struct          CallFunc_Map_Find_Value_1;                         // 0x0140(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue_1;                   // 0x0150(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_151[0x3];                                      // 0x0151(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0154(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -278,12 +278,12 @@ public:
 DUMPER7_ASSERTS_weapon_part_base_bpc_C_GetPresentationInfo;
 
 // Function weapon_part_base_bpc.weapon_part_base_bpc_C.GetWeaponPartData
-// 0x05E8 (0x05E8 - 0x0000)
+// 0x05C8 (0x05C8 - 0x0000)
 struct weapon_part_base_bpc_C_GetWeaponPartData final
 {
 public:
 	class FString                                 WeaponPartID_0;                                    // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
-	struct FPlayFabWeaponPartCatalogTableData     WeaponPartData_0;                                  // 0x0010(0x05D8)(Parm, OutParm)
+	struct FPlayFabWeaponPartCatalogTableData     WeaponPartData_0;                                  // 0x0010(0x05B8)(Parm, OutParm)
 };
 DUMPER7_ASSERTS_weapon_part_base_bpc_C_GetWeaponPartData;
 

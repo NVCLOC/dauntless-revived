@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uweapon_meter_bpc_C::ExecuteUbergraph_weapon_meter_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "ExecuteUbergraph_weapon_meter_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "weapon_meter_bpc_C", "ExecuteUbergraph_weapon_meter_bpc", FuncInfo);
 
 	Params::weapon_meter_bpc_C_ExecuteUbergraph_weapon_meter_bpc Parms{};
 
@@ -45,10 +43,8 @@ void Uweapon_meter_bpc_C::ExecuteUbergraph_weapon_meter_bpc(int32 EntryPoint)
 
 void Uweapon_meter_bpc_C::IncreaseMeter(float AmountToIncrease, bool ApplyAsScaledValue, const struct FGameplayCueParameters& Parameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "IncreaseMeter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IncreaseMeter", FnName));
 
 	Params::weapon_meter_bpc_C_IncreaseMeter Parms{};
 
@@ -65,10 +61,8 @@ void Uweapon_meter_bpc_C::IncreaseMeter(float AmountToIncrease, bool ApplyAsScal
 
 void Uweapon_meter_bpc_C::StopMeterDecay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "StopMeterDecay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopMeterDecay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -81,10 +75,8 @@ void Uweapon_meter_bpc_C::StopMeterDecay()
 
 void Uweapon_meter_bpc_C::StartMeterDecay(float DecayRate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "StartMeterDecay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartMeterDecay", FnName));
 
 	Params::weapon_meter_bpc_C_StartMeterDecay Parms{};
 
@@ -101,10 +93,8 @@ void Uweapon_meter_bpc_C::StartMeterDecay(float DecayRate)
 
 void Uweapon_meter_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::weapon_meter_bpc_C_ReceiveTick Parms{};
 
@@ -123,10 +113,8 @@ void Uweapon_meter_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uweapon_meter_bpc_C::Auth_IncreaseMeter(float AmountToIncrease, bool ApplyAsScaledValue, const struct FGameplayCueParameters& GameplayCueParameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "Auth_IncreaseMeter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Auth_IncreaseMeter", FnName));
 
 	Params::weapon_meter_bpc_C_Auth_IncreaseMeter Parms{};
 
@@ -145,10 +133,8 @@ void Uweapon_meter_bpc_C::Auth_IncreaseMeter(float AmountToIncrease, bool ApplyA
 
 void Uweapon_meter_bpc_C::SetMeterGainEnabled(bool MeterGainEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "SetMeterGainEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMeterGainEnabled", FnName));
 
 	Params::weapon_meter_bpc_C_SetMeterGainEnabled Parms{};
 
@@ -165,10 +151,8 @@ void Uweapon_meter_bpc_C::SetMeterGainEnabled(bool MeterGainEnabled)
 
 void Uweapon_meter_bpc_C::SetMeterDecaying(bool MeterDecaying)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "SetMeterDecaying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMeterDecaying", FnName));
 
 	Params::weapon_meter_bpc_C_SetMeterDecaying Parms{};
 
@@ -185,10 +169,8 @@ void Uweapon_meter_bpc_C::SetMeterDecaying(bool MeterDecaying)
 
 void Uweapon_meter_bpc_C::DecreaseMeter(float AmountToDecreaseBy)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "DecreaseMeter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DecreaseMeter", FnName));
 
 	Params::weapon_meter_bpc_C_DecreaseMeter Parms{};
 
@@ -205,10 +187,8 @@ void Uweapon_meter_bpc_C::DecreaseMeter(float AmountToDecreaseBy)
 
 void Uweapon_meter_bpc_C::SetCurrentMeter(float NewMeterAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "SetCurrentMeter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCurrentMeter", FnName));
 
 	Params::weapon_meter_bpc_C_SetCurrentMeter Parms{};
 
@@ -223,10 +203,8 @@ void Uweapon_meter_bpc_C::SetCurrentMeter(float NewMeterAmount)
 
 void Uweapon_meter_bpc_C::FillMeter()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "FillMeter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FillMeter", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -239,10 +217,8 @@ void Uweapon_meter_bpc_C::FillMeter()
 
 void Uweapon_meter_bpc_C::SetDecayRate(float MeterDecayRate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "SetDecayRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDecayRate", FnName));
 
 	Params::weapon_meter_bpc_C_SetDecayRate Parms{};
 
@@ -259,10 +235,8 @@ void Uweapon_meter_bpc_C::SetDecayRate(float MeterDecayRate)
 
 void Uweapon_meter_bpc_C::Auth_DecayMeter(float DecayRate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "Auth_DecayMeter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Auth_DecayMeter", FnName));
 
 	Params::weapon_meter_bpc_C_Auth_DecayMeter Parms{};
 
@@ -279,10 +253,8 @@ void Uweapon_meter_bpc_C::Auth_DecayMeter(float DecayRate)
 
 void Uweapon_meter_bpc_C::GetIsMeterDecaying(bool* IsMeterDecaying)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "GetIsMeterDecaying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsMeterDecaying", FnName));
 
 	Params::weapon_meter_bpc_C_GetIsMeterDecaying Parms{};
 
@@ -298,10 +270,8 @@ void Uweapon_meter_bpc_C::GetIsMeterDecaying(bool* IsMeterDecaying)
 
 void Uweapon_meter_bpc_C::EmptyMeter()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "EmptyMeter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EmptyMeter", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -314,10 +284,8 @@ void Uweapon_meter_bpc_C::EmptyMeter()
 
 void Uweapon_meter_bpc_C::GetCurrentMeter(float* CurrentMeterAmount) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "GetCurrentMeter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentMeter", FnName));
 
 	Params::weapon_meter_bpc_C_GetCurrentMeter Parms{};
 
@@ -335,10 +303,8 @@ void Uweapon_meter_bpc_C::GetCurrentMeter(float* CurrentMeterAmount) const
 
 void Uweapon_meter_bpc_C::GetCharacterOwner(class AArchonCharacter** CharacterOwner) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "GetCharacterOwner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCharacterOwner", FnName));
 
 	Params::weapon_meter_bpc_C_GetCharacterOwner Parms{};
 
@@ -356,10 +322,8 @@ void Uweapon_meter_bpc_C::GetCharacterOwner(class AArchonCharacter** CharacterOw
 
 void Uweapon_meter_bpc_C::GetMeterPercent(float* PercentMeter) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "GetMeterPercent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeterPercent", FnName));
 
 	Params::weapon_meter_bpc_C_GetMeterPercent Parms{};
 
@@ -377,10 +341,8 @@ void Uweapon_meter_bpc_C::GetMeterPercent(float* PercentMeter) const
 
 void Uweapon_meter_bpc_C::IsMeterFull(bool* MeterIsFull) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "IsMeterFull");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsMeterFull", FnName));
 
 	Params::weapon_meter_bpc_C_IsMeterFull Parms{};
 
@@ -398,10 +360,8 @@ void Uweapon_meter_bpc_C::IsMeterFull(bool* MeterIsFull) const
 
 void Uweapon_meter_bpc_C::GetMaxMeter(float* MaxMeter) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_meter_bpc_C", "GetMaxMeter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaxMeter", FnName));
 
 	Params::weapon_meter_bpc_C_GetMaxMeter Parms{};
 

@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "AkAudio_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -41,7 +41,7 @@ public:
 	class FText                                   CallFunc_TextToLower_ReturnValue;                  // 0x0278(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x0290(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_2;            // 0x02D0(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0310(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0310(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0320(0x0018)()
 };
 DUMPER7_ASSERTS_huntpass_welcome_bpw_C_ExecuteUbergraph_huntpass_welcome_bpw;

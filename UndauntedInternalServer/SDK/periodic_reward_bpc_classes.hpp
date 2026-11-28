@@ -24,7 +24,7 @@ class Uperiodic_reward_bpc_C final : public UActorComponent
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class Ucooldown_bpc_C*                        CooldownComponent;                                 // 0x00B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fperiodic_reward_entry>         Rules;                                             // 0x00C0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fperiodic_reward_entry>         Rules;                                             // 0x00C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          Debug;                                             // 0x00D0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:

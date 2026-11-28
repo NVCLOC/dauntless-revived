@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubanner_plant_ab_C::ExecuteUbergraph_banner_plant_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "ExecuteUbergraph_banner_plant_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "banner_plant_ab_C", "ExecuteUbergraph_banner_plant_ab", FuncInfo);
 
 	Params::banner_plant_ab_C_ExecuteUbergraph_banner_plant_ab Parms{};
 
@@ -41,10 +39,8 @@ void Ubanner_plant_ab_C::ExecuteUbergraph_banner_plant_ab(int32 EntryPoint)
 
 void Ubanner_plant_ab_C::K2_ActivateAbility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "K2_ActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ubanner_plant_ab_C::K2_ActivateAbility()
 
 void Ubanner_plant_ab_C::OnAnimInterrupted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "OnAnimInterrupted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimInterrupted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Ubanner_plant_ab_C::OnAnimInterrupted()
 
 void Ubanner_plant_ab_C::OnCompleted_694552184707FA54A89019A60BF2ED0A()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "OnCompleted_694552184707FA54A89019A60BF2ED0A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCompleted_694552184707FA54A89019A60BF2ED0A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Ubanner_plant_ab_C::OnCompleted_694552184707FA54A89019A60BF2ED0A()
 
 void Ubanner_plant_ab_C::OnBlendOut_694552184707FA54A89019A60BF2ED0A()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "OnBlendOut_694552184707FA54A89019A60BF2ED0A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBlendOut_694552184707FA54A89019A60BF2ED0A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Ubanner_plant_ab_C::OnBlendOut_694552184707FA54A89019A60BF2ED0A()
 
 void Ubanner_plant_ab_C::OnInterrupted_694552184707FA54A89019A60BF2ED0A()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "OnInterrupted_694552184707FA54A89019A60BF2ED0A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInterrupted_694552184707FA54A89019A60BF2ED0A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Ubanner_plant_ab_C::OnInterrupted_694552184707FA54A89019A60BF2ED0A()
 
 void Ubanner_plant_ab_C::OnCancelled_694552184707FA54A89019A60BF2ED0A()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "OnCancelled_694552184707FA54A89019A60BF2ED0A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCancelled_694552184707FA54A89019A60BF2ED0A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +113,8 @@ void Ubanner_plant_ab_C::OnCancelled_694552184707FA54A89019A60BF2ED0A()
 
 void Ubanner_plant_ab_C::OnLoaded_4614AC24450C5A4181285C8787F0B689(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "OnLoaded_4614AC24450C5A4181285C8787F0B689");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_4614AC24450C5A4181285C8787F0B689", FnName));
 
 	Params::banner_plant_ab_C_OnLoaded_4614AC24450C5A4181285C8787F0B689 Parms{};
 
@@ -147,10 +131,8 @@ void Ubanner_plant_ab_C::OnLoaded_4614AC24450C5A4181285C8787F0B689(class UObject
 
 void Ubanner_plant_ab_C::Success_9FD3B0874A8C6B360BAF96AF82290913(class AActor* SpawnedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "Success_9FD3B0874A8C6B360BAF96AF82290913");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Success_9FD3B0874A8C6B360BAF96AF82290913", FnName));
 
 	Params::banner_plant_ab_C_Success_9FD3B0874A8C6B360BAF96AF82290913 Parms{};
 
@@ -167,10 +149,8 @@ void Ubanner_plant_ab_C::Success_9FD3B0874A8C6B360BAF96AF82290913(class AActor* 
 
 void Ubanner_plant_ab_C::DidNotSpawn_9FD3B0874A8C6B360BAF96AF82290913(class AActor* SpawnedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "DidNotSpawn_9FD3B0874A8C6B360BAF96AF82290913");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DidNotSpawn_9FD3B0874A8C6B360BAF96AF82290913", FnName));
 
 	Params::banner_plant_ab_C_DidNotSpawn_9FD3B0874A8C6B360BAF96AF82290913 Parms{};
 
@@ -185,10 +165,8 @@ void Ubanner_plant_ab_C::DidNotSpawn_9FD3B0874A8C6B360BAF96AF82290913(class AAct
 
 void Ubanner_plant_ab_C::DestroyActiveBanner()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "DestroyActiveBanner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyActiveBanner", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -203,10 +181,8 @@ void Ubanner_plant_ab_C::DestroyActiveBanner()
 
 bool Ubanner_plant_ab_C::K2_CanActivateAbility(const struct FGameplayAbilityActorInfo& ActorInfo, struct FGameplayTagContainer* RelevantTags) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_plant_ab_C", "K2_CanActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_CanActivateAbility", FnName));
 
 	Params::banner_plant_ab_C_K2_CanActivateAbility Parms{};
 

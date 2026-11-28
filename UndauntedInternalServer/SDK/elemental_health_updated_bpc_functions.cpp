@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function elemental_health_updated_bpc.elemental_health_updated_bpc_C.ExecuteUbergraph_elemental_health_updated_bpc
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uelemental_health_updated_bpc_C::ExecuteUbergraph_elemental_health_updated_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "ExecuteUbergraph_elemental_health_updated_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "elemental_health_updated_bpc_C", "ExecuteUbergraph_elemental_health_updated_bpc", FuncInfo);
 
 	Params::elemental_health_updated_bpc_C_ExecuteUbergraph_elemental_health_updated_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uelemental_health_updated_bpc_C::ExecuteUbergraph_elemental_health_updated_
 
 void Uelemental_health_updated_bpc_C::MultiDeactivateCloseToProc(EArchonElementType Element)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "MultiDeactivateCloseToProc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiDeactivateCloseToProc", FnName));
 
 	Params::elemental_health_updated_bpc_C_MultiDeactivateCloseToProc Parms{};
 
@@ -63,10 +59,8 @@ void Uelemental_health_updated_bpc_C::MultiDeactivateCloseToProc(EArchonElementT
 
 void Uelemental_health_updated_bpc_C::MultiActivateCloseToProc(EArchonElementType Element)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "MultiActivateCloseToProc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiActivateCloseToProc", FnName));
 
 	Params::elemental_health_updated_bpc_C_MultiActivateCloseToProc Parms{};
 
@@ -83,10 +77,8 @@ void Uelemental_health_updated_bpc_C::MultiActivateCloseToProc(EArchonElementTyp
 
 void Uelemental_health_updated_bpc_C::MultiMoveToNextStage(EArchonElementType NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "MultiMoveToNextStage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiMoveToNextStage", FnName));
 
 	Params::elemental_health_updated_bpc_C_MultiMoveToNextStage Parms{};
 
@@ -104,10 +96,8 @@ void Uelemental_health_updated_bpc_C::MultiMoveToNextStage(EArchonElementType Ne
 
 void Uelemental_health_updated_bpc_C::OnComponentActivate(class UActorComponent* Component, bool bReset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "OnComponentActivate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComponentActivate", FnName));
 
 	Params::elemental_health_updated_bpc_C_OnComponentActivate Parms{};
 
@@ -123,10 +113,8 @@ void Uelemental_health_updated_bpc_C::OnComponentActivate(class UActorComponent*
 
 void Uelemental_health_updated_bpc_C::MultiShowElementalHealth()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "MultiShowElementalHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiShowElementalHealth", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +127,8 @@ void Uelemental_health_updated_bpc_C::MultiShowElementalHealth()
 
 void Uelemental_health_updated_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::elemental_health_updated_bpc_C_ReceiveTick Parms{};
 
@@ -157,10 +143,8 @@ void Uelemental_health_updated_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uelemental_health_updated_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -178,10 +162,8 @@ void Uelemental_health_updated_bpc_C::ReceiveBeginPlay()
 
 void Uelemental_health_updated_bpc_C::AuthTryAddElementalDamage(class AActor* Instigator, class AMonsterPartActor* PartDamaged, const struct FDamageEventData& DamageEventData, const struct FGameplayTagContainer& DamageEventTags, bool HasHitResult, const struct FHitResult& HitResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "AuthTryAddElementalDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthTryAddElementalDamage", FnName));
 
 	Params::elemental_health_updated_bpc_C_AuthTryAddElementalDamage Parms{};
 
@@ -201,10 +183,8 @@ void Uelemental_health_updated_bpc_C::AuthTryAddElementalDamage(class AActor* In
 
 void Uelemental_health_updated_bpc_C::CreateSpecHandles()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "CreateSpecHandles");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateSpecHandles", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -222,10 +202,8 @@ void Uelemental_health_updated_bpc_C::CreateSpecHandles()
 
 void Uelemental_health_updated_bpc_C::AuthHandleApplyStatus(class AActor* Instigator, EArchonElementType Element, class AMonsterPartActor* PartDamaged, bool HasHitResult, const struct FHitResult& HitResult, const struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "AuthHandleApplyStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthHandleApplyStatus", FnName));
 
 	Params::elemental_health_updated_bpc_C_AuthHandleApplyStatus Parms{};
 
@@ -247,10 +225,8 @@ void Uelemental_health_updated_bpc_C::AuthHandleApplyStatus(class AActor* Instig
 
 void Uelemental_health_updated_bpc_C::AuthProcessDebuffStates(class FName DebuffObjectName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "AuthProcessDebuffStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthProcessDebuffStates", FnName));
 
 	Params::elemental_health_updated_bpc_C_AuthProcessDebuffStates Parms{};
 
@@ -267,10 +243,8 @@ void Uelemental_health_updated_bpc_C::AuthProcessDebuffStates(class FName Debuff
 
 void Uelemental_health_updated_bpc_C::MoveToNextStage(EArchonElementType Element)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "MoveToNextStage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MoveToNextStage", FnName));
 
 	Params::elemental_health_updated_bpc_C_MoveToNextStage Parms{};
 
@@ -288,10 +262,8 @@ void Uelemental_health_updated_bpc_C::MoveToNextStage(EArchonElementType Element
 
 void Uelemental_health_updated_bpc_C::InitializeHealth(EArchonElementType Element, int32 Stage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "InitializeHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeHealth", FnName));
 
 	Params::elemental_health_updated_bpc_C_InitializeHealth Parms{};
 
@@ -310,10 +282,8 @@ void Uelemental_health_updated_bpc_C::InitializeHealth(EArchonElementType Elemen
 
 void Uelemental_health_updated_bpc_C::GetCurrentStage(EArchonElementType Element, int32* Stage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "GetCurrentStage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentStage", FnName));
 
 	Params::elemental_health_updated_bpc_C_GetCurrentStage Parms{};
 
@@ -331,10 +301,8 @@ void Uelemental_health_updated_bpc_C::GetCurrentStage(EArchonElementType Element
 
 void Uelemental_health_updated_bpc_C::AuthCheckCloseToProc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "AuthCheckCloseToProc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthCheckCloseToProc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -348,10 +316,8 @@ void Uelemental_health_updated_bpc_C::AuthCheckCloseToProc()
 
 void Uelemental_health_updated_bpc_C::GetTimeBeforeRegen(EArchonElementType Element, float* Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "GetTimeBeforeRegen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTimeBeforeRegen", FnName));
 
 	Params::elemental_health_updated_bpc_C_GetTimeBeforeRegen Parms{};
 
@@ -375,10 +341,8 @@ void Uelemental_health_updated_bpc_C::GetTimeBeforeRegen(EArchonElementType Elem
 
 void Uelemental_health_updated_bpc_C::CheckForExplicitElementalOverride(class AActor* Actor, const struct FGameplayTagContainer& TagContainer, EArchonElementType InnateElementType, bool* Override, EArchonElementType* ElementType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "CheckForExplicitElementalOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckForExplicitElementalOverride", FnName));
 
 	Params::elemental_health_updated_bpc_C_CheckForExplicitElementalOverride Parms{};
 
@@ -404,10 +368,8 @@ void Uelemental_health_updated_bpc_C::CheckForExplicitElementalOverride(class AA
 
 void Uelemental_health_updated_bpc_C::DetermineExplicitElementalOverride(const struct FGameplayTagContainer& TagContainer, EArchonElementType* ElementType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "DetermineExplicitElementalOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DetermineExplicitElementalOverride", FnName));
 
 	Params::elemental_health_updated_bpc_C_DetermineExplicitElementalOverride Parms{};
 
@@ -430,10 +392,8 @@ void Uelemental_health_updated_bpc_C::DetermineExplicitElementalOverride(const s
 
 void Uelemental_health_updated_bpc_C::CalcMaxElementalHealthForPlayerCount(EArchonElementType Element, int32 Player_Count, int32 Stage, float* Max_Elemental_Health)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "CalcMaxElementalHealthForPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalcMaxElementalHealthForPlayerCount", FnName));
 
 	Params::elemental_health_updated_bpc_C_CalcMaxElementalHealthForPlayerCount Parms{};
 
@@ -456,10 +416,8 @@ void Uelemental_health_updated_bpc_C::CalcMaxElementalHealthForPlayerCount(EArch
 
 void Uelemental_health_updated_bpc_C::RetroactivelyAdjustElementHealthForPlayerCount(EArchonElementType Element, int32 Player_Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "RetroactivelyAdjustElementHealthForPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RetroactivelyAdjustElementHealthForPlayerCount", FnName));
 
 	Params::elemental_health_updated_bpc_C_RetroactivelyAdjustElementHealthForPlayerCount Parms{};
 
@@ -471,16 +429,14 @@ void Uelemental_health_updated_bpc_C::RetroactivelyAdjustElementHealthForPlayerC
 
 
 // Function elemental_health_updated_bpc.elemental_health_updated_bpc_C.RetroactivelyAdjustHealthForPlayerCount
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32                                   Player_Count                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uelemental_health_updated_bpc_C::RetroactivelyAdjustHealthForPlayerCount(int32 Player_Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "RetroactivelyAdjustHealthForPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RetroactivelyAdjustHealthForPlayerCount", FnName));
 
 	Params::elemental_health_updated_bpc_C_RetroactivelyAdjustHealthForPlayerCount Parms{};
 
@@ -503,10 +459,8 @@ void Uelemental_health_updated_bpc_C::RetroactivelyAdjustHealthForPlayerCount(in
 
 void Uelemental_health_updated_bpc_C::AuthApplyElementalDamage(const EArchonElementType ElementalType, float DamageAmount, class AActor* Instigator, class AMonsterPartActor* PartDamaged, bool HasHitResult, const struct FHitResult& HitResult, const struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "AuthApplyElementalDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthApplyElementalDamage", FnName));
 
 	Params::elemental_health_updated_bpc_C_AuthApplyElementalDamage Parms{};
 
@@ -527,10 +481,8 @@ void Uelemental_health_updated_bpc_C::AuthApplyElementalDamage(const EArchonElem
 
 void Uelemental_health_updated_bpc_C::InitializeNativeData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("elemental_health_updated_bpc_C", "InitializeNativeData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeNativeData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -32,8 +32,8 @@ public:
 	struct FVector                                TraceEndLocationCS;                                // 0x0054(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TraceRadius;                                       // 0x0060(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_64[0x4];                                       // 0x0064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<EObjectTypeQuery>                      TraceObjects;                                      // 0x0068(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UClass*>                         TraceFilters;                                      // 0x0078(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<EObjectTypeQuery>                      TraceObjects;                                      // 0x0068(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UClass*>                         TraceFilters;                                      // 0x0078(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          bTraceComplex;                                     // 0x0088(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 public:

@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
+#include "spawnedactor_manager_info_structs.hpp"
+#include "update_max_actors_strategy_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "spawnedactor_manager_info_structs.hpp"
 #include "spawnedactor_type_to_list_structs.hpp"
 #include "too_many_actors_strategy_structs.hpp"
-#include "update_max_actors_strategy_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -26,11 +26,11 @@ class Uspawnedactor_manager_bpc_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<struct Fspawnedactor_type_to_list>     Actors;                                            // 0x00B8(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fspawnedactor_type_to_list>     Actors;                                            // 0x00B8(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance)
 	int32                                         L_Index;                                           // 0x00C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_CC[0x4];                                       // 0x00CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fspawnedactor_manager_info>     ActorData;                                         // 0x00D0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class AActor*>                         L_Actors;                                          // 0x00E0(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fspawnedactor_manager_info>     ActorData;                                         // 0x00D0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class AActor*>                         L_Actors;                                          // 0x00E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	class FString                                 L_String;                                          // 0x00F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
 	bool                                          DebugMode;                                         // 0x0100(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_101[0x7];                                      // 0x0101(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -38,7 +38,7 @@ public:
 	bool                                          TrackActorsNotDefinedInActorData;                  // 0x0118(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          SpawnTagRules;                                     // 0x0119(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_11A[0x6];                                      // 0x011A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class FName, int32>                      SpawnPools;                                        // 0x0120(0x0050)(Edit, BlueprintVisible)
+	TMap<class FName, int32>                      SpawnPools;                                        // 0x0120(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          CleanupActorsWhenIAmDestroyed;                     // 0x0170(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 public:

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntpass_rewards_popup_bpw_C::ExecuteUbergraph_huntpass_rewards_popup_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_rewards_popup_bpw_C", "ExecuteUbergraph_huntpass_rewards_popup_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_rewards_popup_bpw_C", "ExecuteUbergraph_huntpass_rewards_popup_bpw", FuncInfo);
 
 	Params::huntpass_rewards_popup_bpw_C_ExecuteUbergraph_huntpass_rewards_popup_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uhuntpass_rewards_popup_bpw_C::ExecuteUbergraph_huntpass_rewards_popup_bpw(
 
 void Uhuntpass_rewards_popup_bpw_C::OnUpdateRewardsPanel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_rewards_popup_bpw_C", "OnUpdateRewardsPanel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateRewardsPanel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uhuntpass_rewards_popup_bpw_C::OnUpdateRewardsPanel()
 
 void Uhuntpass_rewards_popup_bpw_C::BndEvt__ClaimButton2_K2Node_ComponentBoundEvent_2_Button_Clicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_rewards_popup_bpw_C", "BndEvt__ClaimButton2_K2Node_ComponentBoundEvent_2_Button Clicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ClaimButton2_K2Node_ComponentBoundEvent_2_Button Clicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uhuntpass_rewards_popup_bpw_C::BndEvt__ClaimButton2_K2Node_ComponentBoundEv
 
 void Uhuntpass_rewards_popup_bpw_C::BndEvt__EliteUpgradeButton_K2Node_ComponentBoundEvent_1_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_rewards_popup_bpw_C", "BndEvt__EliteUpgradeButton_K2Node_ComponentBoundEvent_1_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__EliteUpgradeButton_K2Node_ComponentBoundEvent_1_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::huntpass_rewards_popup_bpw_C_BndEvt__EliteUpgradeButton_K2Node_ComponentBoundEvent_1_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -91,10 +83,8 @@ void Uhuntpass_rewards_popup_bpw_C::BndEvt__EliteUpgradeButton_K2Node_ComponentB
 
 void Uhuntpass_rewards_popup_bpw_C::BndEvt__ClaimButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_rewards_popup_bpw_C", "BndEvt__ClaimButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ClaimButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::huntpass_rewards_popup_bpw_C_BndEvt__ClaimButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -112,10 +102,8 @@ void Uhuntpass_rewards_popup_bpw_C::BndEvt__ClaimButton_K2Node_ComponentBoundEve
 
 void Uhuntpass_rewards_popup_bpw_C::SidePageButtonClicked(class UArchonPaginationWidget* PaginationWidget, bool bIsLeftButtonPressed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_rewards_popup_bpw_C", "SidePageButtonClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SidePageButtonClicked", FnName));
 
 	Params::huntpass_rewards_popup_bpw_C_SidePageButtonClicked Parms{};
 
@@ -131,10 +119,8 @@ void Uhuntpass_rewards_popup_bpw_C::SidePageButtonClicked(class UArchonPaginatio
 
 void Uhuntpass_rewards_popup_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_rewards_popup_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -147,10 +133,8 @@ void Uhuntpass_rewards_popup_bpw_C::Construct()
 
 class UWidget* Uhuntpass_rewards_popup_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_rewards_popup_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::huntpass_rewards_popup_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -165,10 +149,8 @@ class UWidget* Uhuntpass_rewards_popup_bpw_C::GetDefaultFocusedWidget()
 
 void Uhuntpass_rewards_popup_bpw_C::UpdateData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_rewards_popup_bpw_C", "UpdateData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 class UAnimationDataSourceRegistry final : public UObject
 {
 public:
-	TMap<class FName, TWeakObjectPtr<class UObject>> DataSources;                                    // 0x0028(0x0050)(Transient, UObjectWrapper, NativeAccessSpecifierPrivate)
+	TMap<class FName, class UObject*>             DataSources;                                       // 0x0028(0x0050)(ZeroConstructor, NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()

@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "GameplayAbilities_structs.hpp"
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -60,7 +60,7 @@ public:
 	class AController*                            K2Node_Event_InstigatedBy;                         // 0x0170(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 K2Node_Event_DamageCauser;                         // 0x0178(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FArchonAbilityDamageInfo               K2Node_Event_DamageInfo;                           // 0x0180(0x00E8)(ConstParm)
-	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0268(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0268(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FHitResult                             CallFunc_LineTraceSingle_OutHit;                   // 0x0278(0x0098)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	bool                                          CallFunc_LineTraceSingle_ReturnValue;              // 0x0310(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_BreakHitResult_bBlockingHit;              // 0x0311(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

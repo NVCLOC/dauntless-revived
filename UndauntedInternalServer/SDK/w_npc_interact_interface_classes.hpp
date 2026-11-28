@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass w_npc_interact_interface.w_npc_interact_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iw_npc_interact_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iw_npc_interact_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void NPCInteractInitialize(class Avendor_interactive_bp_C* Vendor, EScreenAccessButtonSubType SubType);
 

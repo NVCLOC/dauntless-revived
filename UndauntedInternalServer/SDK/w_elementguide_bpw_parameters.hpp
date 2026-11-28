@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "behemoth_metadata_structs.hpp"
+#include "LoadoutStatTypes_structs.hpp"
+#include "Archon_structs.hpp"
 #include "LoadoutStat_Type_struct_structs.hpp"
 #include "element_float_pair_structs.hpp"
-#include "LoadoutStatTypes_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -44,7 +44,7 @@ public:
 	int32                                         Temp_int_Array_Index_Variable_2;                   // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                K2Node_CustomEvent_Loaded_1;                       // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x0068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_74[0x4];                                       // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -61,7 +61,7 @@ public:
 	uint8                                         Pad_F5[0x3];                                       // 0x00F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_2;                 // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_FC[0x4];                                       // 0x00FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames_1;       // 0x0100(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames_1;       // 0x0100(0x0010)(ZeroConstructor, ReferenceParm)
 	class FName                                   CallFunc_Array_Get_Item_1;                         // 0x0110(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0118(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_11C[0x4];                                      // 0x011C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -96,9 +96,9 @@ public:
 	bool                                          CallFunc_GetResistsForResistPowerType_CustomResists_SetByHand_; // 0x0470(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_471[0x7];                                      // 0x0471(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UArchonGlobalUI*                        CallFunc_GetArchonGlobalUI_ReturnValue_1;          // 0x0478(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Felement_float_pair>            CallFunc_BuildElementalFloatArray_ElementalFloatArray; // 0x0480(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Felement_float_pair>            CallFunc_BuildElementalFloatArray_ElementalFloatArray; // 0x0480(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_GetElementTypeDisplayName_ReturnValue_1;  // 0x0490(0x0018)()
-	TArray<struct Felement_float_pair>            CallFunc_SortElementFloatPairs_SortedElementFloatPairs; // 0x04A8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Felement_float_pair>            CallFunc_SortElementFloatPairs_SortedElementFloatPairs; // 0x04A8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_TextToUpper_ReturnValue_1;                // 0x04B8(0x0018)()
 	struct Felement_float_pair                    CallFunc_Array_Get_Item_2;                         // 0x04D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x04D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -189,7 +189,7 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0668(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_669[0x7];                                      // 0x0669(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UHuntCatalog*                           CallFunc_GetHunts_ReturnValue_1;                   // 0x0670(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           CallFunc_GetUnlockedMatchmakingOptions_ReturnValue; // 0x0678(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetUnlockedMatchmakingOptions_ReturnValue; // 0x0678(0x0010)(ZeroConstructor, ReferenceParm)
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue_1;          // 0x0688(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x0690(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct Fbehemoth_metadata                     CallFunc_GetDataTableRowFromName_OutRow_1;         // 0x0698(0x0200)(HasGetValueTypeHash)

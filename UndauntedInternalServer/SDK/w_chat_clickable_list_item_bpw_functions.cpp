@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_chat_clickable_list_item_bpw_C::ExecuteUbergraph_w_chat_clickable_list_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_clickable_list_item_bpw_C", "ExecuteUbergraph_w_chat_clickable_list_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_chat_clickable_list_item_bpw_C", "ExecuteUbergraph_w_chat_clickable_list_item_bpw", FuncInfo);
 
 	Params::w_chat_clickable_list_item_bpw_C_ExecuteUbergraph_w_chat_clickable_list_item_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_chat_clickable_list_item_bpw_C::ExecuteUbergraph_w_chat_clickable_list_i
 
 void Uw_chat_clickable_list_item_bpw_C::BndEvt__UserButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_clickable_list_item_bpw_C", "BndEvt__UserButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__UserButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_chat_clickable_list_item_bpw_C::BndEvt__UserButton_K2Node_ComponentBound
 
 void Uw_chat_clickable_list_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_clickable_list_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -73,10 +67,8 @@ void Uw_chat_clickable_list_item_bpw_C::Construct()
 
 struct FEventReply Uw_chat_clickable_list_item_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_clickable_list_item_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_chat_clickable_list_item_bpw_C_OnFocusReceived Parms{};
 

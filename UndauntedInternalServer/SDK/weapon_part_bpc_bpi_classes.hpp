@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass weapon_part_bpc_bpi.weapon_part_bpc_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Iweapon_part_bpc_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iweapon_part_bpc_bpi_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void ExternalUpdateMeshes(float DeltaTime, class USkeletalMeshComponent* ParentSkeletalMeshComponent, class USkeletalMeshComponent* RootWeaponMesh, bool InCombat, const TArray<class UPoseableMeshComponent*>& PartMeshComponents);
 	void LoadMeshAssets(const TArray<struct FEquippedWeaponPartData>& EquippedWeaponParts);

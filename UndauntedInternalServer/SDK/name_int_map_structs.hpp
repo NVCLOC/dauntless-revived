@@ -18,7 +18,7 @@ SDK_NAMESPACE_START
 struct Fname_int_map final
 {
 public:
-	TMap<class FName, int32>                      NameIntMap_4_D7D8CC524D35DB0F99A9929F14606305;     // 0x0000(0x0050)(Edit, BlueprintVisible)
+	TMap<class FName, int32>                      NameIntMap_4_D7D8CC524D35DB0F99A9929F14606305;     // 0x0000(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fname_int_map;
 

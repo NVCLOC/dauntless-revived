@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uloot_dropper_bpc_C::ExecuteUbergraph_loot_dropper_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "ExecuteUbergraph_loot_dropper_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "loot_dropper_bpc_C", "ExecuteUbergraph_loot_dropper_bpc", FuncInfo);
 
 	Params::loot_dropper_bpc_C_ExecuteUbergraph_loot_dropper_bpc Parms{};
 
@@ -39,7 +37,7 @@ void Uloot_dropper_bpc_C::ExecuteUbergraph_loot_dropper_bpc(int32 EntryPoint)
 // Function loot_dropper_bpc.loot_dropper_bpc_C.AuthTryDropLoot
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<class APlayerState*>&      PlayerStates                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class APlayerState*>&      PlayerStates                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // Eloot_drop_behavior                     LootDropBehavior                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   ShinySpawnOffset                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // EItemRarityLevelType                    HideAndAutoGrantIfBelowThisRarity                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -48,10 +46,8 @@ void Uloot_dropper_bpc_C::ExecuteUbergraph_loot_dropper_bpc(int32 EntryPoint)
 
 void Uloot_dropper_bpc_C::AuthTryDropLoot(const TArray<class APlayerState*>& PlayerStates, Eloot_drop_behavior LootDropBehavior, const struct FVector& ShinySpawnOffset, EItemRarityLevelType HideAndAutoGrantIfBelowThisRarity, class FName _Optional_CustomLoot, Ebehemoth_bodypart_type _Optional_BrokenBodyPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "AuthTryDropLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthTryDropLoot", FnName));
 
 	Params::loot_dropper_bpc_C_AuthTryDropLoot Parms{};
 
@@ -76,10 +72,8 @@ void Uloot_dropper_bpc_C::AuthTryDropLoot(const TArray<class APlayerState*>& Pla
 
 void Uloot_dropper_bpc_C::OnSpawnedProjectile_Event_0(class Aprojectile_base_bp_C* Projectile, const struct FVector& Target, const struct FGuid& Guid, const struct FGameplayTagContainer& SpawnQueryTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "OnSpawnedProjectile_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSpawnedProjectile_Event_0", FnName));
 
 	Params::loot_dropper_bpc_C_OnSpawnedProjectile_Event_0 Parms{};
 
@@ -97,10 +91,8 @@ void Uloot_dropper_bpc_C::OnSpawnedProjectile_Event_0(class Aprojectile_base_bp_
 
 void Uloot_dropper_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -118,10 +110,8 @@ void Uloot_dropper_bpc_C::ReceiveBeginPlay()
 
 void Uloot_dropper_bpc_C::AuthTrySpawnShiny(class FName LootID, const struct Feqs_lobbed_projectile_data& ShinyInfo, class UEnvQuery* ShinyEQS, float LifeTime, EItemRarityLevelType MinRarityToSpawnShiny, Ebehemoth_bodypart_type BodyPartType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "AuthTrySpawnShiny");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthTrySpawnShiny", FnName));
 
 	Params::loot_dropper_bpc_C_AuthTrySpawnShiny Parms{};
 
@@ -143,10 +133,8 @@ void Uloot_dropper_bpc_C::AuthTrySpawnShiny(class FName LootID, const struct Feq
 
 void Uloot_dropper_bpc_C::OnLoaded_6098DC794D1D1B20FD6A21ABB8CB9A1E(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "OnLoaded_6098DC794D1D1B20FD6A21ABB8CB9A1E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_6098DC794D1D1B20FD6A21ABB8CB9A1E", FnName));
 
 	Params::loot_dropper_bpc_C_OnLoaded_6098DC794D1D1B20FD6A21ABB8CB9A1E Parms{};
 
@@ -160,17 +148,15 @@ void Uloot_dropper_bpc_C::OnLoaded_6098DC794D1D1B20FD6A21ABB8CB9A1E(class UObjec
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class FName                             LootID                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class APlayerState*>&            PlayerStates                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class APlayerState*>&            PlayerStates                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // EItemRarityLevelType                    HideAndAutoGrantIfBelowThisRarity                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Ebehemoth_bodypart_type                 BrokenBodyPart                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TMap<class FName, struct Fplayer_loot_instances_array>*LootMap                                                (Parm, OutParm)
+// TMap<class FName, struct Fplayer_loot_instances_array>*LootMap                                                (Parm, OutParm, ZeroConstructor)
 
 void Uloot_dropper_bpc_C::CreateLootForPlayers(class FName LootID, TArray<class APlayerState*>& PlayerStates, EItemRarityLevelType HideAndAutoGrantIfBelowThisRarity, Ebehemoth_bodypart_type BrokenBodyPart, TMap<class FName, struct Fplayer_loot_instances_array>* LootMap)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "CreateLootForPlayers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateLootForPlayers", FnName));
 
 	Params::loot_dropper_bpc_C_CreateLootForPlayers Parms{};
 
@@ -191,15 +177,13 @@ void Uloot_dropper_bpc_C::CreateLootForPlayers(class FName LootID, TArray<class 
 // Function loot_dropper_bpc.loot_dropper_bpc_C.GetMaxRarity
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FGiveItemInfo>&           Items                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FGiveItemInfo>&           Items                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // EItemRarityLevelType*                   MaxRarity                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uloot_dropper_bpc_C::GetMaxRarity(TArray<struct FGiveItemInfo>& Items, EItemRarityLevelType* MaxRarity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "GetMaxRarity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaxRarity", FnName));
 
 	Params::loot_dropper_bpc_C_GetMaxRarity Parms{};
 
@@ -215,18 +199,16 @@ void Uloot_dropper_bpc_C::GetMaxRarity(TArray<struct FGiveItemInfo>& Items, EIte
 
 
 // Function loot_dropper_bpc.loot_dropper_bpc_C.GetIndexOfLootInstanceForPlayer
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class APlayerState*                     PlayerState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fplayer_loot_instance>&   LootInstances                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fplayer_loot_instance>&   LootInstances                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // int32*                                  Index_0                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uloot_dropper_bpc_C::GetIndexOfLootInstanceForPlayer(class APlayerState* PlayerState, TArray<struct Fplayer_loot_instance>& LootInstances, int32* Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "GetIndexOfLootInstanceForPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIndexOfLootInstanceForPlayer", FnName));
 
 	Params::loot_dropper_bpc_C_GetIndexOfLootInstanceForPlayer Parms{};
 
@@ -243,7 +225,7 @@ void Uloot_dropper_bpc_C::GetIndexOfLootInstanceForPlayer(class APlayerState* Pl
 
 
 // Function loot_dropper_bpc.loot_dropper_bpc_C.TryConsumeLootDropByCategory
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class FName                             LootCategoryName                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class APlayerState*                     PlayerConsumingLoot                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -251,10 +233,8 @@ void Uloot_dropper_bpc_C::GetIndexOfLootInstanceForPlayer(class APlayerState* Pl
 
 void Uloot_dropper_bpc_C::TryConsumeLootDropByCategory(class FName LootCategoryName, class APlayerState* PlayerConsumingLoot, int32 Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "TryConsumeLootDropByCategory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryConsumeLootDropByCategory", FnName));
 
 	Params::loot_dropper_bpc_C_TryConsumeLootDropByCategory Parms{};
 
@@ -275,10 +255,8 @@ void Uloot_dropper_bpc_C::TryConsumeLootDropByCategory(class FName LootCategoryN
 
 void Uloot_dropper_bpc_C::GetBehemothConditionalReward(const struct Fconditional_break_data& BreakData, bool* ValidItemFound, struct FGiveItemInfo* GiveItemInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "GetBehemothConditionalReward");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothConditionalReward", FnName));
 
 	Params::loot_dropper_bpc_C_GetBehemothConditionalReward Parms{};
 
@@ -297,17 +275,15 @@ void Uloot_dropper_bpc_C::GetBehemothConditionalReward(const struct Fconditional
 // Function loot_dropper_bpc.loot_dropper_bpc_C.SortLootInstancesByCategory
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FGiveItemInfo>&           LootItems                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FGiveItemInfo>&           LootItems                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class APlayerState*                     PlayerReceivingLoot                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TMap<class FName, struct Fplayer_loot_instances_array>&LootMap                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// TMap<class FName, struct Fplayer_loot_instances_array>&LootMap                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // EItemRarityLevelType                    AutoGrantIfBelowRarity                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uloot_dropper_bpc_C::SortLootInstancesByCategory(TArray<struct FGiveItemInfo>& LootItems, class APlayerState* PlayerReceivingLoot, TMap<class FName, struct Fplayer_loot_instances_array>& LootMap, EItemRarityLevelType AutoGrantIfBelowRarity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "SortLootInstancesByCategory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SortLootInstancesByCategory", FnName));
 
 	Params::loot_dropper_bpc_C_SortLootInstancesByCategory Parms{};
 
@@ -326,16 +302,14 @@ void Uloot_dropper_bpc_C::SortLootInstancesByCategory(TArray<struct FGiveItemInf
 // Function loot_dropper_bpc.loot_dropper_bpc_C.DebugShinyInfos
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// struct Fshiny_loot_infos&               ShinyLootInfos                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// struct Fshiny_loot_infos&               ShinyLootInfos                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
 // float                                   Duration                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    bPrintToLog                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Uloot_dropper_bpc_C::DebugShinyInfos(struct Fshiny_loot_infos& ShinyLootInfos, float Duration, bool bPrintToLog)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "DebugShinyInfos");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugShinyInfos", FnName));
 
 	Params::loot_dropper_bpc_C_DebugShinyInfos Parms{};
 
@@ -350,7 +324,7 @@ void Uloot_dropper_bpc_C::DebugShinyInfos(struct Fshiny_loot_infos& ShinyLootInf
 
 
 // Function loot_dropper_bpc.loot_dropper_bpc_C.TryAddRestrictedLootItemToMap
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const class APlayerState*&              PlayerState                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32                                   AmountAllowed                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -358,10 +332,8 @@ void Uloot_dropper_bpc_C::DebugShinyInfos(struct Fshiny_loot_infos& ShinyLootInf
 
 void Uloot_dropper_bpc_C::TryAddRestrictedLootItemToMap(const class APlayerState*& PlayerState, int32 AmountAllowed, class FName ItemOrCategoryID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "TryAddRestrictedLootItemToMap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryAddRestrictedLootItemToMap", FnName));
 
 	Params::loot_dropper_bpc_C_TryAddRestrictedLootItemToMap Parms{};
 
@@ -386,10 +358,8 @@ void Uloot_dropper_bpc_C::TryAddRestrictedLootItemToMap(const class APlayerState
 
 void Uloot_dropper_bpc_C::AuthDropLootForSpecificPlayer(class FName LootID, int32 Amount, class APlayerState* PlayerState, class UClass* ShinyDropClass, class UEnvQuery* Query, const struct FVector& SpawnOffset, float Delay)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "AuthDropLootForSpecificPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthDropLootForSpecificPlayer", FnName));
 
 	Params::loot_dropper_bpc_C_AuthDropLootForSpecificPlayer Parms{};
 
@@ -415,10 +385,8 @@ void Uloot_dropper_bpc_C::AuthDropLootForSpecificPlayer(class FName LootID, int3
 
 void Uloot_dropper_bpc_C::GetLobbedProjectileParams(int32 NumTargets, class UClass* LobbedProjectileClass, const struct FVector& SpawnOffset, struct Feqs_lobbed_projectile_data* LobbedProjectileData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "GetLobbedProjectileParams");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLobbedProjectileParams", FnName));
 
 	Params::loot_dropper_bpc_C_GetLobbedProjectileParams Parms{};
 
@@ -437,7 +405,7 @@ void Uloot_dropper_bpc_C::GetLobbedProjectileParams(int32 NumTargets, class UCla
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class APlayerState*                     PlayerState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fname_int_pair>&          LootAndAmount                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fname_int_pair>&          LootAndAmount                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float                                   DelayPer                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UClass*                           LobbedProjectileClass                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   SpawnOffset                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -445,10 +413,8 @@ void Uloot_dropper_bpc_C::GetLobbedProjectileParams(int32 NumTargets, class UCla
 
 void Uloot_dropper_bpc_C::DropLootArrayForPlayer(class APlayerState* PlayerState, TArray<struct Fname_int_pair>& LootAndAmount, float DelayPer, class UClass* LobbedProjectileClass, const struct FVector& SpawnOffset, const struct FVector& LootTargetPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "DropLootArrayForPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DropLootArrayForPlayer", FnName));
 
 	Params::loot_dropper_bpc_C_DropLootArrayForPlayer Parms{};
 
@@ -466,7 +432,7 @@ void Uloot_dropper_bpc_C::DropLootArrayForPlayer(class APlayerState* PlayerState
 
 
 // Function loot_dropper_bpc.loot_dropper_bpc_C.CanDropLootByCategory
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // class FName                             Category                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class APlayerState*                     Player                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -474,10 +440,8 @@ void Uloot_dropper_bpc_C::DropLootArrayForPlayer(class APlayerState* PlayerState
 
 void Uloot_dropper_bpc_C::CanDropLootByCategory(class FName Category, class APlayerState* Player, bool* CanDropLoot) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_dropper_bpc_C", "CanDropLootByCategory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanDropLootByCategory", FnName));
 
 	Params::loot_dropper_bpc_C_CanDropLootByCategory Parms{};
 

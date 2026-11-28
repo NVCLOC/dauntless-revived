@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_reward_item_with_name_C::ExecuteUbergraph_w_reward_item_with_name(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_with_name_C", "ExecuteUbergraph_w_reward_item_with_name");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_reward_item_with_name_C", "ExecuteUbergraph_w_reward_item_with_name", FuncInfo);
 
 	Params::w_reward_item_with_name_C_ExecuteUbergraph_w_reward_item_with_name Parms{};
 
@@ -41,10 +39,8 @@ void Uw_reward_item_with_name_C::ExecuteUbergraph_w_reward_item_with_name(int32 
 
 void Uw_reward_item_with_name_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_with_name_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_reward_item_with_name_C::Construct()
 
 void Uw_reward_item_with_name_C::LoadIcon(TSoftObjectPtr<class UTexture2D> IconSoftReference)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_with_name_C", "LoadIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadIcon", FnName));
 
 	Params::w_reward_item_with_name_C_LoadIcon Parms{};
 
@@ -77,10 +71,8 @@ void Uw_reward_item_with_name_C::LoadIcon(TSoftObjectPtr<class UTexture2D> IconS
 
 void Uw_reward_item_with_name_C::OnLoaded_B7CC8BFF45268CC761D266A5338A8EF3(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_with_name_C", "OnLoaded_B7CC8BFF45268CC761D266A5338A8EF3");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_B7CC8BFF45268CC761D266A5338A8EF3", FnName));
 
 	Params::w_reward_item_with_name_C_OnLoaded_B7CC8BFF45268CC761D266A5338A8EF3 Parms{};
 
@@ -97,10 +89,8 @@ void Uw_reward_item_with_name_C::OnLoaded_B7CC8BFF45268CC761D266A5338A8EF3(class
 
 class UWidget* Uw_reward_item_with_name_C::Get_Icon_ToolTipWidget_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_with_name_C", "Get_Icon_ToolTipWidget_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_Icon_ToolTipWidget_0", FnName));
 
 	Params::w_reward_item_with_name_C_Get_Icon_ToolTipWidget_0 Parms{};
 

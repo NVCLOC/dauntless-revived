@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Uglobal_event_dispatcher_C::BroadcastClientPlayerTutorialEnd(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Tutorial_Name, float Start_Time, float End_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_event_dispatcher_C", "BroadcastClientPlayerTutorialEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BroadcastClientPlayerTutorialEnd", FnName));
 
 	Params::global_event_dispatcher_C_BroadcastClientPlayerTutorialEnd Parms{};
 

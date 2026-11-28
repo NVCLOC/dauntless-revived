@@ -21,8 +21,8 @@ SDK_PARAM_NAMESPACE_START
 struct player_mounting_targeting_buff_C_CalculateSplinePoints final
 {
 public:
-	TArray<struct FVector>                        SplinePoints;                                      // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FVector>                        CallFunc_CalculateSplinePoints_SplinePoints;       // 0x0010(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FVector>                        SplinePoints;                                      // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FVector>                        CallFunc_CalculateSplinePoints_SplinePoints;       // 0x0010(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_player_mounting_targeting_buff_C_CalculateSplinePoints;
 

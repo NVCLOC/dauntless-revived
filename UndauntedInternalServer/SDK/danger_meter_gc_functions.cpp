@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udanger_meter_gc_C::ExecuteUbergraph_danger_meter_gc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "ExecuteUbergraph_danger_meter_gc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "danger_meter_gc_C", "ExecuteUbergraph_danger_meter_gc", FuncInfo);
 
 	Params::danger_meter_gc_C_ExecuteUbergraph_danger_meter_gc Parms{};
 
@@ -44,10 +42,8 @@ void Udanger_meter_gc_C::ExecuteUbergraph_danger_meter_gc(int32 EntryPoint)
 
 void Udanger_meter_gc_C::OnParticipantRevived(class AActor* Reviver, class AActor* ActorThatWasRevived)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "OnParticipantRevived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnParticipantRevived", FnName));
 
 	Params::danger_meter_gc_C_OnParticipantRevived Parms{};
 
@@ -65,10 +61,8 @@ void Udanger_meter_gc_C::OnParticipantRevived(class AActor* Reviver, class AActo
 
 void Udanger_meter_gc_C::OnParticipantBleedoutStateChanged_Event_0(bool NewBleedoutState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "OnParticipantBleedoutStateChanged_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnParticipantBleedoutStateChanged_Event_0", FnName));
 
 	Params::danger_meter_gc_C_OnParticipantBleedoutStateChanged_Event_0 Parms{};
 
@@ -83,10 +77,8 @@ void Udanger_meter_gc_C::OnParticipantBleedoutStateChanged_Event_0(bool NewBleed
 
 void Udanger_meter_gc_C::DangerTick()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "DangerTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DangerTick", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void Udanger_meter_gc_C::DangerTick()
 
 void Udanger_meter_gc_C::HandleCleanupContent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "HandleCleanupContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleCleanupContent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Udanger_meter_gc_C::HandleCleanupContent()
 
 void Udanger_meter_gc_C::HandleBeginContent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "HandleBeginContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleBeginContent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void Udanger_meter_gc_C::HandleBeginContent()
 
 void Udanger_meter_gc_C::HandleLoadingContent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "HandleLoadingContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleLoadingContent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void Udanger_meter_gc_C::HandleLoadingContent()
 
 void Udanger_meter_gc_C::RefreshRelevantBehemothsAndParticipants()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "RefreshRelevantBehemothsAndParticipants");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshRelevantBehemothsAndParticipants", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -155,10 +139,8 @@ void Udanger_meter_gc_C::RefreshRelevantBehemothsAndParticipants()
 
 void Udanger_meter_gc_C::AnyRelevantBehemothInCombat(bool* AnyRelevantBehemothInCombat_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "AnyRelevantBehemothInCombat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnyRelevantBehemothInCombat", FnName));
 
 	Params::danger_meter_gc_C_AnyRelevantBehemothInCombat Parms{};
 
@@ -176,10 +158,8 @@ void Udanger_meter_gc_C::AnyRelevantBehemothInCombat(bool* AnyRelevantBehemothIn
 
 void Udanger_meter_gc_C::TrySetMeterActive(bool NewMeterStatus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "TrySetMeterActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TrySetMeterActive", FnName));
 
 	Params::danger_meter_gc_C_TrySetMeterActive Parms{};
 
@@ -196,10 +176,8 @@ void Udanger_meter_gc_C::TrySetMeterActive(bool NewMeterStatus)
 
 void Udanger_meter_gc_C::AuthSetDangerLevel(float CurrentDangerPercent_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "AuthSetDangerLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetDangerLevel", FnName));
 
 	Params::danger_meter_gc_C_AuthSetDangerLevel Parms{};
 
@@ -217,10 +195,8 @@ void Udanger_meter_gc_C::AuthSetDangerLevel(float CurrentDangerPercent_0)
 
 void Udanger_meter_gc_C::AuthReduceDangerLevel(float ReduceByThisAmount, bool AllowReductionEvenIfFull)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "AuthReduceDangerLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthReduceDangerLevel", FnName));
 
 	Params::danger_meter_gc_C_AuthReduceDangerLevel Parms{};
 
@@ -238,10 +214,8 @@ void Udanger_meter_gc_C::AuthReduceDangerLevel(float ReduceByThisAmount, bool Al
 
 class FString Udanger_meter_gc_C::GetDebugString() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "GetDebugString");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDebugString", FnName));
 
 	Params::danger_meter_gc_C_GetDebugString Parms{};
 
@@ -258,10 +232,8 @@ class FString Udanger_meter_gc_C::GetDebugString() const
 
 float Udanger_meter_gc_C::GetCurrentDangerPercent() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "GetCurrentDangerPercent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentDangerPercent", FnName));
 
 	Params::danger_meter_gc_C_GetCurrentDangerPercent Parms{};
 
@@ -278,10 +250,8 @@ float Udanger_meter_gc_C::GetCurrentDangerPercent() const
 
 int32 Udanger_meter_gc_C::GetNumDownedParticipants() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "GetNumDownedParticipants");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumDownedParticipants", FnName));
 
 	Params::danger_meter_gc_C_GetNumDownedParticipants Parms{};
 
@@ -294,14 +264,12 @@ int32 Udanger_meter_gc_C::GetNumDownedParticipants() const
 // Function danger_meter_gc.danger_meter_gc_C.GetRelevantParticipants
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// const TArray<class AArchonCharacter*>   ReturnValue                                            (ConstParm, Parm, OutParm, ReturnParm, HasGetValueTypeHash)
+// const TArray<class AArchonCharacter*>   ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm)
 
 const TArray<class AArchonCharacter*> Udanger_meter_gc_C::GetRelevantParticipants() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_gc_C", "GetRelevantParticipants");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRelevantParticipants", FnName));
 
 	Params::danger_meter_gc_C_GetRelevantParticipants Parms{};
 

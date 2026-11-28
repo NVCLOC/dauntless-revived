@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Upopup_login_error_quit_bpw_C::ExecuteUbergraph_popup_login_error_quit_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_login_error_quit_bpw_C", "ExecuteUbergraph_popup_login_error_quit_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "popup_login_error_quit_bpw_C", "ExecuteUbergraph_popup_login_error_quit_bpw", FuncInfo);
 
 	Params::popup_login_error_quit_bpw_C_ExecuteUbergraph_popup_login_error_quit_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Upopup_login_error_quit_bpw_C::ExecuteUbergraph_popup_login_error_quit_bpw(
 
 void Upopup_login_error_quit_bpw_C::Request_Quit_Game()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_login_error_quit_bpw_C", "Request Quit Game");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Request Quit Game", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Upopup_login_error_quit_bpw_C::Request_Quit_Game()
 
 void Upopup_login_error_quit_bpw_C::OnOutroFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_login_error_quit_bpw_C", "OnOutroFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOutroFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Upopup_login_error_quit_bpw_C::OnOutroFinished()
 
 void Upopup_login_error_quit_bpw_C::Close_Popup(int32 UserIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_login_error_quit_bpw_C", "Close Popup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close Popup", FnName));
 
 	Params::popup_login_error_quit_bpw_C_Close_Popup Parms{};
 
@@ -89,10 +81,8 @@ void Upopup_login_error_quit_bpw_C::Close_Popup(int32 UserIndex)
 
 void Upopup_login_error_quit_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_login_error_quit_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -107,10 +97,8 @@ void Upopup_login_error_quit_bpw_C::Construct()
 
 struct FEventReply Upopup_login_error_quit_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_login_error_quit_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::popup_login_error_quit_bpw_C_OnKeyDown Parms{};
 
@@ -130,10 +118,8 @@ struct FEventReply Upopup_login_error_quit_bpw_C::OnKeyDown(const struct FGeomet
 
 class UWidget* Upopup_login_error_quit_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_login_error_quit_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::popup_login_error_quit_bpw_C_GetDefaultFocusedWidget Parms{};
 

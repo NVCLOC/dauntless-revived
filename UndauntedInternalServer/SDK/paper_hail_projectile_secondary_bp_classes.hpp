@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "projectile_simple_bp_classes.hpp"
+#include "Archon_structs.hpp"
 #include "AkAudio_structs.hpp"
 
 
@@ -54,11 +54,11 @@ public:
 	void TriggerDamageText(class AActor* DamageInstigator, float DamageAmount, bool HasImpactLocation, const struct FVector& ImpactLocation, const struct FGameplayTagContainer& DamageTags);
 	void ProjectileExploded(const struct FVector& ExplosionLocation, EProjectileExplodeType ExplodeType);
 	void ReceiveTick(float DeltaSeconds);
-	void ReceiveBeginPlay();
-	void MeshScaledown__UpdateFunc();
 	void MeshScaledown__FinishedFunc();
-	void Timeline_0__UpdateFunc();
+	void MeshScaledown__UpdateFunc();
+	void ReceiveBeginPlay();
 	void Timeline_0__FinishedFunc();
+	void Timeline_0__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

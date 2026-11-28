@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Usharkcat_pounce_player_synced_anim_controller_C::ExecuteUbergraph_sharkcat_pounce_player_synced_anim_controller(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sharkcat_pounce_player_synced_anim_controller_C", "ExecuteUbergraph_sharkcat_pounce_player_synced_anim_controller");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "sharkcat_pounce_player_synced_anim_controller_C", "ExecuteUbergraph_sharkcat_pounce_player_synced_anim_controller", FuncInfo);
 
 	Params::sharkcat_pounce_player_synced_anim_controller_C_ExecuteUbergraph_sharkcat_pounce_player_synced_anim_controller Parms{};
 
@@ -45,10 +43,8 @@ void Usharkcat_pounce_player_synced_anim_controller_C::ExecuteUbergraph_sharkcat
 
 void Usharkcat_pounce_player_synced_anim_controller_C::ClientOnDodgePressed(class FName InputActionName, const struct FKeyEvent& KeyEvent, EInputEvent Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sharkcat_pounce_player_synced_anim_controller_C", "ClientOnDodgePressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientOnDodgePressed", FnName));
 
 	Params::sharkcat_pounce_player_synced_anim_controller_C_ClientOnDodgePressed Parms{};
 
@@ -65,10 +61,8 @@ void Usharkcat_pounce_player_synced_anim_controller_C::ClientOnDodgePressed(clas
 
 void Usharkcat_pounce_player_synced_anim_controller_C::ServerOnDodgePressed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sharkcat_pounce_player_synced_anim_controller_C", "ServerOnDodgePressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerOnDodgePressed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -79,10 +73,8 @@ void Usharkcat_pounce_player_synced_anim_controller_C::ServerOnDodgePressed()
 
 void Usharkcat_pounce_player_synced_anim_controller_C::ReceiveOnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sharkcat_pounce_player_synced_anim_controller_C", "ReceiveOnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Usharkcat_pounce_player_synced_anim_controller_C::ReceiveOnStarted()
 
 void Usharkcat_pounce_player_synced_anim_controller_C::ReceiveOnTick(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sharkcat_pounce_player_synced_anim_controller_C", "ReceiveOnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnTick", FnName));
 
 	Params::sharkcat_pounce_player_synced_anim_controller_C_ReceiveOnTick Parms{};
 
@@ -113,10 +103,8 @@ void Usharkcat_pounce_player_synced_anim_controller_C::ReceiveOnTick(float Delta
 
 void Usharkcat_pounce_player_synced_anim_controller_C::ReceiveOnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sharkcat_pounce_player_synced_anim_controller_C", "ReceiveOnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -129,10 +117,8 @@ void Usharkcat_pounce_player_synced_anim_controller_C::ReceiveOnFinished()
 
 struct FPhxAnimMontageSelection Usharkcat_pounce_player_synced_anim_controller_C::Authority_SelectMontage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sharkcat_pounce_player_synced_anim_controller_C", "Authority_SelectMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectMontage", FnName));
 
 	Params::sharkcat_pounce_player_synced_anim_controller_C_Authority_SelectMontage Parms{};
 
@@ -149,10 +135,8 @@ struct FPhxAnimMontageSelection Usharkcat_pounce_player_synced_anim_controller_C
 
 void Usharkcat_pounce_player_synced_anim_controller_C::DoesOwningActorHaveZeroHealth(bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sharkcat_pounce_player_synced_anim_controller_C", "DoesOwningActorHaveZeroHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoesOwningActorHaveZeroHealth", FnName));
 
 	Params::sharkcat_pounce_player_synced_anim_controller_C_DoesOwningActorHaveZeroHealth Parms{};
 

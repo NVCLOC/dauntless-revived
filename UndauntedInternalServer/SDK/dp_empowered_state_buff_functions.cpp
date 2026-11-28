@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Adp_empowered_state_buff_C::ExecuteUbergraph_dp_empowered_state_buff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "ExecuteUbergraph_dp_empowered_state_buff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "dp_empowered_state_buff_C", "ExecuteUbergraph_dp_empowered_state_buff", FuncInfo);
 
 	Params::dp_empowered_state_buff_C_ExecuteUbergraph_dp_empowered_state_buff Parms{};
 
@@ -43,10 +41,8 @@ void Adp_empowered_state_buff_C::ExecuteUbergraph_dp_empowered_state_buff(int32 
 
 void Adp_empowered_state_buff_C::AddEmpowermentTime(float TimeToAdd)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "AddEmpowermentTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddEmpowermentTime", FnName));
 
 	Params::dp_empowered_state_buff_C_AddEmpowermentTime Parms{};
 
@@ -63,10 +59,8 @@ void Adp_empowered_state_buff_C::AddEmpowermentTime(float TimeToAdd)
 
 void Adp_empowered_state_buff_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::dp_empowered_state_buff_C_ReceiveTick Parms{};
 
@@ -81,10 +75,8 @@ void Adp_empowered_state_buff_C::ReceiveTick(float DeltaSeconds)
 
 void Adp_empowered_state_buff_C::EndMaterialVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "EndMaterialVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndMaterialVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Adp_empowered_state_buff_C::EndMaterialVFX()
 
 void Adp_empowered_state_buff_C::MulticastOnRefreshed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "MulticastOnRefreshed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnRefreshed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void Adp_empowered_state_buff_C::MulticastOnRefreshed()
 
 void Adp_empowered_state_buff_C::ReceiveDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Adp_empowered_state_buff_C::ReceiveDestroyed()
 
 void Adp_empowered_state_buff_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "MulticastOnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -137,10 +123,8 @@ void Adp_empowered_state_buff_C::MulticastOnAdded()
 
 void Adp_empowered_state_buff_C::Timeline_0__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -151,10 +135,8 @@ void Adp_empowered_state_buff_C::Timeline_0__UpdateFunc()
 
 void Adp_empowered_state_buff_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "Timeline_0__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -165,10 +147,8 @@ void Adp_empowered_state_buff_C::Timeline_0__FinishedFunc()
 
 void Adp_empowered_state_buff_C::Timeline_1__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "Timeline_1__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -179,10 +159,8 @@ void Adp_empowered_state_buff_C::Timeline_1__UpdateFunc()
 
 void Adp_empowered_state_buff_C::Timeline_1__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "Timeline_1__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -193,10 +171,8 @@ void Adp_empowered_state_buff_C::Timeline_1__FinishedFunc()
 
 void Adp_empowered_state_buff_C::EmpowerMaterialRamp__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "EmpowerMaterialRamp__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EmpowerMaterialRamp__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -207,10 +183,8 @@ void Adp_empowered_state_buff_C::EmpowerMaterialRamp__UpdateFunc()
 
 void Adp_empowered_state_buff_C::EmpowerMaterialRamp__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "EmpowerMaterialRamp__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EmpowerMaterialRamp__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -221,10 +195,8 @@ void Adp_empowered_state_buff_C::EmpowerMaterialRamp__FinishedFunc()
 
 void Adp_empowered_state_buff_C::ApplyGameplayEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "ApplyGameplayEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyGameplayEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -235,10 +207,8 @@ void Adp_empowered_state_buff_C::ApplyGameplayEffects()
 
 void Adp_empowered_state_buff_C::RemoveGameplayEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "RemoveGameplayEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveGameplayEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -251,10 +221,8 @@ void Adp_empowered_state_buff_C::RemoveGameplayEffects()
 
 void Adp_empowered_state_buff_C::MaterialEffects(float MaterialRamp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_empowered_state_buff_C", "MaterialEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MaterialEffects", FnName));
 
 	Params::dp_empowered_state_buff_C_MaterialEffects Parms{};
 

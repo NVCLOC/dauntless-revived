@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function cine_blendshape_anim_component.cine_blendshape_anim_component_C.ExecuteUbergraph_cine_blendshape_anim_component
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ucine_blendshape_anim_component_C::ExecuteUbergraph_cine_blendshape_anim_component(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cine_blendshape_anim_component_C", "ExecuteUbergraph_cine_blendshape_anim_component");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "cine_blendshape_anim_component_C", "ExecuteUbergraph_cine_blendshape_anim_component", FuncInfo);
 
 	Params::cine_blendshape_anim_component_C_ExecuteUbergraph_cine_blendshape_anim_component Parms{};
 
@@ -43,10 +41,8 @@ void Ucine_blendshape_anim_component_C::ExecuteUbergraph_cine_blendshape_anim_co
 
 void Ucine_blendshape_anim_component_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cine_blendshape_anim_component_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::cine_blendshape_anim_component_C_ReceiveTick Parms{};
 
@@ -61,10 +57,8 @@ void Ucine_blendshape_anim_component_C::ReceiveTick(float DeltaSeconds)
 
 void Ucine_blendshape_anim_component_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cine_blendshape_anim_component_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

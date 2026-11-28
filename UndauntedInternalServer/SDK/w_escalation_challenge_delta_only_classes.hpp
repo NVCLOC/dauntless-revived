@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_escalation_challenge_delta_only.w_escalation_challenge_delta_only_C
-// 0x0008 (0x0380 - 0x0378)
+// 0x0008 (0x0378 - 0x0370)
 class Uw_escalation_challenge_delta_only_C final : public UEscalationLevelWidget
 {
 public:
-	class Uw_hud_danger_meter_bpw_C*              w_hud_danger_meter_bpw;                            // 0x0378(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uw_hud_danger_meter_bpw_C*              w_hud_danger_meter_bpw;                            // 0x0370(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

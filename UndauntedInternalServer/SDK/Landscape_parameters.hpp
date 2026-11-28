@@ -125,7 +125,7 @@ DUMPER7_ASSERTS_LandscapeProxy_SetLandscapeMaterialVectorParameterValue;
 struct LandscapeBlueprintBrushBase_GetBlueprintRenderDependencies final
 {
 public:
-	TArray<class UTexture2D*>                     OutStreamableAssets;                               // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UTexture2D*>                     OutStreamableAssets;                               // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_LandscapeBlueprintBrushBase_GetBlueprintRenderDependencies;
 
@@ -202,7 +202,7 @@ DUMPER7_ASSERTS_LandscapeHeightfieldCollisionComponent_GetRenderComponent;
 struct LandscapeSplinesComponent_GetSplineMeshComponents final
 {
 public:
-	TArray<class USplineMeshComponent*>           ReturnValue;                                       // 0x0000(0x0010)(ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, ContainsInstancedReference, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class USplineMeshComponent*>           ReturnValue;                                       // 0x0000(0x0010)(ExportObject, Parm, OutParm, ZeroConstructor, ReturnParm, ContainsInstancedReference, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_LandscapeSplinesComponent_GetSplineMeshComponents;
 

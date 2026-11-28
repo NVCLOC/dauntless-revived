@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "player_highlight_info_structs.hpp"
 #include "badge_infos_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "player_score_info_structs.hpp"
-#include "badge_display_info_structs.hpp"
-#include "badge_elite_status_structs.hpp"
+#include "player_highlight_info_structs.hpp"
 #include "badge_score_data_structs.hpp"
 #include "rankings_enum_structs.hpp"
+#include "badge_display_info_structs.hpp"
+#include "badge_elite_status_structs.hpp"
+#include "player_score_info_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -156,10 +156,10 @@ struct end_of_match_rank_bpc_C_CalculateMatchRanks final
 public:
 	float                                         TotalDangerAccrued;                                // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TeamScore;                                         // 0x0004(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fplayer_score_info>             PlayerIndividualScores;                            // 0x0008(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct Fplayer_score_info>             PlayerIndividualScores;                            // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor)
 	float                                         L_TeamScore;                                       // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fplayer_score_info>             L_PlayerScores;                                    // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fplayer_score_info>             L_PlayerScores;                                    // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         TotalDamageTaken;                                  // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         TotalBleedouts;                                    // 0x0034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TotalDamageDealt;                                  // 0x0038(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -170,8 +170,8 @@ public:
 	int32                                         Temp_int_Loop_Counter_Variable_1;                  // 0x004C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_54[0x4];                                       // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x0068(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x0068(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0078(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_7C[0x4];                                       // 0x007C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AArchonPlayerState*                     CallFunc_Array_Get_Item;                           // 0x0080(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -213,10 +213,10 @@ DUMPER7_ASSERTS_end_of_match_rank_bpc_C_CalculateMatchRanks;
 struct end_of_match_rank_bpc_C_CalculateBadges final
 {
 public:
-	TArray<struct Fbadge_infos>                   BadgeInfos;                                        // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct Fplayer_highlight_info>         PlayerHighlightInfos;                              // 0x0010(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct Fbadge_infos>                   L_BadgeInfos;                                      // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Fplayer_highlight_info>         L_PlayerHighlightInfos;                            // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbadge_infos>                   BadgeInfos;                                        // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct Fplayer_highlight_info>         PlayerHighlightInfos;                              // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct Fbadge_infos>                   L_BadgeInfos;                                      // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct Fplayer_highlight_info>         L_PlayerHighlightInfos;                            // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -224,8 +224,8 @@ public:
 	class AActor*                                 CallFunc_GetOwner_ReturnValue;                     // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable_1;                  // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5C[0x4];                                       // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0060(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x0070(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0060(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x0070(0x0010)(ZeroConstructor, ReferenceParm)
 	class AArchonPlayerState*                     CallFunc_Array_Get_Item;                           // 0x0080(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0088(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_8C[0x4];                                       // 0x008C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -235,7 +235,7 @@ public:
 	uint8                                         Pad_9A[0x2];                                       // 0x009A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x009C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x00A0(0x0030)(IsPlainOldData, NoDestructor)
-	TArray<struct Fbadge_display_info>            CallFunc_GetBadgeDisplayInfoForPlayer_BadgeDisplayInfo; // 0x00D0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fbadge_display_info>            CallFunc_GetBadgeDisplayInfoForPlayer_BadgeDisplayInfo; // 0x00D0(0x0010)(ZeroConstructor, ReferenceParm)
 	float                                         CallFunc_GetBadgeDisplayInfoForPlayer_TotalBadgeImpressivenessScore; // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_E4[0x4];                                       // 0x00E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UClass*                                 CallFunc_GetBadgeDisplayInfoForPlayer_BestBadgeClass; // 0x00E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -251,8 +251,8 @@ public:
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0138(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_139[0x7];                                      // 0x0139(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class Abadge_base_bp_C*                       CallFunc_FinishSpawningActor_ReturnValue;          // 0x0140(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fbadge_score_data>              CallFunc_GetBadgeScores_PlayerBadgeScoreInfo;      // 0x0148(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	struct Fbadge_infos                           K2Node_MakeStruct_badge_infos;                     // 0x0158(0x0018)(HasGetValueTypeHash)
+	TArray<struct Fbadge_score_data>              CallFunc_GetBadgeScores_PlayerBadgeScoreInfo;      // 0x0148(0x0010)(ZeroConstructor, ReferenceParm)
+	struct Fbadge_infos                           K2Node_MakeStruct_badge_infos;                     // 0x0158(0x0018)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Add_ReturnValue_1;                  // 0x0170(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_end_of_match_rank_bpc_C_CalculateBadges;

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "Struct_ActionHitArea_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -33,9 +33,9 @@ public:
 	class FName                                   Attack;                                            // 0x0254(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
 	uint8                                         Pad_25C[0x4];                                      // 0x025C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class ABP_BehemothAction_C*                   Action;                                            // 0x0260(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
-	TArray<struct FStruct_ActionHitArea>          HitAreas;                                          // 0x0268(0x0010)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
-	TArray<class UPrimitiveComponent*>            HitAreaComps;                                      // 0x0278(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               PlayersInHitAreas;                                 // 0x0288(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ActionHitArea>          HitAreas;                                          // 0x0268(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ExposeOnSpawn)
+	TArray<class UPrimitiveComponent*>            HitAreaComps;                                      // 0x0278(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
+	TArray<class AArchonCharacter*>               PlayersInHitAreas;                                 // 0x0288(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	class AArchonBehemoth*                        OwningArchonBehemoth;                              // 0x0298(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
 	bool                                          Enabled;                                           // 0x02A0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 

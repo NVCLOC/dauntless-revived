@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 struct Fbadge_wrapper_thx_unreal final
 {
 public:
-	TArray<struct Fbadge_infos>                   BadgeInfos_3_01FAD9484720356AEC4054A3DF29951B;     // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbadge_infos>                   BadgeInfos_3_01FAD9484720356AEC4054A3DF29951B;     // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fbadge_wrapper_thx_unreal;
 

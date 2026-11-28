@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umyfriends_tab_bpw_C::ExecuteUbergraph_myfriends_tab_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("myfriends_tab_bpw_C", "ExecuteUbergraph_myfriends_tab_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "myfriends_tab_bpw_C", "ExecuteUbergraph_myfriends_tab_bpw", FuncInfo);
 
 	Params::myfriends_tab_bpw_C_ExecuteUbergraph_myfriends_tab_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Umyfriends_tab_bpw_C::ExecuteUbergraph_myfriends_tab_bpw(int32 EntryPoint)
 
 void Umyfriends_tab_bpw_C::OnCategoriesCreated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("myfriends_tab_bpw_C", "OnCategoriesCreated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCategoriesCreated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

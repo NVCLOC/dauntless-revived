@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_bleedout_bpc_C::ExecuteUbergraph_player_bleedout_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_bleedout_bpc_C", "ExecuteUbergraph_player_bleedout_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_bleedout_bpc_C", "ExecuteUbergraph_player_bleedout_bpc", FuncInfo);
 
 	Params::player_bleedout_bpc_C_ExecuteUbergraph_player_bleedout_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uplayer_bleedout_bpc_C::ExecuteUbergraph_player_bleedout_bpc(int32 EntryPoi
 
 void Uplayer_bleedout_bpc_C::AuthOnBleedoutReplaced()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_bleedout_bpc_C", "AuthOnBleedoutReplaced");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthOnBleedoutReplaced", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uplayer_bleedout_bpc_C::AuthOnBleedoutReplaced()
 
 void Uplayer_bleedout_bpc_C::AuthOnBleedoutStarted(float BleedoutStateTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_bleedout_bpc_C", "AuthOnBleedoutStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthOnBleedoutStarted", FnName));
 
 	Params::player_bleedout_bpc_C_AuthOnBleedoutStarted Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Irevive_ui_interface_C::SetReviveState(bool Hidden)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("revive_ui_interface_C", "SetReviveState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetReviveState", FnName));
 
 	Params::revive_ui_interface_C_SetReviveState Parms{};
 

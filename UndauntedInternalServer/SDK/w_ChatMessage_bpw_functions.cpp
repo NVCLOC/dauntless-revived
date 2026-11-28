@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_ChatMessage_bpw_C::ExecuteUbergraph_w_ChatMessage_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ChatMessage_bpw_C", "ExecuteUbergraph_w_ChatMessage_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_ChatMessage_bpw_C", "ExecuteUbergraph_w_ChatMessage_bpw", FuncInfo);
 
 	Params::w_ChatMessage_bpw_C_ExecuteUbergraph_w_ChatMessage_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_ChatMessage_bpw_C::ExecuteUbergraph_w_ChatMessage_bpw(int32 EntryPoint)
 
 void Uw_ChatMessage_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ChatMessage_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_ChatMessage_bpw_C::Construct()
 
 void Uw_ChatMessage_bpw_C::Show_Message(float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ChatMessage_bpw_C", "Show Message");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Message", FnName));
 
 	Params::w_ChatMessage_bpw_C_Show_Message Parms{};
 
@@ -75,10 +69,8 @@ void Uw_ChatMessage_bpw_C::Show_Message(float Duration)
 
 void Uw_ChatMessage_bpw_C::Fade_Message()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ChatMessage_bpw_C", "Fade Message");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Fade Message", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,10 +85,8 @@ void Uw_ChatMessage_bpw_C::Fade_Message()
 
 void Uw_ChatMessage_bpw_C::Setup_Message(struct FBPChatClientMessage& InMessage, class UChat_MenuRoot_bpw_C* ChatSystem, bool bSmallPreview)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ChatMessage_bpw_C", "Setup Message");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Message", FnName));
 
 	Params::w_ChatMessage_bpw_C_Setup_Message Parms{};
 
@@ -119,10 +109,8 @@ void Uw_ChatMessage_bpw_C::Setup_Message(struct FBPChatClientMessage& InMessage,
 
 void Uw_ChatMessage_bpw_C::Build_Status_Message(const class FText& Content_0, const class FText& Room, class FText* Message_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ChatMessage_bpw_C", "Build Status Message");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Build Status Message", FnName));
 
 	Params::w_ChatMessage_bpw_C_Build_Status_Message Parms{};
 
@@ -143,10 +131,8 @@ void Uw_ChatMessage_bpw_C::Build_Status_Message(const class FText& Content_0, co
 
 void Uw_ChatMessage_bpw_C::Debug_Message(const class FString& Message_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ChatMessage_bpw_C", "Debug Message");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Debug Message", FnName));
 
 	Params::w_ChatMessage_bpw_C_Debug_Message Parms{};
 
@@ -164,10 +150,8 @@ void Uw_ChatMessage_bpw_C::Debug_Message(const class FString& Message_0)
 
 void Uw_ChatMessage_bpw_C::GetNormalMessageLocRoomLabel(const class FString& InRoomName, class FText* RoomLabel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ChatMessage_bpw_C", "GetNormalMessageLocRoomLabel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNormalMessageLocRoomLabel", FnName));
 
 	Params::w_ChatMessage_bpw_C_GetNormalMessageLocRoomLabel Parms{};
 

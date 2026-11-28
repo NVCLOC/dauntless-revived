@@ -21,8 +21,8 @@ class Ainvulnerable_dodge_buff_C final : public AArchonBuff
 {
 public:
 	class USceneComponent*                        DefaultSceneRoot;                                  // 0x05A8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	TArray<class USkeletalMeshComponent*>         Meshes;                                            // 0x05B0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class UMaterialInterface*>             Materials;                                         // 0x05C0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class USkeletalMeshComponent*>         Meshes;                                            // 0x05B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
+	TArray<class UMaterialInterface*>             Materials;                                         // 0x05C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class Uvfx_bpc_C*                             CachedOwnerVFXBpc;                                 // 0x05D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

@@ -22,7 +22,7 @@ struct Fah_arms_chest_settings_struct final
 {
 public:
 	class FName                                   ArmsCatalogRowName_22_47A27CF6498BD9031F18C89A32777CAA; // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<ECharacterBodyType, struct Fah_arms_shrinking_struct> ChestSleevesHidingbyBodyType_24_C98B46734DBB374D3BF4B0B3D7723D51; // 0x0008(0x0050)(Edit, BlueprintVisible)
+	TMap<ECharacterBodyType, struct Fah_arms_shrinking_struct> ChestSleevesHidingbyBodyType_24_C98B46734DBB374D3BF4B0B3D7723D51; // 0x0008(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fah_arms_chest_settings_struct;
 

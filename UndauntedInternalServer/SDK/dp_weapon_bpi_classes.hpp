@@ -12,16 +12,19 @@
 
 #include "dp_weapon_hand_enum_structs.hpp"
 #include "CoreUObject_classes.hpp"
-#include "dp_weapon_attach_states_enum_structs.hpp"
 #include "Archon_structs.hpp"
+#include "dp_weapon_attach_states_enum_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass dp_weapon_bpi.dp_weapon_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Idp_weapon_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Idp_weapon_bpi_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void Shoot(Edp_weapon_hand_enum Gun);
 	void GetRepeaterPartMarkingData(struct Fdp_part_tracker_data_bps* PartMarkingData);

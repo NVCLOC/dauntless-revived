@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_chat_scroll_list_bpw_C::ExecuteUbergraph_w_chat_scroll_list_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "ExecuteUbergraph_w_chat_scroll_list_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_chat_scroll_list_bpw_C", "ExecuteUbergraph_w_chat_scroll_list_bpw", FuncInfo);
 
 	Params::w_chat_scroll_list_bpw_C_ExecuteUbergraph_w_chat_scroll_list_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_chat_scroll_list_bpw_C::ExecuteUbergraph_w_chat_scroll_list_bpw(int32 En
 
 void Uw_chat_scroll_list_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_chat_scroll_list_bpw_C::Construct()
 
 void Uw_chat_scroll_list_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_PreConstruct Parms{};
 
@@ -78,10 +72,8 @@ void Uw_chat_scroll_list_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_chat_scroll_list_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_Tick Parms{};
 
@@ -99,10 +91,8 @@ void Uw_chat_scroll_list_bpw_C::Tick(const struct FGeometry& MyGeometry, float I
 
 void Uw_chat_scroll_list_bpw_C::BndEvt__ScrollListBox_K2Node_ComponentBoundEvent_5_OnUserScrolledEvent__DelegateSignature(float CurrentOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "BndEvt__ScrollListBox_K2Node_ComponentBoundEvent_5_OnUserScrolledEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ScrollListBox_K2Node_ComponentBoundEvent_5_OnUserScrolledEvent__DelegateSignature", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_BndEvt__ScrollListBox_K2Node_ComponentBoundEvent_5_OnUserScrolledEvent__DelegateSignature Parms{};
 
@@ -119,10 +109,8 @@ void Uw_chat_scroll_list_bpw_C::BndEvt__ScrollListBox_K2Node_ComponentBoundEvent
 
 void Uw_chat_scroll_list_bpw_C::UpdateScrollBar(float CurrentOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "UpdateScrollBar");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateScrollBar", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_UpdateScrollBar Parms{};
 
@@ -137,10 +125,8 @@ void Uw_chat_scroll_list_bpw_C::UpdateScrollBar(float CurrentOffset)
 
 void Uw_chat_scroll_list_bpw_C::BndEvt__ScrollButtonDown_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "BndEvt__ScrollButtonDown_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ScrollButtonDown_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -151,10 +137,8 @@ void Uw_chat_scroll_list_bpw_C::BndEvt__ScrollButtonDown_K2Node_ComponentBoundEv
 
 void Uw_chat_scroll_list_bpw_C::BndEvt__ScrollButtonUp_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "BndEvt__ScrollButtonUp_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ScrollButtonUp_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -165,10 +149,8 @@ void Uw_chat_scroll_list_bpw_C::BndEvt__ScrollButtonUp_K2Node_ComponentBoundEven
 
 void Uw_chat_scroll_list_bpw_C::BndEvt__ScrollButtonBottom_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "BndEvt__ScrollButtonBottom_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ScrollButtonBottom_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -179,10 +161,8 @@ void Uw_chat_scroll_list_bpw_C::BndEvt__ScrollButtonBottom_K2Node_ComponentBound
 
 void Uw_chat_scroll_list_bpw_C::BndEvt__ScrollButtonOldest_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "BndEvt__ScrollButtonOldest_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ScrollButtonOldest_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -195,10 +175,8 @@ void Uw_chat_scroll_list_bpw_C::BndEvt__ScrollButtonOldest_K2Node_ComponentBound
 
 void Uw_chat_scroll_list_bpw_C::AddItem(class UUserWidget* Item)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "AddItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddItem", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_AddItem Parms{};
 
@@ -213,10 +191,8 @@ void Uw_chat_scroll_list_bpw_C::AddItem(class UUserWidget* Item)
 
 void Uw_chat_scroll_list_bpw_C::ClearItems()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "ClearItems");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearItems", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -229,10 +205,8 @@ void Uw_chat_scroll_list_bpw_C::ClearItems()
 
 void Uw_chat_scroll_list_bpw_C::GetNumItems(int32* Num_Items)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "GetNumItems");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumItems", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_GetNumItems Parms{};
 
@@ -251,10 +225,8 @@ void Uw_chat_scroll_list_bpw_C::GetNumItems(int32* Num_Items)
 
 void Uw_chat_scroll_list_bpw_C::GetItemAtIndex(int32 Index_0, class UWidget** Item)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "GetItemAtIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetItemAtIndex", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_GetItemAtIndex Parms{};
 
@@ -276,10 +248,8 @@ void Uw_chat_scroll_list_bpw_C::GetItemAtIndex(int32 Index_0, class UWidget** It
 
 struct FEventReply Uw_chat_scroll_list_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_OnFocusReceived Parms{};
 
@@ -299,10 +269,8 @@ struct FEventReply Uw_chat_scroll_list_bpw_C::OnFocusReceived(const struct FGeom
 
 void Uw_chat_scroll_list_bpw_C::CanScrollUp(bool* Return_Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "CanScrollUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanScrollUp", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_CanScrollUp Parms{};
 
@@ -320,10 +288,8 @@ void Uw_chat_scroll_list_bpw_C::CanScrollUp(bool* Return_Value)
 
 void Uw_chat_scroll_list_bpw_C::CanScrollDown(bool* Return_Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "CanScrollDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanScrollDown", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_CanScrollDown Parms{};
 
@@ -341,10 +307,8 @@ void Uw_chat_scroll_list_bpw_C::CanScrollDown(bool* Return_Value)
 
 struct FLinearColor Uw_chat_scroll_list_bpw_C::GetScrollUpIconColorAndOpacity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "GetScrollUpIconColorAndOpacity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetScrollUpIconColorAndOpacity", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_GetScrollUpIconColorAndOpacity Parms{};
 
@@ -361,10 +325,8 @@ struct FLinearColor Uw_chat_scroll_list_bpw_C::GetScrollUpIconColorAndOpacity()
 
 struct FLinearColor Uw_chat_scroll_list_bpw_C::GetScrollDownIconColorAndOpacity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "GetScrollDownIconColorAndOpacity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetScrollDownIconColorAndOpacity", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_GetScrollDownIconColorAndOpacity Parms{};
 
@@ -381,10 +343,8 @@ struct FLinearColor Uw_chat_scroll_list_bpw_C::GetScrollDownIconColorAndOpacity(
 
 void Uw_chat_scroll_list_bpw_C::CalculateMaxScrollOffset(float* MaxScrollOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "CalculateMaxScrollOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateMaxScrollOffset", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_CalculateMaxScrollOffset Parms{};
 
@@ -402,10 +362,8 @@ void Uw_chat_scroll_list_bpw_C::CalculateMaxScrollOffset(float* MaxScrollOffset)
 
 float Uw_chat_scroll_list_bpw_C::CalculateMaxScrollBarHeight()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "CalculateMaxScrollBarHeight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateMaxScrollBarHeight", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_CalculateMaxScrollBarHeight Parms{};
 
@@ -423,10 +381,8 @@ float Uw_chat_scroll_list_bpw_C::CalculateMaxScrollBarHeight()
 
 float Uw_chat_scroll_list_bpw_C::CalculateVerticalBoxWidgetHeight(class UWidget* Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "CalculateVerticalBoxWidgetHeight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateVerticalBoxWidgetHeight", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_CalculateVerticalBoxWidgetHeight Parms{};
 
@@ -445,10 +401,8 @@ float Uw_chat_scroll_list_bpw_C::CalculateVerticalBoxWidgetHeight(class UWidget*
 
 void Uw_chat_scroll_list_bpw_C::ScrollToBottom(bool bRequiresLayoutPass)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "ScrollToBottom");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScrollToBottom", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_ScrollToBottom Parms{};
 
@@ -465,10 +419,8 @@ void Uw_chat_scroll_list_bpw_C::ScrollToBottom(bool bRequiresLayoutPass)
 
 void Uw_chat_scroll_list_bpw_C::ScrollToTop(bool bRequiresLayoutPass)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "ScrollToTop");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScrollToTop", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_ScrollToTop Parms{};
 
@@ -486,10 +438,8 @@ void Uw_chat_scroll_list_bpw_C::ScrollToTop(bool bRequiresLayoutPass)
 
 void Uw_chat_scroll_list_bpw_C::SetScrollListHeader(class UWidget* Header_Widget, const struct FMargin& Padding_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "SetScrollListHeader");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetScrollListHeader", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_SetScrollListHeader Parms{};
 
@@ -508,10 +458,8 @@ void Uw_chat_scroll_list_bpw_C::SetScrollListHeader(class UWidget* Header_Widget
 
 void Uw_chat_scroll_list_bpw_C::SetScrollBoxHeader(class UWidget* Header_Widget, const struct FMargin& Padding_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "SetScrollBoxHeader");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetScrollBoxHeader", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_SetScrollBoxHeader Parms{};
 
@@ -529,10 +477,8 @@ void Uw_chat_scroll_list_bpw_C::SetScrollBoxHeader(class UWidget* Header_Widget,
 
 void Uw_chat_scroll_list_bpw_C::CalculateScrollBoxHeight(float* Return_Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "CalculateScrollBoxHeight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateScrollBoxHeight", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_CalculateScrollBoxHeight Parms{};
 
@@ -550,10 +496,8 @@ void Uw_chat_scroll_list_bpw_C::CalculateScrollBoxHeight(float* Return_Value)
 
 void Uw_chat_scroll_list_bpw_C::ShowGamepadScrollButtons(bool Show)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "ShowGamepadScrollButtons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowGamepadScrollButtons", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_ShowGamepadScrollButtons Parms{};
 
@@ -570,10 +514,8 @@ void Uw_chat_scroll_list_bpw_C::ShowGamepadScrollButtons(bool Show)
 
 void Uw_chat_scroll_list_bpw_C::ShowClickableTopBottomButtons(bool Show)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "ShowClickableTopBottomButtons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowClickableTopBottomButtons", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_ShowClickableTopBottomButtons Parms{};
 
@@ -590,10 +532,8 @@ void Uw_chat_scroll_list_bpw_C::ShowClickableTopBottomButtons(bool Show)
 
 void Uw_chat_scroll_list_bpw_C::ShowClickableUpDownButtons(bool Show)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_scroll_list_bpw_C", "ShowClickableUpDownButtons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowClickableUpDownButtons", FnName));
 
 	Params::w_chat_scroll_list_bpw_C_ShowClickableUpDownButtons Parms{};
 

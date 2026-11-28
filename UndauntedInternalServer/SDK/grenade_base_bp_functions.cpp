@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Agrenade_base_bp_C::ExecuteUbergraph_grenade_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "ExecuteUbergraph_grenade_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "grenade_base_bp_C", "ExecuteUbergraph_grenade_base_bp", FuncInfo);
 
 	Params::grenade_base_bp_C_ExecuteUbergraph_grenade_base_bp Parms{};
 
@@ -41,10 +39,8 @@ void Agrenade_base_bp_C::ExecuteUbergraph_grenade_base_bp(int32 EntryPoint)
 
 void Agrenade_base_bp_C::OnBounce_NotBehemoth()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "OnBounce_NotBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBounce_NotBehemoth", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Agrenade_base_bp_C::OnBounce_NotBehemoth()
 
 void Agrenade_base_bp_C::Multi_DrawLine(const struct FVector& Start, const struct FVector& End)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "Multi_DrawLine");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_DrawLine", FnName));
 
 	Params::grenade_base_bp_C_Multi_DrawLine Parms{};
 
@@ -84,10 +78,8 @@ void Agrenade_base_bp_C::Multi_DrawLine(const struct FVector& Start, const struc
 
 void Agrenade_base_bp_C::BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::grenade_base_bp_C_BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -109,10 +101,8 @@ void Agrenade_base_bp_C::BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentB
 
 void Agrenade_base_bp_C::FizzleVFXAndAudio(const struct FVector& Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "FizzleVFXAndAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FizzleVFXAndAudio", FnName));
 
 	Params::grenade_base_bp_C_FizzleVFXAndAudio Parms{};
 
@@ -129,10 +119,8 @@ void Agrenade_base_bp_C::FizzleVFXAndAudio(const struct FVector& Location)
 
 void Agrenade_base_bp_C::Mutli_DrawSphere(const struct FVector& Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "Mutli_DrawSphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Mutli_DrawSphere", FnName));
 
 	Params::grenade_base_bp_C_Mutli_DrawSphere Parms{};
 
@@ -147,10 +135,8 @@ void Agrenade_base_bp_C::Mutli_DrawSphere(const struct FVector& Location)
 
 void Agrenade_base_bp_C::Multi_DestoyActor()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "Multi_DestoyActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_DestoyActor", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -163,10 +149,8 @@ void Agrenade_base_bp_C::Multi_DestoyActor()
 
 void Agrenade_base_bp_C::ServerCreateCluster(const struct FVector& Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "ServerCreateCluster");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerCreateCluster", FnName));
 
 	Params::grenade_base_bp_C_ServerCreateCluster Parms{};
 
@@ -181,10 +165,8 @@ void Agrenade_base_bp_C::ServerCreateCluster(const struct FVector& Location)
 
 void Agrenade_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -198,10 +180,8 @@ void Agrenade_base_bp_C::ReceiveBeginPlay()
 
 void Agrenade_base_bp_C::BndEvt__ProjectileMovement_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature(const struct FHitResult& ImpactResult, const struct FVector& ImpactVelocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "BndEvt__ProjectileMovement_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ProjectileMovement_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature", FnName));
 
 	Params::grenade_base_bp_C_BndEvt__ProjectileMovement_K2Node_ComponentBoundEvent_0_OnProjectileBounceDelegate__DelegateSignature Parms{};
 
@@ -219,10 +199,8 @@ void Agrenade_base_bp_C::BndEvt__ProjectileMovement_K2Node_ComponentBoundEvent_0
 
 void Agrenade_base_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::grenade_base_bp_C_ReceiveTick Parms{};
 
@@ -239,10 +217,8 @@ void Agrenade_base_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Agrenade_base_bp_C::ExplosionVFXandAudio(const struct FVector& ExplodeLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "ExplosionVFXandAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExplosionVFXandAudio", FnName));
 
 	Params::grenade_base_bp_C_ExplosionVFXandAudio Parms{};
 
@@ -259,10 +235,8 @@ void Agrenade_base_bp_C::ExplosionVFXandAudio(const struct FVector& ExplodeLocat
 
 void Agrenade_base_bp_C::BndEvt__ProjectileMovement_K2Node_ComponentBoundEvent_246_OnProjectileStopDelegate__DelegateSignature(const struct FHitResult& ImpactResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "BndEvt__ProjectileMovement_K2Node_ComponentBoundEvent_246_OnProjectileStopDelegate__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ProjectileMovement_K2Node_ComponentBoundEvent_246_OnProjectileStopDelegate__DelegateSignature", FnName));
 
 	Params::grenade_base_bp_C_BndEvt__ProjectileMovement_K2Node_ComponentBoundEvent_246_OnProjectileStopDelegate__DelegateSignature Parms{};
 
@@ -279,10 +253,8 @@ void Agrenade_base_bp_C::BndEvt__ProjectileMovement_K2Node_ComponentBoundEvent_2
 
 void Agrenade_base_bp_C::Detonate(const struct FVector& ExplosionLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "Detonate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Detonate", FnName));
 
 	Params::grenade_base_bp_C_Detonate Parms{};
 
@@ -299,10 +271,8 @@ void Agrenade_base_bp_C::Detonate(const struct FVector& ExplosionLocation)
 
 void Agrenade_base_bp_C::HandleBonusEffects(const struct FVector& GroundLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "HandleBonusEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleBonusEffects", FnName));
 
 	Params::grenade_base_bp_C_HandleBonusEffects Parms{};
 
@@ -317,10 +287,8 @@ void Agrenade_base_bp_C::HandleBonusEffects(const struct FVector& GroundLocation
 
 void Agrenade_base_bp_C::AudioSetIsLocal()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "AudioSetIsLocal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AudioSetIsLocal", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -331,10 +299,8 @@ void Agrenade_base_bp_C::AudioSetIsLocal()
 
 void Agrenade_base_bp_C::OnRep_InitialSpeed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "OnRep_InitialSpeed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_InitialSpeed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -347,10 +313,8 @@ void Agrenade_base_bp_C::OnRep_InitialSpeed()
 
 struct FRotator Agrenade_base_bp_C::GetRandomClusterRotation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "GetRandomClusterRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRandomClusterRotation", FnName));
 
 	Params::grenade_base_bp_C_GetRandomClusterRotation Parms{};
 
@@ -365,10 +329,8 @@ struct FRotator Agrenade_base_bp_C::GetRandomClusterRotation()
 
 void Agrenade_base_bp_C::DrawDebugPositions()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "DrawDebugPositions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawDebugPositions", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -379,10 +341,8 @@ void Agrenade_base_bp_C::DrawDebugPositions()
 
 void Agrenade_base_bp_C::Fizzle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "Fizzle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Fizzle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -396,10 +356,8 @@ void Agrenade_base_bp_C::Fizzle()
 
 void Agrenade_base_bp_C::DrawDebugVectors(const struct FVector& Start, const struct FVector& End)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_base_bp_C", "DrawDebugVectors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawDebugVectors", FnName));
 
 	Params::grenade_base_bp_C_DrawDebugVectors Parms{};
 

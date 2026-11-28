@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abanner_hp11a_alchemist_bp_C::ExecuteUbergraph_banner_hp11a_alchemist_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_hp11a_alchemist_bp_C", "ExecuteUbergraph_banner_hp11a_alchemist_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "banner_hp11a_alchemist_bp_C", "ExecuteUbergraph_banner_hp11a_alchemist_bp", FuncInfo);
 
 	Params::banner_hp11a_alchemist_bp_C_ExecuteUbergraph_banner_hp11a_alchemist_bp Parms{};
 
@@ -41,24 +39,8 @@ void Abanner_hp11a_alchemist_bp_C::ExecuteUbergraph_banner_hp11a_alchemist_bp(in
 
 void Abanner_hp11a_alchemist_bp_C::DisableBannerVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_hp11a_alchemist_bp_C", "DisableBannerVFX");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function banner_hp11a_alchemist_bp.banner_hp11a_alchemist_bp_C.ReceiveDestroyed
-// (Event, Public, BlueprintEvent)
-
-void Abanner_hp11a_alchemist_bp_C::ReceiveDestroyed()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_hp11a_alchemist_bp_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableBannerVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +51,20 @@ void Abanner_hp11a_alchemist_bp_C::ReceiveDestroyed()
 
 void Abanner_hp11a_alchemist_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_hp11a_alchemist_bp_C", "ReceiveBeginPlay");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function banner_hp11a_alchemist_bp.banner_hp11a_alchemist_bp_C.ReceiveDestroyed
+// (Event, Public, BlueprintEvent)
+
+void Abanner_hp11a_alchemist_bp_C::ReceiveDestroyed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

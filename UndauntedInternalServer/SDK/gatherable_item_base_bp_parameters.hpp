@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "gatherable_interaction_buff_structs.hpp"
 #include "loot_condition_type_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "OnlineSubsystemPhoenix_structs.hpp"
-#include "GameplayAbilities_structs.hpp"
 #include "eqs_lobbed_projectile_data_structs.hpp"
+#include "gatherable_interaction_buff_structs.hpp"
+#include "GameplayAbilities_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -180,11 +180,11 @@ public:
 	Eloot_condition_type                          K2Node_Select_Default;                             // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_41[0x3];                                       // 0x0041(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FGiveItemSource>                K2Node_MakeArray_Array;                            // 0x0048(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGiveItemSource>                K2Node_MakeArray_Array;                            // 0x0048(0x0010)(ZeroConstructor, ReferenceParm)
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FGiveItemInfo                          K2Node_MakeStruct_GiveItemInfo;                    // 0x0060(0x0050)()
-	TArray<struct FGiveItemInfo>                  K2Node_MakeArray_Array_1;                          // 0x00B0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FGiveItemInfo>                  CallFunc_UnpackItems_ReturnValue;                  // 0x00C0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGiveItemInfo>                  K2Node_MakeArray_Array_1;                          // 0x00B0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
+	TArray<struct FGiveItemInfo>                  CallFunc_UnpackItems_ReturnValue;                  // 0x00C0(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_D4[0x4];                                       // 0x00D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGiveItemInfo                          CallFunc_Array_Get_Item;                           // 0x00D8(0x0050)()
@@ -218,7 +218,7 @@ public:
 	class UArchonBuffableComponent*               CallFunc_GetComponentByClass_ReturnValue;          // 0x0048(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AArchonBuff*>                    CallFunc_GetAllBuffs_ReturnValue;                  // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonBuff*>                    CallFunc_GetAllBuffs_ReturnValue;                  // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
 	class AArchonBuff*                            CallFunc_Array_Get_Item;                           // 0x0068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_74[0x4];                                       // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])

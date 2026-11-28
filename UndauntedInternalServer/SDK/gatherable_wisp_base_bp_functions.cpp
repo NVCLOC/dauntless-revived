@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Agatherable_wisp_base_bp_C::ExecuteUbergraph_gatherable_wisp_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_wisp_base_bp_C", "ExecuteUbergraph_gatherable_wisp_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "gatherable_wisp_base_bp_C", "ExecuteUbergraph_gatherable_wisp_base_bp", FuncInfo);
 
 	Params::gatherable_wisp_base_bp_C_ExecuteUbergraph_gatherable_wisp_base_bp Parms{};
 
@@ -43,10 +41,8 @@ void Agatherable_wisp_base_bp_C::ExecuteUbergraph_gatherable_wisp_base_bp(int32 
 
 void Agatherable_wisp_base_bp_C::OnPickupPayload(class AArchonCharacter* PlayerPickingUp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_wisp_base_bp_C", "OnPickupPayload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPickupPayload", FnName));
 
 	Params::gatherable_wisp_base_bp_C_OnPickupPayload Parms{};
 

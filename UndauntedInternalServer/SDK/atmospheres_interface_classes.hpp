@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass atmospheres_interface.atmospheres_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iatmospheres_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iatmospheres_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetWeatherType(Eweather_type_enum* Weather);
 	void SetWindRotation(float SetWindRotation_0);

@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 struct Femitter_options_array_struct final
 {
 public:
-	TArray<struct Femitter_options_struct>        Particle_21_A3C8E04F48E0659FF1B273A45487B9A0;      // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Femitter_options_struct>        Particle_21_A3C8E04F48E0659FF1B273A45487B9A0;      // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Femitter_options_array_struct;
 

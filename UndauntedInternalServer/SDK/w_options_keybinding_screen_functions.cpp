@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_keybinding_screen_C::ExecuteUbergraph_w_options_keybinding_screen(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_screen_C", "ExecuteUbergraph_w_options_keybinding_screen");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_keybinding_screen_C", "ExecuteUbergraph_w_options_keybinding_screen", FuncInfo);
 
 	Params::w_options_keybinding_screen_C_ExecuteUbergraph_w_options_keybinding_screen Parms{};
 
@@ -43,10 +41,8 @@ void Uw_options_keybinding_screen_C::ExecuteUbergraph_w_options_keybinding_scree
 
 void Uw_options_keybinding_screen_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_screen_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_options_keybinding_screen_C_InputSwap Parms{};
 
@@ -61,10 +57,8 @@ void Uw_options_keybinding_screen_C::InputSwap(const bool UsingGamepad)
 
 void Uw_options_keybinding_screen_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_screen_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uw_options_keybinding_screen_C::Construct()
 
 void Uw_options_keybinding_screen_C::OnStartActionMapping()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_screen_C", "OnStartActionMapping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStartActionMapping", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uw_options_keybinding_screen_C::OnStartActionMapping()
 
 void Uw_options_keybinding_screen_C::OnFinishActionMapping()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_screen_C", "OnFinishActionMapping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinishActionMapping", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uw_options_keybinding_screen_C::OnFinishActionMapping()
 
 void Uw_options_keybinding_screen_C::OnConfirmActionMapping()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_screen_C", "OnConfirmActionMapping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnConfirmActionMapping", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -119,10 +107,8 @@ void Uw_options_keybinding_screen_C::OnConfirmActionMapping()
 
 class UWidget* Uw_options_keybinding_screen_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_screen_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_options_keybinding_screen_C_GetDefaultFocusedWidget Parms{};
 
@@ -140,10 +126,8 @@ class UWidget* Uw_options_keybinding_screen_C::GetDefaultFocusedWidget()
 
 void Uw_options_keybinding_screen_C::SetRebindText(ESlateVisibility Visibility_0, EActionKeyMappingType ActionMappingType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_screen_C", "SetRebindText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRebindText", FnName));
 
 	Params::w_options_keybinding_screen_C_SetRebindText Parms{};
 

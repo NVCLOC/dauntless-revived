@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 bool Uattack_button_held_time_ec_C::Evaluate(const struct FConditionParams& Params_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("attack_button_held_time_ec_C", "Evaluate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate", FnName));
 
 	Params::attack_button_held_time_ec_C_Evaluate Parms{};
 
@@ -46,10 +44,8 @@ bool Uattack_button_held_time_ec_C::Evaluate(const struct FConditionParams& Para
 
 class FString Uattack_button_held_time_ec_C::GetConditionName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("attack_button_held_time_ec_C", "GetConditionName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetConditionName", FnName));
 
 	Params::attack_button_held_time_ec_C_GetConditionName Parms{};
 

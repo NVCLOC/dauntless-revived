@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABPGS_ArchonExploration_GameState_C::ExecuteUbergraph_BPGS_ArchonExploration_GameState(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_ArchonExploration_GameState_C", "ExecuteUbergraph_BPGS_ArchonExploration_GameState");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPGS_ArchonExploration_GameState_C", "ExecuteUbergraph_BPGS_ArchonExploration_GameState", FuncInfo);
 
 	Params::BPGS_ArchonExploration_GameState_C_ExecuteUbergraph_BPGS_ArchonExploration_GameState Parms{};
 
@@ -41,10 +39,8 @@ void ABPGS_ArchonExploration_GameState_C::ExecuteUbergraph_BPGS_ArchonExploratio
 
 void ABPGS_ArchonExploration_GameState_C::OnTreasureCrystalBroken()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_ArchonExploration_GameState_C", "OnTreasureCrystalBroken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTreasureCrystalBroken", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void ABPGS_ArchonExploration_GameState_C::OnTreasureCrystalBroken()
 
 void ABPGS_ArchonExploration_GameState_C::GetDangerMeterForPlayer(class AArchonCharacter* PlayerCharacter, class Udanger_meter_gc_C** DangerMeter)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_ArchonExploration_GameState_C", "GetDangerMeterForPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDangerMeterForPlayer", FnName));
 
 	Params::BPGS_ArchonExploration_GameState_C_GetDangerMeterForPlayer Parms{};
 
@@ -79,10 +73,8 @@ void ABPGS_ArchonExploration_GameState_C::GetDangerMeterForPlayer(class AArchonC
 
 void ABPGS_ArchonExploration_GameState_C::OnRep_NumTreasureCrystalsBroken()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_ArchonExploration_GameState_C", "OnRep_NumTreasureCrystalsBroken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_NumTreasureCrystalsBroken", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void ABPGS_ArchonExploration_GameState_C::OnRep_NumTreasureCrystalsBroken()
 
 void ABPGS_ArchonExploration_GameState_C::ShouldIgnoreFreebieLootForEarlyBehemoths(bool* IgnoreFreebieLootForEarlyBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_ArchonExploration_GameState_C", "ShouldIgnoreFreebieLootForEarlyBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldIgnoreFreebieLootForEarlyBehemoths", FnName));
 
 	Params::BPGS_ArchonExploration_GameState_C_ShouldIgnoreFreebieLootForEarlyBehemoths Parms{};
 

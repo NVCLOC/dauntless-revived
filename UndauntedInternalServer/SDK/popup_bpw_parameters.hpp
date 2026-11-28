@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "UMG_structs.hpp"
-#include "Eui_character_screen_mode_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "InputCore_structs.hpp"
+#include "Eui_character_screen_mode_structs.hpp"
 #include "SlateCore_structs.hpp"
 
 

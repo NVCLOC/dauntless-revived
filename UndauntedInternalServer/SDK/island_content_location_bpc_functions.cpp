@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uisland_content_location_bpc_C::ExecuteUbergraph_island_content_location_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_content_location_bpc_C", "ExecuteUbergraph_island_content_location_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "island_content_location_bpc_C", "ExecuteUbergraph_island_content_location_bpc", FuncInfo);
 
 	Params::island_content_location_bpc_C_ExecuteUbergraph_island_content_location_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uisland_content_location_bpc_C::ExecuteUbergraph_island_content_location_bp
 
 void Uisland_content_location_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_content_location_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::island_content_location_bpc_C_ReceiveTick Parms{};
 
@@ -63,10 +59,8 @@ void Uisland_content_location_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uisland_content_location_bpc_C::GetBehemothMaxRange(float* BehemothMaxRange)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_content_location_bpc_C", "GetBehemothMaxRange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothMaxRange", FnName));
 
 	Params::island_content_location_bpc_C_GetBehemothMaxRange Parms{};
 

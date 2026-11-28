@@ -35,15 +35,6 @@ public:
 };
 DUMPER7_ASSERTS_w_chat_user_list_item_bpw_C_ExecuteUbergraph_w_chat_user_list_item_bpw;
 
-// Function w_chat_user_list_item_bpw.w_chat_user_list_item_bpw_C.OnItemClicked
-// 0x0008 (0x0008 - 0x0000)
-struct w_chat_user_list_item_bpw_C_OnItemClicked final
-{
-public:
-	class Uw_chat_clickable_list_item_bpw_C*      ClickableListItem_0;                               // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_w_chat_user_list_item_bpw_C_OnItemClicked;
-
 // Function w_chat_user_list_item_bpw.w_chat_user_list_item_bpw_C.OnFocusReceived
 // 0x01B8 (0x01B8 - 0x0000)
 struct w_chat_user_list_item_bpw_C_OnFocusReceived final
@@ -56,6 +47,15 @@ public:
 	struct FEventReply                            CallFunc_Handled_ReturnValue;                      // 0x0100(0x00B8)()
 };
 DUMPER7_ASSERTS_w_chat_user_list_item_bpw_C_OnFocusReceived;
+
+// Function w_chat_user_list_item_bpw.w_chat_user_list_item_bpw_C.OnItemClicked
+// 0x0008 (0x0008 - 0x0000)
+struct w_chat_user_list_item_bpw_C_OnItemClicked final
+{
+public:
+	class Uw_chat_clickable_list_item_bpw_C*      ClickableListItem_0;                               // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_w_chat_user_list_item_bpw_C_OnItemClicked;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

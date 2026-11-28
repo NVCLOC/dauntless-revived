@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_carousel_textitem_bpw.w_carousel_textitem_bpw_C
-// 0x0008 (0x0368 - 0x0360)
+// 0x0008 (0x0360 - 0x0358)
 class Uw_carousel_textitem_bpw_C final : public UArchonCarouselItemWidget
 {
 public:
-	class UTextBlock*                             ItemName;                                          // 0x0360(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             ItemName;                                          // 0x0358(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

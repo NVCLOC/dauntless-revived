@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_loadout_dye_swatch_bpw.w_loadout_dye_swatch_bpw_C
-// 0x0000 (0x05E0 - 0x05E0)
+// 0x0000 (0x05D8 - 0x05D8)
 class Uw_loadout_dye_swatch_bpw_C final : public ULoadoutDyeSwatch
 {
 public:

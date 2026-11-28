@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Uappearance_function_library_C::SetupFacepaint(class USkeletalMeshComponent* Mesh, class FName Facepaint, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("appearance_function_library_C", "SetupFacepaint");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "appearance_function_library_C", "SetupFacepaint", FuncInfo);
 
 	Params::appearance_function_library_C_SetupFacepaint Parms{};
 
@@ -41,7 +39,7 @@ void Uappearance_function_library_C::SetupFacepaint(class USkeletalMeshComponent
 
 
 // Function appearance_function_library.appearance_function_library_C.SetupMakeup
-// (Static, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class USkeletalMeshComponent*           Mesh                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName                             SkinTone                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -52,10 +50,8 @@ void Uappearance_function_library_C::SetupFacepaint(class USkeletalMeshComponent
 
 void Uappearance_function_library_C::SetupMakeup(class USkeletalMeshComponent* Mesh, class FName SkinTone, class FName MakeupEyes, class FName MakeupFace, class FName MakeupLips, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("appearance_function_library_C", "SetupMakeup");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "appearance_function_library_C", "SetupMakeup", FuncInfo);
 
 	Params::appearance_function_library_C_SetupMakeup Parms{};
 

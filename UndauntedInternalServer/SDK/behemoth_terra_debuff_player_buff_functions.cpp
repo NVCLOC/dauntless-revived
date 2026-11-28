@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abehemoth_terra_debuff_player_buff_C::ExecuteUbergraph_behemoth_terra_debuff_player_buff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_player_buff_C", "ExecuteUbergraph_behemoth_terra_debuff_player_buff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "behemoth_terra_debuff_player_buff_C", "ExecuteUbergraph_behemoth_terra_debuff_player_buff", FuncInfo);
 
 	Params::behemoth_terra_debuff_player_buff_C_ExecuteUbergraph_behemoth_terra_debuff_player_buff Parms{};
 
@@ -41,10 +39,8 @@ void Abehemoth_terra_debuff_player_buff_C::ExecuteUbergraph_behemoth_terra_debuf
 
 void Abehemoth_terra_debuff_player_buff_C::ResetCooldown()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_player_buff_C", "ResetCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetCooldown", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -60,10 +56,8 @@ void Abehemoth_terra_debuff_player_buff_C::ResetCooldown()
 
 void Abehemoth_terra_debuff_player_buff_C::OnPostMitDamage(const struct FPostMitigationDamageSummary& PostMitDamageSummary, const struct FGameplayTagContainer& DamageTags, class AActor* DamagedActor, const struct FGameplayEffectContextHandle& Context)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_player_buff_C", "OnPostMitDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPostMitDamage", FnName));
 
 	Params::behemoth_terra_debuff_player_buff_C_OnPostMitDamage Parms{};
 
@@ -85,10 +79,8 @@ void Abehemoth_terra_debuff_player_buff_C::OnPostMitDamage(const struct FPostMit
 
 void Abehemoth_terra_debuff_player_buff_C::IsValidTarget(class AActor* TargetActor, const struct FGameplayTagContainer& InstigatorTags, bool* ValidTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_player_buff_C", "IsValidTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsValidTarget", FnName));
 
 	Params::behemoth_terra_debuff_player_buff_C_IsValidTarget Parms{};
 
@@ -107,10 +99,8 @@ void Abehemoth_terra_debuff_player_buff_C::IsValidTarget(class AActor* TargetAct
 
 void Abehemoth_terra_debuff_player_buff_C::OnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_player_buff_C", "OnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

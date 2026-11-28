@@ -40,7 +40,7 @@ DUMPER7_ASSERTS_BPI_player_animdata_C_GetLocoAnimset;
 struct BPI_player_animdata_C_GetIntroAnimations final
 {
 public:
-	TArray<class UAnimSequenceBase*>              IntroAnimations;                                   // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UAnimSequenceBase*>              IntroAnimations;                                   // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_BPI_player_animdata_C_GetIntroAnimations;
 

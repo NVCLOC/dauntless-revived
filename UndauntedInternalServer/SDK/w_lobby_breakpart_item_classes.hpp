@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_lobby_breakpart_item.w_lobby_breakpart_item_C
-// 0x0000 (0x0350 - 0x0350)
+// 0x0000 (0x0348 - 0x0348)
 class Uw_lobby_breakpart_item_C final : public UBreakPartsGuideItemWidget
 {
 public:

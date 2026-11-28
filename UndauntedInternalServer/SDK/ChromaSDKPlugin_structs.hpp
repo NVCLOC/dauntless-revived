@@ -223,7 +223,7 @@ enum class EChromaSDKDeviceTypeEnum : uint8
 struct FChromaSDKColors final
 {
 public:
-	TArray<struct FLinearColor>                   Colors;                                            // 0x0000(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FLinearColor>                   Colors;                                            // 0x0000(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FChromaSDKColors;
 
@@ -232,20 +232,10 @@ DUMPER7_ASSERTS_FChromaSDKColors;
 struct FChromaSDKColorFrame2D final
 {
 public:
-	TArray<struct FChromaSDKColors>               Colors;                                            // 0x0000(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FChromaSDKColors>               Colors;                                            // 0x0000(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	uint8                                         Pad_10[0x8];                                       // 0x0010(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FChromaSDKColorFrame2D;
-
-// ScriptStruct ChromaSDKPlugin.ChromaSDKColorFrame1D
-// 0x0018 (0x0018 - 0x0000)
-struct FChromaSDKColorFrame1D final
-{
-public:
-	TArray<struct FLinearColor>                   Colors;                                            // 0x0000(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_10[0x8];                                       // 0x0010(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FChromaSDKColorFrame1D;
 
 // ScriptStruct ChromaSDKPlugin.ChromaSDKGuid
 // 0x0010 (0x0010 - 0x0000)
@@ -255,6 +245,16 @@ public:
 	uint8                                         Pad_0[0x10];                                       // 0x0000(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FChromaSDKGuid;
+
+// ScriptStruct ChromaSDKPlugin.ChromaSDKColorFrame1D
+// 0x0018 (0x0018 - 0x0000)
+struct FChromaSDKColorFrame1D final
+{
+public:
+	TArray<struct FLinearColor>                   Colors;                                            // 0x0000(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_10[0x8];                                       // 0x0010(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FChromaSDKColorFrame1D;
 
 // ScriptStruct ChromaSDKPlugin.ChromaSDKEffectResult
 // 0x0014 (0x0014 - 0x0000)

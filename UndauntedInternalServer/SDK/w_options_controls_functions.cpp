@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_controls_C::ExecuteUbergraph_w_options_controls(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_controls_C", "ExecuteUbergraph_w_options_controls");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_controls_C", "ExecuteUbergraph_w_options_controls", FuncInfo);
 
 	Params::w_options_controls_C_ExecuteUbergraph_w_options_controls Parms{};
 
@@ -43,10 +41,8 @@ void Uw_options_controls_C::ExecuteUbergraph_w_options_controls(int32 EntryPoint
 
 void Uw_options_controls_C::OnGamepadSwapAcceptToRightButton(bool bValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_controls_C", "OnGamepadSwapAcceptToRightButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGamepadSwapAcceptToRightButton", FnName));
 
 	Params::w_options_controls_C_OnGamepadSwapAcceptToRightButton Parms{};
 
@@ -63,10 +59,8 @@ void Uw_options_controls_C::OnGamepadSwapAcceptToRightButton(bool bValue)
 
 void Uw_options_controls_C::OnCategorySwitched(class UWidget* FocusedCategoryWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_controls_C", "OnCategorySwitched");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCategorySwitched", FnName));
 
 	Params::w_options_controls_C_OnCategorySwitched Parms{};
 
@@ -83,10 +77,8 @@ void Uw_options_controls_C::OnCategorySwitched(class UWidget* FocusedCategoryWid
 
 void Uw_options_controls_C::OnMouseInvertYChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_controls_C", "OnMouseInvertYChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseInvertYChanged", FnName));
 
 	Params::w_options_controls_C_OnMouseInvertYChanged Parms{};
 
@@ -103,10 +95,8 @@ void Uw_options_controls_C::OnMouseInvertYChanged(bool Value)
 
 void Uw_options_controls_C::OnMouseInvertXChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_controls_C", "OnMouseInvertXChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseInvertXChanged", FnName));
 
 	Params::w_options_controls_C_OnMouseInvertXChanged Parms{};
 
@@ -123,10 +113,8 @@ void Uw_options_controls_C::OnMouseInvertXChanged(bool Value)
 
 void Uw_options_controls_C::OnGamepadInvertYChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_controls_C", "OnGamepadInvertYChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGamepadInvertYChanged", FnName));
 
 	Params::w_options_controls_C_OnGamepadInvertYChanged Parms{};
 
@@ -143,10 +131,8 @@ void Uw_options_controls_C::OnGamepadInvertYChanged(bool Value)
 
 void Uw_options_controls_C::OnGamepadInvertXChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_controls_C", "OnGamepadInvertXChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGamepadInvertXChanged", FnName));
 
 	Params::w_options_controls_C_OnGamepadInvertXChanged Parms{};
 
@@ -163,10 +149,8 @@ void Uw_options_controls_C::OnGamepadInvertXChanged(bool Value)
 
 void Uw_options_controls_C::OnGamepadForceFeedbackChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_controls_C", "OnGamepadForceFeedbackChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGamepadForceFeedbackChanged", FnName));
 
 	Params::w_options_controls_C_OnGamepadForceFeedbackChanged Parms{};
 
@@ -181,10 +165,8 @@ void Uw_options_controls_C::OnGamepadForceFeedbackChanged(bool Value)
 
 void Uw_options_controls_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_controls_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "CinematicPlayerState_structs.hpp"
 #include "ActorAnimPair_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
+#include "CinematicPlayerState_structs.hpp"
 #include "CoreUObject_structs.hpp"
 
 
@@ -38,12 +38,12 @@ public:
 	struct FRotator                               Moth_OriginRotation;                               // 0x02D8(0x000C)(Edit, BlueprintVisible, Net, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
 	uint8                                         Pad_2E4[0x4];                                      // 0x02E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 PrimaryCineActor;                                  // 0x02E8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         SlayerActors;                                      // 0x02F0(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnTemplate, RepNotify, ExposeOnSpawn, HasGetValueTypeHash)
+	TArray<class AActor*>                         SlayerActors;                                      // 0x02F0(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, RepNotify, ExposeOnSpawn)
 	int32                                         ClientReadyCount;                                  // 0x0300(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         SlayerCount;                                       // 0x0304(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                TeamRewardsCineLocation;                           // 0x0308(0x000C)(Edit, BlueprintVisible, Net, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
 	struct FRotator                               TeamRewardsCineRotation;                           // 0x0314(0x000C)(Edit, BlueprintVisible, Net, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
-	TArray<class UClass*>                         ProxySupportCineActorClasses;                      // 0x0320(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class UClass*>                         ProxySupportCineActorClasses;                      // 0x0320(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TSoftObjectPtr<class ULevelSequence>          FadeFromBlackLevelSequenceAsset;                   // 0x0330(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	class ULevelSequence*                         FadeFromBlackLevelSequenceInstance;                // 0x0358(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	ECinematicPlayerState                         ServerPlaybackState;                               // 0x0360(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, RepNotify, NoDestructor, HasGetValueTypeHash)
@@ -53,14 +53,14 @@ public:
 	class AActor*                                 ReplaceCamera;                                     // 0x0368(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 MOTHPlayer;                                        // 0x0370(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
 	TSoftClassPtr<class UClass>                   ProxyCineAirship;                                  // 0x0378(0x0028)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
-	TArray<TSoftClassPtr<class UClass>>           ActorsToSpawnClassIDs;                             // 0x03A0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<TSoftClassPtr<class UClass>>           ProxyActorClassIDs;                                // 0x03B0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<TSoftClassPtr<class UClass>>           ActorsToSpawnClassIDs;                             // 0x03A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<TSoftClassPtr<class UClass>>           ProxyActorClassIDs;                                // 0x03B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TSoftObjectPtr<class ULevelSequence>          TeamRewardsLevelSequence;                          // 0x03C0(0x0028)(Edit, BlueprintVisible, Net, ExposeOnSpawn, HasGetValueTypeHash)
 	TSoftObjectPtr<class ULevelSequence>          AirshipExitLevelSequence;                          // 0x03E8(0x0028)(Edit, BlueprintVisible, Net, ExposeOnSpawn, HasGetValueTypeHash)
-	TArray<TSoftClassPtr<class UClass>>           ProxySupportCineActors;                            // 0x0410(0x0010)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
-	TArray<class AActor*>                         ReplacementActors;                                 // 0x0420(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnTemplate, HasGetValueTypeHash)
-	TArray<class AActor*>                         SupportCineActors;                                 // 0x0430(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnTemplate, RepNotify, HasGetValueTypeHash)
-	TArray<struct FActorAnimPair>                 Anim_Sequence_Overrides;                           // 0x0440(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<TSoftClassPtr<class UClass>>           ProxySupportCineActors;                            // 0x0410(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ExposeOnSpawn)
+	TArray<class AActor*>                         ReplacementActors;                                 // 0x0420(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate)
+	TArray<class AActor*>                         SupportCineActors;                                 // 0x0430(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, RepNotify)
+	TArray<struct FActorAnimPair>                 Anim_Sequence_Overrides;                           // 0x0440(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class AActor*                                 MOTHBehemoth;                                      // 0x0450(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
 	TMulticastInlineDelegate<void()>              ServerPlaybackComplete;                            // 0x0458(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void()>              ClientPlaybackComplete;                            // 0x0468(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)

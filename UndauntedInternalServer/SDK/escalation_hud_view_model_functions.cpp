@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool Uescalation_hud_view_model_C::GetEncounterModifierInfo(class FName& TableRowName, struct FEscalationModViewData* ModifierInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_hud_view_model_C", "GetEncounterModifierInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetEncounterModifierInfo", FnName));
 
 	Params::escalation_hud_view_model_C_GetEncounterModifierInfo Parms{};
 

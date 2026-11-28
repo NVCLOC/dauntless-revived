@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "intensity_level_structs.hpp"
 #include "threat_details_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -34,14 +34,14 @@ public:
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_1;            // 0x004C(0x0010)(ZeroConstructor, NoDestructor)
 	uint8                                         Pad_5C[0x4];                                       // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         K2Node_CustomEvent_TargetThreatMapKeys;            // 0x0060(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fthreat_details>                K2Node_CustomEvent_TargetThreatMapValues;          // 0x0070(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         K2Node_CustomEvent_TargetThreatMapKeys;            // 0x0060(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
+	TArray<struct Fthreat_details>                K2Node_CustomEvent_TargetThreatMapValues;          // 0x0070(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0080(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_84[0x4];                                       // 0x0084(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fthreat_details>                CallFunc_Map_Values_Values;                        // 0x0088(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fthreat_details>                CallFunc_Map_Values_Values;                        // 0x0088(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_99[0x7];                                       // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         CallFunc_Map_Keys_Keys;                            // 0x00A0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         CallFunc_Map_Keys_Keys;                            // 0x00A0(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Array_Index_Variable_1;                   // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_B4[0x4];                                       // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 CallFunc_Array_Get_Item;                           // 0x00B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -54,8 +54,8 @@ public:
 	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x00DC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_DD[0x3];                                       // 0x00DD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTimerHandle                           CallFunc_K2_SetTimerDelegate_ReturnValue;          // 0x00E0(0x0008)(NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fthreat_details>                CallFunc_Map_Values_Values_1;                      // 0x00E8(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AActor*>                         CallFunc_Map_Keys_Keys_1;                          // 0x00F8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fthreat_details>                CallFunc_Map_Values_Values_1;                      // 0x00E8(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AActor*>                         CallFunc_Map_Keys_Keys_1;                          // 0x00F8(0x0010)(ZeroConstructor, ReferenceParm)
 	class AActor*                                 CallFunc_Array_Get_Item_1;                         // 0x0108(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0110(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct Fthreat_details                        CallFunc_Map_Find_Value;                           // 0x0114(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -116,8 +116,8 @@ DUMPER7_ASSERTS_threat_tracking_bpc_C_TookDamage_Event_0;
 struct threat_tracking_bpc_C_MulticastThreat__Debug_ final
 {
 public:
-	TArray<class AActor*>                         TargetThreatMapKeys;                               // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fthreat_details>                TargetThreatMapValues;                             // 0x0010(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         TargetThreatMapKeys;                               // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<struct Fthreat_details>                TargetThreatMapValues;                             // 0x0010(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_threat_tracking_bpc_C_MulticastThreat__Debug_;
 
@@ -184,7 +184,7 @@ public:
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fthreat_details>                CallFunc_Map_Values_Values;                        // 0x0010(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fthreat_details>                CallFunc_Map_Values_Values;                        // 0x0010(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct Fthreat_details                        CallFunc_Array_Get_Item;                           // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

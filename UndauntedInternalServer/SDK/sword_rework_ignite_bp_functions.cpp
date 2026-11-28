@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Asword_rework_ignite_bp_C::ExecuteUbergraph_sword_rework_ignite_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sword_rework_ignite_bp_C", "ExecuteUbergraph_sword_rework_ignite_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "sword_rework_ignite_bp_C", "ExecuteUbergraph_sword_rework_ignite_bp", FuncInfo);
 
 	Params::sword_rework_ignite_bp_C_ExecuteUbergraph_sword_rework_ignite_bp Parms{};
 
@@ -41,10 +39,8 @@ void Asword_rework_ignite_bp_C::ExecuteUbergraph_sword_rework_ignite_bp(int32 En
 
 void Asword_rework_ignite_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sword_rework_ignite_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhoming_fx_spawner_bpc_C::ExecuteUbergraph_homing_fx_spawner_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("homing_fx_spawner_bpc_C", "ExecuteUbergraph_homing_fx_spawner_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "homing_fx_spawner_bpc_C", "ExecuteUbergraph_homing_fx_spawner_bpc", FuncInfo);
 
 	Params::homing_fx_spawner_bpc_C_ExecuteUbergraph_homing_fx_spawner_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uhoming_fx_spawner_bpc_C::ExecuteUbergraph_homing_fx_spawner_bpc(int32 Entr
 
 void Uhoming_fx_spawner_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("homing_fx_spawner_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::homing_fx_spawner_bpc_C_ReceiveTick Parms{};
 
@@ -61,10 +57,8 @@ void Uhoming_fx_spawner_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uhoming_fx_spawner_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("homing_fx_spawner_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -88,10 +82,8 @@ void Uhoming_fx_spawner_bpc_C::ReceiveBeginPlay()
 
 void Uhoming_fx_spawner_bpc_C::SpawnFX(int32 spawn_count, class AActor* homing_source, class FName source_socket, float source_radius, class AActor* homing_target, class UParticleSystem* fx_template, class UParticleSystem* expire_fx_template, float target_radius, float start_delay_min, float start_delay_max, float vertical_offset, Evfx_particle_emitter_shapes_enum emitter_shape)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("homing_fx_spawner_bpc_C", "SpawnFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnFX", FnName));
 
 	Params::homing_fx_spawner_bpc_C_SpawnFX Parms{};
 

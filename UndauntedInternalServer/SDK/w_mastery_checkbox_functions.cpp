@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_mastery_checkbox_C::ExecuteUbergraph_w_mastery_checkbox(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_checkbox_C", "ExecuteUbergraph_w_mastery_checkbox");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_mastery_checkbox_C", "ExecuteUbergraph_w_mastery_checkbox", FuncInfo);
 
 	Params::w_mastery_checkbox_C_ExecuteUbergraph_w_mastery_checkbox Parms{};
 
@@ -41,10 +39,8 @@ void Uw_mastery_checkbox_C::ExecuteUbergraph_w_mastery_checkbox(int32 EntryPoint
 
 void Uw_mastery_checkbox_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_checkbox_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

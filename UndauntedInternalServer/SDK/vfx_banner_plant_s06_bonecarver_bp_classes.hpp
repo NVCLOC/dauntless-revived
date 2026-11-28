@@ -34,10 +34,10 @@ public:
 public:
 	void ExecuteUbergraph_vfx_banner_plant_s06_bonecarver_bp(int32 EntryPoint);
 	void ReceiveBeginPlay();
-	void Timeline_0__SpawnParticle__EventFunc();
-	void Timeline_0__NewTrack_1__EventFunc();
-	void Timeline_0__UpdateFunc();
 	void Timeline_0__FinishedFunc();
+	void Timeline_0__NewTrack_1__EventFunc();
+	void Timeline_0__SpawnParticle__EventFunc();
+	void Timeline_0__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

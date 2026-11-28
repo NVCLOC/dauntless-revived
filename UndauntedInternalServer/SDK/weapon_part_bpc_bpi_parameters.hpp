@@ -27,7 +27,7 @@ public:
 	class USkeletalMeshComponent*                 RootWeaponMesh;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          InCombat;                                          // 0x0018(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UPoseableMeshComponent*>         PartMeshComponents;                                // 0x0020(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UPoseableMeshComponent*>         PartMeshComponents;                                // 0x0020(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 };
 DUMPER7_ASSERTS_weapon_part_bpc_bpi_C_ExternalUpdateMeshes;
 
@@ -36,7 +36,7 @@ DUMPER7_ASSERTS_weapon_part_bpc_bpi_C_ExternalUpdateMeshes;
 struct weapon_part_bpc_bpi_C_LoadMeshAssets final
 {
 public:
-	TArray<struct FEquippedWeaponPartData>        EquippedWeaponParts;                               // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FEquippedWeaponPartData>        EquippedWeaponParts;                               // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_weapon_part_bpc_bpi_C_LoadMeshAssets;
 
@@ -45,7 +45,7 @@ DUMPER7_ASSERTS_weapon_part_bpc_bpi_C_LoadMeshAssets;
 struct weapon_part_bpc_bpi_C_LoadMeshAssetsByStringArray final
 {
 public:
-	TArray<class FString>                         Parts;                                             // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         Parts;                                             // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_weapon_part_bpc_bpi_C_LoadMeshAssetsByStringArray;
 

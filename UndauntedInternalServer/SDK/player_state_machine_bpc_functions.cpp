@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_state_machine_bpc_C::ExecuteUbergraph_player_state_machine_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "ExecuteUbergraph_player_state_machine_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_state_machine_bpc_C", "ExecuteUbergraph_player_state_machine_bpc", FuncInfo);
 
 	Params::player_state_machine_bpc_C_ExecuteUbergraph_player_state_machine_bpc Parms{};
 
@@ -45,10 +43,8 @@ void Uplayer_state_machine_bpc_C::ExecuteUbergraph_player_state_machine_bpc(int3
 
 void Uplayer_state_machine_bpc_C::SetInputScale(float MoveForward, float MoveRight, bool InputDisabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "SetInputScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInputScale", FnName));
 
 	Params::player_state_machine_bpc_C_SetInputScale Parms{};
 
@@ -63,19 +59,17 @@ void Uplayer_state_machine_bpc_C::SetInputScale(float MoveForward, float MoveRig
 // Function player_state_machine_bpc.player_state_machine_bpc_C.SetMaxDesiredLocomotionState
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // EArchonLocomotionState                  MaxDesiredLocoState                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uplayer_state_machine_bpc_C::SetMaxDesiredLocomotionState(bool enable, EArchonLocomotionState MaxDesiredLocoState)
+void Uplayer_state_machine_bpc_C::SetMaxDesiredLocomotionState(bool Enable, EArchonLocomotionState MaxDesiredLocoState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "SetMaxDesiredLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaxDesiredLocomotionState", FnName));
 
 	Params::player_state_machine_bpc_C_SetMaxDesiredLocomotionState Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 	Parms.MaxDesiredLocoState = MaxDesiredLocoState;
 
 	UObject::ProcessEvent(Func, &Parms);
@@ -89,10 +83,8 @@ void Uplayer_state_machine_bpc_C::SetMaxDesiredLocomotionState(bool enable, EArc
 
 void Uplayer_state_machine_bpc_C::Server_UpdateStrafeTransitionState(Estrafe_transition_states StrafeTransitionState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "Server_UpdateStrafeTransitionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_UpdateStrafeTransitionState", FnName));
 
 	Params::player_state_machine_bpc_C_Server_UpdateStrafeTransitionState Parms{};
 
@@ -109,10 +101,8 @@ void Uplayer_state_machine_bpc_C::Server_UpdateStrafeTransitionState(Estrafe_tra
 
 void Uplayer_state_machine_bpc_C::Server_UpdateSpeed(float Speed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "Server_UpdateSpeed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_UpdateSpeed", FnName));
 
 	Params::player_state_machine_bpc_C_Server_UpdateSpeed Parms{};
 
@@ -127,10 +117,8 @@ void Uplayer_state_machine_bpc_C::Server_UpdateSpeed(float Speed)
 
 void Uplayer_state_machine_bpc_C::EndStrafe()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "EndStrafe");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndStrafe", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -141,10 +129,8 @@ void Uplayer_state_machine_bpc_C::EndStrafe()
 
 void Uplayer_state_machine_bpc_C::StartStrafe()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "StartStrafe");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartStrafe", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -157,10 +143,8 @@ void Uplayer_state_machine_bpc_C::StartStrafe()
 
 void Uplayer_state_machine_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::player_state_machine_bpc_C_ReceiveTick Parms{};
 
@@ -175,10 +159,8 @@ void Uplayer_state_machine_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uplayer_state_machine_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -192,10 +174,8 @@ void Uplayer_state_machine_bpc_C::ReceiveBeginPlay()
 
 void Uplayer_state_machine_bpc_C::Multi_UpdateCurrentLocoState(EArchonLocomotionState CurrentLocomotionState_0, EArchonLocomotionState PreviousCurrentLocomotionState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "Multi_UpdateCurrentLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_UpdateCurrentLocoState", FnName));
 
 	Params::player_state_machine_bpc_C_Multi_UpdateCurrentLocoState Parms{};
 
@@ -214,10 +194,8 @@ void Uplayer_state_machine_bpc_C::Multi_UpdateCurrentLocoState(EArchonLocomotion
 
 void Uplayer_state_machine_bpc_C::Server_UpdateCurrentLocoState(EArchonLocomotionState CurrentLocomotionState_0, EArchonLocomotionState PreviousCurrentLocomotionState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "Server_UpdateCurrentLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_UpdateCurrentLocoState", FnName));
 
 	Params::player_state_machine_bpc_C_Server_UpdateCurrentLocoState Parms{};
 
@@ -236,10 +214,8 @@ void Uplayer_state_machine_bpc_C::Server_UpdateCurrentLocoState(EArchonLocomotio
 
 void Uplayer_state_machine_bpc_C::Multi_UpdateDesiredLocoState(EArchonLocomotionState DesiredLocomotionState, EArchonLocomotionState PreviousState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "Multi_UpdateDesiredLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_UpdateDesiredLocoState", FnName));
 
 	Params::player_state_machine_bpc_C_Multi_UpdateDesiredLocoState Parms{};
 
@@ -258,10 +234,8 @@ void Uplayer_state_machine_bpc_C::Multi_UpdateDesiredLocoState(EArchonLocomotion
 
 void Uplayer_state_machine_bpc_C::Multi_UpdateDefaultPlayerState(EPlayerStatesDefault DefaultPlayerState_0, EPlayerStatesDefault PreviousDefaultPlayerState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "Multi_UpdateDefaultPlayerState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_UpdateDefaultPlayerState", FnName));
 
 	Params::player_state_machine_bpc_C_Multi_UpdateDefaultPlayerState Parms{};
 
@@ -280,10 +254,8 @@ void Uplayer_state_machine_bpc_C::Multi_UpdateDefaultPlayerState(EPlayerStatesDe
 
 void Uplayer_state_machine_bpc_C::Server_UpdateDefaultPlayerState(EPlayerStatesDefault DefaultPlayerState_0, EPlayerStatesDefault PreviousDefaultPlayerState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "Server_UpdateDefaultPlayerState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_UpdateDefaultPlayerState", FnName));
 
 	Params::player_state_machine_bpc_C_Server_UpdateDefaultPlayerState Parms{};
 
@@ -302,10 +274,8 @@ void Uplayer_state_machine_bpc_C::Server_UpdateDefaultPlayerState(EPlayerStatesD
 
 void Uplayer_state_machine_bpc_C::OnMovementModeChanged(EMovementMode PreviousMovementMode, EMovementMode NewMovementMode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "OnMovementModeChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMovementModeChanged", FnName));
 
 	Params::player_state_machine_bpc_C_OnMovementModeChanged Parms{};
 
@@ -321,10 +291,8 @@ void Uplayer_state_machine_bpc_C::OnMovementModeChanged(EMovementMode PreviousMo
 
 void Uplayer_state_machine_bpc_C::SetJumpApexHeight()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "SetJumpApexHeight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetJumpApexHeight", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -338,10 +306,8 @@ void Uplayer_state_machine_bpc_C::SetJumpApexHeight()
 
 void Uplayer_state_machine_bpc_C::Server_UpdateDesiredLocoState(EArchonLocomotionState DesiredLocoState, EArchonLocomotionState PreviousState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "Server_UpdateDesiredLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_UpdateDesiredLocoState", FnName));
 
 	Params::player_state_machine_bpc_C_Server_UpdateDesiredLocoState Parms{};
 
@@ -359,10 +325,8 @@ void Uplayer_state_machine_bpc_C::Server_UpdateDesiredLocoState(EArchonLocomotio
 
 void Uplayer_state_machine_bpc_C::ToggleDebug(bool Debug)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "ToggleDebug");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleDebug", FnName));
 
 	Params::player_state_machine_bpc_C_ToggleDebug Parms{};
 
@@ -377,10 +341,8 @@ void Uplayer_state_machine_bpc_C::ToggleDebug(bool Debug)
 
 void Uplayer_state_machine_bpc_C::JumpLandEnd()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "JumpLandEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"JumpLandEnd", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -391,10 +353,8 @@ void Uplayer_state_machine_bpc_C::JumpLandEnd()
 
 void Uplayer_state_machine_bpc_C::UpdateStateMachine()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "UpdateStateMachine");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateStateMachine", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -408,10 +368,8 @@ void Uplayer_state_machine_bpc_C::UpdateStateMachine()
 
 void Uplayer_state_machine_bpc_C::OnPlayerStateDefaultChanged(EPlayerStatesDefault NewPlayerState, EPlayerStatesDefault PreviousPlayerState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "OnPlayerStateDefaultChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerStateDefaultChanged", FnName));
 
 	Params::player_state_machine_bpc_C_OnPlayerStateDefaultChanged Parms{};
 
@@ -425,18 +383,16 @@ void Uplayer_state_machine_bpc_C::OnPlayerStateDefaultChanged(EPlayerStatesDefau
 // Function player_state_machine_bpc.player_state_machine_bpc_C.SetStrafingMode
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Uplayer_state_machine_bpc_C::SetStrafingMode(bool enable)
+void Uplayer_state_machine_bpc_C::SetStrafingMode(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "SetStrafingMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStrafingMode", FnName));
 
 	Params::player_state_machine_bpc_C_SetStrafingMode Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -447,27 +403,23 @@ void Uplayer_state_machine_bpc_C::SetStrafingMode(bool enable)
 
 void Uplayer_state_machine_bpc_C::GetDefaultMovementSettings()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "GetDefaultMovementSettings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultMovementSettings", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function player_state_machine_bpc.player_state_machine_bpc_C.UpdateStrafeTransitionStates
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Estrafe_transition_states*              State                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   StateChanged                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Uplayer_state_machine_bpc_C::UpdateStrafeTransitionStates(Estrafe_transition_states* State, bool* StateChanged)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "UpdateStrafeTransitionStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateStrafeTransitionStates", FnName));
 
 	Params::player_state_machine_bpc_C_UpdateStrafeTransitionStates Parms{};
 
@@ -485,15 +437,13 @@ void Uplayer_state_machine_bpc_C::UpdateStrafeTransitionStates(Estrafe_transitio
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // float                                   InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<float>&                          Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<float>&                          Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // int32*                                  Array_Index                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uplayer_state_machine_bpc_C::GetIndexFromAngle(float InputPin, TArray<float>& Array, int32* Array_Index)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "GetIndexFromAngle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIndexFromAngle", FnName));
 
 	Params::player_state_machine_bpc_C_GetIndexFromAngle Parms{};
 
@@ -512,19 +462,17 @@ void Uplayer_state_machine_bpc_C::GetIndexFromAngle(float InputPin, TArray<float
 // Function player_state_machine_bpc.player_state_machine_bpc_C.DebugDrawStrafePivots
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // float                                   Radius                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uplayer_state_machine_bpc_C::DebugDrawStrafePivots(bool enable, float Radius)
+void Uplayer_state_machine_bpc_C::DebugDrawStrafePivots(bool Enable, float Radius)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "DebugDrawStrafePivots");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugDrawStrafePivots", FnName));
 
 	Params::player_state_machine_bpc_C_DebugDrawStrafePivots Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 	Parms.Radius = Radius;
 
 	UObject::ProcessEvent(Func, &Parms);
@@ -538,10 +486,8 @@ void Uplayer_state_machine_bpc_C::DebugDrawStrafePivots(bool enable, float Radiu
 
 float Uplayer_state_machine_bpc_C::GetTopDownAimRotation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "GetTopDownAimRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTopDownAimRotation", FnName));
 
 	Params::player_state_machine_bpc_C_GetTopDownAimRotation Parms{};
 
@@ -558,10 +504,8 @@ float Uplayer_state_machine_bpc_C::GetTopDownAimRotation()
 
 void Uplayer_state_machine_bpc_C::GetStrafeTransitionState(Estrafe_transition_states* StrafeTransitionState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "GetStrafeTransitionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetStrafeTransitionState", FnName));
 
 	Params::player_state_machine_bpc_C_GetStrafeTransitionState Parms{};
 
@@ -577,10 +521,8 @@ void Uplayer_state_machine_bpc_C::GetStrafeTransitionState(Estrafe_transition_st
 
 void Uplayer_state_machine_bpc_C::CalculateLocomotionState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateLocomotionState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -593,10 +535,8 @@ void Uplayer_state_machine_bpc_C::CalculateLocomotionState()
 
 void Uplayer_state_machine_bpc_C::GetPlayerStates(struct Fplayer_states_struct* PlayerStates)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "GetPlayerStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerStates", FnName));
 
 	Params::player_state_machine_bpc_C_GetPlayerStates Parms{};
 
@@ -612,10 +552,8 @@ void Uplayer_state_machine_bpc_C::GetPlayerStates(struct Fplayer_states_struct* 
 
 void Uplayer_state_machine_bpc_C::CalculateJumpState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateJumpState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateJumpState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -626,10 +564,8 @@ void Uplayer_state_machine_bpc_C::CalculateJumpState()
 
 void Uplayer_state_machine_bpc_C::CalculateDodgeState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateDodgeState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateDodgeState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -640,10 +576,8 @@ void Uplayer_state_machine_bpc_C::CalculateDodgeState()
 
 void Uplayer_state_machine_bpc_C::CalculateStaggerState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateStaggerState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateStaggerState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -656,10 +590,8 @@ void Uplayer_state_machine_bpc_C::CalculateStaggerState()
 
 void Uplayer_state_machine_bpc_C::DebugPlayerStates(bool Debug)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "DebugPlayerStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugPlayerStates", FnName));
 
 	Params::player_state_machine_bpc_C_DebugPlayerStates Parms{};
 
@@ -674,10 +606,8 @@ void Uplayer_state_machine_bpc_C::DebugPlayerStates(bool Debug)
 
 void Uplayer_state_machine_bpc_C::CalculateTraversalState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateTraversalState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateTraversalState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -688,10 +618,8 @@ void Uplayer_state_machine_bpc_C::CalculateTraversalState()
 
 void Uplayer_state_machine_bpc_C::CalculateAttackState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateAttackState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateAttackState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -704,10 +632,8 @@ void Uplayer_state_machine_bpc_C::CalculateAttackState()
 
 void Uplayer_state_machine_bpc_C::SetDefaultPlayerState(EPlayerStatesDefault DefaultPlayerState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "SetDefaultPlayerState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDefaultPlayerState", FnName));
 
 	Params::player_state_machine_bpc_C_SetDefaultPlayerState Parms{};
 
@@ -722,10 +648,8 @@ void Uplayer_state_machine_bpc_C::SetDefaultPlayerState(EPlayerStatesDefault Def
 
 void Uplayer_state_machine_bpc_C::CalculateEmoteState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateEmoteState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateEmoteState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -736,10 +660,8 @@ void Uplayer_state_machine_bpc_C::CalculateEmoteState()
 
 void Uplayer_state_machine_bpc_C::CalculateBleedOutState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateBleedOutState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateBleedOutState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -750,10 +672,8 @@ void Uplayer_state_machine_bpc_C::CalculateBleedOutState()
 
 void Uplayer_state_machine_bpc_C::CalculateBannerPlantState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateBannerPlantState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateBannerPlantState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -764,10 +684,8 @@ void Uplayer_state_machine_bpc_C::CalculateBannerPlantState()
 
 void Uplayer_state_machine_bpc_C::CalculateInteractingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateInteractingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateInteractingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -778,10 +696,8 @@ void Uplayer_state_machine_bpc_C::CalculateInteractingState()
 
 void Uplayer_state_machine_bpc_C::CalculateEdgeRecoveryState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "CalculateEdgeRecoveryState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateEdgeRecoveryState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -792,10 +708,8 @@ void Uplayer_state_machine_bpc_C::CalculateEdgeRecoveryState()
 
 void Uplayer_state_machine_bpc_C::OnRep_StrafeTransitionState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "OnRep_StrafeTransitionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_StrafeTransitionState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -806,10 +720,8 @@ void Uplayer_state_machine_bpc_C::OnRep_StrafeTransitionState()
 
 void Uplayer_state_machine_bpc_C::SetMaxMovementSpeed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "SetMaxMovementSpeed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaxMovementSpeed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -822,10 +734,8 @@ void Uplayer_state_machine_bpc_C::SetMaxMovementSpeed()
 
 void Uplayer_state_machine_bpc_C::SetMaxDesiredLocoState(EArchonLocomotionState* DesiredLocoState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "SetMaxDesiredLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaxDesiredLocoState", FnName));
 
 	Params::player_state_machine_bpc_C_SetMaxDesiredLocoState Parms{};
 
@@ -841,10 +751,8 @@ void Uplayer_state_machine_bpc_C::SetMaxDesiredLocoState(EArchonLocomotionState*
 
 void Uplayer_state_machine_bpc_C::SetLocomotionTunables()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "SetLocomotionTunables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLocomotionTunables", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -855,10 +763,8 @@ void Uplayer_state_machine_bpc_C::SetLocomotionTunables()
 
 void Uplayer_state_machine_bpc_C::OnDefaultStateChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "OnDefaultStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDefaultStateChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -872,10 +778,8 @@ void Uplayer_state_machine_bpc_C::OnDefaultStateChanged()
 
 void Uplayer_state_machine_bpc_C::UpdateFollowCamera(EPlayerStatesDefault NewPlayerState, EPlayerStatesDefault PreviousPlayerState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "UpdateFollowCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateFollowCamera", FnName));
 
 	Params::player_state_machine_bpc_C_UpdateFollowCamera Parms{};
 
@@ -893,10 +797,8 @@ void Uplayer_state_machine_bpc_C::UpdateFollowCamera(EPlayerStatesDefault NewPla
 
 void Uplayer_state_machine_bpc_C::IsFollowCameraEnabled(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "IsFollowCameraEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsFollowCameraEnabled", FnName));
 
 	Params::player_state_machine_bpc_C_IsFollowCameraEnabled Parms{};
 
@@ -912,10 +814,8 @@ void Uplayer_state_machine_bpc_C::IsFollowCameraEnabled(bool* Return)
 
 void Uplayer_state_machine_bpc_C::UpdateJumpVariables()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "UpdateJumpVariables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateJumpVariables", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -928,10 +828,8 @@ void Uplayer_state_machine_bpc_C::UpdateJumpVariables()
 
 void Uplayer_state_machine_bpc_C::SetDesiredLocomotionState(EArchonLocomotionState DesiredLocomotionState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "SetDesiredLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDesiredLocomotionState", FnName));
 
 	Params::player_state_machine_bpc_C_SetDesiredLocomotionState Parms{};
 
@@ -946,10 +844,8 @@ void Uplayer_state_machine_bpc_C::SetDesiredLocomotionState(EArchonLocomotionSta
 
 void Uplayer_state_machine_bpc_C::OnLayeredStateChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "OnLayeredStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLayeredStateChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -962,10 +858,8 @@ void Uplayer_state_machine_bpc_C::OnLayeredStateChanged()
 
 void Uplayer_state_machine_bpc_C::GetDesiredLocomotionState(EArchonLocomotionState* DesiredLocomotionState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "GetDesiredLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDesiredLocomotionState", FnName));
 
 	Params::player_state_machine_bpc_C_GetDesiredLocomotionState Parms{};
 
@@ -983,10 +877,8 @@ void Uplayer_state_machine_bpc_C::GetDesiredLocomotionState(EArchonLocomotionSta
 
 void Uplayer_state_machine_bpc_C::IsStrafingNative(bool* IsStrafing)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_state_machine_bpc_C", "IsStrafingNative");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsStrafingNative", FnName));
 
 	Params::player_state_machine_bpc_C_IsStrafingNative Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_chat_tab_textitem_bpw_C::ExecuteUbergraph_w_chat_tab_textitem_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_tab_textitem_bpw_C", "ExecuteUbergraph_w_chat_tab_textitem_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_chat_tab_textitem_bpw_C", "ExecuteUbergraph_w_chat_tab_textitem_bpw", FuncInfo);
 
 	Params::w_chat_tab_textitem_bpw_C_ExecuteUbergraph_w_chat_tab_textitem_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_chat_tab_textitem_bpw_C::ExecuteUbergraph_w_chat_tab_textitem_bpw(int32 
 
 void Uw_chat_tab_textitem_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_tab_textitem_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_chat_tab_textitem_bpw_C::Construct()
 
 void Uw_chat_tab_textitem_bpw_C::SetHighlighted(bool IsHighlighted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_tab_textitem_bpw_C", "SetHighlighted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetHighlighted", FnName));
 
 	Params::w_chat_tab_textitem_bpw_C_SetHighlighted Parms{};
 

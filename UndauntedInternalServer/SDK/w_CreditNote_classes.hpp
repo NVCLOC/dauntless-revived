@@ -16,12 +16,12 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_CreditNote.w_CreditNote_C
-// 0x0020 (0x02F8 - 0x02D8)
+// 0x0020 (0x02F0 - 0x02D0)
 class Uw_CreditNote_C final : public UUserWidget
 {
 public:
-	class UTextBlock*                             TextBlock_0;                                       // 0x02D8(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class FText                                   Note;                                              // 0x02E0(0x0018)(Edit, BlueprintVisible, ExposeOnSpawn)
+	class UTextBlock*                             TextBlock_0;                                       // 0x02D0(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class FText                                   Note;                                              // 0x02D8(0x0018)(Edit, BlueprintVisible, ExposeOnSpawn)
 
 public:
 	static class UClass* StaticClass()

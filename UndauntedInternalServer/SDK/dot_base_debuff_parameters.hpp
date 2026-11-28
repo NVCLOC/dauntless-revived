@@ -12,10 +12,10 @@
 
 #include "AkAudio_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
-#include "GameplayTags_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "GameplayTags_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -47,7 +47,7 @@ public:
 	class AActor*                                 CallFunc_GetBuffOwner_ReturnValue_1;               // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APawn*                                  CallFunc_GetInstigator_ReturnValue;                // 0x0068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AController*                            CallFunc_GetInstigatorController_ReturnValue;      // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x0078(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x0078(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class AActor*                                 CallFunc_GetBuffOwner_ReturnValue_2;               // 0x0088(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_RemoveActiveEffectsWithGrantedTags_ReturnValue; // 0x0090(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_94[0x4];                                       // 0x0094(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -68,7 +68,7 @@ public:
 	int32                                         CallFunc_FTrunc_ReturnValue_6;                     // 0x00E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_FTrunc_ReturnValue_7;                     // 0x00E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_FTrunc_ReturnValue_8;                     // 0x00EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array_1;                          // 0x00F0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array_1;                          // 0x00F0(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FDamageTableData                       K2Node_MakeStruct_DamageTableData;                 // 0x0100(0x0068)()
 	struct FArchonCombatHitParams                 K2Node_MakeStruct_ArchonCombatHitParams;           // 0x0168(0x0140)(ContainsInstancedReference)
 };
@@ -150,7 +150,7 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_21[0x7];                                       // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 CallFunc_GetBuffOwner_ReturnValue_1;               // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       CallFunc_GetDynamicMaterialCollection_DynamicMaterialCollection; // 0x0030(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       CallFunc_GetDynamicMaterialCollection_DynamicMaterialCollection; // 0x0030(0x0010)(ZeroConstructor, ReferenceParm)
 	TScriptInterface<class Igame_entity_interface_C> K2Node_DynamicCast_AsGame_Entity_Interface;     // 0x0040(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -181,7 +181,7 @@ public:
 	TScriptInterface<class Ibehemoth_interface_C> K2Node_DynamicCast_AsBehemoth_Interface;           // 0x0018(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_29[0x7];                                       // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInstanceDynamic*>       CallFunc_GetDynamicMaterialCollection_DynamicMaterialCollection; // 0x0030(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       CallFunc_GetDynamicMaterialCollection_DynamicMaterialCollection; // 0x0030(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInstanceDynamic*               CallFunc_Array_Get_Item;                           // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

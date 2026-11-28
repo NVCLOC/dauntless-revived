@@ -40,27 +40,6 @@ enum class EMovieSceneCaptureProtocolState : uint8
 	EMovieSceneCaptureProtocolState_MAX      = 4,
 };
 
-// ScriptStruct MovieSceneCapture.CompositionGraphCapturePasses
-// 0x0010 (0x0010 - 0x0000)
-struct FCompositionGraphCapturePasses final
-{
-public:
-	TArray<class FString>                         Value;                                             // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FCompositionGraphCapturePasses;
-
-// ScriptStruct MovieSceneCapture.FrameMetrics
-// 0x0010 (0x0010 - 0x0000)
-struct FFrameMetrics final
-{
-public:
-	float                                         TotalElapsedTime;                                  // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         FrameDelta;                                        // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         FrameNumber;                                       // 0x0008(0x0004)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         NumDroppedFrames;                                  // 0x000C(0x0004)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FFrameMetrics;
-
 // ScriptStruct MovieSceneCapture.CaptureResolution
 // 0x0008 (0x0008 - 0x0000)
 struct FCaptureResolution final
@@ -104,6 +83,27 @@ public:
 };
 DUMPER7_ASSERTS_FMovieSceneCaptureSettings;
 
+// ScriptStruct MovieSceneCapture.CompositionGraphCapturePasses
+// 0x0010 (0x0010 - 0x0000)
+struct FCompositionGraphCapturePasses final
+{
+public:
+	TArray<class FString>                         Value;                                             // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FCompositionGraphCapturePasses;
+
+// ScriptStruct MovieSceneCapture.FrameMetrics
+// 0x0010 (0x0010 - 0x0000)
+struct FFrameMetrics final
+{
+public:
+	float                                         TotalElapsedTime;                                  // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         FrameDelta;                                        // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         FrameNumber;                                       // 0x0008(0x0004)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         NumDroppedFrames;                                  // 0x000C(0x0004)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FFrameMetrics;
+
 // ScriptStruct MovieSceneCapture.CapturedPixels
 // 0x0010 (0x0010 - 0x0000)
 struct alignas(0x08) FCapturedPixels final
@@ -118,7 +118,7 @@ DUMPER7_ASSERTS_FCapturedPixels;
 struct FCapturedPixelsID final
 {
 public:
-	TMap<class FName, class FName>                Identifiers;                                       // 0x0000(0x0050)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	TMap<class FName, class FName>                Identifiers;                                       // 0x0000(0x0050)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FCapturedPixelsID;
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uencounter_participant_display_bpw_C::ExecuteUbergraph_encounter_participant_display_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_participant_display_bpw_C", "ExecuteUbergraph_encounter_participant_display_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "encounter_participant_display_bpw_C", "ExecuteUbergraph_encounter_participant_display_bpw", FuncInfo);
 
 	Params::encounter_participant_display_bpw_C_ExecuteUbergraph_encounter_participant_display_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uencounter_participant_display_bpw_C::ExecuteUbergraph_encounter_participan
 
 void Uencounter_participant_display_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_participant_display_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::encounter_participant_display_bpw_C_PreConstruct Parms{};
 

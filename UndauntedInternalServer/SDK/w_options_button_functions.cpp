@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_button_C::ExecuteUbergraph_w_options_button(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "ExecuteUbergraph_w_options_button");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_button_C", "ExecuteUbergraph_w_options_button", FuncInfo);
 
 	Params::w_options_button_C_ExecuteUbergraph_w_options_button Parms{};
 
@@ -41,10 +39,8 @@ void Uw_options_button_C::ExecuteUbergraph_w_options_button(int32 EntryPoint)
 
 void Uw_options_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_options_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnBu
 
 void Uw_options_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_options_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnBu
 
 void Uw_options_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Uw_options_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnBu
 
 void Uw_options_button_C::SetIsSelected(bool IsSelected)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "SetIsSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsSelected", FnName));
 
 	Params::w_options_button_C_SetIsSelected Parms{};
 
@@ -103,10 +93,8 @@ void Uw_options_button_C::SetIsSelected(bool IsSelected)
 
 void Uw_options_button_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -119,10 +107,8 @@ void Uw_options_button_C::Construct()
 
 void Uw_options_button_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_options_button_C_PreConstruct Parms{};
 
@@ -137,10 +123,8 @@ void Uw_options_button_C::PreConstruct(bool IsDesignTime)
 
 void Uw_options_button_C::LoadIcon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "LoadIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadIcon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +137,8 @@ void Uw_options_button_C::LoadIcon()
 
 void Uw_options_button_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_options_button_C_Input_Swap Parms{};
 
@@ -175,10 +157,8 @@ void Uw_options_button_C::Input_Swap(bool Using_Gamepad)
 
 struct FEventReply Uw_options_button_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_options_button_C_OnFocusReceived Parms{};
 
@@ -198,10 +178,8 @@ struct FEventReply Uw_options_button_C::OnFocusReceived(const struct FGeometry& 
 
 void Uw_options_button_C::SetShouldCallAttention(bool CallAttention_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_button_C", "SetShouldCallAttention");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetShouldCallAttention", FnName));
 
 	Params::w_options_button_C_SetShouldCallAttention Parms{};
 

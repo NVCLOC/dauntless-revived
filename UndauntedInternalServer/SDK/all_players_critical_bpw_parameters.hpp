@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "InputCore_structs.hpp"
 #include "SlateCore_structs.hpp"
 #include "UMG_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -81,7 +81,7 @@ struct all_players_critical_bpw_C_ReplaceTokensInNotificationText final
 {
 public:
 	class FText                                   Processed_Text;                                    // 0x0000(0x0018)(Parm, OutParm)
-	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x0018(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x0018(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_ReplaceTokens_ReturnValue;                // 0x0028(0x0018)()
 };
 DUMPER7_ASSERTS_all_players_critical_bpw_C_ReplaceTokensInNotificationText;
@@ -120,7 +120,7 @@ public:
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsPlatformConsole_ReturnValue;            // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_39[0x7];                                       // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping;    // 0x0040(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping;    // 0x0040(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FInputActionKeyMapping                 CallFunc_Array_Get_Item;                           // 0x0058(0x0028)()
@@ -133,7 +133,7 @@ public:
 	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x00B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_B9[0x7];                                       // 0x00B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x00C0(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0100(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0100(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_GetInputKeyDisplayName_Display_Name;      // 0x0110(0x0018)()
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0128(0x0018)()
 	bool                                          CallFunc_IsGamepadKey_ReturnValue;                 // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

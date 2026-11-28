@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aumg_spawn_interaction_bp_C::ExecuteUbergraph_umg_spawn_interaction_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("umg_spawn_interaction_bp_C", "ExecuteUbergraph_umg_spawn_interaction_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "umg_spawn_interaction_bp_C", "ExecuteUbergraph_umg_spawn_interaction_bp", FuncInfo);
 
 	Params::umg_spawn_interaction_bp_C_ExecuteUbergraph_umg_spawn_interaction_bp Parms{};
 
@@ -43,10 +41,8 @@ void Aumg_spawn_interaction_bp_C::ExecuteUbergraph_umg_spawn_interaction_bp(int3
 
 void Aumg_spawn_interaction_bp_C::ExecutePayload(class APawn* SuccessfulInteractor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("umg_spawn_interaction_bp_C", "ExecutePayload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExecutePayload", FnName));
 
 	Params::umg_spawn_interaction_bp_C_ExecutePayload Parms{};
 
@@ -63,10 +59,8 @@ void Aumg_spawn_interaction_bp_C::ExecutePayload(class APawn* SuccessfulInteract
 
 void Aumg_spawn_interaction_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("umg_spawn_interaction_bp_C", "OnUserCompletedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCompletedInteraction", FnName));
 
 	Params::umg_spawn_interaction_bp_C_OnUserCompletedInteraction Parms{};
 
@@ -81,10 +75,8 @@ void Aumg_spawn_interaction_bp_C::OnUserCompletedInteraction(class UArchonIntera
 
 void Aumg_spawn_interaction_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("umg_spawn_interaction_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Aumg_spawn_interaction_bp_C::ReceiveBeginPlay()
 
 void Aumg_spawn_interaction_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("umg_spawn_interaction_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Aumg_spawn_interaction_bp_C::UserConstructionScript()
 
 void Aumg_spawn_interaction_bp_C::CreateWidgetAndAddToViewport(class AController* PlayerController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("umg_spawn_interaction_bp_C", "CreateWidgetAndAddToViewport");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateWidgetAndAddToViewport", FnName));
 
 	Params::umg_spawn_interaction_bp_C_CreateWidgetAndAddToViewport Parms{};
 
@@ -132,10 +120,8 @@ void Aumg_spawn_interaction_bp_C::CreateWidgetAndAddToViewport(class AController
 
 void Aumg_spawn_interaction_bp_C::CanUserStartInteraction_(class UArchonInteractionUserComponent* User, bool* CanUse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("umg_spawn_interaction_bp_C", "CanUserStartInteraction ");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanUserStartInteraction ", FnName));
 
 	Params::umg_spawn_interaction_bp_C_CanUserStartInteraction_ Parms{};
 
@@ -155,10 +141,8 @@ void Aumg_spawn_interaction_bp_C::CanUserStartInteraction_(class UArchonInteract
 
 void Aumg_spawn_interaction_bp_C::ChangeLocalAvailabilityOfActor(bool Available_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("umg_spawn_interaction_bp_C", "ChangeLocalAvailabilityOfActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChangeLocalAvailabilityOfActor", FnName));
 
 	Params::umg_spawn_interaction_bp_C_ChangeLocalAvailabilityOfActor Parms{};
 
@@ -173,10 +157,8 @@ void Aumg_spawn_interaction_bp_C::ChangeLocalAvailabilityOfActor(bool Available_
 
 void Aumg_spawn_interaction_bp_C::OnRep_LocallyAvailable()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("umg_spawn_interaction_bp_C", "OnRep_LocallyAvailable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_LocallyAvailable", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -189,10 +171,8 @@ void Aumg_spawn_interaction_bp_C::OnRep_LocallyAvailable()
 
 class UMarkerComponent* Aumg_spawn_interaction_bp_C::GetMarkerComponent() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("umg_spawn_interaction_bp_C", "GetMarkerComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerComponent", FnName));
 
 	Params::umg_spawn_interaction_bp_C_GetMarkerComponent Parms{};
 

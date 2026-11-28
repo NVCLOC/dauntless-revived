@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uarmstrong_crayon_player_synced_anim_controller_C::ExecuteUbergraph_armstrong_crayon_player_synced_anim_controller(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armstrong_crayon_player_synced_anim_controller_C", "ExecuteUbergraph_armstrong_crayon_player_synced_anim_controller");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "armstrong_crayon_player_synced_anim_controller_C", "ExecuteUbergraph_armstrong_crayon_player_synced_anim_controller", FuncInfo);
 
 	Params::armstrong_crayon_player_synced_anim_controller_C_ExecuteUbergraph_armstrong_crayon_player_synced_anim_controller Parms{};
 
@@ -41,10 +39,8 @@ void Uarmstrong_crayon_player_synced_anim_controller_C::ExecuteUbergraph_armstro
 
 void Uarmstrong_crayon_player_synced_anim_controller_C::ReceiveOnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armstrong_crayon_player_synced_anim_controller_C", "ReceiveOnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uarmstrong_crayon_player_synced_anim_controller_C::ReceiveOnFinished()
 
 void Uarmstrong_crayon_player_synced_anim_controller_C::ReceiveOnTick(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armstrong_crayon_player_synced_anim_controller_C", "ReceiveOnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnTick", FnName));
 
 	Params::armstrong_crayon_player_synced_anim_controller_C_ReceiveOnTick Parms{};
 
@@ -75,10 +69,8 @@ void Uarmstrong_crayon_player_synced_anim_controller_C::ReceiveOnTick(float Delt
 
 void Uarmstrong_crayon_player_synced_anim_controller_C::ReceiveOnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armstrong_crayon_player_synced_anim_controller_C", "ReceiveOnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uarmstrong_crayon_player_synced_anim_controller_C::ReceiveOnStarted()
 
 struct FPhxAnimMontageSelection Uarmstrong_crayon_player_synced_anim_controller_C::Authority_SelectMontage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armstrong_crayon_player_synced_anim_controller_C", "Authority_SelectMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectMontage", FnName));
 
 	Params::armstrong_crayon_player_synced_anim_controller_C_Authority_SelectMontage Parms{};
 
@@ -109,10 +99,8 @@ struct FPhxAnimMontageSelection Uarmstrong_crayon_player_synced_anim_controller_
 
 void Uarmstrong_crayon_player_synced_anim_controller_C::Internal_OnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armstrong_crayon_player_synced_anim_controller_C", "Internal_OnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Uarmstrong_crayon_player_synced_anim_controller_C::Internal_OnFinished()
 
 void Uarmstrong_crayon_player_synced_anim_controller_C::Internal_OnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armstrong_crayon_player_synced_anim_controller_C", "Internal_OnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

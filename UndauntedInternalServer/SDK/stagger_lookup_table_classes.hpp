@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "stagger_type_structs.hpp"
 #include "stagger_lookup_table_entry_structs.hpp"
 #include "enum_lookup_table_classes.hpp"
+#include "stagger_type_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -22,7 +22,7 @@ SDK_NAMESPACE_START
 class Ustagger_lookup_table_C final : public Uenum_lookup_table_C
 {
 public:
-	TArray<struct Fstagger_lookup_table_entry>    StaggerData;                                       // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fstagger_lookup_table_entry>    StaggerData;                                       // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void GetStaggerData(Estagger_type StaggerType, struct Fstagger_lookup_table_entry* StaggerData_0, bool* FoundData);

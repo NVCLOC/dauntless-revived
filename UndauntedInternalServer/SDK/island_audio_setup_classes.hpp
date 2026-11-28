@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
 
 
@@ -30,8 +30,8 @@ public:
 	void OnSharkcatsWaveStart();
 	void OnBunnyHerdingWaveStart();
 	void SetState(EAkResult Result);
-	void OnAirshipUpdated(const class AArchonGameState* GameState);
 	void Initialize(class AArchonGameState* GameState);
+	void OnAirshipUpdated(const class AArchonGameState* GameState);
 
 public:
 	static class UClass* StaticClass()

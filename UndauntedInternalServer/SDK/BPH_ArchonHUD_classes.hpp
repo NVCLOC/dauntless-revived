@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
+#include "progression_event_structs.hpp"
 #include "Engine_structs.hpp"
+#include "progression_award_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "progression_event_structs.hpp"
-#include "EndOfMatch_GameType_structs.hpp"
-#include "progression_award_structs.hpp"
 #include "UMG_structs.hpp"
+#include "EndOfMatch_GameType_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "Eui_character_screen_mode_structs.hpp"
 #include "CinematicPlayerState_structs.hpp"
@@ -40,17 +40,17 @@ public:
 	class UClass*                                 Game_HUD_Class;                                    // 0x03E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Aplayer_controller_bp_C*                Controller;                                        // 0x03E8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Umission_timer_bpw_C*                   MissionTimer;                                      // 0x03F0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fprogression_event>             PendingProgressEvents;                             // 0x03F8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fprogression_event>             PendingProgressEvents;                             // 0x03F8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          IsHandlingProgressionEvents;                       // 0x0408(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_409[0x7];                                      // 0x0409(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fprogression_award>             PendingProgressAwards;                             // 0x0410(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fprogression_award>             PendingProgressAwards;                             // 0x0410(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UCanvasPanel*                           ProgressionContainerPanel;                         // 0x0420(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          FoundDuplicateAward;                               // 0x0428(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_429[0x7];                                      // 0x0429(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fprogression_event>             TempItemEvents;                                    // 0x0430(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fprogression_event>             TempItemEvents;                                    // 0x0430(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct Fprogression_event                     TempItemEvent;                                     // 0x0440(0x0018)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fprogression_award                     LocalNewProgressAward;                             // 0x0458(0x0038)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	struct Fprogression_award                     LocalExistingProgressAward;                        // 0x0490(0x0038)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	struct Fprogression_award                     LocalNewProgressAward;                             // 0x0458(0x0038)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
+	struct Fprogression_award                     LocalExistingProgressAward;                        // 0x0490(0x0038)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
 	int32                                         LocalExistingProgressAwardIndex;                   // 0x04C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          DebugWidgetsVisible;                               // 0x04CC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          bSomeUserWidgetWantsGlobalVoipHidden;              // 0x04CD(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)

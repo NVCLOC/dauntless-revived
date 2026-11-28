@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
-#include "EElementalTypes_structs.hpp"
-#include "vfx_components_structs.hpp"
-#include "Archon_structs.hpp"
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "vfx_states_structs.hpp"
+#include "Archon_structs.hpp"
+#include "Archon_classes.hpp"
+#include "vfx_components_structs.hpp"
 #include "material_array_struct_structs.hpp"
+#include "EElementalTypes_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -31,7 +31,7 @@ public:
 	class UMeshComponent*                         Head_Slot;                                         // 0x00C0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	class UMeshComponent*                         Hair_Slot;                                         // 0x00C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	class UMeshComponent*                         ParentMesh;                                        // 0x00D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
-	TArray<class UParticleSystemComponent*>       EyeGlowEmitters;                                   // 0x00D8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, AdvancedDisplay, HasGetValueTypeHash)
+	TArray<class UParticleSystemComponent*>       EyeGlowEmitters;                                   // 0x00D8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference, AdvancedDisplay)
 	class AActor*                                 ParentActor;                                       // 0x00E8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	Evfx_states                                   ActiveVFX;                                         // 0x00F0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	uint8                                         Pad_F1[0x7];                                       // 0x00F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -45,20 +45,20 @@ public:
 	bool                                          Adding;                                            // 0x0122(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay)
 	bool                                          initialized;                                       // 0x0123(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay)
 	uint8                                         Pad_124[0x4];                                      // 0x0124(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<Evfx_states>                           PreInitQueue;                                      // 0x0128(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, AdvancedDisplay, HasGetValueTypeHash)
-	int32                                         Counter;                                           // 0x0138(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<Evfx_states>                           PreInitQueue;                                      // 0x0128(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, AdvancedDisplay)
+	int32                                         counter;                                           // 0x0138(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_13C[0x4];                                      // 0x013C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AArchonWeapon*                          Weapon;                                            // 0x0140(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UParticleSystemComponent*>       EyeRageEmitters;                                   // 0x0148(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class UParticleSystemComponent*>       EyeRageHeroHelmEmitters;                           // 0x0158(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UParticleSystemComponent*>       EyeRageEmitters;                                   // 0x0148(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
+	TArray<class UParticleSystemComponent*>       EyeRageHeroHelmEmitters;                           // 0x0158(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
 	Evfx_states                                   CurrCycleVFX;                                      // 0x0168(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	Evfx_states                                   LastCycleVFX;                                      // 0x0169(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	uint8                                         Pad_16A[0x6];                                      // 0x016A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMeshComponent*                         ih_clip_mesh;                                      // 0x0170(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<Evfx_components, struct Fmaterial_array_struct> OrigMatMap;                                 // 0x0178(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
-	TMap<EWeaponRole, class USkeletalMeshComponent*> WeaponSubmeshMap;                               // 0x01C8(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
-	TMap<EWeaponRole, struct Fmaterial_array_struct> OrigWpnMatMap;                                  // 0x0218(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
-	TArray<class UParticleSystemComponent*>       CelestialHelm02Emitters;                           // 0x0268(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
+	TMap<Evfx_components, struct Fmaterial_array_struct> OrigMatMap;                                 // 0x0178(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
+	TMap<EWeaponRole, class USkeletalMeshComponent*> WeaponSubmeshMap;                               // 0x01C8(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
+	TMap<EWeaponRole, struct Fmaterial_array_struct> OrigWpnMatMap;                                  // 0x0218(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
+	TArray<class UParticleSystemComponent*>       CelestialHelm02Emitters;                           // 0x0268(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
 
 public:
 	void ExecuteUbergraph_vfx_bpc(int32 EntryPoint);

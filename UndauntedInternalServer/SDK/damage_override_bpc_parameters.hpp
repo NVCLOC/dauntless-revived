@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "damage_override_rule_structs.hpp"
 #include "Archon_structs.hpp"
+#include "damage_override_rule_structs.hpp"
 #include "GameplayTags_structs.hpp"
 
 
@@ -28,9 +28,9 @@ public:
 	class AActor*                                 DamageInstigator;                                  // 0x0088(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          DidOverride;                                       // 0x0090(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_91[0x7];                                       // 0x0091(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<float>                                 L_PostResists;                                     // 0x0098(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<float>                                 L_Mults;                                           // 0x00A8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<float>                                 L_Elements;                                        // 0x00B8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<float>                                 L_PostResists;                                     // 0x0098(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<float>                                 L_Mults;                                           // 0x00A8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<float>                                 L_Elements;                                        // 0x00B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class AActor*                                 L_DamageRowSource;                                 // 0x00C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -61,7 +61,7 @@ public:
 	bool                                          CallFunc_HasAnyTags_ReturnValue;                   // 0x020D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x020E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_20F[0x1];                                      // 0x020F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<float>                                 CallFunc_DamageRowToElementsArray_ElementArray;    // 0x0210(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<float>                                 CallFunc_DamageRowToElementsArray_ElementArray;    // 0x0210(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_HasAnyTags_ReturnValue_1;                 // 0x0220(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_HasAllTags_ReturnValue;                   // 0x0221(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_Select_Default;                             // 0x0222(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

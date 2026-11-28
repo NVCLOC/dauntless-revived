@@ -19,7 +19,7 @@ SDK_NAMESPACE_START
 // Function exchange_function_library.exchange_function_library_C.FindExchangeSlotData
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FCellExchangeSlotInfo>&   CellExchangeData                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FCellExchangeSlotInfo>&   CellExchangeData                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // int32                                   SlotIndex                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   bDidFind                                               (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -27,10 +27,8 @@ SDK_NAMESPACE_START
 
 void Uexchange_function_library_C::FindExchangeSlotData(TArray<struct FCellExchangeSlotInfo>& CellExchangeData, int32 SlotIndex, class UObject* __WorldContext, bool* bDidFind, struct FCellExchangeSlotInfo* SlotData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("exchange_function_library_C", "FindExchangeSlotData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "exchange_function_library_C", "FindExchangeSlotData", FuncInfo);
 
 	Params::exchange_function_library_C_FindExchangeSlotData Parms{};
 

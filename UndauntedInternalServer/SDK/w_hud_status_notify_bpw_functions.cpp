@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_hud_status_notify_bpw_C::ExecuteUbergraph_w_hud_status_notify_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "ExecuteUbergraph_w_hud_status_notify_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_hud_status_notify_bpw_C", "ExecuteUbergraph_w_hud_status_notify_bpw", FuncInfo);
 
 	Params::w_hud_status_notify_bpw_C_ExecuteUbergraph_w_hud_status_notify_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_hud_status_notify_bpw_C::ExecuteUbergraph_w_hud_status_notify_bpw(int32 
 
 void Uw_hud_status_notify_bpw_C::BuildupFlashFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "BuildupFlashFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BuildupFlashFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Uw_hud_status_notify_bpw_C::BuildupFlashFinished()
 
 void Uw_hud_status_notify_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_hud_status_notify_bpw_C_Tick Parms{};
 
@@ -79,10 +73,8 @@ void Uw_hud_status_notify_bpw_C::Tick(const struct FGeometry& MyGeometry, float 
 
 void Uw_hud_status_notify_bpw_C::TrackDebuffBuildup(class Adebuff_buildup_C* DebuffBuildup_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "TrackDebuffBuildup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TrackDebuffBuildup", FnName));
 
 	Params::w_hud_status_notify_bpw_C_TrackDebuffBuildup Parms{};
 
@@ -97,10 +89,8 @@ void Uw_hud_status_notify_bpw_C::TrackDebuffBuildup(class Adebuff_buildup_C* Deb
 
 void Uw_hud_status_notify_bpw_C::OnAnimFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "OnAnimFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +107,8 @@ void Uw_hud_status_notify_bpw_C::OnAnimFinished()
 
 void Uw_hud_status_notify_bpw_C::OnStatusWorthHUDNotifyingOccured_Event_0(const class FText& StatusText_0, class UTexture2D* StatusIcon, class FName OptionalReferenceName, bool OnlyAllowRefreshes, bool OverwriteExistingText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "OnStatusWorthHUDNotifyingOccured_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStatusWorthHUDNotifyingOccured_Event_0", FnName));
 
 	Params::w_hud_status_notify_bpw_C_OnStatusWorthHUDNotifyingOccured_Event_0 Parms{};
 
@@ -139,10 +127,8 @@ void Uw_hud_status_notify_bpw_C::OnStatusWorthHUDNotifyingOccured_Event_0(const 
 
 void Uw_hud_status_notify_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +139,8 @@ void Uw_hud_status_notify_bpw_C::Construct()
 
 void Uw_hud_status_notify_bpw_C::StubForTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "StubForTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StubForTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -174,10 +158,8 @@ void Uw_hud_status_notify_bpw_C::StubForTimer()
 
 void Uw_hud_status_notify_bpw_C::TryAddNewText(const class FText& Text, class UTexture2D* StatusIcon, class FName OptionalReferenceName, bool OnlyAllowRefreshes, bool OverwriteExistingText, bool* AddedText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "TryAddNewText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryAddNewText", FnName));
 
 	Params::w_hud_status_notify_bpw_C_TryAddNewText Parms{};
 
@@ -201,10 +183,8 @@ void Uw_hud_status_notify_bpw_C::TryAddNewText(const class FText& Text, class UT
 
 void Uw_hud_status_notify_bpw_C::SetupDebuffBuildup(class Adebuff_buildup_C* DebuffBuildup_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "SetupDebuffBuildup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupDebuffBuildup", FnName));
 
 	Params::w_hud_status_notify_bpw_C_SetupDebuffBuildup Parms{};
 
@@ -219,10 +199,8 @@ void Uw_hud_status_notify_bpw_C::SetupDebuffBuildup(class Adebuff_buildup_C* Deb
 
 void Uw_hud_status_notify_bpw_C::UpdateDebuffBuildup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "UpdateDebuffBuildup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDebuffBuildup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -233,10 +211,8 @@ void Uw_hud_status_notify_bpw_C::UpdateDebuffBuildup()
 
 void Uw_hud_status_notify_bpw_C::CleanupDebuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_status_notify_bpw_C", "CleanupDebuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CleanupDebuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

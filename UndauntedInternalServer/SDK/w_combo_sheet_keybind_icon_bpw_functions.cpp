@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_combo_sheet_keybind_icon_bpw_C::ExecuteUbergraph_w_combo_sheet_keybind_icon_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_sheet_keybind_icon_bpw_C", "ExecuteUbergraph_w_combo_sheet_keybind_icon_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_combo_sheet_keybind_icon_bpw_C", "ExecuteUbergraph_w_combo_sheet_keybind_icon_bpw", FuncInfo);
 
 	Params::w_combo_sheet_keybind_icon_bpw_C_ExecuteUbergraph_w_combo_sheet_keybind_icon_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_combo_sheet_keybind_icon_bpw_C::ExecuteUbergraph_w_combo_sheet_keybind_i
 
 void Uw_combo_sheet_keybind_icon_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_sheet_keybind_icon_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_combo_sheet_keybind_icon_bpw_C_PreConstruct Parms{};
 
@@ -64,10 +60,8 @@ void Uw_combo_sheet_keybind_icon_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_combo_sheet_keybind_icon_bpw_C::UpdateKey(const struct FKey& Key_0, Eui_combo_inputtype InputType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_sheet_keybind_icon_bpw_C", "UpdateKey");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateKey", FnName));
 
 	Params::w_combo_sheet_keybind_icon_bpw_C_UpdateKey Parms{};
 

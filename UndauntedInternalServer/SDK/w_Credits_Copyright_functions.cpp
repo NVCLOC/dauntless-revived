@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_Credits_Copyright_C::ExecuteUbergraph_w_Credits_Copyright(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Credits_Copyright_C", "ExecuteUbergraph_w_Credits_Copyright");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_Credits_Copyright_C", "ExecuteUbergraph_w_Credits_Copyright", FuncInfo);
 
 	Params::w_Credits_Copyright_C_ExecuteUbergraph_w_Credits_Copyright Parms{};
 
@@ -41,10 +39,8 @@ void Uw_Credits_Copyright_C::ExecuteUbergraph_w_Credits_Copyright(int32 EntryPoi
 
 void Uw_Credits_Copyright_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Credits_Copyright_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

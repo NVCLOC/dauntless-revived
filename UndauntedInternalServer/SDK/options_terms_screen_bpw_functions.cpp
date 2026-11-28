@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uoptions_terms_screen_bpw_C::ExecuteUbergraph_options_terms_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_terms_screen_bpw_C", "ExecuteUbergraph_options_terms_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "options_terms_screen_bpw_C", "ExecuteUbergraph_options_terms_screen_bpw", FuncInfo);
 
 	Params::options_terms_screen_bpw_C_ExecuteUbergraph_options_terms_screen_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uoptions_terms_screen_bpw_C::ExecuteUbergraph_options_terms_screen_bpw(int3
 
 void Uoptions_terms_screen_bpw_C::Screen_Close()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_terms_screen_bpw_C", "Screen Close");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Screen Close", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uoptions_terms_screen_bpw_C::Screen_Close()
 
 void Uoptions_terms_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_terms_screen_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -73,10 +67,8 @@ void Uoptions_terms_screen_bpw_C::Construct()
 
 struct FEventReply Uoptions_terms_screen_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_terms_screen_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::options_terms_screen_bpw_C_OnKeyDown Parms{};
 

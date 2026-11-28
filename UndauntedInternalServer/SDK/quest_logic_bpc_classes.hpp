@@ -12,8 +12,8 @@
 
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "quest_button_input_types_enum_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "quest_button_input_types_enum_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -24,11 +24,11 @@ class Uquest_logic_bpc_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<class AActor*>                         LActiveVolumes;                                    // 0x00B8(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class AActor*>                         LActiveVolumes;                                    // 0x00B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	float                                         BehemothFleeTime;                                  // 0x00C8(0x0004)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         WispGatherTime;                                    // 0x00CC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<class FString, float>                    ConditionTimerMap;                                 // 0x00D0(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
-	TMap<Equest_button_input_types_enum, float>   InputLastPressedTimeMap;                           // 0x0120(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<class FString, float>                    ConditionTimerMap;                                 // 0x00D0(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TMap<Equest_button_input_types_enum, float>   InputLastPressedTimeMap;                           // 0x0120(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct FRotator                               LPreviousViewRotation;                             // 0x0170(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	float                                         CameraPitchThreshold;                              // 0x017C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CameraYawThreshold;                                // 0x0180(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_button_legend_hint_C::ExecuteUbergraph_w_button_legend_hint(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_hint_C", "ExecuteUbergraph_w_button_legend_hint");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_button_legend_hint_C", "ExecuteUbergraph_w_button_legend_hint", FuncInfo);
 
 	Params::w_button_legend_hint_C_ExecuteUbergraph_w_button_legend_hint Parms{};
 
@@ -41,10 +39,8 @@ void Uw_button_legend_hint_C::ExecuteUbergraph_w_button_legend_hint(int32 EntryP
 
 void Uw_button_legend_hint_C::BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_hint_C", "BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_button_legend_hint_C::BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButt
 
 void Uw_button_legend_hint_C::BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_hint_C", "BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_button_legend_hint_C::BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButt
 
 void Uw_button_legend_hint_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_hint_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_button_legend_hint_C_InputSwap Parms{};
 
@@ -89,10 +81,8 @@ void Uw_button_legend_hint_C::InputSwap(const bool UsingGamepad)
 
 void Uw_button_legend_hint_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_hint_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Uw_button_legend_hint_C::Construct()
 
 void Uw_button_legend_hint_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_hint_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_button_legend_hint_C_PreConstruct Parms{};
 

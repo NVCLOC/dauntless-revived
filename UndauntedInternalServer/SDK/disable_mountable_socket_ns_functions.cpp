@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 bool Udisable_mountable_socket_ns_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("disable_mountable_socket_ns_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::disable_mountable_socket_ns_C_Received_NotifyBegin Parms{};
 
@@ -52,10 +50,8 @@ bool Udisable_mountable_socket_ns_C::Received_NotifyBegin(class USkeletalMeshCom
 
 bool Udisable_mountable_socket_ns_C::Received_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("disable_mountable_socket_ns_C", "Received_NotifyEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyEnd", FnName));
 
 	Params::disable_mountable_socket_ns_C_Received_NotifyEnd Parms{};
 
@@ -76,10 +72,8 @@ bool Udisable_mountable_socket_ns_C::Received_NotifyEnd(class USkeletalMeshCompo
 
 void Udisable_mountable_socket_ns_C::Authority_SetSocketEnabled(class USkeletalMeshComponent* SkeletalMeshComponent, bool bIsEnabled) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("disable_mountable_socket_ns_C", "Authority_SetSocketEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SetSocketEnabled", FnName));
 
 	Params::disable_mountable_socket_ns_C_Authority_SetSocketEnabled Parms{};
 
@@ -97,10 +91,8 @@ void Udisable_mountable_socket_ns_C::Authority_SetSocketEnabled(class USkeletalM
 
 class FString Udisable_mountable_socket_ns_C::GetNotifyName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("disable_mountable_socket_ns_C", "GetNotifyName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNotifyName", FnName));
 
 	Params::disable_mountable_socket_ns_C_GetNotifyName Parms{};
 

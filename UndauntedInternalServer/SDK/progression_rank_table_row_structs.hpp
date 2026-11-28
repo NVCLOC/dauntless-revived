@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "progression_rank_dependency_structs.hpp"
 #include "Archon_structs.hpp"
+#include "progression_rank_dependency_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -26,9 +26,9 @@ public:
 	class FText                                   DisplayName_5_F1B01A704B8AFAB0FBA898B70A529B23;    // 0x0008(0x0018)(Edit, BlueprintVisible)
 	int32                                         RequiredPoints_14_314E5DEE464BCB3FA51435AE63EF7797; // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         ItemsToGrant_13_8D69DB774F566B170A4DD9BCA827F549;  // 0x0028(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Fprogression_rank_dependency>   OtherTrackDependencies_18_92410B424E5E24E5766C0D931F25303E; // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FGameplayReward>                Rewards_23_4F4120A240B8F6FF5682B287D3EA5CD5;       // 0x0048(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FString>                         ItemsToGrant_13_8D69DB774F566B170A4DD9BCA827F549;  // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct Fprogression_rank_dependency>   OtherTrackDependencies_18_92410B424E5E24E5766C0D931F25303E; // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FGameplayReward>                Rewards_23_4F4120A240B8F6FF5682B287D3EA5CD5;       // 0x0048(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fprogression_rank_table_row;
 

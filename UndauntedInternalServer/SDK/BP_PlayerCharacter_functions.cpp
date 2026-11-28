@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABP_PlayerCharacter_C::ExecuteUbergraph_BP_PlayerCharacter(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ExecuteUbergraph_BP_PlayerCharacter");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_PlayerCharacter_C", "ExecuteUbergraph_BP_PlayerCharacter", FuncInfo);
 
 	Params::BP_PlayerCharacter_C_ExecuteUbergraph_BP_PlayerCharacter Parms{};
 
@@ -39,18 +37,16 @@ void ABP_PlayerCharacter_C::ExecuteUbergraph_BP_PlayerCharacter(int32 EntryPoint
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.EnableWeatherParticles
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void ABP_PlayerCharacter_C::EnableWeatherParticles(bool enable)
+void ABP_PlayerCharacter_C::EnableWeatherParticles(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EnableWeatherParticles");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableWeatherParticles", FnName));
 
 	Params::BP_PlayerCharacter_C_EnableWeatherParticles Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -63,10 +59,8 @@ void ABP_PlayerCharacter_C::EnableWeatherParticles(bool enable)
 
 void ABP_PlayerCharacter_C::SetIsInCave(bool IsInCave_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetIsInCave");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsInCave", FnName));
 
 	Params::BP_PlayerCharacter_C_SetIsInCave Parms{};
 
@@ -83,10 +77,8 @@ void ABP_PlayerCharacter_C::SetIsInCave(bool IsInCave_0)
 
 void ABP_PlayerCharacter_C::OnEquipArmour(class AArchonArmor* ArmourBeingEquipped)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnEquipArmour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEquipArmour", FnName));
 
 	Params::BP_PlayerCharacter_C_OnEquipArmour Parms{};
 
@@ -104,10 +96,8 @@ void ABP_PlayerCharacter_C::OnEquipArmour(class AArchonArmor* ArmourBeingEquippe
 
 void ABP_PlayerCharacter_C::SetDepthStencil(bool ToggleCustomDepth, int32 SetStencilValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetDepthStencil");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDepthStencil", FnName));
 
 	Params::BP_PlayerCharacter_C_SetDepthStencil Parms{};
 
@@ -123,10 +113,8 @@ void ABP_PlayerCharacter_C::SetDepthStencil(bool ToggleCustomDepth, int32 SetSte
 
 void ABP_PlayerCharacter_C::BlueprintArmourReady_1()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "BlueprintArmourReady_1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintArmourReady_1", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +127,8 @@ void ABP_PlayerCharacter_C::BlueprintArmourReady_1()
 
 void ABP_PlayerCharacter_C::SetSprintInput(bool NewValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetSprintInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSprintInput", FnName));
 
 	Params::BP_PlayerCharacter_C_SetSprintInput Parms{};
 
@@ -157,10 +143,8 @@ void ABP_PlayerCharacter_C::SetSprintInput(bool NewValue)
 
 void ABP_PlayerCharacter_C::SetupArchonInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetupArchonInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupArchonInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -171,10 +155,8 @@ void ABP_PlayerCharacter_C::SetupArchonInput()
 
 void ABP_PlayerCharacter_C::SingleClientNameplateInit()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SingleClientNameplateInit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SingleClientNameplateInit", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -185,10 +167,8 @@ void ABP_PlayerCharacter_C::SingleClientNameplateInit()
 
 void ABP_PlayerCharacter_C::K2_PawnRestarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "K2_PawnRestarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_PawnRestarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +181,8 @@ void ABP_PlayerCharacter_C::K2_PawnRestarted()
 
 void ABP_PlayerCharacter_C::K2_OnRepPlayerState(class APlayerState* NewPlayerState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "K2_OnRepPlayerState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnRepPlayerState", FnName));
 
 	Params::BP_PlayerCharacter_C_K2_OnRepPlayerState Parms{};
 
@@ -221,10 +199,8 @@ void ABP_PlayerCharacter_C::K2_OnRepPlayerState(class APlayerState* NewPlayerSta
 
 void ABP_PlayerCharacter_C::ReceiveUnpossessed(class AController* OldController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReceiveUnpossessed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveUnpossessed", FnName));
 
 	Params::BP_PlayerCharacter_C_ReceiveUnpossessed Parms{};
 
@@ -239,10 +215,8 @@ void ABP_PlayerCharacter_C::ReceiveUnpossessed(class AController* OldController)
 
 void ABP_PlayerCharacter_C::ClientInitNameplate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClientInitNameplate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientInitNameplate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -255,10 +229,8 @@ void ABP_PlayerCharacter_C::ClientInitNameplate()
 
 void ABP_PlayerCharacter_C::ReceivePossessed(class AController* NewController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReceivePossessed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivePossessed", FnName));
 
 	Params::BP_PlayerCharacter_C_ReceivePossessed Parms{};
 
@@ -277,10 +249,8 @@ void ABP_PlayerCharacter_C::ReceivePossessed(class AController* NewController)
 
 void ABP_PlayerCharacter_C::ResyncMovementMode(EMovementMode NewMovement, uint8 NewCustomMovementMode, const struct FTransform& NewTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ResyncMovementMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResyncMovementMode", FnName));
 
 	Params::BP_PlayerCharacter_C_ResyncMovementMode Parms{};
 
@@ -297,10 +267,8 @@ void ABP_PlayerCharacter_C::ResyncMovementMode(EMovementMode NewMovement, uint8 
 
 void ABP_PlayerCharacter_C::ServerRestoreMovementCorrection()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ServerRestoreMovementCorrection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRestoreMovementCorrection", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -311,10 +279,8 @@ void ABP_PlayerCharacter_C::ServerRestoreMovementCorrection()
 
 void ABP_PlayerCharacter_C::ClientRestoreMovementCorrection()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClientRestoreMovementCorrection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientRestoreMovementCorrection", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -330,10 +296,8 @@ void ABP_PlayerCharacter_C::ClientRestoreMovementCorrection()
 
 void ABP_PlayerCharacter_C::ServerSetMovementMode(EMovementMode NewMovementMode, uint8 NewCustomMode, bool Replicate, const struct FTransform& NewTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ServerSetMovementMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSetMovementMode", FnName));
 
 	Params::BP_PlayerCharacter_C_ServerSetMovementMode Parms{};
 
@@ -356,10 +320,8 @@ void ABP_PlayerCharacter_C::ServerSetMovementMode(EMovementMode NewMovementMode,
 
 void ABP_PlayerCharacter_C::ClientSetMovementMode(EMovementMode NewMovementMode, uint8 NewCustomMode, bool Replicate, const struct FTransform& NewTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClientSetMovementMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientSetMovementMode", FnName));
 
 	Params::BP_PlayerCharacter_C_ClientSetMovementMode Parms{};
 
@@ -379,10 +341,8 @@ void ABP_PlayerCharacter_C::ClientSetMovementMode(EMovementMode NewMovementMode,
 
 void ABP_PlayerCharacter_C::OnRep_Health(float CurrentHealth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnRep_Health");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_Health", FnName));
 
 	Params::BP_PlayerCharacter_C_OnRep_Health Parms{};
 
@@ -397,10 +357,8 @@ void ABP_PlayerCharacter_C::OnRep_Health(float CurrentHealth)
 
 void ABP_PlayerCharacter_C::OnPartyReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnPartyReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPartyReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -413,10 +371,8 @@ void ABP_PlayerCharacter_C::OnPartyReady()
 
 void ABP_PlayerCharacter_C::DebugTeleportTest(const struct FVector& Position)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DebugTeleportTest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugTeleportTest", FnName));
 
 	Params::BP_PlayerCharacter_C_DebugTeleportTest Parms{};
 
@@ -434,10 +390,8 @@ void ABP_PlayerCharacter_C::DebugTeleportTest(const struct FVector& Position)
 
 void ABP_PlayerCharacter_C::OnArmourEquippingHiddenStateChange(bool bIsHidden, EArmorType ArmourType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnArmourEquippingHiddenStateChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnArmourEquippingHiddenStateChange", FnName));
 
 	Params::BP_PlayerCharacter_C_OnArmourEquippingHiddenStateChange Parms{};
 
@@ -456,10 +410,8 @@ void ABP_PlayerCharacter_C::OnArmourEquippingHiddenStateChange(bool bIsHidden, E
 
 void ABP_PlayerCharacter_C::OnPlayerStateDefaultChanged(EPlayerStatesDefault NewPlayerState, EPlayerStatesDefault PreviousPlayerState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnPlayerStateDefaultChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerStateDefaultChanged", FnName));
 
 	Params::BP_PlayerCharacter_C_OnPlayerStateDefaultChanged Parms{};
 
@@ -475,10 +427,8 @@ void ABP_PlayerCharacter_C::OnPlayerStateDefaultChanged(EPlayerStatesDefault New
 
 void ABP_PlayerCharacter_C::DisablePartyMemberMarker()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DisablePartyMemberMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisablePartyMemberMarker", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -489,10 +439,8 @@ void ABP_PlayerCharacter_C::DisablePartyMemberMarker()
 
 void ABP_PlayerCharacter_C::EnablePartyMemberMarker()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EnablePartyMemberMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnablePartyMemberMarker", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -505,10 +453,8 @@ void ABP_PlayerCharacter_C::EnablePartyMemberMarker()
 
 void ABP_PlayerCharacter_C::ActivatePartyIcons(const struct FArchonParty& CurrentParty)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ActivatePartyIcons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePartyIcons", FnName));
 
 	Params::BP_PlayerCharacter_C_ActivatePartyIcons Parms{};
 
@@ -525,10 +471,8 @@ void ABP_PlayerCharacter_C::ActivatePartyIcons(const struct FArchonParty& Curren
 
 void ABP_PlayerCharacter_C::SetStrafeSpeedMod(float SpeedMod)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetStrafeSpeedMod");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStrafeSpeedMod", FnName));
 
 	Params::BP_PlayerCharacter_C_SetStrafeSpeedMod Parms{};
 
@@ -543,10 +487,8 @@ void ABP_PlayerCharacter_C::SetStrafeSpeedMod(float SpeedMod)
 
 void ABP_PlayerCharacter_C::RecoverFromFall()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RecoverFromFall");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RecoverFromFall", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -560,10 +502,8 @@ void ABP_PlayerCharacter_C::RecoverFromFall()
 
 void ABP_PlayerCharacter_C::OnDodgeMontageEnded(class UAnimMontage* Montage, bool bInterrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnDodgeMontageEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDodgeMontageEnded", FnName));
 
 	Params::BP_PlayerCharacter_C_OnDodgeMontageEnded Parms{};
 
@@ -579,10 +519,8 @@ void ABP_PlayerCharacter_C::OnDodgeMontageEnded(class UAnimMontage* Montage, boo
 
 void ABP_PlayerCharacter_C::Disable_Bangs()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Disable_Bangs");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Disable_Bangs", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -593,10 +531,8 @@ void ABP_PlayerCharacter_C::Disable_Bangs()
 
 void ABP_PlayerCharacter_C::ReinitPhysics_tempered_blend()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReinitPhysics_tempered_blend");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReinitPhysics_tempered_blend", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -607,10 +543,8 @@ void ABP_PlayerCharacter_C::ReinitPhysics_tempered_blend()
 
 void ABP_PlayerCharacter_C::DisableDynamics_blend()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DisableDynamics_blend");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableDynamics_blend", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -621,10 +555,8 @@ void ABP_PlayerCharacter_C::DisableDynamics_blend()
 
 void ABP_PlayerCharacter_C::ReInitPhysics_blend()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReInitPhysics_blend");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReInitPhysics_blend", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -633,18 +565,16 @@ void ABP_PlayerCharacter_C::ReInitPhysics_blend()
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.DebugToggleSkeletalOptimization
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void ABP_PlayerCharacter_C::DebugToggleSkeletalOptimization(bool enable)
+void ABP_PlayerCharacter_C::DebugToggleSkeletalOptimization(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DebugToggleSkeletalOptimization");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugToggleSkeletalOptimization", FnName));
 
 	Params::BP_PlayerCharacter_C_DebugToggleSkeletalOptimization Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -655,10 +585,8 @@ void ABP_PlayerCharacter_C::DebugToggleSkeletalOptimization(bool enable)
 
 void ABP_PlayerCharacter_C::OnRefreshSkeletalMeshOptimizations()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnRefreshSkeletalMeshOptimizations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRefreshSkeletalMeshOptimizations", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -669,10 +597,8 @@ void ABP_PlayerCharacter_C::OnRefreshSkeletalMeshOptimizations()
 
 void ABP_PlayerCharacter_C::OnCinematicStateNotPlaying()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnCinematicStateNotPlaying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCinematicStateNotPlaying", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -683,10 +609,8 @@ void ABP_PlayerCharacter_C::OnCinematicStateNotPlaying()
 
 void ABP_PlayerCharacter_C::OnCinematicStateComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnCinematicStateComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCinematicStateComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -697,10 +621,8 @@ void ABP_PlayerCharacter_C::OnCinematicStateComplete()
 
 void ABP_PlayerCharacter_C::OnCinematicStatePlaying()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnCinematicStatePlaying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCinematicStatePlaying", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -711,10 +633,8 @@ void ABP_PlayerCharacter_C::OnCinematicStatePlaying()
 
 void ABP_PlayerCharacter_C::OnCinematicEnd()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnCinematicEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCinematicEnd", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -725,10 +645,8 @@ void ABP_PlayerCharacter_C::OnCinematicEnd()
 
 void ABP_PlayerCharacter_C::OnCinematicStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnCinematicStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCinematicStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -739,10 +657,8 @@ void ABP_PlayerCharacter_C::OnCinematicStart()
 
 void ABP_PlayerCharacter_C::DisableDynamics()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DisableDynamics");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableDynamics", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -753,10 +669,8 @@ void ABP_PlayerCharacter_C::DisableDynamics()
 
 void ABP_PlayerCharacter_C::ReInitPhysics()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReInitPhysics");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReInitPhysics", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -767,10 +681,8 @@ void ABP_PlayerCharacter_C::ReInitPhysics()
 
 void ABP_PlayerCharacter_C::OnComboNextMove()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnComboNextMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboNextMove", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -781,10 +693,8 @@ void ABP_PlayerCharacter_C::OnComboNextMove()
 
 void ABP_PlayerCharacter_C::DestroyEmpoweredVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DestroyEmpoweredVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyEmpoweredVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -802,10 +712,8 @@ void ABP_PlayerCharacter_C::DestroyEmpoweredVFX()
 
 void ABP_PlayerCharacter_C::ClientDrawServerDebugSphere(const struct FVector& Location, float Radius, float Duration, float Thickness, const struct FLinearColor& Color, int32 Segments)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClientDrawServerDebugSphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientDrawServerDebugSphere", FnName));
 
 	Params::BP_PlayerCharacter_C_ClientDrawServerDebugSphere Parms{};
 
@@ -825,10 +733,8 @@ void ABP_PlayerCharacter_C::ClientDrawServerDebugSphere(const struct FVector& Lo
 
 void ABP_PlayerCharacter_C::OnRep_BodyType()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnRep_BodyType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_BodyType", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -839,10 +745,8 @@ void ABP_PlayerCharacter_C::OnRep_BodyType()
 
 void ABP_PlayerCharacter_C::ClearWeaponAbilityDamageRowOverride()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClearWeaponAbilityDamageRowOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearWeaponAbilityDamageRowOverride", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -855,10 +759,8 @@ void ABP_PlayerCharacter_C::ClearWeaponAbilityDamageRowOverride()
 
 void ABP_PlayerCharacter_C::SetWeaponAbilityDamageRowOverride(class FName WeaponAbilityDamageRowOverride_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetWeaponAbilityDamageRowOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWeaponAbilityDamageRowOverride", FnName));
 
 	Params::BP_PlayerCharacter_C_SetWeaponAbilityDamageRowOverride Parms{};
 
@@ -873,10 +775,8 @@ void ABP_PlayerCharacter_C::SetWeaponAbilityDamageRowOverride(class FName Weapon
 
 void ABP_PlayerCharacter_C::DisableLocoTransitions()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DisableLocoTransitions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableLocoTransitions", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -887,10 +787,8 @@ void ABP_PlayerCharacter_C::DisableLocoTransitions()
 
 void ABP_PlayerCharacter_C::EnableLocoTransitions()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EnableLocoTransitions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableLocoTransitions", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -901,10 +799,8 @@ void ABP_PlayerCharacter_C::EnableLocoTransitions()
 
 void ABP_PlayerCharacter_C::RemoveEmpoweredWeaponEffectsStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RemoveEmpoweredWeaponEffectsStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveEmpoweredWeaponEffectsStack", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -915,10 +811,8 @@ void ABP_PlayerCharacter_C::RemoveEmpoweredWeaponEffectsStack()
 
 void ABP_PlayerCharacter_C::AddEmpoweredWeaponEffectsStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "AddEmpoweredWeaponEffectsStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddEmpoweredWeaponEffectsStack", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -932,10 +826,8 @@ void ABP_PlayerCharacter_C::AddEmpoweredWeaponEffectsStack()
 
 void ABP_PlayerCharacter_C::SetMontagePauseWindow(float PlayRate, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetMontagePauseWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMontagePauseWindow", FnName));
 
 	Params::BP_PlayerCharacter_C_SetMontagePauseWindow Parms{};
 
@@ -953,10 +845,8 @@ void ABP_PlayerCharacter_C::SetMontagePauseWindow(float PlayRate, float Duration
 
 void ABP_PlayerCharacter_C::SetHelmHidingSetting(const class FString& helm_hide_setting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetHelmHidingSetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetHelmHidingSetting", FnName));
 
 	Params::BP_PlayerCharacter_C_SetHelmHidingSetting Parms{};
 
@@ -973,10 +863,8 @@ void ABP_PlayerCharacter_C::SetHelmHidingSetting(const class FString& helm_hide_
 
 void ABP_PlayerCharacter_C::TogglePlayerFade(bool Fade)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TogglePlayerFade");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TogglePlayerFade", FnName));
 
 	Params::BP_PlayerCharacter_C_TogglePlayerFade Parms{};
 
@@ -993,10 +881,8 @@ void ABP_PlayerCharacter_C::TogglePlayerFade(bool Fade)
 
 void ABP_PlayerCharacter_C::ToggleHideWeapon(bool Hide_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ToggleHideWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleHideWeapon", FnName));
 
 	Params::BP_PlayerCharacter_C_ToggleHideWeapon Parms{};
 
@@ -1011,12 +897,50 @@ void ABP_PlayerCharacter_C::ToggleHideWeapon(bool Hide_)
 
 void ABP_PlayerCharacter_C::UpdateHasLoadedInt()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UpdateHasLoadedInt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHasLoadedInt", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BP_PlayerCharacter.BP_PlayerCharacter_C.FootUnplanted
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// float                                   FootSpeed                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class FName                             JointName                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_PlayerCharacter_C::FootUnplanted(float FootSpeed, class FName JointName)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FootUnplanted", FnName));
+
+	Params::BP_PlayerCharacter_C_FootUnplanted Parms{};
+
+	Parms.FootSpeed = FootSpeed;
+	Parms.JointName = JointName;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function BP_PlayerCharacter.BP_PlayerCharacter_C.FootPlanted
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// float                                   DelayedFootSpeed                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class FName                             JointName                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void ABP_PlayerCharacter_C::FootPlanted(float DelayedFootSpeed, class FName JointName)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FootPlanted", FnName));
+
+	Params::BP_PlayerCharacter_C_FootPlanted Parms{};
+
+	Parms.DelayedFootSpeed = DelayedFootSpeed;
+	Parms.JointName = JointName;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -1025,10 +949,8 @@ void ABP_PlayerCharacter_C::UpdateHasLoadedInt()
 
 void ABP_PlayerCharacter_C::ClientGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClientGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1039,10 +961,8 @@ void ABP_PlayerCharacter_C::ClientGameplayStart()
 
 void ABP_PlayerCharacter_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReceiveGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1055,10 +975,8 @@ void ABP_PlayerCharacter_C::ReceiveGameplayStart()
 
 void ABP_PlayerCharacter_C::EnableIKinema(bool EnableIKinema_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EnableIKinema");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableIKinema", FnName));
 
 	Params::BP_PlayerCharacter_C_EnableIKinema Parms{};
 
@@ -1075,10 +993,8 @@ void ABP_PlayerCharacter_C::EnableIKinema(bool EnableIKinema_0)
 
 void ABP_PlayerCharacter_C::SetLocalWeatherType(Eweather_type_enum NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetLocalWeatherType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLocalWeatherType", FnName));
 
 	Params::BP_PlayerCharacter_C_SetLocalWeatherType Parms{};
 
@@ -1095,10 +1011,8 @@ void ABP_PlayerCharacter_C::SetLocalWeatherType(Eweather_type_enum NewParam)
 
 void ABP_PlayerCharacter_C::UpdateTranslateWarpTargetPosition(const struct FVector& Position)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UpdateTranslateWarpTargetPosition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTranslateWarpTargetPosition", FnName));
 
 	Params::BP_PlayerCharacter_C_UpdateTranslateWarpTargetPosition Parms{};
 
@@ -1118,10 +1032,8 @@ void ABP_PlayerCharacter_C::UpdateTranslateWarpTargetPosition(const struct FVect
 
 void ABP_PlayerCharacter_C::PlayNetworkedMontage(class UAnimMontage* Montage, float ScaleFactor, float PlayRate, class FName Section)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "PlayNetworkedMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayNetworkedMontage", FnName));
 
 	Params::BP_PlayerCharacter_C_PlayNetworkedMontage Parms{};
 
@@ -1141,10 +1053,8 @@ void ABP_PlayerCharacter_C::PlayNetworkedMontage(class UAnimMontage* Montage, fl
 
 void ABP_PlayerCharacter_C::SetEarlyOutOfMontage(bool EarlyOutOfMontage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetEarlyOutOfMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEarlyOutOfMontage", FnName));
 
 	Params::BP_PlayerCharacter_C_SetEarlyOutOfMontage Parms{};
 
@@ -1159,10 +1069,8 @@ void ABP_PlayerCharacter_C::SetEarlyOutOfMontage(bool EarlyOutOfMontage)
 
 void ABP_PlayerCharacter_C::UpdateHighlightComponents()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UpdateHighlightComponents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHighlightComponents", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1176,10 +1084,8 @@ void ABP_PlayerCharacter_C::UpdateHighlightComponents()
 
 void ABP_PlayerCharacter_C::OnLandBlendingOut(class UAnimMontage* Montage, bool bInterrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnLandBlendingOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLandBlendingOut", FnName));
 
 	Params::BP_PlayerCharacter_C_OnLandBlendingOut Parms{};
 
@@ -1195,10 +1101,8 @@ void ABP_PlayerCharacter_C::OnLandBlendingOut(class UAnimMontage* Montage, bool 
 
 void ABP_PlayerCharacter_C::OnJumped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnJumped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnJumped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1214,10 +1118,8 @@ void ABP_PlayerCharacter_C::OnJumped()
 
 void ABP_PlayerCharacter_C::K2_OnMovementModeChanged(EMovementMode PrevMovementMode, EMovementMode NewMovementMode, uint8 PrevCustomMode, uint8 NewCustomMode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "K2_OnMovementModeChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnMovementModeChanged", FnName));
 
 	Params::BP_PlayerCharacter_C_K2_OnMovementModeChanged Parms{};
 
@@ -1235,10 +1137,8 @@ void ABP_PlayerCharacter_C::K2_OnMovementModeChanged(EMovementMode PrevMovementM
 
 void ABP_PlayerCharacter_C::OnRecoverFromEdgeFall()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnRecoverFromEdgeFall");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRecoverFromEdgeFall", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1249,10 +1149,8 @@ void ABP_PlayerCharacter_C::OnRecoverFromEdgeFall()
 
 void ABP_PlayerCharacter_C::StartCameraFadeOut()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "StartCameraFadeOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartCameraFadeOut", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1266,10 +1164,8 @@ void ABP_PlayerCharacter_C::StartCameraFadeOut()
 
 void ABP_PlayerCharacter_C::DestroyDebrisState(class UObject* Data, float LifeTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DestroyDebrisState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyDebrisState", FnName));
 
 	Params::BP_PlayerCharacter_C_DestroyDebrisState Parms{};
 
@@ -1285,10 +1181,8 @@ void ABP_PlayerCharacter_C::DestroyDebrisState(class UObject* Data, float LifeTi
 
 void ABP_PlayerCharacter_C::OnComboEnded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnComboEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboEnded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1299,10 +1193,8 @@ void ABP_PlayerCharacter_C::OnComboEnded()
 
 void ABP_PlayerCharacter_C::OnComboStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnComboStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1315,10 +1207,8 @@ void ABP_PlayerCharacter_C::OnComboStarted()
 
 void ABP_PlayerCharacter_C::K2_OnBecomeViewTarget(class APlayerController* PC)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "K2_OnBecomeViewTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnBecomeViewTarget", FnName));
 
 	Params::BP_PlayerCharacter_C_K2_OnBecomeViewTarget Parms{};
 
@@ -1335,10 +1225,8 @@ void ABP_PlayerCharacter_C::K2_OnBecomeViewTarget(class APlayerController* PC)
 
 void ABP_PlayerCharacter_C::Stop_Speed_Mod_Curve(class FName UniqueName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Stop Speed Mod Curve");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stop Speed Mod Curve", FnName));
 
 	Params::BP_PlayerCharacter_C_Stop_Speed_Mod_Curve Parms{};
 
@@ -1353,10 +1241,8 @@ void ABP_PlayerCharacter_C::Stop_Speed_Mod_Curve(class FName UniqueName)
 
 void ABP_PlayerCharacter_C::ServerRecoverFromFall()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ServerRecoverFromFall");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRecoverFromFall", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1370,10 +1256,8 @@ void ABP_PlayerCharacter_C::ServerRecoverFromFall()
 
 void ABP_PlayerCharacter_C::Play_Speed_Mod_Curve(class UCurveFloat* Speed_Mod_Curve_0, class FName UniqueName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Play Speed Mod Curve");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play Speed Mod Curve", FnName));
 
 	Params::BP_PlayerCharacter_C_Play_Speed_Mod_Curve Parms{};
 
@@ -1391,10 +1275,8 @@ void ABP_PlayerCharacter_C::Play_Speed_Mod_Curve(class UCurveFloat* Speed_Mod_Cu
 
 void ABP_PlayerCharacter_C::MulticastHealVFX(float Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "MulticastHealVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastHealVFX", FnName));
 
 	Params::BP_PlayerCharacter_C_MulticastHealVFX Parms{};
 
@@ -1409,10 +1291,8 @@ void ABP_PlayerCharacter_C::MulticastHealVFX(float Amount)
 
 void ABP_PlayerCharacter_C::PerformDodge()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "PerformDodge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PerformDodge", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1425,10 +1305,8 @@ void ABP_PlayerCharacter_C::PerformDodge()
 
 void ABP_PlayerCharacter_C::OnHealedFromEffect(float Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnHealedFromEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHealedFromEffect", FnName));
 
 	Params::BP_PlayerCharacter_C_OnHealedFromEffect Parms{};
 
@@ -1443,10 +1321,8 @@ void ABP_PlayerCharacter_C::OnHealedFromEffect(float Amount)
 
 void ABP_PlayerCharacter_C::ResetMaxSpeed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ResetMaxSpeed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetMaxSpeed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1459,10 +1335,8 @@ void ABP_PlayerCharacter_C::ResetMaxSpeed()
 
 void ABP_PlayerCharacter_C::ReduceMaxSpeed(float SpeedFactor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReduceMaxSpeed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReduceMaxSpeed", FnName));
 
 	Params::BP_PlayerCharacter_C_ReduceMaxSpeed Parms{};
 
@@ -1477,10 +1351,8 @@ void ABP_PlayerCharacter_C::ReduceMaxSpeed(float SpeedFactor)
 
 void ABP_PlayerCharacter_C::ResetAttackDirectionVector()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ResetAttackDirectionVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetAttackDirectionVector", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1491,10 +1363,8 @@ void ABP_PlayerCharacter_C::ResetAttackDirectionVector()
 
 void ABP_PlayerCharacter_C::BP_ReviveFromBleedout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "BP_ReviveFromBleedout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_ReviveFromBleedout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1507,10 +1377,8 @@ void ABP_PlayerCharacter_C::BP_ReviveFromBleedout()
 
 void ABP_PlayerCharacter_C::SetIsJumping(bool IsJumping)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetIsJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsJumping", FnName));
 
 	Params::BP_PlayerCharacter_C_SetIsJumping Parms{};
 
@@ -1528,10 +1396,8 @@ void ABP_PlayerCharacter_C::SetIsJumping(bool IsJumping)
 
 void ABP_PlayerCharacter_C::SetJumping(Ejump_type_enum JumpType_0, bool IsJumping)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetJumping", FnName));
 
 	Params::BP_PlayerCharacter_C_SetJumping Parms{};
 
@@ -1547,10 +1413,8 @@ void ABP_PlayerCharacter_C::SetJumping(Ejump_type_enum JumpType_0, bool IsJumpin
 
 void ABP_PlayerCharacter_C::TertiaryShootRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TertiaryShootRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TertiaryShootRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1561,10 +1425,8 @@ void ABP_PlayerCharacter_C::TertiaryShootRelease()
 
 void ABP_PlayerCharacter_C::TertiaryShootPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TertiaryShootPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TertiaryShootPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1575,10 +1437,8 @@ void ABP_PlayerCharacter_C::TertiaryShootPress()
 
 void ABP_PlayerCharacter_C::SecondaryShootRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SecondaryShootRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SecondaryShootRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1589,10 +1449,8 @@ void ABP_PlayerCharacter_C::SecondaryShootRelease()
 
 void ABP_PlayerCharacter_C::SecondaryShootPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SecondaryShootPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SecondaryShootPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1603,10 +1461,8 @@ void ABP_PlayerCharacter_C::SecondaryShootPress()
 
 void ABP_PlayerCharacter_C::PrimaryShootRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "PrimaryShootRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrimaryShootRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1617,10 +1473,8 @@ void ABP_PlayerCharacter_C::PrimaryShootRelease()
 
 void ABP_PlayerCharacter_C::PrimaryShootPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "PrimaryShootPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrimaryShootPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1631,10 +1485,8 @@ void ABP_PlayerCharacter_C::PrimaryShootPress()
 
 void ABP_PlayerCharacter_C::TertiaryAttackRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TertiaryAttackRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TertiaryAttackRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1645,10 +1497,8 @@ void ABP_PlayerCharacter_C::TertiaryAttackRelease()
 
 void ABP_PlayerCharacter_C::TertiaryAttackPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TertiaryAttackPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TertiaryAttackPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1659,10 +1509,8 @@ void ABP_PlayerCharacter_C::TertiaryAttackPress()
 
 void ABP_PlayerCharacter_C::SecondaryAttackRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SecondaryAttackRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SecondaryAttackRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1673,10 +1521,8 @@ void ABP_PlayerCharacter_C::SecondaryAttackRelease()
 
 void ABP_PlayerCharacter_C::SecondaryAttackPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SecondaryAttackPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SecondaryAttackPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1687,10 +1533,8 @@ void ABP_PlayerCharacter_C::SecondaryAttackPress()
 
 void ABP_PlayerCharacter_C::PrimaryAttackRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "PrimaryAttackRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrimaryAttackRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1701,10 +1545,8 @@ void ABP_PlayerCharacter_C::PrimaryAttackRelease()
 
 void ABP_PlayerCharacter_C::PrimaryAttackPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "PrimaryAttackPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrimaryAttackPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1715,10 +1557,8 @@ void ABP_PlayerCharacter_C::PrimaryAttackPress()
 
 void ABP_PlayerCharacter_C::DodgeRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DodgeRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DodgeRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1729,10 +1569,8 @@ void ABP_PlayerCharacter_C::DodgeRelease()
 
 void ABP_PlayerCharacter_C::DodgePress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DodgePress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DodgePress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1743,10 +1581,8 @@ void ABP_PlayerCharacter_C::DodgePress()
 
 void ABP_PlayerCharacter_C::ReloadRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReloadRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReloadRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1757,10 +1593,8 @@ void ABP_PlayerCharacter_C::ReloadRelease()
 
 void ABP_PlayerCharacter_C::ReloadPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReloadPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReloadPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1771,10 +1605,8 @@ void ABP_PlayerCharacter_C::ReloadPress()
 
 void ABP_PlayerCharacter_C::LegendaryAttackRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "LegendaryAttackRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegendaryAttackRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1785,10 +1617,8 @@ void ABP_PlayerCharacter_C::LegendaryAttackRelease()
 
 void ABP_PlayerCharacter_C::LegendaryAttackPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "LegendaryAttackPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegendaryAttackPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1799,10 +1629,8 @@ void ABP_PlayerCharacter_C::LegendaryAttackPress()
 
 void ABP_PlayerCharacter_C::SpecialActionRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SpecialActionRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpecialActionRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1813,10 +1641,8 @@ void ABP_PlayerCharacter_C::SpecialActionRelease()
 
 void ABP_PlayerCharacter_C::SpecialActionPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SpecialActionPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpecialActionPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1827,10 +1653,8 @@ void ABP_PlayerCharacter_C::SpecialActionPress()
 
 void ABP_PlayerCharacter_C::ServerBleedHitVFXInterface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ServerBleedHitVFXInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerBleedHitVFXInterface", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1841,10 +1665,8 @@ void ABP_PlayerCharacter_C::ServerBleedHitVFXInterface()
 
 void ABP_PlayerCharacter_C::MulticastBleedHitFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "MulticastBleedHitFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastBleedHitFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1857,10 +1679,8 @@ void ABP_PlayerCharacter_C::MulticastBleedHitFX()
 
 void ABP_PlayerCharacter_C::ServerSetAttackDirection(const struct FVector& Direction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ServerSetAttackDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSetAttackDirection", FnName));
 
 	Params::BP_PlayerCharacter_C_ServerSetAttackDirection Parms{};
 
@@ -1878,10 +1698,8 @@ void ABP_PlayerCharacter_C::ServerSetAttackDirection(const struct FVector& Direc
 
 void ABP_PlayerCharacter_C::TickRecordAttackDirection(ECityExecFilter Where, ERemoteExecFilter Whom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TickRecordAttackDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickRecordAttackDirection", FnName));
 
 	Params::BP_PlayerCharacter_C_TickRecordAttackDirection Parms{};
 
@@ -1900,10 +1718,8 @@ void ABP_PlayerCharacter_C::TickRecordAttackDirection(ECityExecFilter Where, ERe
 
 void ABP_PlayerCharacter_C::InternalReviveFromBleedOut(class APawn* RevivingPawn_0, const struct FGameplayTag& Revive_Tag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InternalReviveFromBleedOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalReviveFromBleedOut", FnName));
 
 	Params::BP_PlayerCharacter_C_InternalReviveFromBleedOut Parms{};
 
@@ -1921,10 +1737,8 @@ void ABP_PlayerCharacter_C::InternalReviveFromBleedOut(class APawn* RevivingPawn
 
 void ABP_PlayerCharacter_C::ServerTellClient_StartNextMove(const struct FComboInputBuffer& ComboInputBuffer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ServerTellClient_StartNextMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerTellClient_StartNextMove", FnName));
 
 	Params::BP_PlayerCharacter_C_ServerTellClient_StartNextMove Parms{};
 
@@ -1941,10 +1755,8 @@ void ABP_PlayerCharacter_C::ServerTellClient_StartNextMove(const struct FComboIn
 
 void ABP_PlayerCharacter_C::Client_StartNextMove(const struct FComboInputBuffer& ComboInputBuffer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Client_StartNextMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Client_StartNextMove", FnName));
 
 	Params::BP_PlayerCharacter_C_Client_StartNextMove Parms{};
 
@@ -1959,10 +1771,8 @@ void ABP_PlayerCharacter_C::Client_StartNextMove(const struct FComboInputBuffer&
 
 void ABP_PlayerCharacter_C::ApplyShouldCheatDeathFromAboutToDie()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ApplyShouldCheatDeathFromAboutToDie");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyShouldCheatDeathFromAboutToDie", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1977,10 +1787,8 @@ void ABP_PlayerCharacter_C::ApplyShouldCheatDeathFromAboutToDie()
 
 void ABP_PlayerCharacter_C::BP_DamageGiven(float DamageReceived, class AActor* DamageReceiver, const struct FArchonAbilityDamageInfo& DamageInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "BP_DamageGiven");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_DamageGiven", FnName));
 
 	Params::BP_PlayerCharacter_C_BP_DamageGiven Parms{};
 
@@ -1999,10 +1807,8 @@ void ABP_PlayerCharacter_C::BP_DamageGiven(float DamageReceived, class AActor* D
 
 void ABP_PlayerCharacter_C::SetWarpSmoothing(float Smoothing)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetWarpSmoothing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWarpSmoothing", FnName));
 
 	Params::BP_PlayerCharacter_C_SetWarpSmoothing Parms{};
 
@@ -2019,10 +1825,8 @@ void ABP_PlayerCharacter_C::SetWarpSmoothing(float Smoothing)
 
 void ABP_PlayerCharacter_C::ApplyHitPause(float HitPauseDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ApplyHitPause");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyHitPause", FnName));
 
 	Params::BP_PlayerCharacter_C_ApplyHitPause Parms{};
 
@@ -2039,10 +1843,8 @@ void ABP_PlayerCharacter_C::ApplyHitPause(float HitPauseDuration)
 
 void ABP_PlayerCharacter_C::EnterBleedout(float DurationPerBleedoutLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EnterBleedout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnterBleedout", FnName));
 
 	Params::BP_PlayerCharacter_C_EnterBleedout Parms{};
 
@@ -2059,10 +1861,8 @@ void ABP_PlayerCharacter_C::EnterBleedout(float DurationPerBleedoutLevel)
 
 void ABP_PlayerCharacter_C::Set_Dodge_And_Jump_Enable_State(bool Enabled_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Set Dodge And Jump Enable State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Dodge And Jump Enable State", FnName));
 
 	Params::BP_PlayerCharacter_C_Set_Dodge_And_Jump_Enable_State Parms{};
 
@@ -2080,10 +1880,8 @@ void ABP_PlayerCharacter_C::Set_Dodge_And_Jump_Enable_State(bool Enabled_)
 
 void ABP_PlayerCharacter_C::ReviveFromBleedOut(class APawn* RevivingPawn_0, const struct FGameplayTag& Revive_Tag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReviveFromBleedOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReviveFromBleedOut", FnName));
 
 	Params::BP_PlayerCharacter_C_ReviveFromBleedOut Parms{};
 
@@ -2099,10 +1897,8 @@ void ABP_PlayerCharacter_C::ReviveFromBleedOut(class APawn* RevivingPawn_0, cons
 
 void ABP_PlayerCharacter_C::BleedOutElasped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "BleedOutElasped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BleedOutElasped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2118,10 +1914,8 @@ void ABP_PlayerCharacter_C::BleedOutElasped()
 
 void ABP_PlayerCharacter_C::UnregisterRezInteraction(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UnregisterRezInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnregisterRezInteraction", FnName));
 
 	Params::BP_PlayerCharacter_C_UnregisterRezInteraction Parms{};
 
@@ -2146,10 +1940,8 @@ void ABP_PlayerCharacter_C::UnregisterRezInteraction(class UPrimitiveComponent* 
 
 void ABP_PlayerCharacter_C::RegisterRezInteraction(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RegisterRezInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterRezInteraction", FnName));
 
 	Params::BP_PlayerCharacter_C_RegisterRezInteraction Parms{};
 
@@ -2171,10 +1963,8 @@ void ABP_PlayerCharacter_C::RegisterRezInteraction(class UPrimitiveComponent* Ov
 
 void ABP_PlayerCharacter_C::Set_Slow_Charge_State(bool Slow_State_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Set Slow Charge State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Slow Charge State", FnName));
 
 	Params::BP_PlayerCharacter_C_Set_Slow_Charge_State Parms{};
 
@@ -2189,10 +1979,8 @@ void ABP_PlayerCharacter_C::Set_Slow_Charge_State(bool Slow_State_)
 
 void ABP_PlayerCharacter_C::Cancel_Bleedout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Cancel Bleedout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cancel Bleedout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2205,10 +1993,8 @@ void ABP_PlayerCharacter_C::Cancel_Bleedout()
 
 void ABP_PlayerCharacter_C::Enter_Bleedout_State(float DurationOfState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Enter Bleedout State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Enter Bleedout State", FnName));
 
 	Params::BP_PlayerCharacter_C_Enter_Bleedout_State Parms{};
 
@@ -2223,10 +2009,8 @@ void ABP_PlayerCharacter_C::Enter_Bleedout_State(float DurationOfState)
 
 void ABP_PlayerCharacter_C::Hide_Revive_Callout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Hide Revive Callout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Revive Callout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2237,10 +2021,8 @@ void ABP_PlayerCharacter_C::Hide_Revive_Callout()
 
 void ABP_PlayerCharacter_C::Show_Revive_Callout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Show Revive Callout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Revive Callout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2251,10 +2033,8 @@ void ABP_PlayerCharacter_C::Show_Revive_Callout()
 
 void ABP_PlayerCharacter_C::Hide_Nameplate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Hide Nameplate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Nameplate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2265,10 +2045,8 @@ void ABP_PlayerCharacter_C::Hide_Nameplate()
 
 void ABP_PlayerCharacter_C::Show_Nameplate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Show Nameplate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Nameplate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2279,10 +2057,8 @@ void ABP_PlayerCharacter_C::Show_Nameplate()
 
 void ABP_PlayerCharacter_C::HidePlayerMarker()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HidePlayerMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HidePlayerMarker", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2293,10 +2069,8 @@ void ABP_PlayerCharacter_C::HidePlayerMarker()
 
 void ABP_PlayerCharacter_C::ShowPlayerMarker()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ShowPlayerMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowPlayerMarker", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2309,10 +2083,8 @@ void ABP_PlayerCharacter_C::ShowPlayerMarker()
 
 void ABP_PlayerCharacter_C::ClientCancelFill(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClientCancelFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientCancelFill", FnName));
 
 	Params::BP_PlayerCharacter_C_ClientCancelFill Parms{};
 
@@ -2329,10 +2101,8 @@ void ABP_PlayerCharacter_C::ClientCancelFill(class APawn* UsingPawn)
 
 void ABP_PlayerCharacter_C::ClientStartFill(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClientStartFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientStartFill", FnName));
 
 	Params::BP_PlayerCharacter_C_ClientStartFill Parms{};
 
@@ -2347,10 +2117,8 @@ void ABP_PlayerCharacter_C::ClientStartFill(class APawn* UsingPawn)
 
 void ABP_PlayerCharacter_C::HandleSprintRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandleSprintRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleSprintRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2361,10 +2129,8 @@ void ABP_PlayerCharacter_C::HandleSprintRelease()
 
 void ABP_PlayerCharacter_C::HandleSprintPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandleSprintPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleSprintPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2375,10 +2141,8 @@ void ABP_PlayerCharacter_C::HandleSprintPress()
 
 void ABP_PlayerCharacter_C::HandleQuickslot4Input()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandleQuickslot4Input");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleQuickslot4Input", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2389,10 +2153,8 @@ void ABP_PlayerCharacter_C::HandleQuickslot4Input()
 
 void ABP_PlayerCharacter_C::HandleQuickslot3Input()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandleQuickslot3Input");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleQuickslot3Input", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2403,10 +2165,8 @@ void ABP_PlayerCharacter_C::HandleQuickslot3Input()
 
 void ABP_PlayerCharacter_C::HandleQuickslot2Input()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandleQuickslot2Input");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleQuickslot2Input", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2417,10 +2177,8 @@ void ABP_PlayerCharacter_C::HandleQuickslot2Input()
 
 void ABP_PlayerCharacter_C::HandleQuickslot1Input()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandleQuickslot1Input");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleQuickslot1Input", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2431,10 +2189,8 @@ void ABP_PlayerCharacter_C::HandleQuickslot1Input()
 
 void ABP_PlayerCharacter_C::HandleLanternLongPressInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandleLanternLongPressInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleLanternLongPressInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2445,10 +2201,8 @@ void ABP_PlayerCharacter_C::HandleLanternLongPressInput()
 
 void ABP_PlayerCharacter_C::HandleLanternShortPressInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandleLanternShortPressInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleLanternShortPressInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2459,10 +2213,8 @@ void ABP_PlayerCharacter_C::HandleLanternShortPressInput()
 
 void ABP_PlayerCharacter_C::HandleToggleSheatheInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandleToggleSheatheInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleToggleSheatheInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2473,10 +2225,8 @@ void ABP_PlayerCharacter_C::HandleToggleSheatheInput()
 
 void ABP_PlayerCharacter_C::InteractSlayersRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InteractSlayersRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InteractSlayersRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2487,10 +2237,8 @@ void ABP_PlayerCharacter_C::InteractSlayersRelease()
 
 void ABP_PlayerCharacter_C::InteractSlayersPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InteractSlayersPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InteractSlayersPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2501,10 +2249,8 @@ void ABP_PlayerCharacter_C::InteractSlayersPress()
 
 void ABP_PlayerCharacter_C::Quickslot4Press()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Quickslot4Press");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Quickslot4Press", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2515,10 +2261,8 @@ void ABP_PlayerCharacter_C::Quickslot4Press()
 
 void ABP_PlayerCharacter_C::Quickslot3Press()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Quickslot3Press");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Quickslot3Press", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2529,10 +2273,8 @@ void ABP_PlayerCharacter_C::Quickslot3Press()
 
 void ABP_PlayerCharacter_C::Quickslot2Press()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Quickslot2Press");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Quickslot2Press", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2543,10 +2285,8 @@ void ABP_PlayerCharacter_C::Quickslot2Press()
 
 void ABP_PlayerCharacter_C::Quickslot1Press()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Quickslot1Press");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Quickslot1Press", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2557,10 +2297,8 @@ void ABP_PlayerCharacter_C::Quickslot1Press()
 
 void ABP_PlayerCharacter_C::SprintRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SprintRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SprintRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2571,10 +2309,8 @@ void ABP_PlayerCharacter_C::SprintRelease()
 
 void ABP_PlayerCharacter_C::SprintPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SprintPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SprintPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2585,10 +2321,8 @@ void ABP_PlayerCharacter_C::SprintPress()
 
 void ABP_PlayerCharacter_C::InteractRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InteractRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InteractRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2599,10 +2333,8 @@ void ABP_PlayerCharacter_C::InteractRelease()
 
 void ABP_PlayerCharacter_C::InteractPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InteractPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InteractPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2613,10 +2345,8 @@ void ABP_PlayerCharacter_C::InteractPress()
 
 void ABP_PlayerCharacter_C::JumpPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "JumpPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"JumpPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2627,10 +2357,8 @@ void ABP_PlayerCharacter_C::JumpPress()
 
 void ABP_PlayerCharacter_C::ToggleSheathePress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ToggleSheathePress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleSheathePress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2641,10 +2369,8 @@ void ABP_PlayerCharacter_C::ToggleSheathePress()
 
 void ABP_PlayerCharacter_C::LanternAbilityRelease()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "LanternAbilityRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LanternAbilityRelease", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2655,10 +2381,8 @@ void ABP_PlayerCharacter_C::LanternAbilityRelease()
 
 void ABP_PlayerCharacter_C::LanternAbilityPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "LanternAbilityPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LanternAbilityPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2669,10 +2393,8 @@ void ABP_PlayerCharacter_C::LanternAbilityPress()
 
 void ABP_PlayerCharacter_C::ResetInputTurnRate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ResetInputTurnRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetInputTurnRate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2685,10 +2407,8 @@ void ABP_PlayerCharacter_C::ResetInputTurnRate()
 
 void ABP_PlayerCharacter_C::ScaleInputTurnRate(float Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ScaleInputTurnRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScaleInputTurnRate", FnName));
 
 	Params::BP_PlayerCharacter_C_ScaleInputTurnRate Parms{};
 
@@ -2705,10 +2425,8 @@ void ABP_PlayerCharacter_C::ScaleInputTurnRate(float Scale)
 
 void ABP_PlayerCharacter_C::OnInputModeChanged(const bool bGameInputEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnInputModeChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputModeChanged", FnName));
 
 	Params::BP_PlayerCharacter_C_OnInputModeChanged Parms{};
 
@@ -2725,10 +2443,8 @@ void ABP_PlayerCharacter_C::OnInputModeChanged(const bool bGameInputEnabled)
 
 void ABP_PlayerCharacter_C::TriggerEmoteInterface(int32 EmoteIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TriggerEmoteInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEmoteInterface", FnName));
 
 	Params::BP_PlayerCharacter_C_TriggerEmoteInterface Parms{};
 
@@ -2743,10 +2459,8 @@ void ABP_PlayerCharacter_C::TriggerEmoteInterface(int32 EmoteIndex)
 
 void ABP_PlayerCharacter_C::ForceExitTravelMode()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ForceExitTravelMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ForceExitTravelMode", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2757,10 +2471,8 @@ void ABP_PlayerCharacter_C::ForceExitTravelMode()
 
 void ABP_PlayerCharacter_C::StartTravelMode()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "StartTravelMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartTravelMode", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2774,10 +2486,8 @@ void ABP_PlayerCharacter_C::StartTravelMode()
 
 void ABP_PlayerCharacter_C::UpdateTravelMode(EPlayerStatesDefault NewPlayerState, EPlayerStatesDefault PreviousPlayerState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UpdateTravelMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTravelMode", FnName));
 
 	Params::BP_PlayerCharacter_C_UpdateTravelMode Parms{};
 
@@ -2795,10 +2505,8 @@ void ABP_PlayerCharacter_C::UpdateTravelMode(EPlayerStatesDefault NewPlayerState
 
 void ABP_PlayerCharacter_C::InpAxisEvt_MoveForward_K2Node_InputAxisEvent_0(float AxisValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InpAxisEvt_MoveForward_K2Node_InputAxisEvent_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InpAxisEvt_MoveForward_K2Node_InputAxisEvent_0", FnName));
 
 	Params::BP_PlayerCharacter_C_InpAxisEvt_MoveForward_K2Node_InputAxisEvent_0 Parms{};
 
@@ -2815,10 +2523,8 @@ void ABP_PlayerCharacter_C::InpAxisEvt_MoveForward_K2Node_InputAxisEvent_0(float
 
 void ABP_PlayerCharacter_C::ClampCamera(bool Clamp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClampCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClampCamera", FnName));
 
 	Params::BP_PlayerCharacter_C_ClampCamera Parms{};
 
@@ -2835,10 +2541,8 @@ void ABP_PlayerCharacter_C::ClampCamera(bool Clamp)
 
 void ABP_PlayerCharacter_C::SetAutoPlayerAutorunInterface(bool Autorun_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetAutoPlayerAutorunInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAutoPlayerAutorunInterface", FnName));
 
 	Params::BP_PlayerCharacter_C_SetAutoPlayerAutorunInterface Parms{};
 
@@ -2853,10 +2557,8 @@ void ABP_PlayerCharacter_C::SetAutoPlayerAutorunInterface(bool Autorun_0)
 
 void ABP_PlayerCharacter_C::DisableCameraInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DisableCameraInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableCameraInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2867,10 +2569,8 @@ void ABP_PlayerCharacter_C::DisableCameraInput()
 
 void ABP_PlayerCharacter_C::EnableCameraInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EnableCameraInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableCameraInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2883,10 +2583,8 @@ void ABP_PlayerCharacter_C::EnableCameraInput()
 
 void ABP_PlayerCharacter_C::SetAutoPlayerActiveInterface(bool AutoPlayerActive_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetAutoPlayerActiveInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAutoPlayerActiveInterface", FnName));
 
 	Params::BP_PlayerCharacter_C_SetAutoPlayerActiveInterface Parms{};
 
@@ -2901,10 +2599,8 @@ void ABP_PlayerCharacter_C::SetAutoPlayerActiveInterface(bool AutoPlayerActive_0
 
 void ABP_PlayerCharacter_C::TriggerBannerPlantInterface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TriggerBannerPlantInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerBannerPlantInterface", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2915,10 +2611,8 @@ void ABP_PlayerCharacter_C::TriggerBannerPlantInterface()
 
 void ABP_PlayerCharacter_C::TriggerBannerPlant()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TriggerBannerPlant");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerBannerPlant", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2931,10 +2625,8 @@ void ABP_PlayerCharacter_C::TriggerBannerPlant()
 
 void ABP_PlayerCharacter_C::ServerSetSprintInput(bool NewValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ServerSetSprintInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSetSprintInput", FnName));
 
 	Params::BP_PlayerCharacter_C_ServerSetSprintInput Parms{};
 
@@ -2951,10 +2643,8 @@ void ABP_PlayerCharacter_C::ServerSetSprintInput(bool NewValue)
 
 void ABP_PlayerCharacter_C::OnSheatheWeaponEnd(bool Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnSheatheWeaponEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSheatheWeaponEnd", FnName));
 
 	Params::BP_PlayerCharacter_C_OnSheatheWeaponEnd Parms{};
 
@@ -2967,19 +2657,17 @@ void ABP_PlayerCharacter_C::OnSheatheWeaponEnd(bool Success)
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.SetMaxDesiredLocoState
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // EArchonLocomotionState                  MaxDesiredLocoState                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PlayerCharacter_C::SetMaxDesiredLocoState(bool enable, EArchonLocomotionState MaxDesiredLocoState)
+void ABP_PlayerCharacter_C::SetMaxDesiredLocoState(bool Enable, EArchonLocomotionState MaxDesiredLocoState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetMaxDesiredLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaxDesiredLocoState", FnName));
 
 	Params::BP_PlayerCharacter_C_SetMaxDesiredLocoState Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 	Parms.MaxDesiredLocoState = MaxDesiredLocoState;
 
 	UObject::ProcessEvent(Func, &Parms);
@@ -2993,10 +2681,8 @@ void ABP_PlayerCharacter_C::SetMaxDesiredLocoState(bool enable, EArchonLocomotio
 
 void ABP_PlayerCharacter_C::InpAxisEvt_Turn_K2Node_InputAxisEvent_47(float AxisValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InpAxisEvt_Turn_K2Node_InputAxisEvent_47");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InpAxisEvt_Turn_K2Node_InputAxisEvent_47", FnName));
 
 	Params::BP_PlayerCharacter_C_InpAxisEvt_Turn_K2Node_InputAxisEvent_47 Parms{};
 
@@ -3013,10 +2699,8 @@ void ABP_PlayerCharacter_C::InpAxisEvt_Turn_K2Node_InputAxisEvent_47(float AxisV
 
 void ABP_PlayerCharacter_C::InpAxisEvt_LookUp_K2Node_InputAxisEvent_40(float AxisValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InpAxisEvt_LookUp_K2Node_InputAxisEvent_40");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InpAxisEvt_LookUp_K2Node_InputAxisEvent_40", FnName));
 
 	Params::BP_PlayerCharacter_C_InpAxisEvt_LookUp_K2Node_InputAxisEvent_40 Parms{};
 
@@ -3033,10 +2717,8 @@ void ABP_PlayerCharacter_C::InpAxisEvt_LookUp_K2Node_InputAxisEvent_40(float Axi
 
 void ABP_PlayerCharacter_C::InpAxisEvt_LookUpRate_K2Node_InputAxisEvent_53(float AxisValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InpAxisEvt_LookUpRate_K2Node_InputAxisEvent_53");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InpAxisEvt_LookUpRate_K2Node_InputAxisEvent_53", FnName));
 
 	Params::BP_PlayerCharacter_C_InpAxisEvt_LookUpRate_K2Node_InputAxisEvent_53 Parms{};
 
@@ -3053,10 +2735,8 @@ void ABP_PlayerCharacter_C::InpAxisEvt_LookUpRate_K2Node_InputAxisEvent_53(float
 
 void ABP_PlayerCharacter_C::InpAxisEvt_TurnRate_K2Node_InputAxisEvent_38(float AxisValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InpAxisEvt_TurnRate_K2Node_InputAxisEvent_38");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InpAxisEvt_TurnRate_K2Node_InputAxisEvent_38", FnName));
 
 	Params::BP_PlayerCharacter_C_InpAxisEvt_TurnRate_K2Node_InputAxisEvent_38 Parms{};
 
@@ -3074,10 +2754,8 @@ void ABP_PlayerCharacter_C::InpAxisEvt_TurnRate_K2Node_InputAxisEvent_38(float A
 
 void ABP_PlayerCharacter_C::GameplayCue_Combat_OnDamageReceived(EGameplayCueEvent EventType, const struct FGameplayCueParameters& Parameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GameplayCue.Combat.OnDamageReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameplayCue.Combat.OnDamageReceived", FnName));
 
 	Params::BP_PlayerCharacter_C_GameplayCue_Combat_OnDamageReceived Parms{};
 
@@ -3093,10 +2771,8 @@ void ABP_PlayerCharacter_C::GameplayCue_Combat_OnDamageReceived(EGameplayCueEven
 
 void ABP_PlayerCharacter_C::Audio___Evaluate_Stamina()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Audio - Evaluate Stamina");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Audio - Evaluate Stamina", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3110,10 +2786,8 @@ void ABP_PlayerCharacter_C::Audio___Evaluate_Stamina()
 
 void ABP_PlayerCharacter_C::Tick_Audio(ECityExecFilter Where, ERemoteExecFilter Whom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Tick Audio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick Audio", FnName));
 
 	Params::BP_PlayerCharacter_C_Tick_Audio Parms{};
 
@@ -3129,10 +2803,8 @@ void ABP_PlayerCharacter_C::Tick_Audio(ECityExecFilter Where, ERemoteExecFilter 
 
 void ABP_PlayerCharacter_C::CallLegalStuck()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CallLegalStuck");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CallLegalStuck", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3143,10 +2815,8 @@ void ABP_PlayerCharacter_C::CallLegalStuck()
 
 void ABP_PlayerCharacter_C::ServerStuck()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ServerStuck");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerStuck", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3159,10 +2829,8 @@ void ABP_PlayerCharacter_C::ServerStuck()
 
 void ABP_PlayerCharacter_C::RemoveDebugComponent(class UActorComponent* Comp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RemoveDebugComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveDebugComponent", FnName));
 
 	Params::BP_PlayerCharacter_C_RemoveDebugComponent Parms{};
 
@@ -3179,10 +2847,8 @@ void ABP_PlayerCharacter_C::RemoveDebugComponent(class UActorComponent* Comp)
 
 void ABP_PlayerCharacter_C::SetDesiredCameraValues(float DesiredCameraLagSpeed_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetDesiredCameraValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDesiredCameraValues", FnName));
 
 	Params::BP_PlayerCharacter_C_SetDesiredCameraValues Parms{};
 
@@ -3199,10 +2865,8 @@ void ABP_PlayerCharacter_C::SetDesiredCameraValues(float DesiredCameraLagSpeed_0
 
 void ABP_PlayerCharacter_C::SetCameraState(Eplayer_camera_state_enum CameraState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetCameraState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCameraState", FnName));
 
 	Params::BP_PlayerCharacter_C_SetCameraState Parms{};
 
@@ -3217,10 +2881,8 @@ void ABP_PlayerCharacter_C::SetCameraState(Eplayer_camera_state_enum CameraState
 
 void ABP_PlayerCharacter_C::ClearLockOnCamera()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClearLockOnCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearLockOnCamera", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3234,10 +2896,8 @@ void ABP_PlayerCharacter_C::ClearLockOnCamera()
 
 void ABP_PlayerCharacter_C::RotateCameraToLockOn(const struct FRotator& TargetPitch, const struct FRotator& TargetYaw)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RotateCameraToLockOn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotateCameraToLockOn", FnName));
 
 	Params::BP_PlayerCharacter_C_RotateCameraToLockOn Parms{};
 
@@ -3256,10 +2916,8 @@ void ABP_PlayerCharacter_C::RotateCameraToLockOn(const struct FRotator& TargetPi
 
 void ABP_PlayerCharacter_C::ToggleCameraLockOnSocket(const bool& HasInput, float AxisValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ToggleCameraLockOnSocket");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleCameraLockOnSocket", FnName));
 
 	Params::BP_PlayerCharacter_C_ToggleCameraLockOnSocket Parms{};
 
@@ -3275,10 +2933,8 @@ void ABP_PlayerCharacter_C::ToggleCameraLockOnSocket(const bool& HasInput, float
 
 void ABP_PlayerCharacter_C::ResetCameraPress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ResetCameraPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetCameraPress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3289,10 +2945,8 @@ void ABP_PlayerCharacter_C::ResetCameraPress()
 
 void ABP_PlayerCharacter_C::Trigger_Camera_Lock_On()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Trigger Camera Lock On");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Trigger Camera Lock On", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3305,10 +2959,8 @@ void ABP_PlayerCharacter_C::Trigger_Camera_Lock_On()
 
 void ABP_PlayerCharacter_C::RotateCameratoTargetInterface(const struct FRotator& TargetRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RotateCameratoTargetInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotateCameratoTargetInterface", FnName));
 
 	Params::BP_PlayerCharacter_C_RotateCameratoTargetInterface Parms{};
 
@@ -3325,10 +2977,8 @@ void ABP_PlayerCharacter_C::RotateCameratoTargetInterface(const struct FRotator&
 
 void ABP_PlayerCharacter_C::RotateCameraToTargetRotation(const struct FRotator& Target_Rotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RotateCameraToTargetRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotateCameraToTargetRotation", FnName));
 
 	Params::BP_PlayerCharacter_C_RotateCameraToTargetRotation Parms{};
 
@@ -3343,10 +2993,8 @@ void ABP_PlayerCharacter_C::RotateCameraToTargetRotation(const struct FRotator& 
 
 void ABP_PlayerCharacter_C::StartCameraFadeIn()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "StartCameraFadeIn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartCameraFadeIn", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3357,10 +3005,8 @@ void ABP_PlayerCharacter_C::StartCameraFadeIn()
 
 void ABP_PlayerCharacter_C::ManualCamera()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ManualCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ManualCamera", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3371,10 +3017,8 @@ void ABP_PlayerCharacter_C::ManualCamera()
 
 void ABP_PlayerCharacter_C::TickFollowCamera()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TickFollowCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickFollowCamera", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3388,10 +3032,8 @@ void ABP_PlayerCharacter_C::TickFollowCamera()
 
 void ABP_PlayerCharacter_C::StartCameraTransitionBlendOut(class UCurveFloat* TargetCurve, float CameraTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "StartCameraTransitionBlendOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartCameraTransitionBlendOut", FnName));
 
 	Params::BP_PlayerCharacter_C_StartCameraTransitionBlendOut Parms{};
 
@@ -3407,10 +3049,8 @@ void ABP_PlayerCharacter_C::StartCameraTransitionBlendOut(class UCurveFloat* Tar
 
 void ABP_PlayerCharacter_C::EndCameraTransitionOut()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EndCameraTransitionOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndCameraTransitionOut", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3431,10 +3071,8 @@ void ABP_PlayerCharacter_C::EndCameraTransitionOut()
 
 void ABP_PlayerCharacter_C::StartCameraTransition(class UCurveFloat* TargetCurve, const struct FVector& CameraOffsetNoLag, const struct FVector& CameraOffset, const struct FVector& CameraTargetOffset, float CameraArmLengthOffset, float CameraTime, float CameraFOVDelta, float CameraLagSpeed, bool ApplyAsDelta_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "StartCameraTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartCameraTransition", FnName));
 
 	Params::BP_PlayerCharacter_C_StartCameraTransition Parms{};
 
@@ -3461,10 +3099,8 @@ void ABP_PlayerCharacter_C::StartCameraTransition(class UCurveFloat* TargetCurve
 
 void ABP_PlayerCharacter_C::Player_Camera_Conversation_Transition(float Time_to_Transition, float Local_Offset, bool Transition_To_Local_Offset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Player Camera Conversation Transition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Player Camera Conversation Transition", FnName));
 
 	Params::BP_PlayerCharacter_C_Player_Camera_Conversation_Transition Parms{};
 
@@ -3481,10 +3117,8 @@ void ABP_PlayerCharacter_C::Player_Camera_Conversation_Transition(float Time_to_
 
 void ABP_PlayerCharacter_C::InstantFadeOut()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InstantFadeOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InstantFadeOut", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3495,10 +3129,8 @@ void ABP_PlayerCharacter_C::InstantFadeOut()
 
 void ABP_PlayerCharacter_C::InstantFadeIn()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "InstantFadeIn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InstantFadeIn", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3509,10 +3141,8 @@ void ABP_PlayerCharacter_C::InstantFadeIn()
 
 void ABP_PlayerCharacter_C::Event__PlayerCharge_Reset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Event _PlayerCharge_Reset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event _PlayerCharge_Reset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3525,10 +3155,8 @@ void ABP_PlayerCharacter_C::Event__PlayerCharge_Reset()
 
 void ABP_PlayerCharacter_C::Event__PlayerCharge_Level(int32 Charge_level)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Event _PlayerCharge_Level");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event _PlayerCharge_Level", FnName));
 
 	Params::BP_PlayerCharacter_C_Event__PlayerCharge_Level Parms{};
 
@@ -3545,10 +3173,8 @@ void ABP_PlayerCharacter_C::Event__PlayerCharge_Level(int32 Charge_level)
 
 void ABP_PlayerCharacter_C::Event_ShowHideWeapon(bool Hide)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Event ShowHideWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event ShowHideWeapon", FnName));
 
 	Params::BP_PlayerCharacter_C_Event_ShowHideWeapon Parms{};
 
@@ -3565,10 +3191,8 @@ void ABP_PlayerCharacter_C::Event_ShowHideWeapon(bool Hide)
 
 void ABP_PlayerCharacter_C::Toggle_Player_Fadeout(bool Fadeout_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Toggle Player Fadeout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Toggle Player Fadeout", FnName));
 
 	Params::BP_PlayerCharacter_C_Toggle_Player_Fadeout Parms{};
 
@@ -3583,10 +3207,8 @@ void ABP_PlayerCharacter_C::Toggle_Player_Fadeout(bool Fadeout_)
 
 void ABP_PlayerCharacter_C::Event__PlayerChargeGlowIntensity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Event _PlayerChargeGlowIntensity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event _PlayerChargeGlowIntensity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3599,10 +3221,8 @@ void ABP_PlayerCharacter_C::Event__PlayerChargeGlowIntensity()
 
 void ABP_PlayerCharacter_C::SetGenderIdentity(ECharacterGender GenderId_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGenderIdentity", FnName));
 
 	Params::BP_PlayerCharacter_C_SetGenderIdentity Parms{};
 
@@ -3617,10 +3237,8 @@ void ABP_PlayerCharacter_C::SetGenderIdentity(ECharacterGender GenderId_0)
 
 void ABP_PlayerCharacter_C::LoadFacialHairAsset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "LoadFacialHairAsset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadFacialHairAsset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3631,10 +3249,8 @@ void ABP_PlayerCharacter_C::LoadFacialHairAsset()
 
 void ABP_PlayerCharacter_C::LoadHairAsset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "LoadHairAsset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadHairAsset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3645,10 +3261,8 @@ void ABP_PlayerCharacter_C::LoadHairAsset()
 
 void ABP_PlayerCharacter_C::RPCSetBodyType()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RPCSetBodyType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RPCSetBodyType", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3661,10 +3275,8 @@ void ABP_PlayerCharacter_C::RPCSetBodyType()
 
 void ABP_PlayerCharacter_C::SetBodyType(ECharacterBodyType BodyType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetBodyType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBodyType", FnName));
 
 	Params::BP_PlayerCharacter_C_SetBodyType Parms{};
 
@@ -3677,14 +3289,12 @@ void ABP_PlayerCharacter_C::SetBodyType(ECharacterBodyType BodyType_0)
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.ApplyStringDataInterface
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FAppearanceStringData>&String_Data                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FAppearanceStringData>&String_Data                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void ABP_PlayerCharacter_C::ApplyStringDataInterface(const TArray<struct FAppearanceStringData>& String_Data)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ApplyStringDataInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyStringDataInterface", FnName));
 
 	Params::BP_PlayerCharacter_C_ApplyStringDataInterface Parms{};
 
@@ -3697,14 +3307,12 @@ void ABP_PlayerCharacter_C::ApplyStringDataInterface(const TArray<struct FAppear
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.BlueprintApplyStringData
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FAppearanceStringData>&StringData                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FAppearanceStringData>&StringData                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void ABP_PlayerCharacter_C::BlueprintApplyStringData(const TArray<struct FAppearanceStringData>& StringData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "BlueprintApplyStringData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintApplyStringData", FnName));
 
 	Params::BP_PlayerCharacter_C_BlueprintApplyStringData Parms{};
 
@@ -3717,14 +3325,12 @@ void ABP_PlayerCharacter_C::BlueprintApplyStringData(const TArray<struct FAppear
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.BlueprintApplyAssetReferences
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FAppearanceAssetReference>&References                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FAppearanceAssetReference>&References                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void ABP_PlayerCharacter_C::BlueprintApplyAssetReferences(const TArray<struct FAppearanceAssetReference>& References)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "BlueprintApplyAssetReferences");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintApplyAssetReferences", FnName));
 
 	Params::BP_PlayerCharacter_C_BlueprintApplyAssetReferences Parms{};
 
@@ -3742,10 +3348,8 @@ void ABP_PlayerCharacter_C::BlueprintApplyAssetReferences(const TArray<struct FA
 
 void ABP_PlayerCharacter_C::GameplayCue_Combat_SuperArmour(EGameplayCueEvent EventType, const struct FGameplayCueParameters& Parameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GameplayCue.Combat.SuperArmour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameplayCue.Combat.SuperArmour", FnName));
 
 	Params::BP_PlayerCharacter_C_GameplayCue_Combat_SuperArmour Parms{};
 
@@ -3763,10 +3367,8 @@ void ABP_PlayerCharacter_C::GameplayCue_Combat_SuperArmour(EGameplayCueEvent Eve
 
 void ABP_PlayerCharacter_C::OnPistolHipAttachStateChanged(Edp_weapon_attach_states_enum AttachState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnPistolHipAttachStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPistolHipAttachStateChanged", FnName));
 
 	Params::BP_PlayerCharacter_C_OnPistolHipAttachStateChanged Parms{};
 
@@ -3783,10 +3385,8 @@ void ABP_PlayerCharacter_C::OnPistolHipAttachStateChanged(Edp_weapon_attach_stat
 
 void ABP_PlayerCharacter_C::RemoveMountingWidget(class UWidgetComponent* Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RemoveMountingWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveMountingWidget", FnName));
 
 	Params::BP_PlayerCharacter_C_RemoveMountingWidget Parms{};
 
@@ -3801,10 +3401,8 @@ void ABP_PlayerCharacter_C::RemoveMountingWidget(class UWidgetComponent* Widget)
 
 void ABP_PlayerCharacter_C::RemoveEyeGlow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RemoveEyeGlow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveEyeGlow", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3817,10 +3415,8 @@ void ABP_PlayerCharacter_C::RemoveEyeGlow()
 
 void ABP_PlayerCharacter_C::OnGenericEvent(const struct FGameplayTag& EventTag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnGenericEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGenericEvent", FnName));
 
 	Params::BP_PlayerCharacter_C_OnGenericEvent Parms{};
 
@@ -3835,10 +3431,8 @@ void ABP_PlayerCharacter_C::OnGenericEvent(const struct FGameplayTag& EventTag)
 
 void ABP_PlayerCharacter_C::OnFovChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnFovChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFovChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3849,10 +3443,8 @@ void ABP_PlayerCharacter_C::OnFovChanged()
 
 void ABP_PlayerCharacter_C::UpdateLastValidPlayerTransform()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UpdateLastValidPlayerTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateLastValidPlayerTransform", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3867,10 +3459,8 @@ void ABP_PlayerCharacter_C::UpdateLastValidPlayerTransform()
 
 void ABP_PlayerCharacter_C::ShowMasteryXP(const class FString& MasteryCardId, int32 BaseXPAmount, int32 PrestigeXPAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ShowMasteryXP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowMasteryXP", FnName));
 
 	Params::BP_PlayerCharacter_C_ShowMasteryXP Parms{};
 
@@ -3887,10 +3477,8 @@ void ABP_PlayerCharacter_C::ShowMasteryXP(const class FString& MasteryCardId, in
 
 void ABP_PlayerCharacter_C::OnReachedJumpApex_BP()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnReachedJumpApex_BP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReachedJumpApex_BP", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3904,10 +3492,8 @@ void ABP_PlayerCharacter_C::OnReachedJumpApex_BP()
 
 void ABP_PlayerCharacter_C::OnSheathedStateChanged(EWeaponSheatheState PreviousState, EWeaponSheatheState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnSheathedStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSheathedStateChanged", FnName));
 
 	Params::BP_PlayerCharacter_C_OnSheathedStateChanged Parms{};
 
@@ -3923,10 +3509,8 @@ void ABP_PlayerCharacter_C::OnSheathedStateChanged(EWeaponSheatheState PreviousS
 
 void ABP_PlayerCharacter_C::OnClientPlayerHealed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnClientPlayerHealed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnClientPlayerHealed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3937,10 +3521,8 @@ void ABP_PlayerCharacter_C::OnClientPlayerHealed()
 
 void ABP_PlayerCharacter_C::OnServerPlayerHealed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnServerPlayerHealed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnServerPlayerHealed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3951,10 +3533,8 @@ void ABP_PlayerCharacter_C::OnServerPlayerHealed()
 
 void ABP_PlayerCharacter_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3968,10 +3548,8 @@ void ABP_PlayerCharacter_C::ReceiveBeginPlay()
 
 void ABP_PlayerCharacter_C::TickStamina(ECityExecFilter Where, ERemoteExecFilter Whom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TickStamina");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickStamina", FnName));
 
 	Params::BP_PlayerCharacter_C_TickStamina Parms{};
 
@@ -3990,10 +3568,8 @@ void ABP_PlayerCharacter_C::TickStamina(ECityExecFilter Where, ERemoteExecFilter
 
 void ABP_PlayerCharacter_C::TickCamera(ECityExecFilter Where, ERemoteExecFilter Whom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TickCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickCamera", FnName));
 
 	Params::BP_PlayerCharacter_C_TickCamera Parms{};
 
@@ -4011,10 +3587,8 @@ void ABP_PlayerCharacter_C::TickCamera(ECityExecFilter Where, ERemoteExecFilter 
 
 void ABP_PlayerCharacter_C::SetLookAtEnabled(bool Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetLookAtEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLookAtEnabled", FnName));
 
 	Params::BP_PlayerCharacter_C_SetLookAtEnabled Parms{};
 
@@ -4032,10 +3606,8 @@ void ABP_PlayerCharacter_C::SetLookAtEnabled(bool Enabled)
 
 void ABP_PlayerCharacter_C::TickLookAt(ECityExecFilter Where, ERemoteExecFilter Whom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TickLookAt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickLookAt", FnName));
 
 	Params::BP_PlayerCharacter_C_TickLookAt Parms{};
 
@@ -4054,10 +3626,8 @@ void ABP_PlayerCharacter_C::TickLookAt(ECityExecFilter Where, ERemoteExecFilter 
 
 void ABP_PlayerCharacter_C::TickWeatherEffects(ECityExecFilter Where, ERemoteExecFilter Whom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TickWeatherEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickWeatherEffects", FnName));
 
 	Params::BP_PlayerCharacter_C_TickWeatherEffects Parms{};
 
@@ -4076,10 +3646,8 @@ void ABP_PlayerCharacter_C::TickWeatherEffects(ECityExecFilter Where, ERemoteExe
 
 void ABP_PlayerCharacter_C::TickBleedout(ECityExecFilter Where, ERemoteExecFilter Whom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TickBleedout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickBleedout", FnName));
 
 	Params::BP_PlayerCharacter_C_TickBleedout Parms{};
 
@@ -4098,10 +3666,8 @@ void ABP_PlayerCharacter_C::TickBleedout(ECityExecFilter Where, ERemoteExecFilte
 
 void ABP_PlayerCharacter_C::TickMovementParameters(ECityExecFilter Where, ERemoteExecFilter Whom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TickMovementParameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickMovementParameters", FnName));
 
 	Params::BP_PlayerCharacter_C_TickMovementParameters Parms{};
 
@@ -4117,10 +3683,8 @@ void ABP_PlayerCharacter_C::TickMovementParameters(ECityExecFilter Where, ERemot
 
 void ABP_PlayerCharacter_C::FailSafeBleedoutEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "FailSafeBleedoutEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FailSafeBleedoutEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4133,10 +3697,8 @@ void ABP_PlayerCharacter_C::FailSafeBleedoutEvent()
 
 void ABP_PlayerCharacter_C::ClientUpdateLookAtTargetOnServer(const struct FVector& LookAtTarget_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClientUpdateLookAtTargetOnServer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientUpdateLookAtTargetOnServer", FnName));
 
 	Params::BP_PlayerCharacter_C_ClientUpdateLookAtTargetOnServer Parms{};
 
@@ -4153,10 +3715,8 @@ void ABP_PlayerCharacter_C::ClientUpdateLookAtTargetOnServer(const struct FVecto
 
 void ABP_PlayerCharacter_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::BP_PlayerCharacter_C_ReceiveTick Parms{};
 
@@ -4175,10 +3735,8 @@ void ABP_PlayerCharacter_C::ReceiveTick(float DeltaSeconds)
 
 void ABP_PlayerCharacter_C::SetDPAttachState(Edp_weapon_attach_states_enum AttachState, Edp_weapon_attach_states_enum OverrideAttachState, bool OverrideOnly)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetDPAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDPAttachState", FnName));
 
 	Params::BP_PlayerCharacter_C_SetDPAttachState Parms{};
 
@@ -4197,10 +3755,8 @@ void ABP_PlayerCharacter_C::SetDPAttachState(Edp_weapon_attach_states_enum Attac
 
 void ABP_PlayerCharacter_C::ToggleSprintCamera(bool On)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ToggleSprintCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleSprintCamera", FnName));
 
 	Params::BP_PlayerCharacter_C_ToggleSprintCamera Parms{};
 
@@ -4218,10 +3774,8 @@ void ABP_PlayerCharacter_C::ToggleSprintCamera(bool On)
 
 void ABP_PlayerCharacter_C::AddDebrisState(const class UAnimNotifyState* CallerEvent, const struct Fvfx_state_id_struct& StateId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "AddDebrisState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddDebrisState", FnName));
 
 	Params::BP_PlayerCharacter_C_AddDebrisState Parms{};
 
@@ -4241,10 +3795,8 @@ void ABP_PlayerCharacter_C::AddDebrisState(const class UAnimNotifyState* CallerE
 
 void ABP_PlayerCharacter_C::UpdateDebrisState(const struct FVector& Location, const struct FRotator& Rotation, class UObject* Data)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UpdateDebrisState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDebrisState", FnName));
 
 	Params::BP_PlayerCharacter_C_UpdateDebrisState Parms{};
 
@@ -4259,18 +3811,16 @@ void ABP_PlayerCharacter_C::UpdateDebrisState(const struct FVector& Location, co
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.SetPelvisCorrection
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void ABP_PlayerCharacter_C::SetPelvisCorrection(bool enable)
+void ABP_PlayerCharacter_C::SetPelvisCorrection(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetPelvisCorrection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPelvisCorrection", FnName));
 
 	Params::BP_PlayerCharacter_C_SetPelvisCorrection Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -4283,10 +3833,8 @@ void ABP_PlayerCharacter_C::SetPelvisCorrection(bool enable)
 
 void ABP_PlayerCharacter_C::SetLanternGlowIntensity(float emissive_value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetLanternGlowIntensity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLanternGlowIntensity", FnName));
 
 	Params::BP_PlayerCharacter_C_SetLanternGlowIntensity Parms{};
 
@@ -4299,18 +3847,16 @@ void ABP_PlayerCharacter_C::SetLanternGlowIntensity(float emissive_value)
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.SetEmoteTurnWarpEnabled
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void ABP_PlayerCharacter_C::SetEmoteTurnWarpEnabled(bool enable)
+void ABP_PlayerCharacter_C::SetEmoteTurnWarpEnabled(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetEmoteTurnWarpEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmoteTurnWarpEnabled", FnName));
 
 	Params::BP_PlayerCharacter_C_SetEmoteTurnWarpEnabled Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -4321,10 +3867,8 @@ void ABP_PlayerCharacter_C::SetEmoteTurnWarpEnabled(bool enable)
 
 void ABP_PlayerCharacter_C::StopAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "StopAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopAiming", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4335,10 +3879,8 @@ void ABP_PlayerCharacter_C::StopAiming()
 
 void ABP_PlayerCharacter_C::StartAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "StartAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartAiming", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4347,18 +3889,16 @@ void ABP_PlayerCharacter_C::StartAiming()
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.DoEmote
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EmoteId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   emoteID                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PlayerCharacter_C::DoEmote(int32 EmoteId)
+void ABP_PlayerCharacter_C::DoEmote(int32 emoteID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DoEmote");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoEmote", FnName));
 
 	Params::BP_PlayerCharacter_C_DoEmote Parms{};
 
-	Parms.EmoteId = EmoteId;
+	Parms.emoteID = emoteID;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -4371,10 +3911,8 @@ void ABP_PlayerCharacter_C::DoEmote(int32 EmoteId)
 
 void ABP_PlayerCharacter_C::UnregisterInteraction(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UnregisterInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnregisterInteraction", FnName));
 
 	Params::BP_PlayerCharacter_C_UnregisterInteraction Parms{};
 
@@ -4391,10 +3929,8 @@ void ABP_PlayerCharacter_C::UnregisterInteraction(class AActor* Actor)
 
 void ABP_PlayerCharacter_C::RegisterInteraction(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RegisterInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterInteraction", FnName));
 
 	Params::BP_PlayerCharacter_C_RegisterInteraction Parms{};
 
@@ -4409,10 +3945,8 @@ void ABP_PlayerCharacter_C::RegisterInteraction(class AActor* Actor)
 
 void ABP_PlayerCharacter_C::ClearLockOnCameraTarget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClearLockOnCameraTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearLockOnCameraTarget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4425,10 +3959,8 @@ void ABP_PlayerCharacter_C::ClearLockOnCameraTarget()
 
 void ABP_PlayerCharacter_C::SetCameraLockOnTargetSocket(class FName TargetSocket)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetCameraLockOnTargetSocket");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCameraLockOnTargetSocket", FnName));
 
 	Params::BP_PlayerCharacter_C_SetCameraLockOnTargetSocket Parms{};
 
@@ -4446,10 +3978,8 @@ void ABP_PlayerCharacter_C::SetCameraLockOnTargetSocket(class FName TargetSocket
 
 void ABP_PlayerCharacter_C::EQSActorSpawned(class AActor* Actor, const struct FGuid& Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EQSActorSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EQSActorSpawned", FnName));
 
 	Params::BP_PlayerCharacter_C_EQSActorSpawned Parms{};
 
@@ -4469,10 +3999,8 @@ void ABP_PlayerCharacter_C::EQSActorSpawned(class AActor* Actor, const struct FG
 
 void ABP_PlayerCharacter_C::EQSProjectileSpawned(class Aprojectile_base_bp_C* Projectile, const struct FVector& ProjectileTarget, const struct FGuid& Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EQSProjectileSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EQSProjectileSpawned", FnName));
 
 	Params::BP_PlayerCharacter_C_EQSProjectileSpawned Parms{};
 
@@ -4491,10 +4019,8 @@ void ABP_PlayerCharacter_C::EQSProjectileSpawned(class Aprojectile_base_bp_C* Pr
 
 void ABP_PlayerCharacter_C::SetSkinColourOnArmour(const struct FLinearColor& SkinValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetSkinColourOnArmour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSkinColourOnArmour", FnName));
 
 	Params::BP_PlayerCharacter_C_SetSkinColourOnArmour Parms{};
 
@@ -4511,10 +4037,8 @@ void ABP_PlayerCharacter_C::SetSkinColourOnArmour(const struct FLinearColor& Ski
 
 void ABP_PlayerCharacter_C::ToggleHideCustomFunction(bool Hide)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ToggleHideCustomFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleHideCustomFunction", FnName));
 
 	Params::BP_PlayerCharacter_C_ToggleHideCustomFunction Parms{};
 
@@ -4531,10 +4055,8 @@ void ABP_PlayerCharacter_C::ToggleHideCustomFunction(bool Hide)
 
 void ABP_PlayerCharacter_C::OnLoaded_D0FE115942362484288F04BFFC477C13(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnLoaded_D0FE115942362484288F04BFFC477C13");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_D0FE115942362484288F04BFFC477C13", FnName));
 
 	Params::BP_PlayerCharacter_C_OnLoaded_D0FE115942362484288F04BFFC477C13 Parms{};
 
@@ -4551,10 +4073,8 @@ void ABP_PlayerCharacter_C::OnLoaded_D0FE115942362484288F04BFFC477C13(class UObj
 
 void ABP_PlayerCharacter_C::OnLoaded_FB16DFFA4CE21605F0F1E1A463F891CB(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnLoaded_FB16DFFA4CE21605F0F1E1A463F891CB");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_FB16DFFA4CE21605F0F1E1A463F891CB", FnName));
 
 	Params::BP_PlayerCharacter_C_OnLoaded_FB16DFFA4CE21605F0F1E1A463F891CB Parms{};
 
@@ -4571,10 +4091,8 @@ void ABP_PlayerCharacter_C::OnLoaded_FB16DFFA4CE21605F0F1E1A463F891CB(class UObj
 
 void ABP_PlayerCharacter_C::OnLoaded_3004D3C1442BBE040C05ADA282F687DF(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnLoaded_3004D3C1442BBE040C05ADA282F687DF");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_3004D3C1442BBE040C05ADA282F687DF", FnName));
 
 	Params::BP_PlayerCharacter_C_OnLoaded_3004D3C1442BBE040C05ADA282F687DF Parms{};
 
@@ -4591,10 +4109,8 @@ void ABP_PlayerCharacter_C::OnLoaded_3004D3C1442BBE040C05ADA282F687DF(class UObj
 
 void ABP_PlayerCharacter_C::OnLoaded_49ABAC9F497E108CAB4448A1E0E63608(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnLoaded_49ABAC9F497E108CAB4448A1E0E63608");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_49ABAC9F497E108CAB4448A1E0E63608", FnName));
 
 	Params::BP_PlayerCharacter_C_OnLoaded_49ABAC9F497E108CAB4448A1E0E63608 Parms{};
 
@@ -4611,10 +4127,8 @@ void ABP_PlayerCharacter_C::OnLoaded_49ABAC9F497E108CAB4448A1E0E63608(class UObj
 
 void ABP_PlayerCharacter_C::OnLoaded_33FA1AE84C0E5455E94B4B809B28F4D5(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnLoaded_33FA1AE84C0E5455E94B4B809B28F4D5");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_33FA1AE84C0E5455E94B4B809B28F4D5", FnName));
 
 	Params::BP_PlayerCharacter_C_OnLoaded_33FA1AE84C0E5455E94B4B809B28F4D5 Parms{};
 
@@ -4631,10 +4145,8 @@ void ABP_PlayerCharacter_C::OnLoaded_33FA1AE84C0E5455E94B4B809B28F4D5(class UObj
 
 void ABP_PlayerCharacter_C::OnLoaded_30F34C0543F8C8CF77B296BC3CEF7F2D(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnLoaded_30F34C0543F8C8CF77B296BC3CEF7F2D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_30F34C0543F8C8CF77B296BC3CEF7F2D", FnName));
 
 	Params::BP_PlayerCharacter_C_OnLoaded_30F34C0543F8C8CF77B296BC3CEF7F2D Parms{};
 
@@ -4649,10 +4161,8 @@ void ABP_PlayerCharacter_C::OnLoaded_30F34C0543F8C8CF77B296BC3CEF7F2D(class UObj
 
 void ABP_PlayerCharacter_C::tempered_phys_blend__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "tempered_phys_blend__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"tempered_phys_blend__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4663,10 +4173,8 @@ void ABP_PlayerCharacter_C::tempered_phys_blend__UpdateFunc()
 
 void ABP_PlayerCharacter_C::tempered_phys_blend__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "tempered_phys_blend__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"tempered_phys_blend__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4677,10 +4185,8 @@ void ABP_PlayerCharacter_C::tempered_phys_blend__FinishedFunc()
 
 void ABP_PlayerCharacter_C::phys_alpha_blend__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "phys_alpha_blend__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"phys_alpha_blend__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4691,10 +4197,8 @@ void ABP_PlayerCharacter_C::phys_alpha_blend__UpdateFunc()
 
 void ABP_PlayerCharacter_C::phys_alpha_blend__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "phys_alpha_blend__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"phys_alpha_blend__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4705,10 +4209,8 @@ void ABP_PlayerCharacter_C::phys_alpha_blend__FinishedFunc()
 
 void ABP_PlayerCharacter_C::EdgeRecoveryTransitionInTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EdgeRecoveryTransitionInTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EdgeRecoveryTransitionInTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4719,10 +4221,8 @@ void ABP_PlayerCharacter_C::EdgeRecoveryTransitionInTimeline__UpdateFunc()
 
 void ABP_PlayerCharacter_C::EdgeRecoveryTransitionInTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EdgeRecoveryTransitionInTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EdgeRecoveryTransitionInTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4733,10 +4233,8 @@ void ABP_PlayerCharacter_C::EdgeRecoveryTransitionInTimeline__FinishedFunc()
 
 void ABP_PlayerCharacter_C::EdgeRecoveryTransitionOutTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EdgeRecoveryTransitionOutTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EdgeRecoveryTransitionOutTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4747,10 +4245,8 @@ void ABP_PlayerCharacter_C::EdgeRecoveryTransitionOutTimeline__UpdateFunc()
 
 void ABP_PlayerCharacter_C::EdgeRecoveryTransitionOutTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EdgeRecoveryTransitionOutTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EdgeRecoveryTransitionOutTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4761,10 +4257,8 @@ void ABP_PlayerCharacter_C::EdgeRecoveryTransitionOutTimeline__FinishedFunc()
 
 void ABP_PlayerCharacter_C::Timeline_0__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4775,10 +4269,8 @@ void ABP_PlayerCharacter_C::Timeline_0__UpdateFunc()
 
 void ABP_PlayerCharacter_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Timeline_0__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4789,10 +4281,8 @@ void ABP_PlayerCharacter_C::Timeline_0__FinishedFunc()
 
 void ABP_PlayerCharacter_C::Timeline_1__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Timeline_1__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4803,10 +4293,8 @@ void ABP_PlayerCharacter_C::Timeline_1__UpdateFunc()
 
 void ABP_PlayerCharacter_C::Timeline_1__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Timeline_1__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4817,10 +4305,8 @@ void ABP_PlayerCharacter_C::Timeline_1__FinishedFunc()
 
 void ABP_PlayerCharacter_C::Timeline_7__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Timeline_7__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_7__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4831,10 +4317,8 @@ void ABP_PlayerCharacter_C::Timeline_7__UpdateFunc()
 
 void ABP_PlayerCharacter_C::Timeline_7__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Timeline_7__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_7__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4845,10 +4329,8 @@ void ABP_PlayerCharacter_C::Timeline_7__FinishedFunc()
 
 void ABP_PlayerCharacter_C::Timeline_5__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Timeline_5__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_5__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4859,24 +4341,20 @@ void ABP_PlayerCharacter_C::Timeline_5__UpdateFunc()
 
 void ABP_PlayerCharacter_C::Timeline_5__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Timeline_5__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_5__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
 void ABP_PlayerCharacter_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -4889,10 +4367,8 @@ void ABP_PlayerCharacter_C::UserConstructionScript()
 
 void ABP_PlayerCharacter_C::Can_Player_Start_A_Sprint_(bool* Sprint_Capable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Can Player Start A Sprint?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Can Player Start A Sprint?", FnName));
 
 	Params::BP_PlayerCharacter_C_Can_Player_Start_A_Sprint_ Parms{};
 
@@ -4910,10 +4386,8 @@ void ABP_PlayerCharacter_C::Can_Player_Start_A_Sprint_(bool* Sprint_Capable)
 
 void ABP_PlayerCharacter_C::Evaluate_Stamina_System(float& In_Delta_Seconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Evaluate Stamina System");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate Stamina System", FnName));
 
 	Params::BP_PlayerCharacter_C_Evaluate_Stamina_System Parms{};
 
@@ -4932,10 +4406,8 @@ void ABP_PlayerCharacter_C::Evaluate_Stamina_System(float& In_Delta_Seconds)
 
 void ABP_PlayerCharacter_C::Set_Player_Body_Type_Mesh_Data(ECharacterBodyType BodyType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Set Player Body Type Mesh Data");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Player Body Type Mesh Data", FnName));
 
 	Params::BP_PlayerCharacter_C_Set_Player_Body_Type_Mesh_Data Parms{};
 
@@ -4952,10 +4424,8 @@ void ABP_PlayerCharacter_C::Set_Player_Body_Type_Mesh_Data(ECharacterBodyType Bo
 
 void ABP_PlayerCharacter_C::Set_Input_Enable_State(bool Input_Enabled_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Set Input Enable State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Input Enable State", FnName));
 
 	Params::BP_PlayerCharacter_C_Set_Input_Enable_State Parms{};
 
@@ -4974,10 +4444,8 @@ void ABP_PlayerCharacter_C::Set_Input_Enable_State(bool Input_Enabled_0)
 
 void ABP_PlayerCharacter_C::Check_For_Resource_Amount(EUsableObjectResourceCostTypes Resource_Type, int32 Amount, bool* Has_Amount_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Check For Resource Amount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Check For Resource Amount", FnName));
 
 	Params::BP_PlayerCharacter_C_Check_For_Resource_Amount Parms{};
 
@@ -5000,10 +4468,8 @@ void ABP_PlayerCharacter_C::Check_For_Resource_Amount(EUsableObjectResourceCostT
 
 void ABP_PlayerCharacter_C::Consume_Resource_Cost(EUsableObjectResourceCostTypes Resource_Type, int32 Amount, bool* Has_Amount_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Consume Resource Cost");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Consume Resource Cost", FnName));
 
 	Params::BP_PlayerCharacter_C_Consume_Resource_Cost Parms{};
 
@@ -5026,10 +4492,8 @@ void ABP_PlayerCharacter_C::Consume_Resource_Cost(EUsableObjectResourceCostTypes
 
 void ABP_PlayerCharacter_C::Reduce_Resource_Amount(EUsableObjectResourceCostTypes Resource_Type, int32 Amount, bool* Successful_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Reduce Resource Amount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Reduce Resource Amount", FnName));
 
 	Params::BP_PlayerCharacter_C_Reduce_Resource_Amount Parms{};
 
@@ -5050,10 +4514,8 @@ void ABP_PlayerCharacter_C::Reduce_Resource_Amount(EUsableObjectResourceCostType
 
 void ABP_PlayerCharacter_C::Set_Bleedout_State(bool Bleeding_Out_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Set Bleedout State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Bleedout State", FnName));
 
 	Params::BP_PlayerCharacter_C_Set_Bleedout_State Parms{};
 
@@ -5068,10 +4530,8 @@ void ABP_PlayerCharacter_C::Set_Bleedout_State(bool Bleeding_Out_)
 
 void ABP_PlayerCharacter_C::Kill()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Kill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Kill", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5082,10 +4542,8 @@ void ABP_PlayerCharacter_C::Kill()
 
 void ABP_PlayerCharacter_C::Play_Heavy_Land_Animation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Play Heavy Land Animation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play Heavy Land Animation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5098,10 +4556,8 @@ void ABP_PlayerCharacter_C::Play_Heavy_Land_Animation()
 
 void ABP_PlayerCharacter_C::Handle_Camera_Auto_panning(float Delta_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Handle Camera Auto-panning");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Handle Camera Auto-panning", FnName));
 
 	Params::BP_PlayerCharacter_C_Handle_Camera_Auto_panning Parms{};
 
@@ -5116,10 +4572,8 @@ void ABP_PlayerCharacter_C::Handle_Camera_Auto_panning(float Delta_Time)
 
 void ABP_PlayerCharacter_C::Audio_UpdateMovementFoley()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Audio-UpdateMovementFoley");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Audio-UpdateMovementFoley", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5130,10 +4584,8 @@ void ABP_PlayerCharacter_C::Audio_UpdateMovementFoley()
 
 void ABP_PlayerCharacter_C::OnRep_Slow_Charge_State()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnRep_Slow Charge State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_Slow Charge State", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5147,10 +4599,8 @@ void ABP_PlayerCharacter_C::OnRep_Slow_Charge_State()
 
 void ABP_PlayerCharacter_C::AddUniqueSpeedModCurve(class UCurveFloat* Curve, class FName Name_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "AddUniqueSpeedModCurve");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddUniqueSpeedModCurve", FnName));
 
 	Params::BP_PlayerCharacter_C_AddUniqueSpeedModCurve Parms{};
 
@@ -5166,10 +4616,8 @@ void ABP_PlayerCharacter_C::AddUniqueSpeedModCurve(class UCurveFloat* Curve, cla
 
 void ABP_PlayerCharacter_C::OnRep_DollyZoom()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnRep_DollyZoom");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_DollyZoom", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5183,10 +4631,8 @@ void ABP_PlayerCharacter_C::OnRep_DollyZoom()
 
 void ABP_PlayerCharacter_C::CheckAndRegisterAttackID(const struct FGuid& AttackID, bool* IDExisted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CheckAndRegisterAttackID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckAndRegisterAttackID", FnName));
 
 	Params::BP_PlayerCharacter_C_CheckAndRegisterAttackID Parms{};
 
@@ -5206,10 +4652,8 @@ void ABP_PlayerCharacter_C::CheckAndRegisterAttackID(const struct FGuid& AttackI
 
 void ABP_PlayerCharacter_C::CalcTurnRate(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CalcTurnRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalcTurnRate", FnName));
 
 	Params::BP_PlayerCharacter_C_CalcTurnRate Parms{};
 
@@ -5224,10 +4668,8 @@ void ABP_PlayerCharacter_C::CalcTurnRate(float DeltaTime)
 
 void ABP_PlayerCharacter_C::EvaluateCameraModifiers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EvaluateCameraModifiers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateCameraModifiers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5240,10 +4682,8 @@ void ABP_PlayerCharacter_C::EvaluateCameraModifiers()
 
 void ABP_PlayerCharacter_C::TurnToFaceInput(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TurnToFaceInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnToFaceInput", FnName));
 
 	Params::BP_PlayerCharacter_C_TurnToFaceInput Parms{};
 
@@ -5260,10 +4700,8 @@ void ABP_PlayerCharacter_C::TurnToFaceInput(float DeltaTime)
 
 void ABP_PlayerCharacter_C::Update_Rotation_Rate(EArchonLocomotionState Locomotion_State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Update Rotation Rate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Rotation Rate", FnName));
 
 	Params::BP_PlayerCharacter_C_Update_Rotation_Rate Parms{};
 
@@ -5274,16 +4712,14 @@ void ABP_PlayerCharacter_C::Update_Rotation_Rate(EArchonLocomotionState Locomoti
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.Get All Dynamic Materials
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*All_Dynamic_Materials                                  (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*All_Dynamic_Materials                                  (Parm, OutParm, ZeroConstructor)
 
 void ABP_PlayerCharacter_C::Get_All_Dynamic_Materials(TArray<class UMaterialInstanceDynamic*>* All_Dynamic_Materials)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Get All Dynamic Materials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get All Dynamic Materials", FnName));
 
 	Params::BP_PlayerCharacter_C_Get_All_Dynamic_Materials Parms{};
 
@@ -5301,10 +4737,8 @@ void ABP_PlayerCharacter_C::Get_All_Dynamic_Materials(TArray<class UMaterialInst
 
 void ABP_PlayerCharacter_C::SetCollisionWithMonster(bool Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetCollisionWithMonster");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCollisionWithMonster", FnName));
 
 	Params::BP_PlayerCharacter_C_SetCollisionWithMonster Parms{};
 
@@ -5315,16 +4749,14 @@ void ABP_PlayerCharacter_C::SetCollisionWithMonster(bool Enabled)
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.Get Armour
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<TSoftObjectPtr<class USkeletalMesh>>*Armour                                                 (Parm, OutParm, HasGetValueTypeHash)
+// TArray<TSoftObjectPtr<class USkeletalMesh>>*Armour                                                 (Parm, OutParm, ZeroConstructor)
 
 void ABP_PlayerCharacter_C::Get_Armour(TArray<TSoftObjectPtr<class USkeletalMesh>>* Armour)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Get Armour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Armour", FnName));
 
 	Params::BP_PlayerCharacter_C_Get_Armour Parms{};
 
@@ -5342,10 +4774,8 @@ void ABP_PlayerCharacter_C::Get_Armour(TArray<TSoftObjectPtr<class USkeletalMesh
 
 void ABP_PlayerCharacter_C::Evaluate_Camera_Conversation_Transition_Offset(float* CameraDistance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Evaluate Camera Conversation Transition Offset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate Camera Conversation Transition Offset", FnName));
 
 	Params::BP_PlayerCharacter_C_Evaluate_Camera_Conversation_Transition_Offset Parms{};
 
@@ -5365,10 +4795,8 @@ void ABP_PlayerCharacter_C::Evaluate_Camera_Conversation_Transition_Offset(float
 
 void ABP_PlayerCharacter_C::EquipWeapon(class UObject* Previous_Weapon, class UObject* Next_Weapon, class ABP_BaseArchonWeapon_C** AsBP_Base_Archon_Weapon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "EquipWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EquipWeapon", FnName));
 
 	Params::BP_PlayerCharacter_C_EquipWeapon Parms{};
 
@@ -5390,10 +4818,8 @@ void ABP_PlayerCharacter_C::EquipWeapon(class UObject* Previous_Weapon, class UO
 
 void ABP_PlayerCharacter_C::Get_Use_Cost(EUsableObjectResourceCostTypes* Resource_Type, int32* Cost)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Get Use Cost");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Use Cost", FnName));
 
 	Params::BP_PlayerCharacter_C_Get_Use_Cost Parms{};
 
@@ -5415,10 +4841,8 @@ void ABP_PlayerCharacter_C::Get_Use_Cost(EUsableObjectResourceCostTypes* Resourc
 
 void ABP_PlayerCharacter_C::Can_Use_(class APawn* Using_Pawn, bool* Usable_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Can Use?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Can Use?", FnName));
 
 	Params::BP_PlayerCharacter_C_Can_Use_ Parms{};
 
@@ -5438,10 +4862,8 @@ void ABP_PlayerCharacter_C::Can_Use_(class APawn* Using_Pawn, bool* Usable_)
 
 void ABP_PlayerCharacter_C::Can_Cancel_Use_(bool* Can_Cancel_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Can Cancel Use?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Can Cancel Use?", FnName));
 
 	Params::BP_PlayerCharacter_C_Can_Cancel_Use_ Parms{};
 
@@ -5459,10 +4881,8 @@ void ABP_PlayerCharacter_C::Can_Cancel_Use_(bool* Can_Cancel_)
 
 void ABP_PlayerCharacter_C::TryUseQuickItem(ELoadoutQuickItemSlot QuickItemIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TryUseQuickItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryUseQuickItem", FnName));
 
 	Params::BP_PlayerCharacter_C_TryUseQuickItem Parms{};
 
@@ -5479,10 +4899,8 @@ void ABP_PlayerCharacter_C::TryUseQuickItem(ELoadoutQuickItemSlot QuickItemIndex
 
 void ABP_PlayerCharacter_C::IsWeaponSheathed_(bool* WeaponSheathed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsWeaponSheathed?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsWeaponSheathed?", FnName));
 
 	Params::BP_PlayerCharacter_C_IsWeaponSheathed_ Parms{};
 
@@ -5499,14 +4917,12 @@ void ABP_PlayerCharacter_C::IsWeaponSheathed_(bool* WeaponSheathed)
 // float                                   DesiredFollowDist                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   DesiredFOV                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  CameraDistance                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float*                                  CameraFoV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float*                                  CameraFOV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PlayerCharacter_C::AdjustCameraFromPitch(float DesiredFollowDist, float DesiredFOV, float* CameraDistance, float* CameraFoV)
+void ABP_PlayerCharacter_C::AdjustCameraFromPitch(float DesiredFollowDist, float DesiredFOV, float* CameraDistance, float* CameraFOV)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "AdjustCameraFromPitch");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustCameraFromPitch", FnName));
 
 	Params::BP_PlayerCharacter_C_AdjustCameraFromPitch Parms{};
 
@@ -5518,8 +4934,8 @@ void ABP_PlayerCharacter_C::AdjustCameraFromPitch(float DesiredFollowDist, float
 	if (CameraDistance != nullptr)
 		*CameraDistance = Parms.CameraDistance;
 
-	if (CameraFoV != nullptr)
-		*CameraFoV = Parms.CameraFoV;
+	if (CameraFOV != nullptr)
+		*CameraFOV = Parms.CameraFOV;
 }
 
 
@@ -5527,15 +4943,13 @@ void ABP_PlayerCharacter_C::AdjustCameraFromPitch(float DesiredFollowDist, float
 // (Protected, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float*                                  CameraDistance                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float*                                  CameraFoV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float*                                  CameraFOV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         CameraOffset                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PlayerCharacter_C::CalculateCameraCombatValues(float* CameraDistance, float* CameraFoV, struct FVector* CameraOffset)
+void ABP_PlayerCharacter_C::CalculateCameraCombatValues(float* CameraDistance, float* CameraFOV, struct FVector* CameraOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CalculateCameraCombatValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateCameraCombatValues", FnName));
 
 	Params::BP_PlayerCharacter_C_CalculateCameraCombatValues Parms{};
 
@@ -5544,8 +4958,8 @@ void ABP_PlayerCharacter_C::CalculateCameraCombatValues(float* CameraDistance, f
 	if (CameraDistance != nullptr)
 		*CameraDistance = Parms.CameraDistance;
 
-	if (CameraFoV != nullptr)
-		*CameraFoV = Parms.CameraFoV;
+	if (CameraFOV != nullptr)
+		*CameraFOV = Parms.CameraFOV;
 
 	if (CameraOffset != nullptr)
 		*CameraOffset = std::move(Parms.CameraOffset);
@@ -5561,10 +4975,8 @@ void ABP_PlayerCharacter_C::CalculateCameraCombatValues(float* CameraDistance, f
 
 void ABP_PlayerCharacter_C::CalculateCameraSprintValues(float* CameraDistanceDelta, struct FVector* CameraOffsetDelta, float* FOVDelta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CalculateCameraSprintValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateCameraSprintValues", FnName));
 
 	Params::BP_PlayerCharacter_C_CalculateCameraSprintValues Parms{};
 
@@ -5588,10 +5000,8 @@ void ABP_PlayerCharacter_C::CalculateCameraSprintValues(float* CameraDistanceDel
 
 bool ABP_PlayerCharacter_C::CanPerformLanding_()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanPerformLanding?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanPerformLanding?", FnName));
 
 	Params::BP_PlayerCharacter_C_CanPerformLanding_ Parms{};
 
@@ -5609,10 +5019,8 @@ bool ABP_PlayerCharacter_C::CanPerformLanding_()
 
 void ABP_PlayerCharacter_C::DebugStamina(float DeltaTime, float StaminaDrainPerSecond)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DebugStamina");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugStamina", FnName));
 
 	Params::BP_PlayerCharacter_C_DebugStamina Parms{};
 
@@ -5633,10 +5041,8 @@ void ABP_PlayerCharacter_C::DebugStamina(float DeltaTime, float StaminaDrainPerS
 
 void ABP_PlayerCharacter_C::GetCameraShakeScale(float Damage, float HeavyThreshold, float MediumThreshold, float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetCameraShakeScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCameraShakeScale", FnName));
 
 	Params::BP_PlayerCharacter_C_GetCameraShakeScale Parms{};
 
@@ -5656,10 +5062,8 @@ void ABP_PlayerCharacter_C::GetCameraShakeScale(float Damage, float HeavyThresho
 
 void ABP_PlayerCharacter_C::CalculateEnableTraversal()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CalculateEnableTraversal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateEnableTraversal", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5670,10 +5074,8 @@ void ABP_PlayerCharacter_C::CalculateEnableTraversal()
 
 void ABP_PlayerCharacter_C::DisableCityPlayerCollision()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DisableCityPlayerCollision");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableCityPlayerCollision", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5684,26 +5086,22 @@ void ABP_PlayerCharacter_C::DisableCityPlayerCollision()
 
 void ABP_PlayerCharacter_C::RecoverFromEdgeFall()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "RecoverFromEdgeFall");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RecoverFromEdgeFall", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.BlueprintGatherAssetReferences
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FAppearanceAssetReference>ReturnValue                                            (Parm, OutParm, ReturnParm, HasGetValueTypeHash)
+// TArray<struct FAppearanceAssetReference>ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm)
 
 TArray<struct FAppearanceAssetReference> ABP_PlayerCharacter_C::BlueprintGatherAssetReferences()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "BlueprintGatherAssetReferences");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintGatherAssetReferences", FnName));
 
 	Params::BP_PlayerCharacter_C_BlueprintGatherAssetReferences Parms{};
 
@@ -5716,14 +5114,12 @@ TArray<struct FAppearanceAssetReference> ABP_PlayerCharacter_C::BlueprintGatherA
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.BlueprintGatherStringData
 // (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FAppearanceStringData>    ReturnValue                                            (Parm, OutParm, ReturnParm, HasGetValueTypeHash)
+// TArray<struct FAppearanceStringData>    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm)
 
 TArray<struct FAppearanceStringData> ABP_PlayerCharacter_C::BlueprintGatherStringData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "BlueprintGatherStringData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintGatherStringData", FnName));
 
 	Params::BP_PlayerCharacter_C_BlueprintGatherStringData Parms{};
 
@@ -5741,10 +5137,8 @@ TArray<struct FAppearanceStringData> ABP_PlayerCharacter_C::BlueprintGatherStrin
 
 void ABP_PlayerCharacter_C::LogAppearanceLoadingError(class FName Key, TSoftObjectPtr<class UObject> AssetID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "LogAppearanceLoadingError");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LogAppearanceLoadingError", FnName));
 
 	Params::BP_PlayerCharacter_C_LogAppearanceLoadingError Parms{};
 
@@ -5764,10 +5158,8 @@ void ABP_PlayerCharacter_C::LogAppearanceLoadingError(class FName Key, TSoftObje
 
 void ABP_PlayerCharacter_C::LogAppearanceCastError(class FName Key, TSoftObjectPtr<class UObject> AssetID, const class FString& Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "LogAppearanceCastError");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LogAppearanceCastError", FnName));
 
 	Params::BP_PlayerCharacter_C_LogAppearanceCastError Parms{};
 
@@ -5784,10 +5176,8 @@ void ABP_PlayerCharacter_C::LogAppearanceCastError(class FName Key, TSoftObjectP
 
 void ABP_PlayerCharacter_C::SetupComponentsForHighlight()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetupComponentsForHighlight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupComponentsForHighlight", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5798,10 +5188,8 @@ void ABP_PlayerCharacter_C::SetupComponentsForHighlight()
 
 void ABP_PlayerCharacter_C::PlayPlantedTurnAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "PlayPlantedTurnAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayPlantedTurnAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5812,14 +5200,12 @@ void ABP_PlayerCharacter_C::PlayPlantedTurnAnimation()
 // Parameters:
 // float*                                  CameraDistance                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         Camera_Offset                                          (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float*                                  CameraFoV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float*                                  CameraFOV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PlayerCharacter_C::CalculateCameraCityValues(float* CameraDistance, struct FVector* Camera_Offset, float* CameraFoV)
+void ABP_PlayerCharacter_C::CalculateCameraCityValues(float* CameraDistance, struct FVector* Camera_Offset, float* CameraFOV)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CalculateCameraCityValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateCameraCityValues", FnName));
 
 	Params::BP_PlayerCharacter_C_CalculateCameraCityValues Parms{};
 
@@ -5831,8 +5217,8 @@ void ABP_PlayerCharacter_C::CalculateCameraCityValues(float* CameraDistance, str
 	if (Camera_Offset != nullptr)
 		*Camera_Offset = std::move(Parms.Camera_Offset);
 
-	if (CameraFoV != nullptr)
-		*CameraFoV = Parms.CameraFoV;
+	if (CameraFOV != nullptr)
+		*CameraFOV = Parms.CameraFOV;
 }
 
 
@@ -5841,10 +5227,8 @@ void ABP_PlayerCharacter_C::CalculateCameraCityValues(float* CameraDistance, str
 
 void ABP_PlayerCharacter_C::DisableAnimationOnDedicatedServer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DisableAnimationOnDedicatedServer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableAnimationOnDedicatedServer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -5857,10 +5241,8 @@ void ABP_PlayerCharacter_C::DisableAnimationOnDedicatedServer()
 
 float ABP_PlayerCharacter_C::GetAttackTargetScore()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetAttackTargetScore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAttackTargetScore", FnName));
 
 	Params::BP_PlayerCharacter_C_GetAttackTargetScore Parms{};
 
@@ -5878,10 +5260,8 @@ float ABP_PlayerCharacter_C::GetAttackTargetScore()
 
 void ABP_PlayerCharacter_C::UpdateStatusEffects(ECityExecFilter Where, ERemoteExecFilter Whom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UpdateStatusEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateStatusEffects", FnName));
 
 	Params::BP_PlayerCharacter_C_UpdateStatusEffects Parms{};
 
@@ -5899,14 +5279,12 @@ void ABP_PlayerCharacter_C::UpdateStatusEffects(ECityExecFilter Where, ERemoteEx
 // struct FVector*                         CameraOffest                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         CameraOffsetNoLag                                      (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         CameraTargetOffset                                     (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float*                                  CameraFoV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float*                                  CameraFOV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void ABP_PlayerCharacter_C::CalculateCameraNotifyValues(float* CameraDistance, struct FVector* CameraOffest, struct FVector* CameraOffsetNoLag, struct FVector* CameraTargetOffset, float* CameraFoV)
+void ABP_PlayerCharacter_C::CalculateCameraNotifyValues(float* CameraDistance, struct FVector* CameraOffest, struct FVector* CameraOffsetNoLag, struct FVector* CameraTargetOffset, float* CameraFOV)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CalculateCameraNotifyValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateCameraNotifyValues", FnName));
 
 	Params::BP_PlayerCharacter_C_CalculateCameraNotifyValues Parms{};
 
@@ -5924,8 +5302,8 @@ void ABP_PlayerCharacter_C::CalculateCameraNotifyValues(float* CameraDistance, s
 	if (CameraTargetOffset != nullptr)
 		*CameraTargetOffset = std::move(Parms.CameraTargetOffset);
 
-	if (CameraFoV != nullptr)
-		*CameraFoV = Parms.CameraFoV;
+	if (CameraFOV != nullptr)
+		*CameraFOV = Parms.CameraFOV;
 }
 
 
@@ -5945,10 +5323,8 @@ void ABP_PlayerCharacter_C::CalculateCameraNotifyValues(float* CameraDistance, s
 
 void ABP_PlayerCharacter_C::ClampControllerInput(bool IsMouse, bool Clamp, float AxisInput, float InputFactor, float MinClamp, float MaxClamp, float Sensitivity, float MinSensitivity, float MaxSensitivity, float* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ClampControllerInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClampControllerInput", FnName));
 
 	Params::BP_PlayerCharacter_C_ClampControllerInput Parms{};
 
@@ -5976,10 +5352,8 @@ void ABP_PlayerCharacter_C::ClampControllerInput(bool IsMouse, bool Clamp, float
 
 void ABP_PlayerCharacter_C::SetPonyTailProperties(class USkeletalMesh* hair_mesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetPonyTailProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPonyTailProperties", FnName));
 
 	Params::BP_PlayerCharacter_C_SetPonyTailProperties Parms{};
 
@@ -5994,10 +5368,8 @@ void ABP_PlayerCharacter_C::SetPonyTailProperties(class USkeletalMesh* hair_mesh
 
 void ABP_PlayerCharacter_C::OnRep_AudioIsLocalPlayer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnRep_AudioIsLocalPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_AudioIsLocalPlayer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6012,10 +5384,8 @@ void ABP_PlayerCharacter_C::OnRep_AudioIsLocalPlayer()
 
 void ABP_PlayerCharacter_C::AdjustRotationRateFromMovementMode(EMovementMode NewMovementMode, EMovementMode EqualTo, float Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "AdjustRotationRateFromMovementMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustRotationRateFromMovementMode", FnName));
 
 	Params::BP_PlayerCharacter_C_AdjustRotationRateFromMovementMode Parms{};
 
@@ -6034,10 +5404,8 @@ void ABP_PlayerCharacter_C::AdjustRotationRateFromMovementMode(EMovementMode New
 
 void ABP_PlayerCharacter_C::GetLookAtTarget(struct FVector* LookAtTarget_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetLookAtTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLookAtTarget", FnName));
 
 	Params::BP_PlayerCharacter_C_GetLookAtTarget Parms{};
 
@@ -6055,10 +5423,8 @@ void ABP_PlayerCharacter_C::GetLookAtTarget(struct FVector* LookAtTarget_0)
 
 void ABP_PlayerCharacter_C::UpdateLookAt(const struct FVector& LookAtTarget_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UpdateLookAt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateLookAt", FnName));
 
 	Params::BP_PlayerCharacter_C_UpdateLookAt Parms{};
 
@@ -6073,10 +5439,8 @@ void ABP_PlayerCharacter_C::UpdateLookAt(const struct FVector& LookAtTarget_0)
 
 void ABP_PlayerCharacter_C::OnRep_LookAtTarget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnRep_LookAtTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_LookAtTarget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6090,10 +5454,8 @@ void ABP_PlayerCharacter_C::OnRep_LookAtTarget()
 
 void ABP_PlayerCharacter_C::ApplyHitFVX(struct FGameplayTagContainer& Tags_0, const struct FGameplayEffectContextHandle& EffectContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ApplyHitFVX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyHitFVX", FnName));
 
 	Params::BP_PlayerCharacter_C_ApplyHitFVX Parms{};
 
@@ -6114,10 +5476,8 @@ void ABP_PlayerCharacter_C::ApplyHitFVX(struct FGameplayTagContainer& Tags_0, co
 
 void ABP_PlayerCharacter_C::SetInStaminaThresholdRecoveryMaxDesiredLocoState(bool Enabled, EArchonLocomotionState MaxDesiredLocoState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetInStaminaThresholdRecoveryMaxDesiredLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInStaminaThresholdRecoveryMaxDesiredLocoState", FnName));
 
 	Params::BP_PlayerCharacter_C_SetInStaminaThresholdRecoveryMaxDesiredLocoState Parms{};
 
@@ -6135,10 +5495,8 @@ void ABP_PlayerCharacter_C::SetInStaminaThresholdRecoveryMaxDesiredLocoState(boo
 
 void ABP_PlayerCharacter_C::IsCity(bool* IsCity_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsCity", FnName));
 
 	Params::BP_PlayerCharacter_C_IsCity Parms{};
 
@@ -6154,10 +5512,8 @@ void ABP_PlayerCharacter_C::IsCity(bool* IsCity_0)
 
 void ABP_PlayerCharacter_C::ResetMontagePlayRate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ResetMontagePlayRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetMontagePlayRate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6177,10 +5533,8 @@ void ABP_PlayerCharacter_C::ResetMontagePlayRate()
 
 struct FDamageEventData ABP_PlayerCharacter_C::OnPreMitigateOutgoingDamageBP(class AActor* DamageTaker, const struct FDamageEventData& DamageEventData, const struct FGameplayTagContainer& DamageEventTags, bool bHasHitResult, const struct FHitResult& HitResult, bool* bOverrideDamageData, struct FGameplayTagContainer* OutDamageEventTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnPreMitigateOutgoingDamageBP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreMitigateOutgoingDamageBP", FnName));
 
 	Params::BP_PlayerCharacter_C_OnPreMitigateOutgoingDamageBP Parms{};
 
@@ -6207,10 +5561,8 @@ struct FDamageEventData ABP_PlayerCharacter_C::OnPreMitigateOutgoingDamageBP(cla
 
 void ABP_PlayerCharacter_C::OnRep_EmpoweredWeaponEffectRequestCount()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnRep_EmpoweredWeaponEffectRequestCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_EmpoweredWeaponEffectRequestCount", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6223,10 +5575,8 @@ void ABP_PlayerCharacter_C::OnRep_EmpoweredWeaponEffectRequestCount()
 
 void ABP_PlayerCharacter_C::OnAboutToDieBP(bool* PreventDeath)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnAboutToDieBP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAboutToDieBP", FnName));
 
 	Params::BP_PlayerCharacter_C_OnAboutToDieBP Parms{};
 
@@ -6246,10 +5596,8 @@ void ABP_PlayerCharacter_C::OnAboutToDieBP(bool* PreventDeath)
 
 void ABP_PlayerCharacter_C::UpdateLanternHold(ECityExecFilter Where, ERemoteExecFilter Whom, bool Force_Activation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UpdateLanternHold");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateLanternHold", FnName));
 
 	Params::BP_PlayerCharacter_C_UpdateLanternHold Parms{};
 
@@ -6275,10 +5623,8 @@ void ABP_PlayerCharacter_C::UpdateLanternHold(ECityExecFilter Where, ERemoteExec
 
 struct FDamageEventData ABP_PlayerCharacter_C::OnPreMitigateDamageBP(class AActor* DamageGiver, const struct FDamageEventData& DamageEventData, const struct FGameplayTagContainer& DamageEventTags, bool bHasHitResult, const struct FHitResult& HitResult, bool* bOverrideDamageData, struct FGameplayTagContainer* OutDamageEventTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnPreMitigateDamageBP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreMitigateDamageBP", FnName));
 
 	Params::BP_PlayerCharacter_C_OnPreMitigateDamageBP Parms{};
 
@@ -6305,10 +5651,8 @@ struct FDamageEventData ABP_PlayerCharacter_C::OnPreMitigateDamageBP(class AActo
 
 void ABP_PlayerCharacter_C::UpdateCombatAudio()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "UpdateCombatAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCombatAudio", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6319,10 +5663,8 @@ void ABP_PlayerCharacter_C::UpdateCombatAudio()
 
 void ABP_PlayerCharacter_C::OnRep_CinematicState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnRep_CinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CinematicState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6335,10 +5677,8 @@ void ABP_PlayerCharacter_C::OnRep_CinematicState()
 
 void ABP_PlayerCharacter_C::CanSprint(bool* CanSprint_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanSprint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanSprint", FnName));
 
 	Params::BP_PlayerCharacter_C_CanSprint Parms{};
 
@@ -6356,10 +5696,8 @@ void ABP_PlayerCharacter_C::CanSprint(bool* CanSprint_0)
 
 void ABP_PlayerCharacter_C::IsAbilityActive(bool* Active)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsAbilityActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsAbilityActive", FnName));
 
 	Params::BP_PlayerCharacter_C_IsAbilityActive Parms{};
 
@@ -6371,14 +5709,12 @@ void ABP_PlayerCharacter_C::IsAbilityActive(bool* Active)
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.DeactivateComponentsInCity
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void ABP_PlayerCharacter_C::DeactivateComponentsInCity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DeactivateComponentsInCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateComponentsInCity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6394,10 +5730,8 @@ void ABP_PlayerCharacter_C::DeactivateComponentsInCity()
 
 void ABP_PlayerCharacter_C::HandlePostMitigationDealtDamage(class AActor* DamageTaker, struct FPostMitigationDamageSummary& DamageSummary, struct FGameplayTagContainer& DamageTags, struct FGameplayEffectContextHandle& Context)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandlePostMitigationDealtDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePostMitigationDealtDamage", FnName));
 
 	Params::BP_PlayerCharacter_C_HandlePostMitigationDealtDamage Parms{};
 
@@ -6423,10 +5757,8 @@ void ABP_PlayerCharacter_C::HandlePostMitigationDealtDamage(class AActor* Damage
 
 void ABP_PlayerCharacter_C::CalculateCameraCombatSprintValues(float* CameraDistanceDelta, struct FVector* CameraOffsetDelta, float* FOVDelta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CalculateCameraCombatSprintValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateCameraCombatSprintValues", FnName));
 
 	Params::BP_PlayerCharacter_C_CalculateCameraCombatSprintValues Parms{};
 
@@ -6452,10 +5784,8 @@ void ABP_PlayerCharacter_C::CalculateCameraCombatSprintValues(float* CameraDista
 
 float ABP_PlayerCharacter_C::MapInputDeltaToRange(float RangeA, float RangeB)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "MapInputDeltaToRange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MapInputDeltaToRange", FnName));
 
 	Params::BP_PlayerCharacter_C_MapInputDeltaToRange Parms{};
 
@@ -6477,10 +5807,8 @@ float ABP_PlayerCharacter_C::MapInputDeltaToRange(float RangeA, float RangeB)
 
 void ABP_PlayerCharacter_C::CalculateCameraCitySprintValues(float* CameraDistanceDelta, struct FVector* CameraOffsetDelta, float* FOVDelta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CalculateCameraCitySprintValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateCameraCitySprintValues", FnName));
 
 	Params::BP_PlayerCharacter_C_CalculateCameraCitySprintValues Parms{};
 
@@ -6504,10 +5832,8 @@ void ABP_PlayerCharacter_C::CalculateCameraCitySprintValues(float* CameraDistanc
 
 bool ABP_PlayerCharacter_C::CanEnableFollowCamera()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanEnableFollowCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanEnableFollowCamera", FnName));
 
 	Params::BP_PlayerCharacter_C_CanEnableFollowCamera Parms{};
 
@@ -6524,10 +5850,8 @@ bool ABP_PlayerCharacter_C::CanEnableFollowCamera()
 
 void ABP_PlayerCharacter_C::HandleForceFeedback(const struct FGameplayTagContainer& DamageType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HandleForceFeedback");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleForceFeedback", FnName));
 
 	Params::BP_PlayerCharacter_C_HandleForceFeedback Parms{};
 
@@ -6545,10 +5869,8 @@ void ABP_PlayerCharacter_C::HandleForceFeedback(const struct FGameplayTagContain
 
 void ABP_PlayerCharacter_C::GetForceFeedbackEffect(const struct FGameplayTagContainer& DamageType, class UForceFeedbackEffect** RumbleEffect)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetForceFeedbackEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetForceFeedbackEffect", FnName));
 
 	Params::BP_PlayerCharacter_C_GetForceFeedbackEffect Parms{};
 
@@ -6568,10 +5890,8 @@ void ABP_PlayerCharacter_C::GetForceFeedbackEffect(const struct FGameplayTagCont
 
 void ABP_PlayerCharacter_C::CameraNeedsUpdate(bool* Update)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CameraNeedsUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CameraNeedsUpdate", FnName));
 
 	Params::BP_PlayerCharacter_C_CameraNeedsUpdate Parms{};
 
@@ -6589,10 +5909,8 @@ void ABP_PlayerCharacter_C::CameraNeedsUpdate(bool* Update)
 
 bool ABP_PlayerCharacter_C::HasPlayerMoved()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HasPlayerMoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasPlayerMoved", FnName));
 
 	Params::BP_PlayerCharacter_C_HasPlayerMoved Parms{};
 
@@ -6610,10 +5928,8 @@ bool ABP_PlayerCharacter_C::HasPlayerMoved()
 
 void ABP_PlayerCharacter_C::AdjustInputToMatchSlideDirection(const struct FVector& Input, struct FVector* Adjusted_Input)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "AdjustInputToMatchSlideDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustInputToMatchSlideDirection", FnName));
 
 	Params::BP_PlayerCharacter_C_AdjustInputToMatchSlideDirection Parms{};
 
@@ -6633,10 +5949,8 @@ void ABP_PlayerCharacter_C::AdjustInputToMatchSlideDirection(const struct FVecto
 
 void ABP_PlayerCharacter_C::IdleWaterVFX(EPlayerStatesDefault PlayerState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IdleWaterVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IdleWaterVFX", FnName));
 
 	Params::BP_PlayerCharacter_C_IdleWaterVFX Parms{};
 
@@ -6653,10 +5967,8 @@ void ABP_PlayerCharacter_C::IdleWaterVFX(EPlayerStatesDefault PlayerState_0)
 
 bool ABP_PlayerCharacter_C::OverrideDodge()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OverrideDodge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverrideDodge", FnName));
 
 	Params::BP_PlayerCharacter_C_OverrideDodge Parms{};
 
@@ -6671,10 +5983,8 @@ bool ABP_PlayerCharacter_C::OverrideDodge()
 
 void ABP_PlayerCharacter_C::SetLastValidPlayerTransform()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetLastValidPlayerTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLastValidPlayerTransform", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6688,10 +5998,8 @@ void ABP_PlayerCharacter_C::SetLastValidPlayerTransform()
 
 void ABP_PlayerCharacter_C::FindTeleportTransform(const struct FTransform& TransformToTest, struct FTransform* TeleportTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "FindTeleportTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindTeleportTransform", FnName));
 
 	Params::BP_PlayerCharacter_C_FindTeleportTransform Parms{};
 
@@ -6709,24 +6017,20 @@ void ABP_PlayerCharacter_C::FindTeleportTransform(const struct FTransform& Trans
 
 void ABP_PlayerCharacter_C::SetFieldOfViewFromUserSettings()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetFieldOfViewFromUserSettings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFieldOfViewFromUserSettings", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.DeactivateComponentsInIsland
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void ABP_PlayerCharacter_C::DeactivateComponentsInIsland()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DeactivateComponentsInIsland");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateComponentsInIsland", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6737,10 +6041,8 @@ void ABP_PlayerCharacter_C::DeactivateComponentsInIsland()
 
 void ABP_PlayerCharacter_C::DebugJump()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "DebugJump");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugJump", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6754,10 +6056,8 @@ void ABP_PlayerCharacter_C::DebugJump()
 
 bool ABP_PlayerCharacter_C::TryTeleportFromFall(struct FVector* Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "TryTeleportFromFall");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryTeleportFromFall", FnName));
 
 	Params::BP_PlayerCharacter_C_TryTeleportFromFall Parms{};
 
@@ -6775,10 +6075,8 @@ bool ABP_PlayerCharacter_C::TryTeleportFromFall(struct FVector* Location)
 
 void ABP_PlayerCharacter_C::ResetDefaultCameraRotation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ResetDefaultCameraRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetDefaultCameraRotation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6791,10 +6089,8 @@ void ABP_PlayerCharacter_C::ResetDefaultCameraRotation()
 
 void ABP_PlayerCharacter_C::ResetLockOnCameraRotation(bool* IsLockOnValid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ResetLockOnCameraRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetLockOnCameraRotation", FnName));
 
 	Params::BP_PlayerCharacter_C_ResetLockOnCameraRotation Parms{};
 
@@ -6806,17 +6102,15 @@ void ABP_PlayerCharacter_C::ResetLockOnCameraRotation(bool* IsLockOnValid)
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.SetCustomDepthStencil
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    ToggleCustomDepth                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // int32                                   SetStencilValue                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABP_PlayerCharacter_C::SetCustomDepthStencil(bool ToggleCustomDepth, int32 SetStencilValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetCustomDepthStencil");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCustomDepthStencil", FnName));
 
 	Params::BP_PlayerCharacter_C_SetCustomDepthStencil Parms{};
 
@@ -6834,10 +6128,8 @@ void ABP_PlayerCharacter_C::SetCustomDepthStencil(bool ToggleCustomDepth, int32 
 
 void ABP_PlayerCharacter_C::HACK_ShowExplorationNonPartyMarkers(class ABPGS_ArchonExploration_GameState_C* GameState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HACK_ShowExplorationNonPartyMarkers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HACK_ShowExplorationNonPartyMarkers", FnName));
 
 	Params::BP_PlayerCharacter_C_HACK_ShowExplorationNonPartyMarkers Parms{};
 
@@ -6852,10 +6144,8 @@ void ABP_PlayerCharacter_C::HACK_ShowExplorationNonPartyMarkers(class ABPGS_Arch
 
 void ABP_PlayerCharacter_C::SetCameraDistanceScaleFromUserSettings()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetCameraDistanceScaleFromUserSettings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCameraDistanceScaleFromUserSettings", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -6868,10 +6158,8 @@ void ABP_PlayerCharacter_C::SetCameraDistanceScaleFromUserSettings()
 
 void ABP_PlayerCharacter_C::GetDefaultWarpSmoothing(float* Smoothing)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetDefaultWarpSmoothing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultWarpSmoothing", FnName));
 
 	Params::BP_PlayerCharacter_C_GetDefaultWarpSmoothing Parms{};
 
@@ -6890,10 +6178,8 @@ void ABP_PlayerCharacter_C::GetDefaultWarpSmoothing(float* Smoothing)
 
 void ABP_PlayerCharacter_C::CanUseQuickSlotItem(bool CanUseInBleedout, bool* CanUse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanUseQuickSlotItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanUseQuickSlotItem", FnName));
 
 	Params::BP_PlayerCharacter_C_CanUseQuickSlotItem Parms{};
 
@@ -6913,10 +6199,8 @@ void ABP_PlayerCharacter_C::CanUseQuickSlotItem(bool CanUseInBleedout, bool* Can
 
 void ABP_PlayerCharacter_C::GetOwnedWeapon(class AArchonWeapon** Weapon_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetOwnedWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetOwnedWeapon", FnName));
 
 	Params::BP_PlayerCharacter_C_GetOwnedWeapon Parms{};
 
@@ -6935,10 +6219,8 @@ void ABP_PlayerCharacter_C::GetOwnedWeapon(class AArchonWeapon** Weapon_0)
 
 void ABP_PlayerCharacter_C::GetDPAttachState(Edp_weapon_attach_states_enum* AttachState, Edp_weapon_attach_states_enum* OverrideAttachState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetDPAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDPAttachState", FnName));
 
 	Params::BP_PlayerCharacter_C_GetDPAttachState Parms{};
 
@@ -6959,10 +6241,8 @@ void ABP_PlayerCharacter_C::GetDPAttachState(Edp_weapon_attach_states_enum* Atta
 
 void ABP_PlayerCharacter_C::GetIsJumping(bool* Is_Jumping__0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsJumping", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsJumping Parms{};
 
@@ -6983,10 +6263,8 @@ void ABP_PlayerCharacter_C::GetIsJumping(bool* Is_Jumping__0)
 
 void ABP_PlayerCharacter_C::ConsumeStamina(float StaminaCost, EConsumeStaminaReason Reason, bool RestrictedByStaminaAmount_, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ConsumeStamina");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConsumeStamina", FnName));
 
 	Params::BP_PlayerCharacter_C_ConsumeStamina Parms{};
 
@@ -7008,10 +6286,8 @@ void ABP_PlayerCharacter_C::ConsumeStamina(float StaminaCost, EConsumeStaminaRea
 
 void ABP_PlayerCharacter_C::OnGameModeStartEvent(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnGameModeStartEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameModeStartEvent", FnName));
 
 	Params::BP_PlayerCharacter_C_OnGameModeStartEvent Parms{};
 
@@ -7029,10 +6305,8 @@ void ABP_PlayerCharacter_C::OnGameModeStartEvent(bool* Success)
 
 void ABP_PlayerCharacter_C::GetIsFalling(bool* Is_Falling_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsFalling");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsFalling", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsFalling Parms{};
 
@@ -7050,10 +6324,8 @@ void ABP_PlayerCharacter_C::GetIsFalling(bool* Is_Falling_)
 
 void ABP_PlayerCharacter_C::GetIsInSlowChargeState(bool* Is_slow_charging_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsInSlowChargeState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInSlowChargeState", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsInSlowChargeState Parms{};
 
@@ -7071,10 +6343,8 @@ void ABP_PlayerCharacter_C::GetIsInSlowChargeState(bool* Is_slow_charging_)
 
 void ABP_PlayerCharacter_C::GetIsInStaminaThresholdRecoveryPeriod(bool* Is_in_stamina_threshold_recovery_period_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsInStaminaThresholdRecoveryPeriod");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInStaminaThresholdRecoveryPeriod", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsInStaminaThresholdRecoveryPeriod Parms{};
 
@@ -7092,10 +6362,8 @@ void ABP_PlayerCharacter_C::GetIsInStaminaThresholdRecoveryPeriod(bool* Is_in_st
 
 void ABP_PlayerCharacter_C::GetIsSheathed(bool* Weapon_Sheathed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsSheathed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsSheathed", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsSheathed Parms{};
 
@@ -7114,10 +6382,8 @@ void ABP_PlayerCharacter_C::GetIsSheathed(bool* Weapon_Sheathed)
 
 void ABP_PlayerCharacter_C::GetPlayerStats(float* Current_Health_0, float* Current_Stamina)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetPlayerStats");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerStats", FnName));
 
 	Params::BP_PlayerCharacter_C_GetPlayerStats Parms{};
 
@@ -7138,10 +6404,8 @@ void ABP_PlayerCharacter_C::GetPlayerStats(float* Current_Health_0, float* Curre
 
 void ABP_PlayerCharacter_C::GetClientUsedMouse(bool* ClientUsedMouse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetClientUsedMouse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClientUsedMouse", FnName));
 
 	Params::BP_PlayerCharacter_C_GetClientUsedMouse Parms{};
 
@@ -7159,10 +6423,8 @@ void ABP_PlayerCharacter_C::GetClientUsedMouse(bool* ClientUsedMouse)
 
 void ABP_PlayerCharacter_C::GetClientUsedGamePad(bool* ClientUsedGamePad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetClientUsedGamePad");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClientUsedGamePad", FnName));
 
 	Params::BP_PlayerCharacter_C_GetClientUsedGamePad Parms{};
 
@@ -7174,16 +6436,14 @@ void ABP_PlayerCharacter_C::GetClientUsedGamePad(bool* ClientUsedGamePad)
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.GatherStringDataInterface
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FAppearanceStringData>*   AssetData                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FAppearanceStringData>*   AssetData                                              (Parm, OutParm, ZeroConstructor)
 
 void ABP_PlayerCharacter_C::GatherStringDataInterface(TArray<struct FAppearanceStringData>* AssetData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GatherStringDataInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GatherStringDataInterface", FnName));
 
 	Params::BP_PlayerCharacter_C_GatherStringDataInterface Parms{};
 
@@ -7201,10 +6461,8 @@ void ABP_PlayerCharacter_C::GatherStringDataInterface(TArray<struct FAppearanceS
 
 void ABP_PlayerCharacter_C::GetNamePlate(class UWidgetComponent** Nameplate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetNamePlate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNamePlate", FnName));
 
 	Params::BP_PlayerCharacter_C_GetNamePlate Parms{};
 
@@ -7222,10 +6480,8 @@ void ABP_PlayerCharacter_C::GetNamePlate(class UWidgetComponent** Nameplate)
 
 void ABP_PlayerCharacter_C::GetBleedOutTimer(struct FTimerHandle* BleedOutTImer_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetBleedOutTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedOutTimer", FnName));
 
 	Params::BP_PlayerCharacter_C_GetBleedOutTimer Parms{};
 
@@ -7243,10 +6499,8 @@ void ABP_PlayerCharacter_C::GetBleedOutTimer(struct FTimerHandle* BleedOutTImer_
 
 void ABP_PlayerCharacter_C::GetReviveHealthThreshold(float* ReviveHealthThreshold_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetReviveHealthThreshold");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetReviveHealthThreshold", FnName));
 
 	Params::BP_PlayerCharacter_C_GetReviveHealthThreshold Parms{};
 
@@ -7264,10 +6518,8 @@ void ABP_PlayerCharacter_C::GetReviveHealthThreshold(float* ReviveHealthThreshol
 
 void ABP_PlayerCharacter_C::GetCurrentHealth(float* CurrentHealth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetCurrentHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentHealth", FnName));
 
 	Params::BP_PlayerCharacter_C_GetCurrentHealth Parms{};
 
@@ -7285,10 +6537,8 @@ void ABP_PlayerCharacter_C::GetCurrentHealth(float* CurrentHealth)
 
 void ABP_PlayerCharacter_C::GetBleedOutState(bool* BleedoutState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetBleedOutState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedOutState", FnName));
 
 	Params::BP_PlayerCharacter_C_GetBleedOutState Parms{};
 
@@ -7306,10 +6556,8 @@ void ABP_PlayerCharacter_C::GetBleedOutState(bool* BleedoutState_0)
 
 void ABP_PlayerCharacter_C::GetIsDying(bool* IsDying_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsDying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsDying", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsDying Parms{};
 
@@ -7327,10 +6575,8 @@ void ABP_PlayerCharacter_C::GetIsDying(bool* IsDying_0)
 
 void ABP_PlayerCharacter_C::GetFollowCamera(class UCameraComponent** FollowCamera_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetFollowCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFollowCamera", FnName));
 
 	Params::BP_PlayerCharacter_C_GetFollowCamera Parms{};
 
@@ -7348,10 +6594,8 @@ void ABP_PlayerCharacter_C::GetFollowCamera(class UCameraComponent** FollowCamer
 
 void ABP_PlayerCharacter_C::GetSkeletalMeshComponent(class USkeletalMeshComponent** SkeletalMeshComp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetSkeletalMeshComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSkeletalMeshComponent", FnName));
 
 	Params::BP_PlayerCharacter_C_GetSkeletalMeshComponent Parms{};
 
@@ -7363,16 +6607,14 @@ void ABP_PlayerCharacter_C::GetSkeletalMeshComponent(class USkeletalMeshComponen
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.GetWeaponMesh
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class USkeletalMeshComponent*>*  Mesh_0                                                 (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class USkeletalMeshComponent*>*  Mesh_0                                                 (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void ABP_PlayerCharacter_C::GetWeaponMesh(TArray<class USkeletalMeshComponent*>* Mesh_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetWeaponMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponMesh", FnName));
 
 	Params::BP_PlayerCharacter_C_GetWeaponMesh Parms{};
 
@@ -7390,10 +6632,8 @@ void ABP_PlayerCharacter_C::GetWeaponMesh(TArray<class USkeletalMeshComponent*>*
 
 void ABP_PlayerCharacter_C::GetHairSlotComponent(class USkeletalMeshComponent** HairSlotComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetHairSlotComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHairSlotComponent", FnName));
 
 	Params::BP_PlayerCharacter_C_GetHairSlotComponent Parms{};
 
@@ -7411,10 +6651,8 @@ void ABP_PlayerCharacter_C::GetHairSlotComponent(class USkeletalMeshComponent** 
 
 void ABP_PlayerCharacter_C::GetBodyType(ECharacterBodyType* BodyType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetBodyType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBodyType", FnName));
 
 	Params::BP_PlayerCharacter_C_GetBodyType Parms{};
 
@@ -7432,10 +6670,8 @@ void ABP_PlayerCharacter_C::GetBodyType(ECharacterBodyType* BodyType_0)
 
 void ABP_PlayerCharacter_C::GetLantern(class AArchonLantern** Lantern_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetLantern");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLantern", FnName));
 
 	Params::BP_PlayerCharacter_C_GetLantern Parms{};
 
@@ -7453,10 +6689,8 @@ void ABP_PlayerCharacter_C::GetLantern(class AArchonLantern** Lantern_0)
 
 void ABP_PlayerCharacter_C::GetHeadSlotComponent_(class USkeletalMeshComponent** Head_Slot_Component)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetHeadSlotComponent ");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHeadSlotComponent ", FnName));
 
 	Params::BP_PlayerCharacter_C_GetHeadSlotComponent_ Parms{};
 
@@ -7475,10 +6709,8 @@ void ABP_PlayerCharacter_C::GetHeadSlotComponent_(class USkeletalMeshComponent**
 
 void ABP_PlayerCharacter_C::SetCollisionWithDestructible(bool Enabled, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetCollisionWithDestructible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCollisionWithDestructible", FnName));
 
 	Params::BP_PlayerCharacter_C_SetCollisionWithDestructible Parms{};
 
@@ -7498,10 +6730,8 @@ void ABP_PlayerCharacter_C::SetCollisionWithDestructible(bool Enabled, bool* Ret
 
 void ABP_PlayerCharacter_C::GetAbilitySystemComponent(class UAbilitySystemComponent** AbilitySystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetAbilitySystemComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAbilitySystemComponent", FnName));
 
 	Params::BP_PlayerCharacter_C_GetAbilitySystemComponent Parms{};
 
@@ -7519,10 +6749,8 @@ void ABP_PlayerCharacter_C::GetAbilitySystemComponent(class UAbilitySystemCompon
 
 void ABP_PlayerCharacter_C::GetBleedoutLevel(int32* Level)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetBleedoutLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedoutLevel", FnName));
 
 	Params::BP_PlayerCharacter_C_GetBleedoutLevel Parms{};
 
@@ -7534,16 +6762,14 @@ void ABP_PlayerCharacter_C::GetBleedoutLevel(int32* Level)
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.GetDynamicMaterials
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*DynamicMaterials                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*DynamicMaterials                                       (Parm, OutParm, ZeroConstructor)
 
 void ABP_PlayerCharacter_C::GetDynamicMaterials(TArray<class UMaterialInstanceDynamic*>* DynamicMaterials)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetDynamicMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDynamicMaterials", FnName));
 
 	Params::BP_PlayerCharacter_C_GetDynamicMaterials Parms{};
 
@@ -7561,10 +6787,8 @@ void ABP_PlayerCharacter_C::GetDynamicMaterials(TArray<class UMaterialInstanceDy
 
 void ABP_PlayerCharacter_C::IsInteracting(bool* Interacting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsInteracting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInteracting", FnName));
 
 	Params::BP_PlayerCharacter_C_IsInteracting Parms{};
 
@@ -7582,10 +6806,8 @@ void ABP_PlayerCharacter_C::IsInteracting(bool* Interacting)
 
 void ABP_PlayerCharacter_C::GetCombatComponent(class UArchonCombatComponent** CombatComponent_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetCombatComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCombatComponent", FnName));
 
 	Params::BP_PlayerCharacter_C_GetCombatComponent Parms{};
 
@@ -7603,10 +6825,8 @@ void ABP_PlayerCharacter_C::GetCombatComponent(class UArchonCombatComponent** Co
 
 void ABP_PlayerCharacter_C::GetCinematicState(ECinematicPlayerState* State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCinematicState", FnName));
 
 	Params::BP_PlayerCharacter_C_GetCinematicState Parms{};
 
@@ -7625,10 +6845,8 @@ void ABP_PlayerCharacter_C::GetCinematicState(ECinematicPlayerState* State)
 
 void ABP_PlayerCharacter_C::SetCinematicState(ECinematicPlayerState CinematicState_0, ECinematicPlayerState* CinematicStte)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCinematicState", FnName));
 
 	Params::BP_PlayerCharacter_C_SetCinematicState Parms{};
 
@@ -7648,10 +6866,8 @@ void ABP_PlayerCharacter_C::SetCinematicState(ECinematicPlayerState CinematicSta
 
 void ABP_PlayerCharacter_C::GetLoadout(class AArchonLoadout** LOADOUT)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetLoadout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLoadout", FnName));
 
 	Params::BP_PlayerCharacter_C_GetLoadout Parms{};
 
@@ -7669,10 +6885,8 @@ void ABP_PlayerCharacter_C::GetLoadout(class AArchonLoadout** LOADOUT)
 
 void ABP_PlayerCharacter_C::IsBannerEnabled(bool* IsEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsBannerEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsBannerEnabled", FnName));
 
 	Params::BP_PlayerCharacter_C_IsBannerEnabled Parms{};
 
@@ -7690,10 +6904,8 @@ void ABP_PlayerCharacter_C::IsBannerEnabled(bool* IsEnabled)
 
 void ABP_PlayerCharacter_C::GetPonytailComponent(class USkeletalMeshComponent** ponytail_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetPonytailComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPonytailComponent", FnName));
 
 	Params::BP_PlayerCharacter_C_GetPonytailComponent Parms{};
 
@@ -7712,10 +6924,8 @@ void ABP_PlayerCharacter_C::GetPonytailComponent(class USkeletalMeshComponent** 
 
 void ABP_PlayerCharacter_C::PlayerStateMeetsRequirements(const struct Fplayer_requirements_str& PlayerRequirements, bool* PassesRequirements)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "PlayerStateMeetsRequirements");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerStateMeetsRequirements", FnName));
 
 	Params::BP_PlayerCharacter_C_PlayerStateMeetsRequirements Parms{};
 
@@ -7735,10 +6945,8 @@ void ABP_PlayerCharacter_C::PlayerStateMeetsRequirements(const struct Fplayer_re
 
 void ABP_PlayerCharacter_C::GetSprintInputValue(bool* Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetSprintInputValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSprintInputValue", FnName));
 
 	Params::BP_PlayerCharacter_C_GetSprintInputValue Parms{};
 
@@ -7756,10 +6964,8 @@ void ABP_PlayerCharacter_C::GetSprintInputValue(bool* Value)
 
 void ABP_PlayerCharacter_C::GetHelmHidingSetting(class FString* Helm_Hiding_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetHelmHidingSetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHelmHidingSetting", FnName));
 
 	Params::BP_PlayerCharacter_C_GetHelmHidingSetting Parms{};
 
@@ -7777,10 +6983,8 @@ void ABP_PlayerCharacter_C::GetHelmHidingSetting(class FString* Helm_Hiding_0)
 
 void ABP_PlayerCharacter_C::GetLastDamagedActor(class AActor** LastDamagedActor_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetLastDamagedActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLastDamagedActor", FnName));
 
 	Params::BP_PlayerCharacter_C_GetLastDamagedActor Parms{};
 
@@ -7798,10 +7002,8 @@ void ABP_PlayerCharacter_C::GetLastDamagedActor(class AActor** LastDamagedActor_
 
 void ABP_PlayerCharacter_C::GetLastDamagedMonsterPart(class UMonsterPartComponent** MonsterPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetLastDamagedMonsterPart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLastDamagedMonsterPart", FnName));
 
 	Params::BP_PlayerCharacter_C_GetLastDamagedMonsterPart Parms{};
 
@@ -7819,10 +7021,8 @@ void ABP_PlayerCharacter_C::GetLastDamagedMonsterPart(class UMonsterPartComponen
 
 void ABP_PlayerCharacter_C::IsInCity(bool* IsInCity_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsInCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInCity", FnName));
 
 	Params::BP_PlayerCharacter_C_IsInCity Parms{};
 
@@ -7840,10 +7040,8 @@ void ABP_PlayerCharacter_C::IsInCity(bool* IsInCity_0)
 
 void ABP_PlayerCharacter_C::IsInLobby(bool* IsInLobby_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsInLobby");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInLobby", FnName));
 
 	Params::BP_PlayerCharacter_C_IsInLobby Parms{};
 
@@ -7861,10 +7059,8 @@ void ABP_PlayerCharacter_C::IsInLobby(bool* IsInLobby_0)
 
 void ABP_PlayerCharacter_C::GetWeaponAbilityDamageRowOverride(class FName* WeaponAbilityDamageRowOverride_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetWeaponAbilityDamageRowOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponAbilityDamageRowOverride", FnName));
 
 	Params::BP_PlayerCharacter_C_GetWeaponAbilityDamageRowOverride Parms{};
 
@@ -7882,10 +7078,8 @@ void ABP_PlayerCharacter_C::GetWeaponAbilityDamageRowOverride(class FName* Weapo
 
 void ABP_PlayerCharacter_C::GetFacialHairSlotComponent(class USkeletalMeshComponent** Facial_Hair_Slot)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetFacialHairSlotComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFacialHairSlotComponent", FnName));
 
 	Params::BP_PlayerCharacter_C_GetFacialHairSlotComponent Parms{};
 
@@ -7903,10 +7097,8 @@ void ABP_PlayerCharacter_C::GetFacialHairSlotComponent(class USkeletalMeshCompon
 
 void ABP_PlayerCharacter_C::IsHelmVisible(bool* Visible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsHelmVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsHelmVisible", FnName));
 
 	Params::BP_PlayerCharacter_C_IsHelmVisible Parms{};
 
@@ -7924,10 +7116,8 @@ void ABP_PlayerCharacter_C::IsHelmVisible(bool* Visible)
 
 void ABP_PlayerCharacter_C::GetNumPlayersReviving(int32* NumPlayers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetNumPlayersReviving");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumPlayersReviving", FnName));
 
 	Params::BP_PlayerCharacter_C_GetNumPlayersReviving Parms{};
 
@@ -7945,10 +7135,8 @@ void ABP_PlayerCharacter_C::GetNumPlayersReviving(int32* NumPlayers)
 
 void ABP_PlayerCharacter_C::GetIsSprinting(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsSprinting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsSprinting", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsSprinting Parms{};
 
@@ -7966,10 +7154,8 @@ void ABP_PlayerCharacter_C::GetIsSprinting(bool* Return)
 
 void ABP_PlayerCharacter_C::ResetMaxFallTimer(bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ResetMaxFallTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetMaxFallTimer", FnName));
 
 	Params::BP_PlayerCharacter_C_ResetMaxFallTimer Parms{};
 
@@ -7981,16 +7167,14 @@ void ABP_PlayerCharacter_C::ResetMaxFallTimer(bool* Out)
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.GetWeaponMaterials
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, ZeroConstructor)
 
 void ABP_PlayerCharacter_C::GetWeaponMaterials(TArray<class UMaterialInstanceDynamic*>* MaterialInstances)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetWeaponMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponMaterials", FnName));
 
 	Params::BP_PlayerCharacter_C_GetWeaponMaterials Parms{};
 
@@ -8002,16 +7186,14 @@ void ABP_PlayerCharacter_C::GetWeaponMaterials(TArray<class UMaterialInstanceDyn
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.GetBodyMaterials
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, ZeroConstructor)
 
 void ABP_PlayerCharacter_C::GetBodyMaterials(TArray<class UMaterialInstanceDynamic*>* MaterialInstances)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetBodyMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBodyMaterials", FnName));
 
 	Params::BP_PlayerCharacter_C_GetBodyMaterials Parms{};
 
@@ -8029,10 +7211,8 @@ void ABP_PlayerCharacter_C::GetBodyMaterials(TArray<class UMaterialInstanceDynam
 
 void ABP_PlayerCharacter_C::GetIsLocalPlayerAudioEnabled(bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsLocalPlayerAudioEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsLocalPlayerAudioEnabled", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsLocalPlayerAudioEnabled Parms{};
 
@@ -8050,10 +7230,8 @@ void ABP_PlayerCharacter_C::GetIsLocalPlayerAudioEnabled(bool* Out)
 
 bool ABP_PlayerCharacter_C::CanPerformEmote()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanPerformEmote");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanPerformEmote", FnName));
 
 	Params::BP_PlayerCharacter_C_CanPerformEmote Parms{};
 
@@ -8070,10 +7248,8 @@ bool ABP_PlayerCharacter_C::CanPerformEmote()
 
 void ABP_PlayerCharacter_C::GetHairColour(struct FLinearColor* hair_colour)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetHairColour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHairColour", FnName));
 
 	Params::BP_PlayerCharacter_C_GetHairColour Parms{};
 
@@ -8091,10 +7267,8 @@ void ABP_PlayerCharacter_C::GetHairColour(struct FLinearColor* hair_colour)
 
 void ABP_PlayerCharacter_C::GetIsAttackingInterface(bool* IsAttacking)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsAttackingInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsAttackingInterface", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsAttackingInterface Parms{};
 
@@ -8112,10 +7286,8 @@ void ABP_PlayerCharacter_C::GetIsAttackingInterface(bool* IsAttacking)
 
 void ABP_PlayerCharacter_C::GetIsDodgingInterface(bool* IsDodging)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsDodgingInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsDodgingInterface", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsDodgingInterface Parms{};
 
@@ -8133,10 +7305,8 @@ void ABP_PlayerCharacter_C::GetIsDodgingInterface(bool* IsDodging)
 
 void ABP_PlayerCharacter_C::GetIsInCave(bool* IsInCave_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsInCave");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInCave", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsInCave Parms{};
 
@@ -8154,10 +7324,8 @@ void ABP_PlayerCharacter_C::GetIsInCave(bool* IsInCave_0)
 
 void ABP_PlayerCharacter_C::IsAPlayerCharacter(bool* IsAPlayerCharacter_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsAPlayerCharacter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsAPlayerCharacter", FnName));
 
 	Params::BP_PlayerCharacter_C_IsAPlayerCharacter Parms{};
 
@@ -8175,10 +7343,8 @@ void ABP_PlayerCharacter_C::IsAPlayerCharacter(bool* IsAPlayerCharacter_0)
 
 void ABP_PlayerCharacter_C::IsVentJumping(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsVentJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsVentJumping", FnName));
 
 	Params::BP_PlayerCharacter_C_IsVentJumping Parms{};
 
@@ -8196,10 +7362,8 @@ void ABP_PlayerCharacter_C::IsVentJumping(bool* Return)
 
 void ABP_PlayerCharacter_C::IsStrafing(bool* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsStrafing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsStrafing", FnName));
 
 	Params::BP_PlayerCharacter_C_IsStrafing Parms{};
 
@@ -8217,10 +7381,8 @@ void ABP_PlayerCharacter_C::IsStrafing(bool* NewParam)
 
 void ABP_PlayerCharacter_C::IsInEdgeRecovery(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsInEdgeRecovery");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInEdgeRecovery", FnName));
 
 	Params::BP_PlayerCharacter_C_IsInEdgeRecovery Parms{};
 
@@ -8238,10 +7400,8 @@ void ABP_PlayerCharacter_C::IsInEdgeRecovery(bool* Return)
 
 void ABP_PlayerCharacter_C::GetJumpType(Ejump_type_enum* JumpType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetJumpType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetJumpType", FnName));
 
 	Params::BP_PlayerCharacter_C_GetJumpType Parms{};
 
@@ -8259,10 +7419,8 @@ void ABP_PlayerCharacter_C::GetJumpType(Ejump_type_enum* JumpType_0)
 
 void ABP_PlayerCharacter_C::GetDesiredLocomotionState(EArchonLocomotionState* DesiredLocomotionState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetDesiredLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDesiredLocomotionState", FnName));
 
 	Params::BP_PlayerCharacter_C_GetDesiredLocomotionState Parms{};
 
@@ -8280,10 +7438,8 @@ void ABP_PlayerCharacter_C::GetDesiredLocomotionState(EArchonLocomotionState* De
 
 void ABP_PlayerCharacter_C::CanMove(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanMove", FnName));
 
 	Params::BP_PlayerCharacter_C_CanMove Parms{};
 
@@ -8301,10 +7457,8 @@ void ABP_PlayerCharacter_C::CanMove(bool* Return)
 
 void ABP_PlayerCharacter_C::IsIkinemaEnabled(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsIkinemaEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsIkinemaEnabled", FnName));
 
 	Params::BP_PlayerCharacter_C_IsIkinemaEnabled Parms{};
 
@@ -8322,10 +7476,8 @@ void ABP_PlayerCharacter_C::IsIkinemaEnabled(bool* Return)
 
 void ABP_PlayerCharacter_C::GetIsValidSprintAttempt(bool* Valid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsValidSprintAttempt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsValidSprintAttempt", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsValidSprintAttempt Parms{};
 
@@ -8343,10 +7495,8 @@ void ABP_PlayerCharacter_C::GetIsValidSprintAttempt(bool* Valid)
 
 void ABP_PlayerCharacter_C::GetPlayerStates(struct Fplayer_states_struct* States)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetPlayerStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerStates", FnName));
 
 	Params::BP_PlayerCharacter_C_GetPlayerStates Parms{};
 
@@ -8364,10 +7514,8 @@ void ABP_PlayerCharacter_C::GetPlayerStates(struct Fplayer_states_struct* States
 
 void ABP_PlayerCharacter_C::GetCurrentLocomotionState(EArchonLocomotionState* State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetCurrentLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentLocomotionState", FnName));
 
 	Params::BP_PlayerCharacter_C_GetCurrentLocomotionState Parms{};
 
@@ -8379,16 +7527,14 @@ void ABP_PlayerCharacter_C::GetCurrentLocomotionState(EArchonLocomotionState* St
 
 
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.GetPlayerSkinMaterials
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*PlayerSkinMaterials                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*PlayerSkinMaterials                                    (Parm, OutParm, ZeroConstructor)
 
 void ABP_PlayerCharacter_C::GetPlayerSkinMaterials(TArray<class UMaterialInstanceDynamic*>* PlayerSkinMaterials)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetPlayerSkinMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerSkinMaterials", FnName));
 
 	Params::BP_PlayerCharacter_C_GetPlayerSkinMaterials Parms{};
 
@@ -8406,10 +7552,8 @@ void ABP_PlayerCharacter_C::GetPlayerSkinMaterials(TArray<class UMaterialInstanc
 
 void ABP_PlayerCharacter_C::GetPelvisCorrection(bool* Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetPelvisCorrection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPelvisCorrection", FnName));
 
 	Params::BP_PlayerCharacter_C_GetPelvisCorrection Parms{};
 
@@ -8428,10 +7572,8 @@ void ABP_PlayerCharacter_C::GetPelvisCorrection(bool* Enabled)
 
 void ABP_PlayerCharacter_C::SetCollisionWithAMonster(bool Enabled, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "SetCollisionWithAMonster");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCollisionWithAMonster", FnName));
 
 	Params::BP_PlayerCharacter_C_SetCollisionWithAMonster Parms{};
 
@@ -8451,10 +7593,8 @@ void ABP_PlayerCharacter_C::SetCollisionWithAMonster(bool Enabled, bool* Return)
 
 void ABP_PlayerCharacter_C::GetBPLastMovementInputVector(struct FVector* LastMovementInputVector_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetBPLastMovementInputVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBPLastMovementInputVector", FnName));
 
 	Params::BP_PlayerCharacter_C_GetBPLastMovementInputVector Parms{};
 
@@ -8472,10 +7612,8 @@ void ABP_PlayerCharacter_C::GetBPLastMovementInputVector(struct FVector* LastMov
 
 void ABP_PlayerCharacter_C::GetLookAtAlpha(float* LookAtAlpha)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetLookAtAlpha");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLookAtAlpha", FnName));
 
 	Params::BP_PlayerCharacter_C_GetLookAtAlpha Parms{};
 
@@ -8493,10 +7631,8 @@ void ABP_PlayerCharacter_C::GetLookAtAlpha(float* LookAtAlpha)
 
 void ABP_PlayerCharacter_C::GetLookAtVector(struct FVector* LookAtVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetLookAtVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLookAtVector", FnName));
 
 	Params::BP_PlayerCharacter_C_GetLookAtVector Parms{};
 
@@ -8514,10 +7650,8 @@ void ABP_PlayerCharacter_C::GetLookAtVector(struct FVector* LookAtVector)
 
 void ABP_PlayerCharacter_C::GetDefaultElementalAttackType(EArchonElementType* DefaultElementalAttackType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetDefaultElementalAttackType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultElementalAttackType", FnName));
 
 	Params::BP_PlayerCharacter_C_GetDefaultElementalAttackType Parms{};
 
@@ -8536,10 +7670,8 @@ void ABP_PlayerCharacter_C::GetDefaultElementalAttackType(EArchonElementType* De
 
 void ABP_PlayerCharacter_C::CanHitCBPushPullTarget(class UPrimitiveComponent* ComponentHit, bool* Hits_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanHitCBPushPullTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanHitCBPushPullTarget", FnName));
 
 	Params::BP_PlayerCharacter_C_CanHitCBPushPullTarget Parms{};
 
@@ -8559,10 +7691,8 @@ void ABP_PlayerCharacter_C::CanHitCBPushPullTarget(class UPrimitiveComponent* Co
 
 void ABP_PlayerCharacter_C::GetMeterGainScale(float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetMeterGainScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeterGainScale", FnName));
 
 	Params::BP_PlayerCharacter_C_GetMeterGainScale Parms{};
 
@@ -8581,10 +7711,8 @@ void ABP_PlayerCharacter_C::GetMeterGainScale(float* Scale)
 
 void ABP_PlayerCharacter_C::AllowBeamToPierce(struct FHitResult& Hit, bool* Pierce_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "AllowBeamToPierce");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllowBeamToPierce", FnName));
 
 	Params::BP_PlayerCharacter_C_AllowBeamToPierce Parms{};
 
@@ -8606,10 +7734,8 @@ void ABP_PlayerCharacter_C::AllowBeamToPierce(struct FHitResult& Hit, bool* Pier
 
 void ABP_PlayerCharacter_C::ShouldPlayMonsterHitSounds(bool* ShouldPlayMonsterHitSounds_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ShouldPlayMonsterHitSounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldPlayMonsterHitSounds", FnName));
 
 	Params::BP_PlayerCharacter_C_ShouldPlayMonsterHitSounds Parms{};
 
@@ -8623,14 +7749,12 @@ void ABP_PlayerCharacter_C::ShouldPlayMonsterHitSounds(bool* ShouldPlayMonsterHi
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.GetLockOnSockets
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    SocketNames                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    SocketNames                                            (Parm, OutParm, ZeroConstructor)
 
 void ABP_PlayerCharacter_C::GetLockOnSockets(TArray<class FName>* SocketNames)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetLockOnSockets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLockOnSockets", FnName));
 
 	Params::BP_PlayerCharacter_C_GetLockOnSockets Parms{};
 
@@ -8650,10 +7774,8 @@ void ABP_PlayerCharacter_C::GetLockOnSockets(TArray<class FName>* SocketNames)
 
 void ABP_PlayerCharacter_C::ModifyEQSGameplayData(const struct Feqs_spawn_query& EQSSpawnQuery, struct Feqs_spawn_query* NewEQSSpawnQuery, bool* ModifiedData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ModifyEQSGameplayData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyEQSGameplayData", FnName));
 
 	Params::BP_PlayerCharacter_C_ModifyEQSGameplayData Parms{};
 
@@ -8681,10 +7803,8 @@ void ABP_PlayerCharacter_C::ModifyEQSGameplayData(const struct Feqs_spawn_query&
 
 void ABP_PlayerCharacter_C::ModifyEQSGameplaySpawnPosPostCalc(const struct Feqs_spawn_query& EQSSpawnQuery, const struct FVector& StartPosition, const struct FVector& FinalTargetPosition, class AActor* PossiblyNullTargetActor, struct FVector* NewPosition, bool* ModifiedPosition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ModifyEQSGameplaySpawnPosPostCalc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyEQSGameplaySpawnPosPostCalc", FnName));
 
 	Params::BP_PlayerCharacter_C_ModifyEQSGameplaySpawnPosPostCalc Parms{};
 
@@ -8715,10 +7835,8 @@ void ABP_PlayerCharacter_C::ModifyEQSGameplaySpawnPosPostCalc(const struct Feqs_
 
 void ABP_PlayerCharacter_C::ModifyEQSGameplaySpawnPosPreCalc(const struct Feqs_spawn_query& EQSSpawnQuery, const struct FVector& InitialStartPosition, const struct FVector& InitialTargetPosition, class AActor* PossiblyNullTargetActor, struct FVector* NewStartPosition, bool* ModifiedPosition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "ModifyEQSGameplaySpawnPosPreCalc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyEQSGameplaySpawnPosPreCalc", FnName));
 
 	Params::BP_PlayerCharacter_C_ModifyEQSGameplaySpawnPosPreCalc Parms{};
 
@@ -8747,10 +7865,8 @@ void ABP_PlayerCharacter_C::ModifyEQSGameplaySpawnPosPreCalc(const struct Feqs_s
 
 void ABP_PlayerCharacter_C::GetDamageRow(class FName DamageKey, struct FDamageTableData* DamageRow, float* DamageScale, bool* RowFound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetDamageRow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDamageRow", FnName));
 
 	Params::BP_PlayerCharacter_C_GetDamageRow Parms{};
 
@@ -8772,7 +7888,7 @@ void ABP_PlayerCharacter_C::GetDamageRow(class FName DamageKey, struct FDamageTa
 // Function BP_PlayerCharacter.BP_PlayerCharacter_C.HideSkinUnderArmor
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UTexture2D*                       CutMask                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // EArmorType                              ArmourType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Aarmour_part_base_bp_C*           ArmourPart                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -8781,10 +7897,8 @@ void ABP_PlayerCharacter_C::GetDamageRow(class FName DamageKey, struct FDamageTa
 
 void ABP_PlayerCharacter_C::HideSkinUnderArmor(TArray<class UMaterialInstanceDynamic*>& SkinDynamicMats, class UTexture2D* CutMask, EArmorType ArmourType, class Aarmour_part_base_bp_C* ArmourPart, class USkeletalMesh* SkinMesh, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HideSkinUnderArmor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideSkinUnderArmor", FnName));
 
 	Params::BP_PlayerCharacter_C_HideSkinUnderArmor Parms{};
 
@@ -8811,10 +7925,8 @@ void ABP_PlayerCharacter_C::HideSkinUnderArmor(TArray<class UMaterialInstanceDyn
 
 void ABP_PlayerCharacter_C::GetMorphTargetDriver(class USkeletalMeshComponent** MorphTargetOwner, class USkeletalMeshComponent** AnimInstanceOwner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetMorphTargetDriver");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMorphTargetDriver", FnName));
 
 	Params::BP_PlayerCharacter_C_GetMorphTargetDriver Parms{};
 
@@ -8837,10 +7949,8 @@ void ABP_PlayerCharacter_C::GetMorphTargetDriver(class USkeletalMeshComponent** 
 
 void ABP_PlayerCharacter_C::AddMountingAttachmentButtonWidget(bool bManualAttachment, const struct FTransform& RelativeTransform, class UWidgetComponent** Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "AddMountingAttachmentButtonWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddMountingAttachmentButtonWidget", FnName));
 
 	Params::BP_PlayerCharacter_C_AddMountingAttachmentButtonWidget Parms{};
 
@@ -8863,10 +7973,8 @@ void ABP_PlayerCharacter_C::AddMountingAttachmentButtonWidget(bool bManualAttach
 
 void ABP_PlayerCharacter_C::GetReticleData(bool* ValidHit, Ereticle_type* ReticleType, float* AlphaToApply)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetReticleData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetReticleData", FnName));
 
 	Params::BP_PlayerCharacter_C_GetReticleData Parms{};
 
@@ -8890,10 +7998,8 @@ void ABP_PlayerCharacter_C::GetReticleData(bool* ValidHit, Ereticle_type* Reticl
 
 void ABP_PlayerCharacter_C::IsReticleVisible(bool* IsVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsReticleVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsReticleVisible", FnName));
 
 	Params::BP_PlayerCharacter_C_IsReticleVisible Parms{};
 
@@ -8911,10 +8017,8 @@ void ABP_PlayerCharacter_C::IsReticleVisible(bool* IsVisible)
 
 void ABP_PlayerCharacter_C::HasReticle(bool* HasReticle_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "HasReticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasReticle", FnName));
 
 	Params::BP_PlayerCharacter_C_HasReticle Parms{};
 
@@ -8932,10 +8036,8 @@ void ABP_PlayerCharacter_C::HasReticle(bool* HasReticle_0)
 
 bool ABP_PlayerCharacter_C::CanPerformDodge() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanPerformDodge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanPerformDodge", FnName));
 
 	Params::BP_PlayerCharacter_C_CanPerformDodge Parms{};
 
@@ -8952,10 +8054,8 @@ bool ABP_PlayerCharacter_C::CanPerformDodge() const
 
 float ABP_PlayerCharacter_C::Get_Angle_of_Player_Input_Along_Forward_Vector() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Get Angle of Player Input Along Forward Vector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Angle of Player Input Along Forward Vector", FnName));
 
 	Params::BP_PlayerCharacter_C_Get_Angle_of_Player_Input_Along_Forward_Vector Parms{};
 
@@ -8973,10 +8073,8 @@ float ABP_PlayerCharacter_C::Get_Angle_of_Player_Input_Along_Forward_Vector() co
 
 bool ABP_PlayerCharacter_C::CanExecuteComboTransition(const struct FComboInputBuffer& ComboInputBuffer) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanExecuteComboTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanExecuteComboTransition", FnName));
 
 	Params::BP_PlayerCharacter_C_CanExecuteComboTransition Parms{};
 
@@ -8995,10 +8093,8 @@ bool ABP_PlayerCharacter_C::CanExecuteComboTransition(const struct FComboInputBu
 
 void ABP_PlayerCharacter_C::Get_Directional_Input_Modifier_Key(EArchonAttackActionKeyModifier* Modifier_Key) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Get Directional Input Modifier Key");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Directional Input Modifier Key", FnName));
 
 	Params::BP_PlayerCharacter_C_Get_Directional_Input_Modifier_Key Parms{};
 
@@ -9016,10 +8112,8 @@ void ABP_PlayerCharacter_C::Get_Directional_Input_Modifier_Key(EArchonAttackActi
 
 float ABP_PlayerCharacter_C::Get_Angle_of_Player_Input_Along_Right_Vector() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Get Angle of Player Input Along Right Vector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Angle of Player Input Along Right Vector", FnName));
 
 	Params::BP_PlayerCharacter_C_Get_Angle_of_Player_Input_Along_Right_Vector Parms{};
 
@@ -9036,10 +8130,8 @@ float ABP_PlayerCharacter_C::Get_Angle_of_Player_Input_Along_Right_Vector() cons
 
 bool ABP_PlayerCharacter_C::CanJumpInternal() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanJumpInternal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanJumpInternal", FnName));
 
 	Params::BP_PlayerCharacter_C_CanJumpInternal Parms{};
 
@@ -9058,10 +8150,8 @@ bool ABP_PlayerCharacter_C::CanJumpInternal() const
 
 void ABP_PlayerCharacter_C::Get_Desired_Direction_Vector(float Tolerance, struct FVector* Return_Value, bool* Success) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Get Desired Direction Vector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Desired Direction Vector", FnName));
 
 	Params::BP_PlayerCharacter_C_Get_Desired_Direction_Vector Parms{};
 
@@ -9085,10 +8175,8 @@ void ABP_PlayerCharacter_C::Get_Desired_Direction_Vector(float Tolerance, struct
 
 void ABP_PlayerCharacter_C::Get_Current_Direction_Vector(struct FVector* Return_Value, bool* Success) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Get Current Direction Vector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Current Direction Vector", FnName));
 
 	Params::BP_PlayerCharacter_C_Get_Current_Direction_Vector Parms{};
 
@@ -9110,10 +8198,8 @@ void ABP_PlayerCharacter_C::Get_Current_Direction_Vector(struct FVector* Return_
 
 void ABP_PlayerCharacter_C::GetFlickAccelerationDirection(struct FVector* Out, bool* Success) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetFlickAccelerationDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFlickAccelerationDirection", FnName));
 
 	Params::BP_PlayerCharacter_C_GetFlickAccelerationDirection Parms{};
 
@@ -9134,10 +8220,8 @@ void ABP_PlayerCharacter_C::GetFlickAccelerationDirection(struct FVector* Out, b
 
 void ABP_PlayerCharacter_C::IsSprinting(bool* Sprinting) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsSprinting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsSprinting", FnName));
 
 	Params::BP_PlayerCharacter_C_IsSprinting Parms{};
 
@@ -9155,10 +8239,8 @@ void ABP_PlayerCharacter_C::IsSprinting(bool* Sprinting) const
 
 void ABP_PlayerCharacter_C::GetIsFallingConst(bool* IsFalling_) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetIsFallingConst");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsFallingConst", FnName));
 
 	Params::BP_PlayerCharacter_C_GetIsFallingConst Parms{};
 
@@ -9178,10 +8260,8 @@ void ABP_PlayerCharacter_C::GetIsFallingConst(bool* IsFalling_) const
 
 struct FGameplayTagContainer ABP_PlayerCharacter_C::BP_GetTagsToApplyPostDamageCalculation(float DamageApplied, const class AActor* TargetActor) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "BP_GetTagsToApplyPostDamageCalculation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_GetTagsToApplyPostDamageCalculation", FnName));
 
 	Params::BP_PlayerCharacter_C_BP_GetTagsToApplyPostDamageCalculation Parms{};
 
@@ -9201,10 +8281,8 @@ struct FGameplayTagContainer ABP_PlayerCharacter_C::BP_GetTagsToApplyPostDamageC
 
 EArchonAttackActionKeyModifier ABP_PlayerCharacter_C::GetAttackModifier() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetAttackModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAttackModifier", FnName));
 
 	Params::BP_PlayerCharacter_C_GetAttackModifier Parms{};
 
@@ -9221,10 +8299,8 @@ EArchonAttackActionKeyModifier ABP_PlayerCharacter_C::GetAttackModifier() const
 
 bool ABP_PlayerCharacter_C::IsCancelToDodgeNotifyActive_() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsCancelToDodgeNotifyActive?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsCancelToDodgeNotifyActive?", FnName));
 
 	Params::BP_PlayerCharacter_C_IsCancelToDodgeNotifyActive_ Parms{};
 
@@ -9241,10 +8317,8 @@ bool ABP_PlayerCharacter_C::IsCancelToDodgeNotifyActive_() const
 
 bool ABP_PlayerCharacter_C::Can_Show_Player_Marker() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "Can Show Player Marker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Can Show Player Marker", FnName));
 
 	Params::BP_PlayerCharacter_C_Can_Show_Player_Marker Parms{};
 
@@ -9261,10 +8335,8 @@ bool ABP_PlayerCharacter_C::Can_Show_Player_Marker() const
 
 void ABP_PlayerCharacter_C::IsLanternHoldExpired(bool* Expired_) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsLanternHoldExpired");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLanternHoldExpired", FnName));
 
 	Params::BP_PlayerCharacter_C_IsLanternHoldExpired Parms{};
 
@@ -9286,10 +8358,8 @@ void ABP_PlayerCharacter_C::IsLanternHoldExpired(bool* Expired_) const
 
 bool ABP_PlayerCharacter_C::OnSweepHit(class AActor* DamageGiver, const struct FGameplayTagContainer& DamageEventTags, bool bHasHitResult, const struct FHitResult& HitResult) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "OnSweepHit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSweepHit", FnName));
 
 	Params::BP_PlayerCharacter_C_OnSweepHit Parms{};
 
@@ -9311,10 +8381,8 @@ bool ABP_PlayerCharacter_C::OnSweepHit(class AActor* DamageGiver, const struct F
 
 bool ABP_PlayerCharacter_C::IsInputEnabled() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsInputEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInputEnabled", FnName));
 
 	Params::BP_PlayerCharacter_C_IsInputEnabled Parms{};
 
@@ -9331,10 +8399,8 @@ bool ABP_PlayerCharacter_C::IsInputEnabled() const
 
 void ABP_PlayerCharacter_C::GetCurrentAimDirection(struct FVector* CurrentAimDirection_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetCurrentAimDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentAimDirection", FnName));
 
 	Params::BP_PlayerCharacter_C_GetCurrentAimDirection Parms{};
 
@@ -9352,10 +8418,8 @@ void ABP_PlayerCharacter_C::GetCurrentAimDirection(struct FVector* CurrentAimDir
 
 void ABP_PlayerCharacter_C::GetGenderIdentity(ECharacterGender* GenderId_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetGenderIdentity", FnName));
 
 	Params::BP_PlayerCharacter_C_GetGenderIdentity Parms{};
 
@@ -9373,10 +8437,8 @@ void ABP_PlayerCharacter_C::GetGenderIdentity(ECharacterGender* GenderId_0) cons
 
 void ABP_PlayerCharacter_C::IsInputEnabled_(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsInputEnabled?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInputEnabled?", FnName));
 
 	Params::BP_PlayerCharacter_C_IsInputEnabled_ Parms{};
 
@@ -9394,10 +8456,8 @@ void ABP_PlayerCharacter_C::IsInputEnabled_(bool* Return) const
 
 void ABP_PlayerCharacter_C::IsEmoting(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsEmoting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsEmoting", FnName));
 
 	Params::BP_PlayerCharacter_C_IsEmoting Parms{};
 
@@ -9415,10 +8475,8 @@ void ABP_PlayerCharacter_C::IsEmoting(bool* Return) const
 
 void ABP_PlayerCharacter_C::IsPlantingBanner(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IsPlantingBanner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsPlantingBanner", FnName));
 
 	Params::BP_PlayerCharacter_C_IsPlantingBanner Parms{};
 
@@ -9438,10 +8496,8 @@ void ABP_PlayerCharacter_C::IsPlantingBanner(bool* Return) const
 
 void ABP_PlayerCharacter_C::GetPlayerSupportInfo(bool* IsSupported, struct FHitResult* PlayerSupportHitInfo, float* DistanceToGround) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetPlayerSupportInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerSupportInfo", FnName));
 
 	Params::BP_PlayerCharacter_C_GetPlayerSupportInfo Parms{};
 
@@ -9465,10 +8521,8 @@ void ABP_PlayerCharacter_C::GetPlayerSupportInfo(bool* IsSupported, struct FHitR
 
 void ABP_PlayerCharacter_C::CanVentTraversal(bool* CanTraverse) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "CanVentTraversal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanVentTraversal", FnName));
 
 	Params::BP_PlayerCharacter_C_CanVentTraversal Parms{};
 
@@ -9486,10 +8540,8 @@ void ABP_PlayerCharacter_C::CanVentTraversal(bool* CanTraverse) const
 
 void ABP_PlayerCharacter_C::GetMountingComponent(class UArchonMountingComponent** Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetMountingComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMountingComponent", FnName));
 
 	Params::BP_PlayerCharacter_C_GetMountingComponent Parms{};
 
@@ -9507,10 +8559,8 @@ void ABP_PlayerCharacter_C::GetMountingComponent(class UArchonMountingComponent*
 
 void ABP_PlayerCharacter_C::GetRawMovementInput(struct FVector* RawInput_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetRawMovementInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRawMovementInput", FnName));
 
 	Params::BP_PlayerCharacter_C_GetRawMovementInput Parms{};
 
@@ -9528,10 +8578,8 @@ void ABP_PlayerCharacter_C::GetRawMovementInput(struct FVector* RawInput_0) cons
 
 void ABP_PlayerCharacter_C::GetFallbackProjectileSpawnOffset(struct FVector* Offset) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetFallbackProjectileSpawnOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFallbackProjectileSpawnOffset", FnName));
 
 	Params::BP_PlayerCharacter_C_GetFallbackProjectileSpawnOffset Parms{};
 
@@ -9549,10 +8597,8 @@ void ABP_PlayerCharacter_C::GetFallbackProjectileSpawnOffset(struct FVector* Off
 
 void ABP_PlayerCharacter_C::GetMesh(class USkeletalMeshComponent** SkeletalMesh) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "GetMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMesh", FnName));
 
 	Params::BP_PlayerCharacter_C_GetMesh Parms{};
 
@@ -9570,10 +8616,8 @@ void ABP_PlayerCharacter_C::GetMesh(class USkeletalMeshComponent** SkeletalMesh)
 
 void ABP_PlayerCharacter_C::IgnoreEQSCharacterCapsuleAdjust(bool* IgnoreEQSCharacterCapsuleAdjust_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PlayerCharacter_C", "IgnoreEQSCharacterCapsuleAdjust");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IgnoreEQSCharacterCapsuleAdjust", FnName));
 
 	Params::BP_PlayerCharacter_C_IgnoreEQSCharacterCapsuleAdjust Parms{};
 

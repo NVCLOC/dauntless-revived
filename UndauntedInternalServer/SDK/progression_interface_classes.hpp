@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass progression_interface.progression_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iprogression_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iprogression_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void SetRankInTrack(class FName Track, int32 Rank);
 	void RequestPendingRewards(class UCanvasPanel* DisplayPanel);

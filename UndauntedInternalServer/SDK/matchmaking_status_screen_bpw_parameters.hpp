@@ -14,8 +14,8 @@
 #include "Archon_structs.hpp"
 #include "HuntActivityType_structs.hpp"
 #include "InputCore_structs.hpp"
-#include "AkAudio_structs.hpp"
 #include "SlateCore_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "UMG_structs.hpp"
 
 
@@ -251,10 +251,10 @@ struct matchmaking_status_screen_bpw_C_PlaySlideshowAnimation final
 {
 public:
 	class FName                                   Zone;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<TSoftObjectPtr<class UMaterialInstance>> SlideshowImages;                                 // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<TSoftObjectPtr<class UMaterialInstance>> SlideshowImages;                                 // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Variable;                                 // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Fmatchmaking_status_slideshow_definition CallFunc_GetDataTableRowFromName_OutRow;         // 0x0020(0x0010)(HasGetValueTypeHash)
+	struct Fmatchmaking_status_slideshow_definition CallFunc_GetDataTableRowFromName_OutRow;         // 0x0020(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_31[0x3];                                       // 0x0031(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

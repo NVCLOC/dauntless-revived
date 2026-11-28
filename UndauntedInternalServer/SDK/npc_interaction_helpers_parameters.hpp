@@ -49,7 +49,7 @@ DUMPER7_ASSERTS_npc_interaction_helpers_C_PlayAudioEventForNPC;
 struct npc_interaction_helpers_C_TryGetDialogEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uquest_event_dialogue2_bp_C*            ChosenEvent;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -71,7 +71,7 @@ struct npc_interaction_helpers_C_TryHandleAudioEventForNPC final
 {
 public:
 	class UArchonSpeaker*                         NPCIdentity;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          PlayedEvent;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          FoundEvent;                                        // 0x0021(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -109,7 +109,7 @@ public:
 	class AArchonPlayerController*                K2Node_DynamicCast_AsArchon_Player_Controller;     // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_29[0x7];                                       // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0030(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0030(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0044(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -128,12 +128,12 @@ public:
 	class UQuest*                                 SingleQuestOption;                                 // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          HasSingleQuestAction;                              // 0x0028(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_29[0x7];                                       // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FScreenAccessButton>            NewLocalVar_0;                                     // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UQuest*>                         Accepted;                                          // 0x0040(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FScreenAccessButton>            NewLocalVar_0;                                     // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UQuest*>                         Accepted;                                          // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          SingleQuest;                                       // 0x0050(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         Redeemable;                                        // 0x0058(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UQuest*>                         Available;                                         // 0x0068(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UQuest*>                         Redeemable;                                        // 0x0058(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UQuest*>                         Available;                                         // 0x0068(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class UQuest*                                 Quest;                                             // 0x0078(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ActionCount;                                       // 0x0080(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x0084(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -179,9 +179,9 @@ public:
 	class AArchonPlayerController*                K2Node_DynamicCast_AsArchon_Player_Controller;     // 0x0210(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0218(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_219[0x7];                                      // 0x0219(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0220(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue_1;             // 0x0230(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue_2;             // 0x0240(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0220(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue_1;             // 0x0230(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue_2;             // 0x0240(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_npc_interaction_helpers_C_NPCHasMultipleActions;
 
@@ -207,7 +207,7 @@ public:
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_54[0x4];                                       // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class Uw_npc_interact_dialogue_bpw_C*         CallFunc_Create_ReturnValue_1;                     // 0x0058(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UQuestEventData*>                CallFunc_GetEventsFor_ReturnValue;                 // 0x0060(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                CallFunc_GetEventsFor_ReturnValue;                 // 0x0060(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_74[0x4];                                       // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UQuestEventData*                        CallFunc_Array_Get_Item;                           // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -242,7 +242,7 @@ public:
 	int32                                         CallFunc_Get_Screen_Layer_ZOrder;                  // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSoftObjectPath                        CallFunc_GetOriginator_ReturnValue;                // 0x0030(0x0018)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class UQuestEventData*>                CallFunc_GetEvents_ReturnValue;                    // 0x0048(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                CallFunc_GetEvents_ReturnValue;                    // 0x0048(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5C[0x4];                                       // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class Uw_npc_interact_accept_quest_bpw_C*     CallFunc_Create_ReturnValue;                       // 0x0060(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -278,7 +278,7 @@ public:
 	bool                                          CraftingRequirement;                               // 0x0011(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_12[0x6];                                       // 0x0012(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObjectiveData*                         CallFunc_GetObjectiveData_ReturnValue;             // 0x0018(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UObjective*>                     CallFunc_GetChildrenObjectives_ReturnValue;        // 0x0020(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UObjective*>                     CallFunc_GetChildrenObjectives_ReturnValue;        // 0x0020(0x0010)(ZeroConstructor, ReferenceParm)
 	class UObjectiveData_ViewWeaponMovies*        K2Node_DynamicCast_AsView_Weapon_Movies;           // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_39[0x3];                                       // 0x0039(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -328,11 +328,11 @@ public:
 	class AArchonPlayerController*                K2Node_DynamicCast_AsArchon_Player_Controller;     // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_41[0x7];                                       // 0x0041(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0048(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0048(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Loop_Counter_Variable_1;                  // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5C[0x4];                                       // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UQuest*                                 CallFunc_Array_Get_Item;                           // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UObjective*>                     CallFunc_GetObjectives_ReturnValue;                // 0x0068(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UObjective*>                     CallFunc_GetObjectives_ReturnValue;                // 0x0068(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0078(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_7C[0x4];                                       // 0x007C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObjective*                             CallFunc_Array_Get_Item_1;                         // 0x0080(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -407,7 +407,7 @@ DUMPER7_ASSERTS_npc_interaction_helpers_C_PlayQuestRedeemAudio;
 struct npc_interaction_helpers_C_TryGetZoneRevealEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uquest_event_reveal_zone_C*             ChosenEvent;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -428,7 +428,7 @@ DUMPER7_ASSERTS_npc_interaction_helpers_C_TryGetZoneRevealEvent;
 struct npc_interaction_helpers_C_TryGetIslandRevealEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uquest_event_reveal_island_C*           ChosenEvent;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -449,7 +449,7 @@ DUMPER7_ASSERTS_npc_interaction_helpers_C_TryGetIslandRevealEvent;
 struct npc_interaction_helpers_C_TryHandleWidgetEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class APlayerController*                      PlayerController;                                  // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Avendor_interactive_bp_C*               Vendor;                                            // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -489,7 +489,7 @@ DUMPER7_ASSERTS_npc_interaction_helpers_C_TryHandleWidgetEvent;
 struct npc_interaction_helpers_C_TryGetMessageSlateEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uquest_event_message_slate_C*           ChosenEvent;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -510,7 +510,7 @@ DUMPER7_ASSERTS_npc_interaction_helpers_C_TryGetMessageSlateEvent;
 struct npc_interaction_helpers_C_TryGetWidgetEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uquest_event_widget_bp_C*               ChosenEvent;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -537,7 +537,7 @@ public:
 	class UObject*                                CallFunc_GetTempPackage_ReturnValue;               // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Unpc_interaction_object_C*              CallFunc_SpawnObject_ReturnValue;                  // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x0050(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x0050(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_ReplaceTokens_ReturnValue;                // 0x0060(0x0018)()
 };
 DUMPER7_ASSERTS_npc_interaction_helpers_C_ReplaceTokensInText;
@@ -547,7 +547,7 @@ DUMPER7_ASSERTS_npc_interaction_helpers_C_ReplaceTokensInText;
 struct npc_interaction_helpers_C_TryGetUserAttributeEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uquest_event_set_user_attribute_C*      ChosenEvent;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -568,7 +568,7 @@ DUMPER7_ASSERTS_npc_interaction_helpers_C_TryGetUserAttributeEvent;
 struct npc_interaction_helpers_C_TryHandleUserAttributeEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class APlayerController*                      PlayerController;                                  // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Handled;                                           // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -610,7 +610,7 @@ DUMPER7_ASSERTS_npc_interaction_helpers_C_NPCHasCraftableQuests;
 struct npc_interaction_helpers_C_TryGetShowTutorialEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uquest_event_show_tutorial_C*           ChosenEvent;                                       // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -631,7 +631,7 @@ DUMPER7_ASSERTS_npc_interaction_helpers_C_TryGetShowTutorialEvent;
 struct npc_interaction_helpers_C_TryGetUIScreenEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class APlayerController*                      PlayerController;                                  // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uquest_event_open_uiscreen_bp_C*        AsQuest_Event_Open_Uiscreen_Bp;                    // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

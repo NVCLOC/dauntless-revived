@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucombat_text_widget_bpc_C::ExecuteUbergraph_combat_text_widget_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("combat_text_widget_bpc_C", "ExecuteUbergraph_combat_text_widget_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "combat_text_widget_bpc_C", "ExecuteUbergraph_combat_text_widget_bpc", FuncInfo);
 
 	Params::combat_text_widget_bpc_C_ExecuteUbergraph_combat_text_widget_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Ucombat_text_widget_bpc_C::ExecuteUbergraph_combat_text_widget_bpc(int32 En
 
 void Ucombat_text_widget_bpc_C::AdjustCombatTextColorAndOpacity(float Opacity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("combat_text_widget_bpc_C", "AdjustCombatTextColorAndOpacity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustCombatTextColorAndOpacity", FnName));
 
 	Params::combat_text_widget_bpc_C_AdjustCombatTextColorAndOpacity Parms{};
 
@@ -64,10 +60,8 @@ void Ucombat_text_widget_bpc_C::AdjustCombatTextColorAndOpacity(float Opacity)
 
 void Ucombat_text_widget_bpc_C::SetCombatTextAndFont(const struct FArchonCombatTextRecord& ArchonCombatTextRecord, const struct FArchonCombatTextThreshold& CombatTextThreshold)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("combat_text_widget_bpc_C", "SetCombatTextAndFont");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCombatTextAndFont", FnName));
 
 	Params::combat_text_widget_bpc_C_SetCombatTextAndFont Parms{};
 
@@ -85,10 +79,8 @@ void Ucombat_text_widget_bpc_C::SetCombatTextAndFont(const struct FArchonCombatT
 
 void Ucombat_text_widget_bpc_C::SetCombatTextColorAndOpacity(const struct FArchonCombatTextRecord& ArchonCombatTextRecord)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("combat_text_widget_bpc_C", "SetCombatTextColorAndOpacity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCombatTextColorAndOpacity", FnName));
 
 	Params::combat_text_widget_bpc_C_SetCombatTextColorAndOpacity Parms{};
 

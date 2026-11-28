@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_eventdispatcher_bpc_C::ExecuteUbergraph_player_eventdispatcher_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "ExecuteUbergraph_player_eventdispatcher_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_eventdispatcher_bpc_C", "ExecuteUbergraph_player_eventdispatcher_bpc", FuncInfo);
 
 	Params::player_eventdispatcher_bpc_C_ExecuteUbergraph_player_eventdispatcher_bpc Parms{};
 
@@ -44,10 +42,8 @@ void Uplayer_eventdispatcher_bpc_C::ExecuteUbergraph_player_eventdispatcher_bpc(
 
 void Uplayer_eventdispatcher_bpc_C::OnExposedBehemoth_Event(class AActor* Behemoth, class AMonsterPartActor* MonsterPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "OnExposedBehemoth_Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExposedBehemoth_Event", FnName));
 
 	Params::player_eventdispatcher_bpc_C_OnExposedBehemoth_Event Parms{};
 
@@ -63,10 +59,8 @@ void Uplayer_eventdispatcher_bpc_C::OnExposedBehemoth_Event(class AActor* Behemo
 
 void Uplayer_eventdispatcher_bpc_C::OnStaggeredBehemoth_Event()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "OnStaggeredBehemoth_Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStaggeredBehemoth_Event", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uplayer_eventdispatcher_bpc_C::OnStaggeredBehemoth_Event()
 
 void Uplayer_eventdispatcher_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,10 +85,8 @@ void Uplayer_eventdispatcher_bpc_C::ReceiveBeginPlay()
 
 void Uplayer_eventdispatcher_bpc_C::OnLoaded_1479572B48C9306A5B304B8C532F96E9(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "OnLoaded_1479572B48C9306A5B304B8C532F96E9");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_1479572B48C9306A5B304B8C532F96E9", FnName));
 
 	Params::player_eventdispatcher_bpc_C_OnLoaded_1479572B48C9306A5B304B8C532F96E9 Parms{};
 
@@ -107,16 +97,14 @@ void Uplayer_eventdispatcher_bpc_C::OnLoaded_1479572B48C9306A5B304B8C532F96E9(cl
 
 
 // Function player_eventdispatcher_bpc.player_eventdispatcher_bpc_C.RegisterToModifyOutgoingWeaponDamagePreMitigation
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // TScriptInterface<class Ibpi_damageevent_modifier_C>DamageEventModifier                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Uplayer_eventdispatcher_bpc_C::RegisterToModifyOutgoingWeaponDamagePreMitigation(TScriptInterface<class Ibpi_damageevent_modifier_C> DamageEventModifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "RegisterToModifyOutgoingWeaponDamagePreMitigation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterToModifyOutgoingWeaponDamagePreMitigation", FnName));
 
 	Params::player_eventdispatcher_bpc_C_RegisterToModifyOutgoingWeaponDamagePreMitigation Parms{};
 
@@ -141,10 +129,8 @@ void Uplayer_eventdispatcher_bpc_C::RegisterToModifyOutgoingWeaponDamagePreMitig
 
 void Uplayer_eventdispatcher_bpc_C::TryModfiyOutgoingWeaponDamagePreMitigation(const struct FDamageEventData& DamageEvent, class AActor* DamagedActor, const struct FGameplayTagContainer& DamageTags, bool HasHitResult, const struct FHitResult& HitResult, bool* Damage_Modified, struct FDamageEventData* Modified_Damage_Event, bool* Tags_Modified, struct FGameplayTagContainer* Modified_Tags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "TryModfiyOutgoingWeaponDamagePreMitigation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryModfiyOutgoingWeaponDamagePreMitigation", FnName));
 
 	Params::player_eventdispatcher_bpc_C_TryModfiyOutgoingWeaponDamagePreMitigation Parms{};
 
@@ -171,16 +157,14 @@ void Uplayer_eventdispatcher_bpc_C::TryModfiyOutgoingWeaponDamagePreMitigation(c
 
 
 // Function player_eventdispatcher_bpc.player_eventdispatcher_bpc_C.RegisterToModifyAnyOutgoingDamagePremit
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // TScriptInterface<class Ibpi_damageevent_modifier_C>DamageModifier                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Uplayer_eventdispatcher_bpc_C::RegisterToModifyAnyOutgoingDamagePremit(TScriptInterface<class Ibpi_damageevent_modifier_C> DamageModifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "RegisterToModifyAnyOutgoingDamagePremit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterToModifyAnyOutgoingDamagePremit", FnName));
 
 	Params::player_eventdispatcher_bpc_C_RegisterToModifyAnyOutgoingDamagePremit Parms{};
 
@@ -205,10 +189,8 @@ void Uplayer_eventdispatcher_bpc_C::RegisterToModifyAnyOutgoingDamagePremit(TScr
 
 void Uplayer_eventdispatcher_bpc_C::TryModifyAnyOutgoingDamagePremit(const struct FDamageEventData& DamageEventData, const struct FGameplayTagContainer& DamageTags, class AActor* DamagedActor, bool HasHitResult, const struct FHitResult& HitResult, bool* DamageModified, struct FDamageEventData* ModifiedDamageEvent, bool* TagsModified, struct FGameplayTagContainer* ModifiedTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "TryModifyAnyOutgoingDamagePremit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryModifyAnyOutgoingDamagePremit", FnName));
 
 	Params::player_eventdispatcher_bpc_C_TryModifyAnyOutgoingDamagePremit Parms{};
 
@@ -237,16 +219,14 @@ void Uplayer_eventdispatcher_bpc_C::TryModifyAnyOutgoingDamagePremit(const struc
 // Function player_eventdispatcher_bpc.player_eventdispatcher_bpc_C.AddPrioritizedModifier
 // (Private, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>&ModifierList                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>&ModifierList                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // TScriptInterface<class Ibpi_damageevent_modifier_C>NewModifier                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>*OutModifierList                                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>*OutModifierList                                        (Parm, OutParm, ZeroConstructor)
 
 void Uplayer_eventdispatcher_bpc_C::AddPrioritizedModifier(TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>& ModifierList, TScriptInterface<class Ibpi_damageevent_modifier_C> NewModifier, TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>* OutModifierList)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "AddPrioritizedModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddPrioritizedModifier", FnName));
 
 	Params::player_eventdispatcher_bpc_C_AddPrioritizedModifier Parms{};
 
@@ -277,10 +257,8 @@ void Uplayer_eventdispatcher_bpc_C::AddPrioritizedModifier(TArray<TScriptInterfa
 
 void Uplayer_eventdispatcher_bpc_C::TryModifyAnyIncomingDamagePremit(const struct FDamageEventData& DamageEventData, const struct FGameplayTagContainer& DamageTags, class AActor* DamagingActor, bool HasHitResult, const struct FHitResult& HitResult, bool* DamageModified, struct FDamageEventData* ModifiedDamageEvent, bool* TagsModified, struct FGameplayTagContainer* ModifiedTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "TryModifyAnyIncomingDamagePremit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryModifyAnyIncomingDamagePremit", FnName));
 
 	Params::player_eventdispatcher_bpc_C_TryModifyAnyIncomingDamagePremit Parms{};
 
@@ -307,16 +285,14 @@ void Uplayer_eventdispatcher_bpc_C::TryModifyAnyIncomingDamagePremit(const struc
 
 
 // Function player_eventdispatcher_bpc.player_eventdispatcher_bpc_C.RegisterToModifyAnyIncomingDamagePremit
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // TScriptInterface<class Ibpi_damageevent_modifier_C>DamageModifier                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Uplayer_eventdispatcher_bpc_C::RegisterToModifyAnyIncomingDamagePremit(TScriptInterface<class Ibpi_damageevent_modifier_C> DamageModifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "RegisterToModifyAnyIncomingDamagePremit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterToModifyAnyIncomingDamagePremit", FnName));
 
 	Params::player_eventdispatcher_bpc_C_RegisterToModifyAnyIncomingDamagePremit Parms{};
 
@@ -333,10 +309,8 @@ void Uplayer_eventdispatcher_bpc_C::RegisterToModifyAnyIncomingDamagePremit(TScr
 
 void Uplayer_eventdispatcher_bpc_C::UnregisterToModifyAnyIncomingDamagePremit(TScriptInterface<class Ibpi_damageevent_modifier_C> Modifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "UnregisterToModifyAnyIncomingDamagePremit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnregisterToModifyAnyIncomingDamagePremit", FnName));
 
 	Params::player_eventdispatcher_bpc_C_UnregisterToModifyAnyIncomingDamagePremit Parms{};
 
@@ -353,10 +327,8 @@ void Uplayer_eventdispatcher_bpc_C::UnregisterToModifyAnyIncomingDamagePremit(TS
 
 void Uplayer_eventdispatcher_bpc_C::UnregisterToModifyOutgoingWeaponDamagePreMitigation(TScriptInterface<class Ibpi_damageevent_modifier_C> Modifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "UnregisterToModifyOutgoingWeaponDamagePreMitigation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnregisterToModifyOutgoingWeaponDamagePreMitigation", FnName));
 
 	Params::player_eventdispatcher_bpc_C_UnregisterToModifyOutgoingWeaponDamagePreMitigation Parms{};
 
@@ -373,10 +345,8 @@ void Uplayer_eventdispatcher_bpc_C::UnregisterToModifyOutgoingWeaponDamagePreMit
 
 void Uplayer_eventdispatcher_bpc_C::UnregisterToModifyAnyOutgoingDamagePremit(TScriptInterface<class Ibpi_damageevent_modifier_C> Modifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "UnregisterToModifyAnyOutgoingDamagePremit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnregisterToModifyAnyOutgoingDamagePremit", FnName));
 
 	Params::player_eventdispatcher_bpc_C_UnregisterToModifyAnyOutgoingDamagePremit Parms{};
 
@@ -387,16 +357,14 @@ void Uplayer_eventdispatcher_bpc_C::UnregisterToModifyAnyOutgoingDamagePremit(TS
 
 
 // Function player_eventdispatcher_bpc.player_eventdispatcher_bpc_C.RegisterToModifyIncomingStaggerDamagePremit
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // TScriptInterface<class Ibpi_damageevent_modifier_C>New_Modifier                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Uplayer_eventdispatcher_bpc_C::RegisterToModifyIncomingStaggerDamagePremit(TScriptInterface<class Ibpi_damageevent_modifier_C> New_Modifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "RegisterToModifyIncomingStaggerDamagePremit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterToModifyIncomingStaggerDamagePremit", FnName));
 
 	Params::player_eventdispatcher_bpc_C_RegisterToModifyIncomingStaggerDamagePremit Parms{};
 
@@ -421,10 +389,8 @@ void Uplayer_eventdispatcher_bpc_C::RegisterToModifyIncomingStaggerDamagePremit(
 
 void Uplayer_eventdispatcher_bpc_C::TryModifyIncomingStaggerDamagePremit(const struct FDamageEventData& Damage_Event_Data, const struct FGameplayTagContainer& Damage_Tags, class AActor* Damaging_Actor, bool HasHitResult, const struct FHitResult& HitResult, bool* DamageModified, struct FDamageEventData* ModifiedDamageEvent, bool* TagsModified, struct FGameplayTagContainer* ModifiedTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "TryModifyIncomingStaggerDamagePremit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryModifyIncomingStaggerDamagePremit", FnName));
 
 	Params::player_eventdispatcher_bpc_C_TryModifyIncomingStaggerDamagePremit Parms{};
 
@@ -457,10 +423,8 @@ void Uplayer_eventdispatcher_bpc_C::TryModifyIncomingStaggerDamagePremit(const s
 
 void Uplayer_eventdispatcher_bpc_C::UnregisterToModifyIncomingStaggerDamagePremit(TScriptInterface<class Ibpi_damageevent_modifier_C> NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "UnregisterToModifyIncomingStaggerDamagePremit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnregisterToModifyIncomingStaggerDamagePremit", FnName));
 
 	Params::player_eventdispatcher_bpc_C_UnregisterToModifyIncomingStaggerDamagePremit Parms{};
 
@@ -478,7 +442,7 @@ void Uplayer_eventdispatcher_bpc_C::UnregisterToModifyIncomingStaggerDamagePremi
 // const struct FGameplayTagContainer&     Damage_Tags                                            (BlueprintVisible, BlueprintReadOnly, Parm)
 // bool                                    HasHitResult                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FHitResult&                HitResult                                              (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
-// TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>&Modifiers                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>&Modifiers                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool*                                   DamageModified                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // struct FDamageEventData*                ModifiedDamageEvent                                    (Parm, OutParm)
 // bool*                                   TagsModified                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -486,10 +450,8 @@ void Uplayer_eventdispatcher_bpc_C::UnregisterToModifyIncomingStaggerDamagePremi
 
 void Uplayer_eventdispatcher_bpc_C::TryModifyDamage(const struct FDamageEventData& Damage_Event, class AActor* Other_Actor, const struct FGameplayTagContainer& Damage_Tags, bool HasHitResult, const struct FHitResult& HitResult, TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>& Modifiers, bool* DamageModified, struct FDamageEventData* ModifiedDamageEvent, bool* TagsModified, struct FGameplayTagContainer* ModifiedTags) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_eventdispatcher_bpc_C", "TryModifyDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryModifyDamage", FnName));
 
 	Params::player_eventdispatcher_bpc_C_TryModifyDamage Parms{};
 

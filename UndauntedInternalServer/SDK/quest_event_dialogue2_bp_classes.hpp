@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 class Uquest_event_dialogue2_bp_C final : public UQuestEventData
 {
 public:
-	TArray<struct FArchonDialogLine>              lines;                                             // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FArchonDialogLine>              lines;                                             // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void OnProcessLocalizationDetailed(TArray<struct FDialogText>* StringsToLoc) const;

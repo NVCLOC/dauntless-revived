@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_hud_modifier_list_C::ExecuteUbergraph_w_hud_modifier_list(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_modifier_list_C", "ExecuteUbergraph_w_hud_modifier_list");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_hud_modifier_list_C", "ExecuteUbergraph_w_hud_modifier_list", FuncInfo);
 
 	Params::w_hud_modifier_list_C_ExecuteUbergraph_w_hud_modifier_list Parms{};
 
@@ -41,10 +39,8 @@ void Uw_hud_modifier_list_C::ExecuteUbergraph_w_hud_modifier_list(int32 EntryPoi
 
 void Uw_hud_modifier_list_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_modifier_list_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass cine_actor_interface.cine_actor_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Icine_actor_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Icine_actor_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void ReInitPhysics();
 	void DisableDynamics();

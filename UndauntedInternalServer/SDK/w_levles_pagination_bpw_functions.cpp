@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_levles_pagination_bpw_C::ExecuteUbergraph_w_levles_pagination_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "ExecuteUbergraph_w_levles_pagination_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_levles_pagination_bpw_C", "ExecuteUbergraph_w_levles_pagination_bpw", FuncInfo);
 
 	Params::w_levles_pagination_bpw_C_ExecuteUbergraph_w_levles_pagination_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_levles_pagination_bpw_C::ExecuteUbergraph_w_levles_pagination_bpw(int32 
 
 void Uw_levles_pagination_bpw_C::BndEvt__RightNextButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "BndEvt__RightNextButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__RightNextButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_levles_pagination_bpw_C::BndEvt__RightNextButton_K2Node_ComponentBoundEv
 
 void Uw_levles_pagination_bpw_C::BndEvt__RightNextButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "BndEvt__RightNextButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__RightNextButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_levles_pagination_bpw_C::BndEvt__RightNextButton_K2Node_ComponentBoundEv
 
 void Uw_levles_pagination_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_levles_pagination_bpw_C::Construct()
 
 void Uw_levles_pagination_bpw_C::BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Uw_levles_pagination_bpw_C::BndEvt__LeftNextButton_K2Node_ComponentBoundEve
 
 void Uw_levles_pagination_bpw_C::BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void Uw_levles_pagination_bpw_C::BndEvt__LeftNextButton_K2Node_ComponentBoundEve
 
 void Uw_levles_pagination_bpw_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_levles_pagination_bpw_C_Input_Swap Parms{};
 
@@ -133,10 +119,8 @@ void Uw_levles_pagination_bpw_C::Input_Swap(bool Using_Gamepad)
 
 void Uw_levles_pagination_bpw_C::OnSideButtonErrorClicked(bool bLeftButton)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "OnSideButtonErrorClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSideButtonErrorClicked", FnName));
 
 	Params::w_levles_pagination_bpw_C_OnSideButtonErrorClicked Parms{};
 
@@ -153,50 +137,14 @@ void Uw_levles_pagination_bpw_C::OnSideButtonErrorClicked(bool bLeftButton)
 
 void Uw_levles_pagination_bpw_C::OnSideButtonClicked(bool bLeftButton)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "OnSideButtonClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSideButtonClicked", FnName));
 
 	Params::w_levles_pagination_bpw_C_OnSideButtonClicked Parms{};
 
 	Parms.bLeftButton = bLeftButton;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_levles_pagination_bpw.w_levles_pagination_bpw_C.OnPageButtonsClicked
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// int32                                   PageIndex                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uw_levles_pagination_bpw_C::OnPageButtonsClicked(int32 PageIndex)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "OnPageButtonsClicked");
-
-	Params::w_levles_pagination_bpw_C_OnPageButtonsClicked Parms{};
-
-	Parms.PageIndex = PageIndex;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_levles_pagination_bpw.w_levles_pagination_bpw_C.OnUpdateSideButtons
-// (Event, Protected, BlueprintEvent)
-
-void Uw_levles_pagination_bpw_C::OnUpdateSideButtons()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "OnUpdateSideButtons");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -207,10 +155,8 @@ void Uw_levles_pagination_bpw_C::OnUpdateSideButtons()
 
 void Uw_levles_pagination_bpw_C::OnLoaded_177349104423B005F78948ABE372D047(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "OnLoaded_177349104423B005F78948ABE372D047");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_177349104423B005F78948ABE372D047", FnName));
 
 	Params::w_levles_pagination_bpw_C_OnLoaded_177349104423B005F78948ABE372D047 Parms{};
 
@@ -227,16 +173,44 @@ void Uw_levles_pagination_bpw_C::OnLoaded_177349104423B005F78948ABE372D047(class
 
 void Uw_levles_pagination_bpw_C::OnLoaded_81519C0343FE58277D20EEB5FF4E48D0(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_levles_pagination_bpw_C", "OnLoaded_81519C0343FE58277D20EEB5FF4E48D0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_81519C0343FE58277D20EEB5FF4E48D0", FnName));
 
 	Params::w_levles_pagination_bpw_C_OnLoaded_81519C0343FE58277D20EEB5FF4E48D0 Parms{};
 
 	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_levles_pagination_bpw.w_levles_pagination_bpw_C.OnPageButtonsClicked
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// int32                                   PageIndex                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uw_levles_pagination_bpw_C::OnPageButtonsClicked(int32 PageIndex)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPageButtonsClicked", FnName));
+
+	Params::w_levles_pagination_bpw_C_OnPageButtonsClicked Parms{};
+
+	Parms.PageIndex = PageIndex;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_levles_pagination_bpw.w_levles_pagination_bpw_C.OnUpdateSideButtons
+// (Event, Protected, BlueprintEvent)
+
+void Uw_levles_pagination_bpw_C::OnUpdateSideButtons()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateSideButtons", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

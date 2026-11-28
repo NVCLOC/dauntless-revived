@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubase_interaction_component_C::ExecuteUbergraph_base_interaction_component(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "ExecuteUbergraph_base_interaction_component");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "base_interaction_component_C", "ExecuteUbergraph_base_interaction_component", FuncInfo);
 
 	Params::base_interaction_component_C_ExecuteUbergraph_base_interaction_component Parms{};
 
@@ -41,10 +39,8 @@ void Ubase_interaction_component_C::ExecuteUbergraph_base_interaction_component(
 
 void Ubase_interaction_component_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ubase_interaction_component_C::ReceiveBeginPlay()
 
 void Ubase_interaction_component_C::ForceClearAllTimers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "ForceClearAllTimers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ForceClearAllTimers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Ubase_interaction_component_C::ForceClearAllTimers()
 
 void Ubase_interaction_component_C::BindOverlapEvents(class UPrimitiveComponent* PrimitiveComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "BindOverlapEvents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BindOverlapEvents", FnName));
 
 	Params::base_interaction_component_C_BindOverlapEvents Parms{};
 
@@ -94,10 +86,8 @@ void Ubase_interaction_component_C::BindOverlapEvents(class UPrimitiveComponent*
 
 void Ubase_interaction_component_C::OnInteractionEndOverlap(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "OnInteractionEndOverlap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInteractionEndOverlap", FnName));
 
 	Params::base_interaction_component_C_OnInteractionEndOverlap Parms{};
 
@@ -122,10 +112,8 @@ void Ubase_interaction_component_C::OnInteractionEndOverlap(class UPrimitiveComp
 
 void Ubase_interaction_component_C::OnInteractionBeingOverlap(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "OnInteractionBeingOverlap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInteractionBeingOverlap", FnName));
 
 	Params::base_interaction_component_C_OnInteractionBeingOverlap Parms{};
 
@@ -148,10 +136,8 @@ void Ubase_interaction_component_C::OnInteractionBeingOverlap(class UPrimitiveCo
 
 void Ubase_interaction_component_C::Comp_StopUse(class APawn* UsingPawn, bool Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "Comp_StopUse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Comp_StopUse", FnName));
 
 	Params::base_interaction_component_C_Comp_StopUse Parms{};
 
@@ -169,10 +155,8 @@ void Ubase_interaction_component_C::Comp_StopUse(class APawn* UsingPawn, bool Su
 
 void Ubase_interaction_component_C::Comp_StartUse(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "Comp_StartUse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Comp_StartUse", FnName));
 
 	Params::base_interaction_component_C_Comp_StartUse Parms{};
 
@@ -189,10 +173,8 @@ void Ubase_interaction_component_C::Comp_StartUse(class APawn* UsingPawn)
 
 void Ubase_interaction_component_C::Comp_unhighlight_interaction(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "Comp_unhighlight_interaction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Comp_unhighlight_interaction", FnName));
 
 	Params::base_interaction_component_C_Comp_unhighlight_interaction Parms{};
 
@@ -209,10 +191,8 @@ void Ubase_interaction_component_C::Comp_unhighlight_interaction(class APawn* Us
 
 void Ubase_interaction_component_C::Comp_highlight_interaction(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "Comp_highlight_interaction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Comp_highlight_interaction", FnName));
 
 	Params::base_interaction_component_C_Comp_highlight_interaction Parms{};
 
@@ -229,10 +209,8 @@ void Ubase_interaction_component_C::Comp_highlight_interaction(class APawn* Usin
 
 void Ubase_interaction_component_C::InteractionSuccess(class APawn* SucceedingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "InteractionSuccess");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InteractionSuccess", FnName));
 
 	Params::base_interaction_component_C_InteractionSuccess Parms{};
 
@@ -250,10 +228,8 @@ void Ubase_interaction_component_C::InteractionSuccess(class APawn* SucceedingPa
 
 void Ubase_interaction_component_C::ClientCancelFill(class APawn* UsingPawn, bool ChainedSuccess)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "ClientCancelFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientCancelFill", FnName));
 
 	Params::base_interaction_component_C_ClientCancelFill Parms{};
 
@@ -271,10 +247,8 @@ void Ubase_interaction_component_C::ClientCancelFill(class APawn* UsingPawn, boo
 
 void Ubase_interaction_component_C::ClientStartFill(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "ClientStartFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientStartFill", FnName));
 
 	Params::base_interaction_component_C_ClientStartFill Parms{};
 
@@ -291,10 +265,8 @@ void Ubase_interaction_component_C::ClientStartFill(class APawn* UsingPawn)
 
 void Ubase_interaction_component_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::base_interaction_component_C_ReceiveTick Parms{};
 
@@ -311,10 +283,8 @@ void Ubase_interaction_component_C::ReceiveTick(float DeltaSeconds)
 
 void Ubase_interaction_component_C::OnLoaded_09AE4DDF49C7EC6C60963AB7703F2FF9(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "OnLoaded_09AE4DDF49C7EC6C60963AB7703F2FF9");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_09AE4DDF49C7EC6C60963AB7703F2FF9", FnName));
 
 	Params::base_interaction_component_C_OnLoaded_09AE4DDF49C7EC6C60963AB7703F2FF9 Parms{};
 
@@ -332,10 +302,8 @@ void Ubase_interaction_component_C::OnLoaded_09AE4DDF49C7EC6C60963AB7703F2FF9(cl
 
 void Ubase_interaction_component_C::Component_CanUse_(class APawn* UsingPawn, bool* Usable_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "Component_CanUse?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Component_CanUse?", FnName));
 
 	Params::base_interaction_component_C_Component_CanUse_ Parms{};
 
@@ -357,10 +325,8 @@ void Ubase_interaction_component_C::Component_CanUse_(class APawn* UsingPawn, bo
 
 void Ubase_interaction_component_C::SetSiblingComponents(class UWidgetComponent* Callout, class UPrimitiveComponent* Range, class UPrimitiveComponent* Highlightable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interaction_component_C", "SetSiblingComponents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSiblingComponents", FnName));
 
 	Params::base_interaction_component_C_SetSiblingComponents Parms{};
 

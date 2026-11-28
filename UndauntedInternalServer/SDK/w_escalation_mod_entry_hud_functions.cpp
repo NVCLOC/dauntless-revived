@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_escalation_mod_entry_hud_C::ExecuteUbergraph_w_escalation_mod_entry_hud(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_hud_C", "ExecuteUbergraph_w_escalation_mod_entry_hud");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_escalation_mod_entry_hud_C", "ExecuteUbergraph_w_escalation_mod_entry_hud", FuncInfo);
 
 	Params::w_escalation_mod_entry_hud_C_ExecuteUbergraph_w_escalation_mod_entry_hud Parms{};
 
@@ -46,10 +44,8 @@ void Uw_escalation_mod_entry_hud_C::ExecuteUbergraph_w_escalation_mod_entry_hud(
 
 void Uw_escalation_mod_entry_hud_C::UpdateDisplay(const class FText& Name_0, const class FText& Description, const TSoftObjectPtr<class UTexture2D>& IconPtr, float DescriptionWrapLength)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_hud_C", "UpdateDisplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDisplay", FnName));
 
 	Params::w_escalation_mod_entry_hud_C_UpdateDisplay Parms{};
 
@@ -69,10 +65,8 @@ void Uw_escalation_mod_entry_hud_C::UpdateDisplay(const class FText& Name_0, con
 
 void Uw_escalation_mod_entry_hud_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_hud_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_escalation_mod_entry_hud_C_PreConstruct Parms{};
 
@@ -89,10 +83,8 @@ void Uw_escalation_mod_entry_hud_C::PreConstruct(bool IsDesignTime)
 
 void Uw_escalation_mod_entry_hud_C::LoadIcon(TSoftObjectPtr<class UTexture2D> Icon_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_hud_C", "LoadIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadIcon", FnName));
 
 	Params::w_escalation_mod_entry_hud_C_LoadIcon Parms{};
 
@@ -109,10 +101,8 @@ void Uw_escalation_mod_entry_hud_C::LoadIcon(TSoftObjectPtr<class UTexture2D> Ic
 
 void Uw_escalation_mod_entry_hud_C::OnLoaded_98862F3846E370DD64A0AE91EA15B545(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_hud_C", "OnLoaded_98862F3846E370DD64A0AE91EA15B545");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_98862F3846E370DD64A0AE91EA15B545", FnName));
 
 	Params::w_escalation_mod_entry_hud_C_OnLoaded_98862F3846E370DD64A0AE91EA15B545 Parms{};
 
@@ -125,16 +115,14 @@ void Uw_escalation_mod_entry_hud_C::OnLoaded_98862F3846E370DD64A0AE91EA15B545(cl
 // Function w_escalation_mod_entry_hud.w_escalation_mod_entry_hud_C.ParseHuntModifiersFunc
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>&                    RowNames                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<class FName>&                    InFilteredModNames                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<class FName>*                    OutFilteredModNames                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>&                    RowNames                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<class FName>&                    InFilteredModNames                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<class FName>*                    OutFilteredModNames                                    (Parm, OutParm, ZeroConstructor)
 
 void Uw_escalation_mod_entry_hud_C::ParseHuntModifiersFunc(TArray<class FName>& RowNames, TArray<class FName>& InFilteredModNames, TArray<class FName>* OutFilteredModNames)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_hud_C", "ParseHuntModifiersFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ParseHuntModifiersFunc", FnName));
 
 	Params::w_escalation_mod_entry_hud_C_ParseHuntModifiersFunc Parms{};
 

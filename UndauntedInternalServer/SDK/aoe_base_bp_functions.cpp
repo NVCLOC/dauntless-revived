@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aaoe_base_bp_C::ExecuteUbergraph_aoe_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "ExecuteUbergraph_aoe_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "aoe_base_bp_C", "ExecuteUbergraph_aoe_base_bp", FuncInfo);
 
 	Params::aoe_base_bp_C_ExecuteUbergraph_aoe_base_bp Parms{};
 
@@ -44,10 +42,8 @@ void Aaoe_base_bp_C::ExecuteUbergraph_aoe_base_bp(int32 EntryPoint)
 
 void Aaoe_base_bp_C::MulticastDebugSphere(const struct FVector& Center, float Radius)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "MulticastDebugSphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastDebugSphere", FnName));
 
 	Params::aoe_base_bp_C_MulticastDebugSphere Parms{};
 
@@ -63,10 +59,8 @@ void Aaoe_base_bp_C::MulticastDebugSphere(const struct FVector& Center, float Ra
 
 void Aaoe_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -79,10 +73,8 @@ void Aaoe_base_bp_C::ReceiveBeginPlay()
 
 void Aaoe_base_bp_C::PLayHitAudio(const struct FVector& WorldLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "PLayHitAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PLayHitAudio", FnName));
 
 	Params::aoe_base_bp_C_PLayHitAudio Parms{};
 
@@ -97,10 +89,8 @@ void Aaoe_base_bp_C::PLayHitAudio(const struct FVector& WorldLocation)
 
 void Aaoe_base_bp_C::BeginPlayPoolAgnostic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "BeginPlayPoolAgnostic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginPlayPoolAgnostic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +103,8 @@ void Aaoe_base_bp_C::BeginPlayPoolAgnostic()
 
 void Aaoe_base_bp_C::GetAoeElementType(class FName DamageRowName_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "GetAoeElementType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAoeElementType", FnName));
 
 	Params::aoe_base_bp_C_GetAoeElementType Parms{};
 
@@ -131,10 +119,8 @@ void Aaoe_base_bp_C::GetAoeElementType(class FName DamageRowName_0)
 
 void Aaoe_base_bp_C::AuthBroadcastDebugSphere()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "AuthBroadcastDebugSphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthBroadcastDebugSphere", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -149,10 +135,8 @@ void Aaoe_base_bp_C::AuthBroadcastDebugSphere()
 
 void Aaoe_base_bp_C::DrawDebugLine(const struct FVector& Start, const struct FVector& End, const struct FLinearColor& Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "DrawDebugLine");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawDebugLine", FnName));
 
 	Params::aoe_base_bp_C_DrawDebugLine Parms{};
 
@@ -169,10 +153,8 @@ void Aaoe_base_bp_C::DrawDebugLine(const struct FVector& Start, const struct FVe
 
 void Aaoe_base_bp_C::DrawDebugCollision()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "DrawDebugCollision");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawDebugCollision", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -186,10 +168,8 @@ void Aaoe_base_bp_C::DrawDebugCollision()
 
 void Aaoe_base_bp_C::Play_Hit_Effects(class UParticleSystem* Particle_System_To_Spawn, const struct FVector& World_Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "Play Hit Effects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play Hit Effects", FnName));
 
 	Params::aoe_base_bp_C_Play_Hit_Effects Parms{};
 
@@ -209,10 +189,8 @@ void Aaoe_base_bp_C::Play_Hit_Effects(class UParticleSystem* Particle_System_To_
 
 void Aaoe_base_bp_C::HandleHit_Server(class AActor* Damager, class AActor* DamagedActor, const struct FArchonCombatHitParams& Params_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "HandleHit_Server");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleHit_Server", FnName));
 
 	Params::aoe_base_bp_C_HandleHit_Server Parms{};
 
@@ -234,10 +212,8 @@ void Aaoe_base_bp_C::HandleHit_Server(class AActor* Damager, class AActor* Damag
 
 void Aaoe_base_bp_C::HandleHit_Client(class AActor* Damager, class AActor* DamagedActor, const struct FArchonCombatHitParams& Params_0, bool bHitWouldHaveSucceededOnServer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "HandleHit_Client");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleHit_Client", FnName));
 
 	Params::aoe_base_bp_C_HandleHit_Client Parms{};
 
@@ -255,10 +231,8 @@ void Aaoe_base_bp_C::HandleHit_Client(class AActor* Damager, class AActor* Damag
 
 void Aaoe_base_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -274,10 +248,8 @@ void Aaoe_base_bp_C::UserConstructionScript()
 
 void Aaoe_base_bp_C::Apply_Ao_EDamage(class UPrimitiveComponent* DamageShape, class FName DamageRowName_0, bool DivideDamageAmongTargets, struct FVector* ImpactLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "Apply Ao EDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Apply Ao EDamage", FnName));
 
 	Params::aoe_base_bp_C_Apply_Ao_EDamage Parms{};
 
@@ -300,10 +272,8 @@ void Aaoe_base_bp_C::Apply_Ao_EDamage(class UPrimitiveComponent* DamageShape, cl
 
 void Aaoe_base_bp_C::ApplySingleHitDamage(class UPrimitiveComponent* DamageShape, class FName DamageRowName_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "ApplySingleHitDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplySingleHitDamage", FnName));
 
 	Params::aoe_base_bp_C_ApplySingleHitDamage Parms{};
 
@@ -315,17 +285,15 @@ void Aaoe_base_bp_C::ApplySingleHitDamage(class UPrimitiveComponent* DamageShape
 
 
 // Function aoe_base_bp.aoe_base_bp_C.ReturnCollisionTypes
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UPrimitiveComponent*              Primitive                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<EObjectTypeQuery>*               ObjectTypes                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<EObjectTypeQuery>*               ObjectTypes                                            (Parm, OutParm, ZeroConstructor)
 
 void Aaoe_base_bp_C::ReturnCollisionTypes(class UPrimitiveComponent* Primitive, TArray<EObjectTypeQuery>* ObjectTypes)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "ReturnCollisionTypes");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReturnCollisionTypes", FnName));
 
 	Params::aoe_base_bp_C_ReturnCollisionTypes Parms{};
 
@@ -343,15 +311,13 @@ void Aaoe_base_bp_C::ReturnCollisionTypes(class UPrimitiveComponent* Primitive, 
 // Parameters:
 // class UActorComponent*                  HitComponent                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32                                   Index_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UMonsterPartComponent*>&   HitParts                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UMonsterPartComponent*>&   HitParts                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // class AActor**                          HitActor                                               (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Aaoe_base_bp_C::ReturnHitActorFromComponent(class UActorComponent* HitComponent, int32 Index_0, TArray<class UMonsterPartComponent*>& HitParts, class AActor** HitActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "ReturnHitActorFromComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReturnHitActorFromComponent", FnName));
 
 	Params::aoe_base_bp_C_ReturnHitActorFromComponent Parms{};
 
@@ -376,10 +342,8 @@ void Aaoe_base_bp_C::ReturnHitActorFromComponent(class UActorComponent* HitCompo
 
 void Aaoe_base_bp_C::GenerateSafeEmitterSpawnLocation(struct FVector* SpawnLocation, struct FRotator* SpawnRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "GenerateSafeEmitterSpawnLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GenerateSafeEmitterSpawnLocation", FnName));
 
 	Params::aoe_base_bp_C_GenerateSafeEmitterSpawnLocation Parms{};
 
@@ -400,10 +364,8 @@ void Aaoe_base_bp_C::GenerateSafeEmitterSpawnLocation(struct FVector* SpawnLocat
 
 void Aaoe_base_bp_C::OnActorHitByAoE(class AActor* HitActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "OnActorHitByAoE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActorHitByAoE", FnName));
 
 	Params::aoe_base_bp_C_OnActorHitByAoE Parms{};
 
@@ -414,22 +376,20 @@ void Aaoe_base_bp_C::OnActorHitByAoE(class AActor* HitActor)
 
 
 // Function aoe_base_bp.aoe_base_bp_C.FilterHitsByConeCheck
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UPrimitiveComponent*>&     HitComponents                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<struct FHitResult>&              HitResults                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>&     HitComponents                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+// TArray<struct FHitResult>&              HitResults                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // float                                   ConeAngleDegrees_0                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FRotator&                  ConeRotation                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FVector&                   ConeLocation                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPrimitiveComponent*>*     OutHitComponents                                       (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<struct FHitResult>*              OutHitResults                                          (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>*     OutHitComponents                                       (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
+// TArray<struct FHitResult>*              OutHitResults                                          (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Aaoe_base_bp_C::FilterHitsByConeCheck(TArray<class UPrimitiveComponent*>& HitComponents, TArray<struct FHitResult>& HitResults, float ConeAngleDegrees_0, const struct FRotator& ConeRotation, const struct FVector& ConeLocation, TArray<class UPrimitiveComponent*>* OutHitComponents, TArray<struct FHitResult>* OutHitResults)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "FilterHitsByConeCheck");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FilterHitsByConeCheck", FnName));
 
 	Params::aoe_base_bp_C_FilterHitsByConeCheck Parms{};
 
@@ -460,10 +420,8 @@ void Aaoe_base_bp_C::FilterHitsByConeCheck(TArray<class UPrimitiveComponent*>& H
 
 void Aaoe_base_bp_C::GetCustomDamageScale(class AActor* TargetActor, float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "GetCustomDamageScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCustomDamageScale", FnName));
 
 	Params::aoe_base_bp_C_GetCustomDamageScale Parms{};
 
@@ -486,14 +444,12 @@ void Aaoe_base_bp_C::GetCustomDamageScale(class AActor* TargetActor, float* Scal
 // float*                                  DamagePiercing                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  DamageElemental                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  DamageTrue                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FGameplayTag>*            AssetTags                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FGameplayTag>*            AssetTags                                              (Parm, OutParm, ZeroConstructor)
 
 void Aaoe_base_bp_C::GetDamageToApply(class FName DamageKey, float* PhysicalDamage, float* DamageBlunt, float* DamageCutting, float* DamagePiercing, float* DamageElemental, float* DamageTrue, TArray<struct FGameplayTag>* AssetTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "GetDamageToApply");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDamageToApply", FnName));
 
 	Params::aoe_base_bp_C_GetDamageToApply Parms{};
 
@@ -528,15 +484,13 @@ void Aaoe_base_bp_C::GetDamageToApply(class FName DamageKey, float* PhysicalDama
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UPrimitiveComponent*              Primitive_Component                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPrimitiveComponent*>*     HitComponents                                          (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<struct FHitResult>*              HitResults                                             (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>*     HitComponents                                          (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
+// TArray<struct FHitResult>*              HitResults                                             (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Aaoe_base_bp_C::GetPrimitiveOverlappingComponents(class UPrimitiveComponent* Primitive_Component, TArray<class UPrimitiveComponent*>* HitComponents, TArray<struct FHitResult>* HitResults)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "GetPrimitiveOverlappingComponents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPrimitiveOverlappingComponents", FnName));
 
 	Params::aoe_base_bp_C_GetPrimitiveOverlappingComponents Parms{};
 
@@ -560,10 +514,8 @@ void Aaoe_base_bp_C::GetPrimitiveOverlappingComponents(class UPrimitiveComponent
 
 void Aaoe_base_bp_C::CanHitObject(class UPrimitiveComponent* Component, bool* CanHit)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "CanHitObject");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanHitObject", FnName));
 
 	Params::aoe_base_bp_C_CanHitObject Parms{};
 
@@ -580,14 +532,12 @@ void Aaoe_base_bp_C::CanHitObject(class UPrimitiveComponent* Component, bool* Ca
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UInstancedStaticMeshComponent*    Component                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FHitResult>*              Hits                                                   (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<struct FHitResult>*              Hits                                                   (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Aaoe_base_bp_C::GetInstanceMeshHitResults(class UInstancedStaticMeshComponent* Component, TArray<struct FHitResult>* Hits)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "GetInstanceMeshHitResults");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInstanceMeshHitResults", FnName));
 
 	Params::aoe_base_bp_C_GetInstanceMeshHitResults Parms{};
 
@@ -603,22 +553,20 @@ void Aaoe_base_bp_C::GetInstanceMeshHitResults(class UInstancedStaticMeshCompone
 // Function aoe_base_bp.aoe_base_bp_C.FilterHitsByWedgeCheck
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UPrimitiveComponent*>&     HitComponents                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<struct FHitResult>&              HitResults                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>&     HitComponents                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+// TArray<struct FHitResult>&              HitResults                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // const struct FRotator&                  ConeRotation                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FVector&                   ConeLocation                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   WedgeStartAngle_0                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   WedgeEndAngle_0                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   WedgeWidth_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPrimitiveComponent*>*     OutHitComponents                                       (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<struct FHitResult>*              OutHitResults                                          (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>*     OutHitComponents                                       (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
+// TArray<struct FHitResult>*              OutHitResults                                          (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Aaoe_base_bp_C::FilterHitsByWedgeCheck(TArray<class UPrimitiveComponent*>& HitComponents, TArray<struct FHitResult>& HitResults, const struct FRotator& ConeRotation, const struct FVector& ConeLocation, float WedgeStartAngle_0, float WedgeEndAngle_0, float WedgeWidth_0, TArray<class UPrimitiveComponent*>* OutHitComponents, TArray<struct FHitResult>* OutHitResults)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "FilterHitsByWedgeCheck");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FilterHitsByWedgeCheck", FnName));
 
 	Params::aoe_base_bp_C_FilterHitsByWedgeCheck Parms{};
 
@@ -644,18 +592,16 @@ void Aaoe_base_bp_C::FilterHitsByWedgeCheck(TArray<class UPrimitiveComponent*>& 
 
 
 // Function aoe_base_bp.aoe_base_bp_C.AddHitActorToMap
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TMap<class AActor*, struct Factor_list>&ActorListMap                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// TMap<class AActor*, struct Factor_list>&ActorListMap                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AActor*                           GroupParentActor                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           NewActor                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Aaoe_base_bp_C::AddHitActorToMap(TMap<class AActor*, struct Factor_list>& ActorListMap, class AActor* GroupParentActor, class AActor* NewActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "AddHitActorToMap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddHitActorToMap", FnName));
 
 	Params::aoe_base_bp_C_AddHitActorToMap Parms{};
 
@@ -677,10 +623,8 @@ void Aaoe_base_bp_C::AddHitActorToMap(TMap<class AActor*, struct Factor_list>& A
 
 void Aaoe_base_bp_C::PlayAOEAudio(class UAkAudioEvent* AkEvent, const struct FVector& Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "PlayAOEAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayAOEAudio", FnName));
 
 	Params::aoe_base_bp_C_PlayAOEAudio Parms{};
 
@@ -698,10 +642,8 @@ void Aaoe_base_bp_C::PlayAOEAudio(class UAkAudioEvent* AkEvent, const struct FVe
 
 void Aaoe_base_bp_C::AOE_Instigator_Check(class FName DamageRowName_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "AOE_Instigator_Check");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AOE_Instigator_Check", FnName));
 
 	Params::aoe_base_bp_C_AOE_Instigator_Check Parms{};
 
@@ -712,11 +654,11 @@ void Aaoe_base_bp_C::AOE_Instigator_Check(class FName DamageRowName_0)
 
 
 // Function aoe_base_bp.aoe_base_bp_C.GetHitResultsByShape
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Ecollision_shape                        CollisionShape_0                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPrimitiveComponent*>&     HitComponentsIn                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<struct FHitResult>&              HitResultsIn                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>&     HitComponentsIn                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+// TArray<struct FHitResult>&              HitResultsIn                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // const struct FRotator&                  ConeRotation                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FVector&                   ConeLocation                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   ConeAngleDegrees_0                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -724,15 +666,13 @@ void Aaoe_base_bp_C::AOE_Instigator_Check(class FName DamageRowName_0)
 // float                                   WedgeEndAngle_0                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   WedgeWidth_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    DebugHitPlacement                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class UPrimitiveComponent*>*     HitComponentOut                                        (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<struct FHitResult>*              HitResultsOut                                          (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>*     HitComponentOut                                        (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
+// TArray<struct FHitResult>*              HitResultsOut                                          (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Aaoe_base_bp_C::GetHitResultsByShape(Ecollision_shape CollisionShape_0, TArray<class UPrimitiveComponent*>& HitComponentsIn, TArray<struct FHitResult>& HitResultsIn, const struct FRotator& ConeRotation, const struct FVector& ConeLocation, float ConeAngleDegrees_0, float WedgeStartAngle_0, float WedgeEndAngle_0, float WedgeWidth_0, bool DebugHitPlacement, TArray<class UPrimitiveComponent*>* HitComponentOut, TArray<struct FHitResult>* HitResultsOut)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "GetHitResultsByShape");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHitResultsByShape", FnName));
 
 	Params::aoe_base_bp_C_GetHitResultsByShape Parms{};
 
@@ -768,10 +708,8 @@ void Aaoe_base_bp_C::GetHitResultsByShape(Ecollision_shape CollisionShape_0, TAr
 
 void Aaoe_base_bp_C::GetAoeTargets(class UPrimitiveComponent* DamageShape, struct FAoeHitActorSet* UniqueHits)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "GetAoeTargets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAoeTargets", FnName));
 
 	Params::aoe_base_bp_C_GetAoeTargets Parms{};
 
@@ -785,20 +723,18 @@ void Aaoe_base_bp_C::GetAoeTargets(class UPrimitiveComponent* DamageShape, struc
 
 
 // Function aoe_base_bp.aoe_base_bp_C.FilterComponentsByCone
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UPrimitiveComponent*>&     HitComponents                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>&     HitComponents                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // float                                   ConeAngleDegrees_0                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FRotator&                  ConeRotation                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FVector&                   ConeLocation                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPrimitiveComponent*>*     OutHitComponents                                       (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>*     OutHitComponents                                       (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Aaoe_base_bp_C::FilterComponentsByCone(TArray<class UPrimitiveComponent*>& HitComponents, float ConeAngleDegrees_0, const struct FRotator& ConeRotation, const struct FVector& ConeLocation, TArray<class UPrimitiveComponent*>* OutHitComponents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "FilterComponentsByCone");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FilterComponentsByCone", FnName));
 
 	Params::aoe_base_bp_C_FilterComponentsByCone Parms{};
 
@@ -819,20 +755,18 @@ void Aaoe_base_bp_C::FilterComponentsByCone(TArray<class UPrimitiveComponent*>& 
 // Function aoe_base_bp.aoe_base_bp_C.FilterComponentsByWedge
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UPrimitiveComponent*>&     HitComponents                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>&     HitComponents                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // const struct FRotator&                  ConeRotation                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FVector&                   ConeLocation                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   WedgeStartAngle_0                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   WedgeEndAngle_0                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   WedgeWidth_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPrimitiveComponent*>*     OutHitComponents                                       (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>*     OutHitComponents                                       (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Aaoe_base_bp_C::FilterComponentsByWedge(TArray<class UPrimitiveComponent*>& HitComponents, const struct FRotator& ConeRotation, const struct FVector& ConeLocation, float WedgeStartAngle_0, float WedgeEndAngle_0, float WedgeWidth_0, TArray<class UPrimitiveComponent*>* OutHitComponents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "FilterComponentsByWedge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FilterComponentsByWedge", FnName));
 
 	Params::aoe_base_bp_C_FilterComponentsByWedge Parms{};
 
@@ -853,18 +787,16 @@ void Aaoe_base_bp_C::FilterComponentsByWedge(TArray<class UPrimitiveComponent*>&
 
 
 // Function aoe_base_bp.aoe_base_bp_C.FilterComponents
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Ecollision_shape                        Selection                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPrimitiveComponent*>&     HitComponents                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<class UPrimitiveComponent*>*     NewParam                                               (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>&     HitComponents                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+// TArray<class UPrimitiveComponent*>*     NewParam                                               (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Aaoe_base_bp_C::FilterComponents(Ecollision_shape Selection, TArray<class UPrimitiveComponent*>& HitComponents, TArray<class UPrimitiveComponent*>* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "FilterComponents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FilterComponents", FnName));
 
 	Params::aoe_base_bp_C_FilterComponents Parms{};
 
@@ -892,10 +824,8 @@ void Aaoe_base_bp_C::FilterComponents(Ecollision_shape Selection, TArray<class U
 
 void Aaoe_base_bp_C::DealDamageToActor(class AActor* HitActor, class UPrimitiveComponent* HitComponent, const struct FHitResult& HitInfo, class FName DamageRowName_0, float DamageMultiplier, const struct FGuid& GUIDOfAttack)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "DealDamageToActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DealDamageToActor", FnName));
 
 	Params::aoe_base_bp_C_DealDamageToActor Parms{};
 
@@ -920,10 +850,8 @@ void Aaoe_base_bp_C::DealDamageToActor(class AActor* HitActor, class UPrimitiveC
 
 void Aaoe_base_bp_C::GetDebrisData(EPhysicalSurface SurfaceType, struct Fdebris_vfx_struct* FoundVFX, bool* HasFound, class FName* SurfaceName) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_bp_C", "GetDebrisData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDebrisData", FnName));
 
 	Params::aoe_base_bp_C_GetDebrisData Parms{};
 

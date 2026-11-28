@@ -43,8 +43,8 @@ public:
 	void GetLookAtPoint(const struct FVector& InKiteLocation, const struct FVector& InFishLocation, struct FVector* OutLookAtPoint);
 	void GetLookAtDirection(const struct FVector& InUpVector, const struct FVector& InKiteToFishVector, struct FVector* OutLookAtDirection);
 	void GetCameraLocation(const struct FVector& InLookAtPoint, const struct FVector& InLookAtDirection, float InDistance, struct FVector* OutCameraLocation);
-	void GetCameraRotation(const struct FVector& InLookAtDirection, struct FRotator* OutCameraRotation);
 	void BuildDesiredTransform(class AActor* FirstActor, class AActor* SecondActor, struct FTransform* OutTransform);
+	void GetCameraRotation(const struct FVector& InLookAtDirection, struct FRotator* OutCameraRotation);
 
 public:
 	static class UClass* StaticClass()

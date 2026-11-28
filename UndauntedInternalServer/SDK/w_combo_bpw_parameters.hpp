@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "ui_combo_structs.hpp"
 #include "UMG_structs.hpp"
-#include "Engine_structs.hpp"
-#include "ui_combo_keytype_structs.hpp"
+#include "ui_combo_structs.hpp"
 #include "InputCore_structs.hpp"
+#include "ui_combo_keytype_structs.hpp"
 #include "ui_combo_input_concept_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -47,12 +47,12 @@ public:
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_MakeLiteralName_ReturnValue;              // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue_1;        // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping;    // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping;    // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FInputActionKeyMapping                 CallFunc_Array_Get_Item;                           // 0x0068(0x0028)()
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0090(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_MakeLiteralName_ReturnValue_1;            // 0x0094(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_9C[0x4];                                       // 0x009C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping_1;  // 0x00A0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping_1;  // 0x00A0(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FInputActionKeyMapping                 CallFunc_Array_Get_Item_1;                         // 0x00B0(0x0028)()
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x00DC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -61,7 +61,7 @@ public:
 	uint8                                         Pad_DF[0x1];                                       // 0x00DF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue_2;        // 0x00E0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_MakeLiteralName_ReturnValue_2;            // 0x00E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping_2;  // 0x00F0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping_2;  // 0x00F0(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FInputActionKeyMapping                 CallFunc_Array_Get_Item_2;                         // 0x0100(0x0028)()
 	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0128(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x012C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -152,7 +152,7 @@ public:
 	struct FKey                                   K2Node_Select_Default_2;                           // 0x01C0(0x0018)(HasGetValueTypeHash)
 	int32                                         CallFunc_GetChildrenCount_ReturnValue;             // 0x01D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1DC[0x4];                                      // 0x01DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x01E0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x01E0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x01F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1F1[0x7];                                      // 0x01F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_ReplaceTokens_ReturnValue;                // 0x01F8(0x0018)()
@@ -206,7 +206,7 @@ public:
 	struct FKey                                   K2Node_Select_Default_2;                           // 0x01A0(0x0018)(HasGetValueTypeHash)
 	struct FKey                                   K2Node_Select_Default_3;                           // 0x01B8(0x0018)(HasGetValueTypeHash)
 	class UPanelSlot*                             CallFunc_AddChild_ReturnValue;                     // 0x01D0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x01D8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x01D8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_ReplaceTokens_ReturnValue;                // 0x01E8(0x0018)()
 };
 DUMPER7_ASSERTS_w_combo_bpw_C_SetupCombo_2;
@@ -223,8 +223,8 @@ public:
 	bool                                          Temp_bool_Variable_1;                              // 0x001A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsPlatformPS4_ReturnValue;                // 0x001B(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class FName, class FText>                K2Node_Select_Default;                             // 0x0020(0x0050)()
-	TMap<class FName, class FText>                K2Node_Select_Default_1;                           // 0x0070(0x0050)()
+	TMap<class FName, class FText>                K2Node_Select_Default;                             // 0x0020(0x0050)(ZeroConstructor)
+	TMap<class FName, class FText>                K2Node_Select_Default_1;                           // 0x0070(0x0050)(ZeroConstructor)
 	class FText                                   CallFunc_Map_Find_Value;                           // 0x00C0(0x0018)()
 	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x00D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_D9[0x7];                                       // 0x00D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])

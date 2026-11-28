@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_bindings_C::ExecuteUbergraph_w_options_bindings(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_bindings_C", "ExecuteUbergraph_w_options_bindings");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_bindings_C", "ExecuteUbergraph_w_options_bindings", FuncInfo);
 
 	Params::w_options_bindings_C_ExecuteUbergraph_w_options_bindings Parms{};
 
@@ -43,10 +41,8 @@ void Uw_options_bindings_C::ExecuteUbergraph_w_options_bindings(int32 EntryPoint
 
 void Uw_options_bindings_C::OnCategorySwitched(class UWidget* FocusedCategoryWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_bindings_C", "OnCategorySwitched");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCategorySwitched", FnName));
 
 	Params::w_options_bindings_C_OnCategorySwitched Parms{};
 
@@ -61,10 +57,8 @@ void Uw_options_bindings_C::OnCategorySwitched(class UWidget* FocusedCategoryWid
 
 void Uw_options_bindings_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_bindings_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uw_options_bindings_C::Construct()
 
 void Uw_options_bindings_C::GetGenderIdentity(ECharacterGender* GenderIdentity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_bindings_C", "GetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetGenderIdentity", FnName));
 
 	Params::w_options_bindings_C_GetGenderIdentity Parms{};
 
@@ -98,10 +90,8 @@ void Uw_options_bindings_C::GetGenderIdentity(ECharacterGender* GenderIdentity)
 
 void Uw_options_bindings_C::SetGenderIdentity(ECharacterGender Gender)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_bindings_C", "SetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGenderIdentity", FnName));
 
 	Params::w_options_bindings_C_SetGenderIdentity Parms{};
 

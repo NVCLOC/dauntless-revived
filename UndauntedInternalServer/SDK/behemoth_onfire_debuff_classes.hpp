@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "dot_base_debuff_classes.hpp"
 #include "Engine_structs.hpp"
+#include "dot_base_debuff_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
@@ -29,15 +29,15 @@ public:
 	class Umonsterpart_bpc_C*                     NewVar_0_0;                                        // 0x06B0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         DamageTickTime;                                    // 0x06B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TotalDamage;                                       // 0x06BC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class Umonsterpart_bpc_C*>             LMonsterParts;                                     // 0x06C0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class Umonsterpart_bpc_C*>             LMonsterParts;                                     // 0x06C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
 
 public:
 	void ExecuteUbergraph_behemoth_onfire_debuff(int32 EntryPoint);
-	void OnRemoved();
-	void AuthDoDamage();
 	void AuthApplyPartDamage();
-	void OnAdded();
+	void AuthDoDamage();
 	void MulticastOnAdded();
+	void OnAdded();
+	void OnRemoved();
 
 public:
 	static class UClass* StaticClass()

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ulightweight_keybind_bpw_C::ExecuteUbergraph_lightweight_keybind_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lightweight_keybind_bpw_C", "ExecuteUbergraph_lightweight_keybind_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "lightweight_keybind_bpw_C", "ExecuteUbergraph_lightweight_keybind_bpw", FuncInfo);
 
 	Params::lightweight_keybind_bpw_C_ExecuteUbergraph_lightweight_keybind_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Ulightweight_keybind_bpw_C::ExecuteUbergraph_lightweight_keybind_bpw(int32 
 
 void Ulightweight_keybind_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lightweight_keybind_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::lightweight_keybind_bpw_C_PreConstruct Parms{};
 
@@ -63,10 +59,8 @@ void Ulightweight_keybind_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Ulightweight_keybind_bpw_C::UpdateKey(const struct FKey& Key_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lightweight_keybind_bpw_C", "UpdateKey");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateKey", FnName));
 
 	Params::lightweight_keybind_bpw_C_UpdateKey Parms{};
 

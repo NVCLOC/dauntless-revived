@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "behemoth_state_event_structs.hpp"
 #include "behemoth_states_enum_structs.hpp"
+#include "behemoth_state_event_structs.hpp"
 
 
 SDK_NAMESPACE_START

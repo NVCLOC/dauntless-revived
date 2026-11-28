@@ -56,16 +56,6 @@ public:
 };
 DUMPER7_ASSERTS_w_options_category_tabs_C_on_selected;
 
-// Function w_options_category_tabs.w_options_category_tabs_C.UpdateButtonHints
-// 0x0050 (0x0050 - 0x0000)
-struct w_options_category_tabs_C_UpdateButtonHints final
-{
-public:
-	TSoftObjectPtr<class UTexture2D>              PreviousButton;                                    // 0x0000(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-	TSoftObjectPtr<class UTexture2D>              NextButton;                                        // 0x0028(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_w_options_category_tabs_C_UpdateButtonHints;
-
 // Function w_options_category_tabs.w_options_category_tabs_C.OnLoaded_A058EA6248D678A919D5DF9194DD1F8D
 // 0x0008 (0x0008 - 0x0000)
 struct w_options_category_tabs_C_OnLoaded_A058EA6248D678A919D5DF9194DD1F8D final
@@ -83,6 +73,16 @@ public:
 	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_w_options_category_tabs_C_OnLoaded_A058EA6248D678A919D5DF91967DEF2D;
+
+// Function w_options_category_tabs.w_options_category_tabs_C.UpdateButtonHints
+// 0x0050 (0x0050 - 0x0000)
+struct w_options_category_tabs_C_UpdateButtonHints final
+{
+public:
+	TSoftObjectPtr<class UTexture2D>              PreviousButton;                                    // 0x0000(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+	TSoftObjectPtr<class UTexture2D>              NextButton;                                        // 0x0028(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_w_options_category_tabs_C_UpdateButtonHints;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

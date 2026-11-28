@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Apaper_hail_projectile_secondary_bp_C::ExecuteUbergraph_paper_hail_projectile_secondary_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "ExecuteUbergraph_paper_hail_projectile_secondary_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "paper_hail_projectile_secondary_bp_C", "ExecuteUbergraph_paper_hail_projectile_secondary_bp", FuncInfo);
 
 	Params::paper_hail_projectile_secondary_bp_C_ExecuteUbergraph_paper_hail_projectile_secondary_bp Parms{};
 
@@ -46,10 +44,8 @@ void Apaper_hail_projectile_secondary_bp_C::ExecuteUbergraph_paper_hail_projecti
 
 void Apaper_hail_projectile_secondary_bp_C::ReceivedArchonAbilityDamage(float DamageReceived_0, class AController* InstigatedBy, class AActor* DamageCauser, const struct FArchonAbilityDamageInfo& DamageInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "ReceivedArchonAbilityDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedArchonAbilityDamage", FnName));
 
 	Params::paper_hail_projectile_secondary_bp_C_ReceivedArchonAbilityDamage Parms{};
 
@@ -67,10 +63,8 @@ void Apaper_hail_projectile_secondary_bp_C::ReceivedArchonAbilityDamage(float Da
 
 void Apaper_hail_projectile_secondary_bp_C::MultiDestroy()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "MultiDestroy");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiDestroy", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -87,10 +81,8 @@ void Apaper_hail_projectile_secondary_bp_C::MultiDestroy()
 
 void Apaper_hail_projectile_secondary_bp_C::DamageReceived(class AActor* DamagedActor, float Damage, const class UDamageType* DamageType, class AController* InstigatedBy, class AActor* DamageCauser)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "DamageReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DamageReceived", FnName));
 
 	Params::paper_hail_projectile_secondary_bp_C_DamageReceived Parms{};
 
@@ -115,10 +107,8 @@ void Apaper_hail_projectile_secondary_bp_C::DamageReceived(class AActor* Damaged
 
 void Apaper_hail_projectile_secondary_bp_C::TriggerDamageText(class AActor* DamageInstigator, float DamageAmount, bool HasImpactLocation, const struct FVector& ImpactLocation, const struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "TriggerDamageText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerDamageText", FnName));
 
 	Params::paper_hail_projectile_secondary_bp_C_TriggerDamageText Parms{};
 
@@ -140,10 +130,8 @@ void Apaper_hail_projectile_secondary_bp_C::TriggerDamageText(class AActor* Dama
 
 void Apaper_hail_projectile_secondary_bp_C::ProjectileExploded(const struct FVector& ExplosionLocation, EProjectileExplodeType ExplodeType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "ProjectileExploded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProjectileExploded", FnName));
 
 	Params::paper_hail_projectile_secondary_bp_C_ProjectileExploded Parms{};
 
@@ -161,10 +149,8 @@ void Apaper_hail_projectile_secondary_bp_C::ProjectileExploded(const struct FVec
 
 void Apaper_hail_projectile_secondary_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::paper_hail_projectile_secondary_bp_C_ReceiveTick Parms{};
 
@@ -174,15 +160,13 @@ void Apaper_hail_projectile_secondary_bp_C::ReceiveTick(float DeltaSeconds)
 }
 
 
-// Function paper_hail_projectile_secondary_bp.paper_hail_projectile_secondary_bp_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
+// Function paper_hail_projectile_secondary_bp.paper_hail_projectile_secondary_bp_C.MeshScaledown__FinishedFunc
+// (BlueprintEvent)
 
-void Apaper_hail_projectile_secondary_bp_C::ReceiveBeginPlay()
+void Apaper_hail_projectile_secondary_bp_C::MeshScaledown__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MeshScaledown__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -193,38 +177,20 @@ void Apaper_hail_projectile_secondary_bp_C::ReceiveBeginPlay()
 
 void Apaper_hail_projectile_secondary_bp_C::MeshScaledown__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "MeshScaledown__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MeshScaledown__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function paper_hail_projectile_secondary_bp.paper_hail_projectile_secondary_bp_C.MeshScaledown__FinishedFunc
-// (BlueprintEvent)
+// Function paper_hail_projectile_secondary_bp.paper_hail_projectile_secondary_bp_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
 
-void Apaper_hail_projectile_secondary_bp_C::MeshScaledown__FinishedFunc()
+void Apaper_hail_projectile_secondary_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "MeshScaledown__FinishedFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function paper_hail_projectile_secondary_bp.paper_hail_projectile_secondary_bp_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
-
-void Apaper_hail_projectile_secondary_bp_C::Timeline_0__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -235,10 +201,20 @@ void Apaper_hail_projectile_secondary_bp_C::Timeline_0__UpdateFunc()
 
 void Apaper_hail_projectile_secondary_bp_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_projectile_secondary_bp_C", "Timeline_0__FinishedFunc");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function paper_hail_projectile_secondary_bp.paper_hail_projectile_secondary_bp_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void Apaper_hail_projectile_secondary_bp_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

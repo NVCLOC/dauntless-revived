@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
-#include "shield_data_structs.hpp"
+#include "shield_parameters_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "archon_impulse_structs.hpp"
-#include "CoreUObject_structs.hpp"
+#include "shield_data_structs.hpp"
 #include "GameplayTags_structs.hpp"
-#include "shield_parameters_structs.hpp"
+#include "archon_impulse_structs.hpp"
 #include "AkAudio_structs.hpp"
 
 
@@ -28,7 +28,7 @@ class Ushieldable_bpc_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<struct Fshield_data>                   ShieldData;                                        // 0x00B8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fshield_data>                   ShieldData;                                        // 0x00B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TMulticastInlineDelegate<void(const struct FGameplayTag& RemovedReasonTag, const struct FGuid& ShieldGUID)> OnShieldRemoved; // 0x00C8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	class UAbilitySystemComponent*                OwnerAbilitySystem;                                // 0x00D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TMulticastInlineDelegate<void(const struct Fshield_data& ShieldData_0)> OnShieldAdded;           // 0x00E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
@@ -41,10 +41,10 @@ public:
 	class UParticleSystemComponent*               ShieldVFXRef;                                      // 0x0110(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         L_TempIndex;                                       // 0x0118(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_11C[0x4];                                      // 0x011C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Farchon_impulse>                ImpulsesOnShieldApplied;                           // 0x0120(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Farchon_impulse>                ImpulsesOnShieldApplied;                           // 0x0120(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	TMulticastInlineDelegate<void(const struct Fshield_data& ShieldData_0)> OnShieldRefreshed;       // 0x0130(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	class UParticleSystemComponent*               ShieldBreakParticle;                               // 0x0140(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<class FName, struct Fshield_parameters>  ShieldParameters;                                  // 0x0148(0x0050)(Edit, BlueprintVisible)
+	TMap<class FName, struct Fshield_parameters>  ShieldParameters;                                  // 0x0148(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void ExecuteUbergraph_shieldable_bpc(int32 EntryPoint);

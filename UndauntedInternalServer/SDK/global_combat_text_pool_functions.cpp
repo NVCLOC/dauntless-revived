@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 class UArchonCombatTextWidgetComponent* Aglobal_combat_text_pool_C::SpawnCombatTextWidgetComponent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_combat_text_pool_C", "SpawnCombatTextWidgetComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnCombatTextWidgetComponent", FnName));
 
 	Params::global_combat_text_pool_C_SpawnCombatTextWidgetComponent Parms{};
 

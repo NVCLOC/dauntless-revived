@@ -10,29 +10,29 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_appearance_category_tab_button_bpw.w_appearance_category_tab_button_bpw_C
-// 0x0020 (0x04C8 - 0x04A8)
+// 0x0020 (0x04C0 - 0x04A0)
 class Uw_appearance_category_tab_button_bpw_C final : public UArchonTabButton
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x04A8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UWidgetAnimation*                       button_unhover;                                    // 0x04B0(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
-	class UWidgetAnimation*                       Button_Hover;                                      // 0x04B8(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
-	class UImage*                                 frame;                                             // 0x04C0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x04A0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UWidgetAnimation*                       button_unhover;                                    // 0x04A8(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
+	class UWidgetAnimation*                       Button_Hover;                                      // 0x04B0(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
+	class UImage*                                 frame;                                             // 0x04B8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_w_appearance_category_tab_button_bpw(int32 EntryPoint);
-	void BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature();
 	void BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature();
-	void OnTabIconUpdated();
+	void BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature();
 	void OnLoaded_267A00A8405FB467C655939B80D5A1F3(class UObject* Loaded);
+	void OnTabIconUpdated();
 
 public:
 	static class UClass* StaticClass()

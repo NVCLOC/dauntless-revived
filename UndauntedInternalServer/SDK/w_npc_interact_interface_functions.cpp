@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void Iw_npc_interact_interface_C::NPCInteractInitialize(class Avendor_interactive_bp_C* Vendor, EScreenAccessButtonSubType SubType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("w_npc_interact_interface_C", "NPCInteractInitialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"NPCInteractInitialize", FnName));
 
 	Params::w_npc_interact_interface_C_NPCInteractInitialize Parms{};
 

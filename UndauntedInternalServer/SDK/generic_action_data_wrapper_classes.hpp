@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 class Ugeneric_action_data_wrapper_C final : public Ubase_lookup_data_wrapper_C
 {
 public:
-	struct Fgeneric_action_set_entry              GenericActionData;                                 // 0x0028(0x0018)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	struct Fgeneric_action_set_entry              GenericActionData;                                 // 0x0028(0x0018)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

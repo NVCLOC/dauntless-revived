@@ -12,24 +12,23 @@
 
 #include "ClothingSystemRuntimeNv_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "ClothingSystemRuntimeCommon_structs.hpp"
-#include "ClothingSystemRuntimeCommon_classes.hpp"
 #include "ClothingSystemRuntimeInterface_classes.hpp"
+#include "ClothingSystemRuntimeCommon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // Class ClothingSystemRuntimeNv.ClothConfigNv
-// 0x0118 (0x0140 - 0x0028)
-class UClothConfigNv final : public UClothConfigCommon
+// 0x00D8 (0x0100 - 0x0028)
+class UClothConfigNv final : public UClothConfigBase
 {
 public:
-	EClothingWindMethodNv                         ClothingWindMethod;                                // 0x0028(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EClothingWindMethod                           WindMethod;                                        // 0x0028(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FClothConstraintSetupNv                VerticalConstraint;                                // 0x002C(0x0010)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	struct FClothConstraintSetupNv                HorizontalConstraint;                              // 0x003C(0x0010)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	struct FClothConstraintSetupNv                BendConstraint;                                    // 0x004C(0x0010)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	struct FClothConstraintSetupNv                ShearConstraint;                                   // 0x005C(0x0010)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	struct FClothConstraintSetup                  VerticalConstraintConfig;                          // 0x002C(0x0010)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	struct FClothConstraintSetup                  HorizontalConstraintConfig;                        // 0x003C(0x0010)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	struct FClothConstraintSetup                  BendConstraintConfig;                              // 0x004C(0x0010)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	struct FClothConstraintSetup                  ShearConstraintConfig;                             // 0x005C(0x0010)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 	float                                         SelfCollisionRadius;                               // 0x006C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         SelfCollisionStiffness;                            // 0x0070(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         SelfCollisionCullScale;                            // 0x0074(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -53,12 +52,7 @@ public:
 	float                                         CollisionThickness;                                // 0x00F0(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         AnimDriveSpringStiffness;                          // 0x00F4(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         AnimDriveDamperStiffness;                          // 0x00F8(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EClothingWindMethod_Legacy                    WindMethod;                                        // 0x00FC(0x0001)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_FD[0x3];                                       // 0x00FD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FClothConstraintSetup_Legacy           VerticalConstraintConfig;                          // 0x0100(0x0010)(Deprecated, NoDestructor, NativeAccessSpecifierPublic)
-	struct FClothConstraintSetup_Legacy           HorizontalConstraintConfig;                        // 0x0110(0x0010)(Deprecated, NoDestructor, NativeAccessSpecifierPublic)
-	struct FClothConstraintSetup_Legacy           BendConstraintConfig;                              // 0x0120(0x0010)(Deprecated, NoDestructor, NativeAccessSpecifierPublic)
-	struct FClothConstraintSetup_Legacy           ShearConstraintConfig;                             // 0x0130(0x0010)(Deprecated, NoDestructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_FC[0x4];                                       // 0x00FC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -75,6 +69,31 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UClothConfigNv;
+
+// Class ClothingSystemRuntimeNv.ClothingAssetNv
+// 0x00E8 (0x0190 - 0x00A8)
+class UClothingAssetNv final : public UClothingAssetCommon
+{
+public:
+	struct FClothConfig                           ClothConfig;                                       // 0x00A8(0x00D4)(Deprecated, NoDestructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_17C[0x4];                                      // 0x017C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FClothLODData>                  LODData;                                           // 0x0180(0x0010)(ZeroConstructor, Deprecated, NativeAccessSpecifierPublic)
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("ClothingAssetNv")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"ClothingAssetNv")
+	}
+	static class UClothingAssetNv* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UClothingAssetNv>();
+	}
+};
+DUMPER7_ASSERTS_UClothingAssetNv;
 
 // Class ClothingSystemRuntimeNv.ClothingSimulationFactoryNv
 // 0x0000 (0x0028 - 0x0028)
@@ -104,7 +123,10 @@ public:
 	uint8                                         Pad_30[0x10];                                      // 0x0030(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
+	void DisableGravityOverride();
+	void EnableGravityOverride(const struct FVector& InVector);
 	void SetAnimDriveDamperStiffness(float InStiffness);
+	void SetAnimDriveSpringStiffness(float InStiffness);
 
 public:
 	static class UClass* StaticClass()
@@ -122,30 +144,50 @@ public:
 };
 DUMPER7_ASSERTS_UClothingSimulationInteractorNv;
 
-// Class ClothingSystemRuntimeNv.ClothPhysicalMeshDataNv_Legacy
-// 0x0040 (0x0120 - 0x00E0)
-class UClothPhysicalMeshDataNv_Legacy final : public UClothPhysicalMeshDataBase_Legacy
+// Class ClothingSystemRuntimeNv.ClothLODDataNv
+// 0x0000 (0x0090 - 0x0090)
+class UClothLODDataNv final : public UClothLODDataBase
 {
 public:
-	TArray<float>                                 MaxDistances;                                      // 0x00E0(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<float>                                 BackstopDistances;                                 // 0x00F0(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<float>                                 BackstopRadiuses;                                  // 0x0100(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<float>                                 AnimDriveMultipliers;                              // 0x0110(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("ClothLODDataNv")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"ClothLODDataNv")
+	}
+	static class UClothLODDataNv* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UClothLODDataNv>();
+	}
+};
+DUMPER7_ASSERTS_UClothLODDataNv;
+
+// Class ClothingSystemRuntimeNv.ClothPhysicalMeshDataNv
+// 0x0040 (0x0120 - 0x00E0)
+class UClothPhysicalMeshDataNv final : public UClothPhysicalMeshDataBase
+{
+public:
+	TArray<float>                                 MaxDistances;                                      // 0x00E0(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<float>                                 BackstopDistances;                                 // 0x00F0(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<float>                                 BackstopRadiuses;                                  // 0x0100(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<float>                                 AnimDriveMultipliers;                              // 0x0110(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
 	{
-		STATIC_CLASS_IMPL("ClothPhysicalMeshDataNv_Legacy")
+		STATIC_CLASS_IMPL("ClothPhysicalMeshDataNv")
 	}
 	static const class FName& StaticName()
 	{
-		STATIC_NAME_IMPL(L"ClothPhysicalMeshDataNv_Legacy")
+		STATIC_NAME_IMPL(L"ClothPhysicalMeshDataNv")
 	}
-	static class UClothPhysicalMeshDataNv_Legacy* GetDefaultObj()
+	static class UClothPhysicalMeshDataNv* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UClothPhysicalMeshDataNv_Legacy>();
+		return GetDefaultObjImpl<UClothPhysicalMeshDataNv>();
 	}
 };
-DUMPER7_ASSERTS_UClothPhysicalMeshDataNv_Legacy;
+DUMPER7_ASSERTS_UClothPhysicalMeshDataNv;
 
 SDK_NAMESPACE_END

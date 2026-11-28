@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubpw_WorldMap_C::ExecuteUbergraph_bpw_WorldMap(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_WorldMap_C", "ExecuteUbergraph_bpw_WorldMap");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bpw_WorldMap_C", "ExecuteUbergraph_bpw_WorldMap", FuncInfo);
 
 	Params::bpw_WorldMap_C_ExecuteUbergraph_bpw_WorldMap Parms{};
 
@@ -41,10 +39,8 @@ void Ubpw_WorldMap_C::ExecuteUbergraph_bpw_WorldMap(int32 EntryPoint)
 
 void Ubpw_WorldMap_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_WorldMap_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

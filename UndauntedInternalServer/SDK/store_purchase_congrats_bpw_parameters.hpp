@@ -30,15 +30,6 @@ public:
 };
 DUMPER7_ASSERTS_store_purchase_congrats_bpw_C_ExecuteUbergraph_store_purchase_congrats_bpw;
 
-// Function store_purchase_congrats_bpw.store_purchase_congrats_bpw_C.OnAnimationStarted
-// 0x0008 (0x0008 - 0x0000)
-struct store_purchase_congrats_bpw_C_OnAnimationStarted final
-{
-public:
-	const class UWidgetAnimation*                 Animation;                                         // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_store_purchase_congrats_bpw_C_OnAnimationStarted;
-
 // Function store_purchase_congrats_bpw.store_purchase_congrats_bpw_C.GetDefaultFocusedWidget
 // 0x0008 (0x0008 - 0x0000)
 struct store_purchase_congrats_bpw_C_GetDefaultFocusedWidget final
@@ -47,6 +38,15 @@ public:
 	class UWidget*                                ReturnValue;                                       // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_store_purchase_congrats_bpw_C_GetDefaultFocusedWidget;
+
+// Function store_purchase_congrats_bpw.store_purchase_congrats_bpw_C.OnAnimationStarted
+// 0x0008 (0x0008 - 0x0000)
+struct store_purchase_congrats_bpw_C_OnAnimationStarted final
+{
+public:
+	const class UWidgetAnimation*                 Animation;                                         // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_store_purchase_congrats_bpw_C_OnAnimationStarted;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

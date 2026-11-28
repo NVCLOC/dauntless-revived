@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Apaper_hail_vine_bp_C::ExecuteUbergraph_paper_hail_vine_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_vine_bp_C", "ExecuteUbergraph_paper_hail_vine_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "paper_hail_vine_bp_C", "ExecuteUbergraph_paper_hail_vine_bp", FuncInfo);
 
 	Params::paper_hail_vine_bp_C_ExecuteUbergraph_paper_hail_vine_bp Parms{};
 
@@ -41,10 +39,8 @@ void Apaper_hail_vine_bp_C::ExecuteUbergraph_paper_hail_vine_bp(int32 EntryPoint
 
 void Apaper_hail_vine_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paper_hail_vine_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

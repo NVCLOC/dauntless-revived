@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubpw_reticle_C::ExecuteUbergraph_bpw_reticle(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_reticle_C", "ExecuteUbergraph_bpw_reticle");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bpw_reticle_C", "ExecuteUbergraph_bpw_reticle", FuncInfo);
 
 	Params::bpw_reticle_C_ExecuteUbergraph_bpw_reticle Parms{};
 
@@ -43,10 +41,8 @@ void Ubpw_reticle_C::ExecuteUbergraph_bpw_reticle(int32 EntryPoint)
 
 void Ubpw_reticle_C::ResetWeaponReticle(bool IsOnPaperdoll)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_reticle_C", "ResetWeaponReticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetWeaponReticle", FnName));
 
 	Params::bpw_reticle_C_ResetWeaponReticle Parms{};
 
@@ -64,10 +60,8 @@ void Ubpw_reticle_C::ResetWeaponReticle(bool IsOnPaperdoll)
 
 void Ubpw_reticle_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_reticle_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::bpw_reticle_C_Tick Parms{};
 
@@ -85,10 +79,8 @@ void Ubpw_reticle_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 
 void Ubpw_reticle_C::SetReticleColor(class UImage* Target)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_reticle_C", "SetReticleColor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetReticleColor", FnName));
 
 	Params::bpw_reticle_C_SetReticleColor Parms{};
 
@@ -105,10 +97,8 @@ void Ubpw_reticle_C::SetReticleColor(class UImage* Target)
 
 void Ubpw_reticle_C::SetWeaponReticle(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_reticle_C", "SetWeaponReticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWeaponReticle", FnName));
 
 	Params::bpw_reticle_C_SetWeaponReticle Parms{};
 
@@ -127,10 +117,8 @@ void Ubpw_reticle_C::SetWeaponReticle(bool* Success)
 
 void Ubpw_reticle_C::SetReticleVisibility(bool* IsVisible_0, class UImage** VisibleImage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_reticle_C", "SetReticleVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetReticleVisibility", FnName));
 
 	Params::bpw_reticle_C_SetReticleVisibility Parms{};
 

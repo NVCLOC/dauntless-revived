@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "ActorAnimPair_structs.hpp"
 #include "CinematicPlayerState_structs.hpp"
-#include "AkAudio_structs.hpp"
+#include "ActorAnimRefPair_structs.hpp"
+#include "ReplacementActorPostCineTransform_structs.hpp"
 #include "weather_type_enum_structs.hpp"
 #include "dynamic_cinematic_component_preload_parameters_structs.hpp"
-#include "ActorAnimRefPair_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "ReplacementActorPostCineTransform_structs.hpp"
+#include "ActorAnimPair_structs.hpp"
+#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -61,15 +61,15 @@ public:
 	uint8                                         Pad_88[0x8];                                       // 0x0088(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x0090(0x0030)(IsPlainOldData, NoDestructor)
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue_1;              // 0x00C0(0x0030)(IsPlainOldData, NoDestructor)
-	TArray<struct FTransform>                     K2Node_MakeArray_Array;                            // 0x00F0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FTransform>                     K2Node_MakeArray_Array;                            // 0x00F0(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0100(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Add_ReturnValue_1;                  // 0x0104(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0108(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0110(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0114(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_115[0x3];                                      // 0x0115(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0118(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x0128(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0118(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x0128(0x0010)(ZeroConstructor, ReferenceParm)
 	class AArchonPlayerState*                     CallFunc_Array_Get_Item;                           // 0x0138(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0140(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_144[0x4];                                      // 0x0144(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -119,10 +119,10 @@ public:
 	int32                                         CallFunc_Array_Add_ReturnValue_3;                  // 0x0354(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable_5;                  // 0x0358(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_5;                 // 0x035C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates_1; // 0x0360(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters_1; // 0x0370(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates_2; // 0x0380(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters_2; // 0x0390(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates_1; // 0x0360(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters_1; // 0x0370(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates_2; // 0x0380(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters_2; // 0x0390(0x0010)(ZeroConstructor, ReferenceParm)
 	class AArchonCharacter*                       CallFunc_Array_Get_Item_4;                         // 0x03A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonCharacter*                       CallFunc_Array_Get_Item_5;                         // 0x03A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TScriptInterface<class Iplayer_interface_C>   K2Node_DynamicCast_AsPlayer_Interface;             // 0x03B0(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -149,7 +149,7 @@ public:
 	bool                                          CallFunc_Less_IntInt_ReturnValue_4;                // 0x042D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_42E[0x2];                                      // 0x042E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable; // 0x0430(0x0010)(ConstParm, ZeroConstructor, NoDestructor)
-	TArray<class ALevelSequenceActor*>            K2Node_MakeArray_Array_1;                          // 0x0440(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class ALevelSequenceActor*>            K2Node_MakeArray_Array_1;                          // 0x0440(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Add_ReturnValue_4;                  // 0x0450(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Add_ReturnValue_5;                  // 0x0454(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0458(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -158,8 +158,8 @@ public:
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_4;              // 0x0488(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0498(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_499[0x7];                                      // 0x0499(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates_3; // 0x04A0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters_3; // 0x04B0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates_3; // 0x04A0(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters_3; // 0x04B0(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Loop_Counter_Variable_6;                  // 0x04C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4C4[0x4];                                      // 0x04C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AArchonCharacter*                       CallFunc_Array_Get_Item_6;                         // 0x04C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -217,7 +217,7 @@ public:
 	bool                                          CallFunc_IsValid_ReturnValue_12;                   // 0x0670(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_671[0x3];                                      // 0x0671(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Add_ReturnValue_8;                  // 0x0674(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UAkAudioBank*>                   K2Node_MakeArray_Array_2;                          // 0x0678(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UAkAudioBank*>                   K2Node_MakeArray_Array_2;                          // 0x0678(0x0010)(ZeroConstructor, ReferenceParm)
 	struct Fdynamic_cinematic_component_preload_parameters K2Node_MakeStruct_dynamic_cinematic_component_preload_parameters; // 0x0688(0x00B0)(HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Add_ReturnValue_9;                  // 0x0738(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
@@ -333,14 +333,14 @@ public:
 	TScriptInterface<class IBPI_player_animdata_C> K2Node_DynamicCast_AsBPI_Player_Animdata;         // 0x0048(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_59[0x7];                                       // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UAnimSequenceBase*>              CallFunc_GetIntroAnimations_IntroAnimations;       // 0x0060(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UAnimSequenceBase*>              CallFunc_GetIntroAnimations_IntroAnimations;       // 0x0060(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_LastIndex_ReturnValue;              // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0074(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_RandomIntegerInRange_ReturnValue;         // 0x0078(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x007C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_7D[0x3];                                       // 0x007D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UAnimSequenceBase*                      CallFunc_Array_Get_Item;                           // 0x0080(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UAnimSequenceBase*>              CallFunc_GetLevelSequenceActorAnimations_ReturnValue; // 0x0088(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UAnimSequenceBase*>              CallFunc_GetLevelSequenceActorAnimations_ReturnValue; // 0x0088(0x0010)(ZeroConstructor, ReferenceParm)
 	class UAnimSequenceBase*                      CallFunc_Array_Get_Item_1;                         // 0x0098(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x00A4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

@@ -58,9 +58,9 @@ struct hunt_function_library_C_GetMatchmakerHuntDataFromPlayerHunt final
 public:
 	class FString                                 PlayerHuntId;                                      // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FMatchmakerHuntTableData>       MatchmakerHuntsData;                               // 0x0018(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class FName>                           LMatchmakingOptions;                               // 0x0028(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FMatchmakerHuntTableData>       OutArray;                                          // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FMatchmakerHuntTableData>       MatchmakerHuntsData;                               // 0x0018(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class FName>                           LMatchmakingOptions;                               // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FMatchmakerHuntTableData>       OutArray;                                          // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class UHuntCatalog*                           CallFunc_GetHunts_ReturnValue;                     // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UHuntCatalog*                           CallFunc_GetHunts_ReturnValue_1;                   // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -80,7 +80,7 @@ public:
 	bool                                          CallFunc_GetMatchmakerHunt_ReturnValue;            // 0x0268(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_269[0x3];                                      // 0x0269(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x026C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           CallFunc_GetUnlockedMatchmakingOptions_ReturnValue; // 0x0270(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetUnlockedMatchmakingOptions_ReturnValue; // 0x0270(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_hunt_function_library_C_GetMatchmakerHuntDataFromPlayerHunt;
 
@@ -93,7 +93,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FMatchmakerHuntTableData               MatchmakerHuntData;                                // 0x0018(0x01C8)(Parm, OutParm)
 	struct FMatchmakerHuntTableData               Temp_wildcard_Variable;                            // 0x01E0(0x01C8)()
-	TArray<struct FMatchmakerHuntTableData>       CallFunc_GetMatchmakerHuntDataFromPlayerHunt_MatchmakerHuntsData; // 0x03A8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FMatchmakerHuntTableData>       CallFunc_GetMatchmakerHuntDataFromPlayerHunt_MatchmakerHuntsData; // 0x03A8(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FMatchmakerHuntTableData               CallFunc_Array_Get_Item;                           // 0x03B8(0x01C8)()
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0580(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0584(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -127,7 +127,7 @@ public:
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0220(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_221[0x3];                                      // 0x0221(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Temp_int_Variable;                                 // 0x0224(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FMatchmakerHuntTableData>       CallFunc_GetMatchmakerHuntDataFromPlayerHunt_MatchmakerHuntsData; // 0x0228(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FMatchmakerHuntTableData>       CallFunc_GetMatchmakerHuntDataFromPlayerHunt_MatchmakerHuntsData; // 0x0228(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FMatchmakerHuntTableData               CallFunc_Array_Get_Item;                           // 0x0238(0x01C8)()
 	int32                                         CallFunc_Max_ReturnValue;                          // 0x0400(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Conv_IntToFloat_ReturnValue;              // 0x0404(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -162,7 +162,7 @@ public:
 	struct FMatchmakerHuntTableData               CallFunc_GetMatchmakerHunt_HuntData;               // 0x0050(0x01C8)()
 	bool                                          CallFunc_GetMatchmakerHunt_ReturnValue;            // 0x0218(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_219[0x7];                                      // 0x0219(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FMatchmakerHuntTableData>       CallFunc_GetMatchmakerHuntDataFromPlayerHunt_MatchmakerHuntsData; // 0x0220(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FMatchmakerHuntTableData>       CallFunc_GetMatchmakerHuntDataFromPlayerHunt_MatchmakerHuntsData; // 0x0220(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FMatchmakerHuntTableData               CallFunc_Array_Get_Item;                           // 0x0230(0x01C8)()
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x03F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x03FC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

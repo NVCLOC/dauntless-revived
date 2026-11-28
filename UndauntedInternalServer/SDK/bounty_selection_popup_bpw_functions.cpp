@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubounty_selection_popup_bpw_C::ExecuteUbergraph_bounty_selection_popup_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_selection_popup_bpw_C", "ExecuteUbergraph_bounty_selection_popup_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bounty_selection_popup_bpw_C", "ExecuteUbergraph_bounty_selection_popup_bpw", FuncInfo);
 
 	Params::bounty_selection_popup_bpw_C_ExecuteUbergraph_bounty_selection_popup_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ubounty_selection_popup_bpw_C::ExecuteUbergraph_bounty_selection_popup_bpw(
 
 void Ubounty_selection_popup_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_selection_popup_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ubounty_selection_popup_bpw_C::Construct()
 
 void Ubounty_selection_popup_bpw_C::OnBountyDisplayAnimationTriggered()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_selection_popup_bpw_C", "OnBountyDisplayAnimationTriggered");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBountyDisplayAnimationTriggered", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Ubounty_selection_popup_bpw_C::OnBountyDisplayAnimationTriggered()
 
 void Ubounty_selection_popup_bpw_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_selection_popup_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::bounty_selection_popup_bpw_C_InputSwap Parms{};
 
@@ -91,10 +83,8 @@ void Ubounty_selection_popup_bpw_C::InputSwap(const bool UsingGamepad)
 
 class UWidget* Ubounty_selection_popup_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_selection_popup_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::bounty_selection_popup_bpw_C_GetDefaultFocusedWidget Parms{};
 

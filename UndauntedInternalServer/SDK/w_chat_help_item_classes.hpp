@@ -17,20 +17,20 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_chat_help_item.w_chat_help_item_C
-// 0x0048 (0x0320 - 0x02D8)
+// 0x0048 (0x0318 - 0x02D0)
 class Uw_chat_help_item_C final : public UUserWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UTextBlock*                             CommandText;                                       // 0x02E0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UTextBlock*                             HintText;                                          // 0x02E8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class FText                                   Command;                                           // 0x02F0(0x0018)(Edit, BlueprintVisible, ExposeOnSpawn)
-	class FText                                   Hint;                                              // 0x0308(0x0018)(Edit, BlueprintVisible, ExposeOnSpawn)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UTextBlock*                             CommandText;                                       // 0x02D8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             HintText;                                          // 0x02E0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class FText                                   Command;                                           // 0x02E8(0x0018)(Edit, BlueprintVisible, ExposeOnSpawn)
+	class FText                                   Hint;                                              // 0x0300(0x0018)(Edit, BlueprintVisible, ExposeOnSpawn)
 
 public:
 	void ExecuteUbergraph_w_chat_help_item(int32 EntryPoint);
-	void OnSynchronizeProperties();
 	void Construct();
+	void OnSynchronizeProperties();
 
 public:
 	static class UClass* StaticClass()

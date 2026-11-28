@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "Engine_structs.hpp"
+#include "behemoth_metadata_structs.hpp"
 #include "beam_request_structs.hpp"
 #include "GameplayTags_structs.hpp"
-#include "behemoth_metadata_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -63,7 +63,7 @@ public:
 	struct FDataTableRowHandle                    TuningPresetRow;                                   // 0x0038(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 	class UObject*                                __WorldContext;                                    // 0x0048(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Umulti_behemoth_content_spec_C*         MultiBehemothSpec;                                 // 0x0050(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UGameModeContentSpecification*>  L_SpecList;                                        // 0x0058(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UGameModeContentSpecification*>  L_SpecList;                                        // 0x0058(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0068(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class AGameStateBase*                         CallFunc_GetGameState_ReturnValue;                 // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0080(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -117,8 +117,8 @@ public:
 	class UPhxBaseCompositeGameContent*           CallFunc_GetParentContent_ReturnValue_1;           // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x00A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_A9[0x7];                                       // 0x00A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         CallFunc_GetOwnedGameplayActors_ReturnValue;       // 0x00B0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FGameContentParticipant>        CallFunc_GetContentParticipants_ReturnValue;       // 0x00C0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         CallFunc_GetOwnedGameplayActors_ReturnValue;       // 0x00B0(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct FGameContentParticipant>        CallFunc_GetContentParticipants_ReturnValue;       // 0x00C0(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x00D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -130,6 +130,7 @@ public:
 	bool                                          CallFunc_DoesContainerMatchTagQuery_ReturnValue;   // 0x00DE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_NotEqual_ObjectObject_ReturnValue;        // 0x00DF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsTagQueryEmpty_ReturnValue;              // 0x00E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_2;                  // 0x00E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_game_content_function_library_C_GetFirstParentMatchingQuery;
 
@@ -159,13 +160,13 @@ DUMPER7_ASSERTS_game_content_function_library_C_ConstructBeamRequest;
 struct game_content_function_library_C_FilterOutEmptyContentLocations final
 {
 public:
-	TArray<class AActor*>                         ContentLocations;                                  // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<EGameContentState>                     RequireOneOfTheseContentStates;                    // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         ContentLocations;                                  // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<EGameContentState>                     RequireOneOfTheseContentStates;                    // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         ContentLocationsWithContentInThem;                 // 0x0028(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         ContentLocationsWithContentInThem;                 // 0x0028(0x0010)(Parm, OutParm, ZeroConstructor)
 	bool                                          L_Found;                                           // 0x0038(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_39[0x7];                                       // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         L_ContentLocationsWithContent;                     // 0x0040(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
+	TArray<class AActor*>                         L_ContentLocationsWithContent;                     // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 	bool                                          Temp_bool_True_if_break_was_hit_Variable;          // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x3];                                       // 0x0051(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -182,7 +183,7 @@ public:
 	class Uisland_content_location_bpc_C*         CallFunc_GetComponentByClass_ReturnValue;          // 0x0078(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_81[0x7];                                       // 0x0081(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UPhxBaseGameContent*>            CallFunc_GetAttachedGameModeContents_ReturnValue;  // 0x0088(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UPhxBaseGameContent*>            CallFunc_GetAttachedGameModeContents_ReturnValue;  // 0x0088(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0098(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_3;               // 0x009C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue_1;             // 0x00A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -209,8 +210,8 @@ struct game_content_function_library_C_GetAllContentInHierarchyRecursive final
 public:
 	class UPhxBaseGameContent*                    ContentToCheck;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPhxBaseGameContent*>            ChildGameContents;                                 // 0x0010(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class UPhxBaseGameContent*>            L_ChildContent;                                    // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UPhxBaseGameContent*>            ChildGameContents;                                 // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class UPhxBaseGameContent*>            L_ChildContent;                                    // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class UPhxBaseCompositeGameContent*           K2Node_DynamicCast_AsPhx_Base_Composite_Game_Content; // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_39[0x3];                                       // 0x0039(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -218,7 +219,7 @@ public:
 	class UPhxBaseGameContent*                    CallFunc_Array_Get_Item;                           // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UPhxBaseGameContent*>            CallFunc_GetAllContentInHierarchyRecursive_ChildGameContents; // 0x0050(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UPhxBaseGameContent*>            CallFunc_GetAllContentInHierarchyRecursive_ChildGameContents; // 0x0050(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0060(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0064(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -234,12 +235,12 @@ struct game_content_function_library_C_GetAllContentImplementingInterface final
 public:
 	class UPhxBaseGameContent*                    ParentContent;                                     // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UClass*                                 Interface;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<EGameContentState>                     RequireOneOfTheseStates;                           // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<EGameContentState>                     RequireOneOfTheseStates;                           // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPhxBaseGameContent*>            ChildContentImplementingInterface;                 // 0x0028(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class UPhxBaseGameContent*>            L_AllContent;                                      // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UPhxBaseGameContent*>            L_ChildContentMatchingInterface;                   // 0x0048(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UPhxBaseGameContent*>            CallFunc_GetAllContentInHierarchyRecursive_ChildGameContents; // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UPhxBaseGameContent*>            ChildContentImplementingInterface;                 // 0x0028(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class UPhxBaseGameContent*>            L_AllContent;                                      // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UPhxBaseGameContent*>            L_ChildContentMatchingInterface;                   // 0x0048(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UPhxBaseGameContent*>            CallFunc_GetAllContentInHierarchyRecursive_ChildGameContents; // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x006C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -262,11 +263,11 @@ DUMPER7_ASSERTS_game_content_function_library_C_GetAllContentImplementingInterfa
 struct game_content_function_library_C_GetGameContentsInStates final
 {
 public:
-	TArray<class UPhxBaseGameContent*>            GameContents;                                      // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<EGameContentState>                     AllowedContentStates;                              // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UPhxBaseGameContent*>            GameContents;                                      // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<EGameContentState>                     AllowedContentStates;                              // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPhxBaseGameContent*>            ContentsMatchingStates;                            // 0x0028(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class UPhxBaseGameContent*>            L_contentsMatchingState;                           // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UPhxBaseGameContent*>            ContentsMatchingStates;                            // 0x0028(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class UPhxBaseGameContent*>            L_contentsMatchingState;                           // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x004C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

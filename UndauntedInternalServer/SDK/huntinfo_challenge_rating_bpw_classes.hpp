@@ -17,12 +17,12 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass huntinfo_challenge_rating_bpw.huntinfo_challenge_rating_bpw_C
-// 0x0010 (0x02E8 - 0x02D8)
+// 0x0010 (0x02E0 - 0x02D0)
 class Uhuntinfo_challenge_rating_bpw_C final : public UUserWidget
 {
 public:
-	class UImage*                                 ChallengeColor;                                    // 0x02D8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UTextBlock*                             TextBlock_14;                                      // 0x02E0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UImage*                                 ChallengeColor;                                    // 0x02D0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             TextBlock_14;                                      // 0x02D8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	void UpdateChallengeStatus(const class FString& PlayerHuntId, const class FString& MatchmakerHuntID, class UPlayerLoadoutViewModel* PlayerLoadout);

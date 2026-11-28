@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uescalation_mode_bpc_C::ExecuteUbergraph_escalation_mode_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "ExecuteUbergraph_escalation_mode_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_mode_bpc_C", "ExecuteUbergraph_escalation_mode_bpc", FuncInfo);
 
 	Params::escalation_mode_bpc_C_ExecuteUbergraph_escalation_mode_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uescalation_mode_bpc_C::ExecuteUbergraph_escalation_mode_bpc(int32 EntryPoi
 
 void Uescalation_mode_bpc_C::Event_OnEscalationCrystalInteracted(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "Event_OnEscalationCrystalInteracted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event_OnEscalationCrystalInteracted", FnName));
 
 	Params::escalation_mode_bpc_C_Event_OnEscalationCrystalInteracted Parms{};
 
@@ -63,10 +59,8 @@ void Uescalation_mode_bpc_C::Event_OnEscalationCrystalInteracted(class UArchonIn
 
 void Uescalation_mode_bpc_C::OnHuntEnded_Event_0(bool bSuccess)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "OnHuntEnded_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHuntEnded_Event_0", FnName));
 
 	Params::escalation_mode_bpc_C_OnHuntEnded_Event_0 Parms{};
 
@@ -81,10 +75,8 @@ void Uescalation_mode_bpc_C::OnHuntEnded_Event_0(bool bSuccess)
 
 void Uescalation_mode_bpc_C::OnEventEndingBegin()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "OnEventEndingBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEventEndingBegin", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -98,10 +90,8 @@ void Uescalation_mode_bpc_C::OnEventEndingBegin()
 
 void Uescalation_mode_bpc_C::OnItemWithCustomDataReceived(const struct FGiveItemInfo& GrantedItem, class AArchonPlayerState* ReceivingPlayerState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "OnItemWithCustomDataReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemWithCustomDataReceived", FnName));
 
 	Params::escalation_mode_bpc_C_OnItemWithCustomDataReceived Parms{};
 
@@ -116,14 +106,12 @@ void Uescalation_mode_bpc_C::OnItemWithCustomDataReceived(const struct FGiveItem
 // (Event, Protected, HasOutParams, BlueprintEvent)
 // Parameters:
 // const class AArchonPlayerController*    Player                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TMap<class FName, float>&         Modifiers                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const TMap<class FName, float>&         Modifiers                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uescalation_mode_bpc_C::RefreshPlayerSeasonalPower(const class AArchonPlayerController* Player, const TMap<class FName, float>& Modifiers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "RefreshPlayerSeasonalPower");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshPlayerSeasonalPower", FnName));
 
 	Params::escalation_mode_bpc_C_RefreshPlayerSeasonalPower Parms{};
 
@@ -139,10 +127,8 @@ void Uescalation_mode_bpc_C::RefreshPlayerSeasonalPower(const class AArchonPlaye
 
 void Uescalation_mode_bpc_C::StartSequenceTransition()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "StartSequenceTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartSequenceTransition", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +139,8 @@ void Uescalation_mode_bpc_C::StartSequenceTransition()
 
 void Uescalation_mode_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -169,10 +153,8 @@ void Uescalation_mode_bpc_C::ReceiveBeginPlay()
 
 void Uescalation_mode_bpc_C::OnRoundStarted_Event_0(int32 Round)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "OnRoundStarted_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRoundStarted_Event_0", FnName));
 
 	Params::escalation_mode_bpc_C_OnRoundStarted_Event_0 Parms{};
 
@@ -190,10 +172,8 @@ void Uescalation_mode_bpc_C::OnRoundStarted_Event_0(int32 Round)
 
 void Uescalation_mode_bpc_C::AuthGameStateChanged(EEscalationGameModeState NewState, EStateTransitionType StateTransitionType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "AuthGameStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthGameStateChanged", FnName));
 
 	Params::escalation_mode_bpc_C_AuthGameStateChanged Parms{};
 
@@ -213,10 +193,8 @@ void Uescalation_mode_bpc_C::AuthGameStateChanged(EEscalationGameModeState NewSt
 
 void Uescalation_mode_bpc_C::DetermineRoundLocation(int32 RoundIndex, const struct FEncounterDefinition& EncounterDefintion, struct FTransform* RoundTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "DetermineRoundLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DetermineRoundLocation", FnName));
 
 	Params::escalation_mode_bpc_C_DetermineRoundLocation Parms{};
 
@@ -231,14 +209,12 @@ void Uescalation_mode_bpc_C::DetermineRoundLocation(int32 RoundIndex, const stru
 
 
 // Function escalation_mode_bpc.escalation_mode_bpc_C.BuildIslandSequence
-// (Protected, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Protected, BlueprintCallable, BlueprintEvent)
 
 void Uescalation_mode_bpc_C::BuildIslandSequence()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "BuildIslandSequence");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BuildIslandSequence", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -251,10 +227,8 @@ void Uescalation_mode_bpc_C::BuildIslandSequence()
 
 void Uescalation_mode_bpc_C::AdvanceIslandSequenceForPlayer(class AArchonPlayerController* PlayerController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "AdvanceIslandSequenceForPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdvanceIslandSequenceForPlayer", FnName));
 
 	Params::escalation_mode_bpc_C_AdvanceIslandSequenceForPlayer Parms{};
 
@@ -268,14 +242,12 @@ void Uescalation_mode_bpc_C::AdvanceIslandSequenceForPlayer(class AArchonPlayerC
 // (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonPlayerController*          Player                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TMap<class FName, float>&         Modifiers                                              (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<class FName, float>&         Modifiers                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 
 void Uescalation_mode_bpc_C::RefreshPlayerSeasonalPowerImpl(class AArchonPlayerController* Player, const TMap<class FName, float>& Modifiers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "RefreshPlayerSeasonalPowerImpl");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshPlayerSeasonalPowerImpl", FnName));
 
 	Params::escalation_mode_bpc_C_RefreshPlayerSeasonalPowerImpl Parms{};
 
@@ -293,10 +265,8 @@ void Uescalation_mode_bpc_C::RefreshPlayerSeasonalPowerImpl(class AArchonPlayerC
 
 bool Uescalation_mode_bpc_C::OnEndOfMatchReportGenerated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "OnEndOfMatchReportGenerated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEndOfMatchReportGenerated", FnName));
 
 	Params::escalation_mode_bpc_C_OnEndOfMatchReportGenerated Parms{};
 
@@ -313,10 +283,8 @@ bool Uescalation_mode_bpc_C::OnEndOfMatchReportGenerated()
 
 void Uescalation_mode_bpc_C::OnEscalationCrystalInteracted(class AArchonPlayerController* PlayerController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "OnEscalationCrystalInteracted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEscalationCrystalInteracted", FnName));
 
 	Params::escalation_mode_bpc_C_OnEscalationCrystalInteracted Parms{};
 
@@ -331,10 +299,8 @@ void Uescalation_mode_bpc_C::OnEscalationCrystalInteracted(class AArchonPlayerCo
 
 void Uescalation_mode_bpc_C::OnEndOfMatchTimeout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "OnEndOfMatchTimeout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEndOfMatchTimeout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -345,10 +311,8 @@ void Uescalation_mode_bpc_C::OnEndOfMatchTimeout()
 
 void Uescalation_mode_bpc_C::AdvanceIslandSequence()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "AdvanceIslandSequence");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdvanceIslandSequence", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -362,10 +326,8 @@ void Uescalation_mode_bpc_C::AdvanceIslandSequence()
 
 void Uescalation_mode_bpc_C::OnRelicSelected(class AArchonPlayerController* PlayerController, bool AdvancesEscalation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "OnRelicSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRelicSelected", FnName));
 
 	Params::escalation_mode_bpc_C_OnRelicSelected Parms{};
 
@@ -383,10 +345,8 @@ void Uescalation_mode_bpc_C::OnRelicSelected(class AArchonPlayerController* Play
 
 void Uescalation_mode_bpc_C::GrantEndOfRoundRewards(class AArchonPlayerController* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_mode_bpc_C", "GrantEndOfRoundRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GrantEndOfRoundRewards", FnName));
 
 	Params::escalation_mode_bpc_C_GrantEndOfRoundRewards Parms{};
 

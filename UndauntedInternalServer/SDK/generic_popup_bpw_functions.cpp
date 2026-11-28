@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ugeneric_popup_bpw_C::ExecuteUbergraph_generic_popup_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("generic_popup_bpw_C", "ExecuteUbergraph_generic_popup_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "generic_popup_bpw_C", "ExecuteUbergraph_generic_popup_bpw", FuncInfo);
 
 	Params::generic_popup_bpw_C_ExecuteUbergraph_generic_popup_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ugeneric_popup_bpw_C::ExecuteUbergraph_generic_popup_bpw(int32 EntryPoint)
 
 void Ugeneric_popup_bpw_C::OnConfirmPressed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("generic_popup_bpw_C", "OnConfirmPressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnConfirmPressed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

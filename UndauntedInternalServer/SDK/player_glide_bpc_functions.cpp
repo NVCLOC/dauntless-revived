@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_glide_bpc_C::ExecuteUbergraph_player_glide_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "ExecuteUbergraph_player_glide_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_glide_bpc_C", "ExecuteUbergraph_player_glide_bpc", FuncInfo);
 
 	Params::player_glide_bpc_C_ExecuteUbergraph_player_glide_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uplayer_glide_bpc_C::ExecuteUbergraph_player_glide_bpc(int32 EntryPoint)
 
 void Uplayer_glide_bpc_C::ReceiveOnTickGlidingState(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "ReceiveOnTickGlidingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnTickGlidingState", FnName));
 
 	Params::player_glide_bpc_C_ReceiveOnTickGlidingState Parms{};
 
@@ -61,10 +57,8 @@ void Uplayer_glide_bpc_C::ReceiveOnTickGlidingState(float DeltaTime)
 
 void Uplayer_glide_bpc_C::ReceiveOnEnteredNoneState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "ReceiveOnEnteredNoneState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnEnteredNoneState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uplayer_glide_bpc_C::ReceiveOnEnteredNoneState()
 
 void Uplayer_glide_bpc_C::ReceiveOnExitedGlidingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "ReceiveOnExitedGlidingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnExitedGlidingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uplayer_glide_bpc_C::ReceiveOnExitedGlidingState()
 
 void Uplayer_glide_bpc_C::ReceiveOnEnteredGlidingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "ReceiveOnEnteredGlidingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnEnteredGlidingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uplayer_glide_bpc_C::ReceiveOnEnteredGlidingState()
 
 void Uplayer_glide_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -119,10 +107,8 @@ void Uplayer_glide_bpc_C::ReceiveBeginPlay()
 
 void Uplayer_glide_bpc_C::TryGlideInput(bool* GlideTookJumpInput)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "TryGlideInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryGlideInput", FnName));
 
 	Params::player_glide_bpc_C_TryGlideInput Parms{};
 
@@ -140,10 +126,8 @@ void Uplayer_glide_bpc_C::TryGlideInput(bool* GlideTookJumpInput)
 
 void Uplayer_glide_bpc_C::Internal_OnTickGlidingState(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "Internal_OnTickGlidingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnTickGlidingState", FnName));
 
 	Params::player_glide_bpc_C_Internal_OnTickGlidingState Parms{};
 
@@ -158,10 +142,8 @@ void Uplayer_glide_bpc_C::Internal_OnTickGlidingState(float DeltaTime)
 
 void Uplayer_glide_bpc_C::Internal_OnEnteredGlidingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "Internal_OnEnteredGlidingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnEnteredGlidingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -172,10 +154,8 @@ void Uplayer_glide_bpc_C::Internal_OnEnteredGlidingState()
 
 void Uplayer_glide_bpc_C::Internal_OnExitedGlidingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "Internal_OnExitedGlidingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnExitedGlidingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -186,10 +166,8 @@ void Uplayer_glide_bpc_C::Internal_OnExitedGlidingState()
 
 void Uplayer_glide_bpc_C::CloseGlider()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "CloseGlider");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseGlider", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -200,10 +178,8 @@ void Uplayer_glide_bpc_C::CloseGlider()
 
 void Uplayer_glide_bpc_C::Internal_OnEnteredNoneState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "Internal_OnEnteredNoneState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnEnteredNoneState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -216,10 +192,8 @@ void Uplayer_glide_bpc_C::Internal_OnEnteredNoneState()
 
 void Uplayer_glide_bpc_C::CanStartGlide(bool* CanStartGlide_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "CanStartGlide");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanStartGlide", FnName));
 
 	Params::player_glide_bpc_C_CanStartGlide Parms{};
 
@@ -237,10 +211,8 @@ void Uplayer_glide_bpc_C::CanStartGlide(bool* CanStartGlide_0) const
 
 void Uplayer_glide_bpc_C::SelectLandingDismountMontage(struct FPhxAnimMontageSelection* MontageSelection) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "SelectLandingDismountMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectLandingDismountMontage", FnName));
 
 	Params::player_glide_bpc_C_SelectLandingDismountMontage Parms{};
 
@@ -258,10 +230,8 @@ void Uplayer_glide_bpc_C::SelectLandingDismountMontage(struct FPhxAnimMontageSel
 
 void Uplayer_glide_bpc_C::SelectFallingDismountMontage(struct FPhxAnimMontageSelection* MontageSelection) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "SelectFallingDismountMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectFallingDismountMontage", FnName));
 
 	Params::player_glide_bpc_C_SelectFallingDismountMontage Parms{};
 
@@ -280,10 +250,8 @@ void Uplayer_glide_bpc_C::SelectFallingDismountMontage(struct FPhxAnimMontageSel
 
 void Uplayer_glide_bpc_C::GetGlidingBlendSpaceControlValues(float* Forward, float* Turn) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glide_bpc_C", "GetGlidingBlendSpaceControlValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetGlidingBlendSpaceControlValues", FnName));
 
 	Params::player_glide_bpc_C_GetGlidingBlendSpaceControlValues Parms{};
 

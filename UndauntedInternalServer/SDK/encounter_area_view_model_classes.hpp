@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass encounter_area_view_model.encounter_area_view_model_C
-// 0x0000 (0x0230 - 0x0230)
+// 0x0000 (0x0198 - 0x0198)
 class Uencounter_area_view_model_C final : public UEncounterAreaViewModel
 {
 public:

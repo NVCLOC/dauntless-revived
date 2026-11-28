@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -29,8 +29,8 @@ public:
 
 public:
 	void ExecuteUbergraph_send_gameplay_event_to_actor_bpo(int32 EntryPoint);
-	void OnTick(const struct FArchonGameplayOperationTickArgs& Args);
 	void OnStart(const struct FArchonGameplayOperationArgs& Args);
+	void OnTick(const struct FArchonGameplayOperationTickArgs& Args);
 
 public:
 	static class UClass* StaticClass()

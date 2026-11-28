@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_escalation_mod_display_C::ExecuteUbergraph_w_escalation_mod_display(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_display_C", "ExecuteUbergraph_w_escalation_mod_display");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_escalation_mod_display_C", "ExecuteUbergraph_w_escalation_mod_display", FuncInfo);
 
 	Params::w_escalation_mod_display_C_ExecuteUbergraph_w_escalation_mod_display Parms{};
 
@@ -43,10 +41,8 @@ void Uw_escalation_mod_display_C::ExecuteUbergraph_w_escalation_mod_display(int3
 
 void Uw_escalation_mod_display_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_display_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_escalation_mod_display_C_PreConstruct Parms{};
 
@@ -59,14 +55,12 @@ void Uw_escalation_mod_display_C::PreConstruct(bool IsDesignTime)
 // Function w_escalation_mod_display.w_escalation_mod_display_C.UpdateMods
 // (Event, Public, HasOutParams, BlueprintEvent)
 // Parameters:
-// const TArray<class FName>&              ModifierIds                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class FName>&              ModifierIds                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_escalation_mod_display_C::UpdateMods(const TArray<class FName>& ModifierIds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_display_C", "UpdateMods");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMods", FnName));
 
 	Params::w_escalation_mod_display_C_UpdateMods Parms{};
 

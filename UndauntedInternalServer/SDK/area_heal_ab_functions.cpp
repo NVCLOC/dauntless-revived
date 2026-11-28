@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uarea_heal_ab_C::ExecuteUbergraph_area_heal_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("area_heal_ab_C", "ExecuteUbergraph_area_heal_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "area_heal_ab_C", "ExecuteUbergraph_area_heal_ab", FuncInfo);
 
 	Params::area_heal_ab_C_ExecuteUbergraph_area_heal_ab Parms{};
 
@@ -41,10 +39,8 @@ void Uarea_heal_ab_C::ExecuteUbergraph_area_heal_ab(int32 EntryPoint)
 
 void Uarea_heal_ab_C::K2_ActivateAbility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("area_heal_ab_C", "K2_ActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

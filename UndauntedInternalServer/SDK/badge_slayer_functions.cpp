@@ -17,7 +17,7 @@
 SDK_NAMESPACE_START
 
 // Function badge_slayer.badge_slayer_C.GetSpecificBadgeScore
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class Aplayer_state_bp_C*               PlayerState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   HitBadgeThreshold                                      (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Abadge_slayer_C::GetSpecificBadgeScore(class Aplayer_state_bp_C* PlayerState, bool* HitBadgeThreshold, float* ImpressivenessScore, Ebadge_elite_status* EliteLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("badge_slayer_C", "GetSpecificBadgeScore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSpecificBadgeScore", FnName));
 
 	Params::badge_slayer_C_GetSpecificBadgeScore Parms{};
 

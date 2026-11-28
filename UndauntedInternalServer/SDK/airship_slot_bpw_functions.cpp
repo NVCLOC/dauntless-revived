@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uairship_slot_bpw_C::ExecuteUbergraph_airship_slot_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_slot_bpw_C", "ExecuteUbergraph_airship_slot_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "airship_slot_bpw_C", "ExecuteUbergraph_airship_slot_bpw", FuncInfo);
 
 	Params::airship_slot_bpw_C_ExecuteUbergraph_airship_slot_bpw Parms{};
 
@@ -36,29 +34,25 @@ void Uairship_slot_bpw_C::ExecuteUbergraph_airship_slot_bpw(int32 EntryPoint)
 }
 
 
-// Function airship_slot_bpw.airship_slot_bpw_C.UnpauseQuestMonitorComponentBP
-// (Event, Protected, BlueprintEvent)
-
-void Uairship_slot_bpw_C::UnpauseQuestMonitorComponentBP()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_slot_bpw_C", "UnpauseQuestMonitorComponentBP");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function airship_slot_bpw.airship_slot_bpw_C.PauseQuestMonitorComponentBP
 // (Event, Protected, BlueprintEvent)
 
 void Uairship_slot_bpw_C::PauseQuestMonitorComponentBP()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PauseQuestMonitorComponentBP", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_slot_bpw_C", "PauseQuestMonitorComponentBP");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function airship_slot_bpw.airship_slot_bpw_C.UnpauseQuestMonitorComponentBP
+// (Event, Protected, BlueprintEvent)
+
+void Uairship_slot_bpw_C::UnpauseQuestMonitorComponentBP()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnpauseQuestMonitorComponentBP", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

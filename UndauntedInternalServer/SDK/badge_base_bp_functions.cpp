@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function badge_base_bp.badge_base_bp_C.GetBadgeScores
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fbadge_score_data>*       PlayerBadgeScoreInfo                                   (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fbadge_score_data>*       PlayerBadgeScoreInfo                                   (Parm, OutParm, ZeroConstructor)
 
 void Abadge_base_bp_C::GetBadgeScores(TArray<struct Fbadge_score_data>* PlayerBadgeScoreInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("badge_base_bp_C", "GetBadgeScores");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBadgeScores", FnName));
 
 	Params::badge_base_bp_C_GetBadgeScores Parms{};
 
@@ -47,10 +45,8 @@ void Abadge_base_bp_C::GetBadgeScores(TArray<struct Fbadge_score_data>* PlayerBa
 
 void Abadge_base_bp_C::GetSpecificBadgeScore(class Aplayer_state_bp_C* PlayerState, bool* HitBadgeThreshold, float* ImpressivenessScore, Ebadge_elite_status* EliteLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("badge_base_bp_C", "GetSpecificBadgeScore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSpecificBadgeScore", FnName));
 
 	Params::badge_base_bp_C_GetSpecificBadgeScore Parms{};
 

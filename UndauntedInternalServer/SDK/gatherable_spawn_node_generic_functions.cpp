@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Agatherable_spawn_node_generic_C::CompareTo(TScriptInterface<class Isortable_interface_C> OtherItem, Esort_type SortType, int32* CompareResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_spawn_node_generic_C", "CompareTo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CompareTo", FnName));
 
 	Params::gatherable_spawn_node_generic_C_CompareTo Parms{};
 

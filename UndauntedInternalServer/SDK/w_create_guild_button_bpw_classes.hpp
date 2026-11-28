@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "InputCore_structs.hpp"
+#include "Archon_classes.hpp"
 #include "UMG_structs.hpp"
 #include "AkAudio_structs.hpp"
 
@@ -20,13 +20,13 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_create_guild_button_bpw.w_create_guild_button_bpw_C
-// 0x0038 (0x0510 - 0x04D8)
+// 0x0038 (0x0508 - 0x04D0)
 class Uw_create_guild_button_bpw_C final : public USocialPanelCreateGuildButton
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x04D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FKey                                   PositiveActionKey;                                 // 0x04E0(0x0018)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	struct FKey                                   NegativeActionKey;                                 // 0x04F8(0x0018)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x04D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FKey                                   PositiveActionKey;                                 // 0x04D8(0x0018)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	struct FKey                                   NegativeActionKey;                                 // 0x04F0(0x0018)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_w_create_guild_button_bpw(int32 EntryPoint);

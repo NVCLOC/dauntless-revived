@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_appearance_category_tab_button_bpw_C::ExecuteUbergraph_w_appearance_category_tab_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_category_tab_button_bpw_C", "ExecuteUbergraph_w_appearance_category_tab_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_appearance_category_tab_button_bpw_C", "ExecuteUbergraph_w_appearance_category_tab_button_bpw", FuncInfo);
 
 	Params::w_appearance_category_tab_button_bpw_C_ExecuteUbergraph_w_appearance_category_tab_button_bpw Parms{};
 
@@ -36,43 +34,25 @@ void Uw_appearance_category_tab_button_bpw_C::ExecuteUbergraph_w_appearance_cate
 }
 
 
-// Function w_appearance_category_tab_button_bpw.w_appearance_category_tab_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_appearance_category_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_category_tab_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_appearance_category_tab_button_bpw.w_appearance_category_tab_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
 void Uw_appearance_category_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_category_tab_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_appearance_category_tab_button_bpw.w_appearance_category_tab_button_bpw_C.OnTabIconUpdated
-// (Event, Protected, BlueprintEvent)
+// Function w_appearance_category_tab_button_bpw.w_appearance_category_tab_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
 
-void Uw_appearance_category_tab_button_bpw_C::OnTabIconUpdated()
+void Uw_appearance_category_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_category_tab_button_bpw_C", "OnTabIconUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,16 +65,26 @@ void Uw_appearance_category_tab_button_bpw_C::OnTabIconUpdated()
 
 void Uw_appearance_category_tab_button_bpw_C::OnLoaded_267A00A8405FB467C655939B80D5A1F3(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_category_tab_button_bpw_C", "OnLoaded_267A00A8405FB467C655939B80D5A1F3");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B80D5A1F3", FnName));
 
 	Params::w_appearance_category_tab_button_bpw_C_OnLoaded_267A00A8405FB467C655939B80D5A1F3 Parms{};
 
 	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_appearance_category_tab_button_bpw.w_appearance_category_tab_button_bpw_C.OnTabIconUpdated
+// (Event, Protected, BlueprintEvent)
+
+void Uw_appearance_category_tab_button_bpw_C::OnTabIconUpdated()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTabIconUpdated", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

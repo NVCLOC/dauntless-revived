@@ -37,8 +37,8 @@ public:
 	void ExecuteUbergraph_fadeout_teleport_buff(int32 EntryPoint);
 	void MulticastOnAdded();
 	void Timeline_0__DoTeleport__EventFunc();
-	void Timeline_0__UpdateFunc();
 	void Timeline_0__FinishedFunc();
+	void Timeline_0__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

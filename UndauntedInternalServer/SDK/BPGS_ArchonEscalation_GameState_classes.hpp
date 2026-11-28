@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPGS_ArchonEscalation_GameState.BPGS_ArchonEscalation_GameState_C
-// 0x0008 (0x04B0 - 0x04A8)
+// 0x0008 (0x04A0 - 0x0498)
 class ABPGS_ArchonEscalation_GameState_C final : public ABPGS_Archon_GameState_C
 {
 public:
-	class Uescalation_gamestate_bpc_C*            escalation_gamestate_bpc;                          // 0x04A8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class Uescalation_gamestate_bpc_C*            escalation_gamestate_bpc;                          // 0x0498(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	bool HasFinishedLoading() const;

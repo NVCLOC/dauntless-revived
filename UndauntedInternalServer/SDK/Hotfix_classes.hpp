@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "Hotfix_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
-#include "Hotfix_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -26,7 +26,7 @@ public:
 	class FString                                 OssName;                                           // 0x01E0(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 HotfixManagerClassName;                            // 0x01F0(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 DebugPrefix;                                       // 0x0200(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UObject*>                        AssetsHotfixedFromIniFiles;                        // 0x0210(0x0010)(ZeroConstructor, Transient, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UObject*>                        AssetsHotfixedFromIniFiles;                        // 0x0210(0x0010)(ZeroConstructor, Transient, NativeAccessSpecifierPublic)
 
 public:
 	void StartHotfixProcess();

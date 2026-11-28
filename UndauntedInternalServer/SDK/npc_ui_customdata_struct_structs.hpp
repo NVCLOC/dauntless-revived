@@ -18,7 +18,7 @@ SDK_NAMESPACE_START
 struct Fnpc_ui_customdata_struct final
 {
 public:
-	TArray<class UDataTable*>                     DataTables_3_D538F62649B26356D21351AF66074DA9;     // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UDataTable*>                     DataTables_3_D538F62649B26356D21351AF66074DA9;     // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fnpc_ui_customdata_struct;
 

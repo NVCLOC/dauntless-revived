@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubounty_complete_popup_C::ExecuteUbergraph_bounty_complete_popup(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_complete_popup_C", "ExecuteUbergraph_bounty_complete_popup");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bounty_complete_popup_C", "ExecuteUbergraph_bounty_complete_popup", FuncInfo);
 
 	Params::bounty_complete_popup_C_ExecuteUbergraph_bounty_complete_popup Parms{};
 
@@ -43,10 +41,8 @@ void Ubounty_complete_popup_C::ExecuteUbergraph_bounty_complete_popup(int32 Entr
 
 void Ubounty_complete_popup_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_complete_popup_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::bounty_complete_popup_C_PreConstruct Parms{};
 
@@ -63,34 +59,12 @@ void Ubounty_complete_popup_C::PreConstruct(bool IsDesignTime)
 
 void Ubounty_complete_popup_C::ActivatePopup(class FName BountyId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_complete_popup_C", "ActivatePopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePopup", FnName));
 
 	Params::bounty_complete_popup_C_ActivatePopup Parms{};
 
 	Parms.BountyId = BountyId;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function bounty_complete_popup.bounty_complete_popup_C.OnLoaded_5705A95E451BC849081B2AA498DCCED5
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Ubounty_complete_popup_C::OnLoaded_5705A95E451BC849081B2AA498DCCED5(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_complete_popup_C", "OnLoaded_5705A95E451BC849081B2AA498DCCED5");
-
-	Params::bounty_complete_popup_C_OnLoaded_5705A95E451BC849081B2AA498DCCED5 Parms{};
-
-	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -103,12 +77,28 @@ void Ubounty_complete_popup_C::OnLoaded_5705A95E451BC849081B2AA498DCCED5(class U
 
 void Ubounty_complete_popup_C::OnLoaded_31223DD849EC70DECC396FBEBAFFC25A(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_complete_popup_C", "OnLoaded_31223DD849EC70DECC396FBEBAFFC25A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_31223DD849EC70DECC396FBEBAFFC25A", FnName));
 
 	Params::bounty_complete_popup_C_OnLoaded_31223DD849EC70DECC396FBEBAFFC25A Parms{};
+
+	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function bounty_complete_popup.bounty_complete_popup_C.OnLoaded_5705A95E451BC849081B2AA498DCCED5
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Ubounty_complete_popup_C::OnLoaded_5705A95E451BC849081B2AA498DCCED5(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_5705A95E451BC849081B2AA498DCCED5", FnName));
+
+	Params::bounty_complete_popup_C_OnLoaded_5705A95E451BC849081B2AA498DCCED5 Parms{};
 
 	Parms.Loaded = Loaded;
 

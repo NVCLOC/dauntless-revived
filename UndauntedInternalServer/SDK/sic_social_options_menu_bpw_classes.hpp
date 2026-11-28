@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass sic_social_options_menu_bpw.sic_social_options_menu_bpw_C
-// 0x0008 (0x03D8 - 0x03D0)
+// 0x0008 (0x03D0 - 0x03C8)
 class Usic_social_options_menu_bpw_C final : public USocialPanelContextMenu
 {
 public:
-	class UImage*                                 InputBlocker;                                      // 0x03D0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UImage*                                 InputBlocker;                                      // 0x03C8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

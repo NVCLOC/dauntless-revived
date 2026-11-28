@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass bpi_damageevent_modifier.bpi_damageevent_modifier_C
-// 0x0000 (0x0000 - 0x0000)
-class Ibpi_damageevent_modifier_C final
+// 0x0008 (0x0008 - 0x0000)
+class Ibpi_damageevent_modifier_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void CustomModifyDamageEventData(const struct FDamageEventData& DamageEventData, class AActor* DamagedActor, const struct FGameplayTagContainer& DamageTags, bool HasHitResult, const struct FHitResult& HitResult, bool* ModifiedDamageEventData, struct FDamageEventData* OverriddenDamageEventData, bool* ShouldOverrideDamageTags, struct FGameplayTagContainer* OverriddenDamageTags);
 	void GetModifyDamageEventPriority(int32* Priority);

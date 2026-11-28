@@ -68,7 +68,7 @@ DUMPER7_ASSERTS_bpi_gamestate_C_TrackBehemothSpawn;
 struct bpi_gamestate_C_GetSpawnedBehemoths final
 {
 public:
-	TArray<class AArchonBehemoth*>                SpawnedBehemoths;                                  // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class AArchonBehemoth*>                SpawnedBehemoths;                                  // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_bpi_gamestate_C_GetSpawnedBehemoths;
 
@@ -171,7 +171,7 @@ DUMPER7_ASSERTS_bpi_gamestate_C_RemoveSelectedBehemoth;
 struct bpi_gamestate_C_GetTheSelectedBehemoths final
 {
 public:
-	TArray<class FName>                           AllTheSelectedBehemoths;                           // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class FName>                           AllTheSelectedBehemoths;                           // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_bpi_gamestate_C_GetTheSelectedBehemoths;
 

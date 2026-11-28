@@ -21,11 +21,11 @@ struct Fprogression_track_data final
 {
 public:
 	class FName                                   TrackName_29_22A4919245DAAB08729DAAB3449D5479;     // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fprogression_rank_table_row>    Ranks_9_E2FD6F1C48AD68543399EEA911975DB5;          // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fprogression_rank_table_row>    Ranks_9_E2FD6F1C48AD68543399EEA911975DB5;          // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct Fprogression_rank_table_row            CurrentRank_8_6F6D108D451A99FA90D22FB046C036CA;    // 0x0018(0x0058)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	int32                                         MaxProgression_16_2D75084C47D0C62C876AB1BA48E19F65; // 0x0070(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         RemainingForNextRank_15_7E96C7784C6D395171CB3A960ABEFB8C; // 0x0074(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           RankIDs_20_24DCEF1847644EB899A0B2AE9914A128;       // 0x0078(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FName>                           RankIDs_20_24DCEF1847644EB899A0B2AE9914A128;       // 0x0078(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class FName                                   CurrentRankID_23_C9CAEFA94E6DC40D814AFDA286661727; // 0x0088(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          IsPrestigeTrack_31_3A0660824102536C26BE7192A1777F2D; // 0x0090(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          IsCoreTrack_33_86EC445A4A079DE4ADEDB889D513DD66;   // 0x0091(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)

@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass bpw_LocalMap.bpw_LocalMap_C
-// 0x0008 (0x02E0 - 0x02D8)
+// 0x0008 (0x02D8 - 0x02D0)
 class Ubpw_LocalMap_C final : public UUserWidget
 {
 public:
-	class UImage*                                 BorderImage;                                       // 0x02D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UImage*                                 BorderImage;                                       // 0x02D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

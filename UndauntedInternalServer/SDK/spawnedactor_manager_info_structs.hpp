@@ -24,7 +24,7 @@ public:
 	int32                                         MaxAllowedAmount_8_D64EDF244F9ABB030B072094C925968E; // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	Etoo_many_actors_strategy                     WhatToDoIfOverMaxAllowed_11_FAE934654732AC6B4F8851B751AB7218; // 0x000C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_D[0x3];                                        // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           SpawnPoolsThisIsRestrictedBy_18_FEC5FD3849FB251F8EAE908389F5E23B; // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FName>                           SpawnPoolsThisIsRestrictedBy_18_FEC5FD3849FB251F8EAE908389F5E23B; // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fspawnedactor_manager_info;
 

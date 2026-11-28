@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucell_manager_bpc_C::ExecuteUbergraph_cell_manager_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "ExecuteUbergraph_cell_manager_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "cell_manager_bpc_C", "ExecuteUbergraph_cell_manager_bpc", FuncInfo);
 
 	Params::cell_manager_bpc_C_ExecuteUbergraph_cell_manager_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Ucell_manager_bpc_C::ExecuteUbergraph_cell_manager_bpc(int32 EntryPoint)
 
 void Ucell_manager_bpc_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::cell_manager_bpc_C_ReceiveEndPlay Parms{};
 
@@ -63,10 +59,8 @@ void Ucell_manager_bpc_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void Ucell_manager_bpc_C::AddNewBonusEffect(const struct FAppliedCellEffectCounter& AppliedCellEffectCounter)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "AddNewBonusEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddNewBonusEffect", FnName));
 
 	Params::cell_manager_bpc_C_AddNewBonusEffect Parms{};
 
@@ -81,10 +75,8 @@ void Ucell_manager_bpc_C::AddNewBonusEffect(const struct FAppliedCellEffectCount
 
 void Ucell_manager_bpc_C::AuthClearAllBonusEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "AuthClearAllBonusEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthClearAllBonusEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,14 +85,12 @@ void Ucell_manager_bpc_C::AuthClearAllBonusEffects()
 // Function cell_manager_bpc.cell_manager_bpc_C.BP_ApplyCellBonuses
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FAppliedCellEffectCounter>&CellEffects                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FAppliedCellEffectCounter>&CellEffects                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Ucell_manager_bpc_C::BP_ApplyCellBonuses(const TArray<struct FAppliedCellEffectCounter>& CellEffects)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "BP_ApplyCellBonuses");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_ApplyCellBonuses", FnName));
 
 	Params::cell_manager_bpc_C_BP_ApplyCellBonuses Parms{};
 
@@ -117,10 +107,8 @@ void Ucell_manager_bpc_C::BP_ApplyCellBonuses(const TArray<struct FAppliedCellEf
 
 void Ucell_manager_bpc_C::OnDestroyed_Event_0(class AActor* DestroyedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "OnDestroyed_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDestroyed_Event_0", FnName));
 
 	Params::cell_manager_bpc_C_OnDestroyed_Event_0 Parms{};
 
@@ -135,10 +123,8 @@ void Ucell_manager_bpc_C::OnDestroyed_Event_0(class AActor* DestroyedActor)
 
 void Ucell_manager_bpc_C::LoadAndApplyBuffs()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "LoadAndApplyBuffs");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadAndApplyBuffs", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -149,10 +135,8 @@ void Ucell_manager_bpc_C::LoadAndApplyBuffs()
 
 void Ucell_manager_bpc_C::OnFinishedLoadingApplyingBuffs()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "OnFinishedLoadingApplyingBuffs");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinishedLoadingApplyingBuffs", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -163,10 +147,8 @@ void Ucell_manager_bpc_C::OnFinishedLoadingApplyingBuffs()
 
 void Ucell_manager_bpc_C::PostApplyRemoveCellBonuses()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "PostApplyRemoveCellBonuses");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostApplyRemoveCellBonuses", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -177,10 +159,8 @@ void Ucell_manager_bpc_C::PostApplyRemoveCellBonuses()
 
 void Ucell_manager_bpc_C::ApplyNewCellEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "ApplyNewCellEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyNewCellEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,10 +171,8 @@ void Ucell_manager_bpc_C::ApplyNewCellEffects()
 
 void Ucell_manager_bpc_C::ApplyNextBuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "ApplyNextBuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyNextBuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -205,10 +183,8 @@ void Ucell_manager_bpc_C::ApplyNextBuff()
 
 void Ucell_manager_bpc_C::ApplyNextAbility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "ApplyNextAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyNextAbility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -219,10 +195,8 @@ void Ucell_manager_bpc_C::ApplyNextAbility()
 
 void Ucell_manager_bpc_C::ApplyNextCellEffect()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "ApplyNextCellEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyNextCellEffect", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -233,10 +207,8 @@ void Ucell_manager_bpc_C::ApplyNextCellEffect()
 
 void Ucell_manager_bpc_C::ApplyNextGameplayEffect()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "ApplyNextGameplayEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyNextGameplayEffect", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -245,14 +217,12 @@ void Ucell_manager_bpc_C::ApplyNextGameplayEffect()
 // Function cell_manager_bpc.cell_manager_bpc_C.ApplyCellBonuses
 // (BlueprintAuthorityOnly, Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FAppliedCellEffectCounter>&EquippedCellEffects                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FAppliedCellEffectCounter>&EquippedCellEffects                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Ucell_manager_bpc_C::ApplyCellBonuses(const TArray<struct FAppliedCellEffectCounter>& EquippedCellEffects)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "ApplyCellBonuses");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyCellBonuses", FnName));
 
 	Params::cell_manager_bpc_C_ApplyCellBonuses Parms{};
 
@@ -267,10 +237,8 @@ void Ucell_manager_bpc_C::ApplyCellBonuses(const TArray<struct FAppliedCellEffec
 
 void Ucell_manager_bpc_C::RemoveCellBonuses()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "RemoveCellBonuses");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveCellBonuses", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -283,10 +251,8 @@ void Ucell_manager_bpc_C::RemoveCellBonuses()
 
 void Ucell_manager_bpc_C::OnLoaded_A682E46144FAAFA2F66151855B406D18(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "OnLoaded_A682E46144FAAFA2F66151855B406D18");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A682E46144FAAFA2F66151855B406D18", FnName));
 
 	Params::cell_manager_bpc_C_OnLoaded_A682E46144FAAFA2F66151855B406D18 Parms{};
 
@@ -303,10 +269,8 @@ void Ucell_manager_bpc_C::OnLoaded_A682E46144FAAFA2F66151855B406D18(class UClass
 
 void Ucell_manager_bpc_C::OnLoaded_86E5A9064BCF5DEBBB33BA8B895D1B40(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "OnLoaded_86E5A9064BCF5DEBBB33BA8B895D1B40");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_86E5A9064BCF5DEBBB33BA8B895D1B40", FnName));
 
 	Params::cell_manager_bpc_C_OnLoaded_86E5A9064BCF5DEBBB33BA8B895D1B40 Parms{};
 
@@ -323,10 +287,8 @@ void Ucell_manager_bpc_C::OnLoaded_86E5A9064BCF5DEBBB33BA8B895D1B40(class UClass
 
 void Ucell_manager_bpc_C::OnLoaded_F526342C4F02C9A0075E48B908F2675B(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "OnLoaded_F526342C4F02C9A0075E48B908F2675B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_F526342C4F02C9A0075E48B908F2675B", FnName));
 
 	Params::cell_manager_bpc_C_OnLoaded_F526342C4F02C9A0075E48B908F2675B Parms{};
 
@@ -339,14 +301,12 @@ void Ucell_manager_bpc_C::OnLoaded_F526342C4F02C9A0075E48B908F2675B(class UClass
 // Function cell_manager_bpc.cell_manager_bpc_C.GetCurrentAppliedCellEffects
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// TArray<struct FAppliedCellEffectCounter>*AppliedCellEffects                                     (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FAppliedCellEffectCounter>*AppliedCellEffects                                     (Parm, OutParm, ZeroConstructor)
 
 void Ucell_manager_bpc_C::GetCurrentAppliedCellEffects(TArray<struct FAppliedCellEffectCounter>* AppliedCellEffects)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "GetCurrentAppliedCellEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentAppliedCellEffects", FnName));
 
 	Params::cell_manager_bpc_C_GetCurrentAppliedCellEffects Parms{};
 
@@ -360,14 +320,12 @@ void Ucell_manager_bpc_C::GetCurrentAppliedCellEffects(TArray<struct FAppliedCel
 // Function cell_manager_bpc.cell_manager_bpc_C.SetCurrentEffects
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FAppliedCellEffectCounter>&NewEffectsBeingApplied                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FAppliedCellEffectCounter>&NewEffectsBeingApplied                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Ucell_manager_bpc_C::SetCurrentEffects(TArray<struct FAppliedCellEffectCounter>& NewEffectsBeingApplied)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "SetCurrentEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCurrentEffects", FnName));
 
 	Params::cell_manager_bpc_C_SetCurrentEffects Parms{};
 
@@ -379,20 +337,6 @@ void Ucell_manager_bpc_C::SetCurrentEffects(TArray<struct FAppliedCellEffectCoun
 }
 
 
-// Function cell_manager_bpc.cell_manager_bpc_C.OnRep_CurrentEffectsBeingApplied
-// (BlueprintCallable, BlueprintEvent)
-
-void Ucell_manager_bpc_C::OnRep_CurrentEffectsBeingApplied()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "OnRep_CurrentEffectsBeingApplied");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function cell_manager_bpc.cell_manager_bpc_C.AuthAddBonusEffect
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -400,10 +344,8 @@ void Ucell_manager_bpc_C::OnRep_CurrentEffectsBeingApplied()
 
 void Ucell_manager_bpc_C::AuthAddBonusEffect(const struct FAppliedCellEffectCounter& Effect)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "AuthAddBonusEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthAddBonusEffect", FnName));
 
 	Params::cell_manager_bpc_C_AuthAddBonusEffect Parms{};
 
@@ -418,10 +360,20 @@ void Ucell_manager_bpc_C::AuthAddBonusEffect(const struct FAppliedCellEffectCoun
 
 void Ucell_manager_bpc_C::AuthClearBonusEffects()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthClearBonusEffects", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_manager_bpc_C", "AuthClearBonusEffects");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function cell_manager_bpc.cell_manager_bpc_C.OnRep_CurrentEffectsBeingApplied
+// (BlueprintCallable, BlueprintEvent)
+
+void Ucell_manager_bpc_C::OnRep_CurrentEffectsBeingApplied()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CurrentEffectsBeingApplied", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

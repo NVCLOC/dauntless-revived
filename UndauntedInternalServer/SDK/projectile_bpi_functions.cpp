@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iprojectile_bpi_C::SetProjectileMovementType(Eprojectile_movement_type NewMovementType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("projectile_bpi_C", "SetProjectileMovementType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetProjectileMovementType", FnName));
 
 	Params::projectile_bpi_C_SetProjectileMovementType Parms{};
 
@@ -46,10 +44,8 @@ void Iprojectile_bpi_C::SetProjectileMovementType(Eprojectile_movement_type NewM
 
 void Iprojectile_bpi_C::UpdateParticlePosition(float DeltaSeconds, class Aprojectile_base_bp_C* ProjectileActor, struct FVector* Position, struct FRotator* Rotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("projectile_bpi_C", "UpdateParticlePosition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateParticlePosition", FnName));
 
 	Params::projectile_bpi_C_UpdateParticlePosition Parms{};
 
@@ -73,10 +69,8 @@ void Iprojectile_bpi_C::UpdateParticlePosition(float DeltaSeconds, class Aprojec
 
 void Iprojectile_bpi_C::CanGainMeterLifestealAndLanternFromHittingThis(bool* CanGainTheseEffects) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("projectile_bpi_C", "CanGainMeterLifestealAndLanternFromHittingThis");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CanGainMeterLifestealAndLanternFromHittingThis", FnName));
 
 	Params::projectile_bpi_C_CanGainMeterLifestealAndLanternFromHittingThis Parms{};
 

@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_loadout_cosmetic_dye_subheader.w_loadout_cosmetic_dye_subheader_C
-// 0x0000 (0x02E0 - 0x02E0)
+// 0x0000 (0x02D8 - 0x02D8)
 class Uw_loadout_cosmetic_dye_subheader_C final : public ULoadoutDyeSetHeader
 {
 public:

@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass RewardsItemCollection_bpw.RewardsItemCollection_bpw_C
-// 0x0000 (0x0368 - 0x0368)
+// 0x0000 (0x0360 - 0x0360)
 class URewardsItemCollection_bpw_C final : public UHuntPassRewardItemCollectionWidget
 {
 public:

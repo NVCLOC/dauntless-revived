@@ -36,10 +36,10 @@ public:
 public:
 	void ExecuteUbergraph_banner_hp11b_engineer_bp(int32 EntryPoint);
 	void DisableBannerVFX();
-	void ReceiveDestroyed();
 	void ReceiveBeginPlay();
-	void Timeline_0__UpdateFunc();
+	void ReceiveDestroyed();
 	void Timeline_0__FinishedFunc();
+	void Timeline_0__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

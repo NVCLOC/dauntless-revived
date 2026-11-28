@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Umeter_gaining_rules_C::DamageTagsCanProcOnDamageEffects(struct FGameplayTagContainer& DamageTags, class UObject* __WorldContext, bool* TagsCanProcOnDamageEffects)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("meter_gaining_rules_C", "DamageTagsCanProcOnDamageEffects");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "meter_gaining_rules_C", "DamageTagsCanProcOnDamageEffects", FuncInfo);
 
 	Params::meter_gaining_rules_C_DamageTagsCanProcOnDamageEffects Parms{};
 
@@ -54,10 +52,8 @@ void Umeter_gaining_rules_C::DamageTagsCanProcOnDamageEffects(struct FGameplayTa
 
 void Umeter_gaining_rules_C::CanProcOnDamageEffects(class AActor* TargetActor, struct FGameplayTagContainer& DamageTags, class UObject* __WorldContext, bool* CanProcOnDamageEffects_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("meter_gaining_rules_C", "CanProcOnDamageEffects");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "meter_gaining_rules_C", "CanProcOnDamageEffects", FuncInfo);
 
 	Params::meter_gaining_rules_C_CanProcOnDamageEffects Parms{};
 
@@ -83,10 +79,8 @@ void Umeter_gaining_rules_C::CanProcOnDamageEffects(class AActor* TargetActor, s
 
 void Umeter_gaining_rules_C::TargetCanProcOnDamageEffects(class AActor* Target, class UObject* __WorldContext, bool* TargetCanProcOnDamageEffects_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("meter_gaining_rules_C", "TargetCanProcOnDamageEffects");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "meter_gaining_rules_C", "TargetCanProcOnDamageEffects", FuncInfo);
 
 	Params::meter_gaining_rules_C_TargetCanProcOnDamageEffects Parms{};
 

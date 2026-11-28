@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uskyfisher4_flying_kite_C::ExecuteUbergraph_skyfisher4_flying_kite(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4_flying_kite_C", "ExecuteUbergraph_skyfisher4_flying_kite");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfisher4_flying_kite_C", "ExecuteUbergraph_skyfisher4_flying_kite", FuncInfo);
 
 	Params::skyfisher4_flying_kite_C_ExecuteUbergraph_skyfisher4_flying_kite Parms{};
 
@@ -41,10 +39,8 @@ void Uskyfisher4_flying_kite_C::ExecuteUbergraph_skyfisher4_flying_kite(int32 En
 
 void Uskyfisher4_flying_kite_C::DelayBy2()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4_flying_kite_C", "DelayBy2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DelayBy2", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uskyfisher4_flying_kite_C::DelayBy2()
 
 void Uskyfisher4_flying_kite_C::OnSkyfishingStateChange(EArchonSkyfishingState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4_flying_kite_C", "OnSkyfishingStateChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSkyfishingStateChange", FnName));
 
 	Params::skyfisher4_flying_kite_C_OnSkyfishingStateChange Parms{};
 
@@ -77,10 +71,8 @@ void Uskyfisher4_flying_kite_C::OnSkyfishingStateChange(EArchonSkyfishingState N
 
 void Uskyfisher4_flying_kite_C::BP_OnExit(const struct FOnExitParams& ExitParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4_flying_kite_C", "BP_OnExit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnExit", FnName));
 
 	Params::skyfisher4_flying_kite_C_BP_OnExit Parms{};
 
@@ -98,35 +90,13 @@ void Uskyfisher4_flying_kite_C::BP_OnExit(const struct FOnExitParams& ExitParams
 
 void Uskyfisher4_flying_kite_C::OnBlendedOut(class UAnimMontage* Montage, bool bInterrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4_flying_kite_C", "OnBlendedOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBlendedOut", FnName));
 
 	Params::skyfisher4_flying_kite_C_OnBlendedOut Parms{};
 
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function skyfisher4_flying_kite.skyfisher4_flying_kite_C.BP_OnEnter
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FOnEnterParams&            EnterParams                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor)
-
-void Uskyfisher4_flying_kite_C::BP_OnEnter(const struct FOnEnterParams& EnterParams)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4_flying_kite_C", "BP_OnEnter");
-
-	Params::skyfisher4_flying_kite_C_BP_OnEnter Parms{};
-
-	Parms.EnterParams = std::move(EnterParams);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -140,10 +110,8 @@ void Uskyfisher4_flying_kite_C::BP_OnEnter(const struct FOnEnterParams& EnterPar
 
 class UArchonActivityStateNode* Uskyfisher4_flying_kite_C::BP_EvaluateTransitionToDestStates(const struct FOnTransitionParams& TransitionParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4_flying_kite_C", "BP_EvaluateTransitionToDestStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_EvaluateTransitionToDestStates", FnName));
 
 	Params::skyfisher4_flying_kite_C_BP_EvaluateTransitionToDestStates Parms{};
 
@@ -152,6 +120,24 @@ class UArchonActivityStateNode* Uskyfisher4_flying_kite_C::BP_EvaluateTransition
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function skyfisher4_flying_kite.skyfisher4_flying_kite_C.BP_OnEnter
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FOnEnterParams&            EnterParams                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor)
+
+void Uskyfisher4_flying_kite_C::BP_OnEnter(const struct FOnEnterParams& EnterParams)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEnter", FnName));
+
+	Params::skyfisher4_flying_kite_C_BP_OnEnter Parms{};
+
+	Parms.EnterParams = std::move(EnterParams);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

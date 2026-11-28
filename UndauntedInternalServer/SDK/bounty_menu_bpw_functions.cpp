@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubounty_menu_bpw_C::ExecuteUbergraph_bounty_menu_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_menu_bpw_C", "ExecuteUbergraph_bounty_menu_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bounty_menu_bpw_C", "ExecuteUbergraph_bounty_menu_bpw", FuncInfo);
 
 	Params::bounty_menu_bpw_C_ExecuteUbergraph_bounty_menu_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ubounty_menu_bpw_C::ExecuteUbergraph_bounty_menu_bpw(int32 EntryPoint)
 
 void Ubounty_menu_bpw_C::OnShowBountyTokenTutorial()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_menu_bpw_C", "OnShowBountyTokenTutorial");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowBountyTokenTutorial", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ubounty_menu_bpw_C::OnShowBountyTokenTutorial()
 
 void Ubounty_menu_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_menu_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Ubounty_menu_bpw_C::Construct()
 
 void Ubounty_menu_bpw_C::OnShowBountyTutorial()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_menu_bpw_C", "OnShowBountyTutorial");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowBountyTutorial", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Ubounty_menu_bpw_C::OnShowBountyTutorial()
 
 void Ubounty_menu_bpw_C::OnStoreButtonClicked()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_menu_bpw_C", "OnStoreButtonClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStoreButtonClicked", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Ubounty_menu_bpw_C::OnStoreButtonClicked()
 
 void Ubounty_menu_bpw_C::Destruct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_menu_bpw_C", "Destruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void Ubounty_menu_bpw_C::Destruct()
 
 void Ubounty_menu_bpw_C::OnStoreClosed(bool bWithPurchase)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_menu_bpw_C", "OnStoreClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStoreClosed", FnName));
 
 	Params::bounty_menu_bpw_C_OnStoreClosed Parms{};
 
@@ -127,16 +113,14 @@ void Ubounty_menu_bpw_C::OnStoreClosed(bool bWithPurchase)
 
 
 // Function bounty_menu_bpw.bounty_menu_bpw_C.GetDefaultFocusedWidget
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UWidget*                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 class UWidget* Ubounty_menu_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_menu_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::bounty_menu_bpw_C_GetDefaultFocusedWidget Parms{};
 

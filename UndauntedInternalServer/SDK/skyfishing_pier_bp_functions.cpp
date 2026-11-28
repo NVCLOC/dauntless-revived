@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Askyfishing_pier_bp_C::ExecuteUbergraph_skyfishing_pier_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_pier_bp_C", "ExecuteUbergraph_skyfishing_pier_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfishing_pier_bp_C", "ExecuteUbergraph_skyfishing_pier_bp", FuncInfo);
 
 	Params::skyfishing_pier_bp_C_ExecuteUbergraph_skyfishing_pier_bp Parms{};
 
@@ -41,10 +39,8 @@ void Askyfishing_pier_bp_C::ExecuteUbergraph_skyfishing_pier_bp(int32 EntryPoint
 
 void Askyfishing_pier_bp_C::Music_Skyfishing_Start()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_pier_bp_C", "Music_Skyfishing_Start");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Music_Skyfishing_Start", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,30 +53,14 @@ void Askyfishing_pier_bp_C::Music_Skyfishing_Start()
 
 void Askyfishing_pier_bp_C::ClientSetLocalInteraction(bool bHideAndDisable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_pier_bp_C", "ClientSetLocalInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientSetLocalInteraction", FnName));
 
 	Params::skyfishing_pier_bp_C_ClientSetLocalInteraction Parms{};
 
 	Parms.bHideAndDisable = bHideAndDisable;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function skyfishing_pier_bp.skyfishing_pier_bp_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void Askyfishing_pier_bp_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_pier_bp_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -91,16 +71,26 @@ void Askyfishing_pier_bp_C::ReceiveBeginPlay()
 
 void Askyfishing_pier_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_pier_bp_C", "OnUserCompletedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCompletedInteraction", FnName));
 
 	Params::skyfishing_pier_bp_C_OnUserCompletedInteraction Parms{};
 
 	Parms.User = User;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function skyfishing_pier_bp.skyfishing_pier_bp_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void Askyfishing_pier_bp_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

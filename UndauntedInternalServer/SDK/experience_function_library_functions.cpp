@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 int32 Uexperience_function_library_C::GetBehemothExperienceValue(class AArchonBehemoth* Behemoth, class AArchonPlayerController* Player, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("experience_function_library_C", "GetBehemothExperienceValue");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "experience_function_library_C", "GetBehemothExperienceValue", FuncInfo);
 
 	Params::experience_function_library_C_GetBehemothExperienceValue Parms{};
 

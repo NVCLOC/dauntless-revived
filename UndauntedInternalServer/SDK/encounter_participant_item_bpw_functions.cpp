@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uencounter_participant_item_bpw_C::ExecuteUbergraph_encounter_participant_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_participant_item_bpw_C", "ExecuteUbergraph_encounter_participant_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "encounter_participant_item_bpw_C", "ExecuteUbergraph_encounter_participant_item_bpw", FuncInfo);
 
 	Params::encounter_participant_item_bpw_C_ExecuteUbergraph_encounter_participant_item_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uencounter_participant_item_bpw_C::ExecuteUbergraph_encounter_participant_i
 
 void Uencounter_participant_item_bpw_C::OnShieldStateChanged(float NewShield)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_participant_item_bpw_C", "OnShieldStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShieldStateChanged", FnName));
 
 	Params::encounter_participant_item_bpw_C_OnShieldStateChanged Parms{};
 
@@ -63,10 +59,8 @@ void Uencounter_participant_item_bpw_C::OnShieldStateChanged(float NewShield)
 
 void Uencounter_participant_item_bpw_C::UpdateWeaponDisplayIcon(const class APawn* PlayerPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_participant_item_bpw_C", "UpdateWeaponDisplayIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWeaponDisplayIcon", FnName));
 
 	Params::encounter_participant_item_bpw_C_UpdateWeaponDisplayIcon Parms{};
 
@@ -83,10 +77,8 @@ void Uencounter_participant_item_bpw_C::UpdateWeaponDisplayIcon(const class APaw
 
 void Uencounter_participant_item_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_participant_item_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::encounter_participant_item_bpw_C_PreConstruct Parms{};
 
@@ -104,10 +96,8 @@ void Uencounter_participant_item_bpw_C::PreConstruct(bool IsDesignTime)
 
 bool Uencounter_participant_item_bpw_C::GetPlayerBleedOutState(const class AArchonAbilityCharacter* PlayerPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_participant_item_bpw_C", "GetPlayerBleedOutState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerBleedOutState", FnName));
 
 	Params::encounter_participant_item_bpw_C_GetPlayerBleedOutState Parms{};
 

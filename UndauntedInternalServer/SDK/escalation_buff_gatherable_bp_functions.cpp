@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aescalation_buff_gatherable_bp_C::ExecuteUbergraph_escalation_buff_gatherable_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "ExecuteUbergraph_escalation_buff_gatherable_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_buff_gatherable_bp_C", "ExecuteUbergraph_escalation_buff_gatherable_bp", FuncInfo);
 
 	Params::escalation_buff_gatherable_bp_C_ExecuteUbergraph_escalation_buff_gatherable_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aescalation_buff_gatherable_bp_C::ExecuteUbergraph_escalation_buff_gatherab
 
 void Aescalation_buff_gatherable_bp_C::OnInteractionEnabled()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "OnInteractionEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInteractionEnabled", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Aescalation_buff_gatherable_bp_C::OnInteractionEnabled()
 
 void Aescalation_buff_gatherable_bp_C::OnCrystalActivated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "OnCrystalActivated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCrystalActivated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Aescalation_buff_gatherable_bp_C::OnCrystalActivated()
 
 void Aescalation_buff_gatherable_bp_C::Failsafe_EnableInteraction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "Failsafe_EnableInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Failsafe_EnableInteraction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Aescalation_buff_gatherable_bp_C::Failsafe_EnableInteraction()
 
 void Aescalation_buff_gatherable_bp_C::OnParticleDeactivated_Event_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "OnParticleDeactivated_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnParticleDeactivated_Event_0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Aescalation_buff_gatherable_bp_C::OnParticleDeactivated_Event_0()
 
 void Aescalation_buff_gatherable_bp_C::DeactivateLanternFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "DeactivateLanternFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateLanternFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void Aescalation_buff_gatherable_bp_C::DeactivateLanternFX()
 
 void Aescalation_buff_gatherable_bp_C::OnUserCanceledInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "OnUserCanceledInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCanceledInteraction", FnName));
 
 	Params::escalation_buff_gatherable_bp_C_OnUserCanceledInteraction Parms{};
 
@@ -133,10 +119,8 @@ void Aescalation_buff_gatherable_bp_C::OnUserCanceledInteraction(class UArchonIn
 
 void Aescalation_buff_gatherable_bp_C::OnUserStartedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "OnUserStartedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserStartedInteraction", FnName));
 
 	Params::escalation_buff_gatherable_bp_C_OnUserStartedInteraction Parms{};
 
@@ -146,49 +130,13 @@ void Aescalation_buff_gatherable_bp_C::OnUserStartedInteraction(class UArchonInt
 }
 
 
-// Function escalation_buff_gatherable_bp.escalation_buff_gatherable_bp_C.OnUserCompletedInteraction
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UArchonInteractionUserComponent*  User                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Aescalation_buff_gatherable_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "OnUserCompletedInteraction");
-
-	Params::escalation_buff_gatherable_bp_C_OnUserCompletedInteraction Parms{};
-
-	Parms.User = User;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function escalation_buff_gatherable_bp.escalation_buff_gatherable_bp_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void Aescalation_buff_gatherable_bp_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function escalation_buff_gatherable_bp.escalation_buff_gatherable_bp_C.AuthEnableInteractable
 // (Public, BlueprintCallable, BlueprintEvent)
 
 void Aescalation_buff_gatherable_bp_C::AuthEnableInteractable()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "AuthEnableInteractable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthEnableInteractable", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -202,10 +150,8 @@ void Aescalation_buff_gatherable_bp_C::AuthEnableInteractable()
 
 class USplineComponent* Aescalation_buff_gatherable_bp_C::CreateSplineInstance(class USplineComponent* SplineTemplate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "CreateSplineInstance");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateSplineInstance", FnName));
 
 	Params::escalation_buff_gatherable_bp_C_CreateSplineInstance Parms{};
 
@@ -218,17 +164,15 @@ class USplineComponent* Aescalation_buff_gatherable_bp_C::CreateSplineInstance(c
 
 
 // Function escalation_buff_gatherable_bp.escalation_buff_gatherable_bp_C.CreateSplineInstances
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class USplineComponent*>&        Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<class USplineComponent*>*        Splines_0                                              (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class USplineComponent*>&        Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+// TArray<class USplineComponent*>*        Splines_0                                              (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Aescalation_buff_gatherable_bp_C::CreateSplineInstances(TArray<class USplineComponent*>& Array, TArray<class USplineComponent*>* Splines_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "CreateSplineInstances");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateSplineInstances", FnName));
 
 	Params::escalation_buff_gatherable_bp_C_CreateSplineInstances Parms{};
 
@@ -248,10 +192,8 @@ void Aescalation_buff_gatherable_bp_C::CreateSplineInstances(TArray<class USplin
 
 void Aescalation_buff_gatherable_bp_C::AuthDisableCrystalAtEndOfHunt()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "AuthDisableCrystalAtEndOfHunt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthDisableCrystalAtEndOfHunt", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -264,10 +206,8 @@ void Aescalation_buff_gatherable_bp_C::AuthDisableCrystalAtEndOfHunt()
 
 void Aescalation_buff_gatherable_bp_C::GetAttachPointTransform(struct FTransform* AttachPointTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_buff_gatherable_bp_C", "GetAttachPointTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAttachPointTransform", FnName));
 
 	Params::escalation_buff_gatherable_bp_C_GetAttachPointTransform Parms{};
 
@@ -275,6 +215,36 @@ void Aescalation_buff_gatherable_bp_C::GetAttachPointTransform(struct FTransform
 
 	if (AttachPointTransform != nullptr)
 		*AttachPointTransform = std::move(Parms.AttachPointTransform);
+}
+
+
+// Function escalation_buff_gatherable_bp.escalation_buff_gatherable_bp_C.OnUserCompletedInteraction
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UArchonInteractionUserComponent*  User                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Aescalation_buff_gatherable_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCompletedInteraction", FnName));
+
+	Params::escalation_buff_gatherable_bp_C_OnUserCompletedInteraction Parms{};
+
+	Parms.User = User;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function escalation_buff_gatherable_bp.escalation_buff_gatherable_bp_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void Aescalation_buff_gatherable_bp_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

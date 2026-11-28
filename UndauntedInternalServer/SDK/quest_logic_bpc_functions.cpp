@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uquest_logic_bpc_C::ExecuteUbergraph_quest_logic_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "ExecuteUbergraph_quest_logic_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "quest_logic_bpc_C", "ExecuteUbergraph_quest_logic_bpc", FuncInfo);
 
 	Params::quest_logic_bpc_C_ExecuteUbergraph_quest_logic_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uquest_logic_bpc_C::ExecuteUbergraph_quest_logic_bpc(int32 EntryPoint)
 
 void Uquest_logic_bpc_C::BehemothFlee()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "BehemothFlee");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BehemothFlee", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uquest_logic_bpc_C::BehemothFlee()
 
 void Uquest_logic_bpc_C::SetWispPickupTime(float Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "SetWispPickupTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWispPickupTime", FnName));
 
 	Params::quest_logic_bpc_C_SetWispPickupTime Parms{};
 
@@ -75,10 +69,8 @@ void Uquest_logic_bpc_C::SetWispPickupTime(float Time)
 
 void Uquest_logic_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Uquest_logic_bpc_C::ReceiveBeginPlay()
 
 void Uquest_logic_bpc_C::OnPlayerTakeDamage(class AActor* DamagedActor, float Damage, const class UDamageType* DamageType, class AController* InstigatedBy, class AActor* DamageCauser)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "OnPlayerTakeDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerTakeDamage", FnName));
 
 	Params::quest_logic_bpc_C_OnPlayerTakeDamage Parms{};
 
@@ -117,10 +107,8 @@ void Uquest_logic_bpc_C::OnPlayerTakeDamage(class AActor* DamagedActor, float Da
 
 void Uquest_logic_bpc_C::StartInputMonitorTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "StartInputMonitorTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartInputMonitorTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +119,8 @@ void Uquest_logic_bpc_C::StartInputMonitorTimer()
 
 void Uquest_logic_bpc_C::ActorGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "ActorGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActorGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -148,10 +134,8 @@ void Uquest_logic_bpc_C::ActorGameplayStart()
 
 void Uquest_logic_bpc_C::OnOverlap(class AActor* OverlappedActor, class AActor* OtherActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "OnOverlap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOverlap", FnName));
 
 	Params::quest_logic_bpc_C_OnOverlap Parms{};
 
@@ -167,10 +151,8 @@ void Uquest_logic_bpc_C::OnOverlap(class AActor* OverlappedActor, class AActor* 
 
 void Uquest_logic_bpc_C::CheckButtonInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "CheckButtonInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckButtonInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -183,10 +165,8 @@ void Uquest_logic_bpc_C::CheckButtonInput()
 
 void Uquest_logic_bpc_C::StartConditionTimer(const class FString& ConditionGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "StartConditionTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartConditionTimer", FnName));
 
 	Params::quest_logic_bpc_C_StartConditionTimer Parms{};
 
@@ -205,10 +185,8 @@ void Uquest_logic_bpc_C::StartConditionTimer(const class FString& ConditionGUID)
 
 void Uquest_logic_bpc_C::GetConditionTimerValue(const class FString& ConditionID, float* TimerValue, bool* IsValid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "GetConditionTimerValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetConditionTimerValue", FnName));
 
 	Params::quest_logic_bpc_C_GetConditionTimerValue Parms{};
 
@@ -231,10 +209,8 @@ void Uquest_logic_bpc_C::GetConditionTimerValue(const class FString& ConditionID
 
 void Uquest_logic_bpc_C::ClearConditionTimer(const class FString& ConditionGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "ClearConditionTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearConditionTimer", FnName));
 
 	Params::quest_logic_bpc_C_ClearConditionTimer Parms{};
 
@@ -251,10 +227,8 @@ void Uquest_logic_bpc_C::ClearConditionTimer(const class FString& ConditionGUID)
 
 void Uquest_logic_bpc_C::SetInputLastRecordedTime(Equest_button_input_types_enum Input)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "SetInputLastRecordedTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInputLastRecordedTime", FnName));
 
 	Params::quest_logic_bpc_C_SetInputLastRecordedTime Parms{};
 
@@ -269,10 +243,8 @@ void Uquest_logic_bpc_C::SetInputLastRecordedTime(Equest_button_input_types_enum
 
 void Uquest_logic_bpc_C::OnRep_bIsTutorialIsland()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "OnRep_bIsTutorialIsland");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_bIsTutorialIsland", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -286,10 +258,8 @@ void Uquest_logic_bpc_C::OnRep_bIsTutorialIsland()
 
 void Uquest_logic_bpc_C::GetInputLastRecordedTime(Equest_button_input_types_enum Input, float* LastRecordedTime) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_logic_bpc_C", "GetInputLastRecordedTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInputLastRecordedTime", FnName));
 
 	Params::quest_logic_bpc_C_GetInputLastRecordedTime Parms{};
 

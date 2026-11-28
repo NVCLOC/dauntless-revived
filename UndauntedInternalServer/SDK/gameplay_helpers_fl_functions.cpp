@@ -19,18 +19,16 @@ SDK_NAMESPACE_START
 // Function gameplay_helpers_fl.gameplay_helpers_fl_C.ApplyGameplayEffects
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Feffect_magitudes_struct>&Effects                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Feffect_magitudes_struct>&Effects                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AActor*                           SourceActor                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           TargetActor                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FActiveGameplayEffectHandle>*AppliedSpecs                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FActiveGameplayEffectHandle>*AppliedSpecs                                           (Parm, OutParm, ZeroConstructor)
 
 void Ugameplay_helpers_fl_C::ApplyGameplayEffects(TArray<struct Feffect_magitudes_struct>& Effects, class AActor* SourceActor, class AActor* TargetActor, class UObject* __WorldContext, TArray<struct FActiveGameplayEffectHandle>* AppliedSpecs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_helpers_fl_C", "ApplyGameplayEffects");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_helpers_fl_C", "ApplyGameplayEffects", FuncInfo);
 
 	Params::gameplay_helpers_fl_C_ApplyGameplayEffects Parms{};
 
@@ -62,10 +60,8 @@ void Ugameplay_helpers_fl_C::ApplyGameplayEffects(TArray<struct Feffect_magitude
 
 void Ugameplay_helpers_fl_C::ApplyBuffs_UseBuffApplierIfPossible(class AActor* Instigator, class UClass* BuffClass, class AActor* BuffTarget, const struct FHitResult& HitResult, bool StartBuff, class UObject* __WorldContext, class AArchonBuff** BuffRef, bool* BuffWasReplacedByOverrides)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_helpers_fl_C", "ApplyBuffs-UseBuffApplierIfPossible");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_helpers_fl_C", "ApplyBuffs-UseBuffApplierIfPossible", FuncInfo);
 
 	Params::gameplay_helpers_fl_C_ApplyBuffs_UseBuffApplierIfPossible Parms{};
 
@@ -96,10 +92,8 @@ void Ugameplay_helpers_fl_C::ApplyBuffs_UseBuffApplierIfPossible(class AActor* I
 
 void Ugameplay_helpers_fl_C::ActorHasAbilitySystemGameplayTag(class AActor* Actor, const struct FGameplayTag& Tag, class UObject* __WorldContext, bool* HasTag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_helpers_fl_C", "ActorHasAbilitySystemGameplayTag");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_helpers_fl_C", "ActorHasAbilitySystemGameplayTag", FuncInfo);
 
 	Params::gameplay_helpers_fl_C_ActorHasAbilitySystemGameplayTag Parms{};
 
@@ -125,10 +119,8 @@ void Ugameplay_helpers_fl_C::ActorHasAbilitySystemGameplayTag(class AActor* Acto
 
 void Ugameplay_helpers_fl_C::AuthRemoveGameplayEffectByClass(class AActor* Target, class AActor* Instigator, class UClass* GEClass, int32 StacksToRemove, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_helpers_fl_C", "AuthRemoveGameplayEffectByClass");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_helpers_fl_C", "AuthRemoveGameplayEffectByClass", FuncInfo);
 
 	Params::gameplay_helpers_fl_C_AuthRemoveGameplayEffectByClass Parms{};
 

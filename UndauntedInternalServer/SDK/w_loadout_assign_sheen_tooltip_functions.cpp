@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_loadout_assign_sheen_tooltip_C::ExecuteUbergraph_w_loadout_assign_sheen_tooltip(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_sheen_tooltip_C", "ExecuteUbergraph_w_loadout_assign_sheen_tooltip");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_loadout_assign_sheen_tooltip_C", "ExecuteUbergraph_w_loadout_assign_sheen_tooltip", FuncInfo);
 
 	Params::w_loadout_assign_sheen_tooltip_C_ExecuteUbergraph_w_loadout_assign_sheen_tooltip Parms{};
 
@@ -44,10 +42,8 @@ void Uw_loadout_assign_sheen_tooltip_C::ExecuteUbergraph_w_loadout_assign_sheen_
 
 void Uw_loadout_assign_sheen_tooltip_C::OnTooltipReady(const struct FVector2D& DeltaPositionInViewport, const struct FVector2D& AttachmentPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_sheen_tooltip_C", "OnTooltipReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTooltipReady", FnName));
 
 	Params::w_loadout_assign_sheen_tooltip_C_OnTooltipReady Parms{};
 

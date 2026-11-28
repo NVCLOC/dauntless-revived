@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "behemoth_metadata_structs.hpp"
 #include "rankings_enum_structs.hpp"
+#include "behemoth_metadata_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -40,7 +40,7 @@ public:
 	struct Fbehemoth_metadata                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x0070(0x0200)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0270(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_271[0x7];                                      // 0x0271(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_Event_BehemothIds;                          // 0x0278(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_Event_BehemothIds;                          // 0x0278(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0288(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Subtract_IntInt_ReturnValue;              // 0x028C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TSoftObjectPtr<class UTexture2D>              CallFunc_Conv_ObjectToSoftObjectReference_ReturnValue; // 0x0290(0x0028)(HasGetValueTypeHash)
@@ -62,7 +62,7 @@ DUMPER7_ASSERTS_escalation_summary_entry_bpw_C_ExecuteUbergraph_escalation_summa
 struct escalation_summary_entry_bpw_C_UpdateBehemoths final
 {
 public:
-	TArray<class FName>                           BehemothIds;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           BehemothIds;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_escalation_summary_entry_bpw_C_UpdateBehemoths;
 

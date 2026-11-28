@@ -18,7 +18,7 @@ SDK_NAMESPACE_START
 struct Fmaterial_array_struct final
 {
 public:
-	TArray<class UMaterialInterface*>             MaterialsList_7_C795183C4E37F8670F21BDADB46737AF;  // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UMaterialInterface*>             MaterialsList_7_C795183C4E37F8670F21BDADB46737AF;  // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fmaterial_array_struct;
 

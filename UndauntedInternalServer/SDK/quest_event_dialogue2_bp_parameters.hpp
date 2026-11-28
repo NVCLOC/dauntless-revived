@@ -21,8 +21,8 @@ SDK_PARAM_NAMESPACE_START
 struct quest_event_dialogue2_bp_C_OnProcessLocalizationDetailed final
 {
 public:
-	TArray<struct FDialogText>                    StringsToLoc;                                      // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FDialogText>                    ToLoc;                                             // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FDialogText>                    StringsToLoc;                                      // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FDialogText>                    ToLoc;                                             // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_quest_event_dialogue2_bp_C_OnProcessLocalizationDetailed;
 

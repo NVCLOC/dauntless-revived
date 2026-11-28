@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_loginbutton_C::ExecuteUbergraph_w_loginbutton(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "ExecuteUbergraph_w_loginbutton");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_loginbutton_C", "ExecuteUbergraph_w_loginbutton", FuncInfo);
 
 	Params::w_loginbutton_C_ExecuteUbergraph_w_loginbutton Parms{};
 
@@ -41,10 +39,8 @@ void Uw_loginbutton_C::ExecuteUbergraph_w_loginbutton(int32 EntryPoint)
 
 void Uw_loginbutton_C::BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_loginbutton_C::BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_0_OnButt
 
 void Uw_loginbutton_C::BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_155_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_155_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_155_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_loginbutton_C::BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_155_OnBu
 
 void Uw_loginbutton_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_loginbutton_C_PreConstruct Parms{};
 
@@ -89,10 +81,8 @@ void Uw_loginbutton_C::PreConstruct(bool IsDesignTime)
 
 void Uw_loginbutton_C::GameKey_Pressed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "GameKey Pressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameKey Pressed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uw_loginbutton_C::GameKey_Pressed()
 
 void Uw_loginbutton_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -119,10 +107,8 @@ void Uw_loginbutton_C::Refresh()
 
 void Uw_loginbutton_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_loginbutton_C_Input_Swap Parms{};
 
@@ -137,10 +123,8 @@ void Uw_loginbutton_C::Input_Swap(bool Using_Gamepad)
 
 void Uw_loginbutton_C::Hide_Hover()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "Hide Hover");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Hover", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -151,10 +135,8 @@ void Uw_loginbutton_C::Hide_Hover()
 
 void Uw_loginbutton_C::Show_Hover()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "Show Hover");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Hover", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -168,10 +150,8 @@ void Uw_loginbutton_C::Show_Hover()
 
 void Uw_loginbutton_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_loginbutton_C_Tick Parms{};
 
@@ -187,10 +167,8 @@ void Uw_loginbutton_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTim
 
 void Uw_loginbutton_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -205,10 +183,8 @@ void Uw_loginbutton_C::Construct()
 
 struct FEventReply Uw_loginbutton_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_loginbutton_C_OnFocusReceived Parms{};
 
@@ -228,10 +204,8 @@ struct FEventReply Uw_loginbutton_C::OnFocusReceived(const struct FGeometry& MyG
 
 void Uw_loginbutton_C::Set_Button_Label(const class FText& Text)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "Set Button Label");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Button Label", FnName));
 
 	Params::w_loginbutton_C_Set_Button_Label Parms{};
 
@@ -250,10 +224,8 @@ void Uw_loginbutton_C::Set_Button_Label(const class FText& Text)
 
 struct FEventReply Uw_loginbutton_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_loginbutton_C_OnKeyDown Parms{};
 
@@ -271,10 +243,8 @@ struct FEventReply Uw_loginbutton_C::OnKeyDown(const struct FGeometry& MyGeometr
 
 void Uw_loginbutton_C::ShowHideGamePrompt()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loginbutton_C", "ShowHideGamePrompt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowHideGamePrompt", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

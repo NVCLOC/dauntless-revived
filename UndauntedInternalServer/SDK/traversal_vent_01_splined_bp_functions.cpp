@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Atraversal_vent_01_splined_bp_C::ExecuteUbergraph_traversal_vent_01_splined_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "ExecuteUbergraph_traversal_vent_01_splined_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "traversal_vent_01_splined_bp_C", "ExecuteUbergraph_traversal_vent_01_splined_bp", FuncInfo);
 
 	Params::traversal_vent_01_splined_bp_C_ExecuteUbergraph_traversal_vent_01_splined_bp Parms{};
 
@@ -41,10 +39,8 @@ void Atraversal_vent_01_splined_bp_C::ExecuteUbergraph_traversal_vent_01_splined
 
 void Atraversal_vent_01_splined_bp_C::OnSplineStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "OnSplineStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSplineStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Atraversal_vent_01_splined_bp_C::OnSplineStart()
 
 void Atraversal_vent_01_splined_bp_C::OnSplineEnd()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "OnSplineEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSplineEnd", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Atraversal_vent_01_splined_bp_C::OnSplineEnd()
 
 void Atraversal_vent_01_splined_bp_C::StartSound()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "StartSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartSound", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Atraversal_vent_01_splined_bp_C::StartSound()
 
 void Atraversal_vent_01_splined_bp_C::AuthSetVentActive(bool NewActive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "AuthSetVentActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetVentActive", FnName));
 
 	Params::traversal_vent_01_splined_bp_C_AuthSetVentActive Parms{};
 
@@ -105,10 +95,8 @@ void Atraversal_vent_01_splined_bp_C::AuthSetVentActive(bool NewActive)
 
 void Atraversal_vent_01_splined_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::traversal_vent_01_splined_bp_C_ReceiveTick Parms{};
 
@@ -123,10 +111,8 @@ void Atraversal_vent_01_splined_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Atraversal_vent_01_splined_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -137,10 +123,8 @@ void Atraversal_vent_01_splined_bp_C::ReceiveBeginPlay()
 
 void Atraversal_vent_01_splined_bp_C::SaveSplinePositions()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "SaveSplinePositions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SaveSplinePositions", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -154,10 +138,8 @@ void Atraversal_vent_01_splined_bp_C::SaveSplinePositions()
 
 void Atraversal_vent_01_splined_bp_C::IsCharacterOnSpline(class AArchonCharacter* Character_0, bool* Is_On_Spline)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "IsCharacterOnSpline");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsCharacterOnSpline", FnName));
 
 	Params::traversal_vent_01_splined_bp_C_IsCharacterOnSpline Parms{};
 
@@ -178,10 +160,8 @@ void Atraversal_vent_01_splined_bp_C::IsCharacterOnSpline(class AArchonCharacter
 
 void Atraversal_vent_01_splined_bp_C::TickSplinedCharacterData(struct Ftraversal_vent_splined_playerdata& CharacterData_0, float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "TickSplinedCharacterData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickSplinedCharacterData", FnName));
 
 	Params::traversal_vent_01_splined_bp_C_TickSplinedCharacterData Parms{};
 
@@ -199,10 +179,8 @@ void Atraversal_vent_01_splined_bp_C::TickSplinedCharacterData(struct Ftraversal
 
 void Atraversal_vent_01_splined_bp_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "ReceiveGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,10 +193,8 @@ void Atraversal_vent_01_splined_bp_C::ReceiveGameplayStart()
 
 void Atraversal_vent_01_splined_bp_C::ReceiveActorBeginOverlap(class AActor* OtherActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "ReceiveActorBeginOverlap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveActorBeginOverlap", FnName));
 
 	Params::traversal_vent_01_splined_bp_C_ReceiveActorBeginOverlap Parms{};
 
@@ -238,10 +214,8 @@ void Atraversal_vent_01_splined_bp_C::ReceiveActorBeginOverlap(class AActor* Oth
 
 void Atraversal_vent_01_splined_bp_C::GetVerticalForce(class AArchonCharacterBase* Character_0, struct FVector* VectorVertical, float* VerticalHeight, float* Gravity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "GetVerticalForce");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVerticalForce", FnName));
 
 	Params::traversal_vent_01_splined_bp_C_GetVerticalForce Parms{};
 
@@ -269,10 +243,8 @@ void Atraversal_vent_01_splined_bp_C::GetVerticalForce(class AArchonCharacterBas
 
 void Atraversal_vent_01_splined_bp_C::GetHorizontalForce(float Time, float* xForce, float* yForce)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("traversal_vent_01_splined_bp_C", "GetHorizontalForce");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHorizontalForce", FnName));
 
 	Params::traversal_vent_01_splined_bp_C_GetHorizontalForce Parms{};
 

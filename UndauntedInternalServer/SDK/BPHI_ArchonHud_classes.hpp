@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPHI_ArchonHud.BPHI_ArchonHud_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPHI_ArchonHud_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPHI_ArchonHud_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void Set_HUD_Visibility(bool Visibility);
 	void Toggle_HUD_Visibility();

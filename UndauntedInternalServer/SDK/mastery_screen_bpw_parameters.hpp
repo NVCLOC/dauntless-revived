@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "Archon_structs.hpp"
-#include "Eui_character_screen_mode_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "message_slate_parameters_structs.hpp"
+#include "Eui_character_screen_mode_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -105,14 +105,15 @@ public:
 };
 DUMPER7_ASSERTS_mastery_screen_bpw_C_PreConstruct;
 
-// Function mastery_screen_bpw.mastery_screen_bpw_C.OnObjectivesPanelUpdated
-// 0x01F8 (0x01F8 - 0x0000)
-struct mastery_screen_bpw_C_OnObjectivesPanelUpdated final
+// Function mastery_screen_bpw.mastery_screen_bpw_C.GetDefaultFocusedWidget
+// 0x0010 (0x0010 - 0x0000)
+struct mastery_screen_bpw_C_GetDefaultFocusedWidget final
 {
 public:
-	struct FMasteryCategoryItemViewModel          ItemDetail;                                        // 0x0000(0x01F8)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+	class UWidget*                                ReturnValue;                                       // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UWidget*                                CallFunc_GetChildAt_ReturnValue;                   // 0x0008(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_mastery_screen_bpw_C_OnObjectivesPanelUpdated;
+DUMPER7_ASSERTS_mastery_screen_bpw_C_GetDefaultFocusedWidget;
 
 // Function mastery_screen_bpw.mastery_screen_bpw_C.OnLoaded_317A1DF3453DB5C5C31DAAA0E974D6E6
 // 0x0008 (0x0008 - 0x0000)
@@ -132,15 +133,6 @@ public:
 };
 DUMPER7_ASSERTS_mastery_screen_bpw_C_OnLoaded_3578BD424596876AD53FF490E0B08B49;
 
-// Function mastery_screen_bpw.mastery_screen_bpw_C.OnLoaded_F2BC5B554E94647FD8B791A0C994A04C
-// 0x0008 (0x0008 - 0x0000)
-struct mastery_screen_bpw_C_OnLoaded_F2BC5B554E94647FD8B791A0C994A04C final
-{
-public:
-	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_mastery_screen_bpw_C_OnLoaded_F2BC5B554E94647FD8B791A0C994A04C;
-
 // Function mastery_screen_bpw.mastery_screen_bpw_C.OnLoaded_44A791A646B9DA2A1081CF8F93BA799C
 // 0x0008 (0x0008 - 0x0000)
 struct mastery_screen_bpw_C_OnLoaded_44A791A646B9DA2A1081CF8F93BA799C final
@@ -159,15 +151,23 @@ public:
 };
 DUMPER7_ASSERTS_mastery_screen_bpw_C_OnLoaded_8F37508F40C1BA882FD283B7E109FD70;
 
-// Function mastery_screen_bpw.mastery_screen_bpw_C.GetDefaultFocusedWidget
-// 0x0010 (0x0010 - 0x0000)
-struct mastery_screen_bpw_C_GetDefaultFocusedWidget final
+// Function mastery_screen_bpw.mastery_screen_bpw_C.OnLoaded_F2BC5B554E94647FD8B791A0C994A04C
+// 0x0008 (0x0008 - 0x0000)
+struct mastery_screen_bpw_C_OnLoaded_F2BC5B554E94647FD8B791A0C994A04C final
 {
 public:
-	class UWidget*                                ReturnValue;                                       // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UWidget*                                CallFunc_GetChildAt_ReturnValue;                   // 0x0008(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_mastery_screen_bpw_C_GetDefaultFocusedWidget;
+DUMPER7_ASSERTS_mastery_screen_bpw_C_OnLoaded_F2BC5B554E94647FD8B791A0C994A04C;
+
+// Function mastery_screen_bpw.mastery_screen_bpw_C.OnObjectivesPanelUpdated
+// 0x01F8 (0x01F8 - 0x0000)
+struct mastery_screen_bpw_C_OnObjectivesPanelUpdated final
+{
+public:
+	struct FMasteryCategoryItemViewModel          ItemDetail;                                        // 0x0000(0x01F8)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+};
+DUMPER7_ASSERTS_mastery_screen_bpw_C_OnObjectivesPanelUpdated;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

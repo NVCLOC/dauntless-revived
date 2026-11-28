@@ -22,7 +22,7 @@ struct Fgeneric_action_set_entry final
 public:
 	Ebehemoth_generic_action_type                 ActionType_2_EC461284450D386A93DB5F86A3AF0D81;     // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UAnimMontage*>                   PossibleMontages_7_68912FA64B578459D4DD42B221C5BF5C; // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UAnimMontage*>                   PossibleMontages_7_68912FA64B578459D4DD42B221C5BF5C; // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fgeneric_action_set_entry;
 

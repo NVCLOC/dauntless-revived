@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_quest_info_bpw_C::ExecuteUbergraph_w_quest_info_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_quest_info_bpw_C", "ExecuteUbergraph_w_quest_info_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_quest_info_bpw_C", "ExecuteUbergraph_w_quest_info_bpw", FuncInfo);
 
 	Params::w_quest_info_bpw_C_ExecuteUbergraph_w_quest_info_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_quest_info_bpw_C::ExecuteUbergraph_w_quest_info_bpw(int32 EntryPoint)
 
 void Uw_quest_info_bpw_C::OnQuestUpdated(class UQuest* InQuest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_quest_info_bpw_C", "OnQuestUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnQuestUpdated", FnName));
 
 	Params::w_quest_info_bpw_C_OnQuestUpdated Parms{};
 
@@ -61,10 +57,8 @@ void Uw_quest_info_bpw_C::OnQuestUpdated(class UQuest* InQuest)
 
 void Uw_quest_info_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_quest_info_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uw_quest_info_bpw_C::Construct()
 
 void Uw_quest_info_bpw_C::PopulateDescription()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_quest_info_bpw_C", "PopulateDescription");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateDescription", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uw_quest_info_bpw_C::PopulateDescription()
 
 void Uw_quest_info_bpw_C::PopulateQuestInfo(class UQuest* Quest_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_quest_info_bpw_C", "PopulateQuestInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateQuestInfo", FnName));
 
 	Params::w_quest_info_bpw_C_PopulateQuestInfo Parms{};
 
@@ -109,10 +99,8 @@ void Uw_quest_info_bpw_C::PopulateQuestInfo(class UQuest* Quest_0)
 
 void Uw_quest_info_bpw_C::PopulateRewards()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_quest_info_bpw_C", "PopulateRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateRewards", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Uw_quest_info_bpw_C::PopulateRewards()
 
 void Uw_quest_info_bpw_C::PopulateObjectives()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_quest_info_bpw_C", "PopulateObjectives");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateObjectives", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -137,10 +123,8 @@ void Uw_quest_info_bpw_C::PopulateObjectives()
 
 void Uw_quest_info_bpw_C::SetActiveDescriptionText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_quest_info_bpw_C", "SetActiveDescriptionText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetActiveDescriptionText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

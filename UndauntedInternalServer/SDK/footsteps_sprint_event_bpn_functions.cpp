@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool Ufootsteps_sprint_event_bpn_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_sprint_event_bpn_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::footsteps_sprint_event_bpn_C_Received_Notify Parms{};
 
@@ -51,10 +49,8 @@ bool Ufootsteps_sprint_event_bpn_C::Received_Notify(class USkeletalMeshComponent
 
 void Ufootsteps_sprint_event_bpn_C::GetDebrisData(EPhysicalSurface SurfaceType, struct Fdebris_vfx_struct* FoundVFX, bool* HasFound, class FName* SurfaceName) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_sprint_event_bpn_C", "GetDebrisData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDebrisData", FnName));
 
 	Params::footsteps_sprint_event_bpn_C_GetDebrisData Parms{};
 

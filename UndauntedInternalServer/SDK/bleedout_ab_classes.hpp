@@ -27,12 +27,12 @@ public:
 public:
 	void ExecuteUbergraph_bleedout_ab(int32 EntryPoint);
 	void K2_OnEndAbility(bool bWasCancelled);
-	void K2_ActivateAbility();
-	void OnCompleted_6764EC5047F88D2849F3AA973992F96F();
-	void OnBlendOut_6764EC5047F88D2849F3AA973992F96F();
-	void OnInterrupted_6764EC5047F88D2849F3AA973992F96F();
-	void OnCancelled_6764EC5047F88D2849F3AA973992F96F();
 	void EventReceived_43784A084ABB1A0B658EADACBDE45AC7(const struct FGameplayEventData& Payload);
+	void K2_ActivateAbility();
+	void OnBlendOut_6764EC5047F88D2849F3AA973992F96F();
+	void OnCancelled_6764EC5047F88D2849F3AA973992F96F();
+	void OnCompleted_6764EC5047F88D2849F3AA973992F96F();
+	void OnInterrupted_6764EC5047F88D2849F3AA973992F96F();
 
 public:
 	static class UClass* StaticClass()

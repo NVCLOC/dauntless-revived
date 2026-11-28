@@ -17,23 +17,23 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_huntboard_behemoth_icon.w_huntboard_behemoth_icon_C
-// 0x0058 (0x0330 - 0x02D8)
+// 0x0058 (0x0328 - 0x02D0)
 class Uw_huntboard_behemoth_icon_C final : public UUserWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UImage*                                 IconImage;                                         // 0x02E0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UBorder*                                NoIconPanel;                                       // 0x02E8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UTextBlock*                             TextNoIcon;                                        // 0x02F0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	TSoftObjectPtr<class UTexture2D>              Icon;                                              // 0x02F8(0x0028)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
-	class FString                                 BehemothName;                                      // 0x0320(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ExposeOnSpawn, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UImage*                                 IconImage;                                         // 0x02D8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UBorder*                                NoIconPanel;                                       // 0x02E0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             TextNoIcon;                                        // 0x02E8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	TSoftObjectPtr<class UTexture2D>              Icon;                                              // 0x02F0(0x0028)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
+	class FString                                 BehemothName;                                      // 0x0318(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ExposeOnSpawn, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_w_huntboard_behemoth_icon(int32 EntryPoint);
-	void SetBehemothInfo(TSoftObjectPtr<class UTexture2D> NewIcon, const class FString& NewBehemothName);
-	void Set_No_Icon();
 	void Construct();
 	void OnLoaded_E1142EB0494C47CEC57144A2898EFAF2(class UObject* Loaded);
+	void Set_No_Icon();
+	void SetBehemothInfo(TSoftObjectPtr<class UTexture2D> NewIcon, const class FString& NewBehemothName);
 
 public:
 	static class UClass* StaticClass()

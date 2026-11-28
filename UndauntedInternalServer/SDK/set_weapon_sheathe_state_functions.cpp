@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool Uset_weapon_sheathe_state_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("set_weapon_sheathe_state_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::set_weapon_sheathe_state_C_Received_Notify Parms{};
 

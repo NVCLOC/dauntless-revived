@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "combat_text_direction_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "combat_text_direction_structs.hpp"
 
 
 SDK_NAMESPACE_START

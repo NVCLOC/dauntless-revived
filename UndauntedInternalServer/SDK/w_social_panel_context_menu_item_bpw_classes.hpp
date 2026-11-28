@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_social_panel_context_menu_item_bpw.w_social_panel_context_menu_item_bpw_C
-// 0x0000 (0x04B8 - 0x04B8)
+// 0x0000 (0x04B0 - 0x04B0)
 class Uw_social_panel_context_menu_item_bpw_C final : public USocialPanelContextMenuItem
 {
 public:

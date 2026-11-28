@@ -10,25 +10,25 @@
 
 #include "Basic.hpp"
 
-#include "Engine_classes.hpp"
 #include "Archon_structs.hpp"
 #include "weapon_part_audio_struct_structs.hpp"
+#include "Engine_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass weapon_part_akevent_ns.weapon_part_akevent_ns_C
-// 0x0650 (0x0680 - 0x0030)
+// 0x0630 (0x0660 - 0x0030)
 class Uweapon_part_akevent_ns_C final : public UAnimNotifyState
 {
 public:
 	TSoftClassPtr<class UClass>                   Ability;                                           // 0x0030(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	TSoftClassPtr<class UClass>                   Buff;                                              // 0x0058(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	struct FPlayFabWeaponPartCatalogTableData     WeaponPartRowData;                                 // 0x0080(0x05D8)(Edit, BlueprintVisible, DisableEditOnInstance)
-	class UAkAudioEventBase*                      EventOnStart;                                      // 0x0658(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAkAudioEventBase*                      EventOnEnd;                                        // 0x0660(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fweapon_part_audio_struct>      Audio;                                             // 0x0668(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	bool                                          ReplicateToOtherClients_;                          // 0x0678(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FPlayFabWeaponPartCatalogTableData     WeaponPartRowData;                                 // 0x0080(0x05B8)(Edit, BlueprintVisible, DisableEditOnInstance)
+	class UAkAudioEventBase*                      EventOnStart;                                      // 0x0638(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAkAudioEventBase*                      EventOnEnd;                                        // 0x0640(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<struct Fweapon_part_audio_struct>      Audio;                                             // 0x0648(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	bool                                          ReplicateToOtherClients_;                          // 0x0658(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 public:
 	bool Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const;

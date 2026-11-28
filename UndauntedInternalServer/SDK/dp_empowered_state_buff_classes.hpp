@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Struct_ElementToAKEvent_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
-#include "Struct_ElementToParticleSystem_structs.hpp"
 #include "Struct_ElementToVector_structs.hpp"
+#include "Engine_structs.hpp"
+#include "Struct_ElementToParticleSystem_structs.hpp"
+#include "Archon_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "base_buff_classes.hpp"
+#include "Struct_ElementToAKEvent_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -48,18 +48,18 @@ public:
 	class UParticleSystemComponent*               l_barrel_p;                                        // 0x0648(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UParticleSystemComponent*               r_barrel_p;                                        // 0x0650(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Adp_weapon_bp_C*                        Pistols;                                           // 0x0658(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToParticleSystem> EmpoweredVFX;                                     // 0x0660(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToParticleSystem> EmpoweredVFX;                                     // 0x0660(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          IsEmpowered;                                       // 0x0670(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_671[0x7];                                      // 0x0671(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UAkAudioEventBase*                      BuffStartAudio;                                    // 0x0678(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAkAudioEventBase*                      BuffStopAudio;                                     // 0x0680(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToVector>        StructElementToVector;                             // 0x0688(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToVector>        StructElementToVector;                             // 0x0688(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	EArchonElementType                            ElementalType;                                     // 0x0698(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_699[0x7];                                      // 0x0699(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FStruct_ElementToAKEvent>       StructElementToAKEvent;                            // 0x06A0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToAKEvent>       StructElementToAKEvent;                            // 0x06A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class FName                                   EmpoweredDamageRowName;                            // 0x06B0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   UnempoweredDamageRowName;                          // 0x06B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FActiveGameplayEffectHandle>    ChildGameplayEffectHandles;                        // 0x06C0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FActiveGameplayEffectHandle>    ChildGameplayEffectHandles;                        // 0x06C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void ExecuteUbergraph_dp_empowered_state_buff(int32 EntryPoint);

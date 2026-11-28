@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uweapon_dp_bpw_C::ExecuteUbergraph_weapon_dp_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_dp_bpw_C", "ExecuteUbergraph_weapon_dp_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "weapon_dp_bpw_C", "ExecuteUbergraph_weapon_dp_bpw", FuncInfo);
 
 	Params::weapon_dp_bpw_C_ExecuteUbergraph_weapon_dp_bpw Parms{};
 
@@ -44,10 +42,8 @@ void Uweapon_dp_bpw_C::ExecuteUbergraph_weapon_dp_bpw(int32 EntryPoint)
 
 void Uweapon_dp_bpw_C::OnAmmoChanged(int32 OldAmmoCount, int32 NewAmmoCount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_dp_bpw_C", "OnAmmoChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAmmoChanged", FnName));
 
 	Params::weapon_dp_bpw_C_OnAmmoChanged Parms{};
 
@@ -63,10 +59,8 @@ void Uweapon_dp_bpw_C::OnAmmoChanged(int32 OldAmmoCount, int32 NewAmmoCount)
 
 void Uweapon_dp_bpw_C::PlayAbilityBReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_dp_bpw_C", "PlayAbilityBReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayAbilityBReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uweapon_dp_bpw_C::PlayAbilityBReady()
 
 void Uweapon_dp_bpw_C::PlayAbilityAReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_dp_bpw_C", "PlayAbilityAReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayAbilityAReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -94,10 +86,8 @@ void Uweapon_dp_bpw_C::PlayAbilityAReady()
 
 void Uweapon_dp_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_dp_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::weapon_dp_bpw_C_Tick Parms{};
 
@@ -113,10 +103,8 @@ void Uweapon_dp_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTim
 
 void Uweapon_dp_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_dp_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +115,8 @@ void Uweapon_dp_bpw_C::Construct()
 
 void Uweapon_dp_bpw_C::Play_XMeterReadyAudio()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_dp_bpw_C", "Play_XMeterReadyAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play_XMeterReadyAudio", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -141,10 +127,8 @@ void Uweapon_dp_bpw_C::Play_XMeterReadyAudio()
 
 void Uweapon_dp_bpw_C::Play_YMeterReadyAudio()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_dp_bpw_C", "Play_YMeterReadyAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play_YMeterReadyAudio", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

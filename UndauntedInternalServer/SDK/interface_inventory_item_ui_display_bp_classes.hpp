@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass interface_inventory_item_ui_display_bp.interface_inventory_item_ui_display_bp_C
-// 0x0000 (0x0000 - 0x0000)
-class Iinterface_inventory_item_ui_display_bp_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iinterface_inventory_item_ui_display_bp_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetPresentationInfo(ECharacterBodyType BodyType, const class FString& ItemId, TSoftObjectPtr<class USkeletalMesh>* SkeletalMesh, struct FVector* DisplayOffset);
 	void GetDefaultPrimaryDye(class FName* DyeRowName);

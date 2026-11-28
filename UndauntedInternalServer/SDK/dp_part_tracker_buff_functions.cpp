@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Adp_part_tracker_buff_C::ExecuteUbergraph_dp_part_tracker_buff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_part_tracker_buff_C", "ExecuteUbergraph_dp_part_tracker_buff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "dp_part_tracker_buff_C", "ExecuteUbergraph_dp_part_tracker_buff", FuncInfo);
 
 	Params::dp_part_tracker_buff_C_ExecuteUbergraph_dp_part_tracker_buff Parms{};
 
@@ -41,10 +39,8 @@ void Adp_part_tracker_buff_C::ExecuteUbergraph_dp_part_tracker_buff(int32 EntryP
 
 void Adp_part_tracker_buff_C::ResetYEmpowerment()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_part_tracker_buff_C", "ResetYEmpowerment");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetYEmpowerment", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Adp_part_tracker_buff_C::ResetYEmpowerment()
 
 void Adp_part_tracker_buff_C::ResetXEmpowerment()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_part_tracker_buff_C", "ResetXEmpowerment");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetXEmpowerment", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Adp_part_tracker_buff_C::ResetXEmpowerment()
 
 void Adp_part_tracker_buff_C::StoreEmpoweredValue(bool X)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_part_tracker_buff_C", "StoreEmpoweredValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StoreEmpoweredValue", FnName));
 
 	Params::dp_part_tracker_buff_C_StoreEmpoweredValue Parms{};
 
@@ -91,10 +83,8 @@ void Adp_part_tracker_buff_C::StoreEmpoweredValue(bool X)
 
 void Adp_part_tracker_buff_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_part_tracker_buff_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::dp_part_tracker_buff_C_ReceiveTick Parms{};
 
@@ -109,10 +99,8 @@ void Adp_part_tracker_buff_C::ReceiveTick(float DeltaSeconds)
 
 void Adp_part_tracker_buff_C::ClearMarksmanPart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_part_tracker_buff_C", "ClearMarksmanPart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearMarksmanPart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void Adp_part_tracker_buff_C::ClearMarksmanPart()
 
 void Adp_part_tracker_buff_C::SetMarksmanPart(class Umonsterpart_bpc_C* SniperPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_part_tracker_buff_C", "SetMarksmanPart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMarksmanPart", FnName));
 
 	Params::dp_part_tracker_buff_C_SetMarksmanPart Parms{};
 
@@ -147,10 +133,8 @@ void Adp_part_tracker_buff_C::SetMarksmanPart(class Umonsterpart_bpc_C* SniperPa
 
 void Adp_part_tracker_buff_C::AddSparkle_Multi(class UObject* Target, bool Condition, const struct FVector& Offset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_part_tracker_buff_C", "AddSparkle_Multi");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddSparkle_Multi", FnName));
 
 	Params::dp_part_tracker_buff_C_AddSparkle_Multi Parms{};
 
@@ -171,10 +155,8 @@ void Adp_part_tracker_buff_C::AddSparkle_Multi(class UObject* Target, bool Condi
 
 void Adp_part_tracker_buff_C::SetMarkedPart(class UMonsterPartComponent* MarkedPart_0, bool MarkedPartEmpowered_0, const struct FVector& HitLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_part_tracker_buff_C", "SetMarkedPart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMarkedPart", FnName));
 
 	Params::dp_part_tracker_buff_C_SetMarkedPart Parms{};
 
@@ -191,10 +173,8 @@ void Adp_part_tracker_buff_C::SetMarkedPart(class UMonsterPartComponent* MarkedP
 
 void Adp_part_tracker_buff_C::ClearPartMarking()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_part_tracker_buff_C", "ClearPartMarking");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearPartMarking", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

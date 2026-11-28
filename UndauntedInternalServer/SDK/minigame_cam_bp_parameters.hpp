@@ -103,17 +103,6 @@ public:
 };
 DUMPER7_ASSERTS_minigame_cam_bp_C_GetCameraLocation;
 
-// Function minigame_cam_bp.minigame_cam_bp_C.GetCameraRotation
-// 0x0024 (0x0024 - 0x0000)
-struct minigame_cam_bp_C_GetCameraRotation final
-{
-public:
-	struct FVector                                InLookAtDirection;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               OutCameraRotation;                                 // 0x000C(0x000C)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	struct FRotator                               CallFunc_MakeRotFromX_ReturnValue;                 // 0x0018(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
-};
-DUMPER7_ASSERTS_minigame_cam_bp_C_GetCameraRotation;
-
 // Function minigame_cam_bp.minigame_cam_bp_C.BuildDesiredTransform
 // 0x0040 (0x0040 - 0x0000)
 struct minigame_cam_bp_C_BuildDesiredTransform final
@@ -124,6 +113,17 @@ public:
 	struct FTransform                             OutTransform;                                      // 0x0010(0x0030)(Parm, OutParm, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_minigame_cam_bp_C_BuildDesiredTransform;
+
+// Function minigame_cam_bp.minigame_cam_bp_C.GetCameraRotation
+// 0x0024 (0x0024 - 0x0000)
+struct minigame_cam_bp_C_GetCameraRotation final
+{
+public:
+	struct FVector                                InLookAtDirection;                                 // 0x0000(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               OutCameraRotation;                                 // 0x000C(0x000C)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FRotator                               CallFunc_MakeRotFromX_ReturnValue;                 // 0x0018(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
+};
+DUMPER7_ASSERTS_minigame_cam_bp_C_GetCameraRotation;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

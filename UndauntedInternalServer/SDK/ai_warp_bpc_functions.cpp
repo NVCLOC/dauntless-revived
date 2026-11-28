@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uai_warp_bpc_C::ExecuteUbergraph_ai_warp_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "ExecuteUbergraph_ai_warp_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ai_warp_bpc_C", "ExecuteUbergraph_ai_warp_bpc", FuncInfo);
 
 	Params::ai_warp_bpc_C_ExecuteUbergraph_ai_warp_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uai_warp_bpc_C::ExecuteUbergraph_ai_warp_bpc(int32 EntryPoint)
 
 void Uai_warp_bpc_C::OnDefaultTurnWarpTargetDestroyed(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "OnDefaultTurnWarpTargetDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDefaultTurnWarpTargetDestroyed", FnName));
 
 	Params::ai_warp_bpc_C_OnDefaultTurnWarpTargetDestroyed Parms{};
 
@@ -61,10 +57,8 @@ void Uai_warp_bpc_C::OnDefaultTurnWarpTargetDestroyed(class AActor* Actor)
 
 void Uai_warp_bpc_C::AuthInitializeComponent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "AuthInitializeComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthInitializeComponent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uai_warp_bpc_C::AuthInitializeComponent()
 
 void Uai_warp_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::ai_warp_bpc_C_ReceiveTick Parms{};
 
@@ -95,10 +87,8 @@ void Uai_warp_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uai_warp_bpc_C::TickTurnWarping()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "TickTurnWarping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickTurnWarping", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -112,10 +102,8 @@ void Uai_warp_bpc_C::TickTurnWarping()
 
 void Uai_warp_bpc_C::AuthSetCurrentTurnWarp(ETurnWarpOverrideType TurnWarpType, class FName TurnWarpBlackboardTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "AuthSetCurrentTurnWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetCurrentTurnWarp", FnName));
 
 	Params::ai_warp_bpc_C_AuthSetCurrentTurnWarp Parms{};
 
@@ -131,10 +119,8 @@ void Uai_warp_bpc_C::AuthSetCurrentTurnWarp(ETurnWarpOverrideType TurnWarpType, 
 
 void Uai_warp_bpc_C::AuthClearTurnWarp()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "AuthClearTurnWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthClearTurnWarp", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +131,8 @@ void Uai_warp_bpc_C::AuthClearTurnWarp()
 
 void Uai_warp_bpc_C::TickTranslateWarping()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "TickTranslateWarping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickTranslateWarping", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -161,10 +145,8 @@ void Uai_warp_bpc_C::TickTranslateWarping()
 
 void Uai_warp_bpc_C::AuthSetDefaultWarpTarget(class AActor* DefaultWarpTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "AuthSetDefaultWarpTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetDefaultWarpTarget", FnName));
 
 	Params::ai_warp_bpc_C_AuthSetDefaultWarpTarget Parms{};
 
@@ -182,10 +164,8 @@ void Uai_warp_bpc_C::AuthSetDefaultWarpTarget(class AActor* DefaultWarpTarget)
 
 void Uai_warp_bpc_C::AuthSetTranslateWarp(ETranslateWarpOverrideType TranslateWarpType, class FName TranslateWarpTargetBBKey)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "AuthSetTranslateWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetTranslateWarp", FnName));
 
 	Params::ai_warp_bpc_C_AuthSetTranslateWarp Parms{};
 
@@ -201,10 +181,8 @@ void Uai_warp_bpc_C::AuthSetTranslateWarp(ETranslateWarpOverrideType TranslateWa
 
 void Uai_warp_bpc_C::AuthClearTranslateWarp()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_warp_bpc_C", "AuthClearTranslateWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthClearTranslateWarp", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

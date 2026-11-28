@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uevent_heal_ab_C::ExecuteUbergraph_event_heal_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("event_heal_ab_C", "ExecuteUbergraph_event_heal_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "event_heal_ab_C", "ExecuteUbergraph_event_heal_ab", FuncInfo);
 
 	Params::event_heal_ab_C_ExecuteUbergraph_event_heal_ab Parms{};
 
@@ -43,10 +41,8 @@ void Uevent_heal_ab_C::ExecuteUbergraph_event_heal_ab(int32 EntryPoint)
 
 void Uevent_heal_ab_C::K2_ActivateAbilityFromEvent(const struct FGameplayEventData& EventData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("event_heal_ab_C", "K2_ActivateAbilityFromEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbilityFromEvent", FnName));
 
 	Params::event_heal_ab_C_K2_ActivateAbilityFromEvent Parms{};
 

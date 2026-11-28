@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucamera_lockon_bpc_C::IsLockOnEnabled(bool* IsEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_lockon_bpc_C", "IsLockOnEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLockOnEnabled", FnName));
 
 	Params::camera_lockon_bpc_C_IsLockOnEnabled Parms{};
 
@@ -45,10 +43,8 @@ void Ucamera_lockon_bpc_C::IsLockOnEnabled(bool* IsEnabled)
 
 bool Ucamera_lockon_bpc_C::IsLockOnTargetValid(const class AActor* SelectedTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_lockon_bpc_C", "IsLockOnTargetValid");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLockOnTargetValid", FnName));
 
 	Params::camera_lockon_bpc_C_IsLockOnTargetValid Parms{};
 
@@ -68,10 +64,8 @@ bool Ucamera_lockon_bpc_C::IsLockOnTargetValid(const class AActor* SelectedTarge
 
 bool Ucamera_lockon_bpc_C::CanLockOnToTarget(const class AActor* SelectedTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_lockon_bpc_C", "CanLockOnToTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanLockOnToTarget", FnName));
 
 	Params::camera_lockon_bpc_C_CanLockOnToTarget Parms{};
 
@@ -84,16 +78,14 @@ bool Ucamera_lockon_bpc_C::CanLockOnToTarget(const class AActor* SelectedTarget)
 
 
 // Function camera_lockon_bpc.camera_lockon_bpc_C.RefreshLockOnSocketList
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
 bool Ucamera_lockon_bpc_C::RefreshLockOnSocketList()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_lockon_bpc_C", "RefreshLockOnSocketList");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshLockOnSocketList", FnName));
 
 	Params::camera_lockon_bpc_C_RefreshLockOnSocketList Parms{};
 
@@ -111,10 +103,8 @@ bool Ucamera_lockon_bpc_C::RefreshLockOnSocketList()
 
 void Ucamera_lockon_bpc_C::SelectLockOnSocket(float AxisValue, class FName* SocketName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_lockon_bpc_C", "SelectLockOnSocket");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectLockOnSocket", FnName));
 
 	Params::camera_lockon_bpc_C_SelectLockOnSocket Parms{};
 
@@ -136,10 +126,8 @@ void Ucamera_lockon_bpc_C::SelectLockOnSocket(float AxisValue, class FName* Sock
 
 void Ucamera_lockon_bpc_C::GetTargetCameraRotation(bool* IsValid, struct FRotator* LockOnPitchRotation, struct FRotator* LockOnYawRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_lockon_bpc_C", "GetTargetCameraRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTargetCameraRotation", FnName));
 
 	Params::camera_lockon_bpc_C_GetTargetCameraRotation Parms{};
 
@@ -166,10 +154,8 @@ void Ucamera_lockon_bpc_C::GetTargetCameraRotation(bool* IsValid, struct FRotato
 
 void Ucamera_lockon_bpc_C::GetLockOnPosition(const class AActor* SelectedTarget, class FName SelectedSocket, bool* IsValid, struct FVector* LockOnPosition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_lockon_bpc_C", "GetLockOnPosition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLockOnPosition", FnName));
 
 	Params::camera_lockon_bpc_C_GetLockOnPosition Parms{};
 
@@ -196,10 +182,8 @@ void Ucamera_lockon_bpc_C::GetLockOnPosition(const class AActor* SelectedTarget,
 
 void Ucamera_lockon_bpc_C::GetLockOnRotation(const struct FVector& TargetPosition, const struct FVector& ReferencePosition, struct FRotator* LockOnPitchRotation, struct FRotator* LockOnYawRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_lockon_bpc_C", "GetLockOnRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLockOnRotation", FnName));
 
 	Params::camera_lockon_bpc_C_GetLockOnRotation Parms{};
 
@@ -223,10 +207,8 @@ void Ucamera_lockon_bpc_C::GetLockOnRotation(const struct FVector& TargetPositio
 
 void Ucamera_lockon_bpc_C::IsTargetFleeing(bool* IsFleeing)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_lockon_bpc_C", "IsTargetFleeing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsTargetFleeing", FnName));
 
 	Params::camera_lockon_bpc_C_IsTargetFleeing Parms{};
 

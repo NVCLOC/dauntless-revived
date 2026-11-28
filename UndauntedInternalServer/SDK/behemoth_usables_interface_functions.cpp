@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ibehemoth_usables_interface_C::GetBehemothHasUsed(bool* HasBehemothUsed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_usables_interface_C", "GetBehemothHasUsed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBehemothHasUsed", FnName));
 
 	Params::behemoth_usables_interface_C_GetBehemothHasUsed Parms{};
 
@@ -44,10 +42,8 @@ void Ibehemoth_usables_interface_C::GetBehemothHasUsed(bool* HasBehemothUsed)
 
 void Ibehemoth_usables_interface_C::SetBehemothHasUsed(bool HasBehemothUsed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_usables_interface_C", "SetBehemothHasUsed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetBehemothHasUsed", FnName));
 
 	Params::behemoth_usables_interface_C_SetBehemothHasUsed Parms{};
 

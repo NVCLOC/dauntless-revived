@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 bool Ubpfilter_behemoth_part_C::PassesFilter(const struct FHitResult& Result) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpfilter_behemoth_part_C", "PassesFilter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PassesFilter", FnName));
 
 	Params::bpfilter_behemoth_part_C_PassesFilter Parms{};
 

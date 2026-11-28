@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass morph_target_interface.morph_target_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Imorph_target_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Imorph_target_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetMorphTargetDriver(class USkeletalMeshComponent** MorphTargetOwner, class USkeletalMeshComponent** AnimInstanceOwner);
 

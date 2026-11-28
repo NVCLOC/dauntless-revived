@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass new_ramsgate_story_bpw.new_ramsgate_story_bpw_C
-// 0x0000 (0x03C0 - 0x03C0)
+// 0x0000 (0x03B8 - 0x03B8)
 class Unew_ramsgate_story_bpw_C final : public Ufullscreen_movieplayer_bpw_C
 {
 public:

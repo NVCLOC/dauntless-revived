@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_escalation_buff_purchase_C::ExecuteUbergraph_w_escalation_buff_purchase(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_buff_purchase_C", "ExecuteUbergraph_w_escalation_buff_purchase");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_escalation_buff_purchase_C", "ExecuteUbergraph_w_escalation_buff_purchase", FuncInfo);
 
 	Params::w_escalation_buff_purchase_C_ExecuteUbergraph_w_escalation_buff_purchase Parms{};
 
@@ -41,10 +39,8 @@ void Uw_escalation_buff_purchase_C::ExecuteUbergraph_w_escalation_buff_purchase(
 
 void Uw_escalation_buff_purchase_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_buff_purchase_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_escalation_buff_purchase_C::Construct()
 
 void Uw_escalation_buff_purchase_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_buff_purchase_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_escalation_buff_purchase_C_PreConstruct Parms{};
 
@@ -77,10 +71,8 @@ void Uw_escalation_buff_purchase_C::PreConstruct(bool IsDesignTime)
 
 class UWidget* Uw_escalation_buff_purchase_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_buff_purchase_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_escalation_buff_purchase_C_GetDefaultFocusedWidget Parms{};
 

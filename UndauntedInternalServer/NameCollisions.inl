@@ -9,15 +9,15 @@
 // FORWARD DECLARATIONS
 
 
-namespace HuntActivityType { enum class EHuntActivityType : uint8; }
+namespace AtmosphereDrivenValueMode { enum class EAtmosphereDrivenValueMode : uint8; }
 
 namespace GameplayAbilities { struct FServerAbilityRPCBatch; }
 
-namespace AtmosphereDrivenValueMode { enum class EAtmosphereDrivenValueMode : uint8; }
+namespace HuntActivityType { enum class EHuntActivityType : uint8; }
 
 
 namespace Archon
 {
-	enum class EHuntActivityType : uint8;
 	enum class EAtmosphereDrivenValueMode : uint8;
+	enum class EHuntActivityType : uint8;
 }

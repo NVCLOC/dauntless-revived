@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IBPI_MenuButtonParent_C::ReturnFocusedButton(class Uw_MenuButton_C* FocusedButton)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_MenuButtonParent_C", "ReturnFocusedButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ReturnFocusedButton", FnName));
 
 	Params::BPI_MenuButtonParent_C_ReturnFocusedButton Parms{};
 

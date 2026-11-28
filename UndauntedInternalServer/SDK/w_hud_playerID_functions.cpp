@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_hud_playerID_C::ExecuteUbergraph_w_hud_playerID(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_playerID_C", "ExecuteUbergraph_w_hud_playerID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_hud_playerID_C", "ExecuteUbergraph_w_hud_playerID", FuncInfo);
 
 	Params::w_hud_playerID_C_ExecuteUbergraph_w_hud_playerID Parms{};
 
@@ -41,10 +39,8 @@ void Uw_hud_playerID_C::ExecuteUbergraph_w_hud_playerID(int32 EntryPoint)
 
 void Uw_hud_playerID_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_playerID_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_hud_playerID_C::Construct()
 
 void Uw_hud_playerID_C::UpdatePlayerID()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_playerID_C", "UpdatePlayerID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePlayerID", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

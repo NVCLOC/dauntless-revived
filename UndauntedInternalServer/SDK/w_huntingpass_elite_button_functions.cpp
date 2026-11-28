@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_huntingpass_elite_button_C::ExecuteUbergraph_w_huntingpass_elite_button(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "ExecuteUbergraph_w_huntingpass_elite_button");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_huntingpass_elite_button_C", "ExecuteUbergraph_w_huntingpass_elite_button", FuncInfo);
 
 	Params::w_huntingpass_elite_button_C_ExecuteUbergraph_w_huntingpass_elite_button Parms{};
 
@@ -41,10 +39,8 @@ void Uw_huntingpass_elite_button_C::ExecuteUbergraph_w_huntingpass_elite_button(
 
 void Uw_huntingpass_elite_button_C::BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_huntingpass_elite_button_C::BndEvt__FocusButton_1_K2Node_ComponentBoundE
 
 void Uw_huntingpass_elite_button_C::BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_155_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_155_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_1_K2Node_ComponentBoundEvent_155_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_huntingpass_elite_button_C::BndEvt__FocusButton_1_K2Node_ComponentBoundE
 
 void Uw_huntingpass_elite_button_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_huntingpass_elite_button_C_PreConstruct Parms{};
 
@@ -89,10 +81,8 @@ void Uw_huntingpass_elite_button_C::PreConstruct(bool IsDesignTime)
 
 void Uw_huntingpass_elite_button_C::GameKey_Pressed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "GameKey Pressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameKey Pressed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uw_huntingpass_elite_button_C::GameKey_Pressed()
 
 void Uw_huntingpass_elite_button_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -119,10 +107,8 @@ void Uw_huntingpass_elite_button_C::Refresh()
 
 void Uw_huntingpass_elite_button_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_huntingpass_elite_button_C_Input_Swap Parms{};
 
@@ -137,10 +123,8 @@ void Uw_huntingpass_elite_button_C::Input_Swap(bool Using_Gamepad)
 
 void Uw_huntingpass_elite_button_C::Hide_Hover()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "Hide Hover");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Hover", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -151,10 +135,8 @@ void Uw_huntingpass_elite_button_C::Hide_Hover()
 
 void Uw_huntingpass_elite_button_C::Show_Hover()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "Show Hover");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Hover", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -168,10 +150,8 @@ void Uw_huntingpass_elite_button_C::Show_Hover()
 
 void Uw_huntingpass_elite_button_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_huntingpass_elite_button_C_Tick Parms{};
 
@@ -187,10 +167,8 @@ void Uw_huntingpass_elite_button_C::Tick(const struct FGeometry& MyGeometry, flo
 
 void Uw_huntingpass_elite_button_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -205,10 +183,8 @@ void Uw_huntingpass_elite_button_C::Construct()
 
 struct FEventReply Uw_huntingpass_elite_button_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_huntingpass_elite_button_C_OnFocusReceived Parms{};
 
@@ -228,10 +204,8 @@ struct FEventReply Uw_huntingpass_elite_button_C::OnFocusReceived(const struct F
 
 void Uw_huntingpass_elite_button_C::Set_Button_Label(const class FText& Text)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "Set Button Label");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Button Label", FnName));
 
 	Params::w_huntingpass_elite_button_C_Set_Button_Label Parms{};
 
@@ -248,10 +222,8 @@ void Uw_huntingpass_elite_button_C::Set_Button_Label(const class FText& Text)
 
 ESlateVisibility Uw_huntingpass_elite_button_C::ButtonVisibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "ButtonVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ButtonVisibility", FnName));
 
 	Params::w_huntingpass_elite_button_C_ButtonVisibility Parms{};
 
@@ -268,10 +240,8 @@ ESlateVisibility Uw_huntingpass_elite_button_C::ButtonVisibility()
 
 ESlateVisibility Uw_huntingpass_elite_button_C::GamepadVisibilty()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "GamepadVisibilty");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GamepadVisibilty", FnName));
 
 	Params::w_huntingpass_elite_button_C_GamepadVisibilty Parms{};
 
@@ -288,10 +258,8 @@ ESlateVisibility Uw_huntingpass_elite_button_C::GamepadVisibilty()
 
 struct FLinearColor Uw_huntingpass_elite_button_C::GamepadSetAlpha()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "GamepadSetAlpha");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GamepadSetAlpha", FnName));
 
 	Params::w_huntingpass_elite_button_C_GamepadSetAlpha Parms{};
 
@@ -310,10 +278,8 @@ struct FLinearColor Uw_huntingpass_elite_button_C::GamepadSetAlpha()
 
 struct FEventReply Uw_huntingpass_elite_button_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_huntingpass_elite_button_C_OnKeyDown Parms{};
 
@@ -331,10 +297,8 @@ struct FEventReply Uw_huntingpass_elite_button_C::OnKeyDown(const struct FGeomet
 
 void Uw_huntingpass_elite_button_C::ShowHideGamePrompt()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_elite_button_C", "ShowHideGamePrompt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowHideGamePrompt", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

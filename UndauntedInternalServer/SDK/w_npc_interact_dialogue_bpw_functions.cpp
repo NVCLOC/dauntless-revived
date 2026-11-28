@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_npc_interact_dialogue_bpw_C::ExecuteUbergraph_w_npc_interact_dialogue_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "ExecuteUbergraph_w_npc_interact_dialogue_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_npc_interact_dialogue_bpw_C", "ExecuteUbergraph_w_npc_interact_dialogue_bpw", FuncInfo);
 
 	Params::w_npc_interact_dialogue_bpw_C_ExecuteUbergraph_w_npc_interact_dialogue_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_npc_interact_dialogue_bpw_C::ExecuteUbergraph_w_npc_interact_dialogue_bp
 
 void Uw_npc_interact_dialogue_bpw_C::HandlePrevious()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "HandlePrevious");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePrevious", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_npc_interact_dialogue_bpw_C::HandlePrevious()
 
 void Uw_npc_interact_dialogue_bpw_C::ReturnToChoice()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "ReturnToChoice");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReturnToChoice", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_npc_interact_dialogue_bpw_C::ReturnToChoice()
 
 void Uw_npc_interact_dialogue_bpw_C::OnInputSwap(const bool bUsingGamepad_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::w_npc_interact_dialogue_bpw_C_OnInputSwap Parms{};
 
@@ -89,10 +81,8 @@ void Uw_npc_interact_dialogue_bpw_C::OnInputSwap(const bool bUsingGamepad_0)
 
 void Uw_npc_interact_dialogue_bpw_C::AdvanceToNextScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "AdvanceToNextScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdvanceToNextScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uw_npc_interact_dialogue_bpw_C::AdvanceToNextScreen()
 
 void Uw_npc_interact_dialogue_bpw_C::PopulatePips()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "PopulatePips");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulatePips", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Uw_npc_interact_dialogue_bpw_C::PopulatePips()
 
 void Uw_npc_interact_dialogue_bpw_C::HandleNext()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "HandleNext");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleNext", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +117,8 @@ void Uw_npc_interact_dialogue_bpw_C::HandleNext()
 
 void Uw_npc_interact_dialogue_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -147,10 +131,8 @@ void Uw_npc_interact_dialogue_bpw_C::Construct()
 
 void Uw_npc_interact_dialogue_bpw_C::OnLoaded_D5F561BD4E2362F14308E38C370291D1(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "OnLoaded_D5F561BD4E2362F14308E38C370291D1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_D5F561BD4E2362F14308E38C370291D1", FnName));
 
 	Params::w_npc_interact_dialogue_bpw_C_OnLoaded_D5F561BD4E2362F14308E38C370291D1 Parms{};
 
@@ -167,10 +149,8 @@ void Uw_npc_interact_dialogue_bpw_C::OnLoaded_D5F561BD4E2362F14308E38C370291D1(c
 
 class UWidget* Uw_npc_interact_dialogue_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_npc_interact_dialogue_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -189,10 +169,8 @@ class UWidget* Uw_npc_interact_dialogue_bpw_C::GetDefaultFocusedWidget()
 
 struct FEventReply Uw_npc_interact_dialogue_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_npc_interact_dialogue_bpw_C_OnKeyDown Parms{};
 
@@ -213,10 +191,8 @@ struct FEventReply Uw_npc_interact_dialogue_bpw_C::OnKeyDown(const struct FGeome
 
 void Uw_npc_interact_dialogue_bpw_C::ProcessTokens(const class FText& Text, class FText* ReturnText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "ProcessTokens");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcessTokens", FnName));
 
 	Params::w_npc_interact_dialogue_bpw_C_ProcessTokens Parms{};
 
@@ -234,10 +210,8 @@ void Uw_npc_interact_dialogue_bpw_C::ProcessTokens(const class FText& Text, clas
 
 void Uw_npc_interact_dialogue_bpw_C::UpdateMessageText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "UpdateMessageText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMessageText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -248,10 +222,8 @@ void Uw_npc_interact_dialogue_bpw_C::UpdateMessageText()
 
 void Uw_npc_interact_dialogue_bpw_C::SetActiveDialogueText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "SetActiveDialogueText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetActiveDialogueText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -262,10 +234,8 @@ void Uw_npc_interact_dialogue_bpw_C::SetActiveDialogueText()
 
 void Uw_npc_interact_dialogue_bpw_C::SetPipStateForAllChildren()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "SetPipStateForAllChildren");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPipStateForAllChildren", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -280,10 +250,8 @@ void Uw_npc_interact_dialogue_bpw_C::SetPipStateForAllChildren()
 
 void Uw_npc_interact_dialogue_bpw_C::ReplaceToken(class FName Token, class FString* Substitution, bool* UseSubstitution) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "ReplaceToken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplaceToken", FnName));
 
 	Params::w_npc_interact_dialogue_bpw_C_ReplaceToken Parms{};
 
@@ -311,10 +279,8 @@ void Uw_npc_interact_dialogue_bpw_C::ReplaceToken(class FName Token, class FStri
 
 bool Uw_npc_interact_dialogue_bpw_C::GetTokenSubstitution(class UObject* WorldContextObject, class FName Token, bool IsWithinSubstitution, class FString* SubstitutionText, bool* RetainBrackets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_dialogue_bpw_C", "GetTokenSubstitution");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTokenSubstitution", FnName));
 
 	Params::w_npc_interact_dialogue_bpw_C_GetTokenSubstitution Parms{};
 

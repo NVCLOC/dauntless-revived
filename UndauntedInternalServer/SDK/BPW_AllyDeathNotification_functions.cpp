@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 class FText UBPW_AllyDeathNotification_C::Get_Player_Name_Text_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_AllyDeathNotification_C", "Get_Player Name_Text_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_Player Name_Text_0", FnName));
 
 	Params::BPW_AllyDeathNotification_C_Get_Player_Name_Text_0 Parms{};
 
@@ -43,10 +41,8 @@ class FText UBPW_AllyDeathNotification_C::Get_Player_Name_Text_0()
 
 class FText UBPW_AllyDeathNotification_C::Get_ValueRemaining_Text()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_AllyDeathNotification_C", "Get_ValueRemaining_Text");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_ValueRemaining_Text", FnName));
 
 	Params::BPW_AllyDeathNotification_C_Get_ValueRemaining_Text Parms{};
 

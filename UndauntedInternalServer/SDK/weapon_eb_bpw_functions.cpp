@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uweapon_eb_bpw_C::ExecuteUbergraph_weapon_eb_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "ExecuteUbergraph_weapon_eb_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "weapon_eb_bpw_C", "ExecuteUbergraph_weapon_eb_bpw", FuncInfo);
 
 	Params::weapon_eb_bpw_C_ExecuteUbergraph_weapon_eb_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uweapon_eb_bpw_C::ExecuteUbergraph_weapon_eb_bpw(int32 EntryPoint)
 
 void Uweapon_eb_bpw_C::OnShowChargePipFrame(class UImage* ChargePipFrame)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "OnShowChargePipFrame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowChargePipFrame", FnName));
 
 	Params::weapon_eb_bpw_C_OnShowChargePipFrame Parms{};
 
@@ -61,10 +57,8 @@ void Uweapon_eb_bpw_C::OnShowChargePipFrame(class UImage* ChargePipFrame)
 
 void Uweapon_eb_bpw_C::SetupChargePipEvents()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "SetupChargePipEvents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupChargePipEvents", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uweapon_eb_bpw_C::SetupChargePipEvents()
 
 void Uweapon_eb_bpw_C::OnSwordchargesChange(int32 NumCharges)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "OnSwordchargesChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSwordchargesChange", FnName));
 
 	Params::weapon_eb_bpw_C_OnSwordchargesChange Parms{};
 
@@ -95,10 +87,8 @@ void Uweapon_eb_bpw_C::OnSwordchargesChange(int32 NumCharges)
 
 void Uweapon_eb_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void Uweapon_eb_bpw_C::Construct()
 
 void Uweapon_eb_bpw_C::PlayActivateSpecialOffAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "PlayActivateSpecialOffAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayActivateSpecialOffAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Uweapon_eb_bpw_C::PlayActivateSpecialOffAnimation()
 
 void Uweapon_eb_bpw_C::PlayActivateSpecialOnAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "PlayActivateSpecialOnAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayActivateSpecialOnAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -137,10 +123,8 @@ void Uweapon_eb_bpw_C::PlayActivateSpecialOnAnimation()
 
 void Uweapon_eb_bpw_C::PlaySecondaryAbilityOffAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "PlaySecondaryAbilityOffAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaySecondaryAbilityOffAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -151,10 +135,8 @@ void Uweapon_eb_bpw_C::PlaySecondaryAbilityOffAnimation()
 
 void Uweapon_eb_bpw_C::PlaySecondaryAbilityOnAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "PlaySecondaryAbilityOnAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaySecondaryAbilityOnAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -165,10 +147,8 @@ void Uweapon_eb_bpw_C::PlaySecondaryAbilityOnAnimation()
 
 void Uweapon_eb_bpw_C::SetFirstAbilityIcon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "SetFirstAbilityIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFirstAbilityIcon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -179,10 +159,8 @@ void Uweapon_eb_bpw_C::SetFirstAbilityIcon()
 
 void Uweapon_eb_bpw_C::SetSecondAbilityIcon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "SetSecondAbilityIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSecondAbilityIcon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -195,10 +173,8 @@ void Uweapon_eb_bpw_C::SetSecondAbilityIcon()
 
 float Uweapon_eb_bpw_C::GetChargePipFillPercent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "GetChargePipFillPercent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetChargePipFillPercent", FnName));
 
 	Params::weapon_eb_bpw_C_GetChargePipFillPercent Parms{};
 
@@ -215,10 +191,8 @@ float Uweapon_eb_bpw_C::GetChargePipFillPercent()
 
 int32 Uweapon_eb_bpw_C::GetNumChargePips()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_eb_bpw_C", "GetNumChargePips");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumChargePips", FnName));
 
 	Params::weapon_eb_bpw_C_GetNumChargePips Parms{};
 

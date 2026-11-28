@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uescalation_gamestate_bpc_C::ExecuteUbergraph_escalation_gamestate_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_gamestate_bpc_C", "ExecuteUbergraph_escalation_gamestate_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_gamestate_bpc_C", "ExecuteUbergraph_escalation_gamestate_bpc", FuncInfo);
 
 	Params::escalation_gamestate_bpc_C_ExecuteUbergraph_escalation_gamestate_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uescalation_gamestate_bpc_C::ExecuteUbergraph_escalation_gamestate_bpc(int3
 
 void Uescalation_gamestate_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_gamestate_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Uescalation_gamestate_bpc_C::ReceiveBeginPlay()
 
 void Uescalation_gamestate_bpc_C::OnStateChangedServer(EEscalationGameModeState NewState, EStateTransitionType StateTransitionType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_gamestate_bpc_C", "OnStateChangedServer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChangedServer", FnName));
 
 	Params::escalation_gamestate_bpc_C_OnStateChangedServer Parms{};
 
@@ -79,10 +73,8 @@ void Uescalation_gamestate_bpc_C::OnStateChangedServer(EEscalationGameModeState 
 
 void Uescalation_gamestate_bpc_C::MultiFinalRoundChatMessage(Eescalation_chat_message_type MessageType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_gamestate_bpc_C", "MultiFinalRoundChatMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiFinalRoundChatMessage", FnName));
 
 	Params::escalation_gamestate_bpc_C_MultiFinalRoundChatMessage Parms{};
 
@@ -97,10 +89,8 @@ void Uescalation_gamestate_bpc_C::MultiFinalRoundChatMessage(Eescalation_chat_me
 
 void Uescalation_gamestate_bpc_C::DebugPrintState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_gamestate_bpc_C", "DebugPrintState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugPrintState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -114,10 +104,8 @@ void Uescalation_gamestate_bpc_C::DebugPrintState()
 
 void Uescalation_gamestate_bpc_C::HandleEndOfRoundChatMessage(EEscalationGameModeState State, EStateTransitionType TransitionType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_gamestate_bpc_C", "HandleEndOfRoundChatMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleEndOfRoundChatMessage", FnName));
 
 	Params::escalation_gamestate_bpc_C_HandleEndOfRoundChatMessage Parms{};
 
@@ -136,10 +124,8 @@ void Uescalation_gamestate_bpc_C::HandleEndOfRoundChatMessage(EEscalationGameMod
 
 void Uescalation_gamestate_bpc_C::HandleDangerSystem(EEscalationGameModeState State, EStateTransitionType Transition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_gamestate_bpc_C", "HandleDangerSystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleDangerSystem", FnName));
 
 	Params::escalation_gamestate_bpc_C_HandleDangerSystem Parms{};
 

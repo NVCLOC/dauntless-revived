@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Uhuntinfo_challenge_rating_bpw_C::UpdateChallengeStatus(const class FString& PlayerHuntId, const class FString& MatchmakerHuntID, class UPlayerLoadoutViewModel* PlayerLoadout)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntinfo_challenge_rating_bpw_C", "UpdateChallengeStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateChallengeStatus", FnName));
 
 	Params::huntinfo_challenge_rating_bpw_C_UpdateChallengeStatus Parms{};
 

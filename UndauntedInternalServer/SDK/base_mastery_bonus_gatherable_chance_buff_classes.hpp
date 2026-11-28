@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 class Abase_mastery_bonus_gatherable_chance_buff_C final : public Abase_mastery_buff_C
 {
 public:
-	TArray<class FString>                         GatherableItemIds;                                 // 0x05F0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class FString>                         GatherableItemIds;                                 // 0x05F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	float                                         ChanceForExtra;                                    // 0x0600(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         NumExtra;                                          // 0x0604(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

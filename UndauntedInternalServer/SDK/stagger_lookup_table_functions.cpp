@@ -20,15 +20,13 @@ SDK_NAMESPACE_START
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Estagger_type                           StaggerType                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// struct Fstagger_lookup_table_entry*     StaggerData_0                                          (Parm, OutParm, HasGetValueTypeHash)
+// struct Fstagger_lookup_table_entry*     StaggerData_0                                          (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
 // bool*                                   FoundData                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Ustagger_lookup_table_C::GetStaggerData(Estagger_type StaggerType, struct Fstagger_lookup_table_entry* StaggerData_0, bool* FoundData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("stagger_lookup_table_C", "GetStaggerData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetStaggerData", FnName));
 
 	Params::stagger_lookup_table_C_GetStaggerData Parms{};
 
@@ -45,16 +43,14 @@ void Ustagger_lookup_table_C::GetStaggerData(Estagger_type StaggerType, struct F
 
 
 // Function stagger_lookup_table.stagger_lookup_table_C.GenerateData
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// TArray<struct Fobject_lookup_table_struct>*DataEntries                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fobject_lookup_table_struct>*DataEntries                                            (Parm, OutParm, ZeroConstructor)
 
 void Ustagger_lookup_table_C::GenerateData(TArray<struct Fobject_lookup_table_struct>* DataEntries) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("stagger_lookup_table_C", "GenerateData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GenerateData", FnName));
 
 	Params::stagger_lookup_table_C_GenerateData Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_identity_menu_button_bpw_C::ExecuteUbergraph_w_identity_menu_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_menu_button_bpw_C", "ExecuteUbergraph_w_identity_menu_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_identity_menu_button_bpw_C", "ExecuteUbergraph_w_identity_menu_button_bpw", FuncInfo);
 
 	Params::w_identity_menu_button_bpw_C_ExecuteUbergraph_w_identity_menu_button_bpw Parms{};
 
@@ -36,29 +34,13 @@ void Uw_identity_menu_button_bpw_C::ExecuteUbergraph_w_identity_menu_button_bpw(
 }
 
 
-// Function w_identity_menu_button_bpw.w_identity_menu_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature
+// Function w_identity_menu_button_bpw.w_identity_menu_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_identity_menu_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature()
+void Uw_identity_menu_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_menu_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_identity_menu_button_bpw.w_identity_menu_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_identity_menu_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_menu_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,24 +51,32 @@ void Uw_identity_menu_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEv
 
 void Uw_identity_menu_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_menu_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_identity_menu_button_bpw.w_identity_menu_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature
+// Function w_identity_menu_button_bpw.w_identity_menu_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_identity_menu_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature()
+void Uw_identity_menu_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_menu_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_identity_menu_button_bpw.w_identity_menu_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_identity_menu_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

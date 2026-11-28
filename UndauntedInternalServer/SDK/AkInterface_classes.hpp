@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass AkInterface.AkInterface_C
-// 0x0000 (0x0000 - 0x0000)
-class IAkInterface_C final
+// 0x0008 (0x0008 - 0x0000)
+class IAkInterface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetShouldExecuteAKNotify(const class UAnimNotify_AkEvent_C*& NotifyInstance, bool* Return);
 

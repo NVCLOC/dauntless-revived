@@ -36,7 +36,7 @@ public:
 	struct FTimespan                              CallFunc_GetNextTimeForRule_TimeUntilNextReward;   // 0x0038(0x0008)(ZeroConstructor, NoDestructor, HasGetValueTypeHash)
 	class FText                                   CallFunc_FormatTimeRemainingText_ReturnValue;      // 0x0040(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0058(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0098(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0098(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x00A8(0x0018)()
 };
 DUMPER7_ASSERTS_patrol_bonus_bpw_C_ExecuteUbergraph_patrol_bonus_bpw;

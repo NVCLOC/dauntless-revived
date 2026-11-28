@@ -10,16 +10,19 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_classes.hpp"
 #include "sort_type_structs.hpp"
+#include "CoreUObject_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass sortable_interface.sortable_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Isortable_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Isortable_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void CompareTo(TScriptInterface<class Isortable_interface_C> OtherItem, Esort_type SortType, int32* CompareResult);
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uloadout_sheen_header_bpw_C::ExecuteUbergraph_loadout_sheen_header_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loadout_sheen_header_bpw_C", "ExecuteUbergraph_loadout_sheen_header_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "loadout_sheen_header_bpw_C", "ExecuteUbergraph_loadout_sheen_header_bpw", FuncInfo);
 
 	Params::loadout_sheen_header_bpw_C_ExecuteUbergraph_loadout_sheen_header_bpw Parms{};
 
@@ -44,10 +42,8 @@ void Uloadout_sheen_header_bpw_C::ExecuteUbergraph_loadout_sheen_header_bpw(int3
 
 void Uloadout_sheen_header_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loadout_sheen_header_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::loadout_sheen_header_bpw_C_Tick Parms{};
 
@@ -63,10 +59,8 @@ void Uloadout_sheen_header_bpw_C::Tick(const struct FGeometry& MyGeometry, float
 
 void Uloadout_sheen_header_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loadout_sheen_header_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -79,10 +73,8 @@ void Uloadout_sheen_header_bpw_C::Construct()
 
 void Uloadout_sheen_header_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loadout_sheen_header_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::loadout_sheen_header_bpw_C_PreConstruct Parms{};
 

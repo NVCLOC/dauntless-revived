@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umainmenu_item_primary_bpw_C::ExecuteUbergraph_mainmenu_item_primary_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "ExecuteUbergraph_mainmenu_item_primary_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mainmenu_item_primary_bpw_C", "ExecuteUbergraph_mainmenu_item_primary_bpw", FuncInfo);
 
 	Params::mainmenu_item_primary_bpw_C_ExecuteUbergraph_mainmenu_item_primary_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Umainmenu_item_primary_bpw_C::ExecuteUbergraph_mainmenu_item_primary_bpw(in
 
 void Umainmenu_item_primary_bpw_C::OnUnhoverWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "OnUnhoverWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUnhoverWidget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Umainmenu_item_primary_bpw_C::OnUnhoverWidget()
 
 void Umainmenu_item_primary_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_7_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_7_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_7_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Umainmenu_item_primary_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Umainmenu_item_primary_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonSelectEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonSelectEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_6_OnButtonSelectEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Umainmenu_item_primary_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Umainmenu_item_primary_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonSelectEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonSelectEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonSelectEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Umainmenu_item_primary_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Umainmenu_item_primary_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Umainmenu_item_primary_bpw_C::Construct()
 
 void Umainmenu_item_primary_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +111,8 @@ void Umainmenu_item_primary_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Umainmenu_item_primary_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +123,8 @@ void Umainmenu_item_primary_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Umainmenu_item_primary_bpw_C::OnUpdatedViewModel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "OnUpdatedViewModel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedViewModel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -155,10 +137,8 @@ void Umainmenu_item_primary_bpw_C::OnUpdatedViewModel()
 
 class FText Umainmenu_item_primary_bpw_C::GetNotificationCount()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "GetNotificationCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNotificationCount", FnName));
 
 	Params::mainmenu_item_primary_bpw_C_GetNotificationCount Parms{};
 
@@ -175,10 +155,8 @@ class FText Umainmenu_item_primary_bpw_C::GetNotificationCount()
 
 ESlateVisibility Umainmenu_item_primary_bpw_C::GetNotificationVisibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_item_primary_bpw_C", "GetNotificationVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNotificationVisibility", FnName));
 
 	Params::mainmenu_item_primary_bpw_C_GetNotificationVisibility Parms{};
 

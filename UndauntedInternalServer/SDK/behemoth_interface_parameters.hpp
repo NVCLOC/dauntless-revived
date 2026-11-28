@@ -11,23 +11,23 @@
 #include "Basic.hpp"
 
 #include "TranslateWarpOverrideType_structs.hpp"
-#include "CoreUObject_structs.hpp"
+#include "behemoth_requirement_struct_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "part_resist_multiplier_structs.hpp"
 #include "behemoth_tuning_data_structs.hpp"
-#include "behemoth_spawn_params_structs.hpp"
 #include "stagger_type_structs.hpp"
 #include "damage_types_structs.hpp"
 #include "TurnWarpOverrideType_structs.hpp"
+#include "behemoth_spawn_params_structs.hpp"
 #include "behemoth_states_enum_structs.hpp"
-#include "part_resist_multiplier_structs.hpp"
 #include "behemoth_part_type_structs.hpp"
 #include "behemoth_loco_type_structs.hpp"
+#include "Archon_structs.hpp"
 #include "stagger_instance_structs.hpp"
-#include "behemoth_requirement_struct_structs.hpp"
 #include "behemoth_generic_action_type_structs.hpp"
 #include "behemoth_intro_cinematic_data_structs.hpp"
 #include "behemoth_stagger_type_structs.hpp"
-#include "Archon_structs.hpp"
 #include "OnlineSubsystemPhoenix_structs.hpp"
 #include "behemoth_requirement_result_structs.hpp"
 #include "behemoth_state_event_structs.hpp"
@@ -106,9 +106,9 @@ struct behemoth_interface_C_RollLootIDsForPlayerController final
 {
 public:
 	class APlayerController*                      PlayerController;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FGiveItemInfo>                  LootObtainedAtEndOfGame;                           // 0x0008(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FGiveItemInfo>                  LootObtainedEarlierInHunt;                         // 0x0018(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FProgressTrackEvent>            ProgressionFromKill;                               // 0x0028(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct FGiveItemInfo>                  LootObtainedAtEndOfGame;                           // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FGiveItemInfo>                  LootObtainedEarlierInHunt;                         // 0x0018(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FProgressTrackEvent>            ProgressionFromKill;                               // 0x0028(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_behemoth_interface_C_RollLootIDsForPlayerController;
 
@@ -137,7 +137,7 @@ DUMPER7_ASSERTS_behemoth_interface_C_PreSpawnInitialize;
 struct behemoth_interface_C_GetDynamicMaterialCollection final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       DynamicMaterialCollection;                         // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       DynamicMaterialCollection;                         // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_behemoth_interface_C_GetDynamicMaterialCollection;
 
@@ -232,7 +232,7 @@ DUMPER7_ASSERTS_behemoth_interface_C_GetBehemothIntroCinematicData;
 struct behemoth_interface_C_GetActionArray final
 {
 public:
-	TArray<class AActor*>                         ActionArray;                                       // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         ActionArray;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_behemoth_interface_C_GetActionArray;
 
@@ -381,7 +381,7 @@ struct behemoth_interface_C_GetPartResistMultipliersForType final
 public:
 	Ebehemoth_part_type                           PartType;                                          // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fpart_resist_multiplier>        ResistMultipliers;                                 // 0x0008(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct Fpart_resist_multiplier>        ResistMultipliers;                                 // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_behemoth_interface_C_GetPartResistMultipliersForType;
 
@@ -449,7 +449,7 @@ DUMPER7_ASSERTS_behemoth_interface_C_CarefullyDestroyOwnedComponent;
 struct behemoth_interface_C_GetTuningPresets final
 {
 public:
-	TArray<struct Fbehemoth_tuning_data>          TuningPresets;                                     // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct Fbehemoth_tuning_data>          TuningPresets;                                     // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_behemoth_interface_C_GetTuningPresets;
 
@@ -565,7 +565,7 @@ struct behemoth_interface_C_GetActionsMatchingQuery final
 {
 public:
 	struct FGameplayTagQuery                      TagQuery;                                          // 0x0000(0x0048)(BlueprintVisible, BlueprintReadOnly, Parm)
-	TArray<class AActor*>                         ActionsMatchingQuery;                              // 0x0048(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         ActionsMatchingQuery;                              // 0x0048(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_behemoth_interface_C_GetActionsMatchingQuery;
 
@@ -574,7 +574,7 @@ DUMPER7_ASSERTS_behemoth_interface_C_GetActionsMatchingQuery;
 struct behemoth_interface_C_RestorePhysicsBodies final
 {
 public:
-	TArray<class FName>                           PhysicsBodyNames;                                  // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           PhysicsBodyNames;                                  // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_behemoth_interface_C_RestorePhysicsBodies;
 
@@ -583,7 +583,7 @@ DUMPER7_ASSERTS_behemoth_interface_C_RestorePhysicsBodies;
 struct behemoth_interface_C_RemovePhysicsBodies final
 {
 public:
-	TArray<class FName>                           PhysicsBodyName;                                   // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           PhysicsBodyName;                                   // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_behemoth_interface_C_RemovePhysicsBodies;
 
@@ -626,7 +626,7 @@ public:
 	float                                         Stagger_Prone_Damage_Threshold;                    // 0x0004(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	Edamage_types                                 Stagger_Prone_Required_Damage_Type;                // 0x0008(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_9[0x7];                                        // 0x0009(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           Stagger_Prone_Accepted_Part_Names;                 // 0x0010(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           Stagger_Prone_Accepted_Part_Names;                 // 0x0010(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	bool                                          Stagger_Prone;                                     // 0x0020(0x0001)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_behemoth_interface_C_SetStaggerProne;
@@ -646,7 +646,7 @@ DUMPER7_ASSERTS_behemoth_interface_C_SetStaggerProof;
 struct behemoth_interface_C_AddTuningPresets_Interface final
 {
 public:
-	TArray<struct Fbehemoth_tuning_data>          Tuning_Presets;                                    // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fbehemoth_tuning_data>          Tuning_Presets;                                    // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	bool                                          Refresh;                                           // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_behemoth_interface_C_AddTuningPresets_Interface;

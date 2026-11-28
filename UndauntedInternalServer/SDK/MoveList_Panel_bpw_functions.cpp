@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UMoveList_Panel_bpw_C::ExecuteUbergraph_MoveList_Panel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_Panel_bpw_C", "ExecuteUbergraph_MoveList_Panel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "MoveList_Panel_bpw_C", "ExecuteUbergraph_MoveList_Panel_bpw", FuncInfo);
 
 	Params::MoveList_Panel_bpw_C_ExecuteUbergraph_MoveList_Panel_bpw Parms{};
 
@@ -43,10 +41,8 @@ void UMoveList_Panel_bpw_C::ExecuteUbergraph_MoveList_Panel_bpw(int32 EntryPoint
 
 void UMoveList_Panel_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_Panel_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::MoveList_Panel_bpw_C_PreConstruct Parms{};
 
@@ -61,10 +57,8 @@ void UMoveList_Panel_bpw_C::PreConstruct(bool IsDesignTime)
 
 void UMoveList_Panel_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_Panel_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Avfx_banner_plant_s06b_academy_02_bp_C::ExecuteUbergraph_vfx_banner_plant_s06b_academy_02_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06b_academy_02_bp_C", "ExecuteUbergraph_vfx_banner_plant_s06b_academy_02_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "vfx_banner_plant_s06b_academy_02_bp_C", "ExecuteUbergraph_vfx_banner_plant_s06b_academy_02_bp", FuncInfo);
 
 	Params::vfx_banner_plant_s06b_academy_02_bp_C_ExecuteUbergraph_vfx_banner_plant_s06b_academy_02_bp Parms{};
 
@@ -43,10 +41,8 @@ void Avfx_banner_plant_s06b_academy_02_bp_C::ExecuteUbergraph_vfx_banner_plant_s
 
 void Avfx_banner_plant_s06b_academy_02_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06b_academy_02_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::vfx_banner_plant_s06b_academy_02_bp_C_ReceiveTick Parms{};
 
@@ -61,24 +57,8 @@ void Avfx_banner_plant_s06b_academy_02_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Avfx_banner_plant_s06b_academy_02_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06b_academy_02_bp_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s06b_academy_02_bp.vfx_banner_plant_s06b_academy_02_bp_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s06b_academy_02_bp_C::Timeline_0__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06b_academy_02_bp_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +69,20 @@ void Avfx_banner_plant_s06b_academy_02_bp_C::Timeline_0__UpdateFunc()
 
 void Avfx_banner_plant_s06b_academy_02_bp_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06b_academy_02_bp_C", "Timeline_0__FinishedFunc");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s06b_academy_02_bp.vfx_banner_plant_s06b_academy_02_bp_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s06b_academy_02_bp_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

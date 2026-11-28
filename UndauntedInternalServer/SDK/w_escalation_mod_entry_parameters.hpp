@@ -38,7 +38,7 @@ public:
 	bool                                          K2Node_Event_IsDesignTime;                         // 0x0188(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_189[0x7];                                      // 0x0189(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FHuntModifierTableRow                  K2Node_MakeStruct_HuntModifierTableRow_1;          // 0x0190(0x0118)()
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x02A8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x02A8(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FHuntModifierTableRow                  CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x02B8(0x0118)(ConstParm)
 	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x03D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_3D1[0x3];                                      // 0x03D1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])

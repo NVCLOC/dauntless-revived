@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_ToastItem_bpw_C::ExecuteUbergraph_w_ToastItem_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ToastItem_bpw_C", "ExecuteUbergraph_w_ToastItem_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_ToastItem_bpw_C", "ExecuteUbergraph_w_ToastItem_bpw", FuncInfo);
 
 	Params::w_ToastItem_bpw_C_ExecuteUbergraph_w_ToastItem_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_ToastItem_bpw_C::ExecuteUbergraph_w_ToastItem_bpw(int32 EntryPoint)
 
 void Uw_ToastItem_bpw_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ToastItem_bpw_C", "OnAnimationFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationFinished", FnName));
 
 	Params::w_ToastItem_bpw_C_OnAnimationFinished Parms{};
 
@@ -61,10 +57,8 @@ void Uw_ToastItem_bpw_C::OnAnimationFinished(const class UWidgetAnimation* Anima
 
 void Uw_ToastItem_bpw_C::OnShowSelf()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ToastItem_bpw_C", "OnShowSelf");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowSelf", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uw_ToastItem_bpw_C::OnShowSelf()
 
 void Uw_ToastItem_bpw_C::OnViewModelUpdated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ToastItem_bpw_C", "OnViewModelUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewModelUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uw_ToastItem_bpw_C::OnViewModelUpdated()
 
 void Uw_ToastItem_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ToastItem_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_ToastItem_bpw_C_PreConstruct Parms{};
 
@@ -109,10 +99,8 @@ void Uw_ToastItem_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_ToastItem_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ToastItem_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void Uw_ToastItem_bpw_C::Construct()
 
 void Uw_ToastItem_bpw_C::OnLoaded_01DD78B34C9B71D529B14B9A1CA60F76(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_ToastItem_bpw_C", "OnLoaded_01DD78B34C9B71D529B14B9A1CA60F76");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_01DD78B34C9B71D529B14B9A1CA60F76", FnName));
 
 	Params::w_ToastItem_bpw_C_OnLoaded_01DD78B34C9B71D529B14B9A1CA60F76 Parms{};
 

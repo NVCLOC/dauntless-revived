@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uperiodic_reward_bpc_C::ExecuteUbergraph_periodic_reward_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("periodic_reward_bpc_C", "ExecuteUbergraph_periodic_reward_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "periodic_reward_bpc_C", "ExecuteUbergraph_periodic_reward_bpc", FuncInfo);
 
 	Params::periodic_reward_bpc_C_ExecuteUbergraph_periodic_reward_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uperiodic_reward_bpc_C::ExecuteUbergraph_periodic_reward_bpc(int32 EntryPoi
 
 void Uperiodic_reward_bpc_C::OnRefreshCooldownStatus(class UCooldownComponent* CooldownComponent_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("periodic_reward_bpc_C", "OnRefreshCooldownStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRefreshCooldownStatus", FnName));
 
 	Params::periodic_reward_bpc_C_OnRefreshCooldownStatus Parms{};
 
@@ -64,10 +60,8 @@ void Uperiodic_reward_bpc_C::OnRefreshCooldownStatus(class UCooldownComponent* C
 
 void Uperiodic_reward_bpc_C::RunRuleLogic(const class FString& RuleID, int32 NumberOfTimesCooldownElapsed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("periodic_reward_bpc_C", "RunRuleLogic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunRuleLogic", FnName));
 
 	Params::periodic_reward_bpc_C_RunRuleLogic Parms{};
 
@@ -83,10 +77,8 @@ void Uperiodic_reward_bpc_C::RunRuleLogic(const class FString& RuleID, int32 Num
 
 void Uperiodic_reward_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("periodic_reward_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -100,10 +92,8 @@ void Uperiodic_reward_bpc_C::ReceiveBeginPlay()
 
 void Uperiodic_reward_bpc_C::GetDateTimeForLastDay(int32 HourOffset, struct FDateTime* ResetTimeForDay)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("periodic_reward_bpc_C", "GetDateTimeForLastDay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDateTimeForLastDay", FnName));
 
 	Params::periodic_reward_bpc_C_GetDateTimeForLastDay Parms{};
 
@@ -125,10 +115,8 @@ void Uperiodic_reward_bpc_C::GetDateTimeForLastDay(int32 HourOffset, struct FDat
 
 void Uperiodic_reward_bpc_C::GetIndexOfRule(class FString& RuleID, int32* Index_0, bool* Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("periodic_reward_bpc_C", "GetIndexOfRule");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIndexOfRule", FnName));
 
 	Params::periodic_reward_bpc_C_GetIndexOfRule Parms{};
 
@@ -155,10 +143,8 @@ void Uperiodic_reward_bpc_C::GetIndexOfRule(class FString& RuleID, int32* Index_
 
 void Uperiodic_reward_bpc_C::GetNextTimeForRule(class FString& RuleID, bool* Found, struct FTimespan* TimeUntilNextReward)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("periodic_reward_bpc_C", "GetNextTimeForRule");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNextTimeForRule", FnName));
 
 	Params::periodic_reward_bpc_C_GetNextTimeForRule Parms{};
 

@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function weapon_part_base_bpc.weapon_part_base_bpc_C.ExecuteUbergraph_weapon_part_base_bpc
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uweapon_part_base_bpc_C::ExecuteUbergraph_weapon_part_base_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "ExecuteUbergraph_weapon_part_base_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "weapon_part_base_bpc_C", "ExecuteUbergraph_weapon_part_base_bpc", FuncInfo);
 
 	Params::weapon_part_base_bpc_C_ExecuteUbergraph_weapon_part_base_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uweapon_part_base_bpc_C::ExecuteUbergraph_weapon_part_base_bpc(int32 EntryP
 
 void Uweapon_part_base_bpc_C::OnWeaponPartUnequipped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "OnWeaponPartUnequipped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWeaponPartUnequipped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uweapon_part_base_bpc_C::OnWeaponPartUnequipped()
 
 void Uweapon_part_base_bpc_C::ActivateGameplayEvent(class FName EventName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "ActivateGameplayEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateGameplayEvent", FnName));
 
 	Params::weapon_part_base_bpc_C_ActivateGameplayEvent Parms{};
 
@@ -77,10 +71,8 @@ void Uweapon_part_base_bpc_C::ActivateGameplayEvent(class FName EventName)
 
 void Uweapon_part_base_bpc_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::weapon_part_base_bpc_C_ReceiveEndPlay Parms{};
 
@@ -97,10 +89,8 @@ void Uweapon_part_base_bpc_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void Uweapon_part_base_bpc_C::DeactivateWeaponPartGameplay(float EndTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "DeactivateWeaponPartGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateWeaponPartGameplay", FnName));
 
 	Params::weapon_part_base_bpc_C_DeactivateWeaponPartGameplay Parms{};
 
@@ -117,10 +107,8 @@ void Uweapon_part_base_bpc_C::DeactivateWeaponPartGameplay(float EndTime)
 
 void Uweapon_part_base_bpc_C::ActivateWeaponPartGameplay(float StartTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "ActivateWeaponPartGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateWeaponPartGameplay", FnName));
 
 	Params::weapon_part_base_bpc_C_ActivateWeaponPartGameplay Parms{};
 
@@ -135,10 +123,8 @@ void Uweapon_part_base_bpc_C::ActivateWeaponPartGameplay(float StartTime)
 
 void Uweapon_part_base_bpc_C::OnWeaponPartEquipped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "OnWeaponPartEquipped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWeaponPartEquipped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -149,10 +135,8 @@ void Uweapon_part_base_bpc_C::OnWeaponPartEquipped()
 
 void Uweapon_part_base_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -161,14 +145,12 @@ void Uweapon_part_base_bpc_C::ReceiveBeginPlay()
 // Function weapon_part_base_bpc.weapon_part_base_bpc_C.LoadMeshAssetsByStringArray
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<class FString>&            Parts                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class FString>&            Parts                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uweapon_part_base_bpc_C::LoadMeshAssetsByStringArray(const TArray<class FString>& Parts)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "LoadMeshAssetsByStringArray");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadMeshAssetsByStringArray", FnName));
 
 	Params::weapon_part_base_bpc_C_LoadMeshAssetsByStringArray Parms{};
 
@@ -181,14 +163,12 @@ void Uweapon_part_base_bpc_C::LoadMeshAssetsByStringArray(const TArray<class FSt
 // Function weapon_part_base_bpc.weapon_part_base_bpc_C.LoadMeshAssets
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FEquippedWeaponPartData>&EquippedWeaponParts                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FEquippedWeaponPartData>&EquippedWeaponParts                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uweapon_part_base_bpc_C::LoadMeshAssets(const TArray<struct FEquippedWeaponPartData>& EquippedWeaponParts)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "LoadMeshAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadMeshAssets", FnName));
 
 	Params::weapon_part_base_bpc_C_LoadMeshAssets Parms{};
 
@@ -205,14 +185,12 @@ void Uweapon_part_base_bpc_C::LoadMeshAssets(const TArray<struct FEquippedWeapon
 // class USkeletalMeshComponent*           ParentSkeletalMeshComponent                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class USkeletalMeshComponent*           RootWeaponMesh                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    InCombat                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// const TArray<class UPoseableMeshComponent*>&PartMeshComponents                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// const TArray<class UPoseableMeshComponent*>&PartMeshComponents                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 
 void Uweapon_part_base_bpc_C::ExternalUpdateMeshes(float DeltaTime, class USkeletalMeshComponent* ParentSkeletalMeshComponent, class USkeletalMeshComponent* RootWeaponMesh, bool InCombat, const TArray<class UPoseableMeshComponent*>& PartMeshComponents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "ExternalUpdateMeshes");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExternalUpdateMeshes", FnName));
 
 	Params::weapon_part_base_bpc_C_ExternalUpdateMeshes Parms{};
 
@@ -234,10 +212,8 @@ void Uweapon_part_base_bpc_C::ExternalUpdateMeshes(float DeltaTime, class USkele
 
 void Uweapon_part_base_bpc_C::SetWeaponPartData(const class FString& WeaponPartID_0, const struct FPlayFabWeaponPartCatalogTableData& WeaponPartData_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "SetWeaponPartData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWeaponPartData", FnName));
 
 	Params::weapon_part_base_bpc_C_SetWeaponPartData Parms{};
 
@@ -256,10 +232,8 @@ void Uweapon_part_base_bpc_C::SetWeaponPartData(const class FString& WeaponPartI
 
 void Uweapon_part_base_bpc_C::WeaponPartChargeLevelChanged(int32 PreviousChargeLevel, int32 NewChargeLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "WeaponPartChargeLevelChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WeaponPartChargeLevelChanged", FnName));
 
 	Params::weapon_part_base_bpc_C_WeaponPartChargeLevelChanged Parms{};
 
@@ -275,10 +249,8 @@ void Uweapon_part_base_bpc_C::WeaponPartChargeLevelChanged(int32 PreviousChargeL
 
 void Uweapon_part_base_bpc_C::WeaponPartChargeStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "WeaponPartChargeStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WeaponPartChargeStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -291,10 +263,8 @@ void Uweapon_part_base_bpc_C::WeaponPartChargeStarted()
 
 void Uweapon_part_base_bpc_C::PlayFxByEvent(const class FName& EventName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "PlayFxByEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayFxByEvent", FnName));
 
 	Params::weapon_part_base_bpc_C_PlayFxByEvent Parms{};
 
@@ -311,10 +281,8 @@ void Uweapon_part_base_bpc_C::PlayFxByEvent(const class FName& EventName)
 
 void Uweapon_part_base_bpc_C::GetWeaponElement(EArchonElementType* ElementType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "GetWeaponElement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponElement", FnName));
 
 	Params::weapon_part_base_bpc_C_GetWeaponElement Parms{};
 
@@ -334,10 +302,8 @@ void Uweapon_part_base_bpc_C::GetWeaponElement(EArchonElementType* ElementType)
 
 void Uweapon_part_base_bpc_C::AddWeaponPartInput(class UClass* InputClassToAdd, class UObject* BindingsOwner, class UArchonInputComponent** Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "AddWeaponPartInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddWeaponPartInput", FnName));
 
 	Params::weapon_part_base_bpc_C_AddWeaponPartInput Parms{};
 
@@ -358,10 +324,8 @@ void Uweapon_part_base_bpc_C::AddWeaponPartInput(class UClass* InputClassToAdd, 
 
 void Uweapon_part_base_bpc_C::RemoveWeaponPartInput(class UArchonInputComponent* InputToRemove)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "RemoveWeaponPartInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveWeaponPartInput", FnName));
 
 	Params::weapon_part_base_bpc_C_RemoveWeaponPartInput Parms{};
 
@@ -378,10 +342,8 @@ void Uweapon_part_base_bpc_C::RemoveWeaponPartInput(class UArchonInputComponent*
 
 void Uweapon_part_base_bpc_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "GetDefaultSecondaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultSecondaryDye", FnName));
 
 	Params::weapon_part_base_bpc_C_GetDefaultSecondaryDye Parms{};
 
@@ -399,10 +361,8 @@ void Uweapon_part_base_bpc_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 
 void Uweapon_part_base_bpc_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "GetDefaultPrimaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultPrimaryDye", FnName));
 
 	Params::weapon_part_base_bpc_C_GetDefaultPrimaryDye Parms{};
 
@@ -423,10 +383,8 @@ void Uweapon_part_base_bpc_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 
 void Uweapon_part_base_bpc_C::GetPresentationInfo(ECharacterBodyType BodyType, const class FString& ItemId, TSoftObjectPtr<class USkeletalMesh>* SkeletalMesh, struct FVector* DisplayOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "GetPresentationInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPresentationInfo", FnName));
 
 	Params::weapon_part_base_bpc_C_GetPresentationInfo Parms{};
 
@@ -451,10 +409,8 @@ void Uweapon_part_base_bpc_C::GetPresentationInfo(ECharacterBodyType BodyType, c
 
 void Uweapon_part_base_bpc_C::GetWeaponPartData(class FString* WeaponPartID_0, struct FPlayFabWeaponPartCatalogTableData* WeaponPartData_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_part_base_bpc_C", "GetWeaponPartData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponPartData", FnName));
 
 	Params::weapon_part_base_bpc_C_GetWeaponPartData Parms{};
 

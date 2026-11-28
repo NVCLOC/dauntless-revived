@@ -19,7 +19,7 @@ struct Fbehemoth_spawn_data final
 {
 public:
 	class FName                                   BehemothName_2_A1C8219E4351CC6069919DA33FE80801;   // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           BehemothMods_5_0DE5F8AD41C06C291F1C228A7D822AC9;   // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FName>                           BehemothMods_5_0DE5F8AD41C06C291F1C228A7D822AC9;   // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         Power_9_BD91D1E748C6E3D63D3E7B83144CE114;          // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_Fbehemoth_spawn_data;

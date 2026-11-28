@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_combosheet_C::ExecuteUbergraph_w_combosheet(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "ExecuteUbergraph_w_combosheet");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_combosheet_C", "ExecuteUbergraph_w_combosheet", FuncInfo);
 
 	Params::w_combosheet_C_ExecuteUbergraph_w_combosheet Parms{};
 
@@ -43,10 +41,8 @@ void Uw_combosheet_C::ExecuteUbergraph_w_combosheet(int32 EntryPoint)
 
 void Uw_combosheet_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_combosheet_C_PreConstruct Parms{};
 
@@ -61,10 +57,8 @@ void Uw_combosheet_C::PreConstruct(bool IsDesignTime)
 
 void Uw_combosheet_C::SetupKeyinputs()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupKeyinputs");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupKeyinputs", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uw_combosheet_C::SetupKeyinputs()
 
 void Uw_combosheet_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uw_combosheet_C::Refresh()
 
 void Uw_combosheet_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Uw_combosheet_C::Construct()
 
 void Uw_combosheet_C::OnLoaded_A058EA6248D678A919D5DF91C17C00BB(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "OnLoaded_A058EA6248D678A919D5DF91C17C00BB");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF91C17C00BB", FnName));
 
 	Params::w_combosheet_C_OnLoaded_A058EA6248D678A919D5DF91C17C00BB Parms{};
 
@@ -121,14 +109,12 @@ void Uw_combosheet_C::OnLoaded_A058EA6248D678A919D5DF91C17C00BB(class UObject* L
 // Function w_combosheet.w_combosheet_C.SetupExtraBasicAttackInfo
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fui_combo>&               InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fui_combo>&               InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_combosheet_C::SetupExtraBasicAttackInfo(TArray<struct Fui_combo>& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupExtraBasicAttackInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupExtraBasicAttackInfo", FnName));
 
 	Params::w_combosheet_C_SetupExtraBasicAttackInfo Parms{};
 
@@ -143,14 +129,12 @@ void Uw_combosheet_C::SetupExtraBasicAttackInfo(TArray<struct Fui_combo>& InputP
 // Function w_combosheet.w_combosheet_C.SetupExtraHeavyAttackInfo
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fui_combo>&               InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fui_combo>&               InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_combosheet_C::SetupExtraHeavyAttackInfo(TArray<struct Fui_combo>& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupExtraHeavyAttackInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupExtraHeavyAttackInfo", FnName));
 
 	Params::w_combosheet_C_SetupExtraHeavyAttackInfo Parms{};
 
@@ -165,14 +149,12 @@ void Uw_combosheet_C::SetupExtraHeavyAttackInfo(TArray<struct Fui_combo>& InputP
 // Function w_combosheet.w_combosheet_C.SetupExtraSpecialAttack1Info
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fui_combo>&               InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fui_combo>&               InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_combosheet_C::SetupExtraSpecialAttack1Info(TArray<struct Fui_combo>& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupExtraSpecialAttack1Info");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupExtraSpecialAttack1Info", FnName));
 
 	Params::w_combosheet_C_SetupExtraSpecialAttack1Info Parms{};
 
@@ -187,14 +169,12 @@ void Uw_combosheet_C::SetupExtraSpecialAttack1Info(TArray<struct Fui_combo>& Inp
 // Function w_combosheet.w_combosheet_C.SetupExtraSpecialAttack2Info
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fui_combo>&               InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fui_combo>&               InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_combosheet_C::SetupExtraSpecialAttack2Info(TArray<struct Fui_combo>& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupExtraSpecialAttack2Info");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupExtraSpecialAttack2Info", FnName));
 
 	Params::w_combosheet_C_SetupExtraSpecialAttack2Info Parms{};
 
@@ -213,10 +193,8 @@ void Uw_combosheet_C::SetupExtraSpecialAttack2Info(TArray<struct Fui_combo>& Inp
 
 void Uw_combosheet_C::SetupBasicAttackInfo(const struct Fui_combo& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupBasicAttackInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupBasicAttackInfo", FnName));
 
 	Params::w_combosheet_C_SetupBasicAttackInfo Parms{};
 
@@ -233,10 +211,8 @@ void Uw_combosheet_C::SetupBasicAttackInfo(const struct Fui_combo& InputPin)
 
 void Uw_combosheet_C::SetupHeavyAttackInfo(const struct Fui_combo& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupHeavyAttackInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupHeavyAttackInfo", FnName));
 
 	Params::w_combosheet_C_SetupHeavyAttackInfo Parms{};
 
@@ -253,10 +229,8 @@ void Uw_combosheet_C::SetupHeavyAttackInfo(const struct Fui_combo& InputPin)
 
 void Uw_combosheet_C::SetupSpecialAttack1Info(const struct Fui_combo& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupSpecialAttack1Info");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSpecialAttack1Info", FnName));
 
 	Params::w_combosheet_C_SetupSpecialAttack1Info Parms{};
 
@@ -273,10 +247,8 @@ void Uw_combosheet_C::SetupSpecialAttack1Info(const struct Fui_combo& InputPin)
 
 void Uw_combosheet_C::SetupSpecialAttack2Info(const struct Fui_combo& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupSpecialAttack2Info");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSpecialAttack2Info", FnName));
 
 	Params::w_combosheet_C_SetupSpecialAttack2Info Parms{};
 
@@ -291,10 +263,8 @@ void Uw_combosheet_C::SetupSpecialAttack2Info(const struct Fui_combo& InputPin)
 
 void Uw_combosheet_C::SetupBasicAttackKeyinput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupBasicAttackKeyinput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupBasicAttackKeyinput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -305,10 +275,8 @@ void Uw_combosheet_C::SetupBasicAttackKeyinput()
 
 void Uw_combosheet_C::SetupSecondaryAttacKKeyInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupSecondaryAttacKKeyInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSecondaryAttacKKeyInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -319,10 +287,8 @@ void Uw_combosheet_C::SetupSecondaryAttacKKeyInput()
 
 void Uw_combosheet_C::SetupSpecialActionKey()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupSpecialActionKey");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSpecialActionKey", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -335,10 +301,8 @@ void Uw_combosheet_C::SetupSpecialActionKey()
 
 void Uw_combosheet_C::SetupTertiaryAttackInfo(const struct Fui_combo& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupTertiaryAttackInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupTertiaryAttackInfo", FnName));
 
 	Params::w_combosheet_C_SetupTertiaryAttackInfo Parms{};
 
@@ -351,14 +315,12 @@ void Uw_combosheet_C::SetupTertiaryAttackInfo(const struct Fui_combo& InputPin)
 // Function w_combosheet.w_combosheet_C.SetupExtraTertiaryAttackInfo
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fui_combo>&               InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fui_combo>&               InputPin                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_combosheet_C::SetupExtraTertiaryAttackInfo(TArray<struct Fui_combo>& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupExtraTertiaryAttackInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupExtraTertiaryAttackInfo", FnName));
 
 	Params::w_combosheet_C_SetupExtraTertiaryAttackInfo Parms{};
 
@@ -373,14 +335,12 @@ void Uw_combosheet_C::SetupExtraTertiaryAttackInfo(TArray<struct Fui_combo>& Inp
 // Function w_combosheet.w_combosheet_C.SetupComboMoveList
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fui_comboArray>&          ComboArray                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fui_comboArray>&          ComboArray                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_combosheet_C::SetupComboMoveList(TArray<struct Fui_comboArray>& ComboArray)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combosheet_C", "SetupComboMoveList");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupComboMoveList", FnName));
 
 	Params::w_combosheet_C_SetupComboMoveList Parms{};
 

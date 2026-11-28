@@ -16,13 +16,16 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass player_animgraph_interface.player_animgraph_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iplayer_animgraph_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iplayer_animgraph_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void SetWeaponOnBack(bool OnBack);
 	void SetCBladePullAttachTarget(class UPrimitiveComponent* AttachTarget, const struct FVector& ImpactPoint);
-	void SetCBladeEnablePullAim(bool enable);
+	void SetCBladeEnablePullAim(bool Enable);
 	void SetCBladePullAimTarget(class UPrimitiveComponent* AimTarget);
 	void SetCBladePullAimRotation(const struct FRotator& Rotation);
 	void EnableAiming(const struct Fplayer_aim_request& AimRequest);

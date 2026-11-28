@@ -10,20 +10,20 @@
 
 #include "Basic.hpp"
 
+#include "badge_elite_status_structs.hpp"
+#include "blackboard_math_operators_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "Archon_structs.hpp"
-#include "badge_levels_structs.hpp"
 #include "LoadoutStatTypes_structs.hpp"
-#include "badge_elite_status_structs.hpp"
 #include "player_stat_type_structs.hpp"
+#include "badge_levels_structs.hpp"
 #include "badge_compare_structs.hpp"
 #include "inherit_stat_type_structs.hpp"
 #include "direction_enum_structs.hpp"
-#include "blackboard_comparable_key_type_structs.hpp"
 #include "bp_globals_enum_structs.hpp"
 #include "AkAudio_structs.hpp"
-#include "blackboard_math_operators_structs.hpp"
+#include "blackboard_comparable_key_type_structs.hpp"
 #include "Enum_CompareOperators_structs.hpp"
 
 

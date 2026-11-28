@@ -27,10 +27,8 @@ SDK_NAMESPACE_START
 
 void Ucell_function_library_C::ProcessCellDescription(const class FString& CellCatalogEntryDescription, float Magnitude, class FName SoloMagnitudeCellEffectName, class UObject* __WorldContext, class FText* ParsedCellDescription)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "ProcessCellDescription");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "ProcessCellDescription", FuncInfo);
 
 	Params::cell_function_library_C_ProcessCellDescription Parms{};
 
@@ -56,10 +54,8 @@ void Ucell_function_library_C::ProcessCellDescription(const class FString& CellC
 
 void Ucell_function_library_C::ParseCellEffectDescriptionMagnitudes(const class FText& UnparsedString, float Magnitude, class UObject* __WorldContext, class FText* ParsedString)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "ParseCellEffectDescriptionMagnitudes");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "ParseCellEffectDescriptionMagnitudes", FuncInfo);
 
 	Params::cell_function_library_C_ParseCellEffectDescriptionMagnitudes Parms{};
 
@@ -77,16 +73,14 @@ void Ucell_function_library_C::ParseCellEffectDescriptionMagnitudes(const class 
 // Function cell_function_library.cell_function_library_C.CombineCellEffectData
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FAppliedCellEffectCounter>&AppliedCellEffects                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FAppliedCellEffectCounter>&AppliedCellEffects                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fcell_effect_details>*    CellEffectDetails                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fcell_effect_details>*    CellEffectDetails                                      (Parm, OutParm, ZeroConstructor)
 
 void Ucell_function_library_C::CombineCellEffectData(TArray<struct FAppliedCellEffectCounter>& AppliedCellEffects, class UObject* __WorldContext, TArray<struct Fcell_effect_details>* CellEffectDetails)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "CombineCellEffectData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "CombineCellEffectData", FuncInfo);
 
 	Params::cell_function_library_C_CombineCellEffectData Parms{};
 
@@ -114,10 +108,8 @@ void Ucell_function_library_C::CombineCellEffectData(TArray<struct FAppliedCellE
 
 void Ucell_function_library_C::ModifyDamageEventdata(float Magnitude, Ecell_damage_modification WhereShouldMagnitudeBeApplied, const struct FDamageEventData& DamageEventData, class UObject* __WorldContext, bool* OverrodeDamageEventData, struct FDamageEventData* OverriddenDamageEventData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "ModifyDamageEventdata");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "ModifyDamageEventdata", FuncInfo);
 
 	Params::cell_function_library_C_ModifyDamageEventdata Parms{};
 
@@ -141,14 +133,12 @@ void Ucell_function_library_C::ModifyDamageEventdata(float Magnitude, Ecell_dama
 // Parameters:
 // const struct FCellCatalogTableData&     CellCatalogData                                        (BlueprintVisible, BlueprintReadOnly, Parm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fcell_effect_details>*    CellEffects                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fcell_effect_details>*    CellEffects                                            (Parm, OutParm, ZeroConstructor)
 
 void Ucell_function_library_C::GetCellEffectsFromCellCatalogEntry(const struct FCellCatalogTableData& CellCatalogData, class UObject* __WorldContext, TArray<struct Fcell_effect_details>* CellEffects)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetCellEffectsFromCellCatalogEntry");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetCellEffectsFromCellCatalogEntry", FuncInfo);
 
 	Params::cell_function_library_C_GetCellEffectsFromCellCatalogEntry Parms{};
 
@@ -169,10 +159,8 @@ void Ucell_function_library_C::GetCellEffectsFromCellCatalogEntry(const struct F
 
 void Ucell_function_library_C::GetCurrentLevelCellEffectDescription(class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetCurrentLevelCellEffectDescription");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetCurrentLevelCellEffectDescription", FuncInfo);
 
 	Params::cell_function_library_C_GetCurrentLevelCellEffectDescription Parms{};
 
@@ -191,15 +179,13 @@ void Ucell_function_library_C::GetCurrentLevelCellEffectDescription(class UObjec
 // EUpgradeableItemLevel                   LevelIfLookingUpFromCatalog                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   Succeeded                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<struct FAppliedCellEffectCounter>*CellEffects                                            (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct Fcell_slot_info>*         CellSlots                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FAppliedCellEffectCounter>*CellEffects                                            (Parm, OutParm, ZeroConstructor)
+// TArray<struct Fcell_slot_info>*         CellSlots                                              (Parm, OutParm, ZeroConstructor)
 
 void Ucell_function_library_C::GetCellInfoFromItem(class AArchonPlayerController* PlayerController, Einventory_or_catalog LookupIDSource, const class FString& LookupID, EUpgradeableItemLevel LevelIfLookingUpFromCatalog, class UObject* __WorldContext, bool* Succeeded, TArray<struct FAppliedCellEffectCounter>* CellEffects, TArray<struct Fcell_slot_info>* CellSlots)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetCellInfoFromItem");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetCellInfoFromItem", FuncInfo);
 
 	Params::cell_function_library_C_GetCellInfoFromItem Parms{};
 
@@ -233,10 +219,8 @@ void Ucell_function_library_C::GetCellInfoFromItem(class AArchonPlayerController
 
 void Ucell_function_library_C::GetCellContainerInfoFromItemID(class FName ItemId, class APlayerController* RequestingPlayerController, class UObject* __WorldContext, bool* ItemIsCellSlottable, struct FPlayFabCellContainerCatalogTableData* CellContainerData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetCellContainerInfoFromItemID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetCellContainerInfoFromItemID", FuncInfo);
 
 	Params::cell_function_library_C_GetCellContainerInfoFromItemID Parms{};
 
@@ -261,16 +245,14 @@ void Ucell_function_library_C::GetCellContainerInfoFromItemID(class FName ItemId
 // const struct FPlayFabCellContainerCatalogTableData&CellContainerData                                      (BlueprintVisible, BlueprintReadOnly, Parm)
 // class UObject*                          WorldContextObject                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FAppliedCellEffectCounter>*BaseCellEffects                                        (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct Fcell_slot_info>*         CellSlots                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FAppliedCellEffectCounter>*BaseCellEffects                                        (Parm, OutParm, ZeroConstructor)
+// TArray<struct Fcell_slot_info>*         CellSlots                                              (Parm, OutParm, ZeroConstructor)
 // bool*                                   Succeeded                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Ucell_function_library_C::GetBaseCellEffectsFromCellContainerInfo(EUpgradeableItemLevel ItemLevel, const struct FPlayFabCellContainerCatalogTableData& CellContainerData, class UObject* WorldContextObject, class UObject* __WorldContext, TArray<struct FAppliedCellEffectCounter>* BaseCellEffects, TArray<struct Fcell_slot_info>* CellSlots, bool* Succeeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetBaseCellEffectsFromCellContainerInfo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetBaseCellEffectsFromCellContainerInfo", FuncInfo);
 
 	Params::cell_function_library_C_GetBaseCellEffectsFromCellContainerInfo Parms{};
 
@@ -295,18 +277,16 @@ void Ucell_function_library_C::GetBaseCellEffectsFromCellContainerInfo(EUpgradea
 // Function cell_function_library.cell_function_library_C.AddCellEffectToList
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FAppliedCellEffectCounter>&CellEffectList                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct FPermanentCell>&          PermanentCells                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct FPermanentCellEffect>&    PermanentCellEffects                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FAppliedCellEffectCounter>&CellEffectList                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct FPermanentCell>&          PermanentCells                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct FPermanentCellEffect>&    PermanentCellEffects                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FAppliedCellEffectCounter>*UpdatedCellEffectList                                  (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FAppliedCellEffectCounter>*UpdatedCellEffectList                                  (Parm, OutParm, ZeroConstructor)
 
 void Ucell_function_library_C::AddCellEffectToList(TArray<struct FAppliedCellEffectCounter>& CellEffectList, TArray<struct FPermanentCell>& PermanentCells, TArray<struct FPermanentCellEffect>& PermanentCellEffects, class UObject* __WorldContext, TArray<struct FAppliedCellEffectCounter>* UpdatedCellEffectList)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "AddCellEffectToList");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "AddCellEffectToList", FuncInfo);
 
 	Params::cell_function_library_C_AddCellEffectToList Parms{};
 
@@ -338,10 +318,8 @@ void Ucell_function_library_C::AddCellEffectToList(TArray<struct FAppliedCellEff
 
 void Ucell_function_library_C::ProcessCellEffectDescription(class FName CellEffectID, float Magnitude, int32 Ranks, Ecell_effect_display_type KeywordDisplayType, class UObject* __WorldContext, class FText* ParsedDescription)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "ProcessCellEffectDescription");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "ProcessCellEffectDescription", FuncInfo);
 
 	Params::cell_function_library_C_ProcessCellEffectDescription Parms{};
 
@@ -367,10 +345,8 @@ void Ucell_function_library_C::ProcessCellEffectDescription(class FName CellEffe
 
 void Ucell_function_library_C::GetMaxKeywordLevel(class FName KeywordID, class UObject* __WorldContext, int32* NumRanks)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetMaxKeywordLevel");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetMaxKeywordLevel", FuncInfo);
 
 	Params::cell_function_library_C_GetMaxKeywordLevel Parms{};
 
@@ -394,10 +370,8 @@ void Ucell_function_library_C::GetMaxKeywordLevel(class FName KeywordID, class U
 
 void Ucell_function_library_C::GetIconForCellType(ECellType CellType, bool IsSlotFilled, class UObject* __WorldContext, class UObject** Image)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetIconForCellType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetIconForCellType", FuncInfo);
 
 	Params::cell_function_library_C_GetIconForCellType Parms{};
 
@@ -417,14 +391,12 @@ void Ucell_function_library_C::GetIconForCellType(ECellType CellType, bool IsSlo
 // Parameters:
 // const class FString&                    ItemInstanceIDContainingCells                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Floadout_stat_info>*      Stats                                                  (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Floadout_stat_info>*      Stats                                                  (Parm, OutParm, ZeroConstructor)
 
 void Ucell_function_library_C::GetCellEffectsStats(const class FString& ItemInstanceIDContainingCells, class UObject* __WorldContext, TArray<struct Floadout_stat_info>* Stats)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetCellEffectsStats");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetCellEffectsStats", FuncInfo);
 
 	Params::cell_function_library_C_GetCellEffectsStats Parms{};
 
@@ -447,10 +419,8 @@ void Ucell_function_library_C::GetCellEffectsStats(const class FString& ItemInst
 
 void Ucell_function_library_C::GetCellContainerByInstanceId(const class FString& ItemInstanceID, class UObject* __WorldContext, class UArchonInventoryItem_CellContainer** CellContainerItem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetCellContainerByInstanceId");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetCellContainerByInstanceId", FuncInfo);
 
 	Params::cell_function_library_C_GetCellContainerByInstanceId Parms{};
 
@@ -473,10 +443,8 @@ void Ucell_function_library_C::GetCellContainerByInstanceId(const class FString&
 
 void Ucell_function_library_C::GetSuffixForRarity(EItemRarityLevelType Rarity, class UObject* __WorldContext, class FName* suffix)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetSuffixForRarity");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetSuffixForRarity", FuncInfo);
 
 	Params::cell_function_library_C_GetSuffixForRarity Parms{};
 
@@ -499,10 +467,8 @@ void Ucell_function_library_C::GetSuffixForRarity(EItemRarityLevelType Rarity, c
 
 void Ucell_function_library_C::GetCellTypeAbbreviationString(ECellType CellType, class UObject* __WorldContext, class FString* AbbreviationString)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cell_function_library_C", "GetCellTypeAbbreviationString");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cell_function_library_C", "GetCellTypeAbbreviationString", FuncInfo);
 
 	Params::cell_function_library_C_GetCellTypeAbbreviationString Parms{};
 

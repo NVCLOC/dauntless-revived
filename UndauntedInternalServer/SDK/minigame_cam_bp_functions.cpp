@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aminigame_cam_bp_C::ExecuteUbergraph_minigame_cam_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "ExecuteUbergraph_minigame_cam_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "minigame_cam_bp_C", "ExecuteUbergraph_minigame_cam_bp", FuncInfo);
 
 	Params::minigame_cam_bp_C_ExecuteUbergraph_minigame_cam_bp Parms{};
 
@@ -44,10 +42,8 @@ void Aminigame_cam_bp_C::ExecuteUbergraph_minigame_cam_bp(int32 EntryPoint)
 
 void Aminigame_cam_bp_C::ReelingFrame(class AActor* Actor1, class AActor* Actor2)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "ReelingFrame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReelingFrame", FnName));
 
 	Params::minigame_cam_bp_C_ReelingFrame Parms{};
 
@@ -63,10 +59,8 @@ void Aminigame_cam_bp_C::ReelingFrame(class AActor* Actor1, class AActor* Actor2
 
 void Aminigame_cam_bp_C::LocalMovingKiteCam()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "LocalMovingKiteCam");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LocalMovingKiteCam", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -79,10 +73,8 @@ void Aminigame_cam_bp_C::LocalMovingKiteCam()
 
 void Aminigame_cam_bp_C::TransitionCamera(const struct FTransform& InTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "TransitionCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TransitionCamera", FnName));
 
 	Params::minigame_cam_bp_C_TransitionCamera Parms{};
 
@@ -97,10 +89,8 @@ void Aminigame_cam_bp_C::TransitionCamera(const struct FTransform& InTransform)
 
 void Aminigame_cam_bp_C::CameraMoveTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "CameraMoveTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CameraMoveTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Aminigame_cam_bp_C::CameraMoveTimeline__UpdateFunc()
 
 void Aminigame_cam_bp_C::CameraMoveTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "CameraMoveTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CameraMoveTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -129,10 +117,8 @@ void Aminigame_cam_bp_C::CameraMoveTimeline__FinishedFunc()
 
 void Aminigame_cam_bp_C::GetLookAtPoint(const struct FVector& InKiteLocation, const struct FVector& InFishLocation, struct FVector* OutLookAtPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "GetLookAtPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLookAtPoint", FnName));
 
 	Params::minigame_cam_bp_C_GetLookAtPoint Parms{};
 
@@ -155,10 +141,8 @@ void Aminigame_cam_bp_C::GetLookAtPoint(const struct FVector& InKiteLocation, co
 
 void Aminigame_cam_bp_C::GetLookAtDirection(const struct FVector& InUpVector, const struct FVector& InKiteToFishVector, struct FVector* OutLookAtDirection)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "GetLookAtDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLookAtDirection", FnName));
 
 	Params::minigame_cam_bp_C_GetLookAtDirection Parms{};
 
@@ -182,10 +166,8 @@ void Aminigame_cam_bp_C::GetLookAtDirection(const struct FVector& InUpVector, co
 
 void Aminigame_cam_bp_C::GetCameraLocation(const struct FVector& InLookAtPoint, const struct FVector& InLookAtDirection, float InDistance, struct FVector* OutCameraLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "GetCameraLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCameraLocation", FnName));
 
 	Params::minigame_cam_bp_C_GetCameraLocation Parms{};
 
@@ -200,30 +182,6 @@ void Aminigame_cam_bp_C::GetCameraLocation(const struct FVector& InLookAtPoint, 
 }
 
 
-// Function minigame_cam_bp.minigame_cam_bp_C.GetCameraRotation
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// const struct FVector&                   InLookAtDirection                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// struct FRotator*                        OutCameraRotation                                      (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-
-void Aminigame_cam_bp_C::GetCameraRotation(const struct FVector& InLookAtDirection, struct FRotator* OutCameraRotation)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "GetCameraRotation");
-
-	Params::minigame_cam_bp_C_GetCameraRotation Parms{};
-
-	Parms.InLookAtDirection = std::move(InLookAtDirection);
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (OutCameraRotation != nullptr)
-		*OutCameraRotation = std::move(Parms.OutCameraRotation);
-}
-
-
 // Function minigame_cam_bp.minigame_cam_bp_C.BuildDesiredTransform
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -233,10 +191,8 @@ void Aminigame_cam_bp_C::GetCameraRotation(const struct FVector& InLookAtDirecti
 
 void Aminigame_cam_bp_C::BuildDesiredTransform(class AActor* FirstActor, class AActor* SecondActor, struct FTransform* OutTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("minigame_cam_bp_C", "BuildDesiredTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BuildDesiredTransform", FnName));
 
 	Params::minigame_cam_bp_C_BuildDesiredTransform Parms{};
 
@@ -247,6 +203,28 @@ void Aminigame_cam_bp_C::BuildDesiredTransform(class AActor* FirstActor, class A
 
 	if (OutTransform != nullptr)
 		*OutTransform = std::move(Parms.OutTransform);
+}
+
+
+// Function minigame_cam_bp.minigame_cam_bp_C.GetCameraRotation
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// const struct FVector&                   InLookAtDirection                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// struct FRotator*                        OutCameraRotation                                      (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
+
+void Aminigame_cam_bp_C::GetCameraRotation(const struct FVector& InLookAtDirection, struct FRotator* OutCameraRotation)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCameraRotation", FnName));
+
+	Params::minigame_cam_bp_C_GetCameraRotation Parms{};
+
+	Parms.InLookAtDirection = std::move(InLookAtDirection);
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (OutCameraRotation != nullptr)
+		*OutCameraRotation = std::move(Parms.OutCameraRotation);
 }
 
 

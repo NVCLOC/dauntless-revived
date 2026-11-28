@@ -18,7 +18,7 @@ SDK_NAMESPACE_START
 struct Fmatchmaking_status_slideshow_definition final
 {
 public:
-	TArray<TSoftObjectPtr<class UMaterialInstance>> SlideshowImages_7_02928ED54D592A02290C0FB499068553; // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<TSoftObjectPtr<class UMaterialInstance>> SlideshowImages_7_02928ED54D592A02290C0FB499068553; // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fmatchmaking_status_slideshow_definition;
 

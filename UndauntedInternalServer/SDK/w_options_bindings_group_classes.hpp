@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_options_bindings_group.w_options_bindings_group_C
-// 0x0000 (0x0338 - 0x0338)
+// 0x0000 (0x0330 - 0x0330)
 class Uw_options_bindings_group_C final : public UOptionsKeyBindingGroup
 {
 public:

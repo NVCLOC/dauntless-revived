@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABP_AoE_dp_mine_C::ExecuteUbergraph_BP_AoE_dp_mine(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AoE_dp_mine_C", "ExecuteUbergraph_BP_AoE_dp_mine");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_AoE_dp_mine_C", "ExecuteUbergraph_BP_AoE_dp_mine", FuncInfo);
 
 	Params::BP_AoE_dp_mine_C_ExecuteUbergraph_BP_AoE_dp_mine Parms{};
 
@@ -43,10 +41,8 @@ void ABP_AoE_dp_mine_C::ExecuteUbergraph_BP_AoE_dp_mine(int32 EntryPoint)
 
 void ABP_AoE_dp_mine_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AoE_dp_mine_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::BP_AoE_dp_mine_C_ReceiveTick Parms{};
 

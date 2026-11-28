@@ -10,34 +10,34 @@
 
 #include "Basic.hpp"
 
-#include "progression_track_progress_structs.hpp"
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "progression_award_structs.hpp"
+#include "progression_track_progress_structs.hpp"
 #include "progression_track_data_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass progression_bpc.progression_bpc_C
-// 0x00F0 (0x0510 - 0x0420)
+// 0x00F0 (0x0500 - 0x0410)
 class Uprogression_bpc_C final : public UProgressionComponent
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0420(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<struct Fprogression_award>             PendingProgressAwards;                             // 0x0428(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	float                                         ChampionACPBonus;                                  // 0x0438(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         PatronACPBonus;                                    // 0x043C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          LogEntitlementBonuses;                             // 0x0440(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_441[0x7];                                      // 0x0441(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fprogression_award>             ClientProgressAwardsQueue;                         // 0x0448(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	class UCanvasPanel*                           ProgressionContainerPanel;                         // 0x0458(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fprogression_award                     LocalProgressionAward;                             // 0x0460(0x0038)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct Fprogression_track_data>        RankDataArray;                                     // 0x0498(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	float                                         PatronSelfBonus;                                   // 0x04A8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         PatronTeamBonus;                                   // 0x04AC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fprogression_track_progress>    TrackedProgress;                                   // 0x04B0(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnInstance, HasGetValueTypeHash)
-	TMap<class FName, int32>                      MaxProgression;                                    // 0x04C0(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0410(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	TArray<struct Fprogression_award>             PendingProgressAwards;                             // 0x0418(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	float                                         ChampionACPBonus;                                  // 0x0428(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         PatronACPBonus;                                    // 0x042C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          LogEntitlementBonuses;                             // 0x0430(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_431[0x7];                                      // 0x0431(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct Fprogression_award>             ClientProgressAwardsQueue;                         // 0x0438(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	class UCanvasPanel*                           ProgressionContainerPanel;                         // 0x0448(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct Fprogression_award                     LocalProgressionAward;                             // 0x0450(0x0038)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fprogression_track_data>        RankDataArray;                                     // 0x0488(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	float                                         PatronSelfBonus;                                   // 0x0498(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         PatronTeamBonus;                                   // 0x049C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<struct Fprogression_track_progress>    TrackedProgress;                                   // 0x04A0(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance)
+	TMap<class FName, int32>                      MaxProgression;                                    // 0x04B0(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void ExecuteUbergraph_progression_bpc(int32 EntryPoint);

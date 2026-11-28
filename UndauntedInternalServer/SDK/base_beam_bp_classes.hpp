@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
+#include "CoreUObject_structs.hpp"
+#include "Engine_structs.hpp"
+#include "beam_request_structs.hpp"
+#include "damage_guid_type_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "can_hit_target_result_structs.hpp"
-#include "beam_request_structs.hpp"
 #include "AkAudio_structs.hpp"
-#include "damage_guid_type_structs.hpp"
+#include "can_hit_target_result_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -49,27 +49,27 @@ public:
 	struct FTransform                             AttachBoneInitialTransform;                        // 0x0430(0x0030)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	float                                         TerrainCollisionRadius;                            // 0x0460(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         BeamExtendSpeed;                                   // 0x0464(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UParticleSystemComponent*>       RegisteredBeamFX;                                  // 0x0468(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class UAkAudioEventBase*>              AKEvents_Impact_OnStart;                           // 0x0478(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UAkAudioEventBase*>              AKEvents_Impact_OnStop;                            // 0x0488(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UParticleSystemComponent*>       RegisteredBeamFX;                                  // 0x0468(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
+	TArray<class UAkAudioEventBase*>              AKEvents_Impact_OnStart;                           // 0x0478(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UAkAudioEventBase*>              AKEvents_Impact_OnStop;                            // 0x0488(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         NextDamageIntervalTime;                            // 0x0498(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          DebugBeam;                                         // 0x049C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          L_HitTarget;                                       // 0x049D(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_49E[0x2];                                      // 0x049E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	TMulticastInlineDelegate<void(bool Hit)>      AuthHitTarget;                                     // 0x04A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TArray<class UAkAudioEventBase*>              AKEvents_Origin_OnStart;                           // 0x04B0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UAkAudioEventBase*>              AKEvents_Origin_OnStop;                            // 0x04C0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UAkAudioEventBase*>              AKEvents_Origin_OnStart;                           // 0x04B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UAkAudioEventBase*>              AKEvents_Origin_OnStop;                            // 0x04C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          IsLocalPlayer;                                     // 0x04D0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4D1[0x3];                                      // 0x04D1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FHitResult                             HitResult;                                         // 0x04D4(0x0098)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	int32                                         LNumOfHits;                                        // 0x056C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 OptionalBeamTarget;                                // 0x0570(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<EObjectTypeQuery>                      HittableTypes;                                     // 0x0578(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<EObjectTypeQuery>                      HittableTypes;                                     // 0x0578(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FVector                                HitLocation;                                       // 0x0588(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CanDamageOwnerObjects;                             // 0x0594(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_595[0x3];                                      // 0x0595(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class APawn*                                  OwningPawn;                                        // 0x0598(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FHitResult>                     LMeshOverlaps;                                     // 0x05A0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<struct FHitResult>                     LMeshOverlaps;                                     // 0x05A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
 	struct FHitResult                             LMeshOverlap;                                      // 0x05B0(0x0098)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 
 public:

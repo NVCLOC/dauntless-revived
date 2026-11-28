@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
-#include "GameplayTags_structs.hpp"
-#include "dp_weapon_attach_states_enum_structs.hpp"
-#include "jump_type_enum_structs.hpp"
-#include "player_camera_state_enum_structs.hpp"
 #include "EPlayerStatesLayered_structs.hpp"
+#include "Engine_structs.hpp"
+#include "dp_weapon_attach_states_enum_structs.hpp"
 #include "EPlayerStatesDefault_structs.hpp"
+#include "Archon_structs.hpp"
+#include "jump_type_enum_structs.hpp"
+#include "GameplayTags_structs.hpp"
+#include "player_camera_state_enum_structs.hpp"
 #include "SlateCore_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
 
@@ -50,7 +50,7 @@ public:
 	int32                                         Temp_int_Array_Index_Variable_1;                   // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable_2;                   // 0x00FC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_2;            // 0x0100(0x0010)(ZeroConstructor, NoDestructor)
-	TArray<class AArchonCharacter*>               CallFunc_GetAllActorsOfClass_OutActors;            // 0x0110(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonCharacter*>               CallFunc_GetAllActorsOfClass_OutActors;            // 0x0110(0x0010)(ZeroConstructor, ReferenceParm)
 	class AArchonCharacter*                       CallFunc_Array_Get_Item;                           // 0x0120(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0128(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_12C[0x4];                                      // 0x012C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -60,7 +60,7 @@ public:
 	uint8                                         Pad_13A[0x6];                                      // 0x013A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 K2Node_CustomEvent_Behemoth;                       // 0x0140(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AMonsterPartActor*                      K2Node_CustomEvent_MonsterPart;                    // 0x0148(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetAllActorsOfClass_OutActors_1;          // 0x0150(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonCharacter*>               CallFunc_GetAllActorsOfClass_OutActors_1;          // 0x0150(0x0010)(ZeroConstructor, ReferenceParm)
 	class AActor*                                 CallFunc_GetOwner_ReturnValue;                     // 0x0160(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonCharacter*                       CallFunc_Array_Get_Item_1;                         // 0x0168(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UArchonBuffableComponent*               CallFunc_GetComponentByClass_ReturnValue_1;        // 0x0170(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -104,7 +104,7 @@ struct player_eventdispatcher_bpc_C_RegisterToModifyOutgoingWeaponDamagePreMitig
 {
 public:
 	TScriptInterface<class Ibpi_damageevent_modifier_C> DamageEventModifier;                         // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> CallFunc_AddPrioritizedModifier_OutModifierList; // 0x0010(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> CallFunc_AddPrioritizedModifier_OutModifierList; // 0x0010(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_player_eventdispatcher_bpc_C_RegisterToModifyOutgoingWeaponDamagePreMitigation;
 
@@ -145,7 +145,7 @@ struct player_eventdispatcher_bpc_C_RegisterToModifyAnyOutgoingDamagePremit fina
 {
 public:
 	TScriptInterface<class Ibpi_damageevent_modifier_C> DamageModifier;                              // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> CallFunc_AddPrioritizedModifier_OutModifierList; // 0x0010(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> CallFunc_AddPrioritizedModifier_OutModifierList; // 0x0010(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_player_eventdispatcher_bpc_C_RegisterToModifyAnyOutgoingDamagePremit;
 
@@ -180,9 +180,9 @@ DUMPER7_ASSERTS_player_eventdispatcher_bpc_C_TryModifyAnyOutgoingDamagePremit;
 struct player_eventdispatcher_bpc_C_AddPrioritizedModifier final
 {
 public:
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifierList;                        // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifierList;                        // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	TScriptInterface<class Ibpi_damageevent_modifier_C> NewModifier;                                 // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> OutModifierList;                     // 0x0020(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> OutModifierList;                     // 0x0020(0x0010)(Parm, OutParm, ZeroConstructor)
 	int32                                         CallFunc_Array_AddUnique_ReturnValue;              // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_AddUnique_ReturnValue_1;            // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_GetModifyDamageEventPriority_Priority;    // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -245,7 +245,7 @@ struct player_eventdispatcher_bpc_C_RegisterToModifyAnyIncomingDamagePremit fina
 {
 public:
 	TScriptInterface<class Ibpi_damageevent_modifier_C> DamageModifier;                              // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> CallFunc_AddPrioritizedModifier_OutModifierList; // 0x0010(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> CallFunc_AddPrioritizedModifier_OutModifierList; // 0x0010(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_player_eventdispatcher_bpc_C_RegisterToModifyAnyIncomingDamagePremit;
 
@@ -285,7 +285,7 @@ struct player_eventdispatcher_bpc_C_RegisterToModifyIncomingStaggerDamagePremit 
 {
 public:
 	TScriptInterface<class Ibpi_damageevent_modifier_C> New_Modifier;                                // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> CallFunc_AddPrioritizedModifier_OutModifierList; // 0x0010(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> CallFunc_AddPrioritizedModifier_OutModifierList; // 0x0010(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_player_eventdispatcher_bpc_C_RegisterToModifyIncomingStaggerDamagePremit;
 
@@ -337,7 +337,7 @@ public:
 	uint8                                         Pad_91[0x3];                                       // 0x0091(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FHitResult                             HitResult;                                         // 0x0094(0x0098)(BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	uint8                                         Pad_12C[0x4];                                      // 0x012C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> Modifiers;                           // 0x0130(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> Modifiers;                           // 0x0130(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	bool                                          DamageModified;                                    // 0x0140(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_141[0x7];                                      // 0x0141(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FDamageEventData                       ModifiedDamageEvent;                               // 0x0148(0x0068)(Parm, OutParm)

@@ -21,17 +21,15 @@ SDK_NAMESPACE_START
 
 void Ainstance_effect_base_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("instance_effect_base_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function instance_effect_base_bp.instance_effect_base_bp_C.CreateCylinder
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float                                   OuterRadius                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   InnerRadius                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -40,16 +38,14 @@ void Ainstance_effect_base_bp_C::UserConstructionScript()
 // bool                                    SnapBottomToGround                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // float                                   Height                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   Created                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<struct FVector>*                 Verts                                                  (Parm, OutParm, HasGetValueTypeHash)
-// TArray<int32>*                          Tris                                                   (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FVector>*                 Normals                                                (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FVector>*                 Verts                                                  (Parm, OutParm, ZeroConstructor)
+// TArray<int32>*                          Tris                                                   (Parm, OutParm, ZeroConstructor)
+// TArray<struct FVector>*                 Normals                                                (Parm, OutParm, ZeroConstructor)
 
 void Ainstance_effect_base_bp_C::CreateCylinder(float OuterRadius, float InnerRadius, float Slice, int32 NumberOfPointsOnEdges, bool SnapBottomToGround, float Height, bool* Created, TArray<struct FVector>* Verts, TArray<int32>* Tris, TArray<struct FVector>* Normals)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("instance_effect_base_bp_C", "CreateCylinder");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateCylinder", FnName));
 
 	Params::instance_effect_base_bp_C_CreateCylinder Parms{};
 
@@ -83,14 +79,12 @@ void Ainstance_effect_base_bp_C::CreateCylinder(float OuterRadius, float InnerRa
 // float                                   Radius                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   SliceAngle                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32                                   NumberOfPoints                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FVector>*                 OutVertexBuffer                                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FVector>*                 OutVertexBuffer                                        (Parm, OutParm, ZeroConstructor)
 
 void Ainstance_effect_base_bp_C::CreateArcPoints(bool SnapToGround, float Radius, float SliceAngle, int32 NumberOfPoints, TArray<struct FVector>* OutVertexBuffer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("instance_effect_base_bp_C", "CreateArcPoints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateArcPoints", FnName));
 
 	Params::instance_effect_base_bp_C_CreateArcPoints Parms{};
 

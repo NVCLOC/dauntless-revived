@@ -26,7 +26,7 @@ class UNotify_StaggerProneBehemoth_C final : public UAnimNotifyState
 public:
 	int32                                         StaggerTypeOverride_Old;                           // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         StaggerProneDamageThreshold;                       // 0x0034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           StaggerPronePartNames;                             // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FName>                           StaggerPronePartNames;                             // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	Estagger_type                                 StaggerTypeOverride;                               // 0x0048(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_49[0x7];                                       // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct Fbehemoth_requirement_struct           BehemothRequirements;                              // 0x0050(0x0140)(Edit, BlueprintVisible, HasGetValueTypeHash)

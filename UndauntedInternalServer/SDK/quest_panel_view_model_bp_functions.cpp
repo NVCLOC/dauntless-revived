@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool Uquest_panel_view_model_bp_C::InitializeViewModelForWeapon(const class FName& RowName, struct FQuestRewardViewModel* RewardData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_panel_view_model_bp_C", "InitializeViewModelForWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeViewModelForWeapon", FnName));
 
 	Params::quest_panel_view_model_bp_C_InitializeViewModelForWeapon Parms{};
 
@@ -52,10 +50,8 @@ bool Uquest_panel_view_model_bp_C::InitializeViewModelForWeapon(const class FNam
 
 bool Uquest_panel_view_model_bp_C::InitializeViewModelForArmour(const class FName& RowName, struct FQuestRewardViewModel* RewardData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_panel_view_model_bp_C", "InitializeViewModelForArmour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeViewModelForArmour", FnName));
 
 	Params::quest_panel_view_model_bp_C_InitializeViewModelForArmour Parms{};
 

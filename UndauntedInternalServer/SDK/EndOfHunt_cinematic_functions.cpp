@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void AEndOfHunt_cinematic_C::ExecuteUbergraph_EndOfHunt_cinematic(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "ExecuteUbergraph_EndOfHunt_cinematic");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "EndOfHunt_cinematic_C", "ExecuteUbergraph_EndOfHunt_cinematic", FuncInfo);
 
 	Params::EndOfHunt_cinematic_C_ExecuteUbergraph_EndOfHunt_cinematic Parms{};
 
@@ -41,10 +39,8 @@ void AEndOfHunt_cinematic_C::ExecuteUbergraph_EndOfHunt_cinematic(int32 EntryPoi
 
 void AEndOfHunt_cinematic_C::OnClientStop()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "OnClientStop");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnClientStop", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void AEndOfHunt_cinematic_C::OnClientStop()
 
 void AEndOfHunt_cinematic_C::OnServerStop()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "OnServerStop");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnServerStop", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void AEndOfHunt_cinematic_C::OnServerStop()
 
 void AEndOfHunt_cinematic_C::SkipCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "SkipCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkipCinematic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void AEndOfHunt_cinematic_C::SkipCinematic()
 
 void AEndOfHunt_cinematic_C::Play()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "Play");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void AEndOfHunt_cinematic_C::Play()
 
 void AEndOfHunt_cinematic_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void AEndOfHunt_cinematic_C::ReceiveBeginPlay()
 
 void AEndOfHunt_cinematic_C::SetCinematicMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "SetCinematicMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCinematicMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +113,8 @@ void AEndOfHunt_cinematic_C::SetCinematicMaterials()
 
 void AEndOfHunt_cinematic_C::SetClientCinematicState(ECinematicPlayerState CinematicState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "SetClientCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetClientCinematicState", FnName));
 
 	Params::EndOfHunt_cinematic_C_SetClientCinematicState Parms{};
 
@@ -147,10 +131,8 @@ void AEndOfHunt_cinematic_C::SetClientCinematicState(ECinematicPlayerState Cinem
 
 void AEndOfHunt_cinematic_C::SwapCineMatsOut(class AArchonCharacter* Player_Char)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "SwapCineMatsOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwapCineMatsOut", FnName));
 
 	Params::EndOfHunt_cinematic_C_SwapCineMatsOut Parms{};
 
@@ -165,10 +147,8 @@ void AEndOfHunt_cinematic_C::SwapCineMatsOut(class AArchonCharacter* Player_Char
 
 void AEndOfHunt_cinematic_C::ToggleShowSequenceTime()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "ToggleShowSequenceTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleShowSequenceTime", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -181,10 +161,8 @@ void AEndOfHunt_cinematic_C::ToggleShowSequenceTime()
 
 void AEndOfHunt_cinematic_C::BlendCameraOut(float BlendTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "BlendCameraOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlendCameraOut", FnName));
 
 	Params::EndOfHunt_cinematic_C_BlendCameraOut Parms{};
 
@@ -201,10 +179,8 @@ void AEndOfHunt_cinematic_C::BlendCameraOut(float BlendTime)
 
 void AEndOfHunt_cinematic_C::OnLoaded_A5D12EC8447FA73AA16ED284062252E0(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "OnLoaded_A5D12EC8447FA73AA16ED284062252E0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A5D12EC8447FA73AA16ED284062252E0", FnName));
 
 	Params::EndOfHunt_cinematic_C_OnLoaded_A5D12EC8447FA73AA16ED284062252E0 Parms{};
 
@@ -221,10 +197,8 @@ void AEndOfHunt_cinematic_C::OnLoaded_A5D12EC8447FA73AA16ED284062252E0(class UOb
 
 void AEndOfHunt_cinematic_C::OnLoaded_A1A47D9C401731B13E17C3BF10397537(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "OnLoaded_A1A47D9C401731B13E17C3BF10397537");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A1A47D9C401731B13E17C3BF10397537", FnName));
 
 	Params::EndOfHunt_cinematic_C_OnLoaded_A1A47D9C401731B13E17C3BF10397537 Parms{};
 
@@ -239,10 +213,8 @@ void AEndOfHunt_cinematic_C::OnLoaded_A1A47D9C401731B13E17C3BF10397537(class UOb
 
 void AEndOfHunt_cinematic_C::OnRep_SlayerActors()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_cinematic_C", "OnRep_SlayerActors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_SlayerActors", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "behemoth_loco_info_structs.hpp"
 #include "enum_lookup_table_classes.hpp"
+#include "behemoth_loco_info_structs.hpp"
 #include "behemoth_loco_type_structs.hpp"
 
 
@@ -22,7 +22,7 @@ SDK_NAMESPACE_START
 class Ubehemoth_loco_lookup_table_C final : public Uenum_lookup_table_C
 {
 public:
-	TArray<struct Fbehemoth_loco_info>            LocoData;                                          // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbehemoth_loco_info>            LocoData;                                          // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void GetBehemothLocoData(Ebehemoth_loco_type LocoType, struct Fbehemoth_loco_info* ActionData, bool* FoundData);

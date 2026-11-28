@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 bool Iinteractable_npc_interface_C::Has_Redeemable_Quests()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Has Redeemable Quests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Has Redeemable Quests", FnName));
 
 	Params::interactable_npc_interface_C_Has_Redeemable_Quests Parms{};
 
@@ -43,10 +41,8 @@ bool Iinteractable_npc_interface_C::Has_Redeemable_Quests()
 
 bool Iinteractable_npc_interface_C::Has_Available_Quests()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Has Available Quests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Has Available Quests", FnName));
 
 	Params::interactable_npc_interface_C_Has_Available_Quests Parms{};
 
@@ -63,10 +59,8 @@ bool Iinteractable_npc_interface_C::Has_Available_Quests()
 
 void Iinteractable_npc_interface_C::Get_Quest_Button_Class(class UClass** Widget_Class)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Get Quest Button Class");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get Quest Button Class", FnName));
 
 	Params::interactable_npc_interface_C_Get_Quest_Button_Class Parms{};
 
@@ -84,10 +78,8 @@ void Iinteractable_npc_interface_C::Get_Quest_Button_Class(class UClass** Widget
 
 void Iinteractable_npc_interface_C::Get_Speaker(class UArchonSpeaker** Speaker)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Get Speaker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get Speaker", FnName));
 
 	Params::interactable_npc_interface_C_Get_Speaker Parms{};
 
@@ -105,10 +97,8 @@ void Iinteractable_npc_interface_C::Get_Speaker(class UArchonSpeaker** Speaker)
 
 void Iinteractable_npc_interface_C::Get_Vendor_Title(class FText* Title)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Get Vendor Title");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get Vendor Title", FnName));
 
 	Params::interactable_npc_interface_C_Get_Vendor_Title Parms{};
 
@@ -126,10 +116,8 @@ void Iinteractable_npc_interface_C::Get_Vendor_Title(class FText* Title)
 
 void Iinteractable_npc_interface_C::Get_Vendor_Type_Label(class FText* Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Get Vendor Type Label");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get Vendor Type Label", FnName));
 
 	Params::interactable_npc_interface_C_Get_Vendor_Type_Label Parms{};
 
@@ -147,10 +135,8 @@ void Iinteractable_npc_interface_C::Get_Vendor_Type_Label(class FText* Type)
 
 void Iinteractable_npc_interface_C::Get_Quest_Button_Label(class FText* Button_Label)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Get Quest Button Label");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get Quest Button Label", FnName));
 
 	Params::interactable_npc_interface_C_Get_Quest_Button_Label Parms{};
 
@@ -168,10 +154,8 @@ void Iinteractable_npc_interface_C::Get_Quest_Button_Label(class FText* Button_L
 
 void Iinteractable_npc_interface_C::Get_Crafting_Preview_Transform(struct FTransform* Transform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Get Crafting Preview Transform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get Crafting Preview Transform", FnName));
 
 	Params::interactable_npc_interface_C_Get_Crafting_Preview_Transform Parms{};
 
@@ -189,10 +173,8 @@ void Iinteractable_npc_interface_C::Get_Crafting_Preview_Transform(struct FTrans
 
 void Iinteractable_npc_interface_C::Get_NPC_Camera_Component(class UCameraComponent** Camera)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Get NPC Camera Component");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get NPC Camera Component", FnName));
 
 	Params::interactable_npc_interface_C_Get_NPC_Camera_Component Parms{};
 
@@ -210,10 +192,8 @@ void Iinteractable_npc_interface_C::Get_NPC_Camera_Component(class UCameraCompon
 
 void Iinteractable_npc_interface_C::Get_Recipe_Tag(class FString* Tag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Get Recipe Tag");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get Recipe Tag", FnName));
 
 	Params::interactable_npc_interface_C_Get_Recipe_Tag Parms{};
 
@@ -231,10 +211,8 @@ void Iinteractable_npc_interface_C::Get_Recipe_Tag(class FString* Tag)
 
 void Iinteractable_npc_interface_C::Get_Vendor_Type(EquipmentVendor* Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Get Vendor Type");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get Vendor Type", FnName));
 
 	Params::interactable_npc_interface_C_Get_Vendor_Type Parms{};
 
@@ -252,10 +230,8 @@ void Iinteractable_npc_interface_C::Get_Vendor_Type(EquipmentVendor* Type)
 
 void Iinteractable_npc_interface_C::GetProgressTrackName(class FName* TrackName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "GetProgressTrackName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetProgressTrackName", FnName));
 
 	Params::interactable_npc_interface_C_GetProgressTrackName Parms{};
 
@@ -273,10 +249,8 @@ void Iinteractable_npc_interface_C::GetProgressTrackName(class FName* TrackName)
 
 void Iinteractable_npc_interface_C::HasItemsToCraft(bool* IsUnlocked)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "HasItemsToCraft");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"HasItemsToCraft", FnName));
 
 	Params::interactable_npc_interface_C_HasItemsToCraft Parms{};
 
@@ -294,10 +268,8 @@ void Iinteractable_npc_interface_C::HasItemsToCraft(bool* IsUnlocked)
 
 void Iinteractable_npc_interface_C::Get_Crafting_Location_Transform(struct FTransform* Transform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interactable_npc_interface_C", "Get Crafting Location Transform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get Crafting Location Transform", FnName));
 
 	Params::interactable_npc_interface_C_Get_Crafting_Location_Transform Parms{};
 

@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "damage_override_rule_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_classes.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -22,7 +22,7 @@ SDK_NAMESPACE_START
 class Udamage_override_bpc_C final : public UActorComponent
 {
 public:
-	TArray<struct Fdamage_override_rule>          DamageOverrideRules;                               // 0x00B0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fdamage_override_rule>          DamageOverrideRules;                               // 0x00B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void CheckDamageOverrides(struct FDamageEventData& DamageEventData_ref, struct FGameplayTagContainer& DamageTags, class AActor* DamageInstigator, bool* DidOverride);

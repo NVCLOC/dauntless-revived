@@ -69,7 +69,7 @@ public:
 DUMPER7_ASSERTS_UActorSequenceComponent;
 
 // Class ActorSequence.ActorSequencePlayer
-// 0x0000 (0x08A0 - 0x08A0)
+// 0x0000 (0x0888 - 0x0888)
 class UActorSequencePlayer final : public UMovieSceneSequencePlayer
 {
 public:

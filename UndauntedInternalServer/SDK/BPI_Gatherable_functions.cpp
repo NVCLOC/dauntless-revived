@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void IBPI_Gatherable_C::EnableHighlightForDuration(float Duration, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_Gatherable_C", "EnableHighlightForDuration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EnableHighlightForDuration", FnName));
 
 	Params::BPI_Gatherable_C_EnableHighlightForDuration Parms{};
 
@@ -48,10 +46,8 @@ void IBPI_Gatherable_C::EnableHighlightForDuration(float Duration, bool* Output)
 
 void IBPI_Gatherable_C::SetGrantItemID(const class FString& GatherID, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_Gatherable_C", "SetGrantItemID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetGrantItemID", FnName));
 
 	Params::BPI_Gatherable_C_SetGrantItemID Parms{};
 
@@ -74,10 +70,8 @@ void IBPI_Gatherable_C::SetGrantItemID(const class FString& GatherID, bool* Outp
 
 void IBPI_Gatherable_C::SpawnShinyLoot(class FName LootID, const struct Feqs_lobbed_projectile_data& ShinyInfo, class UEnvQuery* ShinyEQS, float LifeTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_Gatherable_C", "SpawnShinyLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SpawnShinyLoot", FnName));
 
 	Params::BPI_Gatherable_C_SpawnShinyLoot Parms{};
 
@@ -98,10 +92,8 @@ void IBPI_Gatherable_C::SpawnShinyLoot(class FName LootID, const struct Feqs_lob
 
 void IBPI_Gatherable_C::SetTrackingID(const struct FGuid& TrackingId, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_Gatherable_C", "SetTrackingID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetTrackingID", FnName));
 
 	Params::BPI_Gatherable_C_SetTrackingID Parms{};
 
@@ -121,10 +113,8 @@ void IBPI_Gatherable_C::SetTrackingID(const struct FGuid& TrackingId, bool* Outp
 
 void IBPI_Gatherable_C::GetTrackingID(struct FGuid* TrackingId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_Gatherable_C", "GetTrackingID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetTrackingID", FnName));
 
 	Params::BPI_Gatherable_C_GetTrackingID Parms{};
 
@@ -143,10 +133,8 @@ void IBPI_Gatherable_C::GetTrackingID(struct FGuid* TrackingId)
 
 bool IBPI_Gatherable_C::SetGatherableVisible(bool IsVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_Gatherable_C", "SetGatherableVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetGatherableVisible", FnName));
 
 	Params::BPI_Gatherable_C_SetGatherableVisible Parms{};
 
@@ -166,10 +154,8 @@ bool IBPI_Gatherable_C::SetGatherableVisible(bool IsVisible)
 
 void IBPI_Gatherable_C::SetMesh(TSoftObjectPtr<class UStaticMesh> Mesh, TSoftObjectPtr<class UParticleSystem> VFX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_Gatherable_C", "SetMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetMesh", FnName));
 
 	Params::BPI_Gatherable_C_SetMesh Parms{};
 

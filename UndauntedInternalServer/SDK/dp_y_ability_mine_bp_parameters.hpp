@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
+#include "debris_vfx_struct_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
 #include "debris_vfx_intensity_emitter_struct_structs.hpp"
-#include "debris_vfx_struct_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -49,7 +49,7 @@ public:
 	struct FVector                                CallFunc_MakeVector_ReturnValue_1;                 // 0x0124(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable_3; // 0x0130(0x0010)(ConstParm, ZeroConstructor, NoDestructor)
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable_4; // 0x0140(0x0010)(ConstParm, ZeroConstructor, NoDestructor)
-	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0150(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0150(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	bool                                          Temp_bool_IsClosed_Variable;                       // 0x0160(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_161[0x3];                                      // 0x0161(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                CallFunc_K2_GetComponentLocation_ReturnValue;      // 0x0164(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

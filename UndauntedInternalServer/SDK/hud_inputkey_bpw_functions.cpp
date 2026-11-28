@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhud_inputkey_bpw_C::ExecuteUbergraph_hud_inputkey_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "ExecuteUbergraph_hud_inputkey_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "hud_inputkey_bpw_C", "ExecuteUbergraph_hud_inputkey_bpw", FuncInfo);
 
 	Params::hud_inputkey_bpw_C_ExecuteUbergraph_hud_inputkey_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uhud_inputkey_bpw_C::ExecuteUbergraph_hud_inputkey_bpw(int32 EntryPoint)
 
 void Uhud_inputkey_bpw_C::UpdateKey(const struct FKey& MappedKey)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "UpdateKey");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateKey", FnName));
 
 	Params::hud_inputkey_bpw_C_UpdateKey Parms{};
 
@@ -61,10 +57,8 @@ void Uhud_inputkey_bpw_C::UpdateKey(const struct FKey& MappedKey)
 
 void Uhud_inputkey_bpw_C::Setup_Empty_Key()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "Setup Empty Key");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Empty Key", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uhud_inputkey_bpw_C::Setup_Empty_Key()
 
 void Uhud_inputkey_bpw_C::Preview_For_Platform(EDebugPlatformOverride PlatformOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "Preview For Platform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Preview For Platform", FnName));
 
 	Params::hud_inputkey_bpw_C_Preview_For_Platform Parms{};
 
@@ -98,10 +90,8 @@ void Uhud_inputkey_bpw_C::Preview_For_Platform(EDebugPlatformOverride PlatformOv
 
 void Uhud_inputkey_bpw_C::Setup_Key(const struct FKeyInfo& KeyInfo, bool ShowLabel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "Setup Key");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Key", FnName));
 
 	Params::hud_inputkey_bpw_C_Setup_Key Parms{};
 
@@ -119,10 +109,8 @@ void Uhud_inputkey_bpw_C::Setup_Key(const struct FKeyInfo& KeyInfo, bool ShowLab
 
 void Uhud_inputkey_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::hud_inputkey_bpw_C_PreConstruct Parms{};
 
@@ -137,10 +125,8 @@ void Uhud_inputkey_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uhud_inputkey_bpw_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -151,10 +137,8 @@ void Uhud_inputkey_bpw_C::Refresh()
 
 void Uhud_inputkey_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +151,8 @@ void Uhud_inputkey_bpw_C::Construct()
 
 void Uhud_inputkey_bpw_C::OnLoaded_267A00A8405FB467C655939B7F184EF5(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "OnLoaded_267A00A8405FB467C655939B7F184EF5");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B7F184EF5", FnName));
 
 	Params::hud_inputkey_bpw_C_OnLoaded_267A00A8405FB467C655939B7F184EF5 Parms{};
 
@@ -185,10 +167,8 @@ void Uhud_inputkey_bpw_C::OnLoaded_267A00A8405FB467C655939B7F184EF5(class UObjec
 
 void Uhud_inputkey_bpw_C::UpdateSize()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "UpdateSize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSize", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +181,8 @@ void Uhud_inputkey_bpw_C::UpdateSize()
 
 void Uhud_inputkey_bpw_C::SetSwapVirtualIconSwap(bool bShouldSwap)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_inputkey_bpw_C", "SetSwapVirtualIconSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSwapVirtualIconSwap", FnName));
 
 	Params::hud_inputkey_bpw_C_SetSwapVirtualIconSwap Parms{};
 

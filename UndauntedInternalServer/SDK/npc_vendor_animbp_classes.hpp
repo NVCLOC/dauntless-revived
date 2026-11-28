@@ -10,67 +10,67 @@
 
 #include "Basic.hpp"
 
-#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "CoreUObject_structs.hpp"
+#include "AnimGraphRuntime_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // AnimBlueprintGeneratedClass npc_vendor_animbp.npc_vendor_animbp_C
-// 0x0EB0 (0x1130 - 0x0280)
+// 0x0E80 (0x1100 - 0x0280)
 class Unpc_vendor_animbp_C final : public UAnimInstance
 {
 public:
 	uint8                                         Pad_278[0x8];                                      // 0x0278(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0280(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FAnimNode_SaveCachedPose               AnimGraphNode_SaveCachedPose;                      // 0x0288(0x00B8)()
-	struct FAnimNode_UseCachedPose                AnimGraphNode_UseCachedPose;                       // 0x0340(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_2;                    // 0x0368(0x0078)()
-	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace;               // 0x03E0(0x0020)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_3;                        // 0x0400(0x0108)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_2;                        // 0x0508(0x0108)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_1;                        // 0x0610(0x0108)()
-	struct FAnimNode_LayeredBoneBlend             AnimGraphNode_LayeredBoneBlend;                    // 0x0718(0x00C0)()
-	struct FAnimNode_BlendListByBool              AnimGraphNode_BlendListByBool;                     // 0x07D8(0x00A0)()
-	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;               // 0x0878(0x0020)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_1;                    // 0x0898(0x0078)()
-	struct FAnimNode_RigidBody                    AnimGraphNode_RigidBody;                           // 0x0910(0x0590)()
-	struct FAnimNode_Slot                         AnimGraphNode_Slot;                                // 0x0EA0(0x0048)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone;                          // 0x0EE8(0x0108)()
-	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x0FF0(0x0030)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer;                      // 0x1020(0x0078)()
-	float                                         VoiceVolume;                                       // 0x1098(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               LookAtPlayer;                                      // 0x109C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	struct FRotator                               CurrentRotator;                                    // 0x10A8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	float                                         Min_Value;                                         // 0x10B4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Max_Value;                                         // 0x10B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Range0;                                            // 0x10BC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Range1;                                            // 0x10C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Mouth_0_Alpha;                                     // 0x10C4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Mouth_1_Alpha;                                     // 0x10C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         Mouth_2_Alpha;                                     // 0x10CC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         VoiceVolumeNormalized;                             // 0x10D0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CanLookatPlayer;                                   // 0x10D4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_10D5[0x3];                                     // 0x10D5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         LookAtPlayerAlpha;                                 // 0x10D8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Entering_;                                         // 0x10DC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          IsInInteraction_;                                  // 0x10DD(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          ReadyToTransition;                                 // 0x10DE(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          VendorFeatureEnabled;                              // 0x10DF(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	float                                         VoiceMultiplier;                                   // 0x10E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_10E4[0x4];                                     // 0x10E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class Acity_interactive_npc_bp_C*             npc_instance;                                      // 0x10E8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          TimerTimeout;                                      // 0x10F0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_10F1[0x7];                                     // 0x10F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UAnimSequenceBase*                      anim_trans_stand_to_crossed;                       // 0x10F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAnimSequenceBase*                      anim_stand_cam_idle;                               // 0x1100(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAnimSequenceBase*                      anim_idle_interatction;                            // 0x1108(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAnimSequenceBase*                      anim_idle;                                         // 0x1110(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAnimSequenceBase*                      anim_mouth_poses_loop;                             // 0x1118(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAnimSequenceBase*                      anim_sit_down;                                     // 0x1120(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UAnimSequenceBase*                      anim_get_up;                                       // 0x1128(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FAnimNode_SaveCachedPose               AnimGraphNode_SaveCachedPose_5E35151B4FE387810E5F0DAC01EE1F7A; // 0x0288(0x00B8)()
+	struct FAnimNode_UseCachedPose                AnimGraphNode_UseCachedPose_2A45A5234F0F64B0BED5FBBF25C21F3A; // 0x0340(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_538A5C2E413C261B852EC88F466F685E; // 0x0368(0x0078)()
+	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_1548EBCD45A04DD93E6468A08833107E; // 0x03E0(0x0020)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_C1B3E69048EDDC2D7FF3B8B9AEA14E5A; // 0x0400(0x0108)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_62D3834E42A2F58D3A26FDB52502B479; // 0x0508(0x0108)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_D59197E043E58FFE61FF2F9BB170FFC0; // 0x0610(0x0108)()
+	struct FAnimNode_LayeredBoneBlend             AnimGraphNode_LayeredBoneBlend_30DFAE6F4D0529BD5210A6A4830F7B5F; // 0x0718(0x00C0)()
+	struct FAnimNode_BlendListByBool              AnimGraphNode_BlendListByBool_6BCE6C2F4AC6BC3C7B6859A6137E8622; // 0x07D8(0x00A0)()
+	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_FD388DDC4905DA70D346D3A775B3A056; // 0x0878(0x0020)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_E879A1C04F0A6047886EB6AB5F01FABE; // 0x0898(0x0078)()
+	struct FAnimNode_RigidBody                    AnimGraphNode_RigidBody_AF8EF1BC4DF81E777C9140B92C864317; // 0x0910(0x0560)()
+	struct FAnimNode_Slot                         AnimGraphNode_Slot_AAA9BD0F4A0B6973AC76F996BC069E5D; // 0x0E70(0x0048)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_6CB77A9442C5C2D95125C5B4C5E3E880; // 0x0EB8(0x0108)()
+	struct FAnimNode_Root                         AnimGraphNode_Root_0EA18D554481A42CE4BB22B8BF7DF2D9; // 0x0FC0(0x0030)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_B048F14D44F7CCB0F9A940AD7C183EBD; // 0x0FF0(0x0078)()
+	float                                         VoiceVolume;                                       // 0x1068(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               LookAtPlayer;                                      // 0x106C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FRotator                               CurrentRotator;                                    // 0x1078(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	float                                         Min_Value;                                         // 0x1084(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Max_Value;                                         // 0x1088(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Range0;                                            // 0x108C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Range1;                                            // 0x1090(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Mouth_0_Alpha;                                     // 0x1094(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Mouth_1_Alpha;                                     // 0x1098(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         Mouth_2_Alpha;                                     // 0x109C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         VoiceVolumeNormalized;                             // 0x10A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CanLookatPlayer;                                   // 0x10A4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_10A5[0x3];                                     // 0x10A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         LookAtPlayerAlpha;                                 // 0x10A8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Entering_;                                         // 0x10AC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          IsInInteraction_;                                  // 0x10AD(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          ReadyToTransition;                                 // 0x10AE(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          VendorFeatureEnabled;                              // 0x10AF(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	float                                         VoiceMultiplier;                                   // 0x10B0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_10B4[0x4];                                     // 0x10B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class Acity_interactive_npc_bp_C*             npc_instance;                                      // 0x10B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          TimerTimeout;                                      // 0x10C0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_10C1[0x7];                                     // 0x10C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UAnimSequenceBase*                      anim_trans_stand_to_crossed;                       // 0x10C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAnimSequenceBase*                      anim_stand_cam_idle;                               // 0x10D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAnimSequenceBase*                      anim_idle_interatction;                            // 0x10D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAnimSequenceBase*                      anim_idle;                                         // 0x10E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAnimSequenceBase*                      anim_mouth_poses_loop;                             // 0x10E8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAnimSequenceBase*                      anim_sit_down;                                     // 0x10F0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UAnimSequenceBase*                      anim_get_up;                                       // 0x10F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_npc_vendor_animbp(int32 EntryPoint);
@@ -82,11 +82,11 @@ public:
 	void SetIsEntering(bool IsEntering);
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_C1B3E69048EDDC2D7FF3B8B9AEA14E5A();
 	void BlueprintUpdateAnimation(float DeltaTimeX);
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_6CB77A9442C5C2D95125C5B4C5E3E880();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_62D3834E42A2F58D3A26FDB52502B479();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_D59197E043E58FFE61FF2F9BB170FFC0();
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_LayeredBoneBlend_30DFAE6F4D0529BD5210A6A4830F7B5F();
 	void AnimGraph(struct FPoseLink* AnimGraph_0);
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_LayeredBoneBlend_30DFAE6F4D0529BD5210A6A4830F7B5F();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_62D3834E42A2F58D3A26FDB52502B479();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_6CB77A9442C5C2D95125C5B4C5E3E880();
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_D59197E043E58FFE61FF2F9BB170FFC0();
 
 public:
 	static class UClass* StaticClass()

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uskyfish_label_bpw_C::ExecuteUbergraph_skyfish_label_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_label_bpw_C", "ExecuteUbergraph_skyfish_label_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfish_label_bpw_C", "ExecuteUbergraph_skyfish_label_bpw", FuncInfo);
 
 	Params::skyfish_label_bpw_C_ExecuteUbergraph_skyfish_label_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uskyfish_label_bpw_C::ExecuteUbergraph_skyfish_label_bpw(int32 EntryPoint)
 
 void Uskyfish_label_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_label_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uskyfish_label_bpw_C::Construct()
 
 void Uskyfish_label_bpw_C::OnRep_TextLabel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_label_bpw_C", "OnRep_TextLabel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_TextLabel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uskyfish_label_bpw_C::OnRep_TextLabel()
 
 void Uskyfish_label_bpw_C::UpdateText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_label_bpw_C", "UpdateText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

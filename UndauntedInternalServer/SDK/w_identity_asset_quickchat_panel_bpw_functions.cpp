@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_identity_asset_quickchat_panel_bpw_C::ExecuteUbergraph_w_identity_asset_quickchat_panel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_quickchat_panel_bpw_C", "ExecuteUbergraph_w_identity_asset_quickchat_panel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_identity_asset_quickchat_panel_bpw_C", "ExecuteUbergraph_w_identity_asset_quickchat_panel_bpw", FuncInfo);
 
 	Params::w_identity_asset_quickchat_panel_bpw_C_ExecuteUbergraph_w_identity_asset_quickchat_panel_bpw Parms{};
 
@@ -36,29 +34,13 @@ void Uw_identity_asset_quickchat_panel_bpw_C::ExecuteUbergraph_w_identity_asset_
 }
 
 
-// Function w_identity_asset_quickchat_panel_bpw.w_identity_asset_quickchat_panel_bpw_C.OnPurchaseItem
+// Function w_identity_asset_quickchat_panel_bpw.w_identity_asset_quickchat_panel_bpw_C.OnApplied
 // (Event, Protected, BlueprintEvent)
 
-void Uw_identity_asset_quickchat_panel_bpw_C::OnPurchaseItem()
+void Uw_identity_asset_quickchat_panel_bpw_C::OnApplied()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_quickchat_panel_bpw_C", "OnPurchaseItem");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_identity_asset_quickchat_panel_bpw.w_identity_asset_quickchat_panel_bpw_C.OnPurchaseButtonVisible
-// (Event, Protected, BlueprintEvent)
-
-void Uw_identity_asset_quickchat_panel_bpw_C::OnPurchaseButtonVisible()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_quickchat_panel_bpw_C", "OnPurchaseButtonVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnApplied", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,24 +51,32 @@ void Uw_identity_asset_quickchat_panel_bpw_C::OnPurchaseButtonVisible()
 
 void Uw_identity_asset_quickchat_panel_bpw_C::OnApplyButtonVisible()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_quickchat_panel_bpw_C", "OnApplyButtonVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnApplyButtonVisible", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_identity_asset_quickchat_panel_bpw.w_identity_asset_quickchat_panel_bpw_C.OnApplied
+// Function w_identity_asset_quickchat_panel_bpw.w_identity_asset_quickchat_panel_bpw_C.OnPurchaseButtonVisible
 // (Event, Protected, BlueprintEvent)
 
-void Uw_identity_asset_quickchat_panel_bpw_C::OnApplied()
+void Uw_identity_asset_quickchat_panel_bpw_C::OnPurchaseButtonVisible()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPurchaseButtonVisible", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_quickchat_panel_bpw_C", "OnApplied");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_identity_asset_quickchat_panel_bpw.w_identity_asset_quickchat_panel_bpw_C.OnPurchaseItem
+// (Event, Protected, BlueprintEvent)
+
+void Uw_identity_asset_quickchat_panel_bpw_C::OnPurchaseItem()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPurchaseItem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

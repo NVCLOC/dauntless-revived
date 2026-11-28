@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_gameplay_C::ExecuteUbergraph_w_options_gameplay(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "ExecuteUbergraph_w_options_gameplay");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_gameplay_C", "ExecuteUbergraph_w_options_gameplay", FuncInfo);
 
 	Params::w_options_gameplay_C_ExecuteUbergraph_w_options_gameplay Parms{};
 
@@ -43,10 +41,8 @@ void Uw_options_gameplay_C::ExecuteUbergraph_w_options_gameplay(int32 EntryPoint
 
 void Uw_options_gameplay_C::OnGameplayCameraLockOnChanged(bool bValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "OnGameplayCameraLockOnChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameplayCameraLockOnChanged", FnName));
 
 	Params::w_options_gameplay_C_OnGameplayCameraLockOnChanged Parms{};
 
@@ -63,10 +59,8 @@ void Uw_options_gameplay_C::OnGameplayCameraLockOnChanged(bool bValue)
 
 void Uw_options_gameplay_C::OnGameplayRepeatersAutoReloadChanged(bool bValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "OnGameplayRepeatersAutoReloadChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameplayRepeatersAutoReloadChanged", FnName));
 
 	Params::w_options_gameplay_C_OnGameplayRepeatersAutoReloadChanged Parms{};
 
@@ -83,10 +77,8 @@ void Uw_options_gameplay_C::OnGameplayRepeatersAutoReloadChanged(bool bValue)
 
 void Uw_options_gameplay_C::OnGameplayCrossPlayAllowed(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "OnGameplayCrossPlayAllowed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameplayCrossPlayAllowed", FnName));
 
 	Params::w_options_gameplay_C_OnGameplayCrossPlayAllowed Parms{};
 
@@ -103,10 +95,8 @@ void Uw_options_gameplay_C::OnGameplayCrossPlayAllowed(bool Value)
 
 void Uw_options_gameplay_C::OnCategorySwitched(class UWidget* FocusedCategoryWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "OnCategorySwitched");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCategorySwitched", FnName));
 
 	Params::w_options_gameplay_C_OnCategorySwitched Parms{};
 
@@ -123,10 +113,8 @@ void Uw_options_gameplay_C::OnCategorySwitched(class UWidget* FocusedCategoryWid
 
 void Uw_options_gameplay_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_options_gameplay_C_PreConstruct Parms{};
 
@@ -143,10 +131,8 @@ void Uw_options_gameplay_C::PreConstruct(bool IsDesignTime)
 
 void Uw_options_gameplay_C::OnGameplaySubtitlesChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "OnGameplaySubtitlesChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameplaySubtitlesChanged", FnName));
 
 	Params::w_options_gameplay_C_OnGameplaySubtitlesChanged Parms{};
 
@@ -163,10 +149,8 @@ void Uw_options_gameplay_C::OnGameplaySubtitlesChanged(bool Value)
 
 void Uw_options_gameplay_C::OnGameplayChatVisibleChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "OnGameplayChatVisibleChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameplayChatVisibleChanged", FnName));
 
 	Params::w_options_gameplay_C_OnGameplayChatVisibleChanged Parms{};
 
@@ -183,10 +167,8 @@ void Uw_options_gameplay_C::OnGameplayChatVisibleChanged(bool Value)
 
 void Uw_options_gameplay_C::OnGameplayProfanityFilterChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "OnGameplayProfanityFilterChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameplayProfanityFilterChanged", FnName));
 
 	Params::w_options_gameplay_C_OnGameplayProfanityFilterChanged Parms{};
 
@@ -203,10 +185,8 @@ void Uw_options_gameplay_C::OnGameplayProfanityFilterChanged(bool Value)
 
 void Uw_options_gameplay_C::OnGameplayCombatTextChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "OnGameplayCombatTextChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameplayCombatTextChanged", FnName));
 
 	Params::w_options_gameplay_C_OnGameplayCombatTextChanged Parms{};
 
@@ -223,10 +203,8 @@ void Uw_options_gameplay_C::OnGameplayCombatTextChanged(bool Value)
 
 void Uw_options_gameplay_C::OnGameplayGenderIdentityChanged(ECharacterGender Gender)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "OnGameplayGenderIdentityChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameplayGenderIdentityChanged", FnName));
 
 	Params::w_options_gameplay_C_OnGameplayGenderIdentityChanged Parms{};
 
@@ -241,10 +219,8 @@ void Uw_options_gameplay_C::OnGameplayGenderIdentityChanged(ECharacterGender Gen
 
 void Uw_options_gameplay_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -257,10 +233,8 @@ void Uw_options_gameplay_C::Construct()
 
 void Uw_options_gameplay_C::GetGenderIdentity(uint8* GenderIdentity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "GetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetGenderIdentity", FnName));
 
 	Params::w_options_gameplay_C_GetGenderIdentity Parms{};
 
@@ -278,10 +252,8 @@ void Uw_options_gameplay_C::GetGenderIdentity(uint8* GenderIdentity)
 
 void Uw_options_gameplay_C::SetGenderIdentity(uint8 Gender)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gameplay_C", "SetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGenderIdentity", FnName));
 
 	Params::w_options_gameplay_C_SetGenderIdentity Parms{};
 

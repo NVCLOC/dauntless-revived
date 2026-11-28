@@ -36,13 +36,13 @@ public:
 	void ReceiveTick(float DeltaSeconds);
 	void SetLocalWeatherType(Eweather_type_enum NewParam);
 	void Disable_Bangs();
-	void ReinitPhysics_tempered_blend();
-	void DisableDynamics_blend();
-	void ReInitPhysics();
 	void DisableDynamics();
-	void OnCinematicStart();
+	void DisableDynamics_blend();
 	void OnCinematicEnd();
+	void OnCinematicStart();
+	void ReInitPhysics();
 	void ReInitPhysics_blend();
+	void ReinitPhysics_tempered_blend();
 	void UserConstructionScript();
 
 public:

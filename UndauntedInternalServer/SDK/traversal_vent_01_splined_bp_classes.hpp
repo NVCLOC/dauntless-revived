@@ -13,8 +13,8 @@
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "traversal_vent_splined_playerdata_structs.hpp"
-#include "traversal_vent_01_bp_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "traversal_vent_01_bp_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -35,7 +35,7 @@ public:
 	float                                         TimeTicked;                                        // 0x02EC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          DoEndBoost;                                        // 0x02F0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_2F1[0x7];                                      // 0x02F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Ftraversal_vent_splined_playerdata> CharacterData;                                 // 0x02F8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Ftraversal_vent_splined_playerdata> CharacterData;                                 // 0x02F8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct FVector                                SplineDirection2D;                                 // 0x0308(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FRotator                               SplineActorRotation;                               // 0x0314(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	class UAkAudioEventBase*                      Interact_Sound;                                    // 0x0320(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

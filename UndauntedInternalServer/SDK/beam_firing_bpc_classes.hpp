@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
+#include "beam_type_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "beam_request_structs.hpp"
 #include "relative_or_world_structs.hpp"
-#include "beam_type_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -25,7 +25,7 @@ class Ubeam_firing_bpc_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<struct Fbeam_request>                  ActiveServerBeamRequests;                          // 0x00B8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fbeam_request>                  ActiveServerBeamRequests;                          // 0x00B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	int32                                         L_CurrentIndex;                                    // 0x00C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ActiveClientBeamRequests;                          // 0x00CC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TMulticastInlineDelegate<void()>              NoActiveServerBeamRequests;                        // 0x00D0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)

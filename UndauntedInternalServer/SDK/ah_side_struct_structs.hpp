@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 struct Fah_side_struct final
 {
 public:
-	TMap<Eah_sides_enum, struct Fah_hiding_shrinking_struct> HidingandShrinkingSides_34_C98B46734DBB374D3BF4B0B3D7723D51; // 0x0000(0x0050)(Edit, BlueprintVisible)
+	TMap<Eah_sides_enum, struct Fah_hiding_shrinking_struct> HidingandShrinkingSides_34_C98B46734DBB374D3BF4B0B3D7723D51; // 0x0000(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fah_side_struct;
 

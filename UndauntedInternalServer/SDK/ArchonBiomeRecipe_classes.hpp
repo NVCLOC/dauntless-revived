@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "ArchonBiomeRecipe_structs.hpp"
-#include "CoreUObject_classes.hpp"
 #include "ArchonMaterialRecipe_structs.hpp"
+#include "CoreUObject_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -24,11 +24,11 @@ class UArchonBiomeRecipe final : public UObject
 public:
 	class FString                                 BiomeDescription;                                  // 0x0028(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UArchonSubBiomeRecipe*                  DefaultSubBiomeRecipe;                             // 0x0038(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FArchonBiomeRecipeSlot>         SubBiomeRecipes;                                   // 0x0040(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FArchonBiomeRecipeSlot>         SubBiomeRecipes;                                   // 0x0040(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	class UMaterialInterface*                     BiomeLandscapeMaterial;                            // 0x0050(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UMaterialInterface*                     BiomeLandscapeHoleMaterial;                        // 0x0058(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class ULandscapeLayerInfoObject*              BiomeAccumulationLayerInfoObject;                  // 0x0060(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FArchonBiomeRecipeLayerSlot>    BiomeRecipeLayerSlots;                             // 0x0068(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FArchonBiomeRecipeLayerSlot>    BiomeRecipeLayerSlots;                             // 0x0068(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	uint8                                         Pad_78[0x8];                                       // 0x0078(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
@@ -53,7 +53,7 @@ class UArchonSubBiomeRecipe final : public UObject
 {
 public:
 	class FString                                 SubBiomeDescription;                               // 0x0028(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FArchonSubBiomeRegionRecipeSlot> SubBiomeRegionRecipeSlots;                        // 0x0038(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FArchonSubBiomeRegionRecipeSlot> SubBiomeRegionRecipeSlots;                        // 0x0038(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	float                                         SubBiomeRecipePillowtopAmplitude;                  // 0x0048(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	float                                         SubBiomeRecipePillowtopRoughness;                  // 0x004C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         SubBiomeRecipePillowtopOctaves;                    // 0x0050(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -100,8 +100,8 @@ class UArchonSubBiomeRegionRecipe final : public UObject
 {
 public:
 	class FString                                 SubBiomeRegionDescription;                         // 0x0028(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UArchonFoliageRecipe*>           FoliageRecipes;                                    // 0x0038(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UArchonMaterialRecipe*>          MaterialRecipes;                                   // 0x0048(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UArchonFoliageRecipe*>           FoliageRecipes;                                    // 0x0038(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<class UArchonMaterialRecipe*>          MaterialRecipes;                                   // 0x0048(0x0010)(Edit, ZeroConstructor, NativeAccessSpecifierPublic)
 	uint8                                         Pad_58[0x8];                                       // 0x0058(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:

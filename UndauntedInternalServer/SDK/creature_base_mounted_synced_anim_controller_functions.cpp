@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucreature_base_mounted_synced_anim_controller_C::ExecuteUbergraph_creature_base_mounted_synced_anim_controller(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_base_mounted_synced_anim_controller_C", "ExecuteUbergraph_creature_base_mounted_synced_anim_controller");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "creature_base_mounted_synced_anim_controller_C", "ExecuteUbergraph_creature_base_mounted_synced_anim_controller", FuncInfo);
 
 	Params::creature_base_mounted_synced_anim_controller_C_ExecuteUbergraph_creature_base_mounted_synced_anim_controller Parms{};
 
@@ -41,10 +39,8 @@ void Ucreature_base_mounted_synced_anim_controller_C::ExecuteUbergraph_creature_
 
 void Ucreature_base_mounted_synced_anim_controller_C::ReceiveOnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_base_mounted_synced_anim_controller_C", "ReceiveOnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Ucreature_base_mounted_synced_anim_controller_C::ReceiveOnStarted()
 
 void Ucreature_base_mounted_synced_anim_controller_C::ReceiveOnTick(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_base_mounted_synced_anim_controller_C", "ReceiveOnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnTick", FnName));
 
 	Params::creature_base_mounted_synced_anim_controller_C_ReceiveOnTick Parms{};
 
@@ -75,10 +69,8 @@ void Ucreature_base_mounted_synced_anim_controller_C::ReceiveOnTick(float DeltaT
 
 void Ucreature_base_mounted_synced_anim_controller_C::ReceiveOnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_base_mounted_synced_anim_controller_C", "ReceiveOnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -92,10 +84,8 @@ void Ucreature_base_mounted_synced_anim_controller_C::ReceiveOnFinished()
 
 void Ucreature_base_mounted_synced_anim_controller_C::DamageAndDismountOccupant(class FName DamageRow, float DamageScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_base_mounted_synced_anim_controller_C", "DamageAndDismountOccupant");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DamageAndDismountOccupant", FnName));
 
 	Params::creature_base_mounted_synced_anim_controller_C_DamageAndDismountOccupant Parms{};
 
@@ -114,10 +104,8 @@ void Ucreature_base_mounted_synced_anim_controller_C::DamageAndDismountOccupant(
 
 void Ucreature_base_mounted_synced_anim_controller_C::Authority_TryDamagePartner(class FName DamageRow, float DamageScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_base_mounted_synced_anim_controller_C", "Authority_TryDamagePartner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_TryDamagePartner", FnName));
 
 	Params::creature_base_mounted_synced_anim_controller_C_Authority_TryDamagePartner Parms{};
 
@@ -133,10 +121,8 @@ void Ucreature_base_mounted_synced_anim_controller_C::Authority_TryDamagePartner
 
 void Ucreature_base_mounted_synced_anim_controller_C::Internal_OnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_base_mounted_synced_anim_controller_C", "Internal_OnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -149,10 +135,8 @@ void Ucreature_base_mounted_synced_anim_controller_C::Internal_OnStarted()
 
 void Ucreature_base_mounted_synced_anim_controller_C::Internal_OnTick(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_base_mounted_synced_anim_controller_C", "Internal_OnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnTick", FnName));
 
 	Params::creature_base_mounted_synced_anim_controller_C_Internal_OnTick Parms{};
 
@@ -167,10 +151,8 @@ void Ucreature_base_mounted_synced_anim_controller_C::Internal_OnTick(float Delt
 
 void Ucreature_base_mounted_synced_anim_controller_C::Internal_OnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_base_mounted_synced_anim_controller_C", "Internal_OnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -181,10 +163,8 @@ void Ucreature_base_mounted_synced_anim_controller_C::Internal_OnFinished()
 
 void Ucreature_base_mounted_synced_anim_controller_C::Authority_TryApplyDismountDamage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_base_mounted_synced_anim_controller_C", "Authority_TryApplyDismountDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_TryApplyDismountDamage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -22,7 +22,7 @@ struct Fah_body_types_struct final
 {
 public:
 	class FName                                   CatalogRowName_39_EC5CED204E516B109BB03C8E2AD21B27; // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<ECharacterBodyType, struct Fah_side_struct> HidingandShrinkingbyBodyType_35_C98B46734DBB374D3BF4B0B3D7723D51; // 0x0008(0x0050)(Edit, BlueprintVisible)
+	TMap<ECharacterBodyType, struct Fah_side_struct> HidingandShrinkingbyBodyType_35_C98B46734DBB374D3BF4B0B3D7723D51; // 0x0008(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fah_body_types_struct;
 

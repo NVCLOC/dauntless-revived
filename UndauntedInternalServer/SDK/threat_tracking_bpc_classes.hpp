@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "intensity_level_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "threat_details_structs.hpp"
+#include "intensity_level_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -24,7 +24,7 @@ class Uthreat_tracking_bpc_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TMap<class AActor*, struct Fthreat_details>   TargetThreatMap;                                   // 0x00B8(0x0050)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
+	TMap<class AActor*, struct Fthreat_details>   TargetThreatMap;                                   // 0x00B8(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	float                                         ThreatDecayPerSecond;                              // 0x0108(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         ThreatDecayFrequency;                              // 0x010C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         ThreatToReduceWhenTargetHitPerDamageDealt;         // 0x0110(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

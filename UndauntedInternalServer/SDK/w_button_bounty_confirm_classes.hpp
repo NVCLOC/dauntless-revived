@@ -10,26 +10,26 @@
 
 #include "Basic.hpp"
 
-#include "UMG_structs.hpp"
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "InputCore_structs.hpp"
+#include "UMG_structs.hpp"
+#include "Archon_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_button_bounty_confirm.w_button_bounty_confirm_C
-// 0x0050 (0x04C0 - 0x0470)
+// 0x0050 (0x04B8 - 0x0468)
 class Uw_button_bounty_confirm_C final : public UArchonUserButton
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0470(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class Uw_inputkey_bpw_C*                      gamepad_key;                                       // 0x0478(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UTextBlock*                             TextBlock_Label;                                   // 0x0480(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	struct FKey                                   Key;                                               // 0x0488(0x0018)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
-	TMulticastInlineDelegate<void(ESlateVisibility TargetVisibility)> SetInputKeyVisibility;         // 0x04A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TMulticastInlineDelegate<void()>              OnConfirmButtonClicked;                            // 0x04B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0468(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class Uw_inputkey_bpw_C*                      gamepad_key;                                       // 0x0470(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             TextBlock_Label;                                   // 0x0478(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	struct FKey                                   Key;                                               // 0x0480(0x0018)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
+	TMulticastInlineDelegate<void(ESlateVisibility TargetVisibility)> SetInputKeyVisibility;         // 0x0498(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
+	TMulticastInlineDelegate<void()>              OnConfirmButtonClicked;                            // 0x04A8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 
 public:
 	void ExecuteUbergraph_w_button_bounty_confirm(int32 EntryPoint);

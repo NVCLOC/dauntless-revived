@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "escalation_chat_message_type_structs.hpp"
+#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
+#include "escalation_chat_message_type_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -27,7 +27,7 @@ public:
 	class Ugamestate_eventdispatcher_bpc_C*       GameStateEventDispatcher;                          // 0x03D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         LastRoundChallengeLevel;                           // 0x03D8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_3DC[0x4];                                      // 0x03DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class APlayerController*, int32>         HACK_PerPlayerSeasonalPowerStacks;                 // 0x03E0(0x0050)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
+	TMap<class APlayerController*, int32>         HACK_PerPlayerSeasonalPowerStacks;                 // 0x03E0(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	class Uescalation_round_summary_screen_C*     RoundSummaryScreen;                                // 0x0430(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uescalation_round_announce_screen_C*    RoundAnnounceScreen;                               // 0x0438(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubpw_LowHealthVignette_C::ExecuteUbergraph_bpw_LowHealthVignette(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_LowHealthVignette_C", "ExecuteUbergraph_bpw_LowHealthVignette");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bpw_LowHealthVignette_C", "ExecuteUbergraph_bpw_LowHealthVignette", FuncInfo);
 
 	Params::bpw_LowHealthVignette_C_ExecuteUbergraph_bpw_LowHealthVignette Parms{};
 
@@ -41,10 +39,8 @@ void Ubpw_LowHealthVignette_C::ExecuteUbergraph_bpw_LowHealthVignette(int32 Entr
 
 void Ubpw_LowHealthVignette_C::CallGlobalEvent3rdpartyHookHealthLow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_LowHealthVignette_C", "CallGlobalEvent3rdpartyHookHealthLow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CallGlobalEvent3rdpartyHookHealthLow", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

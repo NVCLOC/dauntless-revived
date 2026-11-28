@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uwandering_nibbler_skyfish_ai_bpc_C::ExecuteUbergraph_wandering_nibbler_skyfish_ai_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("wandering_nibbler_skyfish_ai_bpc_C", "ExecuteUbergraph_wandering_nibbler_skyfish_ai_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "wandering_nibbler_skyfish_ai_bpc_C", "ExecuteUbergraph_wandering_nibbler_skyfish_ai_bpc", FuncInfo);
 
 	Params::wandering_nibbler_skyfish_ai_bpc_C_ExecuteUbergraph_wandering_nibbler_skyfish_ai_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uwandering_nibbler_skyfish_ai_bpc_C::ExecuteUbergraph_wandering_nibbler_sky
 
 void Uwandering_nibbler_skyfish_ai_bpc_C::OnSkyfishMovementFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("wandering_nibbler_skyfish_ai_bpc_C", "OnSkyfishMovementFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSkyfishMovementFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uwandering_nibbler_skyfish_ai_bpc_C::OnSkyfishMovementFinished()
 
 void Uwandering_nibbler_skyfish_ai_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("wandering_nibbler_skyfish_ai_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

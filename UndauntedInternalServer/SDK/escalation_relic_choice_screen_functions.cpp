@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uescalation_relic_choice_screen_C::ExecuteUbergraph_escalation_relic_choice_screen(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_relic_choice_screen_C", "ExecuteUbergraph_escalation_relic_choice_screen");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_relic_choice_screen_C", "ExecuteUbergraph_escalation_relic_choice_screen", FuncInfo);
 
 	Params::escalation_relic_choice_screen_C_ExecuteUbergraph_escalation_relic_choice_screen Parms{};
 
@@ -41,10 +39,8 @@ void Uescalation_relic_choice_screen_C::ExecuteUbergraph_escalation_relic_choice
 
 void Uescalation_relic_choice_screen_C::EnableRelicInteraction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_relic_choice_screen_C", "EnableRelicInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableRelicInteraction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uescalation_relic_choice_screen_C::EnableRelicInteraction()
 
 void Uescalation_relic_choice_screen_C::StartNextRelicAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_relic_choice_screen_C", "StartNextRelicAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartNextRelicAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uescalation_relic_choice_screen_C::StartNextRelicAnimation()
 
 void Uescalation_relic_choice_screen_C::BeginRelicAnimations()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_relic_choice_screen_C", "BeginRelicAnimations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginRelicAnimations", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uescalation_relic_choice_screen_C::BeginRelicAnimations()
 
 void Uescalation_relic_choice_screen_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_relic_choice_screen_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Uescalation_relic_choice_screen_C::Construct()
 
 class UWidget* Uescalation_relic_choice_screen_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_relic_choice_screen_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::escalation_relic_choice_screen_C_GetDefaultFocusedWidget Parms{};
 

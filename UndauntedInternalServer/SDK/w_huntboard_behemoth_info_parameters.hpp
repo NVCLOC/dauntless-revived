@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "behemoth_metadata_structs.hpp"
-#include "element_float_pair_structs.hpp"
 #include "Archon_structs.hpp"
 #include "LoadoutStatTypes_structs.hpp"
+#include "element_float_pair_structs.hpp"
+#include "behemoth_metadata_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -74,8 +74,8 @@ public:
 	float                                         CallFunc_GetResistsForResistPowerType_TerraResistMult; // 0x024C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GetResistsForResistPowerType_CustomResists_SetByHand_; // 0x0250(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_251[0x7];                                      // 0x0251(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Felement_float_pair>            CallFunc_BuildElementalFloatArray_ElementalFloatArray; // 0x0258(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Felement_float_pair>            CallFunc_SortElementFloatPairs_SortedElementFloatPairs; // 0x0268(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Felement_float_pair>            CallFunc_BuildElementalFloatArray_ElementalFloatArray; // 0x0258(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct Felement_float_pair>            CallFunc_SortElementFloatPairs_SortedElementFloatPairs; // 0x0268(0x0010)(ZeroConstructor, ReferenceParm)
 	class UHorizontalBoxSlot*                     CallFunc_AddChildToHorizontalBox_ReturnValue;      // 0x0278(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct Felement_float_pair                    CallFunc_Array_Get_Item;                           // 0x0280(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0288(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

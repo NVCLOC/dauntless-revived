@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Unpc_interaction_helpers_C::PlayAudioEventForNPC(class UArchonSpeaker* NPCIdentity, class UAkAudioEventBase* Event, bool Interrupt, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "PlayAudioEventForNPC");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "PlayAudioEventForNPC", FuncInfo);
 
 	Params::npc_interaction_helpers_C_PlayAudioEventForNPC Parms{};
 
@@ -45,16 +43,14 @@ void Unpc_interaction_helpers_C::PlayAudioEventForNPC(class UArchonSpeaker* NPCI
 // Function npc_interaction_helpers.npc_interaction_helpers_C.TryGetDialogEvent
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Uquest_event_dialogue2_bp_C**     ChosenEvent                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Unpc_interaction_helpers_C::TryGetDialogEvent(TArray<class UQuestEventData*>& QuestEvents, class UObject* __WorldContext, class Uquest_event_dialogue2_bp_C** ChosenEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryGetDialogEvent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryGetDialogEvent", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryGetDialogEvent Parms{};
 
@@ -74,16 +70,14 @@ void Unpc_interaction_helpers_C::TryGetDialogEvent(TArray<class UQuestEventData*
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UArchonSpeaker*                   NPCIdentity                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   PlayedEvent                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Unpc_interaction_helpers_C::TryHandleAudioEventForNPC(class UArchonSpeaker* NPCIdentity, TArray<class UQuestEventData*>& QuestEvents, class UObject* __WorldContext, bool* PlayedEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryHandleAudioEventForNPC");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryHandleAudioEventForNPC", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryHandleAudioEventForNPC Parms{};
 
@@ -101,7 +95,7 @@ void Unpc_interaction_helpers_C::TryHandleAudioEventForNPC(class UArchonSpeaker*
 
 
 // Function npc_interaction_helpers.npc_interaction_helpers_C.NPCHasQuestActions
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // class APlayerController*                PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Avendor_interactive_bp_C*         NPC                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -110,10 +104,8 @@ void Unpc_interaction_helpers_C::TryHandleAudioEventForNPC(class UArchonSpeaker*
 
 void Unpc_interaction_helpers_C::NPCHasQuestActions(class APlayerController* PlayerController, class Avendor_interactive_bp_C* NPC, class UObject* __WorldContext, bool* HasQuestActions)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "NPCHasQuestActions");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "NPCHasQuestActions", FuncInfo);
 
 	Params::npc_interaction_helpers_C_NPCHasQuestActions Parms{};
 
@@ -140,10 +132,8 @@ void Unpc_interaction_helpers_C::NPCHasQuestActions(class APlayerController* Pla
 
 void Unpc_interaction_helpers_C::NPCHasMultipleActions(class APlayerController* PlayerController, class Avendor_interactive_bp_C* NPC, class UObject* __WorldContext, bool* HasMultipleActions, class UQuest** SingleQuestOption, bool* HasSingleQuestAction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "NPCHasMultipleActions");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "NPCHasMultipleActions", FuncInfo);
 
 	Params::npc_interaction_helpers_C_NPCHasMultipleActions Parms{};
 
@@ -174,10 +164,8 @@ void Unpc_interaction_helpers_C::NPCHasMultipleActions(class APlayerController* 
 
 void Unpc_interaction_helpers_C::StartRedeemQuestFlow(class APlayerController* PlayerController, class Avendor_interactive_bp_C* NPC, class UQuest* Quest, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "StartRedeemQuestFlow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "StartRedeemQuestFlow", FuncInfo);
 
 	Params::npc_interaction_helpers_C_StartRedeemQuestFlow Parms{};
 
@@ -200,10 +188,8 @@ void Unpc_interaction_helpers_C::StartRedeemQuestFlow(class APlayerController* P
 
 void Unpc_interaction_helpers_C::StartAcceptQuestFlow(class APlayerController* PlayerController, class Avendor_interactive_bp_C* NPC, class UQuest* Quest, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "StartAcceptQuestFlow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "StartAcceptQuestFlow", FuncInfo);
 
 	Params::npc_interaction_helpers_C_StartAcceptQuestFlow Parms{};
 
@@ -217,7 +203,7 @@ void Unpc_interaction_helpers_C::StartAcceptQuestFlow(class APlayerController* P
 
 
 // Function npc_interaction_helpers.npc_interaction_helpers_C.ObjectiveHasCraftingRequirement
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UObjective*                       Objective                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -225,10 +211,8 @@ void Unpc_interaction_helpers_C::StartAcceptQuestFlow(class APlayerController* P
 
 void Unpc_interaction_helpers_C::ObjectiveHasCraftingRequirement(class UObjective* Objective, class UObject* __WorldContext, bool* HasCraftingRequirement)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "ObjectiveHasCraftingRequirement");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "ObjectiveHasCraftingRequirement", FuncInfo);
 
 	Params::npc_interaction_helpers_C_ObjectiveHasCraftingRequirement Parms{};
 
@@ -243,7 +227,7 @@ void Unpc_interaction_helpers_C::ObjectiveHasCraftingRequirement(class UObjectiv
 
 
 // Function npc_interaction_helpers.npc_interaction_helpers_C.NPCHasQuestWithCraftingRequirement
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class APlayerController*                PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Avendor_interactive_bp_C*         NPC                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -252,10 +236,8 @@ void Unpc_interaction_helpers_C::ObjectiveHasCraftingRequirement(class UObjectiv
 
 void Unpc_interaction_helpers_C::NPCHasQuestWithCraftingRequirement(class APlayerController* PlayerController, class Avendor_interactive_bp_C* NPC, class UObject* __WorldContext, bool* HasCraftingRequirement)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "NPCHasQuestWithCraftingRequirement");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "NPCHasQuestWithCraftingRequirement", FuncInfo);
 
 	Params::npc_interaction_helpers_C_NPCHasQuestWithCraftingRequirement Parms{};
 
@@ -279,10 +261,8 @@ void Unpc_interaction_helpers_C::NPCHasQuestWithCraftingRequirement(class APlaye
 
 void Unpc_interaction_helpers_C::PlayQuestAcceptAudio(class Avendor_interactive_bp_C* NPC, class UAkAudioEventBase* SpecificAudioEvent, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "PlayQuestAcceptAudio");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "PlayQuestAcceptAudio", FuncInfo);
 
 	Params::npc_interaction_helpers_C_PlayQuestAcceptAudio Parms{};
 
@@ -303,10 +283,8 @@ void Unpc_interaction_helpers_C::PlayQuestAcceptAudio(class Avendor_interactive_
 
 void Unpc_interaction_helpers_C::PlayQuestRedeemAudio(class Avendor_interactive_bp_C* NPC, class UAkAudioEventBase* SpecificAudioEvent, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "PlayQuestRedeemAudio");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "PlayQuestRedeemAudio", FuncInfo);
 
 	Params::npc_interaction_helpers_C_PlayQuestRedeemAudio Parms{};
 
@@ -321,16 +299,14 @@ void Unpc_interaction_helpers_C::PlayQuestRedeemAudio(class Avendor_interactive_
 // Function npc_interaction_helpers.npc_interaction_helpers_C.TryGetZoneRevealEvent
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Uquest_event_reveal_zone_C**      ChosenEvent                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Unpc_interaction_helpers_C::TryGetZoneRevealEvent(TArray<class UQuestEventData*>& QuestEvents, class UObject* __WorldContext, class Uquest_event_reveal_zone_C** ChosenEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryGetZoneRevealEvent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryGetZoneRevealEvent", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryGetZoneRevealEvent Parms{};
 
@@ -349,16 +325,14 @@ void Unpc_interaction_helpers_C::TryGetZoneRevealEvent(TArray<class UQuestEventD
 // Function npc_interaction_helpers.npc_interaction_helpers_C.TryGetIslandRevealEvent
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Uquest_event_reveal_island_C**    ChosenEvent                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Unpc_interaction_helpers_C::TryGetIslandRevealEvent(TArray<class UQuestEventData*>& QuestEvents, class UObject* __WorldContext, class Uquest_event_reveal_island_C** ChosenEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryGetIslandRevealEvent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryGetIslandRevealEvent", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryGetIslandRevealEvent Parms{};
 
@@ -377,7 +351,7 @@ void Unpc_interaction_helpers_C::TryGetIslandRevealEvent(TArray<class UQuestEven
 // Function npc_interaction_helpers.npc_interaction_helpers_C.TryHandleWidgetEvent
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class APlayerController*                PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Avendor_interactive_bp_C*         Vendor                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -385,10 +359,8 @@ void Unpc_interaction_helpers_C::TryGetIslandRevealEvent(TArray<class UQuestEven
 
 void Unpc_interaction_helpers_C::TryHandleWidgetEvent(TArray<class UQuestEventData*>& QuestEvents, class APlayerController* PlayerController, class Avendor_interactive_bp_C* Vendor, class UObject* __WorldContext, bool* Handled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryHandleWidgetEvent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryHandleWidgetEvent", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryHandleWidgetEvent Parms{};
 
@@ -409,16 +381,14 @@ void Unpc_interaction_helpers_C::TryHandleWidgetEvent(TArray<class UQuestEventDa
 // Function npc_interaction_helpers.npc_interaction_helpers_C.TryGetMessageSlateEvent
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Uquest_event_message_slate_C**    ChosenEvent                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Unpc_interaction_helpers_C::TryGetMessageSlateEvent(TArray<class UQuestEventData*>& QuestEvents, class UObject* __WorldContext, class Uquest_event_message_slate_C** ChosenEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryGetMessageSlateEvent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryGetMessageSlateEvent", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryGetMessageSlateEvent Parms{};
 
@@ -437,16 +407,14 @@ void Unpc_interaction_helpers_C::TryGetMessageSlateEvent(TArray<class UQuestEven
 // Function npc_interaction_helpers.npc_interaction_helpers_C.TryGetWidgetEvent
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Uquest_event_widget_bp_C**        ChosenEvent                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Unpc_interaction_helpers_C::TryGetWidgetEvent(TArray<class UQuestEventData*>& QuestEvents, class UObject* __WorldContext, class Uquest_event_widget_bp_C** ChosenEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryGetWidgetEvent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryGetWidgetEvent", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryGetWidgetEvent Parms{};
 
@@ -471,10 +439,8 @@ void Unpc_interaction_helpers_C::TryGetWidgetEvent(TArray<class UQuestEventData*
 
 class FText Unpc_interaction_helpers_C::ReplaceTokensInText(const class FText& Text, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "ReplaceTokensInText");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "ReplaceTokensInText", FuncInfo);
 
 	Params::npc_interaction_helpers_C_ReplaceTokensInText Parms{};
 
@@ -490,16 +456,14 @@ class FText Unpc_interaction_helpers_C::ReplaceTokensInText(const class FText& T
 // Function npc_interaction_helpers.npc_interaction_helpers_C.TryGetUserAttributeEvent
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Uquest_event_set_user_attribute_C**ChosenEvent                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Unpc_interaction_helpers_C::TryGetUserAttributeEvent(TArray<class UQuestEventData*>& QuestEvents, class UObject* __WorldContext, class Uquest_event_set_user_attribute_C** ChosenEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryGetUserAttributeEvent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryGetUserAttributeEvent", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryGetUserAttributeEvent Parms{};
 
@@ -518,17 +482,15 @@ void Unpc_interaction_helpers_C::TryGetUserAttributeEvent(TArray<class UQuestEve
 // Function npc_interaction_helpers.npc_interaction_helpers_C.TryHandleUserAttributeEvent
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class APlayerController*                PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   Handled                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Unpc_interaction_helpers_C::TryHandleUserAttributeEvent(TArray<class UQuestEventData*>& QuestEvents, class APlayerController* PlayerController, class UObject* __WorldContext, bool* Handled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryHandleUserAttributeEvent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryHandleUserAttributeEvent", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryHandleUserAttributeEvent Parms{};
 
@@ -558,10 +520,8 @@ void Unpc_interaction_helpers_C::TryHandleUserAttributeEvent(TArray<class UQuest
 
 void Unpc_interaction_helpers_C::NPCHasCraftableQuests(class APlayerController* PlayerController, class Avendor_interactive_bp_C* NPC, class UObject* __WorldContext, bool* NothingToDo, bool* MissingRequirements, bool* CanCraft, bool* IsSideQuest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "NPCHasCraftableQuests");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "NPCHasCraftableQuests", FuncInfo);
 
 	Params::npc_interaction_helpers_C_NPCHasCraftableQuests Parms{};
 
@@ -588,16 +548,14 @@ void Unpc_interaction_helpers_C::NPCHasCraftableQuests(class APlayerController* 
 // Function npc_interaction_helpers.npc_interaction_helpers_C.TryGetShowTutorialEvent
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Uquest_event_show_tutorial_C**    ChosenEvent                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Unpc_interaction_helpers_C::TryGetShowTutorialEvent(TArray<class UQuestEventData*>& QuestEvents, class UObject* __WorldContext, class Uquest_event_show_tutorial_C** ChosenEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryGetShowTutorialEvent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryGetShowTutorialEvent", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryGetShowTutorialEvent Parms{};
 
@@ -616,17 +574,15 @@ void Unpc_interaction_helpers_C::TryGetShowTutorialEvent(TArray<class UQuestEven
 // Function npc_interaction_helpers.npc_interaction_helpers_C.TryGetUIScreenEvent
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class APlayerController*                PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Uquest_event_open_uiscreen_bp_C** AsQuest_Event_Open_Uiscreen_Bp                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Unpc_interaction_helpers_C::TryGetUIScreenEvent(TArray<class UQuestEventData*>& QuestEvents, class APlayerController* PlayerController, class UObject* __WorldContext, class Uquest_event_open_uiscreen_bp_C** AsQuest_Event_Open_Uiscreen_Bp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_interaction_helpers_C", "TryGetUIScreenEvent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_interaction_helpers_C", "TryGetUIScreenEvent", FuncInfo);
 
 	Params::npc_interaction_helpers_C_TryGetUIScreenEvent Parms{};
 

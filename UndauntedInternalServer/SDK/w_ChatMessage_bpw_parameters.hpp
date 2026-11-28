@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "SlateCore_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "Archon_structs.hpp"
 #include "UMG_structs.hpp"
 
 
@@ -109,7 +109,7 @@ public:
 	class FText                                   CallFunc_Conv_IntToText_ReturnValue_1;             // 0x02F8(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_4;            // 0x0310(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_5;            // 0x0350(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0390(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0390(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FSlateColor                            CallFunc_Get_Timestamp_Chat_Color_Color;           // 0x03A0(0x0028)()
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x03C8(0x0018)()
 	struct FChatUserInfo                          CallFunc_BreakBPChatClientMessage_OutSender_1;     // 0x03E0(0x0038)()
@@ -142,7 +142,7 @@ public:
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_7;            // 0x05B8(0x0040)(HasGetValueTypeHash)
 	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x05F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_5F9[0x7];                                      // 0x05F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0600(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0600(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_BooleanOR_ReturnValue_1;                  // 0x0610(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_611[0x7];                                      // 0x0611(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0618(0x0018)()
@@ -170,21 +170,21 @@ public:
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x08F8(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_17;           // 0x0910(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_18;           // 0x0950(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x0990(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x0990(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_19;           // 0x09A0(0x0040)(HasGetValueTypeHash)
 	class FText                                   CallFunc_Format_ReturnValue_2;                     // 0x09E0(0x0018)()
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_2;          // 0x09F8(0x0018)()
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_3;          // 0x0A10(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_20;           // 0x0A28(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_21;           // 0x0A68(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_3;                          // 0x0AA8(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_4;                          // 0x0AB8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_3;                          // 0x0AA8(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_4;                          // 0x0AB8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_3;                     // 0x0AC8(0x0018)()
 	class FText                                   CallFunc_Format_ReturnValue_4;                     // 0x0AE0(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_22;           // 0x0AF8(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_23;           // 0x0B38(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_5;                          // 0x0B78(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_6;                          // 0x0B88(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_5;                          // 0x0B78(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_6;                          // 0x0B88(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_5;                     // 0x0B98(0x0018)()
 	class FText                                   CallFunc_Format_ReturnValue_6;                     // 0x0BB0(0x0018)()
 	class FText                                   K2Node_Select_Default;                             // 0x0BC8(0x0018)()
@@ -197,7 +197,7 @@ public:
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_24;           // 0x0C20(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_25;           // 0x0C60(0x0040)(HasGetValueTypeHash)
 	struct FSlateColor                            CallFunc_Get_General_Chat_Color_Color;             // 0x0CA0(0x0028)()
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_7;                          // 0x0CC8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_7;                          // 0x0CC8(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FSlateColor                            CallFunc_Get_Party_Chat_Color_Color;               // 0x0CD8(0x0028)()
 	class FText                                   CallFunc_Format_ReturnValue_7;                     // 0x0D00(0x0018)()
 	class FText                                   Temp_text_Variable;                                // 0x0D18(0x0018)()
@@ -206,7 +206,7 @@ public:
 	struct FSlateColor                            CallFunc_Get_Status_Message_Color_Color;           // 0x0D38(0x0028)()
 	class FText                                   K2Node_Select_Default_2;                           // 0x0D60(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_26;           // 0x0D78(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_8;                          // 0x0DB8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_8;                          // 0x0DB8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_8;                     // 0x0DC8(0x0018)()
 	class FText                                   K2Node_Select_Default_3;                           // 0x0DE0(0x0018)()
 	struct FSlateColor                            CallFunc_Get_Status_Message_Color_Color_1;         // 0x0DF8(0x0028)()
@@ -215,8 +215,8 @@ public:
 	class FText                                   CallFunc_MakeLiteralText_ReturnValue_7;            // 0x0E60(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_27;           // 0x0E78(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_28;           // 0x0EB8(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_9;                          // 0x0EF8(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_10;                         // 0x0F08(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_9;                          // 0x0EF8(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_10;                         // 0x0F08(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_9;                     // 0x0F18(0x0018)()
 	class FText                                   CallFunc_Format_ReturnValue_10;                    // 0x0F30(0x0018)()
 	bool                                          CallFunc_IsFeatureEnabled_ReturnValue_4;           // 0x0F48(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -235,12 +235,12 @@ public:
 	class FText                                   Message_0;                                         // 0x0030(0x0018)(Parm, OutParm)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0048(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x0088(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x00C8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x00C8(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_TextIsEmpty_ReturnValue;                  // 0x00D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_D9[0x7];                                       // 0x00D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x00E0(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_2;            // 0x00F8(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0138(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0138(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0148(0x0018)()
 };
 DUMPER7_ASSERTS_w_ChatMessage_bpw_C_Build_Status_Message;

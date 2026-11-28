@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_loadout_assign_gear_weapon_tab_button_C::ExecuteUbergraph_w_loadout_assign_gear_weapon_tab_button(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_gear_weapon_tab_button_C", "ExecuteUbergraph_w_loadout_assign_gear_weapon_tab_button");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_loadout_assign_gear_weapon_tab_button_C", "ExecuteUbergraph_w_loadout_assign_gear_weapon_tab_button", FuncInfo);
 
 	Params::w_loadout_assign_gear_weapon_tab_button_C_ExecuteUbergraph_w_loadout_assign_gear_weapon_tab_button Parms{};
 
@@ -36,43 +34,25 @@ void Uw_loadout_assign_gear_weapon_tab_button_C::ExecuteUbergraph_w_loadout_assi
 }
 
 
-// Function w_loadout_assign_gear_weapon_tab_button.w_loadout_assign_gear_weapon_tab_button_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_loadout_assign_gear_weapon_tab_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_gear_weapon_tab_button_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_loadout_assign_gear_weapon_tab_button.w_loadout_assign_gear_weapon_tab_button_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
 void Uw_loadout_assign_gear_weapon_tab_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_gear_weapon_tab_button_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_loadout_assign_gear_weapon_tab_button.w_loadout_assign_gear_weapon_tab_button_C.OnTabIconUpdated
-// (Event, Protected, BlueprintEvent)
+// Function w_loadout_assign_gear_weapon_tab_button.w_loadout_assign_gear_weapon_tab_button_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
 
-void Uw_loadout_assign_gear_weapon_tab_button_C::OnTabIconUpdated()
+void Uw_loadout_assign_gear_weapon_tab_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_gear_weapon_tab_button_C", "OnTabIconUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,16 +65,26 @@ void Uw_loadout_assign_gear_weapon_tab_button_C::OnTabIconUpdated()
 
 void Uw_loadout_assign_gear_weapon_tab_button_C::OnLoaded_267A00A8405FB467C655939B7C1BB203(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_gear_weapon_tab_button_C", "OnLoaded_267A00A8405FB467C655939B7C1BB203");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B7C1BB203", FnName));
 
 	Params::w_loadout_assign_gear_weapon_tab_button_C_OnLoaded_267A00A8405FB467C655939B7C1BB203 Parms{};
 
 	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_loadout_assign_gear_weapon_tab_button.w_loadout_assign_gear_weapon_tab_button_C.OnTabIconUpdated
+// (Event, Protected, BlueprintEvent)
+
+void Uw_loadout_assign_gear_weapon_tab_button_C::OnTabIconUpdated()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTabIconUpdated", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

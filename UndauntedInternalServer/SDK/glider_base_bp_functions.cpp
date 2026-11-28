@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function glider_base_bp.glider_base_bp_C.ExecuteUbergraph_glider_base_bp
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Aglider_base_bp_C::ExecuteUbergraph_glider_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_base_bp_C", "ExecuteUbergraph_glider_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "glider_base_bp_C", "ExecuteUbergraph_glider_base_bp", FuncInfo);
 
 	Params::glider_base_bp_C_ExecuteUbergraph_glider_base_bp Parms{};
 
@@ -36,29 +34,13 @@ void Aglider_base_bp_C::ExecuteUbergraph_glider_base_bp(int32 EntryPoint)
 }
 
 
-// Function glider_base_bp.glider_base_bp_C.ReceiveOnContentLoaded
-// (Event, Protected, BlueprintEvent)
-
-void Aglider_base_bp_C::ReceiveOnContentLoaded()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_base_bp_C", "ReceiveOnContentLoaded");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function glider_base_bp.glider_base_bp_C.Close
 // (BlueprintCallable, BlueprintEvent)
 
 void Aglider_base_bp_C::Close()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_base_bp_C", "Close");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -66,21 +48,13 @@ void Aglider_base_bp_C::Close()
 
 // Function glider_base_bp.glider_base_bp_C.Open
 // (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class FName                             GliderItemId                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Aglider_base_bp_C::Open(class FName GliderItemId)
+void Aglider_base_bp_C::Open()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_base_bp_C", "Open");
-
-	Params::glider_base_bp_C_Open Parms{};
-
-	Parms.GliderItemId = GliderItemId;
-
-	UObject::ProcessEvent(Func, &Parms);
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -91,10 +65,8 @@ void Aglider_base_bp_C::Open(class FName GliderItemId)
 
 void Aglider_base_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_base_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::glider_base_bp_C_ReceiveTick Parms{};
 

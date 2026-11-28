@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Archon_structs.hpp"
-#include "SlateCore_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "SlateCore_structs.hpp"
 #include "AkAudio_structs.hpp"
 
 
@@ -99,7 +99,7 @@ public:
 DUMPER7_ASSERTS_w_context_menu_action_icon_C_Get_Label_Position;
 
 // Function w_context_menu_action_icon.w_context_menu_action_icon_C.Set Action From ItemID
-// 0x0360 (0x0360 - 0x0000)
+// 0x0350 (0x0350 - 0x0000)
 struct w_context_menu_action_icon_C_Set_Action_From_ItemID final
 {
 public:
@@ -108,8 +108,8 @@ public:
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0014(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_15[0x3];                                       // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x0018(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0020(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0358(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0020(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0348(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_w_context_menu_action_icon_C_Set_Action_From_ItemID;
 

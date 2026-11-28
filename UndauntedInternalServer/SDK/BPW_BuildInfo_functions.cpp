@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UBPW_BuildInfo_C::ExecuteUbergraph_BPW_BuildInfo(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_BuildInfo_C", "ExecuteUbergraph_BPW_BuildInfo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPW_BuildInfo_C", "ExecuteUbergraph_BPW_BuildInfo", FuncInfo);
 
 	Params::BPW_BuildInfo_C_ExecuteUbergraph_BPW_BuildInfo Parms{};
 
@@ -44,10 +42,8 @@ void UBPW_BuildInfo_C::ExecuteUbergraph_BPW_BuildInfo(int32 EntryPoint)
 
 void UBPW_BuildInfo_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_BuildInfo_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::BPW_BuildInfo_C_Tick Parms{};
 

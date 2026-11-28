@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 class FString Ulocal_dismount_warning_ns_C::GetNotifyName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("local_dismount_warning_ns_C", "GetNotifyName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNotifyName", FnName));
 
 	Params::local_dismount_warning_ns_C_GetNotifyName Parms{};
 

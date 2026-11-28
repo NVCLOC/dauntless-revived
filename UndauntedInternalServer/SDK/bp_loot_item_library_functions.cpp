@@ -19,17 +19,15 @@ SDK_NAMESPACE_START
 // Function bp_loot_item_library.bp_loot_item_library_C.SetLootItemDetails
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FArchonLoot>&             InLoot                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FArchonLoot>&             InLoot                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // const class UObject*                    WorldContextObject                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FArchonLoot>*             Loot                                                   (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FArchonLoot>*             Loot                                                   (Parm, OutParm, ZeroConstructor)
 
 void Ubp_loot_item_library_C::SetLootItemDetails(TArray<struct FArchonLoot>& InLoot, const class UObject* WorldContextObject, class UObject* __WorldContext, TArray<struct FArchonLoot>* Loot)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "SetLootItemDetails");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "SetLootItemDetails", FuncInfo);
 
 	Params::bp_loot_item_library_C_SetLootItemDetails Parms{};
 
@@ -58,10 +56,8 @@ void Ubp_loot_item_library_C::SetLootItemDetails(TArray<struct FArchonLoot>& InL
 
 void Ubp_loot_item_library_C::PassesBreakCondition(class AArchonBehemoth* Behemoth, const struct Fconditional_break_data& BreakConditions, Ebehemoth_bodypart_type BrokenPartType, class AArchonPlayerController* PlayerController, class UObject* __WorldContext, bool* PassesConditions)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "PassesBreakCondition");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "PassesBreakCondition", FuncInfo);
 
 	Params::bp_loot_item_library_C_PassesBreakCondition Parms{};
 
@@ -88,10 +84,8 @@ void Ubp_loot_item_library_C::PassesBreakCondition(class AArchonBehemoth* Behemo
 
 void Ubp_loot_item_library_C::MatchmakerHuntMatchesTag(const struct FGameplayTag& Tag, class AActor* WorldContextObject, class UObject* __WorldContext, bool* PlayerHuntHasTag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "MatchmakerHuntMatchesTag");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "MatchmakerHuntMatchesTag", FuncInfo);
 
 	Params::bp_loot_item_library_C_MatchmakerHuntMatchesTag Parms{};
 
@@ -116,10 +110,8 @@ void Ubp_loot_item_library_C::MatchmakerHuntMatchesTag(const struct FGameplayTag
 
 void Ubp_loot_item_library_C::PassesGenericLootCondition(class AActor* TargetActor, struct Fconditional_loot& GenericConditionalLootRow, class UObject* __WorldContext, bool* PassesCondition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "PassesGenericLootCondition");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "PassesGenericLootCondition", FuncInfo);
 
 	Params::bp_loot_item_library_C_PassesGenericLootCondition Parms{};
 
@@ -145,10 +137,8 @@ void Ubp_loot_item_library_C::PassesGenericLootCondition(class AActor* TargetAct
 
 void Ubp_loot_item_library_C::GetShinyCategoryForItem(class FName ItemId, class UObject* __WorldContext, class FName* ShinyDropCategory)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "GetShinyCategoryForItem");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "GetShinyCategoryForItem", FuncInfo);
 
 	Params::bp_loot_item_library_C_GetShinyCategoryForItem Parms{};
 
@@ -163,19 +153,17 @@ void Ubp_loot_item_library_C::GetShinyCategoryForItem(class FName ItemId, class 
 
 
 // Function bp_loot_item_library.bp_loot_item_library_C.FindIndexOfPlayerInLootInstanceArray
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class APlayerState*                     PlayerState                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fplayer_loot_instance>&   LootInstanceArray                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fplayer_loot_instance>&   LootInstanceArray                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32*                                  Index_0                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ubp_loot_item_library_C::FindIndexOfPlayerInLootInstanceArray(class APlayerState* PlayerState, TArray<struct Fplayer_loot_instance>& LootInstanceArray, class UObject* __WorldContext, int32* Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "FindIndexOfPlayerInLootInstanceArray");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "FindIndexOfPlayerInLootInstanceArray", FuncInfo);
 
 	Params::bp_loot_item_library_C_FindIndexOfPlayerInLootInstanceArray Parms{};
 
@@ -195,17 +183,15 @@ void Ubp_loot_item_library_C::FindIndexOfPlayerInLootInstanceArray(class APlayer
 // Function bp_loot_item_library.bp_loot_item_library_C.GetMaxRarityOfItems
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FGiveItemInfo>&           ItemInfos                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FGiveItemInfo>&           ItemInfos                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // EItemRarityLevelType*                   MaxRarity                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   CreateShinyEvenIfLowRarity                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Ubp_loot_item_library_C::GetMaxRarityOfItems(TArray<struct FGiveItemInfo>& ItemInfos, class UObject* __WorldContext, EItemRarityLevelType* MaxRarity, bool* CreateShinyEvenIfLowRarity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "GetMaxRarityOfItems");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "GetMaxRarityOfItems", FuncInfo);
 
 	Params::bp_loot_item_library_C_GetMaxRarityOfItems Parms{};
 
@@ -233,10 +219,8 @@ void Ubp_loot_item_library_C::GetMaxRarityOfItems(TArray<struct FGiveItemInfo>& 
 
 void Ubp_loot_item_library_C::GetItemRarity(class FName ItemId, class UObject* __WorldContext, EItemRarityLevelType* Rarity_Level)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "GetItemRarity");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "GetItemRarity", FuncInfo);
 
 	Params::bp_loot_item_library_C_GetItemRarity Parms{};
 
@@ -253,17 +237,15 @@ void Ubp_loot_item_library_C::GetItemRarity(class FName ItemId, class UObject* _
 // Function bp_loot_item_library.bp_loot_item_library_C.UnpackPlayfabItemsWithQuantity
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FPlayFabCatalogItemQuantity>&ItemsWithQuantity                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FPlayFabCatalogItemQuantity>&ItemsWithQuantity                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AArchonInventory*                 Inventory                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FPlayFabCatalogItemQuantity>*UnpackedItemsWithQuantity                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FPlayFabCatalogItemQuantity>*UnpackedItemsWithQuantity                              (Parm, OutParm, ZeroConstructor)
 
 void Ubp_loot_item_library_C::UnpackPlayfabItemsWithQuantity(TArray<struct FPlayFabCatalogItemQuantity>& ItemsWithQuantity, class AArchonInventory* Inventory, class UObject* __WorldContext, TArray<struct FPlayFabCatalogItemQuantity>* UnpackedItemsWithQuantity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "UnpackPlayfabItemsWithQuantity");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "UnpackPlayfabItemsWithQuantity", FuncInfo);
 
 	Params::bp_loot_item_library_C_UnpackPlayfabItemsWithQuantity Parms{};
 
@@ -290,10 +272,8 @@ void Ubp_loot_item_library_C::UnpackPlayfabItemsWithQuantity(TArray<struct FPlay
 
 void Ubp_loot_item_library_C::GetEndOfHuntScaleFactor(class AArchonPlayerController*& PlayerController, class FString& MatchmakerHuntID, class UObject* __WorldContext, float* RewardScaleFactor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "GetEndOfHuntScaleFactor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "GetEndOfHuntScaleFactor", FuncInfo);
 
 	Params::bp_loot_item_library_C_GetEndOfHuntScaleFactor Parms{};
 
@@ -317,15 +297,13 @@ void Ubp_loot_item_library_C::GetEndOfHuntScaleFactor(class AArchonPlayerControl
 // class FName                             MetadataTableName                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FString&                          PlayerHuntId                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fdata_table_row_and_quantity>*ItemRewards                                            (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FProgressTrackRank>*      ProgressionRewards                                     (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fdata_table_row_and_quantity>*ItemRewards                                            (Parm, OutParm, ZeroConstructor)
+// TArray<struct FProgressTrackRank>*      ProgressionRewards                                     (Parm, OutParm, ZeroConstructor)
 
 void Ubp_loot_item_library_C::GetBehemothRewardsBasedOnPlayerHunt(class FName MetadataTableName, class FString& PlayerHuntId, class UObject* __WorldContext, TArray<struct Fdata_table_row_and_quantity>* ItemRewards, TArray<struct FProgressTrackRank>* ProgressionRewards)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "GetBehemothRewardsBasedOnPlayerHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "GetBehemothRewardsBasedOnPlayerHunt", FuncInfo);
 
 	Params::bp_loot_item_library_C_GetBehemothRewardsBasedOnPlayerHunt Parms{};
 
@@ -351,14 +329,12 @@ void Ubp_loot_item_library_C::GetBehemothRewardsBasedOnPlayerHunt(class FName Me
 // class FName                             BehemothName                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32                                   BehemothPower                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FPlayFabCatalogItemQuantity>*LootArray                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FPlayFabCatalogItemQuantity>*LootArray                                              (Parm, OutParm, ZeroConstructor)
 
 void Ubp_loot_item_library_C::GetAdventureBehemothKillLoot(class FName BehemothName, int32 BehemothPower, class UObject* __WorldContext, TArray<struct FPlayFabCatalogItemQuantity>* LootArray)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "GetAdventureBehemothKillLoot");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "GetAdventureBehemothKillLoot", FuncInfo);
 
 	Params::bp_loot_item_library_C_GetAdventureBehemothKillLoot Parms{};
 
@@ -387,10 +363,8 @@ void Ubp_loot_item_library_C::GetAdventureBehemothKillLoot(class FName BehemothN
 
 void Ubp_loot_item_library_C::ScaleRewardAmountWithPower(int32 BehemothPower, int32 MinReward, int32 MaxReward, int32 MinPowerScale, int32 MaxPowerScale, class UObject* __WorldContext, int32* Reward_Amount, float* RewardAmountUnrounded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bp_loot_item_library_C", "ScaleRewardAmountWithPower");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bp_loot_item_library_C", "ScaleRewardAmountWithPower", FuncInfo);
 
 	Params::bp_loot_item_library_C_ScaleRewardAmountWithPower Parms{};
 

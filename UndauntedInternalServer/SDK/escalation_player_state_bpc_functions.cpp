@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uescalation_player_state_bpc_C::ExecuteUbergraph_escalation_player_state_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "ExecuteUbergraph_escalation_player_state_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_player_state_bpc_C", "ExecuteUbergraph_escalation_player_state_bpc", FuncInfo);
 
 	Params::escalation_player_state_bpc_C_ExecuteUbergraph_escalation_player_state_bpc Parms{};
 
@@ -44,10 +42,8 @@ void Uescalation_player_state_bpc_C::ExecuteUbergraph_escalation_player_state_bp
 
 void Uescalation_player_state_bpc_C::Client_SetIsFinalRound(bool FinalRound, bool HardMode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "Client_SetIsFinalRound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Client_SetIsFinalRound", FnName));
 
 	Params::escalation_player_state_bpc_C_Client_SetIsFinalRound Parms{};
 
@@ -66,10 +62,8 @@ void Uescalation_player_state_bpc_C::Client_SetIsFinalRound(bool FinalRound, boo
 
 void Uescalation_player_state_bpc_C::AuthOnPostStateChanged_Event_0(EEscalationGameModeState NewState, EStateTransitionType StateTransitionType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "AuthOnPostStateChanged_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthOnPostStateChanged_Event_0", FnName));
 
 	Params::escalation_player_state_bpc_C_AuthOnPostStateChanged_Event_0 Parms{};
 
@@ -87,10 +81,8 @@ void Uescalation_player_state_bpc_C::AuthOnPostStateChanged_Event_0(EEscalationG
 
 void Uescalation_player_state_bpc_C::EndOfHuntStarted_Event_0(bool bSuccess)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "EndOfHuntStarted_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndOfHuntStarted_Event_0", FnName));
 
 	Params::escalation_player_state_bpc_C_EndOfHuntStarted_Event_0 Parms{};
 
@@ -107,10 +99,8 @@ void Uescalation_player_state_bpc_C::EndOfHuntStarted_Event_0(bool bSuccess)
 
 void Uescalation_player_state_bpc_C::OnEndOfHunt(bool bSuccess)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "OnEndOfHunt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEndOfHunt", FnName));
 
 	Params::escalation_player_state_bpc_C_OnEndOfHunt Parms{};
 
@@ -127,10 +117,8 @@ void Uescalation_player_state_bpc_C::OnEndOfHunt(bool bSuccess)
 
 void Uescalation_player_state_bpc_C::Client_OnTriggerVolumeOverlapped(Eescalation_presentation_state_enum PresentationState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "Client_OnTriggerVolumeOverlapped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Client_OnTriggerVolumeOverlapped", FnName));
 
 	Params::escalation_player_state_bpc_C_Client_OnTriggerVolumeOverlapped Parms{};
 
@@ -145,10 +133,8 @@ void Uescalation_player_state_bpc_C::Client_OnTriggerVolumeOverlapped(Eescalatio
 
 void Uescalation_player_state_bpc_C::Client_OnRelicSelected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "Client_OnRelicSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Client_OnRelicSelected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +145,8 @@ void Uescalation_player_state_bpc_C::Client_OnRelicSelected()
 
 void Uescalation_player_state_bpc_C::Client_OnEscalationCrystalInteracted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "Client_OnEscalationCrystalInteracted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Client_OnEscalationCrystalInteracted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -176,10 +160,8 @@ void Uescalation_player_state_bpc_C::Client_OnEscalationCrystalInteracted()
 
 void Uescalation_player_state_bpc_C::Client_OnPostStateChanged(EEscalationGameModeState NewState, EStateTransitionType StateTransitionType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "Client_OnPostStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Client_OnPostStateChanged", FnName));
 
 	Params::escalation_player_state_bpc_C_Client_OnPostStateChanged Parms{};
 
@@ -195,10 +177,8 @@ void Uescalation_player_state_bpc_C::Client_OnPostStateChanged(EEscalationGameMo
 
 void Uescalation_player_state_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -211,10 +191,8 @@ void Uescalation_player_state_bpc_C::ReceiveBeginPlay()
 
 void Uescalation_player_state_bpc_C::OnPresentationStateChanged(Eescalation_presentation_state_enum PresentationState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "OnPresentationStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPresentationStateChanged", FnName));
 
 	Params::escalation_player_state_bpc_C_OnPresentationStateChanged Parms{};
 
@@ -233,10 +211,8 @@ void Uescalation_player_state_bpc_C::OnPresentationStateChanged(Eescalation_pres
 
 void Uescalation_player_state_bpc_C::TryPlayDialog(class FName DialogName, bool OnlyPlayOnce, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "TryPlayDialog");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryPlayDialog", FnName));
 
 	Params::escalation_player_state_bpc_C_TryPlayDialog Parms{};
 
@@ -255,10 +231,8 @@ void Uescalation_player_state_bpc_C::TryPlayDialog(class FName DialogName, bool 
 
 void Uescalation_player_state_bpc_C::TryPlayCombatEntryDialog()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "TryPlayCombatEntryDialog");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryPlayCombatEntryDialog", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -269,10 +243,8 @@ void Uescalation_player_state_bpc_C::TryPlayCombatEntryDialog()
 
 void Uescalation_player_state_bpc_C::TryPlayIntroDialog()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "TryPlayIntroDialog");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryPlayIntroDialog", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -283,10 +255,8 @@ void Uescalation_player_state_bpc_C::TryPlayIntroDialog()
 
 void Uescalation_player_state_bpc_C::TryPlayEndOfRoundDialog()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "TryPlayEndOfRoundDialog");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryPlayEndOfRoundDialog", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -299,10 +269,8 @@ void Uescalation_player_state_bpc_C::TryPlayEndOfRoundDialog()
 
 void Uescalation_player_state_bpc_C::GetIsFinalRound(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "GetIsFinalRound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsFinalRound", FnName));
 
 	Params::escalation_player_state_bpc_C_GetIsFinalRound Parms{};
 
@@ -320,10 +288,8 @@ void Uescalation_player_state_bpc_C::GetIsFinalRound(bool* Return)
 
 bool Uescalation_player_state_bpc_C::GetIsInHardMode()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "GetIsInHardMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInHardMode", FnName));
 
 	Params::escalation_player_state_bpc_C_GetIsInHardMode Parms{};
 
@@ -338,10 +304,8 @@ bool Uescalation_player_state_bpc_C::GetIsInHardMode()
 
 void Uescalation_player_state_bpc_C::ShowSummaryScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "ShowSummaryScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowSummaryScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -352,10 +316,8 @@ void Uescalation_player_state_bpc_C::ShowSummaryScreen()
 
 void Uescalation_player_state_bpc_C::ShowAnnounceScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "ShowAnnounceScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowAnnounceScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -366,10 +328,8 @@ void Uescalation_player_state_bpc_C::ShowAnnounceScreen()
 
 void Uescalation_player_state_bpc_C::HideAnnounceScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "HideAnnounceScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideAnnounceScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -380,10 +340,8 @@ void Uescalation_player_state_bpc_C::HideAnnounceScreen()
 
 void Uescalation_player_state_bpc_C::Tutorial_JumpVent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "Tutorial_JumpVent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tutorial_JumpVent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -394,10 +352,8 @@ void Uescalation_player_state_bpc_C::Tutorial_JumpVent()
 
 void Uescalation_player_state_bpc_C::Tutorial_Mounting()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "Tutorial_Mounting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tutorial_Mounting", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -408,10 +364,8 @@ void Uescalation_player_state_bpc_C::Tutorial_Mounting()
 
 void Uescalation_player_state_bpc_C::Tutorial_Gather()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "Tutorial_Gather");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tutorial_Gather", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -422,10 +376,8 @@ void Uescalation_player_state_bpc_C::Tutorial_Gather()
 
 void Uescalation_player_state_bpc_C::Tutorial_Buff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "Tutorial_Buff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tutorial_Buff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -436,10 +388,8 @@ void Uescalation_player_state_bpc_C::Tutorial_Buff()
 
 void Uescalation_player_state_bpc_C::TryPlayEndGameDialog()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "TryPlayEndGameDialog");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryPlayEndGameDialog", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -448,19 +398,17 @@ void Uescalation_player_state_bpc_C::TryPlayEndGameDialog()
 // Function escalation_player_state_bpc.escalation_player_state_bpc_C.PrintDebugDialog
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class FName                             InName                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uescalation_player_state_bpc_C::PrintDebugDialog(bool enable, class FName InName)
+void Uescalation_player_state_bpc_C::PrintDebugDialog(bool Enable, class FName InName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "PrintDebugDialog");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrintDebugDialog", FnName));
 
 	Params::escalation_player_state_bpc_C_PrintDebugDialog Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 	Parms.InName = InName;
 
 	UObject::ProcessEvent(Func, &Parms);
@@ -474,10 +422,8 @@ void Uescalation_player_state_bpc_C::PrintDebugDialog(bool enable, class FName I
 
 bool Uescalation_player_state_bpc_C::IsCurrentBehemothCapstone()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "IsCurrentBehemothCapstone");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsCurrentBehemothCapstone", FnName));
 
 	Params::escalation_player_state_bpc_C_IsCurrentBehemothCapstone Parms{};
 
@@ -496,10 +442,8 @@ bool Uescalation_player_state_bpc_C::IsCurrentBehemothCapstone()
 
 void Uescalation_player_state_bpc_C::DoesCurrentEncounterIncludeContent(class FName ContentName, EEncounterDifficultyOptionType ContentType, bool* bReturnValue) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_state_bpc_C", "DoesCurrentEncounterIncludeContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoesCurrentEncounterIncludeContent", FnName));
 
 	Params::escalation_player_state_bpc_C_DoesCurrentEncounterIncludeContent Parms{};
 

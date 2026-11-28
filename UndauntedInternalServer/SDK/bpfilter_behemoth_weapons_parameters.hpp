@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "filter_data_struct_structs.hpp"
 #include "Engine_structs.hpp"
+#include "filter_data_struct_structs.hpp"
 #include "CoreUObject_structs.hpp"
 
 
@@ -26,8 +26,8 @@ public:
 	struct FHitResult                             Result;                                            // 0x0000(0x0098)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	bool                                          ReturnValue;                                       // 0x0098(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_99[0x7];                                       // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<EObjectTypeQuery>                      CollisionTypesToCheck;                             // 0x00A0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Ffilter_data_struct>            SpecificWeapons;                                   // 0x00B0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<EObjectTypeQuery>                      CollisionTypesToCheck;                             // 0x00A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct Ffilter_data_struct>            SpecificWeapons;                                   // 0x00B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          CallFunc_BreakHitResult_bBlockingHit;              // 0x00C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_BreakHitResult_bInitialOverlap;           // 0x00C1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_C2[0x2];                                       // 0x00C2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
@@ -56,7 +56,7 @@ public:
 	bool                                          CallFunc_ClassIsChildOf_ReturnValue;               // 0x0158(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_159[0x3];                                      // 0x0159(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x015C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Ffilter_data_struct>            K2Node_MakeArray_Array;                            // 0x0160(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Ffilter_data_struct>            K2Node_MakeArray_Array;                            // 0x0160(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Array_Contains_ReturnValue;               // 0x0170(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_171[0x7];                                      // 0x0171(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct Ffilter_data_struct                    CallFunc_Array_Get_Item;                           // 0x0178(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -64,7 +64,7 @@ public:
 	bool                                          CallFunc_MatchesType_OutputValue;                  // 0x018C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x018D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_18E[0x2];                                      // 0x018E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<EObjectTypeQuery>                      K2Node_MakeArray_Array_1;                          // 0x0190(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<EObjectTypeQuery>                      K2Node_MakeArray_Array_1;                          // 0x0190(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_bpfilter_behemoth_weapons_C_PassesFilter;
 

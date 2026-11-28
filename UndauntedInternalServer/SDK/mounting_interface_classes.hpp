@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass mounting_interface.mounting_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Imounting_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Imounting_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void AddMountingAttachmentButtonWidget(bool bManualAttachment, const struct FTransform& RelativeTransform, class UWidgetComponent** Widget);
 	void RemoveMountingWidget(class UWidgetComponent* Widget);

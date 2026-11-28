@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_category_level_C::ExecuteUbergraph_w_category_level(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_category_level_C", "ExecuteUbergraph_w_category_level");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_category_level_C", "ExecuteUbergraph_w_category_level", FuncInfo);
 
 	Params::w_category_level_C_ExecuteUbergraph_w_category_level Parms{};
 
@@ -41,10 +39,8 @@ void Uw_category_level_C::ExecuteUbergraph_w_category_level(int32 EntryPoint)
 
 void Uw_category_level_C::OnInitComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_category_level_C", "OnInitComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_category_level_C::OnInitComplete()
 
 void Uw_category_level_C::OnTriggerLevelIncreased()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_category_level_C", "OnTriggerLevelIncreased");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTriggerLevelIncreased", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_category_level_C::OnTriggerLevelIncreased()
 
 void Uw_category_level_C::OnTriggerProgressIncreased()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_category_level_C", "OnTriggerProgressIncreased");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTriggerProgressIncreased", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -86,10 +78,8 @@ void Uw_category_level_C::OnTriggerProgressIncreased()
 
 void Uw_category_level_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_category_level_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_category_level_C_Tick Parms{};
 
@@ -107,10 +97,8 @@ void Uw_category_level_C::Tick(const struct FGeometry& MyGeometry, float InDelta
 
 void Uw_category_level_C::OnLoaded_AD3157284021F306F3C379BF166C6866(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_category_level_C", "OnLoaded_AD3157284021F306F3C379BF166C6866");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_AD3157284021F306F3C379BF166C6866", FnName));
 
 	Params::w_category_level_C_OnLoaded_AD3157284021F306F3C379BF166C6866 Parms{};
 

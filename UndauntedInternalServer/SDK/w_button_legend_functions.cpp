@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_button_legend_C::ExecuteUbergraph_w_button_legend(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_C", "ExecuteUbergraph_w_button_legend");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_button_legend_C", "ExecuteUbergraph_w_button_legend", FuncInfo);
 
 	Params::w_button_legend_C_ExecuteUbergraph_w_button_legend Parms{};
 
@@ -39,14 +37,12 @@ void Uw_button_legend_C::ExecuteUbergraph_w_button_legend(int32 EntryPoint)
 // Function w_button_legend.w_button_legend_C.Update Button Hints
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FButtonLegendHint>& ButtonHints                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FButtonLegendHint>& ButtonHints                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_button_legend_C::Update_Button_Hints(const TArray<struct FButtonLegendHint>& ButtonHints)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_C", "Update Button Hints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Button Hints", FnName));
 
 	Params::w_button_legend_C_Update_Button_Hints Parms{};
 
@@ -63,10 +59,8 @@ void Uw_button_legend_C::Update_Button_Hints(const TArray<struct FButtonLegendHi
 
 void Uw_button_legend_C::Clear_Button(const struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_C", "Clear Button");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Clear Button", FnName));
 
 	Params::w_button_legend_C_Clear_Button Parms{};
 
@@ -84,10 +78,8 @@ void Uw_button_legend_C::Clear_Button(const struct FKey& Key)
 
 void Uw_button_legend_C::Add_Button(const struct FKey& Key, const class FText& Label)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_C", "Add Button");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Add Button", FnName));
 
 	Params::w_button_legend_C_Add_Button Parms{};
 
@@ -106,10 +98,8 @@ void Uw_button_legend_C::Add_Button(const struct FKey& Key, const class FText& L
 
 void Uw_button_legend_C::Set_Button_Enabled(const struct FKey& Key, bool IsEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_C", "Set Button Enabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Button Enabled", FnName));
 
 	Params::w_button_legend_C_Set_Button_Enabled Parms{};
 
@@ -128,10 +118,8 @@ void Uw_button_legend_C::Set_Button_Enabled(const struct FKey& Key, bool IsEnabl
 
 void Uw_button_legend_C::Set_Button_Visibility(const struct FKey& Key, bool IsVisible_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_C", "Set Button Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Button Visibility", FnName));
 
 	Params::w_button_legend_C_Set_Button_Visibility Parms{};
 
@@ -152,10 +140,8 @@ void Uw_button_legend_C::Set_Button_Visibility(const struct FKey& Key, bool IsVi
 
 void Uw_button_legend_C::Get_Button_Hint_from_Box(const struct FKey& Key, class UPanelWidget* Panel, class UButtonLegendHintWidget** ButtonHint, bool* Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_C", "Get Button Hint from Box");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Button Hint from Box", FnName));
 
 	Params::w_button_legend_C_Get_Button_Hint_from_Box Parms{};
 
@@ -181,10 +167,8 @@ void Uw_button_legend_C::Get_Button_Hint_from_Box(const struct FKey& Key, class 
 
 void Uw_button_legend_C::Get_Button_Hint(const struct FKey& Key, class UButtonLegendHintWidget** Button_Hint, bool* Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_legend_C", "Get Button Hint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Button Hint", FnName));
 
 	Params::w_button_legend_C_Get_Button_Hint Parms{};
 

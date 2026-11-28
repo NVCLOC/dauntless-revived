@@ -17,19 +17,17 @@
 SDK_NAMESPACE_START
 
 // Function game_mode_helpers.game_mode_helpers_C.GetAllIslandPlayerStarts
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName                             OptionalGroupName                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class APlayerStart*>*            PlayerStarts                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class APlayerStart*>*            PlayerStarts                                           (Parm, OutParm, ZeroConstructor)
 
 void Ugame_mode_helpers_C::GetAllIslandPlayerStarts(class UObject* WorldContextObject, class FName OptionalGroupName, class UObject* __WorldContext, TArray<class APlayerStart*>* PlayerStarts)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("game_mode_helpers_C", "GetAllIslandPlayerStarts");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "game_mode_helpers_C", "GetAllIslandPlayerStarts", FuncInfo);
 
 	Params::game_mode_helpers_C_GetAllIslandPlayerStarts Parms{};
 
@@ -53,10 +51,8 @@ void Ugame_mode_helpers_C::GetAllIslandPlayerStarts(class UObject* WorldContextO
 
 void Ugame_mode_helpers_C::FindPlayerStartForPlayer(class APlayerState* PlayerState, class UObject* __WorldContext, class APlayerStart** PlayerStart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("game_mode_helpers_C", "FindPlayerStartForPlayer");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "game_mode_helpers_C", "FindPlayerStartForPlayer", FuncInfo);
 
 	Params::game_mode_helpers_C_FindPlayerStartForPlayer Parms{};
 

@@ -11,17 +11,17 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
+#include "dp_weapon_attach_states_enum_structs.hpp"
 #include "Archon_structs.hpp"
+#include "player_aim_request_structs.hpp"
 #include "dp_weapon_hand_enum_structs.hpp"
+#include "Struct_ElementToParticleSystem_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
-#include "reticle_type_structs.hpp"
-#include "Struct_ElementToParticleSystem_structs.hpp"
-#include "dp_weapon_attach_states_enum_structs.hpp"
-#include "player_aim_request_structs.hpp"
 #include "dp_shooting_override_entry_structs.hpp"
 #include "BP_BaseArchonWeapon_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "reticle_type_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -58,13 +58,13 @@ public:
 	float                                         DamageScaleAtMaxDistance;                          // 0x12FC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         LReloadStartTime;                                  // 0x1300(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1304[0x4];                                     // 0x1304(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class FString, float>                    LookAtAlpha;                                       // 0x1308(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<class FString, float>                    LookAtAlpha;                                       // 0x1308(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct FTimerHandle                           LShootIdleTimer;                                   // 0x1358(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 	class USkeletalMeshComponent*                 PlayerSkeletalMeshComponent;                       // 0x1360(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<class FString, float>                    ShootingLookAtAlpha;                               // 0x1368(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<class FString, float>                    ShootingLookAtAlpha;                               // 0x1368(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          LDebug_0;                                          // 0x13B8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_13B9[0x7];                                     // 0x13B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<ECellType>                             WeaponPartData;                                    // 0x13C0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<ECellType>                             WeaponPartData;                                    // 0x13C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class FName                                   PowerRowId;                                        // 0x13D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Reload_BehemothHit;                                // 0x13D8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_13D9[0x7];                                     // 0x13D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -78,19 +78,19 @@ public:
 	uint8                                         Pad_14A1[0x3];                                     // 0x14A1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FHitResult                             ReticleHitResult;                                  // 0x14A4(0x0098)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	uint8                                         Pad_153C[0x4];                                     // 0x153C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FStruct_ElementToParticleSystem> TracerLocalFire;                                  // 0x1540(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToParticleSystem> TracerClientFire;                                 // 0x1550(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToParticleSystem> TracerPoints;                                     // 0x1560(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToParticleSystem> MuzzleFlash;                                      // 0x1570(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToParticleSystem> TracerLocalFire;                                  // 0x1540(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FStruct_ElementToParticleSystem> TracerClientFire;                                 // 0x1550(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FStruct_ElementToParticleSystem> TracerPoints;                                     // 0x1560(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FStruct_ElementToParticleSystem> MuzzleFlash;                                      // 0x1570(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UInputComponent*                        LInputComponent;                                   // 0x1580(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           LInputActionsToIgnore;                             // 0x1588(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class FName>                           LInputActionsToIgnore;                             // 0x1588(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class Uplayer_eventdispatcher_bpc_C*          PlayerEventDispatcher;                             // 0x1598(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	Edp_weapon_hand_enum                          GunHand;                                           // 0x15A0(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_15A1[0x7];                                     // 0x15A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AArchonBuff*                            ActiveEmpoweredBuff;                               // 0x15A8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          EnableReticle;                                     // 0x15B0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_15B1[0x7];                                     // 0x15B1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FStruct_ElementToParticleSystem> BulletImpacts;                                    // 0x15B8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToParticleSystem> BulletImpacts;                                    // 0x15B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	EArchonElementType                            ElementalType;                                     // 0x15C8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          LIsStaggering;                                     // 0x15C9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_15CA[0x6];                                     // 0x15CA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
@@ -122,18 +122,18 @@ public:
 	class Adp_part_tracker_buff_C*                PartTrackerBuff;                                   // 0x16B8(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ReloadWindowOpen;                                  // 0x16C0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_16C1[0x7];                                     // 0x16C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<bool>                                  PartEqupped;                                       // 0x16C8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<bool>                                  PartEqupped;                                       // 0x16C8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	int32                                         RECEIVER_INDEX;                                    // 0x16D8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         GRIP_INDEX;                                        // 0x16DC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         BARREL_INDEX;                                      // 0x16E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_16E4[0x4];                                     // 0x16E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         DefaultWeaponParts;                                // 0x16E8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<int32>                                 WeaponSlotIndexInLoadout;                          // 0x16F8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class FString>                         DefaultWeaponParts;                                // 0x16E8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<int32>                                 WeaponSlotIndexInLoadout;                          // 0x16F8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          EmpoweredReloadStart;                              // 0x1708(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          EnableUpdatePosableMesh;                           // 0x1709(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
 	uint8                                         Pad_170A[0x6];                                     // 0x170A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UAkAudioEventBase*                      OOO_Audio;                                         // 0x1710(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToParticleSystem> ElementalImpact;                                  // 0x1718(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToParticleSystem> ElementalImpact;                                  // 0x1718(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	float                                         Character_Weapon_DP_Specific_RTPC;                 // 0x1728(0x0004)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          DamageDealtAudio;                                  // 0x172C(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_172D[0x3];                                     // 0x172D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -144,10 +144,10 @@ public:
 	float                                         PassivePercentRangeIncrease;                       // 0x1748(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_174C[0x4];                                     // 0x174C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TMulticastInlineDelegate<void()>              OnRepeaterAbilityUsed;                             // 0x1750(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TArray<struct Fdp_shooting_override_entry>    ClientShootingOverrides;                           // 0x1760(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fdp_shooting_override_entry>    ClientShootingOverrides;                           // 0x1760(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UClass*                                 BuffToApplyWhenEmpowered;                          // 0x1770(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<class FString, class UAkAudioBank*>      DPBarrelAudioBankLoadingDict;                      // 0x1778(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
-	TMap<class FString, class UAkAudioBank*>      DPWeaponPartAudioBankLoadingDict;                  // 0x17C8(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<class FString, class UAkAudioBank*>      DPBarrelAudioBankLoadingDict;                      // 0x1778(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TMap<class FString, class UAkAudioBank*>      DPWeaponPartAudioBankLoadingDict;                  // 0x17C8(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          L_ShowVFX;                                         // 0x1818(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          ShowToBehemothVFXThisReload;                       // 0x1819(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_181A[0x6];                                     // 0x181A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])

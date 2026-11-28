@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aescalation_vent_platform_bp_C::ExecuteUbergraph_escalation_vent_platform_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_vent_platform_bp_C", "ExecuteUbergraph_escalation_vent_platform_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_vent_platform_bp_C", "ExecuteUbergraph_escalation_vent_platform_bp", FuncInfo);
 
 	Params::escalation_vent_platform_bp_C_ExecuteUbergraph_escalation_vent_platform_bp Parms{};
 
@@ -43,10 +41,8 @@ void Aescalation_vent_platform_bp_C::ExecuteUbergraph_escalation_vent_platform_b
 
 void Aescalation_vent_platform_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_vent_platform_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::escalation_vent_platform_bp_C_ReceiveTick Parms{};
 
@@ -63,10 +59,8 @@ void Aescalation_vent_platform_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Aescalation_vent_platform_bp_C::ReceiveActorBeginOverlap(class AActor* OtherActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_vent_platform_bp_C", "ReceiveActorBeginOverlap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveActorBeginOverlap", FnName));
 
 	Params::escalation_vent_platform_bp_C_ReceiveActorBeginOverlap Parms{};
 
@@ -81,10 +75,8 @@ void Aescalation_vent_platform_bp_C::ReceiveActorBeginOverlap(class AActor* Othe
 
 void Aescalation_vent_platform_bp_C::HandleOnRep_VentActive()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_vent_platform_bp_C", "HandleOnRep_VentActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleOnRep_VentActive", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void Aescalation_vent_platform_bp_C::HandleOnRep_VentActive()
 
 void Aescalation_vent_platform_bp_C::ActivatePlatform(class APlayerController* PlayerController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_vent_platform_bp_C", "ActivatePlatform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePlatform", FnName));
 
 	Params::escalation_vent_platform_bp_C_ActivatePlatform Parms{};
 
@@ -115,10 +105,8 @@ void Aescalation_vent_platform_bp_C::ActivatePlatform(class APlayerController* P
 
 void Aescalation_vent_platform_bp_C::Timeline_0__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_vent_platform_bp_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -129,26 +117,22 @@ void Aescalation_vent_platform_bp_C::Timeline_0__UpdateFunc()
 
 void Aescalation_vent_platform_bp_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_vent_platform_bp_C", "Timeline_0__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function escalation_vent_platform_bp.escalation_vent_platform_bp_C.Allow Player to Use Vent
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class APlayerController*                PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Aescalation_vent_platform_bp_C::Allow_Player_to_Use_Vent(class APlayerController* PlayerController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_vent_platform_bp_C", "Allow Player to Use Vent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Allow Player to Use Vent", FnName));
 
 	Params::escalation_vent_platform_bp_C_Allow_Player_to_Use_Vent Parms{};
 

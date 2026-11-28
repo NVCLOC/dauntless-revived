@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubpw_hud_quickslot_item_C::ExecuteUbergraph_bpw_hud_quickslot_item(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "ExecuteUbergraph_bpw_hud_quickslot_item");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bpw_hud_quickslot_item_C", "ExecuteUbergraph_bpw_hud_quickslot_item", FuncInfo);
 
 	Params::bpw_hud_quickslot_item_C_ExecuteUbergraph_bpw_hud_quickslot_item Parms{};
 
@@ -44,10 +42,8 @@ void Ubpw_hud_quickslot_item_C::ExecuteUbergraph_bpw_hud_quickslot_item(int32 En
 
 void Ubpw_hud_quickslot_item_C::PlayerRevived(class AActor* Reviver, class AActor* ActorWhoWasRevived)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "PlayerRevived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerRevived", FnName));
 
 	Params::bpw_hud_quickslot_item_C_PlayerRevived Parms{};
 
@@ -65,10 +61,8 @@ void Ubpw_hud_quickslot_item_C::PlayerRevived(class AActor* Reviver, class AActo
 
 void Ubpw_hud_quickslot_item_C::PlayerKnockedout(TScriptInterface<class Iplayer_controller_interface_C> Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "PlayerKnockedout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerKnockedout", FnName));
 
 	Params::bpw_hud_quickslot_item_C_PlayerKnockedout Parms{};
 
@@ -83,10 +77,8 @@ void Ubpw_hud_quickslot_item_C::PlayerKnockedout(TScriptInterface<class Iplayer_
 
 void Ubpw_hud_quickslot_item_C::EndQuickslotAnimationTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "EndQuickslotAnimationTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndQuickslotAnimationTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void Ubpw_hud_quickslot_item_C::EndQuickslotAnimationTimer()
 
 void Ubpw_hud_quickslot_item_C::Event_Handle_Cannot_Use()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "Event Handle Cannot Use");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event Handle Cannot Use", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Ubpw_hud_quickslot_item_C::Event_Handle_Cannot_Use()
 
 void Ubpw_hud_quickslot_item_C::Clear_Item_Icon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "Clear Item Icon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Clear Item Icon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void Ubpw_hud_quickslot_item_C::Clear_Item_Icon()
 
 void Ubpw_hud_quickslot_item_C::Load_Item_Icon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "Load Item Icon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Load Item Icon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -142,10 +128,8 @@ void Ubpw_hud_quickslot_item_C::Load_Item_Icon()
 
 void Ubpw_hud_quickslot_item_C::Update_Quick_Item_ID(const class FString& ItemId_0, int32 AmountRemaining_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "Update Quick Item ID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Quick Item ID", FnName));
 
 	Params::bpw_hud_quickslot_item_C_Update_Quick_Item_ID Parms{};
 
@@ -164,10 +148,8 @@ void Ubpw_hud_quickslot_item_C::Update_Quick_Item_ID(const class FString& ItemId
 
 void Ubpw_hud_quickslot_item_C::Loadout_UpdateIcon_ByID_WithCount(const class FString& ItemId_0, int32 AmoutRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "Loadout_UpdateIcon_ByID_WithCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Loadout_UpdateIcon_ByID_WithCount", FnName));
 
 	Params::bpw_hud_quickslot_item_C_Loadout_UpdateIcon_ByID_WithCount Parms{};
 
@@ -183,10 +165,8 @@ void Ubpw_hud_quickslot_item_C::Loadout_UpdateIcon_ByID_WithCount(const class FS
 
 void Ubpw_hud_quickslot_item_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -199,10 +179,8 @@ void Ubpw_hud_quickslot_item_C::Construct()
 
 void Ubpw_hud_quickslot_item_C::Loadout_UpdateIcon_ByID(const class FString& ItemId_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "Loadout_UpdateIcon_ByID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Loadout_UpdateIcon_ByID", FnName));
 
 	Params::bpw_hud_quickslot_item_C_Loadout_UpdateIcon_ByID Parms{};
 
@@ -217,10 +195,8 @@ void Ubpw_hud_quickslot_item_C::Loadout_UpdateIcon_ByID(const class FString& Ite
 
 void Ubpw_hud_quickslot_item_C::UpdateItem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "UpdateItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateItem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -231,10 +207,8 @@ void Ubpw_hud_quickslot_item_C::UpdateItem()
 
 void Ubpw_hud_quickslot_item_C::Update_From_Loadout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "Update From Loadout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update From Loadout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -247,10 +221,8 @@ void Ubpw_hud_quickslot_item_C::Update_From_Loadout()
 
 void Ubpw_hud_quickslot_item_C::OnLoaded_DB9D936A4AB5C6EB912797AF4EC44451(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "OnLoaded_DB9D936A4AB5C6EB912797AF4EC44451");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_DB9D936A4AB5C6EB912797AF4EC44451", FnName));
 
 	Params::bpw_hud_quickslot_item_C_OnLoaded_DB9D936A4AB5C6EB912797AF4EC44451 Parms{};
 
@@ -265,10 +237,8 @@ void Ubpw_hud_quickslot_item_C::OnLoaded_DB9D936A4AB5C6EB912797AF4EC44451(class 
 
 void Ubpw_hud_quickslot_item_C::Hide()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "Hide");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -281,10 +251,8 @@ void Ubpw_hud_quickslot_item_C::Hide()
 
 class FText Ubpw_hud_quickslot_item_C::GetCount_Text()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "GetCount_Text");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCount_Text", FnName));
 
 	Params::bpw_hud_quickslot_item_C_GetCount_Text Parms{};
 
@@ -301,10 +269,8 @@ class FText Ubpw_hud_quickslot_item_C::GetCount_Text()
 
 void Ubpw_hud_quickslot_item_C::GetItem(class UArchonInventoryItem_QuickItem** FoundItem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "GetItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetItem", FnName));
 
 	Params::bpw_hud_quickslot_item_C_GetItem Parms{};
 
@@ -320,10 +286,8 @@ void Ubpw_hud_quickslot_item_C::GetItem(class UArchonInventoryItem_QuickItem** F
 
 void Ubpw_hud_quickslot_item_C::SetIcon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "SetIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIcon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -336,10 +300,8 @@ void Ubpw_hud_quickslot_item_C::SetIcon()
 
 ESlateVisibility Ubpw_hud_quickslot_item_C::Get_Icon_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "Get Icon Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Icon Visibility", FnName));
 
 	Params::bpw_hud_quickslot_item_C_Get_Icon_Visibility Parms{};
 
@@ -356,10 +318,8 @@ ESlateVisibility Ubpw_hud_quickslot_item_C::Get_Icon_Visibility()
 
 ESlateVisibility Ubpw_hud_quickslot_item_C::GetCount_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "GetCount_Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCount_Visibility", FnName));
 
 	Params::bpw_hud_quickslot_item_C_GetCount_Visibility Parms{};
 
@@ -376,10 +336,8 @@ ESlateVisibility Ubpw_hud_quickslot_item_C::GetCount_Visibility()
 
 void Ubpw_hud_quickslot_item_C::GetRemainingUses(int32* RemainingUses)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "GetRemainingUses");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRemainingUses", FnName));
 
 	Params::bpw_hud_quickslot_item_C_GetRemainingUses Parms{};
 
@@ -397,10 +355,8 @@ void Ubpw_hud_quickslot_item_C::GetRemainingUses(int32* RemainingUses)
 
 class FText Ubpw_hud_quickslot_item_C::GetCountIndicator_Text()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "GetCountIndicator_Text");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCountIndicator_Text", FnName));
 
 	Params::bpw_hud_quickslot_item_C_GetCountIndicator_Text Parms{};
 
@@ -415,10 +371,8 @@ class FText Ubpw_hud_quickslot_item_C::GetCountIndicator_Text()
 
 void Ubpw_hud_quickslot_item_C::UpdateVisuals()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "UpdateVisuals");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateVisuals", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -429,10 +383,8 @@ void Ubpw_hud_quickslot_item_C::UpdateVisuals()
 
 void Ubpw_hud_quickslot_item_C::ChangeLoadoutImage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_item_C", "ChangeLoadoutImage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChangeLoadoutImage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

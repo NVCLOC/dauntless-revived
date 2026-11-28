@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
+#include "CoreUObject_structs.hpp"
+#include "behemoth_requirement_struct_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "Archon_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "behemoth_requirement_struct_structs.hpp"
 #include "behemoth_requirement_result_structs.hpp"
 
 
@@ -34,7 +34,7 @@ public:
 	bool                                          DebugSphereVisibility;                             // 0x005C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_5D[0x3];                                       // 0x005D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   OverrideDamageRowName;                             // 0x0060(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UClass*>                         OverrideBuffsToApply;                              // 0x0068(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UClass*>                         OverrideBuffsToApply;                              // 0x0068(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct Fbehemoth_requirement_struct           BehemothRequirements;                              // 0x0078(0x0140)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	ERelativeTransformSpace                       OffsetSpace;                                       // 0x01B8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ManuallySetParticleScale;                          // 0x01B9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)

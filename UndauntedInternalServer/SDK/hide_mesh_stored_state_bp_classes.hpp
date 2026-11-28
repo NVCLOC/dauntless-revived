@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 class Uhide_mesh_stored_state_bp_C final : public UObject
 {
 public:
-	TMap<class USceneComponent*, bool>            HiddenStateMap;                                    // 0x0028(0x0050)(Edit, BlueprintVisible, ContainsInstancedReference, ExposeOnSpawn)
+	TMap<class USceneComponent*, bool>            HiddenStateMap;                                    // 0x0028(0x0050)(Edit, BlueprintVisible, ZeroConstructor, ContainsInstancedReference, ExposeOnSpawn)
 
 public:
 	static class UClass* StaticClass()

@@ -11,11 +11,11 @@
 #include "Basic.hpp"
 
 #include "loot_condition_type_structs.hpp"
-#include "mesh_swap_interaction_bp_classes.hpp"
-#include "gatherable_interaction_buff_structs.hpp"
-#include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "Engine_structs.hpp"
+#include "gatherable_interaction_buff_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "mesh_swap_interaction_bp_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -30,7 +30,7 @@ public:
 	class UParticleSystemComponent*               PersistentVFX;                                     // 0x0330(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class UWidgetComponent*                       HighlightUIWidget;                                 // 0x0338(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class FString                                 GrantItemId;                                       // 0x0340(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ExposeOnSpawn, HasGetValueTypeHash)
-	TArray<struct Fgatherable_interaction_buff>   AbilitiesToGiveOnInteract;                         // 0x0350(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fgatherable_interaction_buff>   AbilitiesToGiveOnInteract;                         // 0x0350(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UMaterialInstanceDynamic*               Mid_0;                                             // 0x0360(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FGuid                                  SpawnNodeTrackingID;                               // 0x0368(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAkAudioEventBase*                      PickupSound;                                       // 0x0378(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

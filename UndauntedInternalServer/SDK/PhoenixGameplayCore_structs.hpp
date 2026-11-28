@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "GameplayTags_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "PhoenixAnimationCore_structs.hpp"
+#include "GameplayTags_structs.hpp"
 #include "Engine_structs.hpp"
 
 
@@ -79,6 +79,29 @@ public:
 };
 DUMPER7_ASSERTS_FPhxGameplayActionSetEntry;
 
+// ScriptStruct PhoenixGameplayCore.PhxMoveAndDoAlignmentAxisLimits
+// 0x000C (0x000C - 0x0000)
+struct FPhxMoveAndDoAlignmentAxisLimits final
+{
+public:
+	float                                         MaxAlignmentOffset;                                // 0x0000(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bHasSeparateMaxNegativeAlignmentOffset;            // 0x0004(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_5[0x3];                                        // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         MaxNegativeAlignmentOffset;                        // 0x0008(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxMoveAndDoAlignmentAxisLimits;
+
+// ScriptStruct PhoenixGameplayCore.PhxMoveAndDoRotationAlignmentLimits
+// 0x0024 (0x0024 - 0x0000)
+struct FPhxMoveAndDoRotationAlignmentLimits final
+{
+public:
+	struct FPhxMoveAndDoAlignmentAxisLimits       Pitch;                                             // 0x0000(0x000C)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	struct FPhxMoveAndDoAlignmentAxisLimits       Yaw;                                               // 0x000C(0x000C)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+	struct FPhxMoveAndDoAlignmentAxisLimits       Roll;                                              // 0x0018(0x000C)(Edit, NoDestructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxMoveAndDoRotationAlignmentLimits;
+
 // ScriptStruct PhoenixGameplayCore.PhxLevelInstanceLoadingParticipant
 // 0x0010 (0x0010 - 0x0000)
 struct FPhxLevelInstanceLoadingParticipant final
@@ -98,35 +121,6 @@ public:
 };
 DUMPER7_ASSERTS_FPhxMoveAndDoMovementPathWaypoint;
 
-// ScriptStruct PhoenixGameplayCore.PhxMoveAndDoGameplayActionDescription
-// 0x001C (0x001C - 0x0000)
-struct FPhxMoveAndDoGameplayActionDescription final
-{
-public:
-	float                                         AcceptanceRadius;                                  // 0x0000(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bAddAgentRadiusToAcceptanceRadius;                 // 0x0004(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_5[0x3];                                        // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         AcceptanceAngle;                                   // 0x0008(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         MaxMovementTime;                                   // 0x000C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bFollowMovingTarget;                               // 0x0010(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_11[0x3];                                       // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         RotationAlignmentChannelFlags;                     // 0x0014(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         LocationAlignmentChannelFlags;                     // 0x0018(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxMoveAndDoGameplayActionDescription;
-
-// ScriptStruct PhoenixGameplayCore.PhxMoveAndDoAlignmentAxisLimits
-// 0x000C (0x000C - 0x0000)
-struct FPhxMoveAndDoAlignmentAxisLimits final
-{
-public:
-	float                                         MaxAlignmentOffset;                                // 0x0000(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bHasSeparateMaxNegativeAlignmentOffset;            // 0x0004(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_5[0x3];                                        // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         MaxNegativeAlignmentOffset;                        // 0x0008(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxMoveAndDoAlignmentAxisLimits;
-
 // ScriptStruct PhoenixGameplayCore.PhxMoveAndDoLocationAlignmentLimits
 // 0x0024 (0x0024 - 0x0000)
 struct FPhxMoveAndDoLocationAlignmentLimits final
@@ -137,17 +131,6 @@ public:
 	struct FPhxMoveAndDoAlignmentAxisLimits       Z;                                                 // 0x0018(0x000C)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FPhxMoveAndDoLocationAlignmentLimits;
-
-// ScriptStruct PhoenixGameplayCore.PhxMoveAndDoRotationAlignmentLimits
-// 0x0024 (0x0024 - 0x0000)
-struct FPhxMoveAndDoRotationAlignmentLimits final
-{
-public:
-	struct FPhxMoveAndDoAlignmentAxisLimits       Pitch;                                             // 0x0000(0x000C)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	struct FPhxMoveAndDoAlignmentAxisLimits       Yaw;                                               // 0x000C(0x000C)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-	struct FPhxMoveAndDoAlignmentAxisLimits       Roll;                                              // 0x0018(0x000C)(Edit, NoDestructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPhxMoveAndDoRotationAlignmentLimits;
 
 // ScriptStruct PhoenixGameplayCore.PhxMoveAndDoMovementMontage
 // 0x00F8 (0x0110 - 0x0018)
@@ -168,6 +151,23 @@ public:
 	uint8                                         Pad_10C[0x4];                                      // 0x010C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FPhxMoveAndDoMovementMontage;
+
+// ScriptStruct PhoenixGameplayCore.PhxMoveAndDoGameplayActionDescription
+// 0x001C (0x001C - 0x0000)
+struct FPhxMoveAndDoGameplayActionDescription final
+{
+public:
+	float                                         AcceptanceRadius;                                  // 0x0000(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bAddAgentRadiusToAcceptanceRadius;                 // 0x0004(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_5[0x3];                                        // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         AcceptanceAngle;                                   // 0x0008(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         MaxMovementTime;                                   // 0x000C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bFollowMovingTarget;                               // 0x0010(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_11[0x3];                                       // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         RotationAlignmentChannelFlags;                     // 0x0014(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         LocationAlignmentChannelFlags;                     // 0x0018(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPhxMoveAndDoGameplayActionDescription;
 
 // ScriptStruct PhoenixGameplayCore.PhxMoveAndDoTarget
 // 0x0048 (0x0048 - 0x0000)
@@ -224,7 +224,7 @@ struct FPhxPawnDynamicBehaviorTreeInfo final
 {
 public:
 	class UBehaviorTree*                          BehaviorTree;                                      // 0x0000(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FPhxPawnBehaviorDynamicSubTreeInfo> DynamicSubTrees;                               // 0x0008(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FPhxPawnBehaviorDynamicSubTreeInfo> DynamicSubTrees;                               // 0x0008(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FPhxPawnDynamicBehaviorTreeInfo;
 

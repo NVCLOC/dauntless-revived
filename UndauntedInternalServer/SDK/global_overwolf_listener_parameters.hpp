@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "rankings_enum_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -201,7 +201,7 @@ public:
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetOverwolfInfoTeammateLocation_InfoName; // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_GetOverwolfInfoTeammateLocation_CaregoryName; // 0x0018(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class FString>                         CallFunc_GetOverwolfInfoTeammateLocation_Result;   // 0x0028(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         CallFunc_GetOverwolfInfoTeammateLocation_Result;   // 0x0028(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_GetOverwolfInfoTeammateLocation_ReturnValue; // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_39[0x7];                                       // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Array_Get_Item;                           // 0x0040(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -223,7 +223,7 @@ public:
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetOverwolfInfoTeam_InfoName;             // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct FArchonOverwolfTeamPlayerTuple> CallFunc_GetOverwolfInfoTeam_Result;               // 0x0018(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FArchonOverwolfTeamPlayerTuple> CallFunc_GetOverwolfInfoTeam_Result;               // 0x0018(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_GetOverwolfInfoTeam_ReturnValue;          // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_29[0x7];                                       // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FArchonOverwolfTeamPlayerTuple         CallFunc_Array_Get_Item;                           // 0x0030(0x0020)()

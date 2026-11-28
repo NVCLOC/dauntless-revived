@@ -10,22 +10,22 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass player_escalation_bpc.player_escalation_bpc_C
-// 0x0020 (0x02F0 - 0x02D0)
+// 0x0020 (0x02B0 - 0x0290)
 class Uplayer_escalation_bpc_C final : public UPlayerEscalationComponent
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class Uescalation_sequence_marker_bpc_C*      CurrentSequenceMarker;                             // 0x02D8(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class Uescalation_sequence_marker_bpc_C*      SequenceBegin;                                     // 0x02E0(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class Uescalation_sequence_marker_bpc_C*      SequenceEnd;                                       // 0x02E8(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0290(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class Uescalation_sequence_marker_bpc_C*      CurrentSequenceMarker;                             // 0x0298(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class Uescalation_sequence_marker_bpc_C*      SequenceBegin;                                     // 0x02A0(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class Uescalation_sequence_marker_bpc_C*      SequenceEnd;                                       // 0x02A8(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_player_escalation_bpc(int32 EntryPoint);

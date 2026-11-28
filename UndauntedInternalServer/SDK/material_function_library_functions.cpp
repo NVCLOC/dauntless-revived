@@ -29,10 +29,8 @@ SDK_NAMESPACE_START
 
 void Umaterial_function_library_C::GetArmourPropertiesFromSkeletalMesh(class USkeletalMesh* SkeletalMesh, class UObject* __WorldContext, TSoftObjectPtr<class UTexture2D>* CutMaskAssetID, bool* HideBrows, bool* HideEyes, bool* HideFacialHair, bool* HairHair)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "GetArmourPropertiesFromSkeletalMesh");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "GetArmourPropertiesFromSkeletalMesh", FuncInfo);
 
 	Params::material_function_library_C_GetArmourPropertiesFromSkeletalMesh Parms{};
 
@@ -71,10 +69,8 @@ void Umaterial_function_library_C::GetArmourPropertiesFromSkeletalMesh(class USk
 
 void Umaterial_function_library_C::SetHelmVisibility(class AArchonArmor* Helm_Part, const class FString& HelmHiding, class UTexture2D* CutMask, bool IsPaperdoll, const class FString& ItemId, class USkeletalMesh* HelmSkelMeshForNPCs, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "SetHelmVisibility");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "SetHelmVisibility", FuncInfo);
 
 	Params::material_function_library_C_SetHelmVisibility Parms{};
 
@@ -100,10 +96,8 @@ void Umaterial_function_library_C::SetHelmVisibility(class AArchonArmor* Helm_Pa
 
 void Umaterial_function_library_C::GetHelmCutmask(ECharacterBodyType BodyType, class AArchonArmorSetItem* HelmMesh, class UObject* __WorldContext, TSoftObjectPtr<class UTexture2D>* cutmaskID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "GetHelmCutmask");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "GetHelmCutmask", FuncInfo);
 
 	Params::material_function_library_C_GetHelmCutmask Parms{};
 
@@ -126,10 +120,8 @@ void Umaterial_function_library_C::GetHelmCutmask(ECharacterBodyType BodyType, c
 
 void Umaterial_function_library_C::ResetBeardHelmMorphs(class USkeletalMeshComponent* skel_mesh_comp, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "ResetBeardHelmMorphs");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "ResetBeardHelmMorphs", FuncInfo);
 
 	Params::material_function_library_C_ResetBeardHelmMorphs Parms{};
 
@@ -151,10 +143,8 @@ void Umaterial_function_library_C::ResetBeardHelmMorphs(class USkeletalMeshCompo
 
 void Umaterial_function_library_C::QueryBeardVisibleWithHelm(const class FString& Helm_Display_Name, class UObject* __WorldContext, bool* IsVisible, bool* hasChinstrap, class FString* Passthrough_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "QueryBeardVisibleWithHelm");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "QueryBeardVisibleWithHelm", FuncInfo);
 
 	Params::material_function_library_C_QueryBeardVisibleWithHelm Parms{};
 
@@ -183,10 +173,8 @@ void Umaterial_function_library_C::QueryBeardVisibleWithHelm(const class FString
 
 void Umaterial_function_library_C::MorphableBeard(class USkinnedMeshComponent* beard_component, class UObject* __WorldContext, bool* is_morphable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "MorphableBeard");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "MorphableBeard", FuncInfo);
 
 	Params::material_function_library_C_MorphableBeard Parms{};
 
@@ -203,17 +191,15 @@ void Umaterial_function_library_C::MorphableBeard(class USkinnedMeshComponent* b
 // Function material_function_library.material_function_library_C.HideSkinUnderArmourBase
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UTexture2D*                       CutMask                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // EArmorType                              ArmourType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Umaterial_function_library_C::HideSkinUnderArmourBase(TArray<class UMaterialInstanceDynamic*>& SkinDynamicMats, class UTexture2D* CutMask, EArmorType ArmourType, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "HideSkinUnderArmourBase");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "HideSkinUnderArmourBase", FuncInfo);
 
 	Params::material_function_library_C_HideSkinUnderArmourBase Parms{};
 
@@ -237,10 +223,8 @@ void Umaterial_function_library_C::HideSkinUnderArmourBase(TArray<class UMateria
 
 void Umaterial_function_library_C::GetArmourTypeFromSkeletalMesh(class USkeletalMesh* Skeletal_Mesh, class UObject* __WorldContext, EArmorType* Armour_Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "GetArmourTypeFromSkeletalMesh");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "GetArmourTypeFromSkeletalMesh", FuncInfo);
 
 	Params::material_function_library_C_GetArmourTypeFromSkeletalMesh Parms{};
 
@@ -255,7 +239,7 @@ void Umaterial_function_library_C::GetArmourTypeFromSkeletalMesh(class USkeletal
 
 
 // Function material_function_library.material_function_library_C.ReplaceAndReturnAllMeshMaterials
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UMaterialInterface*               NewMaterial                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -263,15 +247,13 @@ void Umaterial_function_library_C::GetArmourTypeFromSkeletalMesh(class USkeletal
 // bool                                    Weapon                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // bool                                    Body                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class USkeletalMeshComponent*>*  MeshComponents                                         (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<class UMaterialInterface*>*      Materials                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class USkeletalMeshComponent*>*  MeshComponents                                         (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
+// TArray<class UMaterialInterface*>*      Materials                                              (Parm, OutParm, ZeroConstructor)
 
 void Umaterial_function_library_C::ReplaceAndReturnAllMeshMaterials(class AActor* Actor, class UMaterialInterface* NewMaterial, bool Armour, bool Weapon, bool Body, class UObject* __WorldContext, TArray<class USkeletalMeshComponent*>* MeshComponents, TArray<class UMaterialInterface*>* Materials)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "ReplaceAndReturnAllMeshMaterials");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "ReplaceAndReturnAllMeshMaterials", FuncInfo);
 
 	Params::material_function_library_C_ReplaceAndReturnAllMeshMaterials Parms{};
 
@@ -293,18 +275,16 @@ void Umaterial_function_library_C::ReplaceAndReturnAllMeshMaterials(class AActor
 
 
 // Function material_function_library.material_function_library_C.ApplyMaterialsToMeshesInOrder
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class USkeletalMeshComponent*>&  Meshes                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<class UMaterialInterface*>&      Materials                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class USkeletalMeshComponent*>&  Meshes                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+// TArray<class UMaterialInterface*>&      Materials                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Umaterial_function_library_C::ApplyMaterialsToMeshesInOrder(TArray<class USkeletalMeshComponent*>& Meshes, TArray<class UMaterialInterface*>& Materials, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "ApplyMaterialsToMeshesInOrder");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "ApplyMaterialsToMeshesInOrder", FuncInfo);
 
 	Params::material_function_library_C_ApplyMaterialsToMeshesInOrder Parms{};
 
@@ -320,23 +300,21 @@ void Umaterial_function_library_C::ApplyMaterialsToMeshesInOrder(TArray<class US
 
 
 // Function material_function_library.material_function_library_C.SetArmourHiding
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonArmor*                     helm_piece                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AArchonArmor*                     chest_piece                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AArchonArmor*                     legs_piece                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AArchonArmor*                     arms_piece                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UMaterialInstanceDynamic*>&DynamicHelmMaterials                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<class UMaterialInstanceDynamic*>&DynamicChestMaterials                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<class UMaterialInstanceDynamic*>&DynamicLegMaterials                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>&DynamicHelmMaterials                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<class UMaterialInstanceDynamic*>&DynamicChestMaterials                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<class UMaterialInstanceDynamic*>&DynamicLegMaterials                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Umaterial_function_library_C::SetArmourHiding(class AArchonArmor* helm_piece, class AArchonArmor* chest_piece, class AArchonArmor* legs_piece, class AArchonArmor* arms_piece, TArray<class UMaterialInstanceDynamic*>& DynamicHelmMaterials, TArray<class UMaterialInstanceDynamic*>& DynamicChestMaterials, TArray<class UMaterialInstanceDynamic*>& DynamicLegMaterials, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "SetArmourHiding");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "SetArmourHiding", FuncInfo);
 
 	Params::material_function_library_C_SetArmourHiding Parms{};
 
@@ -366,10 +344,8 @@ void Umaterial_function_library_C::SetArmourHiding(class AArchonArmor* helm_piec
 
 void Umaterial_function_library_C::GetArmourProperties(class AArchonArmor* ArmourPiece, class UObject* __WorldContext, struct Farmour_hiding_properties* Armour_Hiding_Properties)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "GetArmourProperties");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "GetArmourProperties", FuncInfo);
 
 	Params::material_function_library_C_GetArmourProperties Parms{};
 
@@ -386,8 +362,8 @@ void Umaterial_function_library_C::GetArmourProperties(class AArchonArmor* Armou
 // Function material_function_library.material_function_library_C.ApplyArmourHidingToDynamicMaterials
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>&Dynamic_Materials                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// const TMap<Earmour_hiding_enum, float>& Hide_Map                                               (BlueprintVisible, BlueprintReadOnly, Parm)
+// TArray<class UMaterialInstanceDynamic*>&Dynamic_Materials                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// const TMap<Earmour_hiding_enum, float>& Hide_Map                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // Earmour_hiding_enum                     Left_Hide_Enum                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Earmour_hiding_enum                     Right_Hide_Enum                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    Both_Active                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -395,10 +371,8 @@ void Umaterial_function_library_C::GetArmourProperties(class AArchonArmor* Armou
 
 void Umaterial_function_library_C::ApplyArmourHidingToDynamicMaterials(TArray<class UMaterialInstanceDynamic*>& Dynamic_Materials, const TMap<Earmour_hiding_enum, float>& Hide_Map, Earmour_hiding_enum Left_Hide_Enum, Earmour_hiding_enum Right_Hide_Enum, bool Both_Active, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "ApplyArmourHidingToDynamicMaterials");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "ApplyArmourHidingToDynamicMaterials", FuncInfo);
 
 	Params::material_function_library_C_ApplyArmourHidingToDynamicMaterials Parms{};
 
@@ -420,16 +394,14 @@ void Umaterial_function_library_C::ApplyArmourHidingToDynamicMaterials(TArray<cl
 // Parameters:
 // class USkeletalMesh*                    TemplateMesh                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class USkeletalMeshComponent*           TargetMeshComponent                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UMaterialInstanceDynamic*>&DynamicMaterialArray                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>&DynamicMaterialArray                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    CopyOldParameters                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Umaterial_function_library_C::RebuildReplaceMaterial(class USkeletalMesh* TemplateMesh, class USkeletalMeshComponent* TargetMeshComponent, TArray<class UMaterialInstanceDynamic*>& DynamicMaterialArray, bool CopyOldParameters, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "RebuildReplaceMaterial");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "RebuildReplaceMaterial", FuncInfo);
 
 	Params::material_function_library_C_RebuildReplaceMaterial Parms{};
 
@@ -446,7 +418,7 @@ void Umaterial_function_library_C::RebuildReplaceMaterial(class USkeletalMesh* T
 
 
 // Function material_function_library.material_function_library_C.GetMaterialIndexBySlotName
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class USkeletalMeshComponent*           Mesh                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName                             SlotName                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -456,10 +428,8 @@ void Umaterial_function_library_C::RebuildReplaceMaterial(class USkeletalMesh* T
 
 void Umaterial_function_library_C::GetMaterialIndexBySlotName(class USkeletalMeshComponent* Mesh, class FName SlotName, class UObject* __WorldContext, bool* Found, class UMaterialInstanceDynamic** OutMaterial)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "GetMaterialIndexBySlotName");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "GetMaterialIndexBySlotName", FuncInfo);
 
 	Params::material_function_library_C_GetMaterialIndexBySlotName Parms{};
 
@@ -478,18 +448,16 @@ void Umaterial_function_library_C::GetMaterialIndexBySlotName(class USkeletalMes
 
 
 // Function material_function_library.material_function_library_C.ConstructDynamicMaterial
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UMeshComponent*                   Mesh                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UMaterialInstanceDynamic*>&DynamicMaterialInstances                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>&DynamicMaterialInstances                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Umaterial_function_library_C::ConstructDynamicMaterial(class UMeshComponent* Mesh, TArray<class UMaterialInstanceDynamic*>& DynamicMaterialInstances, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "ConstructDynamicMaterial");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "ConstructDynamicMaterial", FuncInfo);
 
 	Params::material_function_library_C_ConstructDynamicMaterial Parms{};
 
@@ -513,10 +481,8 @@ void Umaterial_function_library_C::ConstructDynamicMaterial(class UMeshComponent
 
 void Umaterial_function_library_C::GetArmourClassFromItemID(const class FString& ItemId, class UObject* __WorldContext, struct FSoftClassPath* ItemClass, bool* FoundInCatalog)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "GetArmourClassFromItemID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "GetArmourClassFromItemID", FuncInfo);
 
 	Params::material_function_library_C_GetArmourClassFromItemID Parms{};
 
@@ -534,7 +500,7 @@ void Umaterial_function_library_C::GetArmourClassFromItemID(const class FString&
 
 
 // Function material_function_library.material_function_library_C.GetArmourClassFromSkeletalMesh
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class USkeletalMesh*                    SkeletalMesh                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -543,10 +509,8 @@ void Umaterial_function_library_C::GetArmourClassFromItemID(const class FString&
 
 void Umaterial_function_library_C::GetArmourClassFromSkeletalMesh(class USkeletalMesh* SkeletalMesh, class UObject* __WorldContext, struct FSoftClassPath* ItemClass, class FString* ItemId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("material_function_library_C", "GetArmourClassFromSkeletalMesh");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "material_function_library_C", "GetArmourClassFromSkeletalMesh", FuncInfo);
 
 	Params::material_function_library_C_GetArmourClassFromSkeletalMesh Parms{};
 

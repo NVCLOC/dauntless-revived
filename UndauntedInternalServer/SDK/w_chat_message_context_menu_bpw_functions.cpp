@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_chat_message_context_menu_bpw_C::ExecuteUbergraph_w_chat_message_context_menu_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_message_context_menu_bpw_C", "ExecuteUbergraph_w_chat_message_context_menu_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_chat_message_context_menu_bpw_C", "ExecuteUbergraph_w_chat_message_context_menu_bpw", FuncInfo);
 
 	Params::w_chat_message_context_menu_bpw_C_ExecuteUbergraph_w_chat_message_context_menu_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_chat_message_context_menu_bpw_C::ExecuteUbergraph_w_chat_message_context
 
 void Uw_chat_message_context_menu_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_message_context_menu_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_chat_message_context_menu_bpw_C::Construct()
 
 void Uw_chat_message_context_menu_bpw_C::Destruct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_message_context_menu_bpw_C", "Destruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_chat_message_context_menu_bpw_C::Destruct()
 
 void Uw_chat_message_context_menu_bpw_C::InitializeMenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_message_context_menu_bpw_C", "InitializeMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeMenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_chat_message_context_menu_bpw_C::InitializeMenu()
 
 void Uw_chat_message_context_menu_bpw_C::DestroyMenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_message_context_menu_bpw_C", "DestroyMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyMenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -101,10 +91,8 @@ void Uw_chat_message_context_menu_bpw_C::DestroyMenu()
 
 struct FEventReply Uw_chat_message_context_menu_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_message_context_menu_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_chat_message_context_menu_bpw_C_OnFocusReceived Parms{};
 
@@ -126,10 +114,8 @@ struct FEventReply Uw_chat_message_context_menu_bpw_C::OnFocusReceived(const str
 
 struct FEventReply Uw_chat_message_context_menu_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_message_context_menu_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_chat_message_context_menu_bpw_C_OnKeyDown Parms{};
 
@@ -149,10 +135,8 @@ struct FEventReply Uw_chat_message_context_menu_bpw_C::OnKeyDown(const struct FG
 
 void Uw_chat_message_context_menu_bpw_C::OnWhisperClicked(class Uw_chat_clickable_list_item_bpw_C* ClickableItem_Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_message_context_menu_bpw_C", "OnWhisperClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWhisperClicked", FnName));
 
 	Params::w_chat_message_context_menu_bpw_C_OnWhisperClicked Parms{};
 
@@ -170,10 +154,8 @@ void Uw_chat_message_context_menu_bpw_C::OnWhisperClicked(class Uw_chat_clickabl
 
 void Uw_chat_message_context_menu_bpw_C::OnGetDesiredNavigationWidget(EUINavigation InNavDirection, class UWidget** OutDesiredWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_message_context_menu_bpw_C", "OnGetDesiredNavigationWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGetDesiredNavigationWidget", FnName));
 
 	Params::w_chat_message_context_menu_bpw_C_OnGetDesiredNavigationWidget Parms{};
 

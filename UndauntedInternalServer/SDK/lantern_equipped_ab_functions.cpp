@@ -23,16 +23,26 @@ SDK_NAMESPACE_START
 
 void Ulantern_equipped_ab_C::ExecuteUbergraph_lantern_equipped_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_equipped_ab_C", "ExecuteUbergraph_lantern_equipped_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "lantern_equipped_ab_C", "ExecuteUbergraph_lantern_equipped_ab", FuncInfo);
 
 	Params::lantern_equipped_ab_C_ExecuteUbergraph_lantern_equipped_ab Parms{};
 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function lantern_equipped_ab.lantern_equipped_ab_C.K2_ActivateAbility
+// (Event, Protected, BlueprintEvent)
+
+void Ulantern_equipped_ab_C::K2_ActivateAbility()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -46,10 +56,8 @@ void Ulantern_equipped_ab_C::ExecuteUbergraph_lantern_equipped_ab(int32 EntryPoi
 
 void Ulantern_equipped_ab_C::OnPostMitDealtAnyDamage(const struct FPostMitigationDamageSummary& PostMitDamageSummary, const struct FGameplayTagContainer& DamageTags, class AActor* DamagedActor, const struct FGameplayEffectContextHandle& Context)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_equipped_ab_C", "OnPostMitDealtAnyDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPostMitDealtAnyDamage", FnName));
 
 	Params::lantern_equipped_ab_C_OnPostMitDealtAnyDamage Parms{};
 
@@ -59,20 +67,6 @@ void Ulantern_equipped_ab_C::OnPostMitDealtAnyDamage(const struct FPostMitigatio
 	Parms.Context = std::move(Context);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function lantern_equipped_ab.lantern_equipped_ab_C.K2_ActivateAbility
-// (Event, Protected, BlueprintEvent)
-
-void Ulantern_equipped_ab_C::K2_ActivateAbility()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_equipped_ab_C", "K2_ActivateAbility");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -10,17 +10,17 @@
 
 #include "Basic.hpp"
 
+#include "EPlayerStatesDefault_structs.hpp"
+#include "dp_weapon_attach_states_enum_structs.hpp"
+#include "Archon_structs.hpp"
+#include "EPlayerStatesLayered_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "Archon_structs.hpp"
 #include "GameplayTags_structs.hpp"
-#include "EPlayerStatesLayered_structs.hpp"
-#include "GameplayAbilities_structs.hpp"
-#include "jump_type_enum_structs.hpp"
 #include "SlateCore_structs.hpp"
-#include "EPlayerStatesDefault_structs.hpp"
+#include "GameplayAbilities_structs.hpp"
 #include "player_camera_state_enum_structs.hpp"
-#include "dp_weapon_attach_states_enum_structs.hpp"
+#include "jump_type_enum_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -37,16 +37,16 @@ public:
 	TMulticastInlineDelegate<void()>              OnStaggeredBehemoth;                               // 0x00E8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void()>              OnBrokePart;                                       // 0x00F8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(const struct FDamageEventData& DamageEventData)> CustomPreMitigationDamageHook; // 0x0108(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifiersRegisteredToModifyOutgoingDamagePreMitigation; // 0x0118(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifiersRegisteredToModifyOutgoingDamagePreMitigation; // 0x0118(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TMulticastInlineDelegate<void(class AActor* DamagedActor, const struct FPostMitigationDamageSummary& DamageSummary, const struct FGameplayTagContainer& DamageTags, const struct FGameplayEffectContextHandle& Context)> OnPostMitigationHitWithWeapon; // 0x0128(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(class AActor* OtherPlayer)> OnRevivedOtherPlayer;                  // 0x0138(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(class AActor* Reviver, class AActor* ActorWhoWasRevived)> OnWasRevived; // 0x0148(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(const struct FPostMitigationDamageSummary& PostMitDamageSummary, const struct FGameplayTagContainer& DamageTags, class AActor* DamagedActor, const struct FGameplayEffectContextHandle& Context)> OnPostMitigationDealtAnyDamage; // 0x0158(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(const struct FGameplayTagContainer& DamageAndInstigatorTags, class AActor* DamagedActor, float FinalDamageAmount)> OnPostWeaponHitComplete; // 0x0168(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void()>              AboutToDie;                                        // 0x0178(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifiersRegisteredToModifyAnyOutgoingDamagePremit; // 0x0188(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifiersRegisteredToModifyIncomingStaggerDamagePreMitigation; // 0x0198(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifiersRegisteredToModifyAnyIncomingDamagePremit; // 0x01A8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifiersRegisteredToModifyAnyOutgoingDamagePremit; // 0x0188(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifiersRegisteredToModifyIncomingStaggerDamagePreMitigation; // 0x0198(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifiersRegisteredToModifyAnyIncomingDamagePremit; // 0x01A8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TMulticastInlineDelegate<void()>              OnBehemothStaggeredByAnyone;                       // 0x01B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void()>              OnBehemothExposedByAnyone;                         // 0x01C8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void()>              OnStaggerBegin;                                    // 0x01D8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
@@ -56,7 +56,7 @@ public:
 	TMulticastInlineDelegate<void(const struct FKeyEvent& Key, bool Pressed)> OnSecondaryShoot;      // 0x0218(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(const struct FKeyEvent& Key, bool Pressed)> OnTertiaryShoot;       // 0x0228(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(class FText StatusText, class UTexture2D* StatusIcon, class FName OptionalReferenceName, bool OnlyAllowRefreshes, bool OverwriteExistingText)> OnStatusWorthHUDNotifyingOccured; // 0x0238(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TArray<TSoftClassPtr<class UClass>>           ListenerBuffsToAddOnPlay;                          // 0x0248(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<TSoftClassPtr<class UClass>>           ListenerBuffsToAddOnPlay;                          // 0x0248(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TMulticastInlineDelegate<void(EMovementMode PreviousMovementMode, EMovementMode NewMovementMode)> OnMovementModeChanged; // 0x0258(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void()>              OnActorGameplayStart;                              // 0x0268(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(EWeaponSheatheState PreviousState, EWeaponSheatheState NewState)> OnSheatheStateChanged; // 0x0278(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)

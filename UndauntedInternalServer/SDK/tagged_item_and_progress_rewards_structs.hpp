@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "GameplayTags_structs.hpp"
 #include "data_table_row_and_quantity_structs.hpp"
+#include "GameplayTags_structs.hpp"
 #include "Archon_structs.hpp"
 
 
@@ -23,8 +23,8 @@ struct Ftagged_item_and_progress_rewards final
 {
 public:
 	struct FGameplayTag                           RequireHuntTag_12_72763A7A445EE2F2ABC968B5295F12E9; // 0x0000(0x0008)(Edit, BlueprintVisible, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fdata_table_row_and_quantity>   ItemRewards_7_ED7F9D1C44FFBE3266A4DDBAF1188871;    // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FProgressTrackRank>             ProgressRewards_4_AF749E9F4E0C4A15E57B968444DD34A2; // 0x0018(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fdata_table_row_and_quantity>   ItemRewards_7_ED7F9D1C44FFBE3266A4DDBAF1188871;    // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FProgressTrackRank>             ProgressRewards_4_AF749E9F4E0C4A15E57B968444DD34A2; // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Ftagged_item_and_progress_rewards;
 

@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
-#include "look_at_component_state_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "look_at_component_state_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -35,7 +35,7 @@ public:
 	float                                         TargetSwitchThresholdDeprecated;                   // 0x01EC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TargetSwitchSmoothingDeprecated;                   // 0x01F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TargetTrackingSpeedDeprecated;                     // 0x01F4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<class FString, float>                    DefaultLookAtPerBoneAlpha;                         // 0x01F8(0x0050)(Edit, BlueprintVisible)
+	TMap<class FString, float>                    DefaultLookAtPerBoneAlpha;                         // 0x01F8(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void ExecuteUbergraph_look_at_component(int32 EntryPoint);

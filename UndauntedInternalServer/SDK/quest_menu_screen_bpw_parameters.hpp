@@ -52,7 +52,7 @@ public:
 	class Ujournal_tabs_widget_bpw_C*             K2Node_DynamicCast_AsJournal_Tabs_Widget_Bpw;      // 0x00A0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess_2;                     // 0x00A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_A9[0x7];                                       // 0x00A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class Ujournal_tab_button_bpw_C*>      CallFunc_GetButtons_NewParam;                      // 0x00B0(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class Ujournal_tab_button_bpw_C*>      CallFunc_GetButtons_NewParam;                      // 0x00B0(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	int32                                         K2Node_CustomEvent_TabIndex;                       // 0x00C0(0x0004)(ConstParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_C4[0x4];                                       // 0x00C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class Ujournal_tab_button_bpw_C*              CallFunc_Array_Get_Item;                           // 0x00C8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

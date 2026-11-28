@@ -10,22 +10,22 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "InputCore_structs.hpp"
+#include "Archon_classes.hpp"
 #include "UMG_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass social_panel_text_box_bpw.social_panel_text_box_bpw_C
-// 0x0038 (0x0390 - 0x0358)
+// 0x0038 (0x0388 - 0x0350)
 class Usocial_panel_text_box_bpw_C final : public UArchonEditableTextBox
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0358(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FKey                                   ActionKey;                                         // 0x0360(0x0018)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	class FText                                   DefaultText;                                       // 0x0378(0x0018)(Edit, BlueprintVisible)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0350(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FKey                                   ActionKey;                                         // 0x0358(0x0018)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	class FText                                   DefaultText;                                       // 0x0370(0x0018)(Edit, BlueprintVisible)
 
 public:
 	void ExecuteUbergraph_social_panel_text_box_bpw(int32 EntryPoint);

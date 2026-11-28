@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_voip_icons_bpw_C::ExecuteUbergraph_w_voip_icons_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_voip_icons_bpw_C", "ExecuteUbergraph_w_voip_icons_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_voip_icons_bpw_C", "ExecuteUbergraph_w_voip_icons_bpw", FuncInfo);
 
 	Params::w_voip_icons_bpw_C_ExecuteUbergraph_w_voip_icons_bpw Parms{};
 

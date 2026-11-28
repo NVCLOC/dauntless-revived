@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass skyfishing_ping_bpw.skyfishing_ping_bpw_C
-// 0x0008 (0x02E0 - 0x02D8)
+// 0x0008 (0x02D8 - 0x02D0)
 class Uskyfishing_ping_bpw_C final : public UUserWidget
 {
 public:
-	class USizeBox*                               PingBox;                                           // 0x02D8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class USizeBox*                               PingBox;                                           // 0x02D0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

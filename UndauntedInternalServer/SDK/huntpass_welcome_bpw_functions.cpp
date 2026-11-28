@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntpass_welcome_bpw_C::ExecuteUbergraph_huntpass_welcome_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_welcome_bpw_C", "ExecuteUbergraph_huntpass_welcome_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_welcome_bpw_C", "ExecuteUbergraph_huntpass_welcome_bpw", FuncInfo);
 
 	Params::huntpass_welcome_bpw_C_ExecuteUbergraph_huntpass_welcome_bpw Parms{};
 
@@ -36,43 +34,25 @@ void Uhuntpass_welcome_bpw_C::ExecuteUbergraph_huntpass_welcome_bpw(int32 EntryP
 }
 
 
-// Function huntpass_welcome_bpw.huntpass_welcome_bpw_C.DelayFixText
-// (BlueprintCallable, BlueprintEvent)
-
-void Uhuntpass_welcome_bpw_C::DelayFixText()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_welcome_bpw_C", "DelayFixText");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function huntpass_welcome_bpw.huntpass_welcome_bpw_C.WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0
-// (BlueprintEvent)
-
-void Uhuntpass_welcome_bpw_C::WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_welcome_bpw_C", "WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function huntpass_welcome_bpw.huntpass_welcome_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uhuntpass_welcome_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_welcome_bpw_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function huntpass_welcome_bpw.huntpass_welcome_bpw_C.DelayFixText
+// (BlueprintCallable, BlueprintEvent)
+
+void Uhuntpass_welcome_bpw_C::DelayFixText()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DelayFixText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,16 +65,26 @@ void Uhuntpass_welcome_bpw_C::Construct()
 
 class UWidget* Uhuntpass_welcome_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_welcome_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::huntpass_welcome_bpw_C_GetDefaultFocusedWidget Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function huntpass_welcome_bpw.huntpass_welcome_bpw_C.WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0
+// (BlueprintEvent)
+
+void Uhuntpass_welcome_bpw_C::WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

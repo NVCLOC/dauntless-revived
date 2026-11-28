@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umodifier_manager_bpc_C::ExecuteUbergraph_modifier_manager_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "ExecuteUbergraph_modifier_manager_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "modifier_manager_bpc_C", "ExecuteUbergraph_modifier_manager_bpc", FuncInfo);
 
 	Params::modifier_manager_bpc_C_ExecuteUbergraph_modifier_manager_bpc Parms{};
 
@@ -44,10 +42,8 @@ void Umodifier_manager_bpc_C::ExecuteUbergraph_modifier_manager_bpc(int32 EntryP
 
 void Umodifier_manager_bpc_C::TrackBuff(const struct FGuid& Guid, class AArchonBuff* Buff)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "TrackBuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TrackBuff", FnName));
 
 	Params::modifier_manager_bpc_C_TrackBuff Parms{};
 
@@ -65,10 +61,8 @@ void Umodifier_manager_bpc_C::TrackBuff(const struct FGuid& Guid, class AArchonB
 
 void Umodifier_manager_bpc_C::OnModifierBuffDestroyed(class AActor* DestroyedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "OnModifierBuffDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnModifierBuffDestroyed", FnName));
 
 	Params::modifier_manager_bpc_C_OnModifierBuffDestroyed Parms{};
 
@@ -85,10 +79,8 @@ void Umodifier_manager_bpc_C::OnModifierBuffDestroyed(class AActor* DestroyedAct
 
 void Umodifier_manager_bpc_C::AuthClearModifiersWithGUID(const struct FGuid& Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthClearModifiersWithGUID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthClearModifiersWithGUID", FnName));
 
 	Params::modifier_manager_bpc_C_AuthClearModifiersWithGUID Parms{};
 
@@ -103,10 +95,8 @@ void Umodifier_manager_bpc_C::AuthClearModifiersWithGUID(const struct FGuid& Gui
 
 void Umodifier_manager_bpc_C::PollQueue()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "PollQueue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PollQueue", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +107,8 @@ void Umodifier_manager_bpc_C::PollQueue()
 
 void Umodifier_manager_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -134,10 +122,8 @@ void Umodifier_manager_bpc_C::ReceiveBeginPlay()
 
 void Umodifier_manager_bpc_C::AuthAddModifier(class FName Modifier, const struct FGuid& ModifierSourceGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthAddModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthAddModifier", FnName));
 
 	Params::modifier_manager_bpc_C_AuthAddModifier Parms{};
 
@@ -155,10 +141,8 @@ void Umodifier_manager_bpc_C::AuthAddModifier(class FName Modifier, const struct
 
 void Umodifier_manager_bpc_C::OnLoaded_D9356A3D465FB5F5041881B49A063A6C(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "OnLoaded_D9356A3D465FB5F5041881B49A063A6C");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_D9356A3D465FB5F5041881B49A063A6C", FnName));
 
 	Params::modifier_manager_bpc_C_OnLoaded_D9356A3D465FB5F5041881B49A063A6C Parms{};
 
@@ -169,16 +153,14 @@ void Umodifier_manager_bpc_C::OnLoaded_D9356A3D465FB5F5041881B49A063A6C(class UO
 
 
 // Function modifier_manager_bpc.modifier_manager_bpc_C.AuthStopModifiersByGUID
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FGuid&                     Guid                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Umodifier_manager_bpc_C::AuthStopModifiersByGUID(const struct FGuid& Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthStopModifiersByGUID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStopModifiersByGUID", FnName));
 
 	Params::modifier_manager_bpc_C_AuthStopModifiersByGUID Parms{};
 
@@ -189,17 +171,15 @@ void Umodifier_manager_bpc_C::AuthStopModifiersByGUID(const struct FGuid& Guid)
 
 
 // Function modifier_manager_bpc.modifier_manager_bpc_C.GetModifierBuffsByGUID
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FGuid&                     Guid                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonBuff*>*             Buffs                                                  (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBuff*>*             Buffs                                                  (Parm, OutParm, ZeroConstructor)
 
 void Umodifier_manager_bpc_C::GetModifierBuffsByGUID(const struct FGuid& Guid, TArray<class AArchonBuff*>* Buffs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "GetModifierBuffsByGUID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetModifierBuffsByGUID", FnName));
 
 	Params::modifier_manager_bpc_C_GetModifierBuffsByGUID Parms{};
 
@@ -215,14 +195,12 @@ void Umodifier_manager_bpc_C::GetModifierBuffsByGUID(const struct FGuid& Guid, T
 // Function modifier_manager_bpc.modifier_manager_bpc_C.AuthQueueActorsForCleanup
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>&                  ActorsToBeCleaned                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  ActorsToBeCleaned                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Umodifier_manager_bpc_C::AuthQueueActorsForCleanup(TArray<class AActor*>& ActorsToBeCleaned)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthQueueActorsForCleanup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthQueueActorsForCleanup", FnName));
 
 	Params::modifier_manager_bpc_C_AuthQueueActorsForCleanup Parms{};
 
@@ -241,10 +219,8 @@ void Umodifier_manager_bpc_C::AuthQueueActorsForCleanup(TArray<class AActor*>& A
 
 void Umodifier_manager_bpc_C::AuthCleanupQueuedActor(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthCleanupQueuedActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthCleanupQueuedActor", FnName));
 
 	Params::modifier_manager_bpc_C_AuthCleanupQueuedActor Parms{};
 
@@ -261,10 +237,8 @@ void Umodifier_manager_bpc_C::AuthCleanupQueuedActor(class AActor* Actor)
 
 void Umodifier_manager_bpc_C::AuthQueueActorForCleanup(class AActor* ActorToQueue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthQueueActorForCleanup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthQueueActorForCleanup", FnName));
 
 	Params::modifier_manager_bpc_C_AuthQueueActorForCleanup Parms{};
 
@@ -281,10 +255,8 @@ void Umodifier_manager_bpc_C::AuthQueueActorForCleanup(class AActor* ActorToQueu
 
 void Umodifier_manager_bpc_C::AuthOnQueuedActorDestroyed(class AActor* DestroyedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthOnQueuedActorDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthOnQueuedActorDestroyed", FnName));
 
 	Params::modifier_manager_bpc_C_AuthOnQueuedActorDestroyed Parms{};
 
@@ -299,10 +271,8 @@ void Umodifier_manager_bpc_C::AuthOnQueuedActorDestroyed(class AActor* Destroyed
 
 void Umodifier_manager_bpc_C::AuthSetQueueTimerIfNeeded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthSetQueueTimerIfNeeded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetQueueTimerIfNeeded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -313,10 +283,8 @@ void Umodifier_manager_bpc_C::AuthSetQueueTimerIfNeeded()
 
 void Umodifier_manager_bpc_C::AuthCleanupNextActor()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthCleanupNextActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthCleanupNextActor", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -327,40 +295,34 @@ void Umodifier_manager_bpc_C::AuthCleanupNextActor()
 
 void Umodifier_manager_bpc_C::AuthStopAllActiveModifiers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthStopAllActiveModifiers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStopAllActiveModifiers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function modifier_manager_bpc.modifier_manager_bpc_C.AuthClearAllModifiers
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Umodifier_manager_bpc_C::AuthClearAllModifiers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthClearAllModifiers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthClearAllModifiers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function modifier_manager_bpc.modifier_manager_bpc_C.AuthGetAllModifiers
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AArchonBuff*>*             Modifiers                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBuff*>*             Modifiers                                              (Parm, OutParm, ZeroConstructor)
 
 void Umodifier_manager_bpc_C::AuthGetAllModifiers(TArray<class AArchonBuff*>* Modifiers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("modifier_manager_bpc_C", "AuthGetAllModifiers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthGetAllModifiers", FnName));
 
 	Params::modifier_manager_bpc_C_AuthGetAllModifiers Parms{};
 

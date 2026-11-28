@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "vfx_states_structs.hpp"
-#include "Engine_structs.hpp"
 #include "vfx_struct_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -97,13 +97,13 @@ public:
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_2;            // 0x0378(0x0040)(HasGetValueTypeHash)
 	class FText                                   CallFunc_Conv_ByteToText_ReturnValue_1;            // 0x03B8(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_3;            // 0x03D0(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0410(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0410(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0420(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_424[0x4];                                      // 0x0424(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0428(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_4;            // 0x0440(0x0040)(HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_TextToString_ReturnValue;            // 0x0480(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0490(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0490(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x04A0(0x0018)()
 	class FString                                 CallFunc_Conv_TextToString_ReturnValue_1;          // 0x04B8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 };

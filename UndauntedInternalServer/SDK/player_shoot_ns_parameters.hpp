@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "player_aim_request_structs.hpp"
-#include "Archon_structs.hpp"
 #include "dp_weapon_attach_states_enum_structs.hpp"
+#include "Archon_structs.hpp"
 #include "dp_part_tracker_data_bps_structs.hpp"
 
 

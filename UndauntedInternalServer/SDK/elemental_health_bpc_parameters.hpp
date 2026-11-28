@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
-#include "elemental_health_data_structs.hpp"
 #include "Archon_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
-#include "elemental_health_init_data_structs.hpp"
+#include "elemental_health_data_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "elemental_health_init_data_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -65,7 +65,7 @@ public:
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x00EC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_ED[0x3];                                       // 0x00ED(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UArchonBuffableComponent*               CallFunc_GetComponentByClass_ReturnValue;          // 0x00F0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<EArchonElementType>                    CallFunc_Map_Keys_Keys;                            // 0x00F8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<EArchonElementType>                    CallFunc_Map_Keys_Keys;                            // 0x00F8(0x0010)(ZeroConstructor, ReferenceParm)
 	EArchonElementType                            CallFunc_Array_Get_Item;                           // 0x0108(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_109[0x3];                                      // 0x0109(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x010C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -138,7 +138,7 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0180(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_181[0x3];                                      // 0x0181(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_GetBaseElementalHealthDamageModifier_BaseElementalHealthDamageModifier; // 0x0184(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x0188(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x0188(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FGameplayTagContainer                  CallFunc_MakeGameplayTagContainerFromArray_ReturnValue; // 0x0198(0x0020)()
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue;          // 0x01B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_HasAnyTags_ReturnValue;                   // 0x01BC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -155,7 +155,7 @@ public:
 	uint8                                         Pad_1DD[0x3];                                      // 0x01DD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         K2Node_Select_Default;                             // 0x01E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1E4[0x4];                                      // 0x01E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<EArchonElementType>                    CallFunc_Map_Values_Values;                        // 0x01E8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<EArchonElementType>                    CallFunc_Map_Values_Values;                        // 0x01E8(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Array_Contains_ReturnValue;               // 0x01F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1F9[0x3];                                      // 0x01F9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_NegateFloatPure_Fout;                     // 0x01FC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -206,7 +206,7 @@ public:
 	bool                                          CallFunc_HasAuthority_ReturnValue;                 // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<EArchonElementType>                    CallFunc_Map_Keys_Keys;                            // 0x0030(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<EArchonElementType>                    CallFunc_Map_Keys_Keys;                            // 0x0030(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EArchonElementType                            CallFunc_Array_Get_Item;                           // 0x0044(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_45[0x3];                                       // 0x0045(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -215,7 +215,7 @@ public:
 	uint8                                         Pad_4D[0x3];                                       // 0x004D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         CallFunc_GetCurrentMaxHealth_Health;               // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_54[0x4];                                       // 0x0054(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Felemental_health_data                 CallFunc_Array_Get_Item_1;                         // 0x0058(0x0050)(HasGetValueTypeHash)
+	struct Felemental_health_data                 CallFunc_Array_Get_Item_1;                         // 0x0058(0x0050)(ZeroConstructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetCurrentHealth_Health;                  // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue;          // 0x00AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct Felemental_health_init_data            CallFunc_Map_Find_Value_1;                         // 0x00B0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -342,10 +342,10 @@ public:
 	struct FGameplayEffectSpecHandle              CallFunc_MakeOutgoingSpec_ReturnValue_3;           // 0x00D0(0x0010)()
 	struct FGameplayEffectSpecHandle              CallFunc_MakeOutgoingSpec_ReturnValue_4;           // 0x00E0(0x0010)()
 	struct FGameplayEffectSpecHandle              CallFunc_MakeOutgoingSpec_ReturnValue_5;           // 0x00F0(0x0010)()
-	struct Felemental_health_data                 CallFunc_Array_Get_Item;                           // 0x0100(0x0050)(HasGetValueTypeHash)
+	struct Felemental_health_data                 CallFunc_Array_Get_Item;                           // 0x0100(0x0050)(ZeroConstructor, HasGetValueTypeHash)
 	struct FGameplayEffectSpecHandle              CallFunc_MakeOutgoingSpec_ReturnValue_6;           // 0x0150(0x0010)()
 	struct FGameplayEffectSpecHandle              CallFunc_MakeOutgoingSpec_ReturnValue_7;           // 0x0160(0x0010)()
-	TArray<EArchonElementType>                    CallFunc_Map_Keys_Keys;                            // 0x0170(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<EArchonElementType>                    CallFunc_Map_Keys_Keys;                            // 0x0170(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FGameplayEffectSpecHandle              CallFunc_MakeOutgoingSpec_ReturnValue_8;           // 0x0180(0x0010)()
 	EArchonElementType                            CallFunc_Array_Get_Item_1;                         // 0x0190(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_191[0x3];                                      // 0x0191(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -464,7 +464,7 @@ public:
 	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectSpecToTarget_ReturnValue; // 0x004C(0x0008)(NoDestructor, HasGetValueTypeHash)
 	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectSpecToTarget_ReturnValue_1; // 0x0054(0x0008)(NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5C[0x4];                                       // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Felemental_health_data                 CallFunc_Array_Get_Item;                           // 0x0060(0x0050)(HasGetValueTypeHash)
+	struct Felemental_health_data                 CallFunc_Array_Get_Item;                           // 0x0060(0x0050)(ZeroConstructor, HasGetValueTypeHash)
 	struct Felemental_health_init_data            CallFunc_Map_Find_Value_3;                         // 0x00B0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue_3;                   // 0x00BC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_BD[0x3];                                       // 0x00BD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])

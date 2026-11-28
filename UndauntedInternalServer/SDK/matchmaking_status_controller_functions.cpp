@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umatchmaking_status_controller_C::ExecuteUbergraph_matchmaking_status_controller(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "ExecuteUbergraph_matchmaking_status_controller");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "matchmaking_status_controller_C", "ExecuteUbergraph_matchmaking_status_controller", FuncInfo);
 
 	Params::matchmaking_status_controller_C_ExecuteUbergraph_matchmaking_status_controller Parms{};
 
@@ -44,10 +42,8 @@ void Umatchmaking_status_controller_C::ExecuteUbergraph_matchmaking_status_contr
 
 void Umatchmaking_status_controller_C::HandleMatchmakingCompleted(bool Success, const class FString& Reason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "HandleMatchmakingCompleted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleMatchmakingCompleted", FnName));
 
 	Params::matchmaking_status_controller_C_HandleMatchmakingCompleted Parms{};
 
@@ -63,10 +59,8 @@ void Umatchmaking_status_controller_C::HandleMatchmakingCompleted(bool Success, 
 
 void Umatchmaking_status_controller_C::ShutdownMatchmakingStatus()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "ShutdownMatchmakingStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShutdownMatchmakingStatus", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Umatchmaking_status_controller_C::ShutdownMatchmakingStatus()
 
 void Umatchmaking_status_controller_C::OnMatchmakingStatusHUDClosed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "OnMatchmakingStatusHUDClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMatchmakingStatusHUDClosed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Umatchmaking_status_controller_C::OnMatchmakingStatusHUDClosed()
 
 void Umatchmaking_status_controller_C::OnMatchmakingStatusScreenGoNow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "OnMatchmakingStatusScreenGoNow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMatchmakingStatusScreenGoNow", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Umatchmaking_status_controller_C::OnMatchmakingStatusScreenGoNow()
 
 void Umatchmaking_status_controller_C::ShowMatchmakingStatusHUD()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "ShowMatchmakingStatusHUD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowMatchmakingStatusHUD", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -121,10 +109,8 @@ void Umatchmaking_status_controller_C::ShowMatchmakingStatusHUD()
 
 void Umatchmaking_status_controller_C::InitMatchmakingStatus(class Aplayer_controller_bp_C* PlayerController_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "InitMatchmakingStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitMatchmakingStatus", FnName));
 
 	Params::matchmaking_status_controller_C_InitMatchmakingStatus Parms{};
 
@@ -141,10 +127,8 @@ void Umatchmaking_status_controller_C::InitMatchmakingStatus(class Aplayer_contr
 
 void Umatchmaking_status_controller_C::OnMatchmakingStatusScreenClosed(bool MatchmakingCancelled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "OnMatchmakingStatusScreenClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMatchmakingStatusScreenClosed", FnName));
 
 	Params::matchmaking_status_controller_C_OnMatchmakingStatusScreenClosed Parms{};
 
@@ -159,10 +143,8 @@ void Umatchmaking_status_controller_C::OnMatchmakingStatusScreenClosed(bool Matc
 
 void Umatchmaking_status_controller_C::UpdateMatchmakingStatus()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "UpdateMatchmakingStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMatchmakingStatus", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -173,10 +155,8 @@ void Umatchmaking_status_controller_C::UpdateMatchmakingStatus()
 
 void Umatchmaking_status_controller_C::CleanupMatchmakingStatus()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "CleanupMatchmakingStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CleanupMatchmakingStatus", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -189,10 +169,8 @@ void Umatchmaking_status_controller_C::CleanupMatchmakingStatus()
 
 void Umatchmaking_status_controller_C::OpenMatchmakingStatusScreen(class UClass* WidgetToDisplayOnCancel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "OpenMatchmakingStatusScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenMatchmakingStatusScreen", FnName));
 
 	Params::matchmaking_status_controller_C_OpenMatchmakingStatusScreen Parms{};
 
@@ -209,10 +187,8 @@ void Umatchmaking_status_controller_C::OpenMatchmakingStatusScreen(class UClass*
 
 void Umatchmaking_status_controller_C::GetCurrentMatchFoundCountdown(float* SecondsRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "GetCurrentMatchFoundCountdown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentMatchFoundCountdown", FnName));
 
 	Params::matchmaking_status_controller_C_GetCurrentMatchFoundCountdown Parms{};
 
@@ -230,10 +206,8 @@ void Umatchmaking_status_controller_C::GetCurrentMatchFoundCountdown(float* Seco
 
 void Umatchmaking_status_controller_C::GetTotalMatchmakingTime(float* MatchmakingTimeInSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "GetTotalMatchmakingTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTotalMatchmakingTime", FnName));
 
 	Params::matchmaking_status_controller_C_GetTotalMatchmakingTime Parms{};
 
@@ -249,10 +223,8 @@ void Umatchmaking_status_controller_C::GetTotalMatchmakingTime(float* Matchmakin
 
 void Umatchmaking_status_controller_C::SpawnWidetAfterCancel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_controller_C", "SpawnWidetAfterCancel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnWidetAfterCancel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

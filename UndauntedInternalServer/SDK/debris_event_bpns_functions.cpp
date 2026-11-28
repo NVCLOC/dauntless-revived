@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Udebris_event_bpns_C::GetDebrisData(EPhysicalSurface SurfaceType, struct Fdebris_vfx_struct* FoundVFX, bool* HasFound, class FName* SurfaceName) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debris_event_bpns_C", "GetDebrisData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDebrisData", FnName));
 
 	Params::debris_event_bpns_C_GetDebrisData Parms{};
 
@@ -58,10 +56,8 @@ void Udebris_event_bpns_C::GetDebrisData(EPhysicalSurface SurfaceType, struct Fd
 
 bool Udebris_event_bpns_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debris_event_bpns_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::debris_event_bpns_C_Received_NotifyBegin Parms{};
 
@@ -84,10 +80,8 @@ bool Udebris_event_bpns_C::Received_NotifyBegin(class USkeletalMeshComponent* Me
 
 bool Udebris_event_bpns_C::Received_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debris_event_bpns_C", "Received_NotifyEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyEnd", FnName));
 
 	Params::debris_event_bpns_C_Received_NotifyEnd Parms{};
 
@@ -110,10 +104,8 @@ bool Udebris_event_bpns_C::Received_NotifyEnd(class USkeletalMeshComponent* Mesh
 
 bool Udebris_event_bpns_C::Received_NotifyTick(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float FrameDeltaTime) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debris_event_bpns_C", "Received_NotifyTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyTick", FnName));
 
 	Params::debris_event_bpns_C_Received_NotifyTick Parms{};
 
@@ -138,10 +130,8 @@ bool Udebris_event_bpns_C::Received_NotifyTick(class USkeletalMeshComponent* Mes
 
 bool Udebris_event_bpns_C::GetPositionAndRotation(class USkeletalMeshComponent*& Mesh_Comp, struct FVector* Location, struct FRotator* Rotation, class UPhysicalMaterial** PhysMat) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debris_event_bpns_C", "GetPositionAndRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPositionAndRotation", FnName));
 
 	Params::debris_event_bpns_C_GetPositionAndRotation Parms{};
 
@@ -169,14 +159,12 @@ bool Udebris_event_bpns_C::GetPositionAndRotation(class USkeletalMeshComponent*&
 // Parameters:
 // const struct FVector&                   Location                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FRotator&                  Rotation                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<struct Fvfx_state_id_struct>&    Debris_VFX                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fvfx_state_id_struct>&    Debris_VFX                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Udebris_event_bpns_C::SetPositionAndRotation(const struct FVector& Location, const struct FRotator& Rotation, TArray<struct Fvfx_state_id_struct>& Debris_VFX) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debris_event_bpns_C", "SetPositionAndRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPositionAndRotation", FnName));
 
 	Params::debris_event_bpns_C_SetPositionAndRotation Parms{};
 

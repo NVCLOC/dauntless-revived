@@ -89,6 +89,18 @@ public:
 };
 DUMPER7_ASSERTS_FMeshElementAttributeValue;
 
+// ScriptStruct EditableMesh.RenderingPolygonGroup
+// 0x0048 (0x0048 - 0x0000)
+struct alignas(0x08) FRenderingPolygonGroup final
+{
+public:
+	uint32                                        RenderingSectionIndex;                             // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         MaterialIndex;                                     // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         MaxTriangles;                                      // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_C[0x3C];                                       // 0x000C(0x003C)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FRenderingPolygonGroup;
+
 // ScriptStruct EditableMesh.MeshElementAttributeData
 // 0x0060 (0x0060 - 0x0000)
 struct FMeshElementAttributeData final
@@ -106,9 +118,20 @@ DUMPER7_ASSERTS_FMeshElementAttributeData;
 struct FMeshElementAttributeList final
 {
 public:
-	TArray<struct FMeshElementAttributeData>      Attributes;                                        // 0x0000(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FMeshElementAttributeData>      Attributes;                                        // 0x0000(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FMeshElementAttributeList;
+
+// ScriptStruct EditableMesh.PolygonGroupToCreate
+// 0x0018 (0x0018 - 0x0000)
+struct FPolygonGroupToCreate final
+{
+public:
+	struct FMeshElementAttributeList              PolygonGroupAttributes;                            // 0x0000(0x0010)(BlueprintVisible, NativeAccessSpecifierPublic)
+	struct FPolygonGroupID                        OriginalPolygonGroupID;                            // 0x0010(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FPolygonGroupToCreate;
 
 // ScriptStruct EditableMesh.AdaptorPolygon2Group
 // 0x0048 (0x0048 - 0x0000)
@@ -121,6 +144,16 @@ public:
 	uint8                                         Pad_C[0x3C];                                       // 0x000C(0x003C)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FAdaptorPolygon2Group;
+
+// ScriptStruct EditableMesh.PolygonGroupForPolygon
+// 0x0008 (0x0008 - 0x0000)
+struct FPolygonGroupForPolygon final
+{
+public:
+	struct FPolygonID                             PolygonID;                                         // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FPolygonGroupID                        PolygonGroupID;                                    // 0x0004(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FPolygonGroupForPolygon;
 
 // ScriptStruct EditableMesh.AdaptorTriangleID
 // 0x0000 (0x0004 - 0x0004)
@@ -136,30 +169,34 @@ struct FAdaptorPolygon final
 public:
 	struct FPolygonGroupID                        PolygonGroupID;                                    // 0x0000(0x0004)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAdaptorTriangleID>             TriangulatedPolygonTriangleIndices;                // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FAdaptorTriangleID>             TriangulatedPolygonTriangleIndices;                // 0x0008(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FAdaptorPolygon;
 
-// ScriptStruct EditableMesh.PolygonGroupForPolygon
-// 0x0008 (0x0008 - 0x0000)
-struct FPolygonGroupForPolygon final
-{
-public:
-	struct FPolygonID                             PolygonID;                                         // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FPolygonGroupID                        PolygonGroupID;                                    // 0x0004(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FPolygonGroupForPolygon;
-
-// ScriptStruct EditableMesh.PolygonGroupToCreate
+// ScriptStruct EditableMesh.VertexAndAttributes
 // 0x0018 (0x0018 - 0x0000)
-struct FPolygonGroupToCreate final
+struct FVertexAndAttributes final
 {
 public:
-	struct FMeshElementAttributeList              PolygonGroupAttributes;                            // 0x0000(0x0010)(BlueprintVisible, NativeAccessSpecifierPublic)
-	struct FPolygonGroupID                        OriginalPolygonGroupID;                            // 0x0010(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FVertexInstanceID                      VertexInstanceID;                                  // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVertexID                              VertexID;                                          // 0x0004(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FMeshElementAttributeList              PolygonVertexAttributes;                           // 0x0008(0x0010)(BlueprintVisible, NativeAccessSpecifierPublic)
 };
-DUMPER7_ASSERTS_FPolygonGroupToCreate;
+DUMPER7_ASSERTS_FVertexAndAttributes;
+
+// ScriptStruct EditableMesh.PolygonToCreate
+// 0x0020 (0x0020 - 0x0000)
+struct FPolygonToCreate final
+{
+public:
+	struct FPolygonGroupID                        PolygonGroupID;                                    // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<struct FVertexAndAttributes>           PerimeterVertices;                                 // 0x0008(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	struct FPolygonID                             OriginalPolygonID;                                 // 0x0018(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EPolygonEdgeHardness                          PolygonEdgeHardness;                               // 0x001C(0x0001)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1D[0x3];                                       // 0x001D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FPolygonToCreate;
 
 // ScriptStruct EditableMesh.VertexToMove
 // 0x0010 (0x0010 - 0x0000)
@@ -170,6 +207,33 @@ public:
 	struct FVector                                NewVertexPosition;                                 // 0x0004(0x000C)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FVertexToMove;
+
+// ScriptStruct EditableMesh.SubdividedQuadVertex
+// 0x0034 (0x0034 - 0x0000)
+struct FSubdividedQuadVertex final
+{
+public:
+	int32                                         VertexPositionIndex;                               // 0x0000(0x0004)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector2D                              TextureCoordinate0;                                // 0x0004(0x0008)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector2D                              TextureCoordinate1;                                // 0x000C(0x0008)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FColor                                 VertexColor;                                       // 0x0014(0x0004)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector                                VertexNormal;                                      // 0x0018(0x000C)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FVector                                VertexTangent;                                     // 0x0024(0x000C)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         VertexBinormalSign;                                // 0x0030(0x0004)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSubdividedQuadVertex;
+
+// ScriptStruct EditableMesh.SubdividedQuad
+// 0x00D0 (0x00D0 - 0x0000)
+struct FSubdividedQuad final
+{
+public:
+	struct FSubdividedQuadVertex                  QuadVertex0;                                       // 0x0000(0x0034)(BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+	struct FSubdividedQuadVertex                  QuadVertex1;                                       // 0x0034(0x0034)(BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+	struct FSubdividedQuadVertex                  QuadVertex2;                                       // 0x0068(0x0034)(BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+	struct FSubdividedQuadVertex                  QuadVertex3;                                       // 0x009C(0x0034)(BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSubdividedQuad;
 
 // ScriptStruct EditableMesh.VertexIndexAndInstanceID
 // 0x0008 (0x0008 - 0x0000)
@@ -186,7 +250,7 @@ DUMPER7_ASSERTS_FVertexIndexAndInstanceID;
 struct FVertexInstancesForPolygonHole final
 {
 public:
-	TArray<struct FVertexIndexAndInstanceID>      VertexIndicesAndInstanceIDs;                       // 0x0000(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FVertexIndexAndInstanceID>      VertexIndicesAndInstanceIDs;                       // 0x0000(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FVertexInstancesForPolygonHole;
 
@@ -197,8 +261,8 @@ struct FChangeVertexInstancesForPolygon final
 public:
 	struct FPolygonID                             PolygonID;                                         // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FVertexIndexAndInstanceID>      PerimeterVertexIndicesAndInstanceIDs;              // 0x0008(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FVertexInstancesForPolygonHole> VertexIndicesAndInstanceIDsForEachHole;            // 0x0018(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FVertexIndexAndInstanceID>      PerimeterVertexIndicesAndInstanceIDs;              // 0x0008(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<struct FVertexInstancesForPolygonHole> VertexIndicesAndInstanceIDsForEachHole;            // 0x0018(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FChangeVertexInstancesForPolygon;
 
@@ -207,7 +271,7 @@ DUMPER7_ASSERTS_FChangeVertexInstancesForPolygon;
 struct FVertexAttributesForPolygonHole final
 {
 public:
-	TArray<struct FMeshElementAttributeList>      VertexAttributeList;                               // 0x0000(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FMeshElementAttributeList>      VertexAttributeList;                               // 0x0000(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FVertexAttributesForPolygonHole;
 
@@ -218,10 +282,21 @@ struct FVertexAttributesForPolygon final
 public:
 	struct FPolygonID                             PolygonID;                                         // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FMeshElementAttributeList>      PerimeterVertexAttributeLists;                     // 0x0008(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FVertexAttributesForPolygonHole> VertexAttributeListsForEachHole;                  // 0x0018(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FMeshElementAttributeList>      PerimeterVertexAttributeLists;                     // 0x0008(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<struct FVertexAttributesForPolygonHole> VertexAttributeListsForEachHole;                  // 0x0018(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FVertexAttributesForPolygon;
+
+// ScriptStruct EditableMesh.VertexToCreate
+// 0x0018 (0x0018 - 0x0000)
+struct FVertexToCreate final
+{
+public:
+	struct FMeshElementAttributeList              VertexAttributes;                                  // 0x0000(0x0010)(BlueprintVisible, NativeAccessSpecifierPublic)
+	struct FVertexID                              OriginalVertexID;                                  // 0x0010(0x0004)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FVertexToCreate;
 
 // ScriptStruct EditableMesh.AttributesForEdge
 // 0x0018 (0x0018 - 0x0000)
@@ -233,6 +308,19 @@ public:
 	struct FMeshElementAttributeList              EdgeAttributes;                                    // 0x0008(0x0010)(BlueprintVisible, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FAttributesForEdge;
+
+// ScriptStruct EditableMesh.VertexInstanceToCreate
+// 0x0020 (0x0020 - 0x0000)
+struct FVertexInstanceToCreate final
+{
+public:
+	struct FVertexID                              VertexID;                                          // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FMeshElementAttributeList              VertexInstanceAttributes;                          // 0x0008(0x0010)(BlueprintVisible, NativeAccessSpecifierPublic)
+	struct FVertexInstanceID                      OriginalVertexInstanceID;                          // 0x0018(0x0004)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FVertexInstanceToCreate;
 
 // ScriptStruct EditableMesh.AttributesForVertexInstance
 // 0x0018 (0x0018 - 0x0000)
@@ -273,34 +361,9 @@ struct FPolygonToSplit final
 public:
 	struct FPolygonID                             PolygonID;                                         // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FVertexPair>                    VertexPairsToSplitAt;                              // 0x0008(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FVertexPair>                    VertexPairsToSplitAt;                              // 0x0008(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FPolygonToSplit;
-
-// ScriptStruct EditableMesh.VertexAndAttributes
-// 0x0018 (0x0018 - 0x0000)
-struct FVertexAndAttributes final
-{
-public:
-	struct FVertexInstanceID                      VertexInstanceID;                                  // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVertexID                              VertexID;                                          // 0x0004(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FMeshElementAttributeList              PolygonVertexAttributes;                           // 0x0008(0x0010)(BlueprintVisible, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FVertexAndAttributes;
-
-// ScriptStruct EditableMesh.PolygonToCreate
-// 0x0020 (0x0020 - 0x0000)
-struct FPolygonToCreate final
-{
-public:
-	struct FPolygonGroupID                        PolygonGroupID;                                    // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FVertexAndAttributes>           PerimeterVertices;                                 // 0x0008(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FPolygonID                             OriginalPolygonID;                                 // 0x0018(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EPolygonEdgeHardness                          PolygonEdgeHardness;                               // 0x001C(0x0001)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1D[0x3];                                       // 0x001D(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FPolygonToCreate;
 
 // ScriptStruct EditableMesh.EdgeToCreate
 // 0x0020 (0x0020 - 0x0000)
@@ -315,63 +378,12 @@ public:
 };
 DUMPER7_ASSERTS_FEdgeToCreate;
 
-// ScriptStruct EditableMesh.VertexInstanceToCreate
-// 0x0020 (0x0020 - 0x0000)
-struct FVertexInstanceToCreate final
-{
-public:
-	struct FVertexID                              VertexID;                                          // 0x0000(0x0004)(BlueprintVisible, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FMeshElementAttributeList              VertexInstanceAttributes;                          // 0x0008(0x0010)(BlueprintVisible, NativeAccessSpecifierPublic)
-	struct FVertexInstanceID                      OriginalVertexInstanceID;                          // 0x0018(0x0004)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FVertexInstanceToCreate;
-
-// ScriptStruct EditableMesh.VertexToCreate
-// 0x0018 (0x0018 - 0x0000)
-struct FVertexToCreate final
-{
-public:
-	struct FMeshElementAttributeList              VertexAttributes;                                  // 0x0000(0x0010)(BlueprintVisible, NativeAccessSpecifierPublic)
-	struct FVertexID                              OriginalVertexID;                                  // 0x0010(0x0004)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FVertexToCreate;
-
-// ScriptStruct EditableMesh.SubdividedQuadVertex
-// 0x0034 (0x0034 - 0x0000)
-struct FSubdividedQuadVertex final
-{
-public:
-	int32                                         VertexPositionIndex;                               // 0x0000(0x0004)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector2D                              TextureCoordinate0;                                // 0x0004(0x0008)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector2D                              TextureCoordinate1;                                // 0x000C(0x0008)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FColor                                 VertexColor;                                       // 0x0014(0x0004)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector                                VertexNormal;                                      // 0x0018(0x000C)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector                                VertexTangent;                                     // 0x0024(0x000C)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         VertexBinormalSign;                                // 0x0030(0x0004)(BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSubdividedQuadVertex;
-
-// ScriptStruct EditableMesh.SubdividedQuad
-// 0x00D0 (0x00D0 - 0x0000)
-struct FSubdividedQuad final
-{
-public:
-	struct FSubdividedQuadVertex                  QuadVertex0;                                       // 0x0000(0x0034)(BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	struct FSubdividedQuadVertex                  QuadVertex1;                                       // 0x0034(0x0034)(BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	struct FSubdividedQuadVertex                  QuadVertex2;                                       // 0x0068(0x0034)(BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-	struct FSubdividedQuadVertex                  QuadVertex3;                                       // 0x009C(0x0034)(BlueprintVisible, NoDestructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSubdividedQuad;
-
 // ScriptStruct EditableMesh.SubdivisionLimitSection
 // 0x0010 (0x0010 - 0x0000)
 struct FSubdivisionLimitSection final
 {
 public:
-	TArray<struct FSubdividedQuad>                SubdividedQuads;                                   // 0x0000(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSubdividedQuad>                SubdividedQuads;                                   // 0x0000(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FSubdivisionLimitSection;
 
@@ -391,23 +403,11 @@ DUMPER7_ASSERTS_FSubdividedWireEdge;
 struct FSubdivisionLimitData final
 {
 public:
-	TArray<struct FVector>                        VertexPositions;                                   // 0x0000(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FSubdivisionLimitSection>       Sections;                                          // 0x0010(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FSubdividedWireEdge>            SubdividedWireEdges;                               // 0x0020(0x0010)(BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FVector>                        VertexPositions;                                   // 0x0000(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<struct FSubdivisionLimitSection>       Sections;                                          // 0x0010(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<struct FSubdividedWireEdge>            SubdividedWireEdges;                               // 0x0020(0x0010)(BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FSubdivisionLimitData;
-
-// ScriptStruct EditableMesh.RenderingPolygonGroup
-// 0x0048 (0x0048 - 0x0000)
-struct alignas(0x08) FRenderingPolygonGroup final
-{
-public:
-	uint32                                        RenderingSectionIndex;                             // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         MaterialIndex;                                     // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         MaxTriangles;                                      // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_C[0x3C];                                       // 0x000C(0x003C)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FRenderingPolygonGroup;
 
 // ScriptStruct EditableMesh.RenderingPolygon
 // 0x0018 (0x0018 - 0x0000)
@@ -416,7 +416,7 @@ struct FRenderingPolygon final
 public:
 	struct FPolygonGroupID                        PolygonGroupID;                                    // 0x0000(0x0004)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FTriangleID>                    TriangulatedPolygonTriangleIndices;                // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FTriangleID>                    TriangulatedPolygonTriangleIndices;                // 0x0008(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FRenderingPolygon;
 

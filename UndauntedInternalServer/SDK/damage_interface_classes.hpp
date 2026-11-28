@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass damage_interface.damage_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Idamage_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Idamage_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetDamageRow(class FName DamageKey, struct FDamageTableData* DamageRow, float* DamageScale, bool* RowFound);
 

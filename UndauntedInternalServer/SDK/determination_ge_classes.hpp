@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass determination_ge.determination_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Udetermination_ge_C final : public UGameplayEffect
 {
 public:

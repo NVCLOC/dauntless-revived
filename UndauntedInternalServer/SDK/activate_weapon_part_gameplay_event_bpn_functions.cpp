@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 class FString Uactivate_weapon_part_gameplay_event_bpn_C::GetNotifyName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("activate_weapon_part_gameplay_event_bpn_C", "GetNotifyName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNotifyName", FnName));
 
 	Params::activate_weapon_part_gameplay_event_bpn_C_GetNotifyName Parms{};
 
@@ -45,10 +43,8 @@ class FString Uactivate_weapon_part_gameplay_event_bpn_C::GetNotifyName() const
 
 bool Uactivate_weapon_part_gameplay_event_bpn_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("activate_weapon_part_gameplay_event_bpn_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::activate_weapon_part_gameplay_event_bpn_C_Received_Notify Parms{};
 

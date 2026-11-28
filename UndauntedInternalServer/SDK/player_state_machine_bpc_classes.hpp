@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
+#include "EPlayerStatesLayered_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "EPlayerStatesLayered_structs.hpp"
+#include "EPlayerStatesDefault_structs.hpp"
 #include "strafe_transition_states_structs.hpp"
 #include "strafe_states_structs.hpp"
-#include "EPlayerStatesDefault_structs.hpp"
 #include "CoreUObject_structs.hpp"
 
 
@@ -77,7 +77,7 @@ public:
 public:
 	void ExecuteUbergraph_player_state_machine_bpc(int32 EntryPoint);
 	void SetInputScale(float MoveForward, float MoveRight, bool InputDisabled);
-	void SetMaxDesiredLocomotionState(bool enable, EArchonLocomotionState MaxDesiredLocoState);
+	void SetMaxDesiredLocomotionState(bool Enable, EArchonLocomotionState MaxDesiredLocoState);
 	void Server_UpdateStrafeTransitionState(Estrafe_transition_states StrafeTransitionState_0);
 	void Server_UpdateSpeed(float Speed);
 	void EndStrafe();
@@ -96,11 +96,11 @@ public:
 	void JumpLandEnd();
 	void UpdateStateMachine();
 	void OnPlayerStateDefaultChanged(EPlayerStatesDefault NewPlayerState, EPlayerStatesDefault PreviousPlayerState);
-	void SetStrafingMode(bool enable);
+	void SetStrafingMode(bool Enable);
 	void GetDefaultMovementSettings();
 	void UpdateStrafeTransitionStates(Estrafe_transition_states* State, bool* StateChanged);
 	void GetIndexFromAngle(float InputPin, TArray<float>& Array, int32* Array_Index);
-	void DebugDrawStrafePivots(bool enable, float Radius);
+	void DebugDrawStrafePivots(bool Enable, float Radius);
 	float GetTopDownAimRotation();
 	void GetStrafeTransitionState(Estrafe_transition_states* StrafeTransitionState_0);
 	void CalculateLocomotionState();

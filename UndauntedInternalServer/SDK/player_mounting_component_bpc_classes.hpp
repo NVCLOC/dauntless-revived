@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "AkAudio_structs.hpp"
+#include "Archon_structs.hpp"
+#include "Archon_classes.hpp"
+#include "reticle_type_structs.hpp"
 #include "player_mounting_socket_effects_structs.hpp"
 #include "PhoenixAnimationCore_structs.hpp"
-#include "reticle_type_structs.hpp"
+#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -41,7 +41,7 @@ public:
 	uint8                                         Pad_18C[0x4];                                      // 0x018C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class Uplayer_aiming_bpc_C*                   AimingComponent;                                   // 0x0190(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FArchonMountableTarget                 CurrentAimTarget;                                  // 0x0198(0x0018)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, ContainsInstancedReference)
-	TArray<struct Fplayer_mounting_socket_effects> MountableSocketEffects;                           // 0x01B0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<struct Fplayer_mounting_socket_effects> MountableSocketEffects;                           // 0x01B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
 	class UParticleSystemComponent*               PrimaryLanternEffect;                              // 0x01C0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UArchonInputComponent*                  AimingInputComponent;                              // 0x01C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UParticleSystemComponent*               AttachmentBeamEffect;                              // 0x01D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -86,7 +86,7 @@ public:
 	void HasReticle(bool* HasReticle_0);
 
 	void HasDesiredCameraSettings(bool* NewParam) const;
-	void GetDesiredCameraSettings(float DefaultCameraDistance, float DefaultCameraFOV, const struct FVector& DefaultCameraOffset, const struct FVector& DefaultCameraTargetOffset, float DefaultCameraLagSpeed, float* CameraDistance, float* CameraFoV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed) const;
+	void GetDesiredCameraSettings(float DefaultCameraDistance, float DefaultCameraFOV, const struct FVector& DefaultCameraOffset, const struct FVector& DefaultCameraTargetOffset, float DefaultCameraLagSpeed, float* CameraDistance, float* CameraFOV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed) const;
 
 public:
 	static class UClass* StaticClass()

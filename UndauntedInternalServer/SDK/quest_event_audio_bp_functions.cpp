@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function quest_event_audio_bp.quest_event_audio_bp_C.OnProcessLocalizationDetailed
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
-// TArray<struct FDialogText>*             StringsToLoc                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FDialogText>*             StringsToLoc                                           (Parm, OutParm, ZeroConstructor)
 
 void Uquest_event_audio_bp_C::OnProcessLocalizationDetailed(TArray<struct FDialogText>* StringsToLoc) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_event_audio_bp_C", "OnProcessLocalizationDetailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProcessLocalizationDetailed", FnName));
 
 	Params::quest_event_audio_bp_C_OnProcessLocalizationDetailed Parms{};
 
@@ -46,10 +44,8 @@ void Uquest_event_audio_bp_C::OnProcessLocalizationDetailed(TArray<struct FDialo
 
 void Uquest_event_audio_bp_C::GetText(class UArchonSpeaker* Speaker, ECharacterGender PlayerGender, class FText* Text_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_event_audio_bp_C", "GetText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetText", FnName));
 
 	Params::quest_event_audio_bp_C_GetText Parms{};
 
@@ -70,10 +66,8 @@ void Uquest_event_audio_bp_C::GetText(class UArchonSpeaker* Speaker, ECharacterG
 
 void Uquest_event_audio_bp_C::HasText(bool* TextPresent) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_event_audio_bp_C", "HasText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasText", FnName));
 
 	Params::quest_event_audio_bp_C_HasText Parms{};
 
@@ -91,10 +85,8 @@ void Uquest_event_audio_bp_C::HasText(bool* TextPresent) const
 
 void Uquest_event_audio_bp_C::GetEvent(class UAkAudioEventBase** Event) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_event_audio_bp_C", "GetEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetEvent", FnName));
 
 	Params::quest_event_audio_bp_C_GetEvent Parms{};
 

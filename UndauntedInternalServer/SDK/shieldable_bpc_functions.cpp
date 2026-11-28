@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ushieldable_bpc_C::ExecuteUbergraph_shieldable_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "ExecuteUbergraph_shieldable_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "shieldable_bpc_C", "ExecuteUbergraph_shieldable_bpc", FuncInfo);
 
 	Params::shieldable_bpc_C_ExecuteUbergraph_shieldable_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Ushieldable_bpc_C::ExecuteUbergraph_shieldable_bpc(int32 EntryPoint)
 
 void Ushieldable_bpc_C::ShieldBreak()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "ShieldBreak");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShieldBreak", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ushieldable_bpc_C::ShieldBreak()
 
 void Ushieldable_bpc_C::MulticastAddShieldFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "MulticastAddShieldFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastAddShieldFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Ushieldable_bpc_C::MulticastAddShieldFX()
 
 void Ushieldable_bpc_C::CheckShieldExpiry()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "CheckShieldExpiry");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckShieldExpiry", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Ushieldable_bpc_C::CheckShieldExpiry()
 
 void Ushieldable_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::shieldable_bpc_C_ReceiveTick Parms{};
 
@@ -103,10 +93,8 @@ void Ushieldable_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Ushieldable_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -120,10 +108,8 @@ void Ushieldable_bpc_C::ReceiveBeginPlay()
 
 void Ushieldable_bpc_C::DebugShieldRemoved(const struct Fshield_data& ShieldData_0, const struct FGameplayTag& RemovalReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "DebugShieldRemoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugShieldRemoved", FnName));
 
 	Params::shieldable_bpc_C_DebugShieldRemoved Parms{};
 
@@ -139,10 +125,8 @@ void Ushieldable_bpc_C::DebugShieldRemoved(const struct Fshield_data& ShieldData
 
 void Ushieldable_bpc_C::DebugDraw()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "DebugDraw");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugDraw", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -160,10 +144,8 @@ void Ushieldable_bpc_C::DebugDraw()
 
 void Ushieldable_bpc_C::AddShield(float ShieldAmount, float ShieldPriority, const struct FGameplayTagContainer& ShieldTags, float ShieldDuration, bool* AddedShieldSuccessfully, struct FGuid* Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "AddShield");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddShield", FnName));
 
 	Params::shieldable_bpc_C_AddShield Parms{};
 
@@ -190,10 +172,8 @@ void Ushieldable_bpc_C::AddShield(float ShieldAmount, float ShieldPriority, cons
 
 void Ushieldable_bpc_C::TryRemoveShieldByGUID(const struct FGuid& Guid, const struct FGameplayTag& RemovedReasonTag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "TryRemoveShieldByGUID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryRemoveShieldByGUID", FnName));
 
 	Params::shieldable_bpc_C_TryRemoveShieldByGUID Parms{};
 
@@ -212,10 +192,8 @@ void Ushieldable_bpc_C::TryRemoveShieldByGUID(const struct FGuid& Guid, const st
 
 void Ushieldable_bpc_C::GetShieldWithGUID(const struct FGuid& Guid, int32* ShieldIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "GetShieldWithGUID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetShieldWithGUID", FnName));
 
 	Params::shieldable_bpc_C_GetShieldWithGUID Parms{};
 
@@ -235,10 +213,8 @@ void Ushieldable_bpc_C::GetShieldWithGUID(const struct FGuid& Guid, int32* Shiel
 
 void Ushieldable_bpc_C::InternalAdjustShield(float Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "InternalAdjustShield");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalAdjustShield", FnName));
 
 	Params::shieldable_bpc_C_InternalAdjustShield Parms{};
 
@@ -253,10 +229,8 @@ void Ushieldable_bpc_C::InternalAdjustShield(float Amount)
 
 void Ushieldable_bpc_C::UpdateShieldDataFromAbilitySystem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "UpdateShieldDataFromAbilitySystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateShieldDataFromAbilitySystem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -270,10 +244,8 @@ void Ushieldable_bpc_C::UpdateShieldDataFromAbilitySystem()
 
 void Ushieldable_bpc_C::TryRemoveShieldsByTagQuery(const struct FGameplayTagQuery& TagQuery, const struct FGameplayTag& RemovedReasonTag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "TryRemoveShieldsByTagQuery");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryRemoveShieldsByTagQuery", FnName));
 
 	Params::shieldable_bpc_C_TryRemoveShieldsByTagQuery Parms{};
 
@@ -293,10 +265,8 @@ void Ushieldable_bpc_C::TryRemoveShieldsByTagQuery(const struct FGameplayTagQuer
 
 void Ushieldable_bpc_C::InternalRemoveShieldByIndex(int32 Index_0, const struct FGameplayTag& RemovedReasonTag, bool AdjustAbilitySystemShield)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "InternalRemoveShieldByIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalRemoveShieldByIndex", FnName));
 
 	Params::shieldable_bpc_C_InternalRemoveShieldByIndex Parms{};
 
@@ -313,10 +283,8 @@ void Ushieldable_bpc_C::InternalRemoveShieldByIndex(int32 Index_0, const struct 
 
 void Ushieldable_bpc_C::OnRep_ShieldActive()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "OnRep_ShieldActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_ShieldActive", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -327,10 +295,8 @@ void Ushieldable_bpc_C::OnRep_ShieldActive()
 
 void Ushieldable_bpc_C::InternalUpdateShieldActive()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "InternalUpdateShieldActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalUpdateShieldActive", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -343,10 +309,8 @@ void Ushieldable_bpc_C::InternalUpdateShieldActive()
 
 void Ushieldable_bpc_C::RefreshShieldsWithTags(const struct FGameplayTagContainer& RequiredTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "RefreshShieldsWithTags");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshShieldsWithTags", FnName));
 
 	Params::shieldable_bpc_C_RefreshShieldsWithTags Parms{};
 
@@ -363,10 +327,8 @@ void Ushieldable_bpc_C::RefreshShieldsWithTags(const struct FGameplayTagContaine
 
 void Ushieldable_bpc_C::InternalRefreshShieldByIndex(int32 Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "InternalRefreshShieldByIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalRefreshShieldByIndex", FnName));
 
 	Params::shieldable_bpc_C_InternalRefreshShieldByIndex Parms{};
 
@@ -387,10 +349,8 @@ void Ushieldable_bpc_C::InternalRefreshShieldByIndex(int32 Index_0)
 
 void Ushieldable_bpc_C::AddShieldValueToExisingShield(const struct FGuid& ShieldGUID, float AmountToAdd, bool AlsoRefreshDuration, bool* Succeeded, float* NewShieldAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "AddShieldValueToExisingShield");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddShieldValueToExisingShield", FnName));
 
 	Params::shieldable_bpc_C_AddShieldValueToExisingShield Parms{};
 
@@ -416,10 +376,8 @@ void Ushieldable_bpc_C::AddShieldValueToExisingShield(const struct FGuid& Shield
 
 void Ushieldable_bpc_C::ApplyShieldParameters(struct Fshield_data& ShieldData_0, bool* ShouldApplyShield)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "ApplyShieldParameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyShieldParameters", FnName));
 
 	Params::shieldable_bpc_C_ApplyShieldParameters Parms{};
 
@@ -442,10 +400,8 @@ void Ushieldable_bpc_C::ApplyShieldParameters(struct Fshield_data& ShieldData_0,
 
 void Ushieldable_bpc_C::GetShieldValueFromTaggedShields(const struct FGameplayTag& TagRequired, float* TotalShieldValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("shieldable_bpc_C", "GetShieldValueFromTaggedShields");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetShieldValueFromTaggedShields", FnName));
 
 	Params::shieldable_bpc_C_GetShieldValueFromTaggedShields Parms{};
 

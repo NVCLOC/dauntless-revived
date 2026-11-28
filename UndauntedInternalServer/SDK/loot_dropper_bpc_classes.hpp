@@ -10,15 +10,15 @@
 
 #include "Basic.hpp"
 
+#include "shiny_loot_infos_structs.hpp"
+#include "shiny_loot_info_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "Archon_structs.hpp"
 #include "shiny_drop_queue_data_structs.hpp"
-#include "shiny_loot_infos_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "name_int_map_structs.hpp"
+#include "Archon_structs.hpp"
 #include "persistent_request_result_structs.hpp"
-#include "shiny_loot_info_structs.hpp"
 #include "behemoth_bodypart_type_structs.hpp"
 #include "HuntActivityType_structs.hpp"
 #include "loot_drop_behavior_structs.hpp"
@@ -33,16 +33,16 @@ class Uloot_dropper_bpc_C final : public UActorComponent
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class Ueqs_gameplay_bpc_C*                    eqs_gameplay_bpc;                                  // 0x00B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fshiny_drop_queue_data>         ShinyDropQueue;                                    // 0x00C0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<class UDataTable*>                     BehemothConditionalBreakTables;                    // 0x00D0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<class UDataTable*>                     GenericConditionalLootTables;                      // 0x00E0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fshiny_drop_queue_data>         ShinyDropQueue;                                    // 0x00C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<class UDataTable*>                     BehemothConditionalBreakTables;                    // 0x00D0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<class UDataTable*>                     GenericConditionalLootTables;                      // 0x00E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FDataTableRowHandle                    DefaultLoot;                                       // 0x00F0(0x0010)(Edit, BlueprintVisible, NoDestructor)
-	TMap<struct FGuid, struct Fshiny_loot_infos>  PrerolledLootRequests;                             // 0x0100(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
-	TMap<class APlayerState*, struct Fname_int_map> LootDropsAllowedByPlayer;                        // 0x0150(0x0050)(Edit, BlueprintVisible, DisableEditOnTemplate)
+	TMap<struct FGuid, struct Fshiny_loot_infos>  PrerolledLootRequests;                             // 0x0100(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TMap<class APlayerState*, struct Fname_int_map> LootDropsAllowedByPlayer;                        // 0x0150(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 	class UEnvQuery*                              L_EqsToUse;                                        // 0x01A0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fshiny_loot_info>               L_ShinyInfos;                                      // 0x01A8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fshiny_loot_info>               L_ShinyInfos;                                      // 0x01A8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct FGuid                                  L_GUID;                                            // 0x01B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fshiny_loot_info>               L_ShinyData;                                       // 0x01C8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fshiny_loot_info>               L_ShinyData;                                       // 0x01C8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class FName                                   L_BehemothMetadataName;                            // 0x01D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   BehemothName;                                      // 0x01E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

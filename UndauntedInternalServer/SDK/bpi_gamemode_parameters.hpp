@@ -48,7 +48,7 @@ DUMPER7_ASSERTS_bpi_gamemode_C_IsIntroCinematicEnabled;
 struct bpi_gamemode_C_GetCurrentSpawnedBehemoths final
 {
 public:
-	TArray<class AArchonBehemoth*>                CurrentSpawnedBehemoths;                           // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class AArchonBehemoth*>                CurrentSpawnedBehemoths;                           // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_bpi_gamemode_C_GetCurrentSpawnedBehemoths;
 

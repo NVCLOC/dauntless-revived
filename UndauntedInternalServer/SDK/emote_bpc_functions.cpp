@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uemote_bpc_C::ExecuteUbergraph_emote_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "ExecuteUbergraph_emote_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "emote_bpc_C", "ExecuteUbergraph_emote_bpc", FuncInfo);
 
 	Params::emote_bpc_C_ExecuteUbergraph_emote_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uemote_bpc_C::ExecuteUbergraph_emote_bpc(int32 EntryPoint)
 
 void Uemote_bpc_C::Stop_Emote_Audio_Server(bool Interrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "Stop_Emote_Audio_Server");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stop_Emote_Audio_Server", FnName));
 
 	Params::emote_bpc_C_Stop_Emote_Audio_Server Parms{};
 
@@ -63,10 +59,8 @@ void Uemote_bpc_C::Stop_Emote_Audio_Server(bool Interrupted)
 
 void Uemote_bpc_C::Stop_Emote_Audio_Multicast(bool Interrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "Stop_Emote_Audio_Multicast");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stop_Emote_Audio_Multicast", FnName));
 
 	Params::emote_bpc_C_Stop_Emote_Audio_Multicast Parms{};
 
@@ -83,10 +77,8 @@ void Uemote_bpc_C::Stop_Emote_Audio_Multicast(bool Interrupted)
 
 void Uemote_bpc_C::ServerSetEmoteState(bool IsPlayingEmote__0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "ServerSetEmoteState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSetEmoteState", FnName));
 
 	Params::emote_bpc_C_ServerSetEmoteState Parms{};
 
@@ -104,10 +96,8 @@ void Uemote_bpc_C::ServerSetEmoteState(bool IsPlayingEmote__0)
 
 void Uemote_bpc_C::OnMovementModeChanged_Event_0(EMovementMode PreviousMovementMode, EMovementMode NewMovementMode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "OnMovementModeChanged_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMovementModeChanged_Event_0", FnName));
 
 	Params::emote_bpc_C_OnMovementModeChanged_Event_0 Parms{};
 
@@ -125,10 +115,8 @@ void Uemote_bpc_C::OnMovementModeChanged_Event_0(EMovementMode PreviousMovementM
 
 void Uemote_bpc_C::TriggerEmote(int32 EmoteIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "TriggerEmote");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEmote", FnName));
 
 	Params::emote_bpc_C_TriggerEmote Parms{};
 
@@ -146,10 +134,8 @@ void Uemote_bpc_C::TriggerEmote(int32 EmoteIndex)
 
 void Uemote_bpc_C::OnEmoteBlendOut(class UAnimMontage* Montage, bool bInterrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "OnEmoteBlendOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEmoteBlendOut", FnName));
 
 	Params::emote_bpc_C_OnEmoteBlendOut Parms{};
 
@@ -167,10 +153,8 @@ void Uemote_bpc_C::OnEmoteBlendOut(class UAnimMontage* Montage, bool bInterrupte
 
 void Uemote_bpc_C::OnSheatheWeaponEnd_Event_0(bool Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "OnSheatheWeaponEnd_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSheatheWeaponEnd_Event_0", FnName));
 
 	Params::emote_bpc_C_OnSheatheWeaponEnd_Event_0 Parms{};
 
@@ -187,10 +171,8 @@ void Uemote_bpc_C::OnSheatheWeaponEnd_Event_0(bool Success)
 
 void Uemote_bpc_C::PlayEmoteAnim(TSoftObjectPtr<class UObject> Asset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "PlayEmoteAnim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEmoteAnim", FnName));
 
 	Params::emote_bpc_C_PlayEmoteAnim Parms{};
 
@@ -205,10 +187,8 @@ void Uemote_bpc_C::PlayEmoteAnim(TSoftObjectPtr<class UObject> Asset)
 
 void Uemote_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -221,10 +201,8 @@ void Uemote_bpc_C::ReceiveBeginPlay()
 
 void Uemote_bpc_C::OnLoaded_00A792C4495B9DB0E50C8D83189B60A1(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "OnLoaded_00A792C4495B9DB0E50C8D83189B60A1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_00A792C4495B9DB0E50C8D83189B60A1", FnName));
 
 	Params::emote_bpc_C_OnLoaded_00A792C4495B9DB0E50C8D83189B60A1 Parms{};
 
@@ -241,10 +219,8 @@ void Uemote_bpc_C::OnLoaded_00A792C4495B9DB0E50C8D83189B60A1(class UObject* Load
 
 bool Uemote_bpc_C::CanPerformEmote()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emote_bpc_C", "CanPerformEmote");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanPerformEmote", FnName));
 
 	Params::emote_bpc_C_CanPerformEmote Parms{};
 

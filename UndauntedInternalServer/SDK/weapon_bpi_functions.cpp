@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iweapon_bpi_C::SpecialAttackReady(bool* QReady)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "SpecialAttackReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SpecialAttackReady", FnName));
 
 	Params::weapon_bpi_C_SpecialAttackReady Parms{};
 
@@ -44,10 +42,8 @@ void Iweapon_bpi_C::SpecialAttackReady(bool* QReady)
 
 void Iweapon_bpi_C::GetUsesAutoAttachment(bool* UsesAutoAttachment)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "GetUsesAutoAttachment");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetUsesAutoAttachment", FnName));
 
 	Params::weapon_bpi_C_GetUsesAutoAttachment Parms{};
 
@@ -65,10 +61,8 @@ void Iweapon_bpi_C::GetUsesAutoAttachment(bool* UsesAutoAttachment)
 
 void Iweapon_bpi_C::GetBackSocketName(class FName* BackSocket)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "GetBackSocketName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBackSocketName", FnName));
 
 	Params::weapon_bpi_C_GetBackSocketName Parms{};
 
@@ -86,10 +80,8 @@ void Iweapon_bpi_C::GetBackSocketName(class FName* BackSocket)
 
 void Iweapon_bpi_C::CallWeaponSpecificFunction(class FName Function_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "CallWeaponSpecificFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CallWeaponSpecificFunction", FnName));
 
 	Params::weapon_bpi_C_CallWeaponSpecificFunction Parms{};
 
@@ -107,10 +99,8 @@ void Iweapon_bpi_C::CallWeaponSpecificFunction(class FName Function_Name)
 
 void Iweapon_bpi_C::ActivateSpecialAbilities_Interface(EAbilitySlot SlotToActivate, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "ActivateSpecialAbilities_Interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ActivateSpecialAbilities_Interface", FnName));
 
 	Params::weapon_bpi_C_ActivateSpecialAbilities_Interface Parms{};
 
@@ -133,10 +123,8 @@ void Iweapon_bpi_C::ActivateSpecialAbilities_Interface(EAbilitySlot SlotToActiva
 
 void Iweapon_bpi_C::CreateGameplayCueFX(EGameplayCueEvent EventType, const struct FGameplayCueParameters& Parameters, class UParticleSystem* Particle, class FName SocketLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "CreateGameplayCueFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CreateGameplayCueFX", FnName));
 
 	Params::weapon_bpi_C_CreateGameplayCueFX Parms{};
 
@@ -156,10 +144,8 @@ void Iweapon_bpi_C::CreateGameplayCueFX(EGameplayCueEvent EventType, const struc
 
 void Iweapon_bpi_C::GetWeaponAimPivotLocation(struct FVector* PIvotLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "GetWeaponAimPivotLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetWeaponAimPivotLocation", FnName));
 
 	Params::weapon_bpi_C_GetWeaponAimPivotLocation Parms{};
 
@@ -175,10 +161,8 @@ void Iweapon_bpi_C::GetWeaponAimPivotLocation(struct FVector* PIvotLocation)
 
 void Iweapon_bpi_C::Reload()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "Reload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Reload", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -189,10 +173,8 @@ void Iweapon_bpi_C::Reload()
 
 void Iweapon_bpi_C::ModifyAmmo()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "ModifyAmmo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ModifyAmmo", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -205,10 +187,8 @@ void Iweapon_bpi_C::ModifyAmmo()
 
 void Iweapon_bpi_C::GetBaseElementalHealthDamageModifier(float* BaseElementalHealthDamageModifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "GetBaseElementalHealthDamageModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBaseElementalHealthDamageModifier", FnName));
 
 	Params::weapon_bpi_C_GetBaseElementalHealthDamageModifier Parms{};
 
@@ -226,10 +206,8 @@ void Iweapon_bpi_C::GetBaseElementalHealthDamageModifier(float* BaseElementalHea
 
 void Iweapon_bpi_C::GetHammerClipOffset(struct FTransform* ClipOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "GetHammerClipOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetHammerClipOffset", FnName));
 
 	Params::weapon_bpi_C_GetHammerClipOffset Parms{};
 
@@ -248,10 +226,8 @@ void Iweapon_bpi_C::GetHammerClipOffset(struct FTransform* ClipOffset)
 
 void Iweapon_bpi_C::StartReloadWindow(bool ForceEmpoweredReload_IfApplicable_, bool ShowToBehemothVFXIfEmpowered)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "StartReloadWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StartReloadWindow", FnName));
 
 	Params::weapon_bpi_C_StartReloadWindow Parms{};
 
@@ -267,10 +243,8 @@ void Iweapon_bpi_C::StartReloadWindow(bool ForceEmpoweredReload_IfApplicable_, b
 
 void Iweapon_bpi_C::EndReloadWindow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "EndReloadWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EndReloadWindow", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -281,10 +255,8 @@ void Iweapon_bpi_C::EndReloadWindow()
 
 void Iweapon_bpi_C::ActivateWeaponPartGameplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "ActivateWeaponPartGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ActivateWeaponPartGameplay", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -298,10 +270,8 @@ void Iweapon_bpi_C::ActivateWeaponPartGameplay()
 
 void Iweapon_bpi_C::GetWeaponPartByType(EWeaponPartType WeaponPartType, class Uweapon_part_base_bpc_C** WeaponPartRef)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "GetWeaponPartByType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetWeaponPartByType", FnName));
 
 	Params::weapon_bpi_C_GetWeaponPartByType Parms{};
 
@@ -321,10 +291,8 @@ void Iweapon_bpi_C::GetWeaponPartByType(EWeaponPartType WeaponPartType, class Uw
 
 void Iweapon_bpi_C::GetTeamWeaponIcon(class UTexture2D** IconTexture)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "GetTeamWeaponIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetTeamWeaponIcon", FnName));
 
 	Params::weapon_bpi_C_GetTeamWeaponIcon Parms{};
 
@@ -342,10 +310,8 @@ void Iweapon_bpi_C::GetTeamWeaponIcon(class UTexture2D** IconTexture)
 
 void Iweapon_bpi_C::AoeElementType(EArchonElementType AoeElementType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "AoeElementType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AoeElementType", FnName));
 
 	Params::weapon_bpi_C_AoeElementType Parms{};
 
@@ -362,10 +328,8 @@ void Iweapon_bpi_C::AoeElementType(EArchonElementType AoeElementType_0)
 
 void Iweapon_bpi_C::GetSlowChargeBaseSpeed(float* SlowChargeBaseSpeed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "GetSlowChargeBaseSpeed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSlowChargeBaseSpeed", FnName));
 
 	Params::weapon_bpi_C_GetSlowChargeBaseSpeed Parms{};
 
@@ -389,10 +353,8 @@ void Iweapon_bpi_C::GetSlowChargeBaseSpeed(float* SlowChargeBaseSpeed)
 
 void Iweapon_bpi_C::ActivateTrail(class UParticleSystem* InParticle_System, float InLifetime, class FName InFirstSocketName, class FName InSecondSocketName, class UParticleSystem* InSecondaryParticle, class FName InSecondarySocketName, const struct FLinearColor& InAspectColor) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_bpi_C", "ActivateTrail");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ActivateTrail", FnName));
 
 	Params::weapon_bpi_C_ActivateTrail Parms{};
 

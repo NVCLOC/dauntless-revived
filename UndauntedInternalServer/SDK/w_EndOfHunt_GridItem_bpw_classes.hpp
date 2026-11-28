@@ -17,29 +17,29 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C
-// 0x0060 (0x0338 - 0x02D8)
+// 0x0060 (0x0330 - 0x02D0)
 class Uw_EndOfHunt_GridItem_bpw_C final : public UUserWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UWidgetAnimation*                       appearance;                                        // 0x02E0(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
-	class UTextBlock*                             Count_txt;                                         // 0x02E8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class USizeBox*                               RewardGridSlot;                                    // 0x02F0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UImage*                                 RewardIcon;                                        // 0x02F8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UTextBlock*                             RewardName;                                        // 0x0300(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UTextBlock*                             txt_itemType;                                      // 0x0308(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class FString                                 RewardDisplayName;                                 // 0x0310(0x0010)(Edit, BlueprintVisible, ZeroConstructor, Transient, HasGetValueTypeHash)
-	int32                                         Count;                                             // 0x0320(0x0004)(Edit, BlueprintVisible, ZeroConstructor, Transient, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
-	uint8                                         Pad_324[0x4];                                      // 0x0324(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 RewardItemType;                                    // 0x0328(0x0010)(Edit, BlueprintVisible, ZeroConstructor, Transient, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UWidgetAnimation*                       appearance;                                        // 0x02D8(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
+	class UTextBlock*                             Count_txt;                                         // 0x02E0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class USizeBox*                               RewardGridSlot;                                    // 0x02E8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UImage*                                 RewardIcon;                                        // 0x02F0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             RewardName;                                        // 0x02F8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             txt_itemType;                                      // 0x0300(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class FString                                 RewardDisplayName;                                 // 0x0308(0x0010)(Edit, BlueprintVisible, ZeroConstructor, Transient, HasGetValueTypeHash)
+	int32                                         Count;                                             // 0x0318(0x0004)(Edit, BlueprintVisible, ZeroConstructor, Transient, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
+	uint8                                         Pad_31C[0x4];                                      // 0x031C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 RewardItemType;                                    // 0x0320(0x0010)(Edit, BlueprintVisible, ZeroConstructor, Transient, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_w_EndOfHunt_GridItem_bpw(int32 EntryPoint);
-	void Load_Reward(const class FString& ItemId, TSoftObjectPtr<class UTexture2D> Icon, int32 Count_0);
-	void PlayEntranceAnim();
 	void Construct();
-	void OnLoaded_5F62F44841A79E8E95CFDEBC7641C056(class UObject* Loaded);
 	class FText GetText_0();
+	void Load_Reward(const class FString& ItemId, TSoftObjectPtr<class UTexture2D> Icon, int32 Count_0);
+	void OnLoaded_5F62F44841A79E8E95CFDEBC7641C056(class UObject* Loaded);
+	void PlayEntranceAnim();
 
 public:
 	static class UClass* StaticClass()

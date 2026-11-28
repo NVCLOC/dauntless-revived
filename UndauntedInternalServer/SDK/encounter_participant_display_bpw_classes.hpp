@@ -10,18 +10,18 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass encounter_participant_display_bpw.encounter_participant_display_bpw_C
-// 0x0008 (0x03F0 - 0x03E8)
+// 0x0008 (0x03D8 - 0x03D0)
 class Uencounter_participant_display_bpw_C final : public UEncounterParticipantDisplay
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03E8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_encounter_participant_display_bpw(int32 EntryPoint);

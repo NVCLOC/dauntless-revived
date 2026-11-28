@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 struct Ftuning_data_array final
 {
 public:
-	TArray<struct Fbehemoth_tuning_data>          TuningDatas_4_45ED239C4F7CACDA0136819823EF4B10;    // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbehemoth_tuning_data>          TuningDatas_4_45ED239C4F7CACDA0136819823EF4B10;    // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Ftuning_data_array;
 

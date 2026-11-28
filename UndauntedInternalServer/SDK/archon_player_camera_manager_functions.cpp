@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aarchon_player_camera_manager_C::ExecuteUbergraph_archon_player_camera_manager(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_player_camera_manager_C", "ExecuteUbergraph_archon_player_camera_manager");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "archon_player_camera_manager_C", "ExecuteUbergraph_archon_player_camera_manager", FuncInfo);
 
 	Params::archon_player_camera_manager_C_ExecuteUbergraph_archon_player_camera_manager Parms{};
 
@@ -43,10 +41,8 @@ void Aarchon_player_camera_manager_C::ExecuteUbergraph_archon_player_camera_mana
 
 void Aarchon_player_camera_manager_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_player_camera_manager_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::archon_player_camera_manager_C_ReceiveTick Parms{};
 
@@ -61,10 +57,8 @@ void Aarchon_player_camera_manager_C::ReceiveTick(float DeltaSeconds)
 
 void Aarchon_player_camera_manager_C::CameraStateChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_player_camera_manager_C", "CameraStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CameraStateChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Aarchon_player_camera_manager_C::CameraStateChanged()
 
 void Aarchon_player_camera_manager_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_player_camera_manager_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Aarchon_player_camera_manager_C::ReceiveBeginPlay()
 
 void Aarchon_player_camera_manager_C::UpdateCameraState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_player_camera_manager_C", "UpdateCameraState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCameraState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -110,10 +100,8 @@ void Aarchon_player_camera_manager_C::UpdateCameraState()
 
 float Aarchon_player_camera_manager_C::AdjustCameraDistanceFromPitch(float DesiredDistance, float MinDistance, class UCurveFloat* DistanceCurve, float MaxPitch, float MinPitch)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_player_camera_manager_C", "AdjustCameraDistanceFromPitch");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustCameraDistanceFromPitch", FnName));
 
 	Params::archon_player_camera_manager_C_AdjustCameraDistanceFromPitch Parms{};
 
@@ -136,10 +124,8 @@ float Aarchon_player_camera_manager_C::AdjustCameraDistanceFromPitch(float Desir
 
 struct FVector Aarchon_player_camera_manager_C::GetUnadjustedCameraLocation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_player_camera_manager_C", "GetUnadjustedCameraLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetUnadjustedCameraLocation", FnName));
 
 	Params::archon_player_camera_manager_C_GetUnadjustedCameraLocation Parms{};
 
@@ -154,10 +140,8 @@ struct FVector Aarchon_player_camera_manager_C::GetUnadjustedCameraLocation()
 
 void Aarchon_player_camera_manager_C::AdjustMinPitchFromCameraDistance()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_player_camera_manager_C", "AdjustMinPitchFromCameraDistance");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustMinPitchFromCameraDistance", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

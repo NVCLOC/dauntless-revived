@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_npc_interact_message_slates_bpw_C::ExecuteUbergraph_w_npc_interact_message_slates_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_message_slates_bpw_C", "ExecuteUbergraph_w_npc_interact_message_slates_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_npc_interact_message_slates_bpw_C", "ExecuteUbergraph_w_npc_interact_message_slates_bpw", FuncInfo);
 
 	Params::w_npc_interact_message_slates_bpw_C_ExecuteUbergraph_w_npc_interact_message_slates_bpw Parms{};
 
@@ -41,24 +39,8 @@ void Uw_npc_interact_message_slates_bpw_C::ExecuteUbergraph_w_npc_interact_messa
 
 void Uw_npc_interact_message_slates_bpw_C::Close()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_message_slates_bpw_C", "Close");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_npc_interact_message_slates_bpw.w_npc_interact_message_slates_bpw_C.OnAquireTopOfFocusStack
-// (Event, Public, BlueprintEvent)
-
-void Uw_npc_interact_message_slates_bpw_C::OnAquireTopOfFocusStack()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_message_slates_bpw_C", "OnAquireTopOfFocusStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +51,8 @@ void Uw_npc_interact_message_slates_bpw_C::OnAquireTopOfFocusStack()
 
 void Uw_npc_interact_message_slates_bpw_C::DisplayNextSlate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_message_slates_bpw_C", "DisplayNextSlate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisplayNextSlate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,16 +65,26 @@ void Uw_npc_interact_message_slates_bpw_C::DisplayNextSlate()
 
 class UWidget* Uw_npc_interact_message_slates_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_message_slates_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_npc_interact_message_slates_bpw_C_GetDefaultFocusedWidget Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function w_npc_interact_message_slates_bpw.w_npc_interact_message_slates_bpw_C.OnAquireTopOfFocusStack
+// (Event, Public, BlueprintEvent)
+
+void Uw_npc_interact_message_slates_bpw_C::OnAquireTopOfFocusStack()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAquireTopOfFocusStack", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

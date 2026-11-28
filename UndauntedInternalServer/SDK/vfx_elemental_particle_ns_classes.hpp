@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Engine_classes.hpp"
-#include "Archon_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "Archon_structs.hpp"
+#include "Engine_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -30,7 +30,7 @@ public:
 	struct FVector                                LocationOffset;                                    // 0x003C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FRotator                               RotationOffset;                                    // 0x0048(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	struct FVector                                ScaleMult;                                         // 0x0054(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<EArchonElementType, class UParticleSystem*> ElementToParticles;                             // 0x0060(0x0050)(Edit, BlueprintVisible)
+	TMap<EArchonElementType, class UParticleSystem*> ElementToParticles;                             // 0x0060(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          OnlyOneInstance;                                   // 0x00B0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          OnlyVisibleToLocalClient;                          // 0x00B1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_B2[0x2];                                       // 0x00B2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])

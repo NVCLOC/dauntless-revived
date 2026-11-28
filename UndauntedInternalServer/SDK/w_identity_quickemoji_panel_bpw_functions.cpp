@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_identity_quickemoji_panel_bpw_C::ExecuteUbergraph_w_identity_quickemoji_panel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickemoji_panel_bpw_C", "ExecuteUbergraph_w_identity_quickemoji_panel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_identity_quickemoji_panel_bpw_C", "ExecuteUbergraph_w_identity_quickemoji_panel_bpw", FuncInfo);
 
 	Params::w_identity_quickemoji_panel_bpw_C_ExecuteUbergraph_w_identity_quickemoji_panel_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_identity_quickemoji_panel_bpw_C::ExecuteUbergraph_w_identity_quickemoji_
 
 void Uw_identity_quickemoji_panel_bpw_C::SelectQuickChat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickemoji_panel_bpw_C", "SelectQuickChat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectQuickChat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_identity_quickemoji_panel_bpw_C::SelectQuickChat()
 
 void Uw_identity_quickemoji_panel_bpw_C::SelectRadialSlot()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickemoji_panel_bpw_C", "SelectRadialSlot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectRadialSlot", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

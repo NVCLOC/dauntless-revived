@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "GameplayTags_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "relative_or_world_structs.hpp"
-#include "speed_or_duration_info_structs.hpp"
-#include "beam_type_structs.hpp"
-#include "damage_guid_type_structs.hpp"
-#include "Archon_structs.hpp"
 #include "beam_collision_behavior_structs.hpp"
+#include "relative_or_world_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "beam_type_structs.hpp"
+#include "Archon_structs.hpp"
+#include "speed_or_duration_info_structs.hpp"
+#include "damage_guid_type_structs.hpp"
+#include "GameplayTags_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -53,7 +53,7 @@ public:
 	Edamage_guid_type                             DamageGUIDType_87_D9D416F34EC490987F42A1AB06CC84B7; // 0x0084(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_85[0x3];                                       // 0x0085(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGameplayTagContainer                  IgnoreTargetsWithTags_99_D678A09F4992B89840A4C0BD1CB4B7BC; // 0x0088(0x0020)(Edit, BlueprintVisible)
-	TArray<class UClass*>                         BuffsToApplyOnHit_100_BDE45A294DC399D428E3FC900FC85A43; // 0x00A8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UClass*>                         BuffsToApplyOnHit_100_BDE45A294DC399D428E3FC900FC85A43; // 0x00A8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class UCurveFloat*                            BeamSpeedCurve_16_E122FE614E85F1FFDB2B6997D316D11A; // 0x00B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct Fspeed_or_duration_info                BeamSpeedOrDuration_26_FE75C33D49249FD34F0F208E12239189; // 0x00C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   BeamOriginBoneName_34_190452D6481E1997F95CDBAAB8B0CCF6; // 0x00D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

@@ -632,10 +632,8 @@ bool UPhxBaseGameplayTask::IsStartedLocally() const
 
 bool UPhxBaseBlueprintGameplayTask::Authority_ReceivePreActivation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxBaseBlueprintGameplayTask", "Authority_ReceivePreActivation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_ReceivePreActivation", FnName));
 
 	Params::PhxBaseBlueprintGameplayTask_Authority_ReceivePreActivation Parms{};
 
@@ -655,10 +653,8 @@ bool UPhxBaseBlueprintGameplayTask::Authority_ReceivePreActivation()
 
 void UPhxBaseBlueprintGameplayTask::ReceiveOnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxBaseBlueprintGameplayTask", "ReceiveOnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -669,10 +665,8 @@ void UPhxBaseBlueprintGameplayTask::ReceiveOnFinished()
 
 void UPhxBaseBlueprintGameplayTask::ReceiveOnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxBaseBlueprintGameplayTask", "ReceiveOnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -685,10 +679,8 @@ void UPhxBaseBlueprintGameplayTask::ReceiveOnStarted()
 
 void UPhxBaseBlueprintGameplayTask::ReceiveOnTick(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxBaseBlueprintGameplayTask", "ReceiveOnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnTick", FnName));
 
 	Params::PhxBaseBlueprintGameplayTask_ReceiveOnTick Parms{};
 

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "weapon_part_audio_struct_structs.hpp"
 #include "weapon_part_emitter_struct_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -35,7 +35,7 @@ DUMPER7_ASSERTS_weapon_part_owner_bpi_C_MeshLoadedCallback;
 struct weapon_part_owner_bpi_C_TriggerWeaponPartFX final
 {
 public:
-	TArray<struct Fweapon_part_emitter_struct>    Fx;                                                // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fweapon_part_emitter_struct>    Fx;                                                // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	bool                                          Replicate;                                         // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_weapon_part_owner_bpi_C_TriggerWeaponPartFX;
@@ -45,7 +45,7 @@ DUMPER7_ASSERTS_weapon_part_owner_bpi_C_TriggerWeaponPartFX;
 struct weapon_part_owner_bpi_C_TriggerWeaponPartAudioStart final
 {
 public:
-	TArray<struct Fweapon_part_audio_struct>      Audio;                                             // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fweapon_part_audio_struct>      Audio;                                             // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	bool                                          Replicate;                                         // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_weapon_part_owner_bpi_C_TriggerWeaponPartAudioStart;
@@ -55,7 +55,7 @@ DUMPER7_ASSERTS_weapon_part_owner_bpi_C_TriggerWeaponPartAudioStart;
 struct weapon_part_owner_bpi_C_TriggerWeaponPartAudioEnd final
 {
 public:
-	TArray<struct Fweapon_part_audio_struct>      Audio;                                             // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fweapon_part_audio_struct>      Audio;                                             // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	bool                                          Replicate;                                         // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_weapon_part_owner_bpi_C_TriggerWeaponPartAudioEnd;

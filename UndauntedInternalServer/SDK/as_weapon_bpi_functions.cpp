@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ias_weapon_bpi_C::GetAetherStrikersMesh(class USceneComponent** AetherStrikersMesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("as_weapon_bpi_C", "GetAetherStrikersMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetAetherStrikersMesh", FnName));
 
 	Params::as_weapon_bpi_C_GetAetherStrikersMesh Parms{};
 
@@ -44,10 +42,8 @@ void Ias_weapon_bpi_C::GetAetherStrikersMesh(class USceneComponent** AetherStrik
 
 void Ias_weapon_bpi_C::GetComboColor(struct FLinearColor* ComboColor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("as_weapon_bpi_C", "GetComboColor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetComboColor", FnName));
 
 	Params::as_weapon_bpi_C_GetComboColor Parms{};
 

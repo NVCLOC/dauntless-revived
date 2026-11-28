@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass dot_frost_damage_ge.dot_frost_damage_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Udot_frost_damage_ge_C final : public UGameplayEffect
 {
 public:

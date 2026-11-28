@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iatmospheres_interface_C::GetWeatherType(Eweather_type_enum* Weather)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("atmospheres_interface_C", "GetWeatherType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetWeatherType", FnName));
 
 	Params::atmospheres_interface_C_GetWeatherType Parms{};
 
@@ -44,10 +42,8 @@ void Iatmospheres_interface_C::GetWeatherType(Eweather_type_enum* Weather)
 
 void Iatmospheres_interface_C::SetWindRotation(float SetWindRotation_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("atmospheres_interface_C", "SetWindRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetWindRotation", FnName));
 
 	Params::atmospheres_interface_C_SetWindRotation Parms{};
 

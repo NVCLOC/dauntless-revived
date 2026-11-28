@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "Engine_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
 
 
@@ -51,7 +51,7 @@ public:
 	class AActor*                                 CallFunc_GetOwner_ReturnValue_1;                   // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_HasAuthority_ReturnValue_1;               // 0x0068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_69[0x7];                                       // 0x0069(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAppliedCellEffectCounter>      K2Node_Event_EquippedCellEffects;                  // 0x0070(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      K2Node_Event_EquippedCellEffects;                  // 0x0070(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class UClass*                                 Temp_class_Variable;                               // 0x0080(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UClass*                                 K2Node_ClassDynamicCast_AsGameplay_Effect;         // 0x0088(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_ClassDynamicCast_bSuccess;                  // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -130,7 +130,7 @@ public:
 	bool                                          CallFunc_Less_IntInt_ReturnValue_4;                // 0x0320(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x0321(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_322[0x6];                                      // 0x0322(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAppliedCellEffectCounter>      K2Node_CustomEvent_CellEffects;                    // 0x0328(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      K2Node_CustomEvent_CellEffects;                    // 0x0328(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class AActor*                                 CallFunc_GetOwner_ReturnValue_7;                   // 0x0338(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue_3;  // 0x0340(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UClass*                                 Temp_class_Variable_2;                             // 0x0348(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -153,7 +153,7 @@ public:
 	bool                                          CallFunc_HasTag_ReturnValue_1;                     // 0x0389(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_38A[0x6];                                      // 0x038A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UClass*                                 K2Node_CustomEvent_Loaded_1;                       // 0x0390(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FAppliedCellEffectCounter>      CallFunc_UnpackRankedCellEffectsBP_ReturnValue;    // 0x0398(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      CallFunc_UnpackRankedCellEffectsBP_ReturnValue;    // 0x0398(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Array_Index_Variable_7;                   // 0x03A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_3AC[0x4];                                      // 0x03AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FAppliedCellEffectCounter              CallFunc_Array_Get_Item_5;                         // 0x03B0(0x0020)(NoDestructor)
@@ -172,19 +172,19 @@ public:
 	int32                                         CallFunc_Array_Length_ReturnValue_7;               // 0x04F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_7;                // 0x04F4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4F5[0x3];                                      // 0x04F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAppliedCellEffectCounter>      CallFunc_AddCellEffectToArrayBP_ReturnValue;       // 0x04F8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      CallFunc_AddCellEffectToArrayBP_ReturnValue;       // 0x04F8(0x0010)(ZeroConstructor, ReferenceParm)
 	class AActor*                                 CallFunc_GetOwner_ReturnValue_8;                   // 0x0508(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonCharacter*                       K2Node_DynamicCast_AsArchon_Character;             // 0x0510(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess_3;                     // 0x0518(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_519[0x7];                                      // 0x0519(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAppliedCellEffectCounter>      CallFunc_GetAllEquippedCellEffects_CellEffects;    // 0x0520(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      CallFunc_GetAllEquippedCellEffects_CellEffects;    // 0x0520(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FAppliedCellEffectCounter              K2Node_CustomEvent_AppliedCellEffectCounter;       // 0x0530(0x0020)(ConstParm, NoDestructor)
 	class AActor*                                 CallFunc_GetOwner_ReturnValue_9;                   // 0x0550(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FAppliedCellEffectCounter>      CallFunc_AddCellEffectToArrayBP_ReturnValue_1;     // 0x0558(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      CallFunc_AddCellEffectToArrayBP_ReturnValue_1;     // 0x0558(0x0010)(ZeroConstructor, ReferenceParm)
 	class AArchonCharacter*                       K2Node_DynamicCast_AsArchon_Character_1;           // 0x0568(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess_4;                     // 0x0570(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_571[0x7];                                      // 0x0571(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAppliedCellEffectCounter>      CallFunc_GetAllEquippedCellEffects_CellEffects_1;  // 0x0578(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      CallFunc_GetAllEquippedCellEffects_CellEffects_1;  // 0x0578(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Not_PreBool_ReturnValue_1;                // 0x0588(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_BooleanOR_ReturnValue_1;                  // 0x0589(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsInCity_ReturnValue;                     // 0x058A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -217,7 +217,7 @@ DUMPER7_ASSERTS_cell_manager_bpc_C_AddNewBonusEffect;
 struct cell_manager_bpc_C_BP_ApplyCellBonuses final
 {
 public:
-	TArray<struct FAppliedCellEffectCounter>      CellEffects;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      CellEffects;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_cell_manager_bpc_C_BP_ApplyCellBonuses;
 
@@ -235,7 +235,7 @@ DUMPER7_ASSERTS_cell_manager_bpc_C_OnDestroyed_Event_0;
 struct cell_manager_bpc_C_ApplyCellBonuses final
 {
 public:
-	TArray<struct FAppliedCellEffectCounter>      EquippedCellEffects;                               // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      EquippedCellEffects;                               // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_cell_manager_bpc_C_ApplyCellBonuses;
 
@@ -271,7 +271,7 @@ DUMPER7_ASSERTS_cell_manager_bpc_C_OnLoaded_F526342C4F02C9A0075E48B908F2675B;
 struct cell_manager_bpc_C_GetCurrentAppliedCellEffects final
 {
 public:
-	TArray<struct FAppliedCellEffectCounter>      AppliedCellEffects;                                // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      AppliedCellEffects;                                // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_cell_manager_bpc_C_GetCurrentAppliedCellEffects;
 
@@ -280,7 +280,7 @@ DUMPER7_ASSERTS_cell_manager_bpc_C_GetCurrentAppliedCellEffects;
 struct cell_manager_bpc_C_SetCurrentEffects final
 {
 public:
-	TArray<struct FAppliedCellEffectCounter>      NewEffectsBeingApplied;                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      NewEffectsBeingApplied;                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_cell_manager_bpc_C_SetCurrentEffects;
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_mainMenuNav_store_C::ExecuteUbergraph_w_mainMenuNav_store(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mainMenuNav_store_C", "ExecuteUbergraph_w_mainMenuNav_store");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_mainMenuNav_store_C", "ExecuteUbergraph_w_mainMenuNav_store", FuncInfo);
 
 	Params::w_mainMenuNav_store_C_ExecuteUbergraph_w_mainMenuNav_store Parms{};
 
@@ -41,10 +39,8 @@ void Uw_mainMenuNav_store_C::ExecuteUbergraph_w_mainMenuNav_store(int32 EntryPoi
 
 void Uw_mainMenuNav_store_C::BndEvt__BU_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mainMenuNav_store_C", "BndEvt__BU_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BU_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_mainMenuNav_store_C::BndEvt__BU_K2Node_ComponentBoundEvent_3_OnButtonHov
 
 void Uw_mainMenuNav_store_C::BndEvt__FocusButton_3_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mainMenuNav_store_C", "BndEvt__FocusButton_3_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_3_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_mainMenuNav_store_C::BndEvt__FocusButton_3_K2Node_ComponentBoundEvent_2_
 
 void Uw_mainMenuNav_store_C::BndEvt__BU_Signout_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mainMenuNav_store_C", "BndEvt__BU_Signout_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BU_Signout_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_mainMenuNav_store_C::BndEvt__BU_Signout_K2Node_ComponentBoundEvent_0_OnB
 
 void Uw_mainMenuNav_store_C::OnSynchronizeProperties()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mainMenuNav_store_C", "OnSynchronizeProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSynchronizeProperties", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Uw_mainMenuNav_store_C::OnSynchronizeProperties()
 
 void Uw_mainMenuNav_store_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mainMenuNav_store_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void Uw_mainMenuNav_store_C::Construct()
 
 ESlateVisibility Uw_mainMenuNav_store_C::GetVisibility_hover()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mainMenuNav_store_C", "GetVisibility_hover");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVisibility_hover", FnName));
 
 	Params::w_mainMenuNav_store_C_GetVisibility_hover Parms{};
 
@@ -135,10 +121,8 @@ ESlateVisibility Uw_mainMenuNav_store_C::GetVisibility_hover()
 
 struct FEventReply Uw_mainMenuNav_store_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mainMenuNav_store_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_mainMenuNav_store_C_OnFocusReceived Parms{};
 
@@ -158,10 +142,8 @@ struct FEventReply Uw_mainMenuNav_store_C::OnFocusReceived(const struct FGeometr
 
 ESlateVisibility Uw_mainMenuNav_store_C::GetVisibility_enabled()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mainMenuNav_store_C", "GetVisibility_enabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVisibility_enabled", FnName));
 
 	Params::w_mainMenuNav_store_C_GetVisibility_enabled Parms{};
 
@@ -176,10 +158,8 @@ ESlateVisibility Uw_mainMenuNav_store_C::GetVisibility_enabled()
 
 void Uw_mainMenuNav_store_C::SetNoEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mainMenuNav_store_C", "SetNoEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNoEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

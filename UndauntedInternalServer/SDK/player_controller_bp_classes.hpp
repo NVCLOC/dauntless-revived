@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "loot_condition_type_structs.hpp"
 #include "Engine_structs.hpp"
+#include "element_float_pair_structs.hpp"
+#include "loot_condition_type_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "element_float_pair_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "EndOfMatch_GameType_structs.hpp"
 #include "CinematicPlayerState_structs.hpp"
-#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -93,7 +93,7 @@ public:
 	TMulticastInlineDelegate<void(const class FString& InstanceID)> OnUpdateEquippedCells;           // 0x0C58(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	bool                                          SuppressingLootNotifications;                      // 0x0C68(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_C69[0x7];                                      // 0x0C69(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         LocalPatronBoostPlayers;                           // 0x0C70(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class FString>                         LocalPatronBoostPlayers;                           // 0x0C70(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TMulticastInlineDelegate<void(TArray<class FString>& PatronBoostPlayers)> OnGetPatronBoostPlayers; // 0x0C80(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	bool                                          bIsTutorialHuntActive;                             // 0x0C90(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_C91[0x7];                                      // 0x0C91(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -102,7 +102,7 @@ public:
 	uint8                                         Pad_CA4[0x4];                                      // 0x0CA4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class Ucomm_wheel_bpw_C*                      CommWheel;                                         // 0x0CA8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 TestString;                                        // 0x0CB0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FQuestObjectiveChangedEvent>    HuntQuestsProgressed;                              // 0x0CC0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FQuestObjectiveChangedEvent>    HuntQuestsProgressed;                              // 0x0CC0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          bControlOverlayVisible;                            // 0x0CD0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          bSocialPanelIsOpen;                                // 0x0CD1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_CD2[0x2];                                      // 0x0CD2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
@@ -110,7 +110,7 @@ public:
 	bool                                          HotkeyDelay;                                       // 0x0CD8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          Timeout;                                           // 0x0CD9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_CDA[0x6];                                      // 0x0CDA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FChallengeObjectiveModifiedEvent> HuntChallengesProgressed;                        // 0x0CE0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FChallengeObjectiveModifiedEvent> HuntChallengesProgressed;                        // 0x0CE0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	int32                                         Pressed;                                           // 0x0CF0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Released;                                          // 0x0CF4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UQuickChatScreen*                       QuickChatScreen;                                   // 0x0CF8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -233,8 +233,6 @@ public:
 	void ShowBounties();
 	void OpenMatchmakingStatus(class UClass* WidgetToDisplayOnCancel);
 	void ShowMainMenu();
-	void InputActionPausePressed();
-	void InputActionPauseReleased();
 	void GetUsedMouse(bool* UsedMouse);
 	void GetUsedGamePad(bool* UsedGamePad);
 	void GetPlayerInterface(TScriptInterface<class Iplayer_interface_C>* Player_Interface);

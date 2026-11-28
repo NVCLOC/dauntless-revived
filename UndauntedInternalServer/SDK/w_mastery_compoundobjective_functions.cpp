@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_mastery_compoundobjective_C::ExecuteUbergraph_w_mastery_compoundobjective(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_compoundobjective_C", "ExecuteUbergraph_w_mastery_compoundobjective");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_mastery_compoundobjective_C", "ExecuteUbergraph_w_mastery_compoundobjective", FuncInfo);
 
 	Params::w_mastery_compoundobjective_C_ExecuteUbergraph_w_mastery_compoundobjective Parms{};
 
@@ -44,10 +42,8 @@ void Uw_mastery_compoundobjective_C::ExecuteUbergraph_w_mastery_compoundobjectiv
 
 void Uw_mastery_compoundobjective_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_compoundobjective_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_mastery_compoundobjective_C_Tick Parms{};
 
@@ -63,10 +59,8 @@ void Uw_mastery_compoundobjective_C::Tick(const struct FGeometry& MyGeometry, fl
 
 void Uw_mastery_compoundobjective_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_compoundobjective_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.ExecuteUbergraph_spawnedactor_manager_bpc
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uspawnedactor_manager_bpc_C::ExecuteUbergraph_spawnedactor_manager_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "ExecuteUbergraph_spawnedactor_manager_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "spawnedactor_manager_bpc_C", "ExecuteUbergraph_spawnedactor_manager_bpc", FuncInfo);
 
 	Params::spawnedactor_manager_bpc_C_ExecuteUbergraph_spawnedactor_manager_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uspawnedactor_manager_bpc_C::ExecuteUbergraph_spawnedactor_manager_bpc(int3
 
 void Uspawnedactor_manager_bpc_C::OnOwnerDestroyed(class AActor* DestroyedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "OnOwnerDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOwnerDestroyed", FnName));
 
 	Params::spawnedactor_manager_bpc_C_OnOwnerDestroyed Parms{};
 
@@ -61,10 +57,8 @@ void Uspawnedactor_manager_bpc_C::OnOwnerDestroyed(class AActor* DestroyedActor)
 
 void Uspawnedactor_manager_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uspawnedactor_manager_bpc_C::ReceiveBeginPlay()
 
 void Uspawnedactor_manager_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::spawnedactor_manager_bpc_C_ReceiveTick Parms{};
 
@@ -97,10 +89,8 @@ void Uspawnedactor_manager_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uspawnedactor_manager_bpc_C::Internal_RemoveActor(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "Internal_RemoveActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_RemoveActor", FnName));
 
 	Params::spawnedactor_manager_bpc_C_Internal_RemoveActor Parms{};
 
@@ -117,10 +107,8 @@ void Uspawnedactor_manager_bpc_C::Internal_RemoveActor(class AActor* Actor)
 
 void Uspawnedactor_manager_bpc_C::OnDestroyed_Event_0(class AActor* DestroyedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "OnDestroyed_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDestroyed_Event_0", FnName));
 
 	Params::spawnedactor_manager_bpc_C_OnDestroyed_Event_0 Parms{};
 
@@ -137,10 +125,8 @@ void Uspawnedactor_manager_bpc_C::OnDestroyed_Event_0(class AActor* DestroyedAct
 
 void Uspawnedactor_manager_bpc_C::AuthRegisterSpawnedActor(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "AuthRegisterSpawnedActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthRegisterSpawnedActor", FnName));
 
 	Params::spawnedactor_manager_bpc_C_AuthRegisterSpawnedActor Parms{};
 
@@ -159,10 +145,8 @@ void Uspawnedactor_manager_bpc_C::AuthRegisterSpawnedActor(class AActor* Actor)
 
 void Uspawnedactor_manager_bpc_C::GetIndexOfSpawnedActor(class AActor* Actor, int32* ClassIndex, int32* RefIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "GetIndexOfSpawnedActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIndexOfSpawnedActor", FnName));
 
 	Params::spawnedactor_manager_bpc_C_GetIndexOfSpawnedActor Parms{};
 
@@ -179,17 +163,15 @@ void Uspawnedactor_manager_bpc_C::GetIndexOfSpawnedActor(class AActor* Actor, in
 
 
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.GetIndexOfSpawnedActorClass
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UClass*                           ActorClass                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32*                                  Index_0                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uspawnedactor_manager_bpc_C::GetIndexOfSpawnedActorClass(class UClass* ActorClass, int32* Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "GetIndexOfSpawnedActorClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIndexOfSpawnedActorClass", FnName));
 
 	Params::spawnedactor_manager_bpc_C_GetIndexOfSpawnedActorClass Parms{};
 
@@ -203,7 +185,7 @@ void Uspawnedactor_manager_bpc_C::GetIndexOfSpawnedActorClass(class UClass* Acto
 
 
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.Internal_GetActorRef
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32                                   ClassIndex                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -211,10 +193,8 @@ void Uspawnedactor_manager_bpc_C::GetIndexOfSpawnedActorClass(class UClass* Acto
 
 void Uspawnedactor_manager_bpc_C::Internal_GetActorRef(int32 ClassIndex, class AActor* Actor, int32* RefIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "Internal_GetActorRef");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_GetActorRef", FnName));
 
 	Params::spawnedactor_manager_bpc_C_Internal_GetActorRef Parms{};
 
@@ -229,18 +209,16 @@ void Uspawnedactor_manager_bpc_C::Internal_GetActorRef(int32 ClassIndex, class A
 
 
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.GetSpawnedActorsOfClass
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UClass*                           ActorClass                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    GetChildren                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class AActor*>*                  Actors_0                                               (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  Actors_0                                               (Parm, OutParm, ZeroConstructor)
 
 void Uspawnedactor_manager_bpc_C::GetSpawnedActorsOfClass(class UClass* ActorClass, bool GetChildren, TArray<class AActor*>* Actors_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "GetSpawnedActorsOfClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSpawnedActorsOfClass", FnName));
 
 	Params::spawnedactor_manager_bpc_C_GetSpawnedActorsOfClass Parms{};
 
@@ -255,17 +233,15 @@ void Uspawnedactor_manager_bpc_C::GetSpawnedActorsOfClass(class UClass* ActorCla
 
 
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.CanSpawnActor
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UClass*                           ActorClass                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   CanSpawn                                               (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Uspawnedactor_manager_bpc_C::CanSpawnActor(class UClass* ActorClass, bool* CanSpawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "CanSpawnActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanSpawnActor", FnName));
 
 	Params::spawnedactor_manager_bpc_C_CanSpawnActor Parms{};
 
@@ -279,19 +255,17 @@ void Uspawnedactor_manager_bpc_C::CanSpawnActor(class UClass* ActorClass, bool* 
 
 
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.GetSpawnedActorDataForClass
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UClass*                           ActorClass                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   DataExists                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// struct Fspawnedactor_manager_info*      ActorData_0                                            (Parm, OutParm, HasGetValueTypeHash)
+// struct Fspawnedactor_manager_info*      ActorData_0                                            (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
 // int32*                                  DataIndex                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uspawnedactor_manager_bpc_C::GetSpawnedActorDataForClass(class UClass* ActorClass, bool* DataExists, struct Fspawnedactor_manager_info* ActorData_0, int32* DataIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "GetSpawnedActorDataForClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSpawnedActorDataForClass", FnName));
 
 	Params::spawnedactor_manager_bpc_C_GetSpawnedActorDataForClass Parms{};
 
@@ -311,7 +285,7 @@ void Uspawnedactor_manager_bpc_C::GetSpawnedActorDataForClass(class UClass* Acto
 
 
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.UpdateAllowedAmount
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UClass*                           ActorClass                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32                                   AllowedAmount                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -320,10 +294,8 @@ void Uspawnedactor_manager_bpc_C::GetSpawnedActorDataForClass(class UClass* Acto
 
 void Uspawnedactor_manager_bpc_C::UpdateAllowedAmount(class UClass* ActorClass, int32 AllowedAmount, Etoo_many_actors_strategy FutureOverflowStrategy, Eupdate_max_actors_strategy WhatToDoWithCurrentOverflows)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "UpdateAllowedAmount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateAllowedAmount", FnName));
 
 	Params::spawnedactor_manager_bpc_C_UpdateAllowedAmount Parms{};
 
@@ -337,17 +309,15 @@ void Uspawnedactor_manager_bpc_C::UpdateAllowedAmount(class UClass* ActorClass, 
 
 
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.RemoveSpawnedActor
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32                                   ClassIndex                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32                                   RefIndex                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uspawnedactor_manager_bpc_C::RemoveSpawnedActor(int32 ClassIndex, int32 RefIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "RemoveSpawnedActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveSpawnedActor", FnName));
 
 	Params::spawnedactor_manager_bpc_C_RemoveSpawnedActor Parms{};
 
@@ -361,15 +331,13 @@ void Uspawnedactor_manager_bpc_C::RemoveSpawnedActor(int32 ClassIndex, int32 Ref
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.GetNumRemaining
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// struct Fspawnedactor_manager_info&      ActorInfo                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// struct Fspawnedactor_manager_info&      ActorInfo                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
 // int32*                                  NumSpawnsRemaining                                     (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uspawnedactor_manager_bpc_C::GetNumRemaining(struct Fspawnedactor_manager_info& ActorInfo, int32* NumSpawnsRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "GetNumRemaining");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumRemaining", FnName));
 
 	Params::spawnedactor_manager_bpc_C_GetNumRemaining Parms{};
 
@@ -385,16 +353,14 @@ void Uspawnedactor_manager_bpc_C::GetNumRemaining(struct Fspawnedactor_manager_i
 
 
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.GetAllSpawnedActors
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fspawnedactor_type_to_list>*SpawnedActors                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fspawnedactor_type_to_list>*SpawnedActors                                          (Parm, OutParm, ZeroConstructor)
 
 void Uspawnedactor_manager_bpc_C::GetAllSpawnedActors(TArray<struct Fspawnedactor_type_to_list>* SpawnedActors)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "GetAllSpawnedActors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAllSpawnedActors", FnName));
 
 	Params::spawnedactor_manager_bpc_C_GetAllSpawnedActors Parms{};
 
@@ -406,14 +372,12 @@ void Uspawnedactor_manager_bpc_C::GetAllSpawnedActors(TArray<struct Fspawnedacto
 
 
 // Function spawnedactor_manager_bpc.spawnedactor_manager_bpc_C.CleanupAllActors
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uspawnedactor_manager_bpc_C::CleanupAllActors()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spawnedactor_manager_bpc_C", "CleanupAllActors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CleanupAllActors", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

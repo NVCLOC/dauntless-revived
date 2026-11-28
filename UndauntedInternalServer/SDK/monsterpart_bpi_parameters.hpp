@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
 #include "behemoth_part_type_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "behemoth_bodypart_type_structs.hpp"
 
 
@@ -41,7 +41,7 @@ DUMPER7_ASSERTS_monsterpart_bpi_C_GetCurrentPartType;
 struct monsterpart_bpi_C_GetSeverPhatBones final
 {
 public:
-	TArray<class FName>                           SeverPhatBones;                                    // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class FName>                           SeverPhatBones;                                    // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_monsterpart_bpi_C_GetSeverPhatBones;
 
@@ -50,7 +50,7 @@ DUMPER7_ASSERTS_monsterpart_bpi_C_GetSeverPhatBones;
 struct monsterpart_bpi_C_GetPhatBones final
 {
 public:
-	TArray<class FName>                           PhATBones;                                         // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class FName>                           PhATBones;                                         // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_monsterpart_bpi_C_GetPhatBones;
 

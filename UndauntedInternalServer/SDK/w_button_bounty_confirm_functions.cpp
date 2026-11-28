@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_button_bounty_confirm_C::ExecuteUbergraph_w_button_bounty_confirm(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_bounty_confirm_C", "ExecuteUbergraph_w_button_bounty_confirm");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_button_bounty_confirm_C", "ExecuteUbergraph_w_button_bounty_confirm", FuncInfo);
 
 	Params::w_button_bounty_confirm_C_ExecuteUbergraph_w_button_bounty_confirm Parms{};
 
@@ -41,10 +39,8 @@ void Uw_button_bounty_confirm_C::ExecuteUbergraph_w_button_bounty_confirm(int32 
 
 void Uw_button_bounty_confirm_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_bounty_confirm_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_button_bounty_confirm_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent
 
 void Uw_button_bounty_confirm_C::SetInputKeyVisibility_Event(ESlateVisibility TargetVisibility)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_bounty_confirm_C", "SetInputKeyVisibility_Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInputKeyVisibility_Event", FnName));
 
 	Params::w_button_bounty_confirm_C_SetInputKeyVisibility_Event Parms{};
 
@@ -75,10 +69,8 @@ void Uw_button_bounty_confirm_C::SetInputKeyVisibility_Event(ESlateVisibility Ta
 
 void Uw_button_bounty_confirm_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_bounty_confirm_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uw_button_bounty_confirm_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent
 
 void Uw_button_bounty_confirm_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_bounty_confirm_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Uw_button_bounty_confirm_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent
 
 void Uw_button_bounty_confirm_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_bounty_confirm_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_button_bounty_confirm_C_PreConstruct Parms{};
 

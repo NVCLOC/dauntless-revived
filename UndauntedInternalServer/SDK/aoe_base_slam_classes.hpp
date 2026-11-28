@@ -48,8 +48,8 @@ public:
 	void ExecuteUbergraph_aoe_base_slam(int32 EntryPoint);
 	void ActivateAoeParticle();
 	void CustomAOELogic();
-	void Timeline_0__UpdateFunc();
 	void Timeline_0__FinishedFunc();
+	void Timeline_0__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

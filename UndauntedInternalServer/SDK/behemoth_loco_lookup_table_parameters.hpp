@@ -47,8 +47,8 @@ DUMPER7_ASSERTS_behemoth_loco_lookup_table_C_GetBehemothLocoData;
 struct behemoth_loco_lookup_table_C_GenerateData final
 {
 public:
-	TArray<struct Fobject_lookup_table_struct>    DataEntries;                                       // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct Fobject_lookup_table_struct>    LocalData;                                         // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fobject_lookup_table_struct>    DataEntries;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct Fobject_lookup_table_struct>    LocalData;                                         // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

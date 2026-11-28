@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool UAnimNotify_AkEvent_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AnimNotify_AkEvent_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::AnimNotify_AkEvent_C_Received_Notify Parms{};
 
@@ -49,10 +47,8 @@ bool UAnimNotify_AkEvent_C::Received_Notify(class USkeletalMeshComponent* MeshCo
 
 void UAnimNotify_AkEvent_C::ShouldExecuteNotify(class AActor* Owner, bool* ShouldExecute_) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AnimNotify_AkEvent_C", "ShouldExecuteNotify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldExecuteNotify", FnName));
 
 	Params::AnimNotify_AkEvent_C_ShouldExecuteNotify Parms{};
 
@@ -72,10 +68,8 @@ void UAnimNotify_AkEvent_C::ShouldExecuteNotify(class AActor* Owner, bool* Shoul
 
 void UAnimNotify_AkEvent_C::PlayEvent(class USceneComponent* TargetComponent) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AnimNotify_AkEvent_C", "PlayEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEvent", FnName));
 
 	Params::AnimNotify_AkEvent_C_PlayEvent Parms{};
 
@@ -95,10 +89,8 @@ void UAnimNotify_AkEvent_C::PlayEvent(class USceneComponent* TargetComponent) co
 
 void UAnimNotify_AkEvent_C::AudioEventCallback(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AnimNotify_AkEvent_C", "AudioEventCallback");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AudioEventCallback", FnName));
 
 	Params::AnimNotify_AkEvent_C_AudioEventCallback Parms{};
 
@@ -119,10 +111,8 @@ void UAnimNotify_AkEvent_C::AudioEventCallback(class UObject* WorldContext, EAkC
 
 bool UAnimNotify_AkEvent_C::OnAnimNotifyCreated(struct FAnimNotifyEvent& ContainingAnimNotifyEvent) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AnimNotify_AkEvent_C", "OnAnimNotifyCreated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimNotifyCreated", FnName));
 
 	Params::AnimNotify_AkEvent_C_OnAnimNotifyCreated Parms{};
 

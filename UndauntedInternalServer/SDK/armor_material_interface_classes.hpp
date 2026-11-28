@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass armor_material_interface.armor_material_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iarmor_material_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iarmor_material_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void HideSkinUnderArmor(TArray<class UMaterialInstanceDynamic*>& SkinDynamicMats, class UTexture2D* CutMask, EArmorType ArmourType, class Aarmour_part_base_bp_C* ArmourPart, class USkeletalMesh* SkinMesh, bool* Success);
 	void ToggleHideCustomFunction(bool Hide);

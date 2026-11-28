@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ueqs_gameplay_bpc_C::ExecuteUbergraph_eqs_gameplay_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "ExecuteUbergraph_eqs_gameplay_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "eqs_gameplay_bpc_C", "ExecuteUbergraph_eqs_gameplay_bpc", FuncInfo);
 
 	Params::eqs_gameplay_bpc_C_ExecuteUbergraph_eqs_gameplay_bpc Parms{};
 
@@ -44,10 +42,8 @@ void Ueqs_gameplay_bpc_C::ExecuteUbergraph_eqs_gameplay_bpc(int32 EntryPoint)
 
 void Ueqs_gameplay_bpc_C::RequestFinished(int32 RequestIndex, bool RequestCompletedSuccessfully)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "RequestFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestFinished", FnName));
 
 	Params::eqs_gameplay_bpc_C_RequestFinished Parms{};
 
@@ -66,10 +62,8 @@ void Ueqs_gameplay_bpc_C::RequestFinished(int32 RequestIndex, bool RequestComple
 
 void Ueqs_gameplay_bpc_C::OnQueryFinishedEvent_Event_1(class UEnvQueryInstanceBlueprintWrapper* QueryInstance, EEnvQueryStatus QueryStatus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "OnQueryFinishedEvent_Event_1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnQueryFinishedEvent_Event_1", FnName));
 
 	Params::eqs_gameplay_bpc_C_OnQueryFinishedEvent_Event_1 Parms{};
 
@@ -84,15 +78,13 @@ void Ueqs_gameplay_bpc_C::OnQueryFinishedEvent_Event_1(class UEnvQueryInstanceBl
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UEnvQuery*                        EQSQuery                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TArray<struct FEnvNamedValue>&    QueryParams                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FEnvNamedValue>&    QueryParams                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class FName                             BlackboardResultName                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ueqs_gameplay_bpc_C::AuthStoreEQSActorResultInBlackboard(class UEnvQuery* EQSQuery, const TArray<struct FEnvNamedValue>& QueryParams, class FName BlackboardResultName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "AuthStoreEQSActorResultInBlackboard");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStoreEQSActorResultInBlackboard", FnName));
 
 	Params::eqs_gameplay_bpc_C_AuthStoreEQSActorResultInBlackboard Parms{};
 
@@ -111,10 +103,8 @@ void Ueqs_gameplay_bpc_C::AuthStoreEQSActorResultInBlackboard(class UEnvQuery* E
 
 void Ueqs_gameplay_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::eqs_gameplay_bpc_C_ReceiveTick Parms{};
 
@@ -132,10 +122,8 @@ void Ueqs_gameplay_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Ueqs_gameplay_bpc_C::OnQueryFinishedEvent_Event_0(class UEnvQueryInstanceBlueprintWrapper* QueryInstance, EEnvQueryStatus QueryStatus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "OnQueryFinishedEvent_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnQueryFinishedEvent_Event_0", FnName));
 
 	Params::eqs_gameplay_bpc_C_OnQueryFinishedEvent_Event_0 Parms{};
 
@@ -150,16 +138,14 @@ void Ueqs_gameplay_bpc_C::OnQueryFinishedEvent_Event_0(class UEnvQueryInstanceBl
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UEnvQuery*                        Query                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TArray<struct FEnvNamedValue>&    QueryParams                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// const TArray<class UClass*>&            BuffClasses                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FEnvNamedValue>&    QueryParams                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// const TArray<class UClass*>&            BuffClasses                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // int32                                   MaxTargets                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ueqs_gameplay_bpc_C::AuthApplyBuffs(class UEnvQuery* Query, const TArray<struct FEnvNamedValue>& QueryParams, const TArray<class UClass*>& BuffClasses, int32 MaxTargets)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "AuthApplyBuffs");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthApplyBuffs", FnName));
 
 	Params::eqs_gameplay_bpc_C_AuthApplyBuffs Parms{};
 
@@ -177,10 +163,8 @@ void Ueqs_gameplay_bpc_C::AuthApplyBuffs(class UEnvQuery* Query, const TArray<st
 
 void Ueqs_gameplay_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -194,10 +178,8 @@ void Ueqs_gameplay_bpc_C::ReceiveBeginPlay()
 
 void Ueqs_gameplay_bpc_C::OnEQSGameplayEventFinished(class UEnvQueryInstanceBlueprintWrapper* QueryInstance, EEnvQueryStatus QueryStatus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "OnEQSGameplayEventFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEQSGameplayEventFinished", FnName));
 
 	Params::eqs_gameplay_bpc_C_OnEQSGameplayEventFinished Parms{};
 
@@ -215,10 +197,8 @@ void Ueqs_gameplay_bpc_C::OnEQSGameplayEventFinished(class UEnvQueryInstanceBlue
 
 void Ueqs_gameplay_bpc_C::ValidateComponent(bool* IsValid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "ValidateComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ValidateComponent", FnName));
 
 	Params::eqs_gameplay_bpc_C_ValidateComponent Parms{};
 
@@ -237,10 +217,8 @@ void Ueqs_gameplay_bpc_C::ValidateComponent(bool* IsValid)
 
 void Ueqs_gameplay_bpc_C::TickPersistentProjectileSpawn(int32 Index_0, Epersistent_request_result* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "TickPersistentProjectileSpawn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickPersistentProjectileSpawn", FnName));
 
 	Params::eqs_gameplay_bpc_C_TickPersistentProjectileSpawn Parms{};
 
@@ -258,18 +236,16 @@ void Ueqs_gameplay_bpc_C::TickPersistentProjectileSpawn(int32 Index_0, Epersiste
 // Parameters:
 // int32                                   CurrentIndex                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Eeqs_result_iteration_method            Method                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<int32>&                          AvailableRandomIndexes                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<int32>&                          AvailableRandomIndexes                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // int32                                   TotalNumTargets                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32*                                  NextIndex                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<int32>*                          RemainingRandomIndexes                                 (Parm, OutParm, HasGetValueTypeHash)
+// TArray<int32>*                          RemainingRandomIndexes                                 (Parm, OutParm, ZeroConstructor)
 // bool*                                   Finished                                               (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Ueqs_gameplay_bpc_C::ChooseNextTargetIndex(int32 CurrentIndex, Eeqs_result_iteration_method Method, TArray<int32>& AvailableRandomIndexes, int32 TotalNumTargets, int32* NextIndex, TArray<int32>* RemainingRandomIndexes, bool* Finished)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "ChooseNextTargetIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChooseNextTargetIndex", FnName));
 
 	Params::eqs_gameplay_bpc_C_ChooseNextTargetIndex Parms{};
 
@@ -303,10 +279,8 @@ void Ueqs_gameplay_bpc_C::ChooseNextTargetIndex(int32 CurrentIndex, Eeqs_result_
 
 void Ueqs_gameplay_bpc_C::MoveToNextTarget(int32 TargetIndex, const struct Fpersistent_eqs_spawn_data& PersistentData, struct Fpersistent_eqs_spawn_data* UpdatedData, bool* Succeeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "MoveToNextTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MoveToNextTarget", FnName));
 
 	Params::eqs_gameplay_bpc_C_MoveToNextTarget Parms{};
 
@@ -330,10 +304,8 @@ void Ueqs_gameplay_bpc_C::MoveToNextTarget(int32 TargetIndex, const struct Fpers
 
 void Ueqs_gameplay_bpc_C::PrintStringIfDebugEnabled(const class FString& String)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "PrintStringIfDebugEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrintStringIfDebugEnabled", FnName));
 
 	Params::eqs_gameplay_bpc_C_PrintStringIfDebugEnabled Parms{};
 
@@ -351,10 +323,8 @@ void Ueqs_gameplay_bpc_C::PrintStringIfDebugEnabled(const class FString& String)
 
 void Ueqs_gameplay_bpc_C::GetRequestDebugString(const struct Fpersistent_eqs_spawn_data& Data, class FString* RequestDebugString)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "GetRequestDebugString");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRequestDebugString", FnName));
 
 	Params::eqs_gameplay_bpc_C_GetRequestDebugString Parms{};
 
@@ -376,10 +346,8 @@ void Ueqs_gameplay_bpc_C::GetRequestDebugString(const struct Fpersistent_eqs_spa
 
 void Ueqs_gameplay_bpc_C::DumpStateIfDebugEnabled(const struct Fpersistent_eqs_spawn_data& PersistentData, const class FString& prefix, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "DumpStateIfDebugEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DumpStateIfDebugEnabled", FnName));
 
 	Params::eqs_gameplay_bpc_C_DumpStateIfDebugEnabled Parms{};
 
@@ -392,17 +360,15 @@ void Ueqs_gameplay_bpc_C::DumpStateIfDebugEnabled(const struct Fpersistent_eqs_s
 
 
 // Function eqs_gameplay_bpc.eqs_gameplay_bpc_C.TryRegisterSpawnedActor
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           SpawnedActor                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FGameplayTagContainer&     SpawnParamTags                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 
 void Ueqs_gameplay_bpc_C::TryRegisterSpawnedActor(class AActor* SpawnedActor, const struct FGameplayTagContainer& SpawnParamTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "TryRegisterSpawnedActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryRegisterSpawnedActor", FnName));
 
 	Params::eqs_gameplay_bpc_C_TryRegisterSpawnedActor Parms{};
 
@@ -421,10 +387,8 @@ void Ueqs_gameplay_bpc_C::TryRegisterSpawnedActor(class AActor* SpawnedActor, co
 
 void Ueqs_gameplay_bpc_C::AuthTryStopRequest(const struct FGuid& Guid, bool* RemovedRequest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "AuthTryStopRequest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthTryStopRequest", FnName));
 
 	Params::eqs_gameplay_bpc_C_AuthTryStopRequest Parms{};
 
@@ -442,15 +406,13 @@ void Ueqs_gameplay_bpc_C::AuthTryStopRequest(const struct FGuid& Guid, bool* Rem
 // Parameters:
 // const struct Feqs_lobbed_projectile_data&LobbedProjectileData                                   (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
 // class UEnvQuery*                        Query                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FEnvNamedValue>&          QueryParams                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FEnvNamedValue>&          QueryParams                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // struct FGuid*                           RequestGUID                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ueqs_gameplay_bpc_C::AuthSpawnLobbedProjectiles(const struct Feqs_lobbed_projectile_data& LobbedProjectileData, class UEnvQuery* Query, TArray<struct FEnvNamedValue>& QueryParams, struct FGuid* RequestGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "AuthSpawnLobbedProjectiles");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSpawnLobbedProjectiles", FnName));
 
 	Params::eqs_gameplay_bpc_C_AuthSpawnLobbedProjectiles Parms{};
 
@@ -472,15 +434,13 @@ void Ueqs_gameplay_bpc_C::AuthSpawnLobbedProjectiles(const struct Feqs_lobbed_pr
 // Parameters:
 // const struct Feqs_actor_data&           ActorData                                              (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
 // class UEnvQuery*                        Query                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FEnvNamedValue>&          QueryParams                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FEnvNamedValue>&          QueryParams                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // struct FGuid*                           RequestGUID                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ueqs_gameplay_bpc_C::AuthSpawnActors(const struct Feqs_actor_data& ActorData, class UEnvQuery* Query, TArray<struct FEnvNamedValue>& QueryParams, struct FGuid* RequestGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "AuthSpawnActors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSpawnActors", FnName));
 
 	Params::eqs_gameplay_bpc_C_AuthSpawnActors Parms{};
 
@@ -502,15 +462,13 @@ void Ueqs_gameplay_bpc_C::AuthSpawnActors(const struct Feqs_actor_data& ActorDat
 // Parameters:
 // const struct Feqs_aimed_projectile_data&AimedProjectileData                                    (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
 // class UEnvQuery*                        Query                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FEnvNamedValue>&          QueryParams                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FEnvNamedValue>&          QueryParams                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // struct FGuid*                           RequestGUID                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ueqs_gameplay_bpc_C::AuthSpawnAimedProjectiles(const struct Feqs_aimed_projectile_data& AimedProjectileData, class UEnvQuery* Query, TArray<struct FEnvNamedValue>& QueryParams, struct FGuid* RequestGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "AuthSpawnAimedProjectiles");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSpawnAimedProjectiles", FnName));
 
 	Params::eqs_gameplay_bpc_C_AuthSpawnAimedProjectiles Parms{};
 
@@ -535,10 +493,8 @@ void Ueqs_gameplay_bpc_C::AuthSpawnAimedProjectiles(const struct Feqs_aimed_proj
 
 void Ueqs_gameplay_bpc_C::CreateTargettingDataFromEQS(class UEnvQueryInstanceBlueprintWrapper* EQSQueryInstance, class Ugameplay_targetting_data_C** GameplayTargettingData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "CreateTargettingDataFromEQS");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateTargettingDataFromEQS", FnName));
 
 	Params::eqs_gameplay_bpc_C_CreateTargettingDataFromEQS Parms{};
 
@@ -555,16 +511,14 @@ void Ueqs_gameplay_bpc_C::CreateTargettingDataFromEQS(class UEnvQueryInstanceBlu
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // struct Feqs_aimed_projectile_data&      ProjectileData                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct FVector>&                 Targets                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FVector>&                 Targets                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool*                                   Succeeded                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // struct FGuid*                           GameplayRequestGUID                                    (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ueqs_gameplay_bpc_C::AuthSpawnAimedProjectiles_Manual(struct Feqs_aimed_projectile_data& ProjectileData, TArray<struct FVector>& Targets, bool* Succeeded, struct FGuid* GameplayRequestGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "AuthSpawnAimedProjectiles_Manual");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSpawnAimedProjectiles_Manual", FnName));
 
 	Params::eqs_gameplay_bpc_C_AuthSpawnAimedProjectiles_Manual Parms{};
 
@@ -588,16 +542,14 @@ void Ueqs_gameplay_bpc_C::AuthSpawnAimedProjectiles_Manual(struct Feqs_aimed_pro
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct Feqs_actor_data&           ActorData                                              (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-// TArray<struct FVector>&                 Targets                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FVector>&                 Targets                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool*                                   Succeeded                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // struct FGuid*                           GameplayRequestGUID                                    (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ueqs_gameplay_bpc_C::AuthSpawnActors_Manual(const struct Feqs_actor_data& ActorData, TArray<struct FVector>& Targets, bool* Succeeded, struct FGuid* GameplayRequestGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "AuthSpawnActors_Manual");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSpawnActors_Manual", FnName));
 
 	Params::eqs_gameplay_bpc_C_AuthSpawnActors_Manual Parms{};
 
@@ -626,10 +578,8 @@ void Ueqs_gameplay_bpc_C::AuthSpawnActors_Manual(const struct Feqs_actor_data& A
 
 void Ueqs_gameplay_bpc_C::AuthSpawnGameplay(const struct Ftimed_gameplay_event& TimedGameplayEvent, bool* Succeeded, struct FGuid* GameplayRequestGUID, Epersistent_request_result* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "AuthSpawnGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSpawnGameplay", FnName));
 
 	Params::eqs_gameplay_bpc_C_AuthSpawnGameplay Parms{};
 
@@ -656,10 +606,8 @@ void Ueqs_gameplay_bpc_C::AuthSpawnGameplay(const struct Ftimed_gameplay_event& 
 
 void Ueqs_gameplay_bpc_C::InternalAddNewGameplayRequest(const struct Feqs_spawn_query& NewEQSSpawnQuery, Epersistent_request_result* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "InternalAddNewGameplayRequest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalAddNewGameplayRequest", FnName));
 
 	Params::eqs_gameplay_bpc_C_InternalAddNewGameplayRequest Parms{};
 
@@ -694,10 +642,8 @@ void Ueqs_gameplay_bpc_C::InternalAddNewGameplayRequest(const struct Feqs_spawn_
 
 void Ueqs_gameplay_bpc_C::SpawnProjectileFromPool(class UPhxActorPool* ActorPool, const struct FTransform& SpawnTransform, ESpawnActorCollisionHandlingMethod CollisionHandlingOverride, class AActor* Owner, class APawn* OwningPawn, class FName DamageKey, bool SharedDamageGUID, const struct FGuid& DamageGUID, float FloatModifier, float OptionalEQSSpawnTimeOffset, int32 OptionalProjectileIndex, class AActor* HomingTarget, class APawn* OwningPawnNative, class FName SharedDamageGUIDName, class APawn* Instigator, class Aprojectile_base_bp_C** AsProjectile_Base_Bp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "SpawnProjectileFromPool");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnProjectileFromPool", FnName));
 
 	Params::eqs_gameplay_bpc_C_SpawnProjectileFromPool Parms{};
 
@@ -736,10 +682,8 @@ void Ueqs_gameplay_bpc_C::SpawnProjectileFromPool(class UPhxActorPool* ActorPool
 
 void Ueqs_gameplay_bpc_C::SpawnActorFromPool(class UPhxActorPool* ActorPool, const struct FTransform& SpawnTransform, ESpawnActorCollisionHandlingMethod CollisionHandlingOverride, class AActor* Owner, class APawn* Instigator, class AActor** AsActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "SpawnActorFromPool");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnActorFromPool", FnName));
 
 	Params::eqs_gameplay_bpc_C_SpawnActorFromPool Parms{};
 
@@ -764,10 +708,8 @@ void Ueqs_gameplay_bpc_C::SpawnActorFromPool(class UPhxActorPool* ActorPool, con
 
 void Ueqs_gameplay_bpc_C::NewTargetChosen(int32 NewTargetIndex, struct Fpersistent_eqs_spawn_data& PersistentData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "NewTargetChosen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NewTargetChosen", FnName));
 
 	Params::eqs_gameplay_bpc_C_NewTargetChosen Parms{};
 
@@ -787,10 +729,8 @@ void Ueqs_gameplay_bpc_C::NewTargetChosen(int32 NewTargetIndex, struct Fpersiste
 
 void Ueqs_gameplay_bpc_C::GetInstigator(class APawn** Instigator) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "GetInstigator");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInstigator", FnName));
 
 	Params::eqs_gameplay_bpc_C_GetInstigator Parms{};
 
@@ -810,10 +750,8 @@ void Ueqs_gameplay_bpc_C::GetInstigator(class APawn** Instigator) const
 
 void Ueqs_gameplay_bpc_C::GetFirstIndex(int32 NumItems, Eeqs_result_iteration_method Method, int32* FirstIndex) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "GetFirstIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFirstIndex", FnName));
 
 	Params::eqs_gameplay_bpc_C_GetFirstIndex Parms{};
 
@@ -835,10 +773,8 @@ void Ueqs_gameplay_bpc_C::GetFirstIndex(int32 NumItems, Eeqs_result_iteration_me
 
 void Ueqs_gameplay_bpc_C::GetEQSGameplayData(const struct Feqs_spawn_query& SpawnQuery, struct Feqs_gameplay_data* EqsGameplayData) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "GetEQSGameplayData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetEQSGameplayData", FnName));
 
 	Params::eqs_gameplay_bpc_C_GetEQSGameplayData Parms{};
 
@@ -859,10 +795,8 @@ void Ueqs_gameplay_bpc_C::GetEQSGameplayData(const struct Feqs_spawn_query& Spaw
 
 void Ueqs_gameplay_bpc_C::GetEQSGameplayDataFromPersistent(const struct Fpersistent_eqs_spawn_data& PersistentEQSData, struct Feqs_gameplay_data* EqsGameplayData) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_gameplay_bpc_C", "GetEQSGameplayDataFromPersistent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetEQSGameplayDataFromPersistent", FnName));
 
 	Params::eqs_gameplay_bpc_C_GetEQSGameplayDataFromPersistent Parms{};
 

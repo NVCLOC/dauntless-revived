@@ -21,7 +21,7 @@ struct Fui_combo_attack_info final
 {
 public:
 	struct Fui_combo                              Attack_103_FAC5D5BE4092DDDBF4AB4887DDBEC9BC;       // 0x0000(0x0058)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Fui_combo>                      Notes_104_F55E9BB14CF6EB2D3393BCBF224AB3BD;        // 0x0058(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fui_combo>                      Notes_104_F55E9BB14CF6EB2D3393BCBF224AB3BD;        // 0x0058(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fui_combo_attack_info;
 

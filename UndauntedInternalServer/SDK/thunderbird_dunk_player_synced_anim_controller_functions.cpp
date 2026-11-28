@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uthunderbird_dunk_player_synced_anim_controller_C::ExecuteUbergraph_thunderbird_dunk_player_synced_anim_controller(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("thunderbird_dunk_player_synced_anim_controller_C", "ExecuteUbergraph_thunderbird_dunk_player_synced_anim_controller");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "thunderbird_dunk_player_synced_anim_controller_C", "ExecuteUbergraph_thunderbird_dunk_player_synced_anim_controller", FuncInfo);
 
 	Params::thunderbird_dunk_player_synced_anim_controller_C_ExecuteUbergraph_thunderbird_dunk_player_synced_anim_controller Parms{};
 
@@ -41,10 +39,8 @@ void Uthunderbird_dunk_player_synced_anim_controller_C::ExecuteUbergraph_thunder
 
 void Uthunderbird_dunk_player_synced_anim_controller_C::ReceiveOnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("thunderbird_dunk_player_synced_anim_controller_C", "ReceiveOnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uthunderbird_dunk_player_synced_anim_controller_C::ReceiveOnFinished()
 
 void Uthunderbird_dunk_player_synced_anim_controller_C::ReceiveOnTick(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("thunderbird_dunk_player_synced_anim_controller_C", "ReceiveOnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnTick", FnName));
 
 	Params::thunderbird_dunk_player_synced_anim_controller_C_ReceiveOnTick Parms{};
 
@@ -75,10 +69,8 @@ void Uthunderbird_dunk_player_synced_anim_controller_C::ReceiveOnTick(float Delt
 
 void Uthunderbird_dunk_player_synced_anim_controller_C::ReceiveOnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("thunderbird_dunk_player_synced_anim_controller_C", "ReceiveOnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uthunderbird_dunk_player_synced_anim_controller_C::ReceiveOnStarted()
 
 struct FPhxAnimMontageSelection Uthunderbird_dunk_player_synced_anim_controller_C::Authority_SelectMontage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("thunderbird_dunk_player_synced_anim_controller_C", "Authority_SelectMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectMontage", FnName));
 
 	Params::thunderbird_dunk_player_synced_anim_controller_C_Authority_SelectMontage Parms{};
 
@@ -109,10 +99,8 @@ struct FPhxAnimMontageSelection Uthunderbird_dunk_player_synced_anim_controller_
 
 void Uthunderbird_dunk_player_synced_anim_controller_C::Internal_OnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("thunderbird_dunk_player_synced_anim_controller_C", "Internal_OnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Uthunderbird_dunk_player_synced_anim_controller_C::Internal_OnFinished()
 
 void Uthunderbird_dunk_player_synced_anim_controller_C::Internal_OnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("thunderbird_dunk_player_synced_anim_controller_C", "Internal_OnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass lantern_interface.lantern_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Ilantern_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Ilantern_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetDischargeStartedEffect(class UParticleSystem** Effect);
 	void GetDischargeLoopStartEffect(class UParticleSystem** Effect);

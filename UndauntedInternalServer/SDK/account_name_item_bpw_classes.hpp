@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass account_name_item_bpw.account_name_item_bpw_C
-// 0x0000 (0x0358 - 0x0358)
+// 0x0000 (0x0350 - 0x0350)
 class Uaccount_name_item_bpw_C final : public USocialPanelAccountNameItem
 {
 public:

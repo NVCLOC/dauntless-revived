@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aisland_into_land_bp_C::ExecuteUbergraph_island_into_land_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_into_land_bp_C", "ExecuteUbergraph_island_into_land_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "island_into_land_bp_C", "ExecuteUbergraph_island_into_land_bp", FuncInfo);
 
 	Params::island_into_land_bp_C_ExecuteUbergraph_island_into_land_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aisland_into_land_bp_C::ExecuteUbergraph_island_into_land_bp(int32 EntryPoi
 
 void Aisland_into_land_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_into_land_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Aisland_into_land_bp_C::ReceiveBeginPlay()
 
 void Aisland_into_land_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_into_land_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

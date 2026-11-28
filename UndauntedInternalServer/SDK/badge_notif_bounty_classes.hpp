@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass badge_notif_bounty.badge_notif_bounty_C
-// 0x0008 (0x0438 - 0x0430)
+// 0x0008 (0x0430 - 0x0428)
 class Ubadge_notif_bounty_C final : public UArchonBreadcrumbWidget
 {
 public:
-	class Ubadge_notif_default_C*                 badge_notif_default;                               // 0x0430(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Ubadge_notif_default_C*                 badge_notif_default;                               // 0x0428(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

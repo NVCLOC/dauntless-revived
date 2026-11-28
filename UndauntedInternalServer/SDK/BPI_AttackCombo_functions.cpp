@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IBPI_AttackCombo_C::ApplyHitPause(float HitPauseDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_AttackCombo_C", "ApplyHitPause");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ApplyHitPause", FnName));
 
 	Params::BPI_AttackCombo_C_ApplyHitPause Parms{};
 
@@ -43,10 +41,8 @@ void IBPI_AttackCombo_C::ApplyHitPause(float HitPauseDuration)
 
 void IBPI_AttackCombo_C::Set_Slow_Charge_State(bool Slow_State_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_AttackCombo_C", "Set Slow Charge State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Set Slow Charge State", FnName));
 
 	Params::BPI_AttackCombo_C_Set_Slow_Charge_State Parms{};
 
@@ -63,10 +59,8 @@ void IBPI_AttackCombo_C::Set_Slow_Charge_State(bool Slow_State_)
 
 void IBPI_AttackCombo_C::SetWarpSmoothing(float Smoothing)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_AttackCombo_C", "SetWarpSmoothing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetWarpSmoothing", FnName));
 
 	Params::BPI_AttackCombo_C_SetWarpSmoothing Parms{};
 
@@ -83,10 +77,8 @@ void IBPI_AttackCombo_C::SetWarpSmoothing(float Smoothing)
 
 void IBPI_AttackCombo_C::GetDefaultWarpSmoothing(float* Smoothing)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_AttackCombo_C", "GetDefaultWarpSmoothing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDefaultWarpSmoothing", FnName));
 
 	Params::BPI_AttackCombo_C_GetDefaultWarpSmoothing Parms{};
 
@@ -104,10 +96,8 @@ void IBPI_AttackCombo_C::GetDefaultWarpSmoothing(float* Smoothing)
 
 void IBPI_AttackCombo_C::ServerTellClient_StartNextMove(const struct FComboInputBuffer& ComboInputBuffer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_AttackCombo_C", "ServerTellClient_StartNextMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ServerTellClient_StartNextMove", FnName));
 
 	Params::BPI_AttackCombo_C_ServerTellClient_StartNextMove Parms{};
 

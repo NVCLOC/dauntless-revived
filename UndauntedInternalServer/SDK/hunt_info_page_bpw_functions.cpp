@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhunt_info_page_bpw_C::ExecuteUbergraph_hunt_info_page_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_info_page_bpw_C", "ExecuteUbergraph_hunt_info_page_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "hunt_info_page_bpw_C", "ExecuteUbergraph_hunt_info_page_bpw", FuncInfo);
 
 	Params::hunt_info_page_bpw_C_ExecuteUbergraph_hunt_info_page_bpw Parms{};
 
@@ -36,57 +34,13 @@ void Uhunt_info_page_bpw_C::ExecuteUbergraph_hunt_info_page_bpw(int32 EntryPoint
 }
 
 
-// Function hunt_info_page_bpw.hunt_info_page_bpw_C.OnLoadoutUpdated
-// (Event, Protected, BlueprintEvent)
-
-void Uhunt_info_page_bpw_C::OnLoadoutUpdated()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_info_page_bpw_C", "OnLoadoutUpdated");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function hunt_info_page_bpw.hunt_info_page_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uhunt_info_page_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_info_page_bpw_C", "Construct");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function hunt_info_page_bpw.hunt_info_page_bpw_C.Update Current Loadout Info
-// (BlueprintCallable, BlueprintEvent)
-
-void Uhunt_info_page_bpw_C::Update_Current_Loadout_Info()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_info_page_bpw_C", "Update Current Loadout Info");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function hunt_info_page_bpw.hunt_info_page_bpw_C.OnViewModelUpdated
-// (Event, Protected, BlueprintEvent)
-
-void Uhunt_info_page_bpw_C::OnViewModelUpdated()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_info_page_bpw_C", "OnViewModelUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,16 +53,50 @@ void Uhunt_info_page_bpw_C::OnViewModelUpdated()
 
 void Uhunt_info_page_bpw_C::OnLoaded_267A00A8405FB467C655939B8815E88F(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_info_page_bpw_C", "OnLoaded_267A00A8405FB467C655939B8815E88F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B8815E88F", FnName));
 
 	Params::hunt_info_page_bpw_C_OnLoaded_267A00A8405FB467C655939B8815E88F Parms{};
 
 	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function hunt_info_page_bpw.hunt_info_page_bpw_C.OnLoadoutUpdated
+// (Event, Protected, BlueprintEvent)
+
+void Uhunt_info_page_bpw_C::OnLoadoutUpdated()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoadoutUpdated", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function hunt_info_page_bpw.hunt_info_page_bpw_C.OnViewModelUpdated
+// (Event, Protected, BlueprintEvent)
+
+void Uhunt_info_page_bpw_C::OnViewModelUpdated()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewModelUpdated", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function hunt_info_page_bpw.hunt_info_page_bpw_C.Update Current Loadout Info
+// (BlueprintCallable, BlueprintEvent)
+
+void Uhunt_info_page_bpw_C::Update_Current_Loadout_Info()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Current Loadout Info", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

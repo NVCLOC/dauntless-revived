@@ -18,9 +18,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_HUD.BPI_HUD_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_HUD_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_HUD_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void Show_HUD(bool Game_Input);
 	void Hide_HUD();

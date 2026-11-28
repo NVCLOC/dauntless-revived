@@ -11,7 +11,7 @@
 
 SDK_NAMESPACE_START
 
-class alignas(0x01) FMulticastSparseDelegateProperty_
+class alignas(0x01) UMulticastSparseDelegateProperty_
 {
 	unsigned __int8 Pad[0x1];
 };

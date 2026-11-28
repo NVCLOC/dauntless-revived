@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass multiply_incoming_dmg_ge.multiply_incoming_dmg_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Umultiply_incoming_dmg_ge_C final : public UGameplayEffect
 {
 public:

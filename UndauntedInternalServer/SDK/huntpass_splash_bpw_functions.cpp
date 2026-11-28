@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntpass_splash_bpw_C::ExecuteUbergraph_huntpass_splash_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_splash_bpw_C", "ExecuteUbergraph_huntpass_splash_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_splash_bpw_C", "ExecuteUbergraph_huntpass_splash_bpw", FuncInfo);
 
 	Params::huntpass_splash_bpw_C_ExecuteUbergraph_huntpass_splash_bpw Parms{};
 
@@ -36,29 +34,13 @@ void Uhuntpass_splash_bpw_C::ExecuteUbergraph_huntpass_splash_bpw(int32 EntryPoi
 }
 
 
-// Function huntpass_splash_bpw.huntpass_splash_bpw_C.PlayCloseSound
-// (Event, Protected, BlueprintEvent)
+// Function huntpass_splash_bpw.huntpass_splash_bpw_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
-void Uhuntpass_splash_bpw_C::PlayCloseSound()
+void Uhuntpass_splash_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_splash_bpw_C", "PlayCloseSound");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function huntpass_splash_bpw.huntpass_splash_bpw_C.OnScreenHideBeginEvent
-// (Event, Protected, BlueprintEvent)
-
-void Uhuntpass_splash_bpw_C::OnScreenHideBeginEvent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_splash_bpw_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +51,20 @@ void Uhuntpass_splash_bpw_C::OnScreenHideBeginEvent()
 
 void Uhuntpass_splash_bpw_C::DelayFixText()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DelayFixText", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_splash_bpw_C", "DelayFixText");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function huntpass_splash_bpw.huntpass_splash_bpw_C.OnScreenHideBeginEvent
+// (Event, Protected, BlueprintEvent)
+
+void Uhuntpass_splash_bpw_C::OnScreenHideBeginEvent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,24 +75,20 @@ void Uhuntpass_splash_bpw_C::DelayFixText()
 
 void Uhuntpass_splash_bpw_C::OnUpdateViewModel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_splash_bpw_C", "OnUpdateViewModel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateViewModel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function huntpass_splash_bpw.huntpass_splash_bpw_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+// Function huntpass_splash_bpw.huntpass_splash_bpw_C.PlayCloseSound
+// (Event, Protected, BlueprintEvent)
 
-void Uhuntpass_splash_bpw_C::Construct()
+void Uhuntpass_splash_bpw_C::PlayCloseSound()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_splash_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayCloseSound", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

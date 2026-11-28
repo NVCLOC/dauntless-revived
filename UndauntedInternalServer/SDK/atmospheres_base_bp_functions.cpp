@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aatmospheres_base_bp_C::ExecuteUbergraph_atmospheres_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "ExecuteUbergraph_atmospheres_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "atmospheres_base_bp_C", "ExecuteUbergraph_atmospheres_base_bp", FuncInfo);
 
 	Params::atmospheres_base_bp_C_ExecuteUbergraph_atmospheres_base_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aatmospheres_base_bp_C::ExecuteUbergraph_atmospheres_base_bp(int32 EntryPoi
 
 void Aatmospheres_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Aatmospheres_base_bp_C::ReceiveBeginPlay()
 
 void Aatmospheres_base_bp_C::SetDrivenFogValues(const struct FAtmosphereDrivenValueCollection& Values)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "SetDrivenFogValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDrivenFogValues", FnName));
 
 	Params::atmospheres_base_bp_C_SetDrivenFogValues Parms{};
 
@@ -77,10 +71,8 @@ void Aatmospheres_base_bp_C::SetDrivenFogValues(const struct FAtmosphereDrivenVa
 
 void Aatmospheres_base_bp_C::SetDrivenLightingValues(const struct FAtmosphereDrivenValueCollection& Values)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "SetDrivenLightingValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDrivenLightingValues", FnName));
 
 	Params::atmospheres_base_bp_C_SetDrivenLightingValues Parms{};
 
@@ -97,10 +89,8 @@ void Aatmospheres_base_bp_C::SetDrivenLightingValues(const struct FAtmosphereDri
 
 void Aatmospheres_base_bp_C::SetWindRotation(float SetWindRotation_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "SetWindRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWindRotation", FnName));
 
 	Params::atmospheres_base_bp_C_SetWindRotation Parms{};
 
@@ -115,10 +105,8 @@ void Aatmospheres_base_bp_C::SetWindRotation(float SetWindRotation_0)
 
 void Aatmospheres_base_bp_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "ReceiveGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -129,10 +117,8 @@ void Aatmospheres_base_bp_C::ReceiveGameplayStart()
 
 void Aatmospheres_base_bp_C::AnimateWind()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "AnimateWind");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimateWind", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +131,8 @@ void Aatmospheres_base_bp_C::AnimateWind()
 
 void Aatmospheres_base_bp_C::InpActEvt_CycleAtmosphere_K2Node_InputActionEvent_0(const struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "InpActEvt_CycleAtmosphere_K2Node_InputActionEvent_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InpActEvt_CycleAtmosphere_K2Node_InputActionEvent_0", FnName));
 
 	Params::atmospheres_base_bp_C_InpActEvt_CycleAtmosphere_K2Node_InputActionEvent_0 Parms{};
 
@@ -163,10 +147,8 @@ void Aatmospheres_base_bp_C::InpActEvt_CycleAtmosphere_K2Node_InputActionEvent_0
 
 void Aatmospheres_base_bp_C::AnimateWindRotation__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "AnimateWindRotation__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimateWindRotation__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -177,24 +159,20 @@ void Aatmospheres_base_bp_C::AnimateWindRotation__UpdateFunc()
 
 void Aatmospheres_base_bp_C::AnimateWindRotation__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "AnimateWindRotation__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimateWindRotation__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function atmospheres_base_bp.atmospheres_base_bp_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
 void Aatmospheres_base_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -205,10 +183,8 @@ void Aatmospheres_base_bp_C::UserConstructionScript()
 
 void Aatmospheres_base_bp_C::ApplyChanges()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "ApplyChanges");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyChanges", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -219,10 +195,8 @@ void Aatmospheres_base_bp_C::ApplyChanges()
 
 void Aatmospheres_base_bp_C::HandleDayNightToggle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "HandleDayNightToggle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleDayNightToggle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -233,24 +207,20 @@ void Aatmospheres_base_bp_C::HandleDayNightToggle()
 
 void Aatmospheres_base_bp_C::PositionAtmosphereCards()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "PositionAtmosphereCards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PositionAtmosphereCards", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function atmospheres_base_bp.atmospheres_base_bp_C.SetScalarParameters
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Aatmospheres_base_bp_C::SetScalarParameters()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "SetScalarParameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetScalarParameters", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -261,10 +231,8 @@ void Aatmospheres_base_bp_C::SetScalarParameters()
 
 void Aatmospheres_base_bp_C::UpdateSkyLight()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "UpdateSkyLight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSkyLight", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -275,10 +243,8 @@ void Aatmospheres_base_bp_C::UpdateSkyLight()
 
 void Aatmospheres_base_bp_C::HandleHeightFogToggle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "HandleHeightFogToggle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleHeightFogToggle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -289,10 +255,8 @@ void Aatmospheres_base_bp_C::HandleHeightFogToggle()
 
 void Aatmospheres_base_bp_C::HandleParticleCloudToggle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "HandleParticleCloudToggle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleParticleCloudToggle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -303,24 +267,20 @@ void Aatmospheres_base_bp_C::HandleParticleCloudToggle()
 
 void Aatmospheres_base_bp_C::HandleCloudCardsToggle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "HandleCloudCardsToggle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleCloudCardsToggle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function atmospheres_base_bp.atmospheres_base_bp_C.Set Vector Parameters
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Aatmospheres_base_bp_C::Set_Vector_Parameters()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "Set Vector Parameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Vector Parameters", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -340,10 +300,8 @@ void Aatmospheres_base_bp_C::Set_Vector_Parameters()
 
 void Aatmospheres_base_bp_C::PositionElement(class USceneComponent* TargetCardMesh, float Yaw, float Offset, const struct FVector& Scale, float Pitch, bool InvertFacing, bool ShowDebugLine, bool ShowDebugFacing)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "PositionElement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PositionElement", FnName));
 
 	Params::atmospheres_base_bp_C_PositionElement Parms{};
 
@@ -365,10 +323,8 @@ void Aatmospheres_base_bp_C::PositionElement(class USceneComponent* TargetCardMe
 
 void Aatmospheres_base_bp_C::Cleanup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "Cleanup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cleanup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -379,10 +335,8 @@ void Aatmospheres_base_bp_C::Cleanup()
 
 void Aatmospheres_base_bp_C::UpdateHeightFog()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "UpdateHeightFog");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHeightFog", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -395,10 +349,8 @@ void Aatmospheres_base_bp_C::UpdateHeightFog()
 
 void Aatmospheres_base_bp_C::GetDirectionalLightVector(struct FVector* directional_light_vector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "GetDirectionalLightVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDirectionalLightVector", FnName));
 
 	Params::atmospheres_base_bp_C_GetDirectionalLightVector Parms{};
 
@@ -414,10 +366,8 @@ void Aatmospheres_base_bp_C::GetDirectionalLightVector(struct FVector* direction
 
 void Aatmospheres_base_bp_C::SetCalculatedVectorParameters()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "SetCalculatedVectorParameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCalculatedVectorParameters", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -428,10 +378,8 @@ void Aatmospheres_base_bp_C::SetCalculatedVectorParameters()
 
 void Aatmospheres_base_bp_C::SpawnRingEmitters()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "SpawnRingEmitters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnRingEmitters", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -442,10 +390,8 @@ void Aatmospheres_base_bp_C::SpawnRingEmitters()
 
 void Aatmospheres_base_bp_C::SpawnLayerEmitters()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "SpawnLayerEmitters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnLayerEmitters", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -456,10 +402,8 @@ void Aatmospheres_base_bp_C::SpawnLayerEmitters()
 
 void Aatmospheres_base_bp_C::HandleLayerCloudToggle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "HandleLayerCloudToggle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleLayerCloudToggle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -470,24 +414,20 @@ void Aatmospheres_base_bp_C::HandleLayerCloudToggle()
 
 void Aatmospheres_base_bp_C::UpdateWindComponent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "UpdateWindComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWindComponent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function atmospheres_base_bp.atmospheres_base_bp_C.OnRep_weather_type_enum_local
-// (HasDefaults, BlueprintCallable, BlueprintEvent)
+// (BlueprintCallable, BlueprintEvent)
 
 void Aatmospheres_base_bp_C::OnRep_weather_type_enum_local()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "OnRep_weather_type_enum_local");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_weather_type_enum_local", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -501,10 +441,8 @@ void Aatmospheres_base_bp_C::OnRep_weather_type_enum_local()
 
 void Aatmospheres_base_bp_C::GetLightSourcePosition(bool SceneCapture, struct FVector* LightPosition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "GetLightSourcePosition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLightSourcePosition", FnName));
 
 	Params::atmospheres_base_bp_C_GetLightSourcePosition Parms{};
 
@@ -522,10 +460,8 @@ void Aatmospheres_base_bp_C::GetLightSourcePosition(bool SceneCapture, struct FV
 
 void Aatmospheres_base_bp_C::HandleLightningToggle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "HandleLightningToggle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleLightningToggle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -538,10 +474,8 @@ void Aatmospheres_base_bp_C::HandleLightningToggle()
 
 void Aatmospheres_base_bp_C::SetLanternIntensity(float Lantern_Intensity_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "SetLanternIntensity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLanternIntensity", FnName));
 
 	Params::atmospheres_base_bp_C_SetLanternIntensity Parms{};
 
@@ -556,10 +490,8 @@ void Aatmospheres_base_bp_C::SetLanternIntensity(float Lantern_Intensity_0)
 
 void Aatmospheres_base_bp_C::UpdateSkydomeMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "UpdateSkydomeMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSkydomeMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -570,10 +502,8 @@ void Aatmospheres_base_bp_C::UpdateSkydomeMaterials()
 
 void Aatmospheres_base_bp_C::HideAndDestroy()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "HideAndDestroy");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideAndDestroy", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -586,10 +516,8 @@ void Aatmospheres_base_bp_C::HideAndDestroy()
 
 struct FAtmosphereDrivenValueCollection Aatmospheres_base_bp_C::RetrieveDrivenAtmosphereValues()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "RetrieveDrivenAtmosphereValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RetrieveDrivenAtmosphereValues", FnName));
 
 	Params::atmospheres_base_bp_C_RetrieveDrivenAtmosphereValues Parms{};
 
@@ -604,10 +532,8 @@ struct FAtmosphereDrivenValueCollection Aatmospheres_base_bp_C::RetrieveDrivenAt
 
 void Aatmospheres_base_bp_C::UpdateFarShadows()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "UpdateFarShadows");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateFarShadows", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -620,10 +546,8 @@ void Aatmospheres_base_bp_C::UpdateFarShadows()
 
 void Aatmospheres_base_bp_C::GetWeatherType(Eweather_type_enum* Weather)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmospheres_base_bp_C", "GetWeatherType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeatherType", FnName));
 
 	Params::atmospheres_base_bp_C_GetWeatherType Parms{};
 

@@ -292,15 +292,6 @@ public:
 };
 DUMPER7_ASSERTS_w_huntingpass_level_item_C_BasicButtonHovered;
 
-// Function w_huntingpass_level_item.w_huntingpass_level_item_C.EliteButtonUnhovered
-// 0x0008 (0x0008 - 0x0000)
-struct w_huntingpass_level_item_C_EliteButtonUnhovered final
-{
-public:
-	class UUMGSequencePlayer*                     CallFunc_PlayAnimation_ReturnValue;                // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_w_huntingpass_level_item_C_EliteButtonUnhovered;
-
 // Function w_huntingpass_level_item.w_huntingpass_level_item_C.BasicButtonUnhovered
 // 0x0008 (0x0008 - 0x0000)
 struct w_huntingpass_level_item_C_BasicButtonUnhovered final
@@ -309,6 +300,15 @@ public:
 	class UUMGSequencePlayer*                     CallFunc_PlayAnimation_ReturnValue;                // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_w_huntingpass_level_item_C_BasicButtonUnhovered;
+
+// Function w_huntingpass_level_item.w_huntingpass_level_item_C.EliteButtonUnhovered
+// 0x0008 (0x0008 - 0x0000)
+struct w_huntingpass_level_item_C_EliteButtonUnhovered final
+{
+public:
+	class UUMGSequencePlayer*                     CallFunc_PlayAnimation_ReturnValue;                // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_w_huntingpass_level_item_C_EliteButtonUnhovered;
 
 // Function w_huntingpass_level_item.w_huntingpass_level_item_C.GetDefaultFocusedWidget
 // 0x0010 (0x0010 - 0x0000)

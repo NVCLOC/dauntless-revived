@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
 #include "AIModule_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 
@@ -61,14 +61,14 @@ public:
 	TScriptInterface<class Iplayer_interface_C>   K2Node_DynamicCast_AsPlayer_Interface;             // 0x00E8(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x00F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_F9[0x7];                                       // 0x00F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FEnvNamedValue>                 K2Node_MakeArray_Array;                            // 0x0100(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FEnvNamedValue>                 K2Node_MakeArray_Array;                            // 0x0100(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class UEnvQueryInstanceBlueprintWrapper*      K2Node_CustomEvent_QueryInstance;                  // 0x0110(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EEnvQueryStatus                               K2Node_CustomEvent_QueryStatus;                    // 0x0118(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_119[0x7];                                      // 0x0119(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UEnvQueryInstanceBlueprintWrapper*      CallFunc_RunEQSQuery_ReturnValue;                  // 0x0120(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0128(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_129[0x7];                                      // 0x0129(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FVector>                        CallFunc_GetQueryResultsAsLocations_ResultLocations; // 0x0130(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FVector>                        CallFunc_GetQueryResultsAsLocations_ResultLocations; // 0x0130(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_GetQueryResultsAsLocations_ReturnValue;   // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsServer_ReturnValue_1;                   // 0x0141(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsDedicatedServer_ReturnValue;            // 0x0142(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -126,7 +126,7 @@ public:
 	class FText                                   CallFunc_Conv_FloatToText_ReturnValue;             // 0x0350(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0368(0x0040)(HasGetValueTypeHash)
 	class AActor*                                 CallFunc_GetOwner_ReturnValue_5;                   // 0x03A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x03B0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x03B0(0x0010)(ZeroConstructor, ReferenceParm)
 	class Uplayer_eventdispatcher_bpc_C*          CallFunc_GetComponentByClass_ReturnValue_2;        // 0x03C0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x03C8(0x0018)()
 	class FText                                   K2Node_Select_Default;                             // 0x03E0(0x0018)()

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_keybinding_button_gamepad_C::ExecuteUbergraph_w_options_keybinding_button_gamepad(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_button_gamepad_C", "ExecuteUbergraph_w_options_keybinding_button_gamepad");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_keybinding_button_gamepad_C", "ExecuteUbergraph_w_options_keybinding_button_gamepad", FuncInfo);
 
 	Params::w_options_keybinding_button_gamepad_C_ExecuteUbergraph_w_options_keybinding_button_gamepad Parms{};
 
@@ -41,10 +39,8 @@ void Uw_options_keybinding_button_gamepad_C::ExecuteUbergraph_w_options_keybindi
 
 void Uw_options_keybinding_button_gamepad_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_button_gamepad_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

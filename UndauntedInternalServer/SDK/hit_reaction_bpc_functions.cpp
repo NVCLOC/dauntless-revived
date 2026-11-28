@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhit_reaction_bpc_C::ExecuteUbergraph_hit_reaction_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "ExecuteUbergraph_hit_reaction_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "hit_reaction_bpc_C", "ExecuteUbergraph_hit_reaction_bpc", FuncInfo);
 
 	Params::hit_reaction_bpc_C_ExecuteUbergraph_hit_reaction_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uhit_reaction_bpc_C::ExecuteUbergraph_hit_reaction_bpc(int32 EntryPoint)
 
 void Uhit_reaction_bpc_C::CancelActiveStagger()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "CancelActiveStagger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelActiveStagger", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uhit_reaction_bpc_C::CancelActiveStagger()
 
 void Uhit_reaction_bpc_C::BP_OnStaggerActionStarted(float DamageMagnitude)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "BP_OnStaggerActionStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStaggerActionStarted", FnName));
 
 	Params::hit_reaction_bpc_C_BP_OnStaggerActionStarted Parms{};
 
@@ -75,10 +69,8 @@ void Uhit_reaction_bpc_C::BP_OnStaggerActionStarted(float DamageMagnitude)
 
 void Uhit_reaction_bpc_C::BP_OnStaggerActionFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "BP_OnStaggerActionFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnStaggerActionFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uhit_reaction_bpc_C::BP_OnStaggerActionFinished()
 
 void Uhit_reaction_bpc_C::On_Enter_Bleedout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "On Enter Bleedout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Enter Bleedout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -107,10 +97,8 @@ void Uhit_reaction_bpc_C::On_Enter_Bleedout()
 
 void Uhit_reaction_bpc_C::Play_Hit_Reaction(const struct FHitReactionTableEntry& Hit_Reaction_Entry, const struct FVector& Impact_Direction, const float& DamageMagnitude)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "Play Hit Reaction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play Hit Reaction", FnName));
 
 	Params::hit_reaction_bpc_C_Play_Hit_Reaction Parms{};
 
@@ -130,10 +118,8 @@ void Uhit_reaction_bpc_C::Play_Hit_Reaction(const struct FHitReactionTableEntry&
 
 void Uhit_reaction_bpc_C::On_Received_Hit(class AActor* Source, const struct FArchonHitEventParams& Params_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "On Received Hit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Received Hit", FnName));
 
 	Params::hit_reaction_bpc_C_On_Received_Hit Parms{};
 
@@ -151,10 +137,8 @@ void Uhit_reaction_bpc_C::On_Received_Hit(class AActor* Source, const struct FAr
 
 void Uhit_reaction_bpc_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::hit_reaction_bpc_C_ReceiveEndPlay Parms{};
 
@@ -172,10 +156,8 @@ void Uhit_reaction_bpc_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void Uhit_reaction_bpc_C::Client_HandleForceFeedback(class AActor* Victim, class UForceFeedbackEffect* FeedbackEffect)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "Client_HandleForceFeedback");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Client_HandleForceFeedback", FnName));
 
 	Params::hit_reaction_bpc_C_Client_HandleForceFeedback Parms{};
 
@@ -197,10 +179,8 @@ void Uhit_reaction_bpc_C::Client_HandleForceFeedback(class AActor* Victim, class
 
 void Uhit_reaction_bpc_C::Client_DebugInfo(class AActor* InstigatorActor_0, const struct FVector& Hit_Direction, EVictimRelativeHitDirection Hit_Direction_Enum, float Attacker_Angle, EVictimRelativeHitDirection Attacker_Direction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "Client_DebugInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Client_DebugInfo", FnName));
 
 	Params::hit_reaction_bpc_C_Client_DebugInfo Parms{};
 
@@ -219,10 +199,8 @@ void Uhit_reaction_bpc_C::Client_DebugInfo(class AActor* InstigatorActor_0, cons
 
 void Uhit_reaction_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -233,10 +211,8 @@ void Uhit_reaction_bpc_C::ReceiveBeginPlay()
 
 void Uhit_reaction_bpc_C::OnEndOperation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "OnEndOperation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEndOperation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -253,10 +229,8 @@ void Uhit_reaction_bpc_C::OnEndOperation()
 
 void Uhit_reaction_bpc_C::OnDamageReceived(const struct FGameplayTagContainer& InstigatorTags_0, class UObject* Source_Object, const struct FVector& Hit_Direction, class AActor* InstigatorActor_0, float Magnitude)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "OnDamageReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDamageReceived", FnName));
 
 	Params::hit_reaction_bpc_C_OnDamageReceived Parms{};
 
@@ -273,7 +247,7 @@ void Uhit_reaction_bpc_C::OnDamageReceived(const struct FGameplayTagContainer& I
 // Function hit_reaction_bpc.hit_reaction_bpc_C.Get Matching Hit Reaction
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FHitReactionTableEntry>&  HitReactionTable_0                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<struct FHitReactionTableEntry>&  HitReactionTable_0                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // const struct FGameplayTagContainer&     Filter_By                                              (BlueprintVisible, BlueprintReadOnly, Parm)
 // const struct FGameplayTagContainer&     Instigator_Tags                                        (BlueprintVisible, BlueprintReadOnly, Parm)
 // EVictimRelativeHitDirection             Attacker_Direction                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -283,10 +257,8 @@ void Uhit_reaction_bpc_C::OnDamageReceived(const struct FGameplayTagContainer& I
 
 void Uhit_reaction_bpc_C::Get_Matching_Hit_Reaction(TArray<struct FHitReactionTableEntry>& HitReactionTable_0, const struct FGameplayTagContainer& Filter_By, const struct FGameplayTagContainer& Instigator_Tags, EVictimRelativeHitDirection Attacker_Direction, EVictimRelativeHitDirection Impact_Direction, struct FHitReactionTableEntry* MatchingEntry, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "Get Matching Hit Reaction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Matching Hit Reaction", FnName));
 
 	Params::hit_reaction_bpc_C_Get_Matching_Hit_Reaction Parms{};
 
@@ -318,10 +290,8 @@ void Uhit_reaction_bpc_C::Get_Matching_Hit_Reaction(TArray<struct FHitReactionTa
 
 void Uhit_reaction_bpc_C::FilterGameplayTagContainer(const struct FGameplayTagContainer& InstigatorTags_0, const struct FGameplayTagContainer& Filter_By, bool DebugPrint, struct FGameplayTagContainer* FilteredTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "FilterGameplayTagContainer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FilterGameplayTagContainer", FnName));
 
 	Params::hit_reaction_bpc_C_FilterGameplayTagContainer Parms{};
 
@@ -346,10 +316,8 @@ void Uhit_reaction_bpc_C::FilterGameplayTagContainer(const struct FGameplayTagCo
 
 void Uhit_reaction_bpc_C::GetAttackerDirection(class AActor* InstigatorActor_0, class AActor* TargetActor, EVictimRelativeHitDirection* AttackerDirection, float* AttackerAngle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "GetAttackerDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAttackerDirection", FnName));
 
 	Params::hit_reaction_bpc_C_GetAttackerDirection Parms{};
 
@@ -374,10 +342,8 @@ void Uhit_reaction_bpc_C::GetAttackerDirection(class AActor* InstigatorActor_0, 
 
 void Uhit_reaction_bpc_C::ConvertAngleToDirection(float Angle, EVictimRelativeHitDirection* Direction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "ConvertAngleToDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConvertAngleToDirection", FnName));
 
 	Params::hit_reaction_bpc_C_ConvertAngleToDirection Parms{};
 
@@ -401,10 +367,8 @@ void Uhit_reaction_bpc_C::ConvertAngleToDirection(float Angle, EVictimRelativeHi
 
 void Uhit_reaction_bpc_C::DebugInfo(class AActor* InstigatorActor_0, const struct FVector& Hit_Direction, EVictimRelativeHitDirection Hit_Direction_Enum, float Attacker_Angle, EVictimRelativeHitDirection Attacker_Direction_Enum)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "DebugInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugInfo", FnName));
 
 	Params::hit_reaction_bpc_C_DebugInfo Parms{};
 
@@ -425,10 +389,8 @@ void Uhit_reaction_bpc_C::DebugInfo(class AActor* InstigatorActor_0, const struc
 
 void Uhit_reaction_bpc_C::Debug_Print_Hit_Reaction_Entry_Info(const struct FHitReactionTableEntry& HitReactionEntry)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "Debug Print Hit Reaction Entry Info");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Debug Print Hit Reaction Entry Info", FnName));
 
 	Params::hit_reaction_bpc_C_Debug_Print_Hit_Reaction_Entry_Info Parms{};
 
@@ -446,10 +408,8 @@ void Uhit_reaction_bpc_C::Debug_Print_Hit_Reaction_Entry_Info(const struct FHitR
 
 void Uhit_reaction_bpc_C::HandleForceFeedbackDamage(class AActor* Victim, class UForceFeedbackEffect* FeedbackEffect)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "HandleForceFeedbackDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleForceFeedbackDamage", FnName));
 
 	Params::hit_reaction_bpc_C_HandleForceFeedbackDamage Parms{};
 
@@ -472,10 +432,8 @@ void Uhit_reaction_bpc_C::HandleForceFeedbackDamage(class AActor* Victim, class 
 
 void Uhit_reaction_bpc_C::SanityCheck_PlzReadCommentInFunction(EVictimRelativeHitDirection ImpactDirection, EVictimRelativeHitDirection AttackerDirection, const struct FVector& ActorForwardVector, const struct FVector& NegatedHitDirection, float Angle, EVictimRelativeHitDirection* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "SanityCheck_PlzReadCommentInFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SanityCheck_PlzReadCommentInFunction", FnName));
 
 	Params::hit_reaction_bpc_C_SanityCheck_PlzReadCommentInFunction Parms{};
 
@@ -500,10 +458,8 @@ void Uhit_reaction_bpc_C::SanityCheck_PlzReadCommentInFunction(EVictimRelativeHi
 
 void Uhit_reaction_bpc_C::AlignHitReactionDirectionToImpactDirection(const struct FVector& Impact_Direction, EVictimRelativeHitDirection Hit_Reaction_Direction) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hit_reaction_bpc_C", "AlignHitReactionDirectionToImpactDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AlignHitReactionDirectionToImpactDirection", FnName));
 
 	Params::hit_reaction_bpc_C_AlignHitReactionDirectionToImpactDirection Parms{};
 

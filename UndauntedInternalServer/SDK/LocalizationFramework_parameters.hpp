@@ -95,7 +95,7 @@ DUMPER7_ASSERTS_CharacterGenderStatic_ParseGender;
 struct DialogLocalizationAsset_CollectLinesToTranslateBlueprint final
 {
 public:
-	TArray<struct FDialogTextForTranslation>      ToTranslate;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FDialogTextForTranslation>      ToTranslate;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_DialogLocalizationAsset_CollectLinesToTranslateBlueprint;
 
@@ -114,7 +114,7 @@ struct DialogLocalizationContextCollector_CollectContextBlueprint final
 {
 public:
 	const class UObject*                          TargetObject;                                      // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TMap<class FString, class FString>            LocalizationContext;                               // 0x0008(0x0050)(Parm, OutParm, NativeAccessSpecifierPublic)
+	TMap<class FString, class FString>            LocalizationContext;                               // 0x0008(0x0050)(Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_DialogLocalizationContextCollector_CollectContextBlueprint;
 
@@ -124,7 +124,7 @@ struct DialogLocalizationContextCollectorStatic_CollectContextFrom final
 {
 public:
 	const class UObject*                          Object;                                            // 0x0000(0x0008)(ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TMap<class FString, class FString>            LocalizationContext;                               // 0x0008(0x0050)(Parm, OutParm, NativeAccessSpecifierPublic)
+	TMap<class FString, class FString>            LocalizationContext;                               // 0x0008(0x0050)(Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_DialogLocalizationContextCollectorStatic_CollectContextFrom;
 

@@ -12,8 +12,8 @@
 
 #include "alternate_attack_struct_structs.hpp"
 #include "GameplayTags_structs.hpp"
-#include "intensity_level_structs.hpp"
 #include "tag_float_struct_structs.hpp"
+#include "intensity_level_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -29,10 +29,10 @@ public:
 	float                                         Cooldown_18_33D339B64982C289C9C9A98928ABA0F9;      // 0x0014(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         BaseValue_20_651135D344D4CF09555D77B2454AE0FE;     // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UClass*>                         SharedCooldownActions_44_7A2CC85E410E7719F54ADFBE676C054F; // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UClass*>                         SharedCooldownActions_44_7A2CC85E410E7719F54ADFBE676C054F; // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         StaminaDrainAmount_47_6634606E4322A4E9893A7D9DA819D3D5; // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         UsageCount_50_0688BD0F473B93E1F6FBD3B876C40A83;    // 0x0034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Falternate_attack_struct>       AlternateAttacks_57_19B2F56040C0B86E133FCE81C1D6564A; // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Falternate_attack_struct>       AlternateAttacks_57_19B2F56040C0B86E133FCE81C1D6564A; // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         CooldownVariance_64_11CC7C714A5505830E8C4985946BCC98; // 0x0048(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGameplayTagContainer                  PutActionsWithAnyOfTheseTagsOnCooldown_67_2BCABC1D41A98EF4DAD540B2CE5CB75F; // 0x0050(0x0020)(Edit, BlueprintVisible)
@@ -40,7 +40,7 @@ public:
 	uint8                                         Pad_74[0x4];                                       // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TSoftObjectPtr<class UBehaviorTree>           SubTreeForAction_74_5CE2AA7947AAAB570C51468AE7277FBC; // 0x0078(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	struct FGameplayTagContainer                  ActionTagsToAddAtRuntime_77_4F9A8B594A8CFCAC0CED6A8C0357DBD8; // 0x00A0(0x0020)(Edit, BlueprintVisible)
-	TArray<struct Ftag_float_struct>              SharedCooldownsByTagAndTime_82_990440A548C24E037253EAAF1250E83E; // 0x00C0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Ftag_float_struct>              SharedCooldownsByTagAndTime_82_990440A548C24E037253EAAF1250E83E; // 0x00C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	Eintensity_level                              MinIntensity_85_AB9E823547FA14C609FE189411512742;  // 0x00D0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	Eintensity_level                              MaxIntensity_87_F5A76F5049CAB7184C3543A20D65A968;  // 0x00D1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };

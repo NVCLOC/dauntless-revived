@@ -10,20 +10,20 @@
 
 #include "Basic.hpp"
 
-#include "player_score_info_structs.hpp"
 #include "UMG_structs.hpp"
-#include "AkAudio_structs.hpp"
-#include "Eui_character_screen_mode_structs.hpp"
-#include "Slate_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Archon_structs.hpp"
-#include "InputCore_structs.hpp"
 #include "EndOfMatch_GameType_structs.hpp"
+#include "AkAudio_structs.hpp"
+#include "player_score_info_structs.hpp"
+#include "Archon_structs.hpp"
+#include "Eui_character_screen_mode_structs.hpp"
 #include "SlateCore_structs.hpp"
+#include "Slate_structs.hpp"
 #include "progression_award_structs.hpp"
 #include "pickup_notification_item_number_struct_structs.hpp"
 #include "gamemode_notify_data_structs.hpp"
+#include "Engine_structs.hpp"
 #include "progression_event_structs.hpp"
+#include "InputCore_structs.hpp"
 #include "CinematicPlayerState_structs.hpp"
 
 
@@ -81,7 +81,7 @@ public:
 	struct FEndHuntOverview                       K2Node_Event_HuntOverview;                         // 0x0110(0x0040)(ConstParm)
 	EndOfMatch_GameType                           CallFunc_GetEndOfMatchMode_Mode;                   // 0x0150(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_151[0x7];                                      // 0x0151(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fplayer_score_info>             CallFunc_BuildPlayerScores_BP_PlayerScores;        // 0x0158(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fplayer_score_info>             CallFunc_BuildPlayerScores_BP_PlayerScores;        // 0x0158(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Get_Screen_Layer_ZOrder;                  // 0x0168(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_16C[0x4];                                      // 0x016C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UQuestEventData*                        K2Node_CustomEvent_Event;                          // 0x0170(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -102,7 +102,7 @@ public:
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x01C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1C9[0x3];                                      // 0x01C9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_2;                 // 0x01CC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fprogression_award>             K2Node_Event_Grants;                               // 0x01D0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fprogression_award>             K2Node_Event_Grants;                               // 0x01D0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class UCanvasPanel*                           K2Node_Event_ContainerWidget;                      // 0x01E0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x01E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x01EC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -110,7 +110,7 @@ public:
 	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x01F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue_1;             // 0x01F4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1F5[0x3];                                      // 0x01F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Fprogression_award                     CallFunc_Array_Get_Item_1;                         // 0x01F8(0x0038)(HasGetValueTypeHash)
+	struct Fprogression_award                     CallFunc_Array_Get_Item_1;                         // 0x01F8(0x0038)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_3;               // 0x0230(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue_2;             // 0x0234(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_SwitchName_CmpSuccess;                      // 0x0235(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -119,10 +119,10 @@ public:
 	class Uprogression_award_bpw_C*               CallFunc_Create_ReturnValue_3;                     // 0x0240(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Get_Screen_Layer_ZOrder_1;                // 0x0248(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_24C[0x4];                                      // 0x024C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Fprogression_award                     K2Node_CustomEvent_Grant_1;                        // 0x0250(0x0038)(ConstParm, HasGetValueTypeHash)
+	struct Fprogression_award                     K2Node_CustomEvent_Grant_1;                        // 0x0250(0x0038)(ConstParm, ZeroConstructor, HasGetValueTypeHash)
 	float                                         CallFunc_Setup_Events_Duration;                    // 0x0288(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_28C[0x4];                                      // 0x028C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Fprogression_award                     K2Node_CustomEvent_Grant;                          // 0x0290(0x0038)(ConstParm, HasGetValueTypeHash)
+	struct Fprogression_award                     K2Node_CustomEvent_Grant;                          // 0x0290(0x0038)(ConstParm, ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Get_Screen_Layer_ZOrder_2;                // 0x02C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2CC[0x4];                                      // 0x02CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetOwningPlayerController_ReturnValue_4;  // 0x02D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -133,7 +133,7 @@ public:
 	class Umission_timer_bpw_C*                   CallFunc_Create_ReturnValue_5;                     // 0x02E8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x02F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_2F1[0x7];                                      // 0x02F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fprogression_award>             K2Node_CustomEvent_ProgressionAwards;              // 0x02F8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fprogression_award>             K2Node_CustomEvent_ProgressionAwards;              // 0x02F8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Array_Index_Variable_2;                   // 0x0308(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_4;               // 0x030C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_5;               // 0x0310(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -144,7 +144,7 @@ public:
 	bool                                          CallFunc_EqualEqual_NameName_ReturnValue;          // 0x0320(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_321[0x3];                                      // 0x0321(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue_6;               // 0x0324(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fprogression_award                     K2Node_MakeStruct_progression_award;               // 0x0328(0x0038)(HasGetValueTypeHash)
+	struct Fprogression_award                     K2Node_MakeStruct_progression_award;               // 0x0328(0x0038)(ZeroConstructor, HasGetValueTypeHash)
 	struct Fpickup_notification_item_number_struct K2Node_Event_ItemData;                            // 0x0360(0x0030)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 K2Node_Event_Command;                              // 0x0390(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Handle_Chat_Command_Did_Handle;           // 0x03A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -167,7 +167,7 @@ public:
 	bool                                          K2Node_Event_bOnlyIfNotFocusable;                  // 0x0422(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue_3;                    // 0x0423(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	int32                                         Temp_int_Array_Index_Variable_3;                   // 0x0424(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fprogression_award                     CallFunc_Array_Get_Item_2;                         // 0x0428(0x0038)(HasGetValueTypeHash)
+	struct Fprogression_award                     CallFunc_Array_Get_Item_2;                         // 0x0428(0x0038)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Can_Focus_Chat_ReturnValue;               // 0x0460(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x0461(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_462[0x2];                                      // 0x0462(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
@@ -185,7 +185,7 @@ public:
 	int32                                         CallFunc_Add_IntInt_ReturnValue_4;                 // 0x0488(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_Event_Visibility;                           // 0x048C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_48D[0x3];                                      // 0x048D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UBPW_GameHUD_C*>                 CallFunc_GetAllWidgetsOfClass_FoundWidgets;        // 0x0490(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UBPW_GameHUD_C*>                 CallFunc_GetAllWidgetsOfClass_FoundWidgets;        // 0x0490(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	class APlayerController*                      CallFunc_GetOwningPlayerController_ReturnValue_7;  // 0x04A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_7;               // 0x04A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4AC[0x4];                                      // 0x04AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -193,7 +193,7 @@ public:
 	class APlayerController*                      CallFunc_GetOwningPlayerController_ReturnValue_8;  // 0x04B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Ucontrols_overlay_bpw_C*                CallFunc_Create_ReturnValue_8;                     // 0x04C0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMoveList_bps_C*                        CallFunc_Create_ReturnValue_9;                     // 0x04C8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class Ucontrols_overlay_bpw_C*>        CallFunc_GetAllWidgetsOfClass_FoundWidgets_1;      // 0x04D0(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class Ucontrols_overlay_bpw_C*>        CallFunc_GetAllWidgetsOfClass_FoundWidgets_1;      // 0x04D0(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	class Ucontrols_overlay_bpw_C*                CallFunc_Array_Get_Item_3;                         // 0x04E0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_8;               // 0x04E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_2;                // 0x04EC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -205,7 +205,7 @@ public:
 	class FText                                   CallFunc_Conv_IntToText_ReturnValue;               // 0x0510(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0528(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x0568(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x05A8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x05A8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x05B8(0x0018)()
 	ESlateVisibility                              CallFunc_GetVisibility_ReturnValue;                // 0x05D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5D1[0x7];                                      // 0x05D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -230,7 +230,7 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess_10;                    // 0x0638(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue_6;                    // 0x0639(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_63A[0x6];                                      // 0x063A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuestEventData*>                CallFunc_GetEventsFor_ReturnValue;                 // 0x0640(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                CallFunc_GetEventsFor_ReturnValue;                 // 0x0640(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsNewCharacterFlow_ReturnValue;           // 0x0650(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_651[0x3];                                      // 0x0651(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue_9;               // 0x0654(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -363,7 +363,7 @@ public:
 	int32                                         Temp_int_Variable;                                 // 0x0990(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_994[0x4];                                      // 0x0994(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetOwningPlayerController_ReturnValue_21; // 0x0998(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fprogression_award                     CallFunc_Array_Get_Item_7;                         // 0x09A0(0x0038)(HasGetValueTypeHash)
+	struct Fprogression_award                     CallFunc_Array_Get_Item_7;                         // 0x09A0(0x0038)(ZeroConstructor, HasGetValueTypeHash)
 	class Uescalation_round_announce_screen_C*    CallFunc_Create_ReturnValue_18;                    // 0x09D8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue_18;                   // 0x09E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_LessEqual_IntInt_ReturnValue;             // 0x09E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -409,7 +409,7 @@ public:
 	bool                                          CallFunc_BooleanAND_ReturnValue_1;                 // 0x0ABD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_ABE[0x2];                                      // 0x0ABE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable; // 0x0AC0(0x0010)(ConstParm, ZeroConstructor, NoDestructor)
-	TArray<class UMoveList_bps_C*>                CallFunc_GetAllWidgetsOfClass_FoundWidgets_2;      // 0x0AD0(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UMoveList_bps_C*>                CallFunc_GetAllWidgetsOfClass_FoundWidgets_2;      // 0x0AD0(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	bool                                          CallFunc_Not_PreBool_ReturnValue_3;                // 0x0AE0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_AE1[0x7];                                      // 0x0AE1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UUserWidget*                            CallFunc_Array_Get_Item_8;                         // 0x0AE8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -690,7 +690,7 @@ DUMPER7_ASSERTS_BPH_ArchonHUD_C_AddCustomItemNotification;
 struct BPH_ArchonHUD_C_QueueNextProgressionAward final
 {
 public:
-	TArray<struct Fprogression_award>             ProgressionAwards;                                 // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fprogression_award>             ProgressionAwards;                                 // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_BPH_ArchonHUD_C_QueueNextProgressionAward;
 
@@ -699,7 +699,7 @@ DUMPER7_ASSERTS_BPH_ArchonHUD_C_QueueNextProgressionAward;
 struct BPH_ArchonHUD_C_Show_Core_Progression_Widget final
 {
 public:
-	struct Fprogression_award                     Grant;                                             // 0x0000(0x0038)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	struct Fprogression_award                     Grant;                                             // 0x0000(0x0038)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BPH_ArchonHUD_C_Show_Core_Progression_Widget;
 
@@ -708,7 +708,7 @@ DUMPER7_ASSERTS_BPH_ArchonHUD_C_Show_Core_Progression_Widget;
 struct BPH_ArchonHUD_C_Show_Rank_Progression_Widget final
 {
 public:
-	struct Fprogression_award                     Grant;                                             // 0x0000(0x0038)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	struct Fprogression_award                     Grant;                                             // 0x0000(0x0038)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BPH_ArchonHUD_C_Show_Rank_Progression_Widget;
 
@@ -717,7 +717,7 @@ DUMPER7_ASSERTS_BPH_ArchonHUD_C_Show_Rank_Progression_Widget;
 struct BPH_ArchonHUD_C_Progression_Awarded final
 {
 public:
-	TArray<struct Fprogression_award>             Grants;                                            // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fprogression_award>             Grants;                                            // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UCanvasPanel*                           ContainerWidget;                                   // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BPH_ArchonHUD_C_Progression_Awarded;
@@ -799,7 +799,7 @@ public:
 	class FString                                 SourceString;                                      // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	bool                                          Did_Handle;                                        // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         CallFunc_ParseIntoArray_ReturnValue;               // 0x0018(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         CallFunc_ParseIntoArray_ReturnValue;               // 0x0018(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Array_Get_Item;                           // 0x0028(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          K2Node_SwitchString_CmpSuccess;                    // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -835,9 +835,9 @@ DUMPER7_ASSERTS_BPH_ArchonHUD_C_GetEndOfMatchMode;
 struct BPH_ArchonHUD_C_BuildPlayerScores final
 {
 public:
-	TArray<struct FEndHuntPlayerScore>            EndHuntPlayerScores;                               // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fplayer_score_info>             BP_PlayerScores;                                   // 0x0010(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct Fplayer_score_info>             L_PlayerScores;                                    // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FEndHuntPlayerScore>            EndHuntPlayerScores;                               // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<struct Fplayer_score_info>             BP_PlayerScores;                                   // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct Fplayer_score_info>             L_PlayerScores;                                    // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

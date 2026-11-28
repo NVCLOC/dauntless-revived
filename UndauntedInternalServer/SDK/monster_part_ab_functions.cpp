@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umonster_part_ab_C::ExecuteUbergraph_monster_part_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monster_part_ab_C", "ExecuteUbergraph_monster_part_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "monster_part_ab_C", "ExecuteUbergraph_monster_part_ab", FuncInfo);
 
 	Params::monster_part_ab_C_ExecuteUbergraph_monster_part_ab Parms{};
 
@@ -43,10 +41,8 @@ void Umonster_part_ab_C::ExecuteUbergraph_monster_part_ab(int32 EntryPoint)
 
 void Umonster_part_ab_C::K2_ActivateAbilityFromEvent(const struct FGameplayEventData& EventData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monster_part_ab_C", "K2_ActivateAbilityFromEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbilityFromEvent", FnName));
 
 	Params::monster_part_ab_C_K2_ActivateAbilityFromEvent Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abehemoth_terra_debuff_healer_bp_C::ExecuteUbergraph_behemoth_terra_debuff_healer_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "ExecuteUbergraph_behemoth_terra_debuff_healer_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "behemoth_terra_debuff_healer_bp_C", "ExecuteUbergraph_behemoth_terra_debuff_healer_bp", FuncInfo);
 
 	Params::behemoth_terra_debuff_healer_bp_C_ExecuteUbergraph_behemoth_terra_debuff_healer_bp Parms{};
 
@@ -41,10 +39,8 @@ void Abehemoth_terra_debuff_healer_bp_C::ExecuteUbergraph_behemoth_terra_debuff_
 
 void Abehemoth_terra_debuff_healer_bp_C::TurnOffProjectileTracking_Multi()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "TurnOffProjectileTracking_Multi");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOffProjectileTracking_Multi", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Abehemoth_terra_debuff_healer_bp_C::TurnOffProjectileTracking_Multi()
 
 void Abehemoth_terra_debuff_healer_bp_C::FizzleVFXAndAudio(const struct FVector& Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "FizzleVFXAndAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FizzleVFXAndAudio", FnName));
 
 	Params::behemoth_terra_debuff_healer_bp_C_FizzleVFXAndAudio Parms{};
 
@@ -75,10 +69,8 @@ void Abehemoth_terra_debuff_healer_bp_C::FizzleVFXAndAudio(const struct FVector&
 
 void Abehemoth_terra_debuff_healer_bp_C::ExitVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "ExitVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExitVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Abehemoth_terra_debuff_healer_bp_C::ExitVFX()
 
 void Abehemoth_terra_debuff_healer_bp_C::AddEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "AddEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Abehemoth_terra_debuff_healer_bp_C::AddEvent()
 
 void Abehemoth_terra_debuff_healer_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::behemoth_terra_debuff_healer_bp_C_ReceiveTick Parms{};
 
@@ -128,10 +116,8 @@ void Abehemoth_terra_debuff_healer_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Abehemoth_terra_debuff_healer_bp_C::Heal_Server(class AActor* TargetActor, class AActor* SourceActor, class UObject* SourceObject, float Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "Heal_Server");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Heal_Server", FnName));
 
 	Params::behemoth_terra_debuff_healer_bp_C_Heal_Server Parms{};
 
@@ -151,10 +137,8 @@ void Abehemoth_terra_debuff_healer_bp_C::Heal_Server(class AActor* TargetActor, 
 
 void Abehemoth_terra_debuff_healer_bp_C::FoundPlayer_Multicast(class AArchonCharacter* TargetPlayer_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "FoundPlayer_Multicast");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FoundPlayer_Multicast", FnName));
 
 	Params::behemoth_terra_debuff_healer_bp_C_FoundPlayer_Multicast Parms{};
 
@@ -169,10 +153,8 @@ void Abehemoth_terra_debuff_healer_bp_C::FoundPlayer_Multicast(class AArchonChar
 
 void Abehemoth_terra_debuff_healer_bp_C::Server_DestroyActor()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "Server_DestroyActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_DestroyActor", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -183,10 +165,8 @@ void Abehemoth_terra_debuff_healer_bp_C::Server_DestroyActor()
 
 void Abehemoth_terra_debuff_healer_bp_C::AddAcceleration_Server()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "AddAcceleration_Server");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddAcceleration_Server", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -204,10 +184,8 @@ void Abehemoth_terra_debuff_healer_bp_C::AddAcceleration_Server()
 
 void Abehemoth_terra_debuff_healer_bp_C::BndEvt__Sphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "BndEvt__Sphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Sphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::behemoth_terra_debuff_healer_bp_C_BndEvt__Sphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -229,10 +207,8 @@ void Abehemoth_terra_debuff_healer_bp_C::BndEvt__Sphere_K2Node_ComponentBoundEve
 
 void Abehemoth_terra_debuff_healer_bp_C::HealVFXAndAudio(class AArchonCharacter* Character)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "HealVFXAndAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HealVFXAndAudio", FnName));
 
 	Params::behemoth_terra_debuff_healer_bp_C_HealVFXAndAudio Parms{};
 
@@ -247,10 +223,8 @@ void Abehemoth_terra_debuff_healer_bp_C::HealVFXAndAudio(class AArchonCharacter*
 
 void Abehemoth_terra_debuff_healer_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -268,10 +242,8 @@ void Abehemoth_terra_debuff_healer_bp_C::ReceiveBeginPlay()
 
 void Abehemoth_terra_debuff_healer_bp_C::BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::behemoth_terra_debuff_healer_bp_C_BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -291,10 +263,8 @@ void Abehemoth_terra_debuff_healer_bp_C::BndEvt__Capsule_K2Node_ComponentBoundEv
 
 void Abehemoth_terra_debuff_healer_bp_C::SlowdownTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "SlowdownTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SlowdownTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -305,10 +275,8 @@ void Abehemoth_terra_debuff_healer_bp_C::SlowdownTimeline__UpdateFunc()
 
 void Abehemoth_terra_debuff_healer_bp_C::SlowdownTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "SlowdownTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SlowdownTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -322,10 +290,8 @@ void Abehemoth_terra_debuff_healer_bp_C::SlowdownTimeline__FinishedFunc()
 
 void Abehemoth_terra_debuff_healer_bp_C::IsValidTarget(class AArchonCharacter* Character, bool* ValidTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "IsValidTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsValidTarget", FnName));
 
 	Params::behemoth_terra_debuff_healer_bp_C_IsValidTarget Parms{};
 
@@ -343,10 +309,8 @@ void Abehemoth_terra_debuff_healer_bp_C::IsValidTarget(class AArchonCharacter* C
 
 void Abehemoth_terra_debuff_healer_bp_C::RotateProjectile()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_healer_bp_C", "RotateProjectile");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotateProjectile", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

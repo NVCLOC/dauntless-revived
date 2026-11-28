@@ -77,15 +77,6 @@ public:
 };
 DUMPER7_ASSERTS_w_mastery_category_item_C_OnUpdateHighlightState;
 
-// Function w_mastery_category_item.w_mastery_category_item_C.OnRemovedFromFocusPath
-// 0x0008 (0x0008 - 0x0000)
-struct w_mastery_category_item_C_OnRemovedFromFocusPath final
-{
-public:
-	struct FFocusEvent                            InFocusEvent;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-};
-DUMPER7_ASSERTS_w_mastery_category_item_C_OnRemovedFromFocusPath;
-
 // Function w_mastery_category_item.w_mastery_category_item_C.OnAddedToFocusPath
 // 0x0008 (0x0008 - 0x0000)
 struct w_mastery_category_item_C_OnAddedToFocusPath final
@@ -94,6 +85,15 @@ public:
 	struct FFocusEvent                            InFocusEvent;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 };
 DUMPER7_ASSERTS_w_mastery_category_item_C_OnAddedToFocusPath;
+
+// Function w_mastery_category_item.w_mastery_category_item_C.OnLoaded_DC9D89774B4F611A523053BCB4C105CE
+// 0x0008 (0x0008 - 0x0000)
+struct w_mastery_category_item_C_OnLoaded_DC9D89774B4F611A523053BCB4C105CE final
+{
+public:
+	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_w_mastery_category_item_C_OnLoaded_DC9D89774B4F611A523053BCB4C105CE;
 
 // Function w_mastery_category_item.w_mastery_category_item_C.OnLoaded_E6E32A434DFBDFA82EE453876D7411BC
 // 0x0008 (0x0008 - 0x0000)
@@ -104,14 +104,14 @@ public:
 };
 DUMPER7_ASSERTS_w_mastery_category_item_C_OnLoaded_E6E32A434DFBDFA82EE453876D7411BC;
 
-// Function w_mastery_category_item.w_mastery_category_item_C.OnLoaded_DC9D89774B4F611A523053BCB4C105CE
+// Function w_mastery_category_item.w_mastery_category_item_C.OnRemovedFromFocusPath
 // 0x0008 (0x0008 - 0x0000)
-struct w_mastery_category_item_C_OnLoaded_DC9D89774B4F611A523053BCB4C105CE final
+struct w_mastery_category_item_C_OnRemovedFromFocusPath final
 {
 public:
-	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FFocusEvent                            InFocusEvent;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 };
-DUMPER7_ASSERTS_w_mastery_category_item_C_OnLoaded_DC9D89774B4F611A523053BCB4C105CE;
+DUMPER7_ASSERTS_w_mastery_category_item_C_OnRemovedFromFocusPath;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

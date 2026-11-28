@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_gamepad_layout_C::ExecuteUbergraph_w_options_gamepad_layout(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gamepad_layout_C", "ExecuteUbergraph_w_options_gamepad_layout");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_gamepad_layout_C", "ExecuteUbergraph_w_options_gamepad_layout", FuncInfo);
 
 	Params::w_options_gamepad_layout_C_ExecuteUbergraph_w_options_gamepad_layout Parms{};
 
@@ -36,29 +34,25 @@ void Uw_options_gamepad_layout_C::ExecuteUbergraph_w_options_gamepad_layout(int3
 }
 
 
-// Function w_options_gamepad_layout.w_options_gamepad_layout_C.OnGamepadSwapAcceptToRightButton
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void Uw_options_gamepad_layout_C::OnGamepadSwapAcceptToRightButton()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gamepad_layout_C", "OnGamepadSwapAcceptToRightButton");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_options_gamepad_layout.w_options_gamepad_layout_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uw_options_gamepad_layout_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_gamepad_layout_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_options_gamepad_layout.w_options_gamepad_layout_C.OnGamepadSwapAcceptToRightButton
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void Uw_options_gamepad_layout_C::OnGamepadSwapAcceptToRightButton()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGamepadSwapAcceptToRightButton", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

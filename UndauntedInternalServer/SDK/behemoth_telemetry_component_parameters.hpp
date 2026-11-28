@@ -60,7 +60,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_5;      // 0x01C8(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_5;      // 0x01E8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_6;      // 0x01F8(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0218(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0218(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0228(0x0010)()
 };
 DUMPER7_ASSERTS_behemoth_telemetry_component_C_ExecuteUbergraph_behemoth_telemetry_component;

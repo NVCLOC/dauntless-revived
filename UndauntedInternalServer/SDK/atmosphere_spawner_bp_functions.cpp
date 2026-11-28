@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aatmosphere_spawner_bp_C::ExecuteUbergraph_atmosphere_spawner_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ExecuteUbergraph_atmosphere_spawner_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "atmosphere_spawner_bp_C", "ExecuteUbergraph_atmosphere_spawner_bp", FuncInfo);
 
 	Params::atmosphere_spawner_bp_C_ExecuteUbergraph_atmosphere_spawner_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aatmosphere_spawner_bp_C::ExecuteUbergraph_atmosphere_spawner_bp(int32 Entr
 
 void Aatmosphere_spawner_bp_C::OnInterpolationInComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "OnInterpolationInComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInterpolationInComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Aatmosphere_spawner_bp_C::OnInterpolationInComplete()
 
 void Aatmosphere_spawner_bp_C::RestoreLighting()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "RestoreLighting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RestoreLighting", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Aatmosphere_spawner_bp_C::RestoreLighting()
 
 void Aatmosphere_spawner_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::atmosphere_spawner_bp_C_ReceiveTick Parms{};
 
@@ -92,10 +84,8 @@ void Aatmosphere_spawner_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Aatmosphere_spawner_bp_C::DriveLighting(const struct FAtmosphereDrivenValueSet& target_values, class UObject* atmosphere_controller_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "DriveLighting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DriveLighting", FnName));
 
 	Params::atmosphere_spawner_bp_C_DriveLighting Parms{};
 
@@ -111,10 +101,8 @@ void Aatmosphere_spawner_bp_C::DriveLighting(const struct FAtmosphereDrivenValue
 
 void Aatmosphere_spawner_bp_C::ServerUnloadAtmosphereByIndex()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ServerUnloadAtmosphereByIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerUnloadAtmosphereByIndex", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void Aatmosphere_spawner_bp_C::ServerUnloadAtmosphereByIndex()
 
 void Aatmosphere_spawner_bp_C::ClientUnloadAtmosphere()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ClientUnloadAtmosphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientUnloadAtmosphere", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void Aatmosphere_spawner_bp_C::ClientUnloadAtmosphere()
 
 void Aatmosphere_spawner_bp_C::ServerUnloadAtmosphereByClass()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ServerUnloadAtmosphereByClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerUnloadAtmosphereByClass", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +137,8 @@ void Aatmosphere_spawner_bp_C::ServerUnloadAtmosphereByClass()
 
 void Aatmosphere_spawner_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +149,8 @@ void Aatmosphere_spawner_bp_C::ReceiveBeginPlay()
 
 void Aatmosphere_spawner_bp_C::CycleAtmosphere()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "CycleAtmosphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CycleAtmosphere", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -183,10 +163,8 @@ void Aatmosphere_spawner_bp_C::CycleAtmosphere()
 
 void Aatmosphere_spawner_bp_C::ServerRequestAtmosphereByClass(class UClass* Class_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ServerRequestAtmosphereByClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRequestAtmosphereByClass", FnName));
 
 	Params::atmosphere_spawner_bp_C_ServerRequestAtmosphereByClass Parms{};
 
@@ -203,10 +181,8 @@ void Aatmosphere_spawner_bp_C::ServerRequestAtmosphereByClass(class UClass* Clas
 
 void Aatmosphere_spawner_bp_C::ServerRequestAtmosphereByIndex(int32 DesiredAtmosphereIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ServerRequestAtmosphereByIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRequestAtmosphereByIndex", FnName));
 
 	Params::atmosphere_spawner_bp_C_ServerRequestAtmosphereByIndex Parms{};
 
@@ -223,10 +199,8 @@ void Aatmosphere_spawner_bp_C::ServerRequestAtmosphereByIndex(int32 DesiredAtmos
 
 void Aatmosphere_spawner_bp_C::ClientSpawnAtmosphereByClass(class UClass* Class_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ClientSpawnAtmosphereByClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientSpawnAtmosphereByClass", FnName));
 
 	Params::atmosphere_spawner_bp_C_ClientSpawnAtmosphereByClass Parms{};
 
@@ -243,10 +217,8 @@ void Aatmosphere_spawner_bp_C::ClientSpawnAtmosphereByClass(class UClass* Class_
 
 void Aatmosphere_spawner_bp_C::ClientSpawnAtmosphereByIndex(int32 DesiredAtmosphereIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ClientSpawnAtmosphereByIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientSpawnAtmosphereByIndex", FnName));
 
 	Params::atmosphere_spawner_bp_C_ClientSpawnAtmosphereByIndex Parms{};
 
@@ -263,10 +235,8 @@ void Aatmosphere_spawner_bp_C::ClientSpawnAtmosphereByIndex(int32 DesiredAtmosph
 
 void Aatmosphere_spawner_bp_C::OnLoaded_821AFFF2440532FF365760A1104153C3(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "OnLoaded_821AFFF2440532FF365760A1104153C3");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_821AFFF2440532FF365760A1104153C3", FnName));
 
 	Params::atmosphere_spawner_bp_C_OnLoaded_821AFFF2440532FF365760A1104153C3 Parms{};
 
@@ -281,10 +251,8 @@ void Aatmosphere_spawner_bp_C::OnLoaded_821AFFF2440532FF365760A1104153C3(class U
 
 void Aatmosphere_spawner_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -295,10 +263,8 @@ void Aatmosphere_spawner_bp_C::UserConstructionScript()
 
 void Aatmosphere_spawner_bp_C::OnRep_RequestedAtmosphereClass()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "OnRep_RequestedAtmosphereClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_RequestedAtmosphereClass", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -309,10 +275,8 @@ void Aatmosphere_spawner_bp_C::OnRep_RequestedAtmosphereClass()
 
 void Aatmosphere_spawner_bp_C::OnRep_RequestedAtmosphereIndex()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "OnRep_RequestedAtmosphereIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_RequestedAtmosphereIndex", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -323,10 +287,8 @@ void Aatmosphere_spawner_bp_C::OnRep_RequestedAtmosphereIndex()
 
 void Aatmosphere_spawner_bp_C::ServerRemoveChildActors()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ServerRemoveChildActors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRemoveChildActors", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -339,10 +301,8 @@ void Aatmosphere_spawner_bp_C::ServerRemoveChildActors()
 
 void Aatmosphere_spawner_bp_C::RetrieveDrivenValues(struct FAtmosphereDrivenValueSet* CurrentAtmosphereSettings)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "RetrieveDrivenValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RetrieveDrivenValues", FnName));
 
 	Params::atmosphere_spawner_bp_C_RetrieveDrivenValues Parms{};
 
@@ -354,16 +314,14 @@ void Aatmosphere_spawner_bp_C::RetrieveDrivenValues(struct FAtmosphereDrivenValu
 
 
 // Function atmosphere_spawner_bp.atmosphere_spawner_bp_C.SetDrivenValues
-// (Protected, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Protected, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FAtmosphereDrivenValueSet& target_values                                          (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Aatmosphere_spawner_bp_C::SetDrivenValues(const struct FAtmosphereDrivenValueSet& target_values)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "SetDrivenValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDrivenValues", FnName));
 
 	Params::atmosphere_spawner_bp_C_SetDrivenValues Parms{};
 
@@ -381,10 +339,8 @@ void Aatmosphere_spawner_bp_C::SetDrivenValues(const struct FAtmosphereDrivenVal
 
 void Aatmosphere_spawner_bp_C::GetInterpolatedAtmosphereValues(struct FTimerHandle& Timer, struct FAtmosphereDrivenValueSet* InterpolatedValues)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "GetInterpolatedAtmosphereValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInterpolatedAtmosphereValues", FnName));
 
 	Params::atmosphere_spawner_bp_C_GetInterpolatedAtmosphereValues Parms{};
 
@@ -400,14 +356,12 @@ void Aatmosphere_spawner_bp_C::GetInterpolatedAtmosphereValues(struct FTimerHand
 
 
 // Function atmosphere_spawner_bp.atmosphere_spawner_bp_C.ClearAllAtmospheresAndClouds
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Aatmosphere_spawner_bp_C::ClearAllAtmospheresAndClouds()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("atmosphere_spawner_bp_C", "ClearAllAtmospheresAndClouds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearAllAtmospheresAndClouds", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

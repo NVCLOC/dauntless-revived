@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uticket_dispatcher_bpc_C::ExecuteUbergraph_ticket_dispatcher_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "ExecuteUbergraph_ticket_dispatcher_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ticket_dispatcher_bpc_C", "ExecuteUbergraph_ticket_dispatcher_bpc", FuncInfo);
 
 	Params::ticket_dispatcher_bpc_C_ExecuteUbergraph_ticket_dispatcher_bpc Parms{};
 
@@ -39,15 +37,13 @@ void Uticket_dispatcher_bpc_C::ExecuteUbergraph_ticket_dispatcher_bpc(int32 Entr
 // Function ticket_dispatcher_bpc.ticket_dispatcher_bpc_C.BroadcastDebug
 // (Net, NetMulticast, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fapproach_location>&      Locations_0                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct Fticket_data>&            TicketData_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fapproach_location>&      Locations_0                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct Fticket_data>&            TicketData_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uticket_dispatcher_bpc_C::BroadcastDebug(TArray<struct Fapproach_location>& Locations_0, TArray<struct Fticket_data>& TicketData_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "BroadcastDebug");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BroadcastDebug", FnName));
 
 	Params::ticket_dispatcher_bpc_C_BroadcastDebug Parms{};
 
@@ -66,10 +62,8 @@ void Uticket_dispatcher_bpc_C::BroadcastDebug(TArray<struct Fapproach_location>&
 
 void Uticket_dispatcher_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -80,10 +74,8 @@ void Uticket_dispatcher_bpc_C::ReceiveBeginPlay()
 
 void Uticket_dispatcher_bpc_C::CheckTicketRegen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "CheckTicketRegen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckTicketRegen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -96,10 +88,8 @@ void Uticket_dispatcher_bpc_C::CheckTicketRegen()
 
 void Uticket_dispatcher_bpc_C::OnLocationRequestorDestroyed(const class AActor* Agent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "OnLocationRequestorDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLocationRequestorDestroyed", FnName));
 
 	Params::ticket_dispatcher_bpc_C_OnLocationRequestorDestroyed Parms{};
 
@@ -116,10 +106,8 @@ void Uticket_dispatcher_bpc_C::OnLocationRequestorDestroyed(const class AActor* 
 
 void Uticket_dispatcher_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::ticket_dispatcher_bpc_C_ReceiveTick Parms{};
 
@@ -142,10 +130,8 @@ void Uticket_dispatcher_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uticket_dispatcher_bpc_C::ReserveApproachLocation(class AActor* Agent, class AController* RequestingController, float AgentRadius, const struct FVector& PreferredLocation, float PreferredDistance, bool* SuccessfullyReservedLocation, struct FVector* ReservedRelativeLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "ReserveApproachLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReserveApproachLocation", FnName));
 
 	Params::ticket_dispatcher_bpc_C_ReserveApproachLocation Parms{};
 
@@ -166,7 +152,7 @@ void Uticket_dispatcher_bpc_C::ReserveApproachLocation(class AActor* Agent, clas
 
 
 // Function ticket_dispatcher_bpc.ticket_dispatcher_bpc_C.CalculateBestApproachLocation
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           RequestingAgent                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Radius                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -176,10 +162,8 @@ void Uticket_dispatcher_bpc_C::ReserveApproachLocation(class AActor* Agent, clas
 
 void Uticket_dispatcher_bpc_C::CalculateBestApproachLocation(class AActor* RequestingAgent, float Radius, float PreferredDistance, const struct FVector& PreferredLocation, int32* BestIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "CalculateBestApproachLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateBestApproachLocation", FnName));
 
 	Params::ticket_dispatcher_bpc_C_CalculateBestApproachLocation Parms{};
 
@@ -204,10 +188,8 @@ void Uticket_dispatcher_bpc_C::CalculateBestApproachLocation(class AActor* Reque
 
 void Uticket_dispatcher_bpc_C::GetLocationByIndex(int32 Index_0, bool* FoundLocation, struct Fapproach_location* Loc)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "GetLocationByIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLocationByIndex", FnName));
 
 	Params::ticket_dispatcher_bpc_C_GetLocationByIndex Parms{};
 
@@ -234,10 +216,8 @@ void Uticket_dispatcher_bpc_C::GetLocationByIndex(int32 Index_0, bool* FoundLoca
 
 void Uticket_dispatcher_bpc_C::GetWorldLocationOfIndex(int32 Index_0, float PreferredDistance, class AController* RequestingController, bool* FoundWorldLocation, struct FVector* WorldLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "GetWorldLocationOfIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWorldLocationOfIndex", FnName));
 
 	Params::ticket_dispatcher_bpc_C_GetWorldLocationOfIndex Parms{};
 
@@ -264,10 +244,8 @@ void Uticket_dispatcher_bpc_C::GetWorldLocationOfIndex(int32 Index_0, float Pref
 
 void Uticket_dispatcher_bpc_C::IsValidLocation(class AActor* Agent, const struct FVector& Location, bool* IsValid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "IsValidLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsValidLocation", FnName));
 
 	Params::ticket_dispatcher_bpc_C_IsValidLocation Parms{};
 
@@ -290,10 +268,8 @@ void Uticket_dispatcher_bpc_C::IsValidLocation(class AActor* Agent, const struct
 
 void Uticket_dispatcher_bpc_C::AssignLocation(class AActor* Agent, int32 Index_0, float PreferredDistance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "AssignLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AssignLocation", FnName));
 
 	Params::ticket_dispatcher_bpc_C_AssignLocation Parms{};
 
@@ -313,10 +289,8 @@ void Uticket_dispatcher_bpc_C::AssignLocation(class AActor* Agent, int32 Index_0
 
 void Uticket_dispatcher_bpc_C::GetLocationIndexOfRequestor(class AActor* Requestor, int32* Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "GetLocationIndexOfRequestor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLocationIndexOfRequestor", FnName));
 
 	Params::ticket_dispatcher_bpc_C_GetLocationIndexOfRequestor Parms{};
 
@@ -336,10 +310,8 @@ void Uticket_dispatcher_bpc_C::GetLocationIndexOfRequestor(class AActor* Request
 
 void Uticket_dispatcher_bpc_C::ClearAgentRequests(const class AActor*& Agent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "ClearAgentRequests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearAgentRequests", FnName));
 
 	Params::ticket_dispatcher_bpc_C_ClearAgentRequests Parms{};
 
@@ -356,10 +328,8 @@ void Uticket_dispatcher_bpc_C::ClearAgentRequests(const class AActor*& Agent)
 
 void Uticket_dispatcher_bpc_C::ClearLocationIndex(int32 Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "ClearLocationIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearLocationIndex", FnName));
 
 	Params::ticket_dispatcher_bpc_C_ClearLocationIndex Parms{};
 
@@ -370,18 +340,16 @@ void Uticket_dispatcher_bpc_C::ClearLocationIndex(int32 Index_0)
 
 
 // Function ticket_dispatcher_bpc.ticket_dispatcher_bpc_C.GetFreeLocations
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    IncludeLocationsOccupiedBySelf                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class AActor*                           RequestingAgent                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<int32>*                          FreeIndexes                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<int32>*                          FreeIndexes                                            (Parm, OutParm, ZeroConstructor)
 
 void Uticket_dispatcher_bpc_C::GetFreeLocations(bool IncludeLocationsOccupiedBySelf, class AActor* RequestingAgent, TArray<int32>* FreeIndexes)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "GetFreeLocations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFreeLocations", FnName));
 
 	Params::ticket_dispatcher_bpc_C_GetFreeLocations Parms{};
 
@@ -404,10 +372,8 @@ void Uticket_dispatcher_bpc_C::GetFreeLocations(bool IncludeLocationsOccupiedByS
 
 void Uticket_dispatcher_bpc_C::IsTicketAvailable(class FName TicketName, const struct FGameplayTagContainer& TagsToSearch, bool* TicketAvailable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "IsTicketAvailable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsTicketAvailable", FnName));
 
 	Params::ticket_dispatcher_bpc_C_IsTicketAvailable Parms{};
 
@@ -429,10 +395,8 @@ void Uticket_dispatcher_bpc_C::IsTicketAvailable(class FName TicketName, const s
 
 void Uticket_dispatcher_bpc_C::ConsumeTicket(class FName TicketCategory, bool* SuccessfullyConsumedTicket)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "ConsumeTicket");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConsumeTicket", FnName));
 
 	Params::ticket_dispatcher_bpc_C_ConsumeTicket Parms{};
 
@@ -454,10 +418,8 @@ void Uticket_dispatcher_bpc_C::ConsumeTicket(class FName TicketCategory, bool* S
 
 void Uticket_dispatcher_bpc_C::GetTicketData(int32 Index_0, bool* Found, struct Fticket_data* TicketData_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "GetTicketData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTicketData", FnName));
 
 	Params::ticket_dispatcher_bpc_C_GetTicketData Parms{};
 
@@ -480,10 +442,8 @@ void Uticket_dispatcher_bpc_C::GetTicketData(int32 Index_0, bool* Found, struct 
 
 void Uticket_dispatcher_bpc_C::ResetTicketRegenCooldown(int32 Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "ResetTicketRegenCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetTicketRegenCooldown", FnName));
 
 	Params::ticket_dispatcher_bpc_C_ResetTicketRegenCooldown Parms{};
 
@@ -497,14 +457,12 @@ void Uticket_dispatcher_bpc_C::ResetTicketRegenCooldown(int32 Index_0)
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FGameplayTagContainer&     RequiredTags                                           (BlueprintVisible, BlueprintReadOnly, Parm)
-// TArray<int32>*                          TicketIndexes                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<int32>*                          TicketIndexes                                          (Parm, OutParm, ZeroConstructor)
 
 void Uticket_dispatcher_bpc_C::GetTicketsWithTags(const struct FGameplayTagContainer& RequiredTags, TArray<int32>* TicketIndexes)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "GetTicketsWithTags");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTicketsWithTags", FnName));
 
 	Params::ticket_dispatcher_bpc_C_GetTicketsWithTags Parms{};
 
@@ -525,10 +483,8 @@ void Uticket_dispatcher_bpc_C::GetTicketsWithTags(const struct FGameplayTagConta
 
 void Uticket_dispatcher_bpc_C::GetIndexOfTicketCategory(class FName TicketCategory, int32* Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "GetIndexOfTicketCategory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIndexOfTicketCategory", FnName));
 
 	Params::ticket_dispatcher_bpc_C_GetIndexOfTicketCategory Parms{};
 
@@ -549,10 +505,8 @@ void Uticket_dispatcher_bpc_C::GetIndexOfTicketCategory(class FName TicketCatego
 
 void Uticket_dispatcher_bpc_C::AuthAddTicketModifier(const struct Fticket_modifier& NewModifier, struct FGuid* Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "AuthAddTicketModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthAddTicketModifier", FnName));
 
 	Params::ticket_dispatcher_bpc_C_AuthAddTicketModifier Parms{};
 
@@ -572,10 +526,8 @@ void Uticket_dispatcher_bpc_C::AuthAddTicketModifier(const struct Fticket_modifi
 
 void Uticket_dispatcher_bpc_C::AuthRemoveTicketModifier(const struct FGuid& Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "AuthRemoveTicketModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthRemoveTicketModifier", FnName));
 
 	Params::ticket_dispatcher_bpc_C_AuthRemoveTicketModifier Parms{};
 
@@ -593,10 +545,8 @@ void Uticket_dispatcher_bpc_C::AuthRemoveTicketModifier(const struct FGuid& Guid
 
 void Uticket_dispatcher_bpc_C::GetRegenRateMultiplier(int32 TicketIndex, float* Multiplier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "GetRegenRateMultiplier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRegenRateMultiplier", FnName));
 
 	Params::ticket_dispatcher_bpc_C_GetRegenRateMultiplier Parms{};
 
@@ -619,10 +569,8 @@ void Uticket_dispatcher_bpc_C::GetRegenRateMultiplier(int32 TicketIndex, float* 
 
 void Uticket_dispatcher_bpc_C::TicketMatchesCriteria(int32 Index_0, class FName SearchByName, const struct FGameplayTagContainer& SearchByRequiredTags, bool* Matches)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "TicketMatchesCriteria");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TicketMatchesCriteria", FnName));
 
 	Params::ticket_dispatcher_bpc_C_TicketMatchesCriteria Parms{};
 
@@ -645,10 +593,8 @@ void Uticket_dispatcher_bpc_C::TicketMatchesCriteria(int32 Index_0, class FName 
 
 void Uticket_dispatcher_bpc_C::GetNumTicketsInCategory(class FName Category, int32* NumTickets)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "GetNumTicketsInCategory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumTicketsInCategory", FnName));
 
 	Params::ticket_dispatcher_bpc_C_GetNumTicketsInCategory Parms{};
 
@@ -669,10 +615,8 @@ void Uticket_dispatcher_bpc_C::GetNumTicketsInCategory(class FName Category, int
 
 void Uticket_dispatcher_bpc_C::AddTickets(int32 Index_0, int32 TicketAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "AddTickets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddTickets", FnName));
 
 	Params::ticket_dispatcher_bpc_C_AddTickets Parms{};
 
@@ -684,14 +628,12 @@ void Uticket_dispatcher_bpc_C::AddTickets(int32 Index_0, int32 TicketAmount)
 
 
 // Function ticket_dispatcher_bpc.ticket_dispatcher_bpc_C.UpdateLocationValidity
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uticket_dispatcher_bpc_C::UpdateLocationValidity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "UpdateLocationValidity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateLocationValidity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -702,10 +644,8 @@ void Uticket_dispatcher_bpc_C::UpdateLocationValidity()
 
 void Uticket_dispatcher_bpc_C::GenerateLocations()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ticket_dispatcher_bpc_C", "GenerateLocations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GenerateLocations", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

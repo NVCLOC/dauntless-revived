@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umastery_stinger_manager_C::ExecuteUbergraph_mastery_stinger_manager(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "ExecuteUbergraph_mastery_stinger_manager");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mastery_stinger_manager_C", "ExecuteUbergraph_mastery_stinger_manager", FuncInfo);
 
 	Params::mastery_stinger_manager_C_ExecuteUbergraph_mastery_stinger_manager Parms{};
 
@@ -43,10 +41,8 @@ void Umastery_stinger_manager_C::ExecuteUbergraph_mastery_stinger_manager(int32 
 
 void Umastery_stinger_manager_C::OnExperienceGranted(const struct FExperienceGrant& Grant)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "OnExperienceGranted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExperienceGranted", FnName));
 
 	Params::mastery_stinger_manager_C_OnExperienceGranted Parms{};
 
@@ -63,10 +59,8 @@ void Umastery_stinger_manager_C::OnExperienceGranted(const struct FExperienceGra
 
 void Umastery_stinger_manager_C::OnPopupClosed(class UMasteryPopupBaseWidget* ClosingPopup)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "OnPopupClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPopupClosed", FnName));
 
 	Params::mastery_stinger_manager_C_OnPopupClosed Parms{};
 
@@ -83,10 +77,8 @@ void Umastery_stinger_manager_C::OnPopupClosed(class UMasteryPopupBaseWidget* Cl
 
 void Umastery_stinger_manager_C::BountyComplete(const class FName& BountyId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "BountyComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BountyComplete", FnName));
 
 	Params::mastery_stinger_manager_C_BountyComplete Parms{};
 
@@ -99,14 +91,12 @@ void Umastery_stinger_manager_C::BountyComplete(const class FName& BountyId)
 // Function mastery_stinger_manager.mastery_stinger_manager_C.OnItemsGranted
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FGrantedItemNotification>&GrantedNotification                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FGrantedItemNotification>&GrantedNotification                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Umastery_stinger_manager_C::OnItemsGranted(const TArray<struct FGrantedItemNotification>& GrantedNotification)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "OnItemsGranted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemsGranted", FnName));
 
 	Params::mastery_stinger_manager_C_OnItemsGranted Parms{};
 
@@ -123,10 +113,8 @@ void Umastery_stinger_manager_C::OnItemsGranted(const TArray<struct FGrantedItem
 
 void Umastery_stinger_manager_C::MasteryOnClientProgressGranted(const struct FProgressGrant& Grant)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "MasteryOnClientProgressGranted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MasteryOnClientProgressGranted", FnName));
 
 	Params::mastery_stinger_manager_C_MasteryOnClientProgressGranted Parms{};
 
@@ -144,10 +132,8 @@ void Umastery_stinger_manager_C::MasteryOnClientProgressGranted(const struct FPr
 
 void Umastery_stinger_manager_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::mastery_stinger_manager_C_Tick Parms{};
 
@@ -166,10 +152,8 @@ void Umastery_stinger_manager_C::Tick(const struct FGeometry& MyGeometry, float 
 
 void Umastery_stinger_manager_C::MasteryStingerCardUnlocked(const class FString& MasteryCardId, bool PrestigeUnlocked)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "MasteryStingerCardUnlocked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MasteryStingerCardUnlocked", FnName));
 
 	Params::mastery_stinger_manager_C_MasteryStingerCardUnlocked Parms{};
 
@@ -188,10 +172,8 @@ void Umastery_stinger_manager_C::MasteryStingerCardUnlocked(const class FString&
 
 void Umastery_stinger_manager_C::MasteryStingerObjectiveComplete(const class FString& MasteryCardId, const class FString& OnlineObjectiveId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "MasteryStingerObjectiveComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MasteryStingerObjectiveComplete", FnName));
 
 	Params::mastery_stinger_manager_C_MasteryStingerObjectiveComplete Parms{};
 
@@ -207,10 +189,8 @@ void Umastery_stinger_manager_C::MasteryStingerObjectiveComplete(const class FSt
 
 void Umastery_stinger_manager_C::Destruct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "Destruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -221,10 +201,8 @@ void Umastery_stinger_manager_C::Destruct()
 
 void Umastery_stinger_manager_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -239,10 +217,8 @@ void Umastery_stinger_manager_C::Construct()
 
 void Umastery_stinger_manager_C::GetCardInfo(const class FString& MasteryCardId, bool* ShowStinger, EMasteryPopupType* PopupType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "GetCardInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCardInfo", FnName));
 
 	Params::mastery_stinger_manager_C_GetCardInfo Parms{};
 
@@ -265,10 +241,8 @@ void Umastery_stinger_manager_C::GetCardInfo(const class FString& MasteryCardId,
 
 void Umastery_stinger_manager_C::IsAnyPopupActive(bool* AnyActive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "IsAnyPopupActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsAnyPopupActive", FnName));
 
 	Params::mastery_stinger_manager_C_IsAnyPopupActive Parms{};
 
@@ -286,10 +260,8 @@ void Umastery_stinger_manager_C::IsAnyPopupActive(bool* AnyActive)
 
 void Umastery_stinger_manager_C::GetHighestPriorityQueuedIndex(int32* Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_stinger_manager_C", "GetHighestPriorityQueuedIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHighestPriorityQueuedIndex", FnName));
 
 	Params::mastery_stinger_manager_C_GetHighestPriorityQueuedIndex Parms{};
 

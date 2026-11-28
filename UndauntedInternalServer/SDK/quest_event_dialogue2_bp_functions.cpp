@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function quest_event_dialogue2_bp.quest_event_dialogue2_bp_C.OnProcessLocalizationDetailed
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
-// TArray<struct FDialogText>*             StringsToLoc                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FDialogText>*             StringsToLoc                                           (Parm, OutParm, ZeroConstructor)
 
 void Uquest_event_dialogue2_bp_C::OnProcessLocalizationDetailed(TArray<struct FDialogText>* StringsToLoc) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_event_dialogue2_bp_C", "OnProcessLocalizationDetailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProcessLocalizationDetailed", FnName));
 
 	Params::quest_event_dialogue2_bp_C_OnProcessLocalizationDetailed Parms{};
 

@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_identity_emote_panel_bpw.w_identity_emote_panel_bpw_C
-// 0x0000 (0x03E0 - 0x03E0)
+// 0x0000 (0x03C8 - 0x03C8)
 class Uw_identity_emote_panel_bpw_C final : public UIdentityEmotePanel
 {
 public:

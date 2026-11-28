@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void IAkInterface_C::GetShouldExecuteAKNotify(const class UAnimNotify_AkEvent_C*& NotifyInstance, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AkInterface_C", "GetShouldExecuteAKNotify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetShouldExecuteAKNotify", FnName));
 
 	Params::AkInterface_C_GetShouldExecuteAKNotify Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abehemoth_shiny_drop_bp_C::ExecuteUbergraph_behemoth_shiny_drop_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_shiny_drop_bp_C", "ExecuteUbergraph_behemoth_shiny_drop_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "behemoth_shiny_drop_bp_C", "ExecuteUbergraph_behemoth_shiny_drop_bp", FuncInfo);
 
 	Params::behemoth_shiny_drop_bp_C_ExecuteUbergraph_behemoth_shiny_drop_bp Parms{};
 
@@ -41,10 +39,8 @@ void Abehemoth_shiny_drop_bp_C::ExecuteUbergraph_behemoth_shiny_drop_bp(int32 En
 
 void Abehemoth_shiny_drop_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_shiny_drop_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

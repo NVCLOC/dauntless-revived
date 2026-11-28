@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Askyfish_character_bp_C::ExecuteUbergraph_skyfish_character_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "ExecuteUbergraph_skyfish_character_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfish_character_bp_C", "ExecuteUbergraph_skyfish_character_bp", FuncInfo);
 
 	Params::skyfish_character_bp_C_ExecuteUbergraph_skyfish_character_bp Parms{};
 
@@ -41,10 +39,8 @@ void Askyfish_character_bp_C::ExecuteUbergraph_skyfish_character_bp(int32 EntryP
 
 void Askyfish_character_bp_C::FishSnared()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "FishSnared");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FishSnared", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -59,10 +55,8 @@ void Askyfish_character_bp_C::FishSnared()
 
 void Askyfish_character_bp_C::Setup(const struct FVector& KiteLocation_0, float InCurrentStam, float InTotalStam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "Setup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup", FnName));
 
 	Params::skyfish_character_bp_C_Setup Parms{};
 
@@ -79,10 +73,8 @@ void Askyfish_character_bp_C::Setup(const struct FVector& KiteLocation_0, float 
 
 void Askyfish_character_bp_C::LurchBack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "LurchBack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LurchBack", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -96,10 +88,8 @@ void Askyfish_character_bp_C::LurchBack()
 
 void Askyfish_character_bp_C::LurchForward(float InCurrentStam, float InTargetStam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "LurchForward");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LurchForward", FnName));
 
 	Params::skyfish_character_bp_C_LurchForward Parms{};
 
@@ -117,10 +107,8 @@ void Askyfish_character_bp_C::LurchForward(float InCurrentStam, float InTargetSt
 
 void Askyfish_character_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::skyfish_character_bp_C_ReceiveTick Parms{};
 
@@ -135,10 +123,8 @@ void Askyfish_character_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Askyfish_character_bp_C::GotoKiteTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "GotoKiteTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GotoKiteTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -149,10 +135,8 @@ void Askyfish_character_bp_C::GotoKiteTimeline__UpdateFunc()
 
 void Askyfish_character_bp_C::GotoKiteTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "GotoKiteTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GotoKiteTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -163,10 +147,8 @@ void Askyfish_character_bp_C::GotoKiteTimeline__FinishedFunc()
 
 void Askyfish_character_bp_C::LurchBackTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "LurchBackTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LurchBackTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -177,10 +159,8 @@ void Askyfish_character_bp_C::LurchBackTimeline__UpdateFunc()
 
 void Askyfish_character_bp_C::LurchBackTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "LurchBackTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LurchBackTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,10 +171,8 @@ void Askyfish_character_bp_C::LurchBackTimeline__FinishedFunc()
 
 void Askyfish_character_bp_C::LurchForwardTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "LurchForwardTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LurchForwardTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -205,10 +183,8 @@ void Askyfish_character_bp_C::LurchForwardTimeline__UpdateFunc()
 
 void Askyfish_character_bp_C::LurchForwardTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "LurchForwardTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LurchForwardTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -221,10 +197,8 @@ void Askyfish_character_bp_C::LurchForwardTimeline__FinishedFunc()
 
 void Askyfish_character_bp_C::GetRotationToTargetLocation(struct FVector* OutDir)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "GetRotationToTargetLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRotationToTargetLocation", FnName));
 
 	Params::skyfish_character_bp_C_GetRotationToTargetLocation Parms{};
 
@@ -243,10 +217,8 @@ void Askyfish_character_bp_C::GetRotationToTargetLocation(struct FVector* OutDir
 
 void Askyfish_character_bp_C::GetNewStam(float Alpha, float* OutStam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_character_bp_C", "GetNewStam");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNewStam", FnName));
 
 	Params::skyfish_character_bp_C_GetNewStam Parms{};
 

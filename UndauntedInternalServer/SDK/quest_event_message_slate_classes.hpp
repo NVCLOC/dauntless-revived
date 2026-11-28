@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 class Uquest_event_message_slate_C final : public UQuestEventData
 {
 public:
-	TArray<struct FDataTableRowHandle>            Messages;                                          // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FDataTableRowHandle>            Messages;                                          // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	static class UClass* StaticClass()

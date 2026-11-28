@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_telemetry_component_C::ExecuteUbergraph_player_telemetry_component(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "ExecuteUbergraph_player_telemetry_component");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_telemetry_component_C", "ExecuteUbergraph_player_telemetry_component", FuncInfo);
 
 	Params::player_telemetry_component_C_ExecuteUbergraph_player_telemetry_component Parms{};
 
@@ -41,10 +39,8 @@ void Uplayer_telemetry_component_C::ExecuteUbergraph_player_telemetry_component(
 
 void Uplayer_telemetry_component_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Uplayer_telemetry_component_C::ReceiveBeginPlay()
 
 void Uplayer_telemetry_component_C::Montage_Blending_Out(class UAnimMontage* Montage, bool bInterrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "Montage Blending Out");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Montage Blending Out", FnName));
 
 	Params::player_telemetry_component_C_Montage_Blending_Out Parms{};
 
@@ -79,10 +73,8 @@ void Uplayer_telemetry_component_C::Montage_Blending_Out(class UAnimMontage* Mon
 
 void Uplayer_telemetry_component_C::Montage_Started(class UAnimMontage* Montage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "Montage Started");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Montage Started", FnName));
 
 	Params::player_telemetry_component_C_Montage_Started Parms{};
 
@@ -99,10 +91,8 @@ void Uplayer_telemetry_component_C::Montage_Started(class UAnimMontage* Montage)
 
 void Uplayer_telemetry_component_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::player_telemetry_component_C_ReceiveTick Parms{};
 
@@ -117,10 +107,8 @@ void Uplayer_telemetry_component_C::ReceiveTick(float DeltaSeconds)
 
 void Uplayer_telemetry_component_C::TIMER_Player_Location_Telemetry()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "TIMER Player Location Telemetry");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TIMER Player Location Telemetry", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +119,8 @@ void Uplayer_telemetry_component_C::TIMER_Player_Location_Telemetry()
 
 void Uplayer_telemetry_component_C::POST_Player_Location_Telemetry()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "POST Player Location Telemetry");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Player Location Telemetry", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +139,8 @@ void Uplayer_telemetry_component_C::POST_Player_Location_Telemetry()
 
 void Uplayer_telemetry_component_C::Get_Player_Info(struct FJsonBPObjectField* player_id, struct FJsonBPObjectField* character_id, struct FJsonBPObjectField* Position, struct FJsonBPObjectField* Facing, struct FJsonBPObjectField* Camera, struct FJsonBPObjectField* Velocity, struct FJsonBPObjectField* player_stats)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "Get Player Info");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Player Info", FnName));
 
 	Params::player_telemetry_component_C_Get_Player_Info Parms{};
 
@@ -190,10 +174,8 @@ void Uplayer_telemetry_component_C::Get_Player_Info(struct FJsonBPObjectField* p
 
 void Uplayer_telemetry_component_C::On_Recover_From_Fall_Event()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "On Recover From Fall Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Recover From Fall Event", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -204,10 +186,8 @@ void Uplayer_telemetry_component_C::On_Recover_From_Fall_Event()
 
 void Uplayer_telemetry_component_C::OnGameModeStartCityEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "OnGameModeStartCityEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameModeStartCityEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -222,10 +202,8 @@ void Uplayer_telemetry_component_C::OnGameModeStartCityEvent()
 
 void Uplayer_telemetry_component_C::POST_Server_Player_Montage_Event(class UAnimMontage* Montage, bool Interrupted, bool Started)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "POST Server Player Montage Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Montage Event", FnName));
 
 	Params::player_telemetry_component_C_POST_Server_Player_Montage_Event Parms{};
 
@@ -242,10 +220,8 @@ void Uplayer_telemetry_component_C::POST_Server_Player_Montage_Event(class UAnim
 
 void Uplayer_telemetry_component_C::Fill_Montage_Start_Data()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "Fill Montage Start Data");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Fill Montage Start Data", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -256,10 +232,8 @@ void Uplayer_telemetry_component_C::Fill_Montage_Start_Data()
 
 void Uplayer_telemetry_component_C::POST_Server_Player_Spawned_In_City()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "POST Server Player Spawned In City");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Spawned In City", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -270,10 +244,8 @@ void Uplayer_telemetry_component_C::POST_Server_Player_Spawned_In_City()
 
 void Uplayer_telemetry_component_C::POST_Server_Player_Spawned_In_Island()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "POST Server Player Spawned In Island");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Spawned In Island", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -284,10 +256,8 @@ void Uplayer_telemetry_component_C::POST_Server_Player_Spawned_In_Island()
 
 void Uplayer_telemetry_component_C::POST_Server_Player_Login_In_City()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "POST Server Player Login In City");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Login In City", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -298,10 +268,8 @@ void Uplayer_telemetry_component_C::POST_Server_Player_Login_In_City()
 
 void Uplayer_telemetry_component_C::POST_Server_Player_Logout_In_City()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "POST Server Player Logout In City");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Logout In City", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -312,10 +280,8 @@ void Uplayer_telemetry_component_C::POST_Server_Player_Logout_In_City()
 
 void Uplayer_telemetry_component_C::POST_Server_Player_Login_In_Island()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "POST Server Player Login In Island");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Login In Island", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -326,10 +292,8 @@ void Uplayer_telemetry_component_C::POST_Server_Player_Login_In_Island()
 
 void Uplayer_telemetry_component_C::POST_Server_Player_Logout_In_Island()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "POST Server Player Logout In Island");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Logout In Island", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -342,10 +306,8 @@ void Uplayer_telemetry_component_C::POST_Server_Player_Logout_In_Island()
 
 void Uplayer_telemetry_component_C::GetHuntID(class FString* HuntID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "GetHuntID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHuntID", FnName));
 
 	Params::player_telemetry_component_C_GetHuntID Parms{};
 
@@ -357,16 +319,14 @@ void Uplayer_telemetry_component_C::GetHuntID(class FString* HuntID)
 
 
 // Function player_telemetry_component.player_telemetry_component_C.GetClosestBehemoth
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class FString*                          ClosestBehemothName                                    (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
 
 void Uplayer_telemetry_component_C::GetClosestBehemoth(class FString* ClosestBehemothName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "GetClosestBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClosestBehemoth", FnName));
 
 	Params::player_telemetry_component_C_GetClosestBehemoth Parms{};
 
@@ -384,10 +344,8 @@ void Uplayer_telemetry_component_C::GetClosestBehemoth(class FString* ClosestBeh
 
 void Uplayer_telemetry_component_C::GetCurrentWeapon(class FString* CurrentWeapon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_telemetry_component_C", "GetCurrentWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentWeapon", FnName));
 
 	Params::player_telemetry_component_C_GetCurrentWeapon Parms{};
 

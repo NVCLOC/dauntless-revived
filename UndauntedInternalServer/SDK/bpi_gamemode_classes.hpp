@@ -10,16 +10,19 @@
 
 #include "Basic.hpp"
 
-#include "game_mode_type_structs.hpp"
 #include "CoreUObject_classes.hpp"
+#include "game_mode_type_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass bpi_gamemode.bpi_gamemode_C
-// 0x0000 (0x0000 - 0x0000)
-class Ibpi_gamemode_C final
+// 0x0008 (0x0008 - 0x0000)
+class Ibpi_gamemode_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	bool DidSetupIntroCinematic();
 	void TriggerIntroCinematic(class APlayerController* Player);

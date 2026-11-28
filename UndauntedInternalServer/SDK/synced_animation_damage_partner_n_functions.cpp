@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 class FString Usynced_animation_damage_partner_n_C::GetNotifyName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("synced_animation_damage_partner_n_C", "GetNotifyName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNotifyName", FnName));
 
 	Params::synced_animation_damage_partner_n_C_GetNotifyName Parms{};
 
@@ -45,10 +43,8 @@ class FString Usynced_animation_damage_partner_n_C::GetNotifyName() const
 
 bool Usynced_animation_damage_partner_n_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("synced_animation_damage_partner_n_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::synced_animation_damage_partner_n_C_Received_Notify Parms{};
 
@@ -71,10 +67,8 @@ bool Usynced_animation_damage_partner_n_C::Received_Notify(class USkeletalMeshCo
 
 void Usynced_animation_damage_partner_n_C::Authority_DealDamage(class USkeletalMeshComponent* SkeletalMeshComponent, class AActor* SourceActor, class AActor* DamageCauser, class AActor* TargetActor) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("synced_animation_damage_partner_n_C", "Authority_DealDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_DealDamage", FnName));
 
 	Params::synced_animation_damage_partner_n_C_Authority_DealDamage Parms{};
 
@@ -97,10 +91,8 @@ void Usynced_animation_damage_partner_n_C::Authority_DealDamage(class USkeletalM
 
 void Usynced_animation_damage_partner_n_C::TraceHitLocation(class AActor* TargetActor, const struct FVector& Start, const struct FVector& End, struct FHitResult* OutHit) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("synced_animation_damage_partner_n_C", "TraceHitLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TraceHitLocation", FnName));
 
 	Params::synced_animation_damage_partner_n_C_TraceHitLocation Parms{};
 

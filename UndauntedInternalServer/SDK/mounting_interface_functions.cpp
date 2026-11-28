@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Imounting_interface_C::AddMountingAttachmentButtonWidget(bool bManualAttachment, const struct FTransform& RelativeTransform, class UWidgetComponent** Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("mounting_interface_C", "AddMountingAttachmentButtonWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddMountingAttachmentButtonWidget", FnName));
 
 	Params::mounting_interface_C_AddMountingAttachmentButtonWidget Parms{};
 
@@ -49,10 +47,8 @@ void Imounting_interface_C::AddMountingAttachmentButtonWidget(bool bManualAttach
 
 void Imounting_interface_C::RemoveMountingWidget(class UWidgetComponent* Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("mounting_interface_C", "RemoveMountingWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RemoveMountingWidget", FnName));
 
 	Params::mounting_interface_C_RemoveMountingWidget Parms{};
 

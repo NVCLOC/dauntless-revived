@@ -117,24 +117,6 @@ public:
 };
 DUMPER7_ASSERTS_w_carousel_bpw_C_PreConstruct;
 
-// Function w_carousel_bpw.w_carousel_bpw_C.OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9
-// 0x0008 (0x0008 - 0x0000)
-struct w_carousel_bpw_C_OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9 final
-{
-public:
-	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_w_carousel_bpw_C_OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9;
-
-// Function w_carousel_bpw.w_carousel_bpw_C.OnLoaded_2CAB73E745B169E67523B8912BE2691B
-// 0x0008 (0x0008 - 0x0000)
-struct w_carousel_bpw_C_OnLoaded_2CAB73E745B169E67523B8912BE2691B final
-{
-public:
-	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_w_carousel_bpw_C_OnLoaded_2CAB73E745B169E67523B8912BE2691B;
-
 // Function w_carousel_bpw.w_carousel_bpw_C.OnFocusReceived
 // 0x0268 (0x0268 - 0x0000)
 struct w_carousel_bpw_C_OnFocusReceived final
@@ -147,6 +129,24 @@ public:
 	struct FEventReply                            CallFunc_SetUserFocus_ReturnValue;                 // 0x01B0(0x00B8)()
 };
 DUMPER7_ASSERTS_w_carousel_bpw_C_OnFocusReceived;
+
+// Function w_carousel_bpw.w_carousel_bpw_C.OnLoaded_2CAB73E745B169E67523B8912BE2691B
+// 0x0008 (0x0008 - 0x0000)
+struct w_carousel_bpw_C_OnLoaded_2CAB73E745B169E67523B8912BE2691B final
+{
+public:
+	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_w_carousel_bpw_C_OnLoaded_2CAB73E745B169E67523B8912BE2691B;
+
+// Function w_carousel_bpw.w_carousel_bpw_C.OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9
+// 0x0008 (0x0008 - 0x0000)
+struct w_carousel_bpw_C_OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9 final
+{
+public:
+	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_w_carousel_bpw_C_OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

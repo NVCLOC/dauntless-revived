@@ -10,27 +10,27 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_create_guild_widget_button_bpw.w_create_guild_widget_button_bpw_C
-// 0x0010 (0x0480 - 0x0470)
+// 0x0010 (0x0478 - 0x0468)
 class Uw_create_guild_widget_button_bpw_C final : public UArchonUserButton
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0470(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UNamedSlot*                             ButtonTextSlot;                                    // 0x0478(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0468(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UNamedSlot*                             ButtonTextSlot;                                    // 0x0470(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_w_create_guild_widget_button_bpw(int32 EntryPoint);
-	void BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature();
-	void BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature();
-	void BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature();
 	void BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature();
+	void BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature();
+	void BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature();
+	void BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature();
 	struct FEventReply OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent);
 
 public:

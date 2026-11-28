@@ -12,10 +12,10 @@
 
 #include "combat_text_type_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "behemoth_targetting_data_structs.hpp"
 #include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
+#include "behemoth_targetting_data_structs.hpp"
 #include "gamemode_notify_data_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -410,7 +410,7 @@ DUMPER7_ASSERTS_BPGS_Archon_GameState_C_GetMissionTimeRemaining;
 struct BPGS_Archon_GameState_C_GetSpawnedBehemoths final
 {
 public:
-	TArray<class AArchonBehemoth*>                SpawnedBehemoths_0;                                // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class AArchonBehemoth*>                SpawnedBehemoths_0;                                // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_BPGS_Archon_GameState_C_GetSpawnedBehemoths;
 
@@ -437,7 +437,7 @@ DUMPER7_ASSERTS_BPGS_Archon_GameState_C_HasGameStarted;
 struct BPGS_Archon_GameState_C_GetTheSelectedBehemoths final
 {
 public:
-	TArray<class FName>                           AllTheSelectedBehemoths;                           // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class FName>                           AllTheSelectedBehemoths;                           // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_BPGS_Archon_GameState_C_GetTheSelectedBehemoths;
 

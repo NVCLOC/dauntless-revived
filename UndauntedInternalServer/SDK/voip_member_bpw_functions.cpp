@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uvoip_member_bpw_C::ExecuteUbergraph_voip_member_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("voip_member_bpw_C", "ExecuteUbergraph_voip_member_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "voip_member_bpw_C", "ExecuteUbergraph_voip_member_bpw", FuncInfo);
 
 	Params::voip_member_bpw_C_ExecuteUbergraph_voip_member_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uvoip_member_bpw_C::ExecuteUbergraph_voip_member_bpw(int32 EntryPoint)
 
 void Uvoip_member_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("voip_member_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uvoip_member_bpw_C::Construct()
 
 void Uvoip_member_bpw_C::From_Party_Member(struct FArchonPartyMember& PartyMember)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("voip_member_bpw_C", "From Party Member");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"From Party Member", FnName));
 
 	Params::voip_member_bpw_C_From_Party_Member Parms{};
 
@@ -79,10 +73,8 @@ void Uvoip_member_bpw_C::From_Party_Member(struct FArchonPartyMember& PartyMembe
 
 class AArchonPartyClient* Uvoip_member_bpw_C::Get_Party_Client()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("voip_member_bpw_C", "Get Party Client");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Party Client", FnName));
 
 	Params::voip_member_bpw_C_Get_Party_Client Parms{};
 
@@ -99,10 +91,8 @@ class AArchonPartyClient* Uvoip_member_bpw_C::Get_Party_Client()
 
 ESlateVisibility Uvoip_member_bpw_C::GetVisibilityForVoipIcons()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("voip_member_bpw_C", "GetVisibilityForVoipIcons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVisibilityForVoipIcons", FnName));
 
 	Params::voip_member_bpw_C_GetVisibilityForVoipIcons Parms{};
 

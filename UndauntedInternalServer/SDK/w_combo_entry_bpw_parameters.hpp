@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "SlateCore_structs.hpp"
-#include "UMG_structs.hpp"
 #include "ui_combo_inputtype_structs.hpp"
+#include "UMG_structs.hpp"
 
 
 SDK_NAMESPACE_START

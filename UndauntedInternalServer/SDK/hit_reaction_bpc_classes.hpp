@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "Archon_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -32,7 +32,7 @@ public:
 	class UClass*                                 HitReactionTable;                                  // 0x0120(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Abase_hit_reaction_table_C*             HitReactionTableRef;                               // 0x0128(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 DamageSource;                                      // 0x0130(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<EVictimRelativeHitDirection>           AcceptableHitAngles;                               // 0x0138(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<EVictimRelativeHitDirection>           AcceptableHitAngles;                               // 0x0138(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	TMulticastInlineDelegate<void(class AActor* Instigator, const struct FGameplayTagContainer& InstigatorTags_0, float Magnitude)> OnStartedPerformingOperations; // 0x0148(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void()>              OnFinishedPerformingOperations;                    // 0x0158(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	class UArchonStaggerGameplayAction*           StaggerAction;                                     // 0x0168(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

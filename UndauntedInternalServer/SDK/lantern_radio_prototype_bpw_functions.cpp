@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ulantern_radio_prototype_bpw_C::ExecuteUbergraph_lantern_radio_prototype_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "ExecuteUbergraph_lantern_radio_prototype_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "lantern_radio_prototype_bpw_C", "ExecuteUbergraph_lantern_radio_prototype_bpw", FuncInfo);
 
 	Params::lantern_radio_prototype_bpw_C_ExecuteUbergraph_lantern_radio_prototype_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Ulantern_radio_prototype_bpw_C::ExecuteUbergraph_lantern_radio_prototype_bp
 
 void Ulantern_radio_prototype_bpw_C::OnInputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::lantern_radio_prototype_bpw_C_OnInputSwap Parms{};
 
@@ -61,10 +57,8 @@ void Ulantern_radio_prototype_bpw_C::OnInputSwap(const bool UsingGamepad)
 
 void Ulantern_radio_prototype_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Ulantern_radio_prototype_bpw_C::Construct()
 
 void Ulantern_radio_prototype_bpw_C::UpdateLanternRadioText(const class FText& InText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "UpdateLanternRadioText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateLanternRadioText", FnName));
 
 	Params::lantern_radio_prototype_bpw_C_UpdateLanternRadioText Parms{};
 
@@ -95,10 +87,8 @@ void Ulantern_radio_prototype_bpw_C::UpdateLanternRadioText(const class FText& I
 
 void Ulantern_radio_prototype_bpw_C::ShowLanternRadio()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "ShowLanternRadio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowLanternRadio", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void Ulantern_radio_prototype_bpw_C::ShowLanternRadio()
 
 void Ulantern_radio_prototype_bpw_C::HideLanternRadio()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "HideLanternRadio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideLanternRadio", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void Ulantern_radio_prototype_bpw_C::HideLanternRadio()
 
 void Ulantern_radio_prototype_bpw_C::UpdatePlayerInstructionText(const class FText& InText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "UpdatePlayerInstructionText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePlayerInstructionText", FnName));
 
 	Params::lantern_radio_prototype_bpw_C_UpdatePlayerInstructionText Parms{};
 
@@ -143,10 +129,8 @@ void Ulantern_radio_prototype_bpw_C::UpdatePlayerInstructionText(const class FTe
 
 void Ulantern_radio_prototype_bpw_C::SetActiveInstructionText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "SetActiveInstructionText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetActiveInstructionText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +143,8 @@ void Ulantern_radio_prototype_bpw_C::SetActiveInstructionText()
 
 void Ulantern_radio_prototype_bpw_C::ProcessInputMappingTextTokens(class FText* Processed_Text) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "ProcessInputMappingTextTokens");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcessInputMappingTextTokens", FnName));
 
 	Params::lantern_radio_prototype_bpw_C_ProcessInputMappingTextTokens Parms{};
 
@@ -182,10 +164,8 @@ void Ulantern_radio_prototype_bpw_C::ProcessInputMappingTextTokens(class FText* 
 
 void Ulantern_radio_prototype_bpw_C::ReplaceToken(class FName Token, class FString* Substitution, bool* TokenReplaced) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "ReplaceToken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplaceToken", FnName));
 
 	Params::lantern_radio_prototype_bpw_C_ReplaceToken Parms{};
 
@@ -210,10 +190,8 @@ void Ulantern_radio_prototype_bpw_C::ReplaceToken(class FName Token, class FStri
 
 void Ulantern_radio_prototype_bpw_C::ReplaceInputToken(class FName Token, class FString* Substitution, bool* UseSubstitution) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "ReplaceInputToken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplaceInputToken", FnName));
 
 	Params::lantern_radio_prototype_bpw_C_ReplaceInputToken Parms{};
 
@@ -238,10 +216,8 @@ void Ulantern_radio_prototype_bpw_C::ReplaceInputToken(class FName Token, class 
 
 void Ulantern_radio_prototype_bpw_C::ReplaceAxisToken(class FName Token, class FString* Substitution, bool* UseSubstitution) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "ReplaceAxisToken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplaceAxisToken", FnName));
 
 	Params::lantern_radio_prototype_bpw_C_ReplaceAxisToken Parms{};
 
@@ -258,16 +234,14 @@ void Ulantern_radio_prototype_bpw_C::ReplaceAxisToken(class FName Token, class F
 
 
 // Function lantern_radio_prototype_bpw.lantern_radio_prototype_bpw_C.GetMoveTokenSubstitution
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Private, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // class FString*                          Substitution                                           (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
 
 void Ulantern_radio_prototype_bpw_C::GetMoveTokenSubstitution(class FString* Substitution) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "GetMoveTokenSubstitution");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMoveTokenSubstitution", FnName));
 
 	Params::lantern_radio_prototype_bpw_C_GetMoveTokenSubstitution Parms{};
 
@@ -283,14 +257,12 @@ void Ulantern_radio_prototype_bpw_C::GetMoveTokenSubstitution(class FString* Sub
 // Parameters:
 // class FName                             Token                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    ReverseOrder                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class FString>*                  AxesValues                                             (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FString>*                  AxesValues                                             (Parm, OutParm, ZeroConstructor)
 
 void Ulantern_radio_prototype_bpw_C::GetAxisTokens(class FName Token, bool ReverseOrder, TArray<class FString>* AxesValues) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "GetAxisTokens");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAxisTokens", FnName));
 
 	Params::lantern_radio_prototype_bpw_C_GetAxisTokens Parms{};
 
@@ -316,10 +288,8 @@ void Ulantern_radio_prototype_bpw_C::GetAxisTokens(class FName Token, bool Rever
 
 bool Ulantern_radio_prototype_bpw_C::GetTokenSubstitution(class UObject* WorldContextObject, class FName Token, bool IsWithinSubstitution, class FString* SubstitutionText, bool* RetainBrackets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_radio_prototype_bpw_C", "GetTokenSubstitution");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTokenSubstitution", FnName));
 
 	Params::lantern_radio_prototype_bpw_C_GetTokenSubstitution Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umastery_rewards_screen_bpw_C::ExecuteUbergraph_mastery_rewards_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_rewards_screen_bpw_C", "ExecuteUbergraph_mastery_rewards_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mastery_rewards_screen_bpw_C", "ExecuteUbergraph_mastery_rewards_screen_bpw", FuncInfo);
 
 	Params::mastery_rewards_screen_bpw_C_ExecuteUbergraph_mastery_rewards_screen_bpw Parms{};
 
@@ -36,29 +34,25 @@ void Umastery_rewards_screen_bpw_C::ExecuteUbergraph_mastery_rewards_screen_bpw(
 }
 
 
-// Function mastery_rewards_screen_bpw.mastery_rewards_screen_bpw_C.OnScreenHideBeginEvent
-// (Event, Protected, BlueprintEvent)
-
-void Umastery_rewards_screen_bpw_C::OnScreenHideBeginEvent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_rewards_screen_bpw_C", "OnScreenHideBeginEvent");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function mastery_rewards_screen_bpw.mastery_rewards_screen_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Umastery_rewards_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_rewards_screen_bpw_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function mastery_rewards_screen_bpw.mastery_rewards_screen_bpw_C.OnScreenHideBeginEvent
+// (Event, Protected, BlueprintEvent)
+
+void Umastery_rewards_screen_bpw_C::OnScreenHideBeginEvent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

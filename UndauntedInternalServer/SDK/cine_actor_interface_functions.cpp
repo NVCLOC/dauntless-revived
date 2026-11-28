@@ -20,10 +20,8 @@ SDK_NAMESPACE_START
 
 void Icine_actor_interface_C::ReInitPhysics()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cine_actor_interface_C", "ReInitPhysics");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ReInitPhysics", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -34,10 +32,8 @@ void Icine_actor_interface_C::ReInitPhysics()
 
 void Icine_actor_interface_C::DisableDynamics()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cine_actor_interface_C", "DisableDynamics");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DisableDynamics", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -48,10 +44,8 @@ void Icine_actor_interface_C::DisableDynamics()
 
 void Icine_actor_interface_C::OnCinematicStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cine_actor_interface_C", "OnCinematicStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OnCinematicStart", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -62,10 +56,8 @@ void Icine_actor_interface_C::OnCinematicStart()
 
 void Icine_actor_interface_C::OnCinematicEnd()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cine_actor_interface_C", "OnCinematicEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OnCinematicEnd", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -76,10 +68,8 @@ void Icine_actor_interface_C::OnCinematicEnd()
 
 void Icine_actor_interface_C::ReInitPhysics_blend()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cine_actor_interface_C", "ReInitPhysics_blend");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ReInitPhysics_blend", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -90,10 +80,8 @@ void Icine_actor_interface_C::ReInitPhysics_blend()
 
 void Icine_actor_interface_C::DisableDynamics_blend()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cine_actor_interface_C", "DisableDynamics_blend");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DisableDynamics_blend", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -104,10 +92,8 @@ void Icine_actor_interface_C::DisableDynamics_blend()
 
 void Icine_actor_interface_C::ReinitPhysics_tempered_blend()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cine_actor_interface_C", "ReinitPhysics_tempered_blend");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ReinitPhysics_tempered_blend", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -118,10 +104,8 @@ void Icine_actor_interface_C::ReinitPhysics_tempered_blend()
 
 void Icine_actor_interface_C::Disable_Bangs()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cine_actor_interface_C", "Disable_Bangs");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Disable_Bangs", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }

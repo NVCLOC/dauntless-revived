@@ -19,7 +19,7 @@ struct Fspawnedactor_type_to_list final
 {
 public:
 	class UClass*                                 ActorClass_10_A6B40F0D47046626E9612E9EE67F6EE3;    // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         ActorRefs_11_3EEF77C0423FD022AD94008E1EA13E06;     // 0x0008(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
+	TArray<class AActor*>                         ActorRefs_11_3EEF77C0423FD022AD94008E1EA13E06;     // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 };
 DUMPER7_ASSERTS_Fspawnedactor_type_to_list;
 

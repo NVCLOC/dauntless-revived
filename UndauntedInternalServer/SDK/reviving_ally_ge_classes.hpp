@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass reviving_ally_ge.reviving_ally_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Ureviving_ally_ge_C final : public UGameplayEffect
 {
 public:

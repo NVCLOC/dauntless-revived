@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass player_state_interface.player_state_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iplayer_state_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iplayer_state_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void IncrementStaggerCount(class AActor* Behemoth, bool WasInterrupt);
 	void SetInCity_Deprecated(bool InCity);

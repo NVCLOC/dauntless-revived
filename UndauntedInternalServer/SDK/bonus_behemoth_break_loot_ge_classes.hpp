@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass bonus_behemoth_break_loot_ge.bonus_behemoth_break_loot_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Ubonus_behemoth_break_loot_ge_C final : public UGameplayEffect
 {
 public:

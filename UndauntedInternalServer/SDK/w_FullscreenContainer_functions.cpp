@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_FullscreenContainer_C::ExecuteUbergraph_w_FullscreenContainer(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "ExecuteUbergraph_w_FullscreenContainer");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_FullscreenContainer_C", "ExecuteUbergraph_w_FullscreenContainer", FuncInfo);
 
 	Params::w_FullscreenContainer_C_ExecuteUbergraph_w_FullscreenContainer Parms{};
 
@@ -43,10 +41,8 @@ void Uw_FullscreenContainer_C::ExecuteUbergraph_w_FullscreenContainer(int32 Entr
 
 void Uw_FullscreenContainer_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_FullscreenContainer_C_PreConstruct Parms{};
 
@@ -61,10 +57,8 @@ void Uw_FullscreenContainer_C::PreConstruct(bool IsDesignTime)
 
 void Uw_FullscreenContainer_C::SetupButtonArt()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "SetupButtonArt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupButtonArt", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uw_FullscreenContainer_C::SetupButtonArt()
 
 void Uw_FullscreenContainer_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_FullscreenContainer_C_Input_Swap Parms{};
 
@@ -95,10 +87,8 @@ void Uw_FullscreenContainer_C::Input_Swap(bool Using_Gamepad)
 
 void Uw_FullscreenContainer_C::BndEvt__NextButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "BndEvt__NextButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__NextButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void Uw_FullscreenContainer_C::BndEvt__NextButton_K2Node_ComponentBoundEvent_1_O
 
 void Uw_FullscreenContainer_C::BndEvt__BackButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "BndEvt__BackButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BackButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Uw_FullscreenContainer_C::BndEvt__BackButton_K2Node_ComponentBoundEvent_0_O
 
 void Uw_FullscreenContainer_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -137,10 +123,8 @@ void Uw_FullscreenContainer_C::Construct()
 
 void Uw_FullscreenContainer_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +137,8 @@ void Uw_FullscreenContainer_C::Refresh()
 
 ESlateVisibility Uw_FullscreenContainer_C::GetVisibility_UsingGamepad()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "GetVisibility_UsingGamepad");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVisibility_UsingGamepad", FnName));
 
 	Params::w_FullscreenContainer_C_GetVisibility_UsingGamepad Parms{};
 
@@ -173,10 +155,8 @@ ESlateVisibility Uw_FullscreenContainer_C::GetVisibility_UsingGamepad()
 
 ESlateVisibility Uw_FullscreenContainer_C::Get_Header_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "Get_Header_Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_Header_Visibility", FnName));
 
 	Params::w_FullscreenContainer_C_Get_Header_Visibility Parms{};
 
@@ -193,10 +173,8 @@ ESlateVisibility Uw_FullscreenContainer_C::Get_Header_Visibility()
 
 struct FSlateBrush Uw_FullscreenContainer_C::Get_GamePadButton_img_L_Brush_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "Get_GamePadButton_img_L_Brush_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_GamePadButton_img_L_Brush_0", FnName));
 
 	Params::w_FullscreenContainer_C_Get_GamePadButton_img_L_Brush_0 Parms{};
 
@@ -216,10 +194,8 @@ struct FSlateBrush Uw_FullscreenContainer_C::Get_GamePadButton_img_L_Brush_0()
 
 void Uw_FullscreenContainer_C::SetWidgetVisibility(bool Opaque, bool Left_Button, bool Right_Button, bool Vignette)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "SetWidgetVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWidgetVisibility", FnName));
 
 	Params::w_FullscreenContainer_C_SetWidgetVisibility Parms{};
 
@@ -239,10 +215,8 @@ void Uw_FullscreenContainer_C::SetWidgetVisibility(bool Opaque, bool Left_Button
 
 ESlateVisibility Uw_FullscreenContainer_C::Get_Tooltip_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "Get_Tooltip_Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_Tooltip_Visibility", FnName));
 
 	Params::w_FullscreenContainer_C_Get_Tooltip_Visibility Parms{};
 
@@ -259,10 +233,8 @@ ESlateVisibility Uw_FullscreenContainer_C::Get_Tooltip_Visibility()
 
 struct FLinearColor Uw_FullscreenContainer_C::Get_Background_Upper_ColorAndOpacity_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_FullscreenContainer_C", "Get_Background_Upper_ColorAndOpacity_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_Background_Upper_ColorAndOpacity_0", FnName));
 
 	Params::w_FullscreenContainer_C_Get_Background_Upper_ColorAndOpacity_0 Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Alantern_base_bp_C::ExecuteUbergraph_lantern_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "ExecuteUbergraph_lantern_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "lantern_base_bp_C", "ExecuteUbergraph_lantern_base_bp", FuncInfo);
 
 	Params::lantern_base_bp_C_ExecuteUbergraph_lantern_base_bp Parms{};
 
@@ -41,10 +39,8 @@ void Alantern_base_bp_C::ExecuteUbergraph_lantern_base_bp(int32 EntryPoint)
 
 void Alantern_base_bp_C::InstantDischargePrimaryInterface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "InstantDischargePrimaryInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InstantDischargePrimaryInterface", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Alantern_base_bp_C::InstantDischargePrimaryInterface()
 
 void Alantern_base_bp_C::InstantDischargeSecondaryInterface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "InstantDischargeSecondaryInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InstantDischargeSecondaryInterface", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Alantern_base_bp_C::InstantDischargeSecondaryInterface()
 
 void Alantern_base_bp_C::StartDischargeInterface(float DischargeDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "StartDischargeInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartDischargeInterface", FnName));
 
 	Params::lantern_base_bp_C_StartDischargeInterface Parms{};
 
@@ -91,10 +83,8 @@ void Alantern_base_bp_C::StartDischargeInterface(float DischargeDuration)
 
 void Alantern_base_bp_C::AddChargeInterface(float Charge)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "AddChargeInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddChargeInterface", FnName));
 
 	Params::lantern_base_bp_C_AddChargeInterface Parms{};
 
@@ -111,10 +101,8 @@ void Alantern_base_bp_C::AddChargeInterface(float Charge)
 
 void Alantern_base_bp_C::OnOwnerHiddenInGame(bool bNewHidden)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "OnOwnerHiddenInGame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOwnerHiddenInGame", FnName));
 
 	Params::lantern_base_bp_C_OnOwnerHiddenInGame Parms{};
 
@@ -129,10 +117,8 @@ void Alantern_base_bp_C::OnOwnerHiddenInGame(bool bNewHidden)
 
 void Alantern_base_bp_C::StopDischarge()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "StopDischarge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopDischarge", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -143,10 +129,8 @@ void Alantern_base_bp_C::StopDischarge()
 
 void Alantern_base_bp_C::ReEquip()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "ReEquip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReEquip", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -157,10 +141,8 @@ void Alantern_base_bp_C::ReEquip()
 
 void Alantern_base_bp_C::RegisterToModifyAddCharge()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "RegisterToModifyAddCharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterToModifyAddCharge", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -171,10 +153,8 @@ void Alantern_base_bp_C::RegisterToModifyAddCharge()
 
 void Alantern_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -185,10 +165,8 @@ void Alantern_base_bp_C::ReceiveBeginPlay()
 
 void Alantern_base_bp_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "ReceiveGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +179,8 @@ void Alantern_base_bp_C::ReceiveGameplayStart()
 
 void Alantern_base_bp_C::Event_OnChargeAdded(float ChargeAdded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "Event OnChargeAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event OnChargeAdded", FnName));
 
 	Params::lantern_base_bp_C_Event_OnChargeAdded Parms{};
 
@@ -221,10 +197,8 @@ void Alantern_base_bp_C::Event_OnChargeAdded(float ChargeAdded)
 
 void Alantern_base_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::lantern_base_bp_C_ReceiveTick Parms{};
 
@@ -239,10 +213,8 @@ void Alantern_base_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Alantern_base_bp_C::Event_OnDischargeEnded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "Event OnDischargeEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event OnDischargeEnded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -253,10 +225,8 @@ void Alantern_base_bp_C::Event_OnDischargeEnded()
 
 void Alantern_base_bp_C::Event_OnFullyCharged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "Event OnFullyCharged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Event OnFullyCharged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -267,10 +237,8 @@ void Alantern_base_bp_C::Event_OnFullyCharged()
 
 void Alantern_base_bp_C::BP_OnLanternUnEquipped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "BP_OnLanternUnEquipped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnLanternUnEquipped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -281,10 +249,8 @@ void Alantern_base_bp_C::BP_OnLanternUnEquipped()
 
 void Alantern_base_bp_C::BP_OnLanternEquipped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "BP_OnLanternEquipped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnLanternEquipped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -295,10 +261,8 @@ void Alantern_base_bp_C::BP_OnLanternEquipped()
 
 void Alantern_base_bp_C::Flicker_Light()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "Flicker Light");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Flicker Light", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -311,10 +275,8 @@ void Alantern_base_bp_C::Flicker_Light()
 
 void Alantern_base_bp_C::OnLoaded_E0DDA21141C1D7CC55D7BEB5D38CD734(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "OnLoaded_E0DDA21141C1D7CC55D7BEB5D38CD734");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_E0DDA21141C1D7CC55D7BEB5D38CD734", FnName));
 
 	Params::lantern_base_bp_C_OnLoaded_E0DDA21141C1D7CC55D7BEB5D38CD734 Parms{};
 
@@ -331,10 +293,8 @@ void Alantern_base_bp_C::OnLoaded_E0DDA21141C1D7CC55D7BEB5D38CD734(class UClass*
 
 void Alantern_base_bp_C::OnLoaded_748850AA43EDFF2A6D33BD85E51AB6E5(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "OnLoaded_748850AA43EDFF2A6D33BD85E51AB6E5");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_748850AA43EDFF2A6D33BD85E51AB6E5", FnName));
 
 	Params::lantern_base_bp_C_OnLoaded_748850AA43EDFF2A6D33BD85E51AB6E5 Parms{};
 
@@ -345,14 +305,12 @@ void Alantern_base_bp_C::OnLoaded_748850AA43EDFF2A6D33BD85E51AB6E5(class UObject
 
 
 // Function lantern_base_bp.lantern_base_bp_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
 void Alantern_base_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -365,10 +323,8 @@ void Alantern_base_bp_C::UserConstructionScript()
 
 void Alantern_base_bp_C::AddCharge(float Charge)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "AddCharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddCharge", FnName));
 
 	Params::lantern_base_bp_C_AddCharge Parms{};
 
@@ -385,10 +341,8 @@ void Alantern_base_bp_C::AddCharge(float Charge)
 
 void Alantern_base_bp_C::GetPrimaryChargePercent(float* ChargePercent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetPrimaryChargePercent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPrimaryChargePercent", FnName));
 
 	Params::lantern_base_bp_C_GetPrimaryChargePercent Parms{};
 
@@ -406,10 +360,8 @@ void Alantern_base_bp_C::GetPrimaryChargePercent(float* ChargePercent)
 
 void Alantern_base_bp_C::StartDischarge(float DischargeDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "StartDischarge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartDischarge", FnName));
 
 	Params::lantern_base_bp_C_StartDischarge Parms{};
 
@@ -427,10 +379,8 @@ void Alantern_base_bp_C::StartDischarge(float DischargeDuration)
 
 void Alantern_base_bp_C::OnDamageGiven(class AActor* DamageTarget, float Damage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "OnDamageGiven");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDamageGiven", FnName));
 
 	Params::lantern_base_bp_C_OnDamageGiven Parms{};
 
@@ -448,10 +398,8 @@ void Alantern_base_bp_C::OnDamageGiven(class AActor* DamageTarget, float Damage)
 
 void Alantern_base_bp_C::GetIsDischarging(bool* IsDischarging_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetIsDischarging");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsDischarging", FnName));
 
 	Params::lantern_base_bp_C_GetIsDischarging Parms{};
 
@@ -467,10 +415,8 @@ void Alantern_base_bp_C::GetIsDischarging(bool* IsDischarging_0)
 
 void Alantern_base_bp_C::SetTierAttributes()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "SetTierAttributes");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTierAttributes", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -483,10 +429,8 @@ void Alantern_base_bp_C::SetTierAttributes()
 
 TSoftObjectPtr<class USkeletalMesh> Alantern_base_bp_C::GetLanternSkelMeshPtr()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetLanternSkelMeshPtr");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLanternSkelMeshPtr", FnName));
 
 	Params::lantern_base_bp_C_GetLanternSkelMeshPtr Parms{};
 
@@ -503,10 +447,8 @@ TSoftObjectPtr<class USkeletalMesh> Alantern_base_bp_C::GetLanternSkelMeshPtr()
 
 void Alantern_base_bp_C::InstantDischargePrimary(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "InstantDischargePrimary");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InstantDischargePrimary", FnName));
 
 	Params::lantern_base_bp_C_InstantDischargePrimary Parms{};
 
@@ -524,10 +466,8 @@ void Alantern_base_bp_C::InstantDischargePrimary(bool* Success)
 
 void Alantern_base_bp_C::InstantDischargeSecondary(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "InstantDischargeSecondary");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InstantDischargeSecondary", FnName));
 
 	Params::lantern_base_bp_C_InstantDischargeSecondary Parms{};
 
@@ -543,10 +483,8 @@ void Alantern_base_bp_C::InstantDischargeSecondary(bool* Success)
 
 void Alantern_base_bp_C::ResetChargeRate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "ResetChargeRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetChargeRate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -559,10 +497,8 @@ void Alantern_base_bp_C::ResetChargeRate()
 
 void Alantern_base_bp_C::GetSecondaryChargePercent(float* ChargePercent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetSecondaryChargePercent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSecondaryChargePercent", FnName));
 
 	Params::lantern_base_bp_C_GetSecondaryChargePercent Parms{};
 
@@ -580,10 +516,8 @@ void Alantern_base_bp_C::GetSecondaryChargePercent(float* ChargePercent)
 
 void Alantern_base_bp_C::GetSecondaryChargeCount(int32* ChargePercent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetSecondaryChargeCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSecondaryChargeCount", FnName));
 
 	Params::lantern_base_bp_C_GetSecondaryChargeCount Parms{};
 
@@ -602,10 +536,8 @@ void Alantern_base_bp_C::GetSecondaryChargeCount(int32* ChargePercent)
 
 void Alantern_base_bp_C::CheckValidMeshRenderData(class UObject* Object, bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "CheckValidMeshRenderData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckValidMeshRenderData", FnName));
 
 	Params::lantern_base_bp_C_CheckValidMeshRenderData Parms{};
 
@@ -625,10 +557,8 @@ void Alantern_base_bp_C::CheckValidMeshRenderData(class UObject* Object, bool* R
 
 void Alantern_base_bp_C::AddSecondaryCharge(float Percent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "AddSecondaryCharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddSecondaryCharge", FnName));
 
 	Params::lantern_base_bp_C_AddSecondaryCharge Parms{};
 
@@ -643,10 +573,8 @@ void Alantern_base_bp_C::AddSecondaryCharge(float Percent)
 
 void Alantern_base_bp_C::RunCustomFunctionOnEquip()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "RunCustomFunctionOnEquip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunCustomFunctionOnEquip", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -657,10 +585,8 @@ void Alantern_base_bp_C::RunCustomFunctionOnEquip()
 
 void Alantern_base_bp_C::RunCustomFunctionOnUnequip()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "RunCustomFunctionOnUnequip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunCustomFunctionOnUnequip", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -675,10 +601,8 @@ void Alantern_base_bp_C::RunCustomFunctionOnUnequip()
 
 bool Alantern_base_bp_C::LookupLanternResistanceTableRow(const class FName& RowName, struct FLanternResistanceTableData* OutResistanceTableRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "LookupLanternResistanceTableRow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LookupLanternResistanceTableRow", FnName));
 
 	Params::lantern_base_bp_C_LookupLanternResistanceTableRow Parms{};
 
@@ -702,10 +626,8 @@ bool Alantern_base_bp_C::LookupLanternResistanceTableRow(const class FName& RowN
 
 bool Alantern_base_bp_C::LookupSetItemTableRow(const class FName& RowName, struct FArmourSetItemResistanceTableData* OutResistanceTableRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "LookupSetItemTableRow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LookupSetItemTableRow", FnName));
 
 	Params::lantern_base_bp_C_LookupSetItemTableRow Parms{};
 
@@ -730,10 +652,8 @@ bool Alantern_base_bp_C::LookupSetItemTableRow(const class FName& RowName, struc
 
 void Alantern_base_bp_C::GetPresentationInfo(ECharacterBodyType BodyType, const class FString& ItemId_0, TSoftObjectPtr<class USkeletalMesh>* SkeletalMesh, struct FVector* DisplayOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetPresentationInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPresentationInfo", FnName));
 
 	Params::lantern_base_bp_C_GetPresentationInfo Parms{};
 
@@ -757,10 +677,8 @@ void Alantern_base_bp_C::GetPresentationInfo(ECharacterBodyType BodyType, const 
 
 void Alantern_base_bp_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDefaultSecondaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultSecondaryDye", FnName));
 
 	Params::lantern_base_bp_C_GetDefaultSecondaryDye Parms{};
 
@@ -778,10 +696,8 @@ void Alantern_base_bp_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 
 void Alantern_base_bp_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDefaultPrimaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultPrimaryDye", FnName));
 
 	Params::lantern_base_bp_C_GetDefaultPrimaryDye Parms{};
 
@@ -799,10 +715,8 @@ void Alantern_base_bp_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 
 void Alantern_base_bp_C::GetDischargeStartedEffect(class UParticleSystem** Effect)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDischargeStartedEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDischargeStartedEffect", FnName));
 
 	Params::lantern_base_bp_C_GetDischargeStartedEffect Parms{};
 
@@ -820,10 +734,8 @@ void Alantern_base_bp_C::GetDischargeStartedEffect(class UParticleSystem** Effec
 
 void Alantern_base_bp_C::GetDischargeLoopStartEffect(class UParticleSystem** Effect)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDischargeLoopStartEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDischargeLoopStartEffect", FnName));
 
 	Params::lantern_base_bp_C_GetDischargeLoopStartEffect Parms{};
 
@@ -841,10 +753,8 @@ void Alantern_base_bp_C::GetDischargeLoopStartEffect(class UParticleSystem** Eff
 
 void Alantern_base_bp_C::GetDischargeStartedSound(class UAkAudioEventBase** Sound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDischargeStartedSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDischargeStartedSound", FnName));
 
 	Params::lantern_base_bp_C_GetDischargeStartedSound Parms{};
 
@@ -862,10 +772,8 @@ void Alantern_base_bp_C::GetDischargeStartedSound(class UAkAudioEventBase** Soun
 
 void Alantern_base_bp_C::GetDischargeVO(class UAkAudioEventBase** Sound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDischargeVO");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDischargeVO", FnName));
 
 	Params::lantern_base_bp_C_GetDischargeVO Parms{};
 
@@ -883,10 +791,8 @@ void Alantern_base_bp_C::GetDischargeVO(class UAkAudioEventBase** Sound)
 
 void Alantern_base_bp_C::GetDischargeLoopStartSound(class UAkAudioEventBase** Sound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDischargeLoopStartSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDischargeLoopStartSound", FnName));
 
 	Params::lantern_base_bp_C_GetDischargeLoopStartSound Parms{};
 
@@ -904,10 +810,8 @@ void Alantern_base_bp_C::GetDischargeLoopStartSound(class UAkAudioEventBase** So
 
 void Alantern_base_bp_C::GetDischargeEndedEffect(class UParticleSystem** Effect)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDischargeEndedEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDischargeEndedEffect", FnName));
 
 	Params::lantern_base_bp_C_GetDischargeEndedEffect Parms{};
 
@@ -925,10 +829,8 @@ void Alantern_base_bp_C::GetDischargeEndedEffect(class UParticleSystem** Effect)
 
 void Alantern_base_bp_C::GetDischargeLoopEndSound(class UAkAudioEventBase** Sound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDischargeLoopEndSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDischargeLoopEndSound", FnName));
 
 	Params::lantern_base_bp_C_GetDischargeLoopEndSound Parms{};
 
@@ -946,10 +848,8 @@ void Alantern_base_bp_C::GetDischargeLoopEndSound(class UAkAudioEventBase** Soun
 
 void Alantern_base_bp_C::GetDischargeEndedSound(class UAkAudioEventBase** Sound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDischargeEndedSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDischargeEndedSound", FnName));
 
 	Params::lantern_base_bp_C_GetDischargeEndedSound Parms{};
 
@@ -967,10 +867,8 @@ void Alantern_base_bp_C::GetDischargeEndedSound(class UAkAudioEventBase** Sound)
 
 void Alantern_base_bp_C::GetLanternMesh(class USkeletalMeshComponent** Mesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetLanternMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLanternMesh", FnName));
 
 	Params::lantern_base_bp_C_GetLanternMesh Parms{};
 
@@ -988,10 +886,8 @@ void Alantern_base_bp_C::GetLanternMesh(class USkeletalMeshComponent** Mesh)
 
 void Alantern_base_bp_C::GetPrimaryChargePercentInterface(float* ChargePercent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetPrimaryChargePercentInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPrimaryChargePercentInterface", FnName));
 
 	Params::lantern_base_bp_C_GetPrimaryChargePercentInterface Parms{};
 
@@ -1009,10 +905,8 @@ void Alantern_base_bp_C::GetPrimaryChargePercentInterface(float* ChargePercent)
 
 void Alantern_base_bp_C::GetMaximumChargeInterface(float* MaximumCharge_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetMaximumChargeInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaximumChargeInterface", FnName));
 
 	Params::lantern_base_bp_C_GetMaximumChargeInterface Parms{};
 
@@ -1030,10 +924,8 @@ void Alantern_base_bp_C::GetMaximumChargeInterface(float* MaximumCharge_0)
 
 void Alantern_base_bp_C::GetSingleChargeCostInterface(float* SingleChargeCost_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetSingleChargeCostInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSingleChargeCostInterface", FnName));
 
 	Params::lantern_base_bp_C_GetSingleChargeCostInterface Parms{};
 
@@ -1051,10 +943,8 @@ void Alantern_base_bp_C::GetSingleChargeCostInterface(float* SingleChargeCost_0)
 
 void Alantern_base_bp_C::GetCurrentSecondaryChargeInterface(float* CurrentSecondaryCharge_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetCurrentSecondaryChargeInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentSecondaryChargeInterface", FnName));
 
 	Params::lantern_base_bp_C_GetCurrentSecondaryChargeInterface Parms{};
 
@@ -1072,10 +962,8 @@ void Alantern_base_bp_C::GetCurrentSecondaryChargeInterface(float* CurrentSecond
 
 void Alantern_base_bp_C::GetDischargeVODelay(float* Delay)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetDischargeVODelay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDischargeVODelay", FnName));
 
 	Params::lantern_base_bp_C_GetDischargeVODelay Parms{};
 
@@ -1093,10 +981,8 @@ void Alantern_base_bp_C::GetDischargeVODelay(float* Delay)
 
 class USkeletalMeshComponent* Alantern_base_bp_C::GetPrimarySkeletalMeshComponent() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "GetPrimarySkeletalMeshComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPrimarySkeletalMeshComponent", FnName));
 
 	Params::lantern_base_bp_C_GetPrimarySkeletalMeshComponent Parms{};
 
@@ -1113,10 +999,8 @@ class USkeletalMeshComponent* Alantern_base_bp_C::GetPrimarySkeletalMeshComponen
 
 bool Alantern_base_bp_C::HasFinishedLoading() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "HasFinishedLoading");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasFinishedLoading", FnName));
 
 	Params::lantern_base_bp_C_HasFinishedLoading Parms{};
 
@@ -1131,10 +1015,8 @@ bool Alantern_base_bp_C::HasFinishedLoading() const
 
 void Alantern_base_bp_C::OutputDebugInformation() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_base_bp_C", "OutputDebugInformation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OutputDebugInformation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -20,15 +20,13 @@ SDK_NAMESPACE_START
 // (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const class FName&                      PlayerHuntId_0                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FGameplayReward>*         PossibleRewards                                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FGameplayReward>*         PossibleRewards                                        (Parm, OutParm, ZeroConstructor)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
 bool Uhunt_system_bpc_C::GetPossibleHuntRewards(const class FName& PlayerHuntId_0, TArray<struct FGameplayReward>* PossibleRewards)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_system_bpc_C", "GetPossibleHuntRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPossibleHuntRewards", FnName));
 
 	Params::hunt_system_bpc_C_GetPossibleHuntRewards Parms{};
 
@@ -46,15 +44,13 @@ bool Uhunt_system_bpc_C::GetPossibleHuntRewards(const class FName& PlayerHuntId_
 // Function hunt_system_bpc.hunt_system_bpc_C.GetBehemothTagMap
 // (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TMap<class FName, struct FGameplayTagContainer>*BehemothTagMap                                         (Parm, OutParm)
+// TMap<class FName, struct FGameplayTagContainer>*BehemothTagMap                                         (Parm, OutParm, ZeroConstructor)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
 bool Uhunt_system_bpc_C::GetBehemothTagMap(TMap<class FName, struct FGameplayTagContainer>* BehemothTagMap)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_system_bpc_C", "GetBehemothTagMap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothTagMap", FnName));
 
 	Params::hunt_system_bpc_C_GetBehemothTagMap Parms{};
 
@@ -70,15 +66,13 @@ bool Uhunt_system_bpc_C::GetBehemothTagMap(TMap<class FName, struct FGameplayTag
 // Function hunt_system_bpc.hunt_system_bpc_C.GetBehemothMetadata
 // (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TMap<class FName, struct FBehemothViewInfo>*BehemothMetadataMap                                    (Parm, OutParm)
+// TMap<class FName, struct FBehemothViewInfo>*BehemothMetadataMap                                    (Parm, OutParm, ZeroConstructor)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
 bool Uhunt_system_bpc_C::GetBehemothMetadata(TMap<class FName, struct FBehemothViewInfo>* BehemothMetadataMap)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_system_bpc_C", "GetBehemothMetadata");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothMetadata", FnName));
 
 	Params::hunt_system_bpc_C_GetBehemothMetadata Parms{};
 

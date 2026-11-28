@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uairship_countdown_status_hud_bpw_C::ExecuteUbergraph_airship_countdown_status_hud_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_countdown_status_hud_bpw_C", "ExecuteUbergraph_airship_countdown_status_hud_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "airship_countdown_status_hud_bpw_C", "ExecuteUbergraph_airship_countdown_status_hud_bpw", FuncInfo);
 
 	Params::airship_countdown_status_hud_bpw_C_ExecuteUbergraph_airship_countdown_status_hud_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uairship_countdown_status_hud_bpw_C::ExecuteUbergraph_airship_countdown_sta
 
 void Uairship_countdown_status_hud_bpw_C::OnDisplayWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_countdown_status_hud_bpw_C", "OnDisplayWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDisplayWidget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uairship_countdown_status_hud_bpw_C::OnDisplayWidget()
 
 void Uairship_countdown_status_hud_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_countdown_status_hud_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -72,10 +66,8 @@ void Uairship_countdown_status_hud_bpw_C::Construct()
 
 void Uairship_countdown_status_hud_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_countdown_status_hud_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::airship_countdown_status_hud_bpw_C_Tick Parms{};
 
@@ -91,10 +83,8 @@ void Uairship_countdown_status_hud_bpw_C::Tick(const struct FGeometry& MyGeometr
 
 void Uairship_countdown_status_hud_bpw_C::MatchTimeUpdate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_countdown_status_hud_bpw_C", "MatchTimeUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MatchTimeUpdate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Uairship_countdown_status_hud_bpw_C::MatchTimeUpdate()
 
 void Uairship_countdown_status_hud_bpw_C::OnDisplayHUD()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_countdown_status_hud_bpw_C", "OnDisplayHUD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDisplayHUD", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

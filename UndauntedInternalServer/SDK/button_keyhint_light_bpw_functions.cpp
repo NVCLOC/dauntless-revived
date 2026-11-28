@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubutton_keyhint_light_bpw_C::ExecuteUbergraph_button_keyhint_light_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_keyhint_light_bpw_C", "ExecuteUbergraph_button_keyhint_light_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "button_keyhint_light_bpw_C", "ExecuteUbergraph_button_keyhint_light_bpw", FuncInfo);
 
 	Params::button_keyhint_light_bpw_C_ExecuteUbergraph_button_keyhint_light_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Ubutton_keyhint_light_bpw_C::ExecuteUbergraph_button_keyhint_light_bpw(int3
 
 void Ubutton_keyhint_light_bpw_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_keyhint_light_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::button_keyhint_light_bpw_C_OnInputSwap Parms{};
 
@@ -61,10 +57,8 @@ void Ubutton_keyhint_light_bpw_C::OnInputSwap(const bool bUsingGamepad)
 
 void Ubutton_keyhint_light_bpw_C::BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_keyhint_light_bpw_C", "BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Ubutton_keyhint_light_bpw_C::BndEvt__Button_K2Node_ComponentBoundEvent_1_On
 
 void Ubutton_keyhint_light_bpw_C::BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_keyhint_light_bpw_C", "BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Ubutton_keyhint_light_bpw_C::BndEvt__Button_K2Node_ComponentBoundEvent_0_On
 
 void Ubutton_keyhint_light_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_keyhint_light_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Ubutton_keyhint_light_bpw_C::Construct()
 
 void Ubutton_keyhint_light_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_keyhint_light_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::button_keyhint_light_bpw_C_PreConstruct Parms{};
 
@@ -125,10 +113,8 @@ void Ubutton_keyhint_light_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Ubutton_keyhint_light_bpw_C::SetLabel(const class FText& NewLabel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_keyhint_light_bpw_C", "SetLabel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLabel", FnName));
 
 	Params::button_keyhint_light_bpw_C_SetLabel Parms{};
 

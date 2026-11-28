@@ -10,25 +10,25 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_social_tab_controller_bpw.w_social_tab_controller_bpw_C
-// 0x0008 (0x0480 - 0x0478)
+// 0x0008 (0x0478 - 0x0470)
 class Uw_social_tab_controller_bpw_C final : public USocialPanelTabWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0478(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0470(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_w_social_tab_controller_bpw(int32 EntryPoint);
-	void UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton);
 	void Construct();
 	void OnLoaded_A058EA6248D678A919D5DF916E49DDF2(class UObject* Loaded);
 	void OnLoaded_A058EA6248D678A919D5DF918C5229AC(class UObject* Loaded);
+	void UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton);
 
 public:
 	static class UClass* StaticClass()

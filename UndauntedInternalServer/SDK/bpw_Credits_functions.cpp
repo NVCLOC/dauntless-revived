@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubpw_Credits_C::ExecuteUbergraph_bpw_Credits(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Credits_C", "ExecuteUbergraph_bpw_Credits");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bpw_Credits_C", "ExecuteUbergraph_bpw_Credits", FuncInfo);
 
 	Params::bpw_Credits_C_ExecuteUbergraph_bpw_Credits Parms{};
 
@@ -43,10 +41,8 @@ void Ubpw_Credits_C::ExecuteUbergraph_bpw_Credits(int32 EntryPoint)
 
 void Ubpw_Credits_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Credits_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::bpw_Credits_C_PreConstruct Parms{};
 
@@ -64,10 +60,8 @@ void Ubpw_Credits_C::PreConstruct(bool IsDesignTime)
 
 void Ubpw_Credits_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Credits_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::bpw_Credits_C_Tick Parms{};
 
@@ -83,10 +77,8 @@ void Ubpw_Credits_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 
 void Ubpw_Credits_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Credits_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void Ubpw_Credits_C::Construct()
 
 void Ubpw_Credits_C::Close()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Credits_C", "Close");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +103,8 @@ void Ubpw_Credits_C::Close()
 
 void Ubpw_Credits_C::BndEvt__BackButton_K2Node_ComponentBoundEvent_72_Menu_Button_Clicked__DelegateSignature(int32 ClickedIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Credits_C", "BndEvt__BackButton_K2Node_ComponentBoundEvent_72_Menu Button Clicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BackButton_K2Node_ComponentBoundEvent_72_Menu Button Clicked__DelegateSignature", FnName));
 
 	Params::bpw_Credits_C_BndEvt__BackButton_K2Node_ComponentBoundEvent_72_Menu_Button_Clicked__DelegateSignature Parms{};
 
@@ -133,10 +121,8 @@ void Ubpw_Credits_C::BndEvt__BackButton_K2Node_ComponentBoundEvent_72_Menu_Butto
 
 bool Ubpw_Credits_C::Can_Scroll_Credits()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Credits_C", "Can Scroll Credits");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Can Scroll Credits", FnName));
 
 	Params::bpw_Credits_C_Can_Scroll_Credits Parms{};
 
@@ -153,10 +139,8 @@ bool Ubpw_Credits_C::Can_Scroll_Credits()
 
 class UWidget* Ubpw_Credits_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Credits_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::bpw_Credits_C_GetDefaultFocusedWidget Parms{};
 
@@ -175,10 +159,8 @@ class UWidget* Ubpw_Credits_C::GetDefaultFocusedWidget()
 
 struct FEventReply Ubpw_Credits_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Credits_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::bpw_Credits_C_OnKeyDown Parms{};
 

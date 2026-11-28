@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -45,8 +45,8 @@ public:
 	void HandleMovementUpdate(float InAlpha);
 	void HandleMovementFinished(bool InEndedAbruptly);
 	void StartMovement(const struct FVector2D& InNewDestination);
-	void GetSourceName(class FString* OutText);
 	void GetCurrentVelocity(struct FVector2D* OutCurrentVelocity);
+	void GetSourceName(class FString* OutText);
 
 public:
 	static class UClass* StaticClass()

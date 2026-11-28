@@ -21,7 +21,7 @@ SDK_PARAM_NAMESPACE_START
 struct gameplay_targetting_data_C_GetActors final
 {
 public:
-	TArray<class AActor*>                         ActorData;                                         // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         ActorData;                                         // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_gameplay_targetting_data_C_GetActors;
 
@@ -30,7 +30,7 @@ DUMPER7_ASSERTS_gameplay_targetting_data_C_GetActors;
 struct gameplay_targetting_data_C_GetLocations final
 {
 public:
-	TArray<struct FVector>                        Locations;                                         // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct FVector>                        Locations;                                         // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_gameplay_targetting_data_C_GetLocations;
 
@@ -39,7 +39,7 @@ DUMPER7_ASSERTS_gameplay_targetting_data_C_GetLocations;
 struct gameplay_targetting_data_C_SetupActorData final
 {
 public:
-	TArray<class AActor*>                         Actors;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         Actors;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -57,7 +57,7 @@ DUMPER7_ASSERTS_gameplay_targetting_data_C_SetupActorData;
 struct gameplay_targetting_data_C_SetupPositionData final
 {
 public:
-	TArray<struct FVector>                        Positions;                                         // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FVector>                        Positions;                                         // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_gameplay_targetting_data_C_SetupPositionData;
 
@@ -67,10 +67,10 @@ struct gameplay_targetting_data_C_SetupFromEQSInstance final
 {
 public:
 	class UEnvQueryInstanceBlueprintWrapper*      EQSQueryInstance;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         CallFunc_GetQueryResultsAsActors_ResultActors;     // 0x0008(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         CallFunc_GetQueryResultsAsActors_ResultActors;     // 0x0008(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_GetQueryResultsAsActors_ReturnValue;      // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FVector>                        CallFunc_GetQueryResultsAsLocations_ResultLocations; // 0x0020(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FVector>                        CallFunc_GetQueryResultsAsLocations_ResultLocations; // 0x0020(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_GetQueryResultsAsLocations_ReturnValue;   // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_31[0x3];                                       // 0x0031(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

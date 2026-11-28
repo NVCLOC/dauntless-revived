@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uaddfriends_tab_bpw_C::ExecuteUbergraph_addfriends_tab_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("addfriends_tab_bpw_C", "ExecuteUbergraph_addfriends_tab_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "addfriends_tab_bpw_C", "ExecuteUbergraph_addfriends_tab_bpw", FuncInfo);
 
 	Params::addfriends_tab_bpw_C_ExecuteUbergraph_addfriends_tab_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uaddfriends_tab_bpw_C::ExecuteUbergraph_addfriends_tab_bpw(int32 EntryPoint
 
 void Uaddfriends_tab_bpw_C::BndEvt__AddFriendButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("addfriends_tab_bpw_C", "BndEvt__AddFriendButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__AddFriendButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uaddfriends_tab_bpw_C::BndEvt__AddFriendButton_K2Node_ComponentBoundEvent_0
 
 void Uaddfriends_tab_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("addfriends_tab_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::addfriends_tab_bpw_C_PreConstruct Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntpass_info_panel_bpw_C::ExecuteUbergraph_huntpass_info_panel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_panel_bpw_C", "ExecuteUbergraph_huntpass_info_panel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_info_panel_bpw_C", "ExecuteUbergraph_huntpass_info_panel_bpw", FuncInfo);
 
 	Params::huntpass_info_panel_bpw_C_ExecuteUbergraph_huntpass_info_panel_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uhuntpass_info_panel_bpw_C::ExecuteUbergraph_huntpass_info_panel_bpw(int32 
 
 void Uhuntpass_info_panel_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_info_panel_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

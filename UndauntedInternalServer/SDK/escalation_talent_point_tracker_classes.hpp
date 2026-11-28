@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass escalation_talent_point_tracker.escalation_talent_point_tracker_C
-// 0x0008 (0x0360 - 0x0358)
+// 0x0008 (0x0358 - 0x0350)
 class Uescalation_talent_point_tracker_C final : public UEscalationTalentTrackerWidget
 {
 public:
-	class UImage*                                 Image_51;                                          // 0x0358(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UImage*                                 Image_51;                                          // 0x0350(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

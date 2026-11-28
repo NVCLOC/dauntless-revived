@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "GameplayTags_structs.hpp"
 #include "LocalizationFramework_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Archon_structs.hpp"
 #include "EquipmentVendor_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "Archon_structs.hpp"
+#include "GameplayTags_structs.hpp"
+#include "Engine_structs.hpp"
 #include "E_aspect_mode_structs.hpp"
 
 
@@ -182,15 +182,6 @@ public:
 };
 DUMPER7_ASSERTS_vendor_interactive_bp_C_ReceiveEndPlay;
 
-// Function vendor_interactive_bp.vendor_interactive_bp_C.OnUserCompletedInteraction
-// 0x0008 (0x0008 - 0x0000)
-struct vendor_interactive_bp_C_OnUserCompletedInteraction final
-{
-public:
-	class UArchonInteractionUserComponent*        User;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_vendor_interactive_bp_C_OnUserCompletedInteraction;
-
 // Function vendor_interactive_bp.vendor_interactive_bp_C.K2_OnBecomeViewTarget
 // 0x0008 (0x0008 - 0x0000)
 struct vendor_interactive_bp_C_K2_OnBecomeViewTarget final
@@ -220,7 +211,7 @@ public:
 	bool                                          L_HasIntroQuest;                                   // 0x0003(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          L_NoMainQuestsFound;                               // 0x0004(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_5[0x3];                                        // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         L_QueriedQuests;                                   // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UQuest*>                         L_QueriedQuests;                                   // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -253,8 +244,8 @@ public:
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_91[0x7];                                       // 0x0091(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSoftObjectPath                        CallFunc_MakeSoftObjectPath_ReturnValue;           // 0x0098(0x0018)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryRedeemableQuests_ReturnValue;        // 0x00B0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryQuests_ReturnValue;                  // 0x00C0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryRedeemableQuests_ReturnValue;        // 0x00B0(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class UQuest*>                         CallFunc_QueryQuests_ReturnValue;                  // 0x00C0(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_vendor_interactive_bp_C_Vendor_Has_Redeemable_Quests;
 
@@ -267,7 +258,7 @@ public:
 	bool                                          No_Main_Quests_Found;                              // 0x0001(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          L_NoMainQuestsFound;                               // 0x0002(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_3[0x5];                                        // 0x0003(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         L_QueriedQuests;                                   // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UQuest*>                         L_QueriedQuests;                                   // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UQuest*                                 CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -286,7 +277,7 @@ public:
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5C[0x4];                                       // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSoftObjectPath                        CallFunc_MakeSoftObjectPath_ReturnValue;           // 0x0060(0x0018)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryQuests_ReturnValue;                  // 0x0078(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuests_ReturnValue;                  // 0x0078(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_vendor_interactive_bp_C_Vendor_Has_Available_Quests;
 
@@ -305,7 +296,7 @@ public:
 	int32                                         Temp_int_Loop_Counter_Variable_2;                  // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_2;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class USkeletalMeshComponent*>         K2Node_MakeArray_Array;                            // 0x0028(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class USkeletalMeshComponent*>         K2Node_MakeArray_Array;                            // 0x0028(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	bool                                          CallFunc_IsFeatureEnabled_ReturnValue;             // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_39[0x7];                                       // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item;                           // 0x0040(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -313,13 +304,13 @@ public:
 	bool                                          CallFunc_IsDedicatedServer_ReturnValue;            // 0x004C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x004D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4E[0x2];                                       // 0x004E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class USkeletalMeshComponent*>         K2Node_MakeArray_Array_1;                          // 0x0050(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class USkeletalMeshComponent*>         K2Node_MakeArray_Array_2;                          // 0x0060(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class USkeletalMeshComponent*>         K2Node_MakeArray_Array_1;                          // 0x0050(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	TArray<class USkeletalMeshComponent*>         K2Node_MakeArray_Array_2;                          // 0x0060(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item_1;                         // 0x0070(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item_2;                         // 0x0078(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0080(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_84[0x4];                                       // 0x0084(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x0088(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x0088(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_99[0x7];                                       // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInterface*                     CallFunc_Array_Get_Item_3;                         // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -399,7 +390,7 @@ public:
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UBPW_NamePlates_C*>              CallFunc_GetAllWidgetsOfClass_FoundWidgets;        // 0x0010(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UBPW_NamePlates_C*>              CallFunc_GetAllWidgetsOfClass_FoundWidgets;        // 0x0010(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UBPW_NamePlates_C*                      CallFunc_Array_Get_Item;                           // 0x0028(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -426,7 +417,7 @@ DUMPER7_ASSERTS_vendor_interactive_bp_C_IsNewMarker;
 struct vendor_interactive_bp_C_TrySendQuestMarkerTelemetry final
 {
 public:
-	TArray<struct FJsonBPValue>                   QuestIds;                                          // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FJsonBPValue>                   QuestIds;                                          // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          bShouldSendTelemetry;                              // 0x0010(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_11[0x3];                                       // 0x0011(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -440,7 +431,7 @@ public:
 	int32                                         Temp_int_Array_Index_Variable_1;                   // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsDedicatedServer_ReturnValue;            // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class Aglobal_telemetry_actor_C*>      CallFunc_GetAllActorsOfClass_OutActors;            // 0x0038(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class Aglobal_telemetry_actor_C*>      CallFunc_GetAllActorsOfClass_OutActors;            // 0x0038(0x0010)(ZeroConstructor, ReferenceParm)
 	class Aglobal_telemetry_actor_C*              CallFunc_Array_Get_Item;                           // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0054(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -449,14 +440,14 @@ public:
 	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x0068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_69[0x7];                                       // 0x0069(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class Aglobal_telemetry_actor_C*              Temp_wildcard_Variable;                            // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FString>                         CallFunc_GetVendorQuestIds_ReturnValue;            // 0x0078(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         CallFunc_GetVendorQuestIds_ReturnValue;            // 0x0078(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Array_Get_Item_1;                         // 0x0088(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_99[0x7];                                       // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue;        // 0x00A0(0x0010)()
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00B4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FString>                         CallFunc_GetVendorQuestIds_ReturnValue_1;          // 0x00B8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         CallFunc_GetVendorQuestIds_ReturnValue_1;          // 0x00B8(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x00C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_C9[0x7];                                       // 0x00C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Array_Get_Item_2;                         // 0x00D0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -477,9 +468,9 @@ public:
 	bool                                          Redeemable;                                        // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          Available;                                         // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_2[0x6];                                        // 0x0002(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         ReturnValue;                                       // 0x0008(0x0010)(Parm, OutParm, ReturnParm, HasGetValueTypeHash)
-	TArray<class FString>                         QuestIds;                                          // 0x0018(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UQuest*>                         Quests;                                            // 0x0028(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FString>                         ReturnValue;                                       // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm)
+	TArray<class FString>                         QuestIds;                                          // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UQuest*>                         Quests;                                            // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x003C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UQuest*                                 CallFunc_Array_Get_Item;                           // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -494,8 +485,8 @@ public:
 	uint8                                         Pad_71[0x7];                                       // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetPathName_ReturnValue;                  // 0x0078(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FSoftObjectPath                        CallFunc_MakeSoftObjectPath_ReturnValue;           // 0x0088(0x0018)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryQuests_ReturnValue;                  // 0x00A0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryRedeemableQuests_ReturnValue;        // 0x00B0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuests_ReturnValue;                  // 0x00A0(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class UQuest*>                         CallFunc_QueryRedeemableQuests_ReturnValue;        // 0x00B0(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x00C4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -519,7 +510,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0070(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueFloat_ReturnValue_2;       // 0x0090(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00A0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00C0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00C0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x00D0(0x0010)()
 };
 DUMPER7_ASSERTS_vendor_interactive_bp_C_CreatePositionJSON;
@@ -534,7 +525,7 @@ public:
 	bool                                          L_IsFirstQuestIncomplete;                          // 0x0002(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          L_NoMainQuests;                                    // 0x0003(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         L_QueriedQuests;                                   // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UQuest*>                         L_QueriedQuests;                                   // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UQuest*                                 CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -553,7 +544,7 @@ public:
 	uint8                                         Pad_4D[0x3];                                       // 0x004D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetPathName_ReturnValue;                  // 0x0050(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FSoftObjectPath                        CallFunc_MakeSoftObjectPath_ReturnValue;           // 0x0060(0x0018)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryQuests_ReturnValue;                  // 0x0078(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuests_ReturnValue;                  // 0x0078(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_vendor_interactive_bp_C_Vendor_Has_Accepted_Quests;
 
@@ -817,37 +808,37 @@ public:
 DUMPER7_ASSERTS_vendor_interactive_bp_C_GetProgressTrackName;
 
 // Function vendor_interactive_bp.vendor_interactive_bp_C.HasItemsToCraft
-// 0x0A78 (0x0A78 - 0x0000)
+// 0x0A38 (0x0A38 - 0x0000)
 struct vendor_interactive_bp_C_HasItemsToCraft final
 {
 public:
 	bool                                          IsUnlocked;                                        // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabCraftedCatalogTableData        CraftingData;                                      // 0x0008(0x0508)(Edit, BlueprintVisible)
-	int32                                         Temp_int_Array_Index_Variable;                     // 0x0510(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0514(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0518(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Array_Index_Variable_1;                   // 0x051C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UDataTable*                             CallFunc_Array_Get_Item;                           // 0x0520(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_CanPlayerViewCraftableItem_IsViewable;    // 0x0528(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_529[0x7];                                      // 0x0529(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0530(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	class FName                                   CallFunc_Array_Get_Item_1;                         // 0x0540(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0548(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_54C[0x4];                                      // 0x054C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabCraftedCatalogTableData        CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0550(0x0508)()
-	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0A58(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0A59(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_A5A[0x2];                                      // 0x0A5A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0A5C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0A60(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0A64(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0A65(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_A66[0x2];                                      // 0x0A66(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Temp_int_Loop_Counter_Variable_1;                  // 0x0A68(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0A6C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_A6D[0x3];                                      // 0x0A6D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0A70(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPlayFabCraftedCatalogTableData        CraftingData;                                      // 0x0008(0x04E8)(Edit, BlueprintVisible)
+	int32                                         Temp_int_Array_Index_Variable;                     // 0x04F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x04F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x04F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Array_Index_Variable_1;                   // 0x04FC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UDataTable*                             CallFunc_Array_Get_Item;                           // 0x0500(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_CanPlayerViewCraftableItem_IsViewable;    // 0x0508(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_509[0x7];                                      // 0x0509(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0510(0x0010)(ZeroConstructor, ReferenceParm)
+	class FName                                   CallFunc_Array_Get_Item_1;                         // 0x0520(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0528(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_52C[0x4];                                      // 0x052C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FPlayFabCraftedCatalogTableData        CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0530(0x04E8)()
+	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0A18(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0A19(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_A1A[0x2];                                      // 0x0A1A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0A1C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0A20(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0A24(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0A25(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_A26[0x2];                                      // 0x0A26(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         Temp_int_Loop_Counter_Variable_1;                  // 0x0A28(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0A2C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_A2D[0x3];                                      // 0x0A2D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0A30(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_vendor_interactive_bp_C_HasItemsToCraft;
 
@@ -860,6 +851,15 @@ public:
 	struct FTransform                             CallFunc_K2_GetComponentToWorld_ReturnValue;       // 0x0030(0x0030)(IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_vendor_interactive_bp_C_Get_Crafting_Location_Transform;
+
+// Function vendor_interactive_bp.vendor_interactive_bp_C.OnUserCompletedInteraction
+// 0x0008 (0x0008 - 0x0000)
+struct vendor_interactive_bp_C_OnUserCompletedInteraction final
+{
+public:
+	class UArchonInteractionUserComponent*        User;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_vendor_interactive_bp_C_OnUserCompletedInteraction;
 
 // Function vendor_interactive_bp.vendor_interactive_bp_C.GetMarkerComponent
 // 0x0008 (0x0008 - 0x0000)

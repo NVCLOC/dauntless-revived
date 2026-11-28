@@ -194,7 +194,7 @@ public:
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x04A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4A1[0x3];                                      // 0x04A1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x04A4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class Uw_context_menu_action_C*>       K2Node_MakeArray_Array;                            // 0x04A8(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class Uw_context_menu_action_C*>       K2Node_MakeArray_Array;                            // 0x04A8(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	bool                                          Temp_bool_Variable;                                // 0x04B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4B9[0x3];                                      // 0x04B9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         K2Node_Select_Default;                             // 0x04BC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -311,7 +311,7 @@ public:
 DUMPER7_ASSERTS_comm_wheel_12_bpw_C_OnKeyUp;
 
 // Function comm_wheel_12_bpw.comm_wheel_12_bpw_C.Get Flare Properties
-// 0x0398 (0x0398 - 0x0000)
+// 0x0388 (0x0388 - 0x0000)
 struct comm_wheel_12_bpw_C_Get_Flare_Properties final
 {
 public:
@@ -322,8 +322,8 @@ public:
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0049(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4A[0x6];                                       // 0x004A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0058(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0390(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0058(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0380(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_comm_wheel_12_bpw_C_Get_Flare_Properties;
 

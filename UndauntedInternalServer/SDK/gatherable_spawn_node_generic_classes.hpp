@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "sort_type_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
+#include "sort_type_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -26,7 +26,7 @@ public:
 	class UBillboardComponent*                    Billboard;                                         // 0x0240(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	EGatherableRarity                             GatherableRarity;                                  // 0x0248(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_249[0x7];                                      // 0x0249(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<EGatherableCategory>                   GatherableCategories;                              // 0x0250(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<EGatherableCategory>                   GatherableCategories;                              // 0x0250(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void CompareTo(TScriptInterface<class Isortable_interface_C> OtherItem, Esort_type SortType, int32* CompareResult);

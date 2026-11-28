@@ -23,34 +23,12 @@ SDK_NAMESPACE_START
 
 void Uplay_synced_animation_hit_reaction_bpo_C::ExecuteUbergraph_play_synced_animation_hit_reaction_bpo(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("play_synced_animation_hit_reaction_bpo_C", "ExecuteUbergraph_play_synced_animation_hit_reaction_bpo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "play_synced_animation_hit_reaction_bpo_C", "ExecuteUbergraph_play_synced_animation_hit_reaction_bpo", FuncInfo);
 
 	Params::play_synced_animation_hit_reaction_bpo_C_ExecuteUbergraph_play_synced_animation_hit_reaction_bpo Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function play_synced_animation_hit_reaction_bpo.play_synced_animation_hit_reaction_bpo_C.OnTick
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FArchonGameplayOperationTickArgs&Args                                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
-
-void Uplay_synced_animation_hit_reaction_bpo_C::OnTick(const struct FArchonGameplayOperationTickArgs& Args)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("play_synced_animation_hit_reaction_bpo_C", "OnTick");
-
-	Params::play_synced_animation_hit_reaction_bpo_C_OnTick Parms{};
-
-	Parms.Args = std::move(Args);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -63,12 +41,28 @@ void Uplay_synced_animation_hit_reaction_bpo_C::OnTick(const struct FArchonGamep
 
 void Uplay_synced_animation_hit_reaction_bpo_C::OnStart(const struct FArchonGameplayOperationArgs& Args)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("play_synced_animation_hit_reaction_bpo_C", "OnStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStart", FnName));
 
 	Params::play_synced_animation_hit_reaction_bpo_C_OnStart Parms{};
+
+	Parms.Args = std::move(Args);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function play_synced_animation_hit_reaction_bpo.play_synced_animation_hit_reaction_bpo_C.OnTick
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FArchonGameplayOperationTickArgs&Args                                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+
+void Uplay_synced_animation_hit_reaction_bpo_C::OnTick(const struct FArchonGameplayOperationTickArgs& Args)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTick", FnName));
+
+	Params::play_synced_animation_hit_reaction_bpo_C_OnTick Parms{};
 
 	Parms.Args = std::move(Args);
 

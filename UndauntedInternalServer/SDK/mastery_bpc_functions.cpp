@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 int32 Umastery_bpc_C::GetBehemothMasteryXPReward(class AArchonBehemoth* Behemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_bpc_C", "GetBehemothMasteryXPReward");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothMasteryXPReward", FnName));
 
 	Params::mastery_bpc_C_GetBehemothMasteryXPReward Parms{};
 

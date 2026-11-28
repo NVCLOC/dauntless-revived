@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Afadeout_teleport_buff_C::ExecuteUbergraph_fadeout_teleport_buff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fadeout_teleport_buff_C", "ExecuteUbergraph_fadeout_teleport_buff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "fadeout_teleport_buff_C", "ExecuteUbergraph_fadeout_teleport_buff", FuncInfo);
 
 	Params::fadeout_teleport_buff_C_ExecuteUbergraph_fadeout_teleport_buff Parms{};
 
@@ -41,10 +39,8 @@ void Afadeout_teleport_buff_C::ExecuteUbergraph_fadeout_teleport_buff(int32 Entr
 
 void Afadeout_teleport_buff_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fadeout_teleport_buff_C", "MulticastOnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,24 +51,8 @@ void Afadeout_teleport_buff_C::MulticastOnAdded()
 
 void Afadeout_teleport_buff_C::Timeline_0__DoTeleport__EventFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fadeout_teleport_buff_C", "Timeline_0__DoTeleport__EventFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function fadeout_teleport_buff.fadeout_teleport_buff_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
-
-void Afadeout_teleport_buff_C::Timeline_0__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fadeout_teleport_buff_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__DoTeleport__EventFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +63,20 @@ void Afadeout_teleport_buff_C::Timeline_0__UpdateFunc()
 
 void Afadeout_teleport_buff_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("fadeout_teleport_buff_C", "Timeline_0__FinishedFunc");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function fadeout_teleport_buff.fadeout_teleport_buff_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void Afadeout_teleport_buff_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

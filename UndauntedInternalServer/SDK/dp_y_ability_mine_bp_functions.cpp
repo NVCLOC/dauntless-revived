@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Adp_y_ability_mine_bp_C::ExecuteUbergraph_dp_y_ability_mine_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "ExecuteUbergraph_dp_y_ability_mine_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "dp_y_ability_mine_bp_C", "ExecuteUbergraph_dp_y_ability_mine_bp", FuncInfo);
 
 	Params::dp_y_ability_mine_bp_C_ExecuteUbergraph_dp_y_ability_mine_bp Parms{};
 
@@ -48,10 +46,8 @@ void Adp_y_ability_mine_bp_C::ExecuteUbergraph_dp_y_ability_mine_bp(int32 EntryP
 
 void Adp_y_ability_mine_bp_C::BndEvt__ExplodeCapsule_K2Node_ComponentBoundEvent_1_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "BndEvt__ExplodeCapsule_K2Node_ComponentBoundEvent_1_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ExplodeCapsule_K2Node_ComponentBoundEvent_1_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::dp_y_ability_mine_bp_C_BndEvt__ExplodeCapsule_K2Node_ComponentBoundEvent_1_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -71,10 +67,8 @@ void Adp_y_ability_mine_bp_C::BndEvt__ExplodeCapsule_K2Node_ComponentBoundEvent_
 
 void Adp_y_ability_mine_bp_C::DestroyActor_Server()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "DestroyActor_Server");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyActor_Server", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +79,8 @@ void Adp_y_ability_mine_bp_C::DestroyActor_Server()
 
 void Adp_y_ability_mine_bp_C::DestroyActor_Multi()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "DestroyActor_Multi");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyActor_Multi", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +91,8 @@ void Adp_y_ability_mine_bp_C::DestroyActor_Multi()
 
 void Adp_y_ability_mine_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -115,10 +105,8 @@ void Adp_y_ability_mine_bp_C::ReceiveBeginPlay()
 
 void Adp_y_ability_mine_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::dp_y_ability_mine_bp_C_ReceiveTick Parms{};
 
@@ -133,10 +121,8 @@ void Adp_y_ability_mine_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Adp_y_ability_mine_bp_C::ExplosionVFXandSound()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "ExplosionVFXandSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExplosionVFXandSound", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -147,10 +133,8 @@ void Adp_y_ability_mine_bp_C::ExplosionVFXandSound()
 
 void Adp_y_ability_mine_bp_C::Explode_Multi()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "Explode_Multi");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Explode_Multi", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -161,10 +145,8 @@ void Adp_y_ability_mine_bp_C::Explode_Multi()
 
 void Adp_y_ability_mine_bp_C::HideMine_Multi()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "HideMine_Multi");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideMine_Multi", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -180,10 +162,8 @@ void Adp_y_ability_mine_bp_C::HideMine_Multi()
 
 void Adp_y_ability_mine_bp_C::ReceiveAnyDamage(float Damage, const class UDamageType* DamageType, class AController* InstigatedBy, class AActor* DamageCauser)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "ReceiveAnyDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveAnyDamage", FnName));
 
 	Params::dp_y_ability_mine_bp_C_ReceiveAnyDamage Parms{};
 
@@ -208,10 +188,8 @@ void Adp_y_ability_mine_bp_C::ReceiveAnyDamage(float Damage, const class UDamage
 
 void Adp_y_ability_mine_bp_C::BndEvt__DestroySphere_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "BndEvt__DestroySphere_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__DestroySphere_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::dp_y_ability_mine_bp_C_BndEvt__DestroySphere_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -231,10 +209,8 @@ void Adp_y_ability_mine_bp_C::BndEvt__DestroySphere_K2Node_ComponentBoundEvent_2
 
 void Adp_y_ability_mine_bp_C::BrokenVFXandSound()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "BrokenVFXandSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BrokenVFXandSound", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -245,10 +221,8 @@ void Adp_y_ability_mine_bp_C::BrokenVFXandSound()
 
 void Adp_y_ability_mine_bp_C::Timeline_0__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -259,10 +233,8 @@ void Adp_y_ability_mine_bp_C::Timeline_0__UpdateFunc()
 
 void Adp_y_ability_mine_bp_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "Timeline_0__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -273,10 +245,8 @@ void Adp_y_ability_mine_bp_C::Timeline_0__FinishedFunc()
 
 void Adp_y_ability_mine_bp_C::MineScale__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "MineScale__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MineScale__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -287,10 +257,8 @@ void Adp_y_ability_mine_bp_C::MineScale__UpdateFunc()
 
 void Adp_y_ability_mine_bp_C::MineScale__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "MineScale__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MineScale__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -301,10 +269,8 @@ void Adp_y_ability_mine_bp_C::MineScale__FinishedFunc()
 
 void Adp_y_ability_mine_bp_C::Timeline_1__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "Timeline_1__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -315,10 +281,8 @@ void Adp_y_ability_mine_bp_C::Timeline_1__UpdateFunc()
 
 void Adp_y_ability_mine_bp_C::Timeline_1__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "Timeline_1__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -329,10 +293,8 @@ void Adp_y_ability_mine_bp_C::Timeline_1__FinishedFunc()
 
 void Adp_y_ability_mine_bp_C::MineTopAnimation__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "MineTopAnimation__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MineTopAnimation__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -343,10 +305,8 @@ void Adp_y_ability_mine_bp_C::MineTopAnimation__UpdateFunc()
 
 void Adp_y_ability_mine_bp_C::MineTopAnimation__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "MineTopAnimation__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MineTopAnimation__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -357,10 +317,8 @@ void Adp_y_ability_mine_bp_C::MineTopAnimation__FinishedFunc()
 
 void Adp_y_ability_mine_bp_C::Detonate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "Detonate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Detonate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -373,10 +331,8 @@ void Adp_y_ability_mine_bp_C::Detonate()
 
 void Adp_y_ability_mine_bp_C::CanExplode(bool* CanExplode_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "CanExplode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanExplode", FnName));
 
 	Params::dp_y_ability_mine_bp_C_CanExplode Parms{};
 
@@ -392,10 +348,8 @@ void Adp_y_ability_mine_bp_C::CanExplode(bool* CanExplode_0)
 
 void Adp_y_ability_mine_bp_C::HideMineServer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "HideMineServer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideMineServer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -408,10 +362,8 @@ void Adp_y_ability_mine_bp_C::HideMineServer()
 
 void Adp_y_ability_mine_bp_C::SetIsLocalAudio(bool* IsLocalPlayerAudioEnabled_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "SetIsLocalAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsLocalAudio", FnName));
 
 	Params::dp_y_ability_mine_bp_C_SetIsLocalAudio Parms{};
 
@@ -427,10 +379,8 @@ void Adp_y_ability_mine_bp_C::SetIsLocalAudio(bool* IsLocalPlayerAudioEnabled_0)
 
 void Adp_y_ability_mine_bp_C::DetonateAudio()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_y_ability_mine_bp_C", "DetonateAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DetonateAudio", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

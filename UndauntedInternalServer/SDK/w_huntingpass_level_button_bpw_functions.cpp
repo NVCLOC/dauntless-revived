@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 struct FEventReply Uw_huntingpass_level_button_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_button_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_huntingpass_level_button_bpw_C_OnFocusReceived Parms{};
 

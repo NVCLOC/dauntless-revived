@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uout_of_bounds_skyfish_ai_bpc_C::ExecuteUbergraph_out_of_bounds_skyfish_ai_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("out_of_bounds_skyfish_ai_bpc_C", "ExecuteUbergraph_out_of_bounds_skyfish_ai_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "out_of_bounds_skyfish_ai_bpc_C", "ExecuteUbergraph_out_of_bounds_skyfish_ai_bpc", FuncInfo);
 
 	Params::out_of_bounds_skyfish_ai_bpc_C_ExecuteUbergraph_out_of_bounds_skyfish_ai_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uout_of_bounds_skyfish_ai_bpc_C::ExecuteUbergraph_out_of_bounds_skyfish_ai_
 
 void Uout_of_bounds_skyfish_ai_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("out_of_bounds_skyfish_ai_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::out_of_bounds_skyfish_ai_bpc_C_ReceiveTick Parms{};
 
@@ -61,10 +57,8 @@ void Uout_of_bounds_skyfish_ai_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uout_of_bounds_skyfish_ai_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("out_of_bounds_skyfish_ai_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

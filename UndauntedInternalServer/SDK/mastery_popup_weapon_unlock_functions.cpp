@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umastery_popup_weapon_unlock_C::ExecuteUbergraph_mastery_popup_weapon_unlock(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_weapon_unlock_C", "ExecuteUbergraph_mastery_popup_weapon_unlock");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mastery_popup_weapon_unlock_C", "ExecuteUbergraph_mastery_popup_weapon_unlock", FuncInfo);
 
 	Params::mastery_popup_weapon_unlock_C_ExecuteUbergraph_mastery_popup_weapon_unlock Parms{};
 
@@ -43,10 +41,8 @@ void Umastery_popup_weapon_unlock_C::ExecuteUbergraph_mastery_popup_weapon_unloc
 
 void Umastery_popup_weapon_unlock_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_weapon_unlock_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::mastery_popup_weapon_unlock_C_PreConstruct Parms{};
 
@@ -63,10 +59,8 @@ void Umastery_popup_weapon_unlock_C::PreConstruct(bool IsDesignTime)
 
 void Umastery_popup_weapon_unlock_C::ActivatePopup(const class FString& MasteryCardId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_weapon_unlock_C", "ActivatePopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePopup", FnName));
 
 	Params::mastery_popup_weapon_unlock_C_ActivatePopup Parms{};
 
@@ -81,32 +75,10 @@ void Umastery_popup_weapon_unlock_C::ActivatePopup(const class FString& MasteryC
 
 void Umastery_popup_weapon_unlock_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_weapon_unlock_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function mastery_popup_weapon_unlock.mastery_popup_weapon_unlock_C.OnLoaded_C60F45C24091A4B2A94BD49836048245
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Umastery_popup_weapon_unlock_C::OnLoaded_C60F45C24091A4B2A94BD49836048245(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_weapon_unlock_C", "OnLoaded_C60F45C24091A4B2A94BD49836048245");
-
-	Params::mastery_popup_weapon_unlock_C_OnLoaded_C60F45C24091A4B2A94BD49836048245 Parms{};
-
-	Parms.Loaded = Loaded;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -117,12 +89,28 @@ void Umastery_popup_weapon_unlock_C::OnLoaded_C60F45C24091A4B2A94BD49836048245(c
 
 void Umastery_popup_weapon_unlock_C::OnLoaded_C60F45C24091A4B2A94BD4980E54DAFD(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_weapon_unlock_C", "OnLoaded_C60F45C24091A4B2A94BD4980E54DAFD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_C60F45C24091A4B2A94BD4980E54DAFD", FnName));
 
 	Params::mastery_popup_weapon_unlock_C_OnLoaded_C60F45C24091A4B2A94BD4980E54DAFD Parms{};
+
+	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function mastery_popup_weapon_unlock.mastery_popup_weapon_unlock_C.OnLoaded_C60F45C24091A4B2A94BD49836048245
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Umastery_popup_weapon_unlock_C::OnLoaded_C60F45C24091A4B2A94BD49836048245(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_C60F45C24091A4B2A94BD49836048245", FnName));
+
+	Params::mastery_popup_weapon_unlock_C_OnLoaded_C60F45C24091A4B2A94BD49836048245 Parms{};
 
 	Parms.Loaded = Loaded;
 

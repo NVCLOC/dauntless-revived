@@ -17,17 +17,15 @@
 SDK_NAMESPACE_START
 
 // Function has_team_rc.has_team_rc_C.Evaluate
-// (Event, Protected, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Event, Protected, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // const struct FConditionParams&          Params_0                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
 bool Uhas_team_rc_C::Evaluate(const struct FConditionParams& Params_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("has_team_rc_C", "Evaluate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate", FnName));
 
 	Params::has_team_rc_C_Evaluate Parms{};
 

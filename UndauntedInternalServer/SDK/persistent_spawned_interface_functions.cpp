@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ipersistent_spawned_interface_C::AuthInitializeSpawnedActor(const struct FGuid& DamageGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("persistent_spawned_interface_C", "AuthInitializeSpawnedActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthInitializeSpawnedActor", FnName));
 
 	Params::persistent_spawned_interface_C_AuthInitializeSpawnedActor Parms{};
 

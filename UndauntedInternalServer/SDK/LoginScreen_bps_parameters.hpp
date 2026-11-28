@@ -12,13 +12,13 @@
 
 #include "LoginButton_Style_structs.hpp"
 #include "InputCore_structs.hpp"
-#include "EEpicLoginPlayOnlineSubstates_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "UMG_structs.hpp"
-#include "EEpicLoginMenuState_structs.hpp"
-#include "SlateCore_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "EEpicLoginMenuState_structs.hpp"
+#include "EEpicLoginPlayOnlineSubstates_structs.hpp"
+#include "SlateCore_structs.hpp"
 #include "CoreUObject_structs.hpp"
 
 
@@ -167,7 +167,7 @@ public:
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x056C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FText                                   K2Node_Event_Error;                                // 0x0570(0x0018)(ConstParm)
 	class Upopup_bpw_C*                           CallFunc_Create_Error_Popup_Widget;                // 0x0588(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UOptionsCatGameplay*>            CallFunc_GetAllWidgetsOfClass_FoundWidgets;        // 0x0590(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UOptionsCatGameplay*>            CallFunc_GetAllWidgetsOfClass_FoundWidgets;        // 0x0590(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x05A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x05A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_5A5[0x3];                                      // 0x05A5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -951,7 +951,7 @@ public:
 	class FText                                   Temp_text_Variable_7;                              // 0x00A8(0x0018)()
 	struct FLoginButton_Style                     K2Node_MakeStruct_LoginButton_Style;               // 0x00C0(0x0020)(HasGetValueTypeHash)
 	class FText                                   Temp_text_Variable_8;                              // 0x00E0(0x0018)()
-	TArray<struct FKey>                           K2Node_MakeArray_Array;                            // 0x00F8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FKey>                           K2Node_MakeArray_Array;                            // 0x00F8(0x0010)(ZeroConstructor, ReferenceParm)
 	TDelegate<void(int32 UserIndex)>              K2Node_CreateDelegate_OutputDelegate;              // 0x0108(0x0010)(ZeroConstructor, NoDestructor)
 	class FText                                   Temp_text_Variable_9;                              // 0x0118(0x0018)()
 	EArchonPlatformType                           CallFunc_GetPlatform_ReturnValue;                  // 0x0130(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1211,7 +1211,7 @@ DUMPER7_ASSERTS_LoginScreen_bps_C_TransitionToInitialLoginMenuState;
 struct LoginScreen_bps_C_OnEnteredCannotPlayOnlineState final
 {
 public:
-	TArray<struct FKey>                           DismissalKeys;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FKey>                           DismissalKeys;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class FText                                   Temp_text_Variable;                                // 0x0010(0x0018)()
 	class FText                                   Temp_text_Variable_1;                              // 0x0028(0x0018)()
 	class FText                                   Temp_text_Variable_2;                              // 0x0040(0x0018)()
@@ -1445,7 +1445,7 @@ public:
 	class FString                                 CallFunc_ToUpper_ReturnValue;                      // 0x0038(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0048(0x0040)(HasGetValueTypeHash)
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x0088(0x0018)()
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x00A0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x00A0(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x00B0(0x0018)()
 };
 DUMPER7_ASSERTS_LoginScreen_bps_C_UpdatePinLoginGroupText;
@@ -1697,20 +1697,20 @@ public:
 	class FText                                   CallFunc_MakeLiteralText_ReturnValue_4;            // 0x00B8(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x00D0(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x0110(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0150(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0150(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_2;            // 0x0160(0x0040)(HasGetValueTypeHash)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x01A0(0x0018)()
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x01B8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x01B8(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_3;            // 0x01C8(0x0040)(HasGetValueTypeHash)
 	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0208(0x0018)()
 	class FText                                   CallFunc_MakeLiteralText_ReturnValue_5;            // 0x0220(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_4;            // 0x0238(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_5;            // 0x0278(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x02B8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x02B8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_2;                     // 0x02C8(0x0018)()
 	class FText                                   K2Node_Select_Default_1;                           // 0x02E0(0x0018)(ConstParm)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_6;            // 0x02F8(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_3;                          // 0x0338(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_3;                          // 0x0338(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_3;                     // 0x0348(0x0018)()
 };
 DUMPER7_ASSERTS_LoginScreen_bps_C_GetCreateHeadlessEpicDisclaimer;
@@ -1726,7 +1726,7 @@ public:
 	class FText                                   CallFunc_MakeLiteralText_ReturnValue_1;            // 0x0048(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0060(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x00A0(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x00E0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x00E0(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x00F0(0x0018)()
 };
 DUMPER7_ASSERTS_LoginScreen_bps_C_GetCreateNewDauntlessDisclaimer;
@@ -1781,7 +1781,7 @@ DUMPER7_ASSERTS_LoginScreen_bps_C_OnEnterDataMigration;
 struct LoginScreen_bps_C_OnEnterDataMigrationErrorState final
 {
 public:
-	TArray<struct FKey>                           DismissalKeys;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FKey>                           DismissalKeys;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class FText                                   Temp_text_Variable;                                // 0x0010(0x0018)(ConstParm)
 	struct FLoginButton_Style                     K2Node_MakeStruct_LoginButton_Style;               // 0x0028(0x0020)(HasGetValueTypeHash)
 	struct FLoginButton_Style                     K2Node_MakeStruct_LoginButton_Style_1;             // 0x0048(0x0020)(HasGetValueTypeHash)

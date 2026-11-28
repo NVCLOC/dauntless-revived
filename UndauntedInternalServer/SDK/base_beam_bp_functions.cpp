@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abase_beam_bp_C::ExecuteUbergraph_base_beam_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "ExecuteUbergraph_base_beam_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "base_beam_bp_C", "ExecuteUbergraph_base_beam_bp", FuncInfo);
 
 	Params::base_beam_bp_C_ExecuteUbergraph_base_beam_bp Parms{};
 
@@ -43,10 +41,8 @@ void Abase_beam_bp_C::ExecuteUbergraph_base_beam_bp(int32 EntryPoint)
 
 void Abase_beam_bp_C::EndPlayFromPool(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "EndPlayFromPool");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndPlayFromPool", FnName));
 
 	Params::base_beam_bp_C_EndPlayFromPool Parms{};
 
@@ -61,10 +57,8 @@ void Abase_beam_bp_C::EndPlayFromPool(EEndPlayReason EndPlayReason)
 
 void Abase_beam_bp_C::BeginPlayFromPool()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "BeginPlayFromPool");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginPlayFromPool", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Abase_beam_bp_C::BeginPlayFromPool()
 
 void Abase_beam_bp_C::DrawSphere(const struct FVector& Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "DrawSphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawSphere", FnName));
 
 	Params::base_beam_bp_C_DrawSphere Parms{};
 
@@ -97,10 +89,8 @@ void Abase_beam_bp_C::DrawSphere(const struct FVector& Location)
 
 void Abase_beam_bp_C::DrawCapsule(const struct FLinearColor& Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "DrawCapsule");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawCapsule", FnName));
 
 	Params::base_beam_bp_C_DrawCapsule Parms{};
 
@@ -122,10 +112,8 @@ void Abase_beam_bp_C::DrawCapsule(const struct FLinearColor& Color)
 
 void Abase_beam_bp_C::BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::base_beam_bp_C_BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -145,10 +133,8 @@ void Abase_beam_bp_C::BndEvt__Capsule_K2Node_ComponentBoundEvent_0_ComponentBegi
 
 void Abase_beam_bp_C::ReceiveDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +145,8 @@ void Abase_beam_bp_C::ReceiveDestroyed()
 
 void Abase_beam_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -175,10 +159,8 @@ void Abase_beam_bp_C::ReceiveBeginPlay()
 
 void Abase_beam_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::base_beam_bp_C_ReceiveTick Parms{};
 
@@ -197,10 +179,8 @@ void Abase_beam_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Abase_beam_bp_C::HandleHit_Server(class AActor* Damager, class AActor* DamagedActor, const struct FArchonCombatHitParams& Params_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "HandleHit_Server");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleHit_Server", FnName));
 
 	Params::base_beam_bp_C_HandleHit_Server Parms{};
 
@@ -222,10 +202,8 @@ void Abase_beam_bp_C::HandleHit_Server(class AActor* Damager, class AActor* Dama
 
 void Abase_beam_bp_C::HandleHit_Client(class AActor* Damager, class AActor* DamagedActor, const struct FArchonCombatHitParams& Params_0, bool bHitWouldHaveSucceededOnServer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "HandleHit_Client");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleHit_Client", FnName));
 
 	Params::base_beam_bp_C_HandleHit_Client Parms{};
 
@@ -245,10 +223,8 @@ void Abase_beam_bp_C::HandleHit_Client(class AActor* Damager, class AActor* Dama
 
 void Abase_beam_bp_C::UpdateBeamEndPoint(bool* BeamFinished)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "UpdateBeamEndPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBeamEndPoint", FnName));
 
 	Params::base_beam_bp_C_UpdateBeamEndPoint Parms{};
 
@@ -264,10 +240,8 @@ void Abase_beam_bp_C::UpdateBeamEndPoint(bool* BeamFinished)
 
 void Abase_beam_bp_C::AuthStopBeam()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "AuthStopBeam");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStopBeam", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -277,14 +251,12 @@ void Abase_beam_bp_C::AuthStopBeam()
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float                                   DeltaTime                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FHitResult>*              ActiveTargetOutHits                                    (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<struct FHitResult>*              ActiveTargetOutHits                                    (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Abase_beam_bp_C::UpdateBeam(float DeltaTime, TArray<struct FHitResult>* ActiveTargetOutHits)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "UpdateBeam");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBeam", FnName));
 
 	Params::base_beam_bp_C_UpdateBeam Parms{};
 
@@ -302,10 +274,8 @@ void Abase_beam_bp_C::UpdateBeam(float DeltaTime, TArray<struct FHitResult>* Act
 
 void Abase_beam_bp_C::ApplyDamage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "ApplyDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyDamage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -320,10 +290,8 @@ void Abase_beam_bp_C::ApplyDamage()
 
 void Abase_beam_bp_C::AuthOnHitTarget(class AActor* HitActor, const struct FHitResult& HitResult_0, class UPrimitiveComponent* HitComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "AuthOnHitTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthOnHitTarget", FnName));
 
 	Params::base_beam_bp_C_AuthOnHitTarget Parms{};
 
@@ -343,10 +311,8 @@ void Abase_beam_bp_C::AuthOnHitTarget(class AActor* HitActor, const struct FHitR
 
 void Abase_beam_bp_C::AuthUpdateBeamParameters(const struct Fbeam_request& NewBeamData, bool RestartMotion)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "AuthUpdateBeamParameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthUpdateBeamParameters", FnName));
 
 	Params::base_beam_bp_C_AuthUpdateBeamParameters Parms{};
 
@@ -364,10 +330,8 @@ void Abase_beam_bp_C::AuthUpdateBeamParameters(const struct Fbeam_request& NewBe
 
 void Abase_beam_bp_C::ClientRegisterBeamFX(class UParticleSystemComponent* BeamComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "ClientRegisterBeamFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientRegisterBeamFX", FnName));
 
 	Params::base_beam_bp_C_ClientRegisterBeamFX Parms{};
 
@@ -385,10 +349,8 @@ void Abase_beam_bp_C::ClientRegisterBeamFX(class UParticleSystemComponent* BeamC
 
 void Abase_beam_bp_C::GetBeamDamageScale(class AActor* HitActor, float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "GetBeamDamageScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBeamDamageScale", FnName));
 
 	Params::base_beam_bp_C_GetBeamDamageScale Parms{};
 
@@ -404,16 +366,14 @@ void Abase_beam_bp_C::GetBeamDamageScale(class AActor* HitActor, float* Scale)
 // Function base_beam_bp.base_beam_bp_C.GetHitActorsAndComponents
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FHitResult>&              HitArray                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<class AActor*>*                  UniqueActors                                           (Parm, OutParm, HasGetValueTypeHash)
-// TMap<class AActor*, class UPrimitiveComponent*>*UniqueActorComponent                                   (Parm, OutParm, ContainsInstancedReference)
+// TArray<struct FHitResult>&              HitArray                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+// TArray<class AActor*>*                  UniqueActors                                           (Parm, OutParm, ZeroConstructor)
+// TMap<class AActor*, class UPrimitiveComponent*>*UniqueActorComponent                                   (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Abase_beam_bp_C::GetHitActorsAndComponents(TArray<struct FHitResult>& HitArray, TArray<class AActor*>* UniqueActors, TMap<class AActor*, class UPrimitiveComponent*>* UniqueActorComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "GetHitActorsAndComponents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHitActorsAndComponents", FnName));
 
 	Params::base_beam_bp_C_GetHitActorsAndComponents Parms{};
 
@@ -438,10 +398,8 @@ void Abase_beam_bp_C::GetHitActorsAndComponents(TArray<struct FHitResult>& HitAr
 
 void Abase_beam_bp_C::GetAttachPointTransform(struct FTransform* Transform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "GetAttachPointTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAttachPointTransform", FnName));
 
 	Params::base_beam_bp_C_GetAttachPointTransform Parms{};
 
@@ -456,14 +414,12 @@ void Abase_beam_bp_C::GetAttachPointTransform(struct FTransform* Transform)
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UInstancedStaticMeshComponent*    Component                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FHitResult>&              MeshOverlaps                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<struct FHitResult>&              MeshOverlaps                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 
 void Abase_beam_bp_C::GetInstanceMeshOverlaps(class UInstancedStaticMeshComponent* Component, TArray<struct FHitResult>& MeshOverlaps)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "GetInstanceMeshOverlaps");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInstanceMeshOverlaps", FnName));
 
 	Params::base_beam_bp_C_GetInstanceMeshOverlaps Parms{};
 
@@ -484,10 +440,8 @@ void Abase_beam_bp_C::GetInstanceMeshOverlaps(class UInstancedStaticMeshComponen
 
 void Abase_beam_bp_C::UpdateBeamEndPoint_EnemyTrackingBeam(float Alpha, struct FVector* EndPoint_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "UpdateBeamEndPoint-EnemyTrackingBeam");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBeamEndPoint-EnemyTrackingBeam", FnName));
 
 	Params::base_beam_bp_C_UpdateBeamEndPoint_EnemyTrackingBeam Parms{};
 
@@ -508,10 +462,8 @@ void Abase_beam_bp_C::UpdateBeamEndPoint_EnemyTrackingBeam(float Alpha, struct F
 
 void Abase_beam_bp_C::UpdateBeamEndPoint_EnemyAimedBeam(float PercentageComplete, struct FVector* EndPoint_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "UpdateBeamEndPoint-EnemyAimedBeam");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBeamEndPoint-EnemyAimedBeam", FnName));
 
 	Params::base_beam_bp_C_UpdateBeamEndPoint_EnemyAimedBeam Parms{};
 
@@ -527,17 +479,15 @@ void Abase_beam_bp_C::UpdateBeamEndPoint_EnemyAimedBeam(float PercentageComplete
 // Function base_beam_bp.base_beam_bp_C.CustomCullTargets
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>&                  Actors                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// const TMap<class AActor*, class UPrimitiveComponent*>&ActorToComponent                                       (BlueprintVisible, BlueprintReadOnly, Parm, ContainsInstancedReference)
-// TArray<class AActor*>*                  CulledActors                                           (Parm, OutParm, HasGetValueTypeHash)
-// TMap<class AActor*, class UPrimitiveComponent*>*CulledActorToComponent                                 (Parm, OutParm, ContainsInstancedReference)
+// TArray<class AActor*>&                  Actors                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// const TMap<class AActor*, class UPrimitiveComponent*>&ActorToComponent                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, ContainsInstancedReference)
+// TArray<class AActor*>*                  CulledActors                                           (Parm, OutParm, ZeroConstructor)
+// TMap<class AActor*, class UPrimitiveComponent*>*CulledActorToComponent                                 (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Abase_beam_bp_C::CustomCullTargets(TArray<class AActor*>& Actors, const TMap<class AActor*, class UPrimitiveComponent*>& ActorToComponent, TArray<class AActor*>* CulledActors, TMap<class AActor*, class UPrimitiveComponent*>* CulledActorToComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "CustomCullTargets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomCullTargets", FnName));
 
 	Params::base_beam_bp_C_CustomCullTargets Parms{};
 
@@ -564,10 +514,8 @@ void Abase_beam_bp_C::CustomCullTargets(TArray<class AActor*>& Actors, const TMa
 
 void Abase_beam_bp_C::CanHitThisTarget(class AActor* TargetActor, Ecan_hit_target_result* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "CanHitThisTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanHitThisTarget", FnName));
 
 	Params::base_beam_bp_C_CanHitThisTarget Parms{};
 
@@ -589,10 +537,8 @@ void Abase_beam_bp_C::CanHitThisTarget(class AActor* TargetActor, Ecan_hit_targe
 
 void Abase_beam_bp_C::UpdateBeamEndEffects(bool IsBeamColliding, const struct FHitResult& HitResult_0, const struct FVector& EndPos)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "UpdateBeamEndEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBeamEndEffects", FnName));
 
 	Params::base_beam_bp_C_UpdateBeamEndEffects Parms{};
 
@@ -609,10 +555,8 @@ void Abase_beam_bp_C::UpdateBeamEndEffects(bool IsBeamColliding, const struct FH
 
 void Abase_beam_bp_C::OnRep_OriginalBeamRequest()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "OnRep_OriginalBeamRequest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_OriginalBeamRequest", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -623,10 +567,8 @@ void Abase_beam_bp_C::OnRep_OriginalBeamRequest()
 
 void Abase_beam_bp_C::BeginPlayServerAndClient()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "BeginPlayServerAndClient");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginPlayServerAndClient", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -639,10 +581,8 @@ void Abase_beam_bp_C::BeginPlayServerAndClient()
 
 void Abase_beam_bp_C::GetBeamSourcePoint(struct FVector* BeamSourcePoint) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "GetBeamSourcePoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBeamSourcePoint", FnName));
 
 	Params::base_beam_bp_C_GetBeamSourcePoint Parms{};
 
@@ -660,10 +600,8 @@ void Abase_beam_bp_C::GetBeamSourcePoint(struct FVector* BeamSourcePoint) const
 
 void Abase_beam_bp_C::IsBeamFinished(bool* BeamIsFinished) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_beam_bp_C", "IsBeamFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsBeamFinished", FnName));
 
 	Params::base_beam_bp_C_IsBeamFinished Parms{};
 

@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_chat_pagebreak.w_chat_pagebreak_C
-// 0x0000 (0x02D8 - 0x02D8)
+// 0x0000 (0x02D0 - 0x02D0)
 class Uw_chat_pagebreak_C final : public UUserWidget
 {
 public:

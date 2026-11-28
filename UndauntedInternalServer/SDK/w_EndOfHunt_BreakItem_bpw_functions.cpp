@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_EndOfHunt_BreakItem_bpw_C::ExecuteUbergraph_w_EndOfHunt_BreakItem_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_BreakItem_bpw_C", "ExecuteUbergraph_w_EndOfHunt_BreakItem_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_EndOfHunt_BreakItem_bpw_C", "ExecuteUbergraph_w_EndOfHunt_BreakItem_bpw", FuncInfo);
 
 	Params::w_EndOfHunt_BreakItem_bpw_C_ExecuteUbergraph_w_EndOfHunt_BreakItem_bpw Parms{};
 
@@ -46,10 +44,8 @@ void Uw_EndOfHunt_BreakItem_bpw_C::ExecuteUbergraph_w_EndOfHunt_BreakItem_bpw(in
 
 void Uw_EndOfHunt_BreakItem_bpw_C::Load_Reward(const class FString& ItemId, TSoftObjectPtr<class UTexture2D> Icon_0, int32 Count_0, EItemRarityLevelType Rarity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_BreakItem_bpw_C", "Load Reward");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Load Reward", FnName));
 
 	Params::w_EndOfHunt_BreakItem_bpw_C_Load_Reward Parms{};
 
@@ -67,10 +63,8 @@ void Uw_EndOfHunt_BreakItem_bpw_C::Load_Reward(const class FString& ItemId, TSof
 
 void Uw_EndOfHunt_BreakItem_bpw_C::PlayEntranceAnim()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_BreakItem_bpw_C", "PlayEntranceAnim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEntranceAnim", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -81,10 +75,8 @@ void Uw_EndOfHunt_BreakItem_bpw_C::PlayEntranceAnim()
 
 void Uw_EndOfHunt_BreakItem_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_BreakItem_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void Uw_EndOfHunt_BreakItem_bpw_C::Construct()
 
 void Uw_EndOfHunt_BreakItem_bpw_C::OnLoaded_A058EA6248D678A919D5DF9198CA22DC(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_BreakItem_bpw_C", "OnLoaded_A058EA6248D678A919D5DF9198CA22DC");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF9198CA22DC", FnName));
 
 	Params::w_EndOfHunt_BreakItem_bpw_C_OnLoaded_A058EA6248D678A919D5DF9198CA22DC Parms{};
 
@@ -117,10 +107,8 @@ void Uw_EndOfHunt_BreakItem_bpw_C::OnLoaded_A058EA6248D678A919D5DF9198CA22DC(cla
 
 class FText Uw_EndOfHunt_BreakItem_bpw_C::Get_RewardName_Text_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_BreakItem_bpw_C", "Get_RewardName_Text_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_RewardName_Text_0", FnName));
 
 	Params::w_EndOfHunt_BreakItem_bpw_C_Get_RewardName_Text_0 Parms{};
 
@@ -137,10 +125,8 @@ class FText Uw_EndOfHunt_BreakItem_bpw_C::Get_RewardName_Text_0()
 
 class FText Uw_EndOfHunt_BreakItem_bpw_C::GetToolTipText_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_BreakItem_bpw_C", "GetToolTipText_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetToolTipText_0", FnName));
 
 	Params::w_EndOfHunt_BreakItem_bpw_C_GetToolTipText_0 Parms{};
 
@@ -157,10 +143,8 @@ class FText Uw_EndOfHunt_BreakItem_bpw_C::GetToolTipText_0()
 
 class UWidget* Uw_EndOfHunt_BreakItem_bpw_C::GetToolTipWidget_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_BreakItem_bpw_C", "GetToolTipWidget_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetToolTipWidget_0", FnName));
 
 	Params::w_EndOfHunt_BreakItem_bpw_C_GetToolTipWidget_0 Parms{};
 
@@ -177,10 +161,8 @@ class UWidget* Uw_EndOfHunt_BreakItem_bpw_C::GetToolTipWidget_0()
 
 struct FLinearColor Uw_EndOfHunt_BreakItem_bpw_C::GetBrushColor_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_BreakItem_bpw_C", "GetBrushColor_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBrushColor_0", FnName));
 
 	Params::w_EndOfHunt_BreakItem_bpw_C_GetBrushColor_0 Parms{};
 

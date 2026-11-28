@@ -10,19 +10,19 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_button_simple_base_large.w_button_simple_base_large_C
-// 0x0020 (0x0490 - 0x0470)
+// 0x0020 (0x0488 - 0x0468)
 class Uw_button_simple_base_large_C final : public UArchonUserButton
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0470(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class FText                                   Label;                                             // 0x0478(0x0018)(Edit, BlueprintVisible)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0468(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class FText                                   Label;                                             // 0x0470(0x0018)(Edit, BlueprintVisible)
 
 public:
 	void ExecuteUbergraph_w_button_simple_base_large(int32 EntryPoint);

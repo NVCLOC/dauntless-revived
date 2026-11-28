@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aarmour_part_base_bp_C::ExecuteUbergraph_armour_part_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "ExecuteUbergraph_armour_part_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "armour_part_base_bp_C", "ExecuteUbergraph_armour_part_base_bp", FuncInfo);
 
 	Params::armour_part_base_bp_C_ExecuteUbergraph_armour_part_base_bp Parms{};
 
@@ -43,10 +41,8 @@ void Aarmour_part_base_bp_C::ExecuteUbergraph_armour_part_base_bp(int32 EntryPoi
 
 void Aarmour_part_base_bp_C::OnOwnerHiddenInGame(bool bNewHidden)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnOwnerHiddenInGame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOwnerHiddenInGame", FnName));
 
 	Params::armour_part_base_bp_C_OnOwnerHiddenInGame Parms{};
 
@@ -61,10 +57,8 @@ void Aarmour_part_base_bp_C::OnOwnerHiddenInGame(bool bNewHidden)
 
 void Aarmour_part_base_bp_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "ReceiveGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Aarmour_part_base_bp_C::ReceiveGameplayStart()
 
 void Aarmour_part_base_bp_C::SetSwitch(EAkResult Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "SetSwitch");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSwitch", FnName));
 
 	Params::armour_part_base_bp_C_SetSwitch Parms{};
 
@@ -95,10 +87,8 @@ void Aarmour_part_base_bp_C::SetSwitch(EAkResult Result)
 
 void Aarmour_part_base_bp_C::ArmourHidingSetup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "ArmourHidingSetup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ArmourHidingSetup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Aarmour_part_base_bp_C::ArmourHidingSetup()
 
 void Aarmour_part_base_bp_C::SetSkinColourOnArmour(const struct FLinearColor& SkinValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "SetSkinColourOnArmour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSkinColourOnArmour", FnName));
 
 	Params::armour_part_base_bp_C_SetSkinColourOnArmour Parms{};
 
@@ -129,10 +117,8 @@ void Aarmour_part_base_bp_C::SetSkinColourOnArmour(const struct FLinearColor& Sk
 
 void Aarmour_part_base_bp_C::FinishEquippingOnChild()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "FinishEquippingOnChild");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FinishEquippingOnChild", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -143,10 +129,8 @@ void Aarmour_part_base_bp_C::FinishEquippingOnChild()
 
 void Aarmour_part_base_bp_C::OwnershipTestAndContinue()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OwnershipTestAndContinue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OwnershipTestAndContinue", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +143,8 @@ void Aarmour_part_base_bp_C::OwnershipTestAndContinue()
 
 void Aarmour_part_base_bp_C::OnActorSetHiddenInGame(bool bNewHidden)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnActorSetHiddenInGame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActorSetHiddenInGame", FnName));
 
 	Params::armour_part_base_bp_C_OnActorSetHiddenInGame Parms{};
 
@@ -177,10 +159,8 @@ void Aarmour_part_base_bp_C::OnActorSetHiddenInGame(bool bNewHidden)
 
 void Aarmour_part_base_bp_C::BPCallableOnDyeChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "BPCallableOnDyeChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BPCallableOnDyeChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,10 +171,8 @@ void Aarmour_part_base_bp_C::BPCallableOnDyeChanged()
 
 void Aarmour_part_base_bp_C::ReEquip()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "ReEquip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReEquip", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -205,10 +183,8 @@ void Aarmour_part_base_bp_C::ReEquip()
 
 void Aarmour_part_base_bp_C::BP_OnArmourUnEquipped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "BP_OnArmourUnEquipped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnArmourUnEquipped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -219,10 +195,8 @@ void Aarmour_part_base_bp_C::BP_OnArmourUnEquipped()
 
 void Aarmour_part_base_bp_C::BP_OnArmourEquipped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "BP_OnArmourEquipped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnArmourEquipped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -233,10 +207,8 @@ void Aarmour_part_base_bp_C::BP_OnArmourEquipped()
 
 void Aarmour_part_base_bp_C::OnDyeChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnDyeChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDyeChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -247,10 +219,8 @@ void Aarmour_part_base_bp_C::OnDyeChanged()
 
 void Aarmour_part_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -263,10 +233,8 @@ void Aarmour_part_base_bp_C::ReceiveBeginPlay()
 
 void Aarmour_part_base_bp_C::ToggleHideCustomFunction(bool Hide)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "ToggleHideCustomFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleHideCustomFunction", FnName));
 
 	Params::armour_part_base_bp_C_ToggleHideCustomFunction Parms{};
 
@@ -283,10 +251,8 @@ void Aarmour_part_base_bp_C::ToggleHideCustomFunction(bool Hide)
 
 void Aarmour_part_base_bp_C::OnLoaded_07C0AB984CB092CD3E0BD68597AB2F12(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnLoaded_07C0AB984CB092CD3E0BD68597AB2F12");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_07C0AB984CB092CD3E0BD68597AB2F12", FnName));
 
 	Params::armour_part_base_bp_C_OnLoaded_07C0AB984CB092CD3E0BD68597AB2F12 Parms{};
 
@@ -303,10 +269,8 @@ void Aarmour_part_base_bp_C::OnLoaded_07C0AB984CB092CD3E0BD68597AB2F12(class UOb
 
 void Aarmour_part_base_bp_C::OnLoaded_DBCD5D7344AC19ACE5DC17A3C1C7C6BD(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnLoaded_DBCD5D7344AC19ACE5DC17A3C1C7C6BD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_DBCD5D7344AC19ACE5DC17A3C1C7C6BD", FnName));
 
 	Params::armour_part_base_bp_C_OnLoaded_DBCD5D7344AC19ACE5DC17A3C1C7C6BD Parms{};
 
@@ -323,10 +287,8 @@ void Aarmour_part_base_bp_C::OnLoaded_DBCD5D7344AC19ACE5DC17A3C1C7C6BD(class UOb
 
 void Aarmour_part_base_bp_C::OnLoaded_5CCE3A7044037B5E761C79998C284C3F(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnLoaded_5CCE3A7044037B5E761C79998C284C3F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_5CCE3A7044037B5E761C79998C284C3F", FnName));
 
 	Params::armour_part_base_bp_C_OnLoaded_5CCE3A7044037B5E761C79998C284C3F Parms{};
 
@@ -343,10 +305,8 @@ void Aarmour_part_base_bp_C::OnLoaded_5CCE3A7044037B5E761C79998C284C3F(class UCl
 
 void Aarmour_part_base_bp_C::OnLoaded_31E8B31D43F9FD6FC672D0B57CDE49FA(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnLoaded_31E8B31D43F9FD6FC672D0B57CDE49FA");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_31E8B31D43F9FD6FC672D0B57CDE49FA", FnName));
 
 	Params::armour_part_base_bp_C_OnLoaded_31E8B31D43F9FD6FC672D0B57CDE49FA Parms{};
 
@@ -363,10 +323,8 @@ void Aarmour_part_base_bp_C::OnLoaded_31E8B31D43F9FD6FC672D0B57CDE49FA(class UOb
 
 void Aarmour_part_base_bp_C::OnLoaded_8248FCA04F75F1D938D2C481D657897A(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnLoaded_8248FCA04F75F1D938D2C481D657897A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_8248FCA04F75F1D938D2C481D657897A", FnName));
 
 	Params::armour_part_base_bp_C_OnLoaded_8248FCA04F75F1D938D2C481D657897A Parms{};
 
@@ -383,10 +341,8 @@ void Aarmour_part_base_bp_C::OnLoaded_8248FCA04F75F1D938D2C481D657897A(class UOb
 
 void Aarmour_part_base_bp_C::OnLoaded_D85D8FAD413751E53FDC23AF10FE54B5(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnLoaded_D85D8FAD413751E53FDC23AF10FE54B5");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_D85D8FAD413751E53FDC23AF10FE54B5", FnName));
 
 	Params::armour_part_base_bp_C_OnLoaded_D85D8FAD413751E53FDC23AF10FE54B5 Parms{};
 
@@ -403,10 +359,8 @@ void Aarmour_part_base_bp_C::OnLoaded_D85D8FAD413751E53FDC23AF10FE54B5(class UOb
 
 void Aarmour_part_base_bp_C::OnLoaded_574EFF0C41E058D1635965A61AB667E6(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnLoaded_574EFF0C41E058D1635965A61AB667E6");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_574EFF0C41E058D1635965A61AB667E6", FnName));
 
 	Params::armour_part_base_bp_C_OnLoaded_574EFF0C41E058D1635965A61AB667E6 Parms{};
 
@@ -423,10 +377,8 @@ void Aarmour_part_base_bp_C::OnLoaded_574EFF0C41E058D1635965A61AB667E6(class UOb
 
 void Aarmour_part_base_bp_C::OnLoaded_378134254CA67BC28732379C25907FC6(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnLoaded_378134254CA67BC28732379C25907FC6");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_378134254CA67BC28732379C25907FC6", FnName));
 
 	Params::armour_part_base_bp_C_OnLoaded_378134254CA67BC28732379C25907FC6 Parms{};
 
@@ -443,10 +395,8 @@ void Aarmour_part_base_bp_C::OnLoaded_378134254CA67BC28732379C25907FC6(class UOb
 
 void Aarmour_part_base_bp_C::OnLoaded_267A00A8405FB467C655939B65E5F88D(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnLoaded_267A00A8405FB467C655939B65E5F88D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B65E5F88D", FnName));
 
 	Params::armour_part_base_bp_C_OnLoaded_267A00A8405FB467C655939B65E5F88D Parms{};
 
@@ -463,10 +413,8 @@ void Aarmour_part_base_bp_C::OnLoaded_267A00A8405FB467C655939B65E5F88D(class UOb
 
 void Aarmour_part_base_bp_C::GetHairSlotComponent(class USkeletalMeshComponent** HairSlotComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetHairSlotComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHairSlotComponent", FnName));
 
 	Params::armour_part_base_bp_C_GetHairSlotComponent Parms{};
 
@@ -484,10 +432,8 @@ void Aarmour_part_base_bp_C::GetHairSlotComponent(class USkeletalMeshComponent**
 
 void Aarmour_part_base_bp_C::GetBodyType(ECharacterBodyType* BodyType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetBodyType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBodyType", FnName));
 
 	Params::armour_part_base_bp_C_GetBodyType Parms{};
 
@@ -505,10 +451,8 @@ void Aarmour_part_base_bp_C::GetBodyType(ECharacterBodyType* BodyType)
 
 void Aarmour_part_base_bp_C::GetWeaponMesh(class USkeletalMeshComponent** Mesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetWeaponMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponMesh", FnName));
 
 	Params::armour_part_base_bp_C_GetWeaponMesh Parms{};
 
@@ -526,10 +470,8 @@ void Aarmour_part_base_bp_C::GetWeaponMesh(class USkeletalMeshComponent** Mesh)
 
 void Aarmour_part_base_bp_C::GetSkeletalMeshComponent(class USkeletalMeshComponent** SkeletalMeshComp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetSkeletalMeshComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSkeletalMeshComponent", FnName));
 
 	Params::armour_part_base_bp_C_GetSkeletalMeshComponent Parms{};
 
@@ -547,10 +489,8 @@ void Aarmour_part_base_bp_C::GetSkeletalMeshComponent(class USkeletalMeshCompone
 
 void Aarmour_part_base_bp_C::GetFollowCamera(class UCameraComponent** FollowCamera)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetFollowCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFollowCamera", FnName));
 
 	Params::armour_part_base_bp_C_GetFollowCamera Parms{};
 
@@ -568,10 +508,8 @@ void Aarmour_part_base_bp_C::GetFollowCamera(class UCameraComponent** FollowCame
 
 void Aarmour_part_base_bp_C::GetIsDying(bool* IsDying)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetIsDying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsDying", FnName));
 
 	Params::armour_part_base_bp_C_GetIsDying Parms{};
 
@@ -589,10 +527,8 @@ void Aarmour_part_base_bp_C::GetIsDying(bool* IsDying)
 
 void Aarmour_part_base_bp_C::GetBleedOutState(bool* BleedoutState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetBleedOutState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedOutState", FnName));
 
 	Params::armour_part_base_bp_C_GetBleedOutState Parms{};
 
@@ -610,10 +546,8 @@ void Aarmour_part_base_bp_C::GetBleedOutState(bool* BleedoutState)
 
 void Aarmour_part_base_bp_C::GetReviveHealthThreshold(float* ReviveHealthThreshold)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetReviveHealthThreshold");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetReviveHealthThreshold", FnName));
 
 	Params::armour_part_base_bp_C_GetReviveHealthThreshold Parms{};
 
@@ -631,10 +565,8 @@ void Aarmour_part_base_bp_C::GetReviveHealthThreshold(float* ReviveHealthThresho
 
 void Aarmour_part_base_bp_C::GetCurrentHealth(float* CurrentHealth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetCurrentHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentHealth", FnName));
 
 	Params::armour_part_base_bp_C_GetCurrentHealth Parms{};
 
@@ -652,10 +584,8 @@ void Aarmour_part_base_bp_C::GetCurrentHealth(float* CurrentHealth)
 
 void Aarmour_part_base_bp_C::GetNamePlate(class UWidgetComponent** Nameplate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetNamePlate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNamePlate", FnName));
 
 	Params::armour_part_base_bp_C_GetNamePlate Parms{};
 
@@ -673,10 +603,8 @@ void Aarmour_part_base_bp_C::GetNamePlate(class UWidgetComponent** Nameplate)
 
 void Aarmour_part_base_bp_C::GetBleedOutTimer(struct FTimerHandle* BleedOutTImer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetBleedOutTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedOutTimer", FnName));
 
 	Params::armour_part_base_bp_C_GetBleedOutTimer Parms{};
 
@@ -688,16 +616,14 @@ void Aarmour_part_base_bp_C::GetBleedOutTimer(struct FTimerHandle* BleedOutTImer
 
 
 // Function armour_part_base_bp.armour_part_base_bp_C.GatherStringDataInterface
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FAppearanceStringData>*   AssetData                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FAppearanceStringData>*   AssetData                                              (Parm, OutParm, ZeroConstructor)
 
 void Aarmour_part_base_bp_C::GatherStringDataInterface(TArray<struct FAppearanceStringData>* AssetData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GatherStringDataInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GatherStringDataInterface", FnName));
 
 	Params::armour_part_base_bp_C_GatherStringDataInterface Parms{};
 
@@ -715,10 +641,8 @@ void Aarmour_part_base_bp_C::GatherStringDataInterface(TArray<struct FAppearance
 
 void Aarmour_part_base_bp_C::GetClientUsedMouse(bool* ClientUsedMouse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetClientUsedMouse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClientUsedMouse", FnName));
 
 	Params::armour_part_base_bp_C_GetClientUsedMouse Parms{};
 
@@ -736,10 +660,8 @@ void Aarmour_part_base_bp_C::GetClientUsedMouse(bool* ClientUsedMouse)
 
 void Aarmour_part_base_bp_C::GetClientUsedGamePad(bool* ClientUsedGamePad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetClientUsedGamePad");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClientUsedGamePad", FnName));
 
 	Params::armour_part_base_bp_C_GetClientUsedGamePad Parms{};
 
@@ -758,10 +680,8 @@ void Aarmour_part_base_bp_C::GetClientUsedGamePad(bool* ClientUsedGamePad)
 
 void Aarmour_part_base_bp_C::GetPlayerStats(float* Current_Health, float* Current_Stamina)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetPlayerStats");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerStats", FnName));
 
 	Params::armour_part_base_bp_C_GetPlayerStats Parms{};
 
@@ -782,10 +702,8 @@ void Aarmour_part_base_bp_C::GetPlayerStats(float* Current_Health, float* Curren
 
 void Aarmour_part_base_bp_C::GetIsInCity(bool* Is_In_City)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetIsInCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInCity", FnName));
 
 	Params::armour_part_base_bp_C_GetIsInCity Parms{};
 
@@ -803,10 +721,8 @@ void Aarmour_part_base_bp_C::GetIsInCity(bool* Is_In_City)
 
 void Aarmour_part_base_bp_C::GetIsSheathed(bool* Weapon_Sheathed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetIsSheathed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsSheathed", FnName));
 
 	Params::armour_part_base_bp_C_GetIsSheathed Parms{};
 
@@ -824,10 +740,8 @@ void Aarmour_part_base_bp_C::GetIsSheathed(bool* Weapon_Sheathed)
 
 void Aarmour_part_base_bp_C::GetIsInStaminaThresholdRecoveryPeriod(bool* Is_in_stamina_threshold_recovery_period_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetIsInStaminaThresholdRecoveryPeriod");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInStaminaThresholdRecoveryPeriod", FnName));
 
 	Params::armour_part_base_bp_C_GetIsInStaminaThresholdRecoveryPeriod Parms{};
 
@@ -845,10 +759,8 @@ void Aarmour_part_base_bp_C::GetIsInStaminaThresholdRecoveryPeriod(bool* Is_in_s
 
 void Aarmour_part_base_bp_C::GetIsInSlowChargeState(bool* Is_slow_charging_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetIsInSlowChargeState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInSlowChargeState", FnName));
 
 	Params::armour_part_base_bp_C_GetIsInSlowChargeState Parms{};
 
@@ -866,10 +778,8 @@ void Aarmour_part_base_bp_C::GetIsInSlowChargeState(bool* Is_slow_charging_)
 
 void Aarmour_part_base_bp_C::GetIsFalling(bool* Is_Falling_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetIsFalling");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsFalling", FnName));
 
 	Params::armour_part_base_bp_C_GetIsFalling Parms{};
 
@@ -887,10 +797,8 @@ void Aarmour_part_base_bp_C::GetIsFalling(bool* Is_Falling_)
 
 void Aarmour_part_base_bp_C::OnGameModeStartEvent(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnGameModeStartEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameModeStartEvent", FnName));
 
 	Params::armour_part_base_bp_C_OnGameModeStartEvent Parms{};
 
@@ -910,10 +818,8 @@ void Aarmour_part_base_bp_C::OnGameModeStartEvent(bool* Success)
 
 void Aarmour_part_base_bp_C::ConsumeStamina(float StaminaCost, bool RestrictedByStaminaAmount_, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "ConsumeStamina");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConsumeStamina", FnName));
 
 	Params::armour_part_base_bp_C_ConsumeStamina Parms{};
 
@@ -934,10 +840,8 @@ void Aarmour_part_base_bp_C::ConsumeStamina(float StaminaCost, bool RestrictedBy
 
 void Aarmour_part_base_bp_C::GetIsJumping(bool* Is_Jumping_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetIsJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsJumping", FnName));
 
 	Params::armour_part_base_bp_C_GetIsJumping Parms{};
 
@@ -949,14 +853,12 @@ void Aarmour_part_base_bp_C::GetIsJumping(bool* Is_Jumping_)
 
 
 // Function armour_part_base_bp.armour_part_base_bp_C.ResetSkinHiding
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Aarmour_part_base_bp_C::ResetSkinHiding()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "ResetSkinHiding");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetSkinHiding", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -970,10 +872,8 @@ void Aarmour_part_base_bp_C::ResetSkinHiding()
 
 void Aarmour_part_base_bp_C::SetTierAttributes(class UMaterialInterface* Material_interface, int32 Array_Index)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "SetTierAttributes");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTierAttributes", FnName));
 
 	Params::armour_part_base_bp_C_SetTierAttributes Parms{};
 
@@ -989,10 +889,8 @@ void Aarmour_part_base_bp_C::SetTierAttributes(class UMaterialInterface* Materia
 
 void Aarmour_part_base_bp_C::SetSecondaryMotionProperties()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "SetSecondaryMotionProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSecondaryMotionProperties", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1006,10 +904,8 @@ void Aarmour_part_base_bp_C::SetSecondaryMotionProperties()
 
 void Aarmour_part_base_bp_C::OnOwnerHidden(bool Hidden, bool* OutHidden)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OnOwnerHidden");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOwnerHidden", FnName));
 
 	Params::armour_part_base_bp_C_OnOwnerHidden Parms{};
 
@@ -1031,10 +927,8 @@ void Aarmour_part_base_bp_C::OnOwnerHidden(bool Hidden, bool* OutHidden)
 
 bool Aarmour_part_base_bp_C::LookupResistanceTableRow(const class FName& RowName, struct FArmourResistanceTableData* OutResistanceTableRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "LookupResistanceTableRow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LookupResistanceTableRow", FnName));
 
 	Params::armour_part_base_bp_C_LookupResistanceTableRow Parms{};
 
@@ -1058,10 +952,8 @@ bool Aarmour_part_base_bp_C::LookupResistanceTableRow(const class FName& RowName
 
 bool Aarmour_part_base_bp_C::LookupSetItemTableRow(const class FName& RowName, struct FArmourSetItemResistanceTableData* OutResistanceTableRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "LookupSetItemTableRow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LookupSetItemTableRow", FnName));
 
 	Params::armour_part_base_bp_C_LookupSetItemTableRow Parms{};
 
@@ -1081,10 +973,8 @@ bool Aarmour_part_base_bp_C::LookupSetItemTableRow(const class FName& RowName, s
 
 void Aarmour_part_base_bp_C::RunCustomOnEquipFunction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "RunCustomOnEquipFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunCustomOnEquipFunction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1095,10 +985,8 @@ void Aarmour_part_base_bp_C::RunCustomOnEquipFunction()
 
 void Aarmour_part_base_bp_C::RunCustomOnUnequipFunction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "RunCustomOnUnequipFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunCustomOnUnequipFunction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1112,10 +1000,8 @@ void Aarmour_part_base_bp_C::RunCustomOnUnequipFunction()
 
 void Aarmour_part_base_bp_C::GetArmourFromOwnerByType(EArmorType ArmourType_0, class AArchonArmor** AsArchon_Character)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetArmourFromOwnerByType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetArmourFromOwnerByType", FnName));
 
 	Params::armour_part_base_bp_C_GetArmourFromOwnerByType Parms{};
 
@@ -1129,14 +1015,12 @@ void Aarmour_part_base_bp_C::GetArmourFromOwnerByType(EArmorType ArmourType_0, c
 
 
 // Function armour_part_base_bp.armour_part_base_bp_C.SetDyeSheens
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Aarmour_part_base_bp_C::SetDyeSheens()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "SetDyeSheens");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDyeSheens", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1152,10 +1036,8 @@ void Aarmour_part_base_bp_C::SetDyeSheens()
 
 void Aarmour_part_base_bp_C::GetArmourHidingProperties(bool IsDriver, class FName* DriverDisplayName, class FName* DrivenDisplayName, struct FArmourHidingSettings* NewArmourHidingStruct)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetArmourHidingProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetArmourHidingProperties", FnName));
 
 	Params::armour_part_base_bp_C_GetArmourHidingProperties Parms{};
 
@@ -1179,10 +1061,8 @@ void Aarmour_part_base_bp_C::GetArmourHidingProperties(bool IsDriver, class FNam
 
 void Aarmour_part_base_bp_C::RunCustomDyeChangedFunction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "RunCustomDyeChangedFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunCustomDyeChangedFunction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1193,16 +1073,14 @@ void Aarmour_part_base_bp_C::RunCustomDyeChangedFunction()
 // Parameters:
 // float                                   Left_Arm_Hiding_Height_Setting                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Right_Arm_Hiding_Height_Setting                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TMap<ECharacterBodyType, struct FChestSleeveShrinkSettings>&Hiding_Height___Shrink_Settings_New                    (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<ECharacterBodyType, struct FChestSleeveShrinkSettings>&Hiding_Height___Shrink_Settings_New                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // float*                                  Left_Arm_Shrink_Depth_Setting                          (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  Right_Arm_Shrink_Depth_Setting                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Aarmour_part_base_bp_C::GetArmourHidingShrinkBounds(float Left_Arm_Hiding_Height_Setting, float Right_Arm_Hiding_Height_Setting, const TMap<ECharacterBodyType, struct FChestSleeveShrinkSettings>& Hiding_Height___Shrink_Settings_New, float* Left_Arm_Shrink_Depth_Setting, float* Right_Arm_Shrink_Depth_Setting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetArmourHidingShrinkBounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetArmourHidingShrinkBounds", FnName));
 
 	Params::armour_part_base_bp_C_GetArmourHidingShrinkBounds Parms{};
 
@@ -1232,10 +1110,8 @@ void Aarmour_part_base_bp_C::GetArmourHidingShrinkBounds(float Left_Arm_Hiding_H
 
 void Aarmour_part_base_bp_C::GetArmourHidingOverrideSettings(class FName ArmourHidingDriven, float* LeftArmShrinkHeight, float* LeftSleeveShrinkDepth, float* RightArmShrinkHeight, float* RightSleeveShrinkDepth, bool* UseOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetArmourHidingOverrideSettings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetArmourHidingOverrideSettings", FnName));
 
 	Params::armour_part_base_bp_C_GetArmourHidingOverrideSettings Parms{};
 
@@ -1263,8 +1139,8 @@ void Aarmour_part_base_bp_C::GetArmourHidingOverrideSettings(class FName ArmourH
 // Function armour_part_base_bp.armour_part_base_bp_C.SetArmourHidingParameters
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fah_body_types_struct>&   Arms_Parameters__From_Driver_                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct Fah_body_types_struct>&   Legs_Parameters__From_Driver_                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fah_body_types_struct>&   Arms_Parameters__From_Driver_                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct Fah_body_types_struct>&   Legs_Parameters__From_Driver_                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float*                                  LeftArmHidingHeight                                    (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  LeftArmShrinkHeight                                    (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  RightArmHidingHeight                                   (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1278,10 +1154,8 @@ void Aarmour_part_base_bp_C::GetArmourHidingOverrideSettings(class FName ArmourH
 
 void Aarmour_part_base_bp_C::SetArmourHidingParameters(TArray<struct Fah_body_types_struct>& Arms_Parameters__From_Driver_, TArray<struct Fah_body_types_struct>& Legs_Parameters__From_Driver_, float* LeftArmHidingHeight, float* LeftArmShrinkHeight, float* RightArmHidingHeight, float* RightArmShrinkHeight, float* WaistHidingHeight, float* WaistShrinkHeight, float* LeftLegHidingHeight, float* LeftLegShrinkHeight, float* RightLegHidingHeight, float* RightLegShrinkHeight)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "SetArmourHidingParameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetArmourHidingParameters", FnName));
 
 	Params::armour_part_base_bp_C_SetArmourHidingParameters Parms{};
 
@@ -1330,10 +1204,8 @@ void Aarmour_part_base_bp_C::SetArmourHidingParameters(TArray<struct Fah_body_ty
 
 void Aarmour_part_base_bp_C::GetArmourInformationFromCatalog()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetArmourInformationFromCatalog");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetArmourInformationFromCatalog", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1349,10 +1221,8 @@ void Aarmour_part_base_bp_C::GetArmourInformationFromCatalog()
 
 void Aarmour_part_base_bp_C::GetPresentationInfo(ECharacterBodyType BodyType, const class FString& ItemId_0, TSoftObjectPtr<class USkeletalMesh>* SkeletalMesh, struct FVector* DisplayOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetPresentationInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPresentationInfo", FnName));
 
 	Params::armour_part_base_bp_C_GetPresentationInfo Parms{};
 
@@ -1376,10 +1246,8 @@ void Aarmour_part_base_bp_C::GetPresentationInfo(ECharacterBodyType BodyType, co
 
 void Aarmour_part_base_bp_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetDefaultSecondaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultSecondaryDye", FnName));
 
 	Params::armour_part_base_bp_C_GetDefaultSecondaryDye Parms{};
 
@@ -1397,10 +1265,8 @@ void Aarmour_part_base_bp_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 
 void Aarmour_part_base_bp_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetDefaultPrimaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultPrimaryDye", FnName));
 
 	Params::armour_part_base_bp_C_GetDefaultPrimaryDye Parms{};
 
@@ -1414,7 +1280,7 @@ void Aarmour_part_base_bp_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 // Function armour_part_base_bp.armour_part_base_bp_C.HideSkinUnderArmor
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UTexture2D*                       CutMask_0                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // EArmorType                              ArmourType_0                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Aarmour_part_base_bp_C*           ArmourPart                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1423,10 +1289,8 @@ void Aarmour_part_base_bp_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 
 void Aarmour_part_base_bp_C::HideSkinUnderArmor(TArray<class UMaterialInstanceDynamic*>& SkinDynamicMats, class UTexture2D* CutMask_0, EArmorType ArmourType_0, class Aarmour_part_base_bp_C* ArmourPart, class USkeletalMesh* SkinMesh, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "HideSkinUnderArmor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideSkinUnderArmor", FnName));
 
 	Params::armour_part_base_bp_C_HideSkinUnderArmor Parms{};
 
@@ -1452,10 +1316,8 @@ void Aarmour_part_base_bp_C::HideSkinUnderArmor(TArray<class UMaterialInstanceDy
 
 class USkeletalMeshComponent* Aarmour_part_base_bp_C::GetPrimarySkeletalMeshComponent() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "GetPrimarySkeletalMeshComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPrimarySkeletalMeshComponent", FnName));
 
 	Params::armour_part_base_bp_C_GetPrimarySkeletalMeshComponent Parms{};
 
@@ -1472,10 +1334,8 @@ class USkeletalMeshComponent* Aarmour_part_base_bp_C::GetPrimarySkeletalMeshComp
 
 bool Aarmour_part_base_bp_C::HasFinishedLoading() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "HasFinishedLoading");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasFinishedLoading", FnName));
 
 	Params::armour_part_base_bp_C_HasFinishedLoading Parms{};
 
@@ -1490,10 +1350,8 @@ bool Aarmour_part_base_bp_C::HasFinishedLoading() const
 
 void Aarmour_part_base_bp_C::OutputDebugInformation() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_base_bp_C", "OutputDebugInformation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OutputDebugInformation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

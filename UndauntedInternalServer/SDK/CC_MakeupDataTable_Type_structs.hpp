@@ -21,7 +21,7 @@ public:
 	class FText                                   SliderLabel_6_91D597394D15F311592A34AF973A31C3;    // 0x0000(0x0018)(Edit, BlueprintVisible)
 	float                                         TextureU_31_3EB523FD455003989C566BB5DFC9004B;      // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TextureV_33_144DFA8B45BC9F7834CCD2864445C0C5;      // 0x001C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FString>                         Entitlements_37_74C7CC344A4D66365C1304B138403D40;  // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FString>                         Entitlements_37_74C7CC344A4D66365C1304B138403D40;  // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	TSoftObjectPtr<class UTexture2D>              Diffuse_58_C966D0614C3F059D9F9A31903DB7942A;       // 0x0030(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	TSoftObjectPtr<class UTexture2D>              Normal_59_E82CAD044ABE6DD4522BB8A670A72E49;        // 0x0058(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	TSoftObjectPtr<class UTexture2D>              SRO_60_0C6A939F47D087CE1F8E3E800719B88F;           // 0x0080(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)

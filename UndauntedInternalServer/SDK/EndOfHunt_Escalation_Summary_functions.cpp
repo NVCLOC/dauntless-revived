@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UEndOfHunt_Escalation_Summary_C::ExecuteUbergraph_EndOfHunt_Escalation_Summary(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Escalation_Summary_C", "ExecuteUbergraph_EndOfHunt_Escalation_Summary");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "EndOfHunt_Escalation_Summary_C", "ExecuteUbergraph_EndOfHunt_Escalation_Summary", FuncInfo);
 
 	Params::EndOfHunt_Escalation_Summary_C_ExecuteUbergraph_EndOfHunt_Escalation_Summary Parms{};
 
@@ -41,10 +39,8 @@ void UEndOfHunt_Escalation_Summary_C::ExecuteUbergraph_EndOfHunt_Escalation_Summ
 
 void UEndOfHunt_Escalation_Summary_C::ShowScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Escalation_Summary_C", "ShowScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void UEndOfHunt_Escalation_Summary_C::ShowScreen()
 
 void UEndOfHunt_Escalation_Summary_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Escalation_Summary_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::EndOfHunt_Escalation_Summary_C_PreConstruct Parms{};
 
@@ -75,10 +69,8 @@ void UEndOfHunt_Escalation_Summary_C::PreConstruct(bool IsDesignTime)
 
 void UEndOfHunt_Escalation_Summary_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Escalation_Summary_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,10 +85,8 @@ void UEndOfHunt_Escalation_Summary_C::Construct()
 
 struct FEventReply UEndOfHunt_Escalation_Summary_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Escalation_Summary_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::EndOfHunt_Escalation_Summary_C_OnKeyDown Parms{};
 
@@ -116,10 +106,8 @@ struct FEventReply UEndOfHunt_Escalation_Summary_C::OnKeyDown(const struct FGeom
 
 class UWidget* UEndOfHunt_Escalation_Summary_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Escalation_Summary_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::EndOfHunt_Escalation_Summary_C_GetDefaultFocusedWidget Parms{};
 

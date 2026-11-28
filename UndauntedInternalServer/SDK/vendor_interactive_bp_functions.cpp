@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Avendor_interactive_bp_C::ExecuteUbergraph_vendor_interactive_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "ExecuteUbergraph_vendor_interactive_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "vendor_interactive_bp_C", "ExecuteUbergraph_vendor_interactive_bp", FuncInfo);
 
 	Params::vendor_interactive_bp_C_ExecuteUbergraph_vendor_interactive_bp Parms{};
 
@@ -43,10 +41,8 @@ void Avendor_interactive_bp_C::ExecuteUbergraph_vendor_interactive_bp(int32 Entr
 
 void Avendor_interactive_bp_C::Refresh_Quest_Indicator_With_Status(EMarkerQuestStatus QuestStatus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Refresh Quest Indicator With Status");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Quest Indicator With Status", FnName));
 
 	Params::vendor_interactive_bp_C_Refresh_Quest_Indicator_With_Status Parms{};
 
@@ -63,10 +59,8 @@ void Avendor_interactive_bp_C::Refresh_Quest_Indicator_With_Status(EMarkerQuestS
 
 void Avendor_interactive_bp_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::vendor_interactive_bp_C_ReceiveEndPlay Parms{};
 
@@ -81,10 +75,8 @@ void Avendor_interactive_bp_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void Avendor_interactive_bp_C::UpdateCameraForAspect()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "UpdateCameraForAspect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCameraForAspect", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Avendor_interactive_bp_C::UpdateCameraForAspect()
 
 void Avendor_interactive_bp_C::OnConditionalMarkerEvaluated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "OnConditionalMarkerEvaluated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnConditionalMarkerEvaluated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,32 +99,10 @@ void Avendor_interactive_bp_C::OnConditionalMarkerEvaluated()
 
 void Avendor_interactive_bp_C::Setup_Conditional_Markers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Setup Conditional Markers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Conditional Markers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vendor_interactive_bp.vendor_interactive_bp_C.OnUserCompletedInteraction
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UArchonInteractionUserComponent*  User                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Avendor_interactive_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "OnUserCompletedInteraction");
-
-	Params::vendor_interactive_bp_C_OnUserCompletedInteraction Parms{};
-
-	Parms.User = User;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -145,10 +113,8 @@ void Avendor_interactive_bp_C::OnUserCompletedInteraction(class UArchonInteracti
 
 void Avendor_interactive_bp_C::K2_OnBecomeViewTarget(class APlayerController* PC)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "K2_OnBecomeViewTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnBecomeViewTarget", FnName));
 
 	Params::vendor_interactive_bp_C_K2_OnBecomeViewTarget Parms{};
 
@@ -163,24 +129,8 @@ void Avendor_interactive_bp_C::K2_OnBecomeViewTarget(class APlayerController* PC
 
 void Avendor_interactive_bp_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "ReceiveGameplayStart");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vendor_interactive_bp.vendor_interactive_bp_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void Avendor_interactive_bp_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,10 +141,8 @@ void Avendor_interactive_bp_C::ReceiveBeginPlay()
 
 void Avendor_interactive_bp_C::StateTrigger()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "StateTrigger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StateTrigger", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -205,10 +153,8 @@ void Avendor_interactive_bp_C::StateTrigger()
 
 void Avendor_interactive_bp_C::OnMenuClosed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "OnMenuClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMenuClosed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -221,10 +167,8 @@ void Avendor_interactive_bp_C::OnMenuClosed()
 
 void Avendor_interactive_bp_C::ExecutePayload(class APawn* SuccessfulInteractor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "ExecutePayload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExecutePayload", FnName));
 
 	Params::vendor_interactive_bp_C_ExecutePayload Parms{};
 
@@ -239,10 +183,8 @@ void Avendor_interactive_bp_C::ExecutePayload(class APawn* SuccessfulInteractor)
 
 void Avendor_interactive_bp_C::OnQuestSystemReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "OnQuestSystemReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnQuestSystemReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -253,17 +195,15 @@ void Avendor_interactive_bp_C::OnQuestSystemReady()
 
 void Avendor_interactive_bp_C::Refresh_Quest_Indicator()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Refresh Quest Indicator");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Quest Indicator", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function vendor_interactive_bp.vendor_interactive_bp_C.Vendor Has Redeemable Quests
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool*                                   Redeemable_Quests_Found                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // bool*                                   No_Main_Quests_Found                                   (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -271,10 +211,8 @@ void Avendor_interactive_bp_C::Refresh_Quest_Indicator()
 
 void Avendor_interactive_bp_C::Vendor_Has_Redeemable_Quests(bool* Redeemable_Quests_Found, bool* No_Main_Quests_Found, bool* Introductory_Quest_Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Vendor Has Redeemable Quests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Vendor Has Redeemable Quests", FnName));
 
 	Params::vendor_interactive_bp_C_Vendor_Has_Redeemable_Quests Parms{};
 
@@ -292,17 +230,15 @@ void Avendor_interactive_bp_C::Vendor_Has_Redeemable_Quests(bool* Redeemable_Que
 
 
 // Function vendor_interactive_bp.vendor_interactive_bp_C.Vendor Has Available Quests
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool*                                   Available_Quests_Found                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // bool*                                   No_Main_Quests_Found                                   (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Avendor_interactive_bp_C::Vendor_Has_Available_Quests(bool* Available_Quests_Found, bool* No_Main_Quests_Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Vendor Has Available Quests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Vendor Has Available Quests", FnName));
 
 	Params::vendor_interactive_bp_C_Vendor_Has_Available_Quests Parms{};
 
@@ -317,14 +253,12 @@ void Avendor_interactive_bp_C::Vendor_Has_Available_Quests(bool* Available_Quest
 
 
 // Function vendor_interactive_bp.vendor_interactive_bp_C.SetupVendorMesh
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Avendor_interactive_bp_C::SetupVendorMesh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "SetupVendorMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupVendorMesh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -335,10 +269,8 @@ void Avendor_interactive_bp_C::SetupVendorMesh()
 
 void Avendor_interactive_bp_C::DisplayStore()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "DisplayStore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisplayStore", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -351,10 +283,8 @@ void Avendor_interactive_bp_C::DisplayStore()
 
 void Avendor_interactive_bp_C::RaiseInteractionwithSpeaker(class UObject* Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "RaiseInteractionwithSpeaker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RaiseInteractionwithSpeaker", FnName));
 
 	Params::vendor_interactive_bp_C_RaiseInteractionwithSpeaker Parms{};
 
@@ -369,10 +299,8 @@ void Avendor_interactive_bp_C::RaiseInteractionwithSpeaker(class UObject* Object
 
 void Avendor_interactive_bp_C::AssignVOTransformsTemporary()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "AssignVOTransformsTemporary");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AssignVOTransformsTemporary", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -387,10 +315,8 @@ void Avendor_interactive_bp_C::AssignVOTransformsTemporary()
 
 void Avendor_interactive_bp_C::Vendor_Has_Conditional_Marker(bool* bHasMarker, class UClass** Marker_0, bool* bHasHighPriority)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Vendor Has Conditional Marker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Vendor Has Conditional Marker", FnName));
 
 	Params::vendor_interactive_bp_C_Vendor_Has_Conditional_Marker Parms{};
 
@@ -408,16 +334,14 @@ void Avendor_interactive_bp_C::Vendor_Has_Conditional_Marker(bool* bHasMarker, c
 
 
 // Function vendor_interactive_bp.vendor_interactive_bp_C.UpdateNamePlateVisibility
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    ShouldShow                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Avendor_interactive_bp_C::UpdateNamePlateVisibility(bool ShouldShow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "UpdateNamePlateVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateNamePlateVisibility", FnName));
 
 	Params::vendor_interactive_bp_C_UpdateNamePlateVisibility Parms{};
 
@@ -435,10 +359,8 @@ void Avendor_interactive_bp_C::UpdateNamePlateVisibility(bool ShouldShow)
 
 bool Avendor_interactive_bp_C::IsNewMarker(class UClass* Marker_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "IsNewMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsNewMarker", FnName));
 
 	Params::vendor_interactive_bp_C_IsNewMarker Parms{};
 
@@ -455,28 +377,24 @@ bool Avendor_interactive_bp_C::IsNewMarker(class UClass* Marker_0)
 
 void Avendor_interactive_bp_C::TrySendQuestMarkerTelemetry()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "TrySendQuestMarkerTelemetry");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TrySendQuestMarkerTelemetry", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function vendor_interactive_bp.vendor_interactive_bp_C.GetVendorQuestIds
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    Redeemable                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // bool                                    Available                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class FString>                   ReturnValue                                            (Parm, OutParm, ReturnParm, HasGetValueTypeHash)
+// TArray<class FString>                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm)
 
 TArray<class FString> Avendor_interactive_bp_C::GetVendorQuestIds(bool Redeemable, bool Available)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "GetVendorQuestIds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVendorQuestIds", FnName));
 
 	Params::vendor_interactive_bp_C_GetVendorQuestIds Parms{};
 
@@ -497,10 +415,8 @@ TArray<class FString> Avendor_interactive_bp_C::GetVendorQuestIds(bool Redeemabl
 
 struct FJsonBPValue Avendor_interactive_bp_C::CreatePositionJSON(const struct FVector& Position)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "CreatePositionJSON");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreatePositionJSON", FnName));
 
 	Params::vendor_interactive_bp_C_CreatePositionJSON Parms{};
 
@@ -513,17 +429,15 @@ struct FJsonBPValue Avendor_interactive_bp_C::CreatePositionJSON(const struct FV
 
 
 // Function vendor_interactive_bp.vendor_interactive_bp_C.Vendor Has Accepted Quests
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool*                                   Accepted_Quests_Found                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // bool*                                   No_Main_Quests_Found                                   (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Avendor_interactive_bp_C::Vendor_Has_Accepted_Quests(bool* Accepted_Quests_Found, bool* No_Main_Quests_Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Vendor Has Accepted Quests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Vendor Has Accepted Quests", FnName));
 
 	Params::vendor_interactive_bp_C_Vendor_Has_Accepted_Quests Parms{};
 
@@ -544,10 +458,8 @@ void Avendor_interactive_bp_C::Vendor_Has_Accepted_Quests(bool* Accepted_Quests_
 
 void Avendor_interactive_bp_C::IsInteractable(bool* IsInteractable_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "IsInteractable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInteractable", FnName));
 
 	Params::vendor_interactive_bp_C_IsInteractable Parms{};
 
@@ -566,10 +478,8 @@ void Avendor_interactive_bp_C::IsInteractable(bool* IsInteractable_0)
 
 bool Avendor_interactive_bp_C::DidMarkerQuestStatusChange(EMarkerQuestStatus Status)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "DidMarkerQuestStatusChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DidMarkerQuestStatusChange", FnName));
 
 	Params::vendor_interactive_bp_C_DidMarkerQuestStatusChange Parms{};
 
@@ -588,10 +498,8 @@ bool Avendor_interactive_bp_C::DidMarkerQuestStatusChange(EMarkerQuestStatus Sta
 
 void Avendor_interactive_bp_C::CheckQuestSystem(bool* QuestDataValid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "CheckQuestSystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckQuestSystem", FnName));
 
 	Params::vendor_interactive_bp_C_CheckQuestSystem Parms{};
 
@@ -618,10 +526,8 @@ void Avendor_interactive_bp_C::CheckQuestSystem(bool* QuestDataValid)
 
 void Avendor_interactive_bp_C::EvaluateMarkerQuestStatus(bool bRedeemableQuest, bool bSideQuestRedeemable, bool bAvailableQuest, bool bSideQuestAvailable, bool bAcceptedQuest, bool bSideQuestAccepted, bool bIntroductoryQuest, bool bCraftableQuest, bool bSideQuestCraftable, EMarkerQuestStatus* QuestStatus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "EvaluateMarkerQuestStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateMarkerQuestStatus", FnName));
 
 	Params::vendor_interactive_bp_C_EvaluateMarkerQuestStatus Parms{};
 
@@ -653,10 +559,8 @@ void Avendor_interactive_bp_C::EvaluateMarkerQuestStatus(bool bRedeemableQuest, 
 
 void Avendor_interactive_bp_C::ShowVendorMarker(bool bHasConditionalMarker_0, class UClass* ConditionalMarker, bool bImportantConditionalMarker, EMarkerQuestStatus QuestStatus, bool* bIsShowingMarker)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "ShowVendorMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowVendorMarker", FnName));
 
 	Params::vendor_interactive_bp_C_ShowVendorMarker Parms{};
 
@@ -679,10 +583,8 @@ void Avendor_interactive_bp_C::ShowVendorMarker(bool bHasConditionalMarker_0, cl
 
 void Avendor_interactive_bp_C::GetVendorGreeting(class FText* VendorGreeting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "GetVendorGreeting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVendorGreeting", FnName));
 
 	Params::vendor_interactive_bp_C_GetVendorGreeting Parms{};
 
@@ -700,10 +602,8 @@ void Avendor_interactive_bp_C::GetVendorGreeting(class FText* VendorGreeting)
 
 bool Avendor_interactive_bp_C::Has_Available_Quests()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Has Available Quests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Has Available Quests", FnName));
 
 	Params::vendor_interactive_bp_C_Has_Available_Quests Parms{};
 
@@ -720,10 +620,8 @@ bool Avendor_interactive_bp_C::Has_Available_Quests()
 
 bool Avendor_interactive_bp_C::Has_Redeemable_Quests()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Has Redeemable Quests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Has Redeemable Quests", FnName));
 
 	Params::vendor_interactive_bp_C_Has_Redeemable_Quests Parms{};
 
@@ -740,10 +638,8 @@ bool Avendor_interactive_bp_C::Has_Redeemable_Quests()
 
 void Avendor_interactive_bp_C::Get_Quest_Button_Class(class UClass** Widget_Class)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Get Quest Button Class");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Quest Button Class", FnName));
 
 	Params::vendor_interactive_bp_C_Get_Quest_Button_Class Parms{};
 
@@ -761,10 +657,8 @@ void Avendor_interactive_bp_C::Get_Quest_Button_Class(class UClass** Widget_Clas
 
 void Avendor_interactive_bp_C::Get_Vendor_Title(class FText* Title)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Get Vendor Title");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Vendor Title", FnName));
 
 	Params::vendor_interactive_bp_C_Get_Vendor_Title Parms{};
 
@@ -782,10 +676,8 @@ void Avendor_interactive_bp_C::Get_Vendor_Title(class FText* Title)
 
 void Avendor_interactive_bp_C::Get_Speaker(class UArchonSpeaker** Speaker)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Get Speaker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Speaker", FnName));
 
 	Params::vendor_interactive_bp_C_Get_Speaker Parms{};
 
@@ -803,10 +695,8 @@ void Avendor_interactive_bp_C::Get_Speaker(class UArchonSpeaker** Speaker)
 
 void Avendor_interactive_bp_C::Get_Quest_Button_Label(class FText* Button_Label)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Get Quest Button Label");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Quest Button Label", FnName));
 
 	Params::vendor_interactive_bp_C_Get_Quest_Button_Label Parms{};
 
@@ -824,10 +714,8 @@ void Avendor_interactive_bp_C::Get_Quest_Button_Label(class FText* Button_Label)
 
 void Avendor_interactive_bp_C::Get_Crafting_Preview_Transform(struct FTransform* Transform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Get Crafting Preview Transform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Crafting Preview Transform", FnName));
 
 	Params::vendor_interactive_bp_C_Get_Crafting_Preview_Transform Parms{};
 
@@ -845,10 +733,8 @@ void Avendor_interactive_bp_C::Get_Crafting_Preview_Transform(struct FTransform*
 
 void Avendor_interactive_bp_C::Get_NPC_Camera_Component(class UCameraComponent** Camera)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Get NPC Camera Component");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get NPC Camera Component", FnName));
 
 	Params::vendor_interactive_bp_C_Get_NPC_Camera_Component Parms{};
 
@@ -866,10 +752,8 @@ void Avendor_interactive_bp_C::Get_NPC_Camera_Component(class UCameraComponent**
 
 void Avendor_interactive_bp_C::Get_Recipe_Tag(class FString* Tag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Get Recipe Tag");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Recipe Tag", FnName));
 
 	Params::vendor_interactive_bp_C_Get_Recipe_Tag Parms{};
 
@@ -887,10 +771,8 @@ void Avendor_interactive_bp_C::Get_Recipe_Tag(class FString* Tag)
 
 void Avendor_interactive_bp_C::Get_Vendor_Type_Label(class FText* Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Get Vendor Type Label");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Vendor Type Label", FnName));
 
 	Params::vendor_interactive_bp_C_Get_Vendor_Type_Label Parms{};
 
@@ -908,10 +790,8 @@ void Avendor_interactive_bp_C::Get_Vendor_Type_Label(class FText* Type)
 
 void Avendor_interactive_bp_C::Get_Vendor_Type(EquipmentVendor* Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Get Vendor Type");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Vendor Type", FnName));
 
 	Params::vendor_interactive_bp_C_Get_Vendor_Type Parms{};
 
@@ -929,10 +809,8 @@ void Avendor_interactive_bp_C::Get_Vendor_Type(EquipmentVendor* Type)
 
 void Avendor_interactive_bp_C::GetProgressTrackName(class FName* TrackName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "GetProgressTrackName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetProgressTrackName", FnName));
 
 	Params::vendor_interactive_bp_C_GetProgressTrackName Parms{};
 
@@ -950,10 +828,8 @@ void Avendor_interactive_bp_C::GetProgressTrackName(class FName* TrackName)
 
 void Avendor_interactive_bp_C::HasItemsToCraft(bool* IsUnlocked)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "HasItemsToCraft");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasItemsToCraft", FnName));
 
 	Params::vendor_interactive_bp_C_HasItemsToCraft Parms{};
 
@@ -971,10 +847,8 @@ void Avendor_interactive_bp_C::HasItemsToCraft(bool* IsUnlocked)
 
 void Avendor_interactive_bp_C::Get_Crafting_Location_Transform(struct FTransform* Transform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "Get Crafting Location Transform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Crafting Location Transform", FnName));
 
 	Params::vendor_interactive_bp_C_Get_Crafting_Location_Transform Parms{};
 
@@ -985,15 +859,43 @@ void Avendor_interactive_bp_C::Get_Crafting_Location_Transform(struct FTransform
 }
 
 
+// Function vendor_interactive_bp.vendor_interactive_bp_C.OnUserCompletedInteraction
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UArchonInteractionUserComponent*  User                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Avendor_interactive_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCompletedInteraction", FnName));
+
+	Params::vendor_interactive_bp_C_OnUserCompletedInteraction Parms{};
+
+	Parms.User = User;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function vendor_interactive_bp.vendor_interactive_bp_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void Avendor_interactive_bp_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function vendor_interactive_bp.vendor_interactive_bp_C.UserConstructionScript
 // (Event, Public, BlueprintCallable, BlueprintEvent)
 
 void Avendor_interactive_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1006,10 +908,8 @@ void Avendor_interactive_bp_C::UserConstructionScript()
 
 class UMarkerComponent* Avendor_interactive_bp_C::GetMarkerComponent() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vendor_interactive_bp_C", "GetMarkerComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerComponent", FnName));
 
 	Params::vendor_interactive_bp_C_GetMarkerComponent Parms{};
 

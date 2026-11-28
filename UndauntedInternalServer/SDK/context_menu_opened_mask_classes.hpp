@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass context_menu_opened_mask.context_menu_opened_mask_C
-// 0x0000 (0x0370 - 0x0370)
+// 0x0000 (0x0368 - 0x0368)
 class Ucontext_menu_opened_mask_C final : public UArchonMaskWidget
 {
 public:

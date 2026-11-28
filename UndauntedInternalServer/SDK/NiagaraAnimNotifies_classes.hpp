@@ -32,9 +32,6 @@ public:
 	uint8                                         Pad_8C[0x4];                                       // 0x008C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
-	class UFXSystemComponent* GetSpawnedEffect() const;
-
-public:
 	static class UClass* StaticClass()
 	{
 		STATIC_CLASS_IMPL("AnimNotify_PlayNiagaraEffect")

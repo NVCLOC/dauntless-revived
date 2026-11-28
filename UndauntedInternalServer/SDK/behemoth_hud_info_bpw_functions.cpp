@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubehemoth_hud_info_bpw_C::ExecuteUbergraph_behemoth_hud_info_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_hud_info_bpw_C", "ExecuteUbergraph_behemoth_hud_info_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "behemoth_hud_info_bpw_C", "ExecuteUbergraph_behemoth_hud_info_bpw", FuncInfo);
 
 	Params::behemoth_hud_info_bpw_C_ExecuteUbergraph_behemoth_hud_info_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ubehemoth_hud_info_bpw_C::ExecuteUbergraph_behemoth_hud_info_bpw(int32 Entr
 
 void Ubehemoth_hud_info_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_hud_info_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

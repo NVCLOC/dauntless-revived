@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubpw_hud_quickslot_bar_C::ExecuteUbergraph_bpw_hud_quickslot_bar(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_bar_C", "ExecuteUbergraph_bpw_hud_quickslot_bar");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bpw_hud_quickslot_bar_C", "ExecuteUbergraph_bpw_hud_quickslot_bar", FuncInfo);
 
 	Params::bpw_hud_quickslot_bar_C_ExecuteUbergraph_bpw_hud_quickslot_bar Parms{};
 
@@ -41,10 +39,8 @@ void Ubpw_hud_quickslot_bar_C::ExecuteUbergraph_bpw_hud_quickslot_bar(int32 Entr
 
 void Ubpw_hud_quickslot_bar_C::HideInputKeys()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_bar_C", "HideInputKeys");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideInputKeys", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ubpw_hud_quickslot_bar_C::HideInputKeys()
 
 void Ubpw_hud_quickslot_bar_C::UpdateKeyBinding()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_bar_C", "UpdateKeyBinding");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateKeyBinding", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Ubpw_hud_quickslot_bar_C::UpdateKeyBinding()
 
 void Ubpw_hud_quickslot_bar_C::CannotUseQuickSlot(ELoadoutQuickItemSlot QuickslotIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_bar_C", "CannotUseQuickSlot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CannotUseQuickSlot", FnName));
 
 	Params::bpw_hud_quickslot_bar_C_CannotUseQuickSlot Parms{};
 
@@ -89,10 +81,8 @@ void Ubpw_hud_quickslot_bar_C::CannotUseQuickSlot(ELoadoutQuickItemSlot Quickslo
 
 void Ubpw_hud_quickslot_bar_C::OnPlayerLoadoutChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_bar_C", "OnPlayerLoadoutChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerLoadoutChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Ubpw_hud_quickslot_bar_C::OnPlayerLoadoutChanged()
 
 void Ubpw_hud_quickslot_bar_C::PushUpdateToQuickItems()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_bar_C", "PushUpdateToQuickItems");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PushUpdateToQuickItems", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -119,10 +107,8 @@ void Ubpw_hud_quickslot_bar_C::PushUpdateToQuickItems()
 
 void Ubpw_hud_quickslot_bar_C::Input_Swap(bool Is_Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_bar_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::bpw_hud_quickslot_bar_C_Input_Swap Parms{};
 
@@ -137,10 +123,8 @@ void Ubpw_hud_quickslot_bar_C::Input_Swap(bool Is_Using_Gamepad)
 
 void Ubpw_hud_quickslot_bar_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_quickslot_bar_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

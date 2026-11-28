@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 bool Uquest_event_widget_bp_C::Should_Trigger_Event(bool IsInCity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_event_widget_bp_C", "Should Trigger Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Should Trigger Event", FnName));
 
 	Params::quest_event_widget_bp_C_Should_Trigger_Event Parms{};
 

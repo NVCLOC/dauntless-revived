@@ -40,14 +40,14 @@ public:
 	class UTimelineComponent*                     AnimationTimeline;                                 // 0x0280(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class USkeletalMeshComponent*                 SkeletalMesh;                                      // 0x0288(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
 	class AArchonCharacter*                       ArchonCharacter;                                   // 0x0290(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class USkeletalMeshComponent*>         SkeletalMeshComponents;                            // 0x0298(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class USkeletalMeshComponent*>         SkeletalMeshComponents;                            // 0x0298(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
 	class Uvfx_bpc_C*                             CachedOwnerVFXBpc;                                 // 0x02A8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInterface*                     PerfectDodgeMaterial;                              // 0x02B0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         LocationFalloff;                                   // 0x02B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                StartDodgeLocation;                                // 0x02BC(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         PlayerLocationFalloffAmount;                       // 0x02C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2CC[0x4];                                      // 0x02CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class UAnimMontage*, float>              MontageToPlayerLocationFalloffAmount;              // 0x02D0(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<class UAnimMontage*, float>              MontageToPlayerLocationFalloffAmount;              // 0x02D0(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UMaterialInstanceDynamic*               DynamicPerfectDodgeMaterial;                       // 0x0320(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Dodging;                                           // 0x0328(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
@@ -55,11 +55,11 @@ public:
 	void ExecuteUbergraph_vfx_perfect_dodge_bp(int32 EntryPoint);
 	void SetupCharacterMeshes();
 	void ReceiveTick(float DeltaSeconds);
-	void RemoveVFX();
 	void ActivateAnimatedParams();
-	void ReceiveBeginPlay();
-	void AnimationTimeline__UpdateFunc();
 	void AnimationTimeline__FinishedFunc();
+	void AnimationTimeline__UpdateFunc();
+	void ReceiveBeginPlay();
+	void RemoveVFX();
 	void UserConstructionScript();
 
 public:

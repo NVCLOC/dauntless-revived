@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "stagger_type_structs.hpp"
 #include "stagger_option_structs.hpp"
+#include "stagger_type_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -23,7 +23,7 @@ struct Fstagger_lookup_table_entry final
 public:
 	Estagger_type                                 StaggerType_2_4598B65D4A5AF005ACF09BB2AD04E4C1;    // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fstagger_option>                Montages_21_351F3A49485F819A9C0BE8A2FDD9F689;      // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fstagger_option>                Montages_21_351F3A49485F819A9C0BE8A2FDD9F689;      // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         NumLoops_24_F634ACC34872F11F106C6D88591DFA6A;      // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_Fstagger_lookup_table_entry;

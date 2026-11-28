@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "skyfisher_base_node_classes.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -31,8 +31,8 @@ public:
 	void OnSkyfishingStateChange(EArchonSkyfishingState NewState);
 	void BP_OnExit(const struct FOnExitParams& ExitParams);
 	void OnBlendedOut(class UAnimMontage* Montage, bool bInterrupted);
-	void BP_OnEnter(const struct FOnEnterParams& EnterParams);
 	class UArchonActivityStateNode* BP_EvaluateTransitionToDestStates(const struct FOnTransitionParams& TransitionParams);
+	void BP_OnEnter(const struct FOnEnterParams& EnterParams);
 
 public:
 	static class UClass* StaticClass()

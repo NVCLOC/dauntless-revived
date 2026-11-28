@@ -12,8 +12,8 @@
 
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
-#include "PhoenixGameplayBase_structs.hpp"
 #include "Engine_classes.hpp"
+#include "PhoenixGameplayBase_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -154,10 +154,10 @@ class UPhxBaseGameplayTaskComponent : public UActorComponent
 {
 public:
 	uint8                                         Pad_B0[0x60];                                      // 0x00B0(0x0060)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UPhxBaseGameplayTask*>           ReplicatingTasks;                                  // 0x0110(0x0010)(Net, ZeroConstructor, RepNotify, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TArray<class UPhxBaseGameplayTask*>           NonReplicatingTasks;                               // 0x0120(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TArray<class UPhxBaseGameplayTask*>           LocallyStartedTasks;                               // 0x0130(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TArray<class UPhxBaseGameplayTask*>           LocallyTickedTasks;                                // 0x0140(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class UPhxBaseGameplayTask*>           ReplicatingTasks;                                  // 0x0110(0x0010)(Net, ZeroConstructor, RepNotify, NativeAccessSpecifierPrivate)
+	TArray<class UPhxBaseGameplayTask*>           NonReplicatingTasks;                               // 0x0120(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
+	TArray<class UPhxBaseGameplayTask*>           LocallyStartedTasks;                               // 0x0130(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
+	TArray<class UPhxBaseGameplayTask*>           LocallyTickedTasks;                                // 0x0140(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 
 public:
 	void OnRep_ReplicatingTasks();

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_mastery_category_type_C::ExecuteUbergraph_w_mastery_category_type(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_type_C", "ExecuteUbergraph_w_mastery_category_type");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_mastery_category_type_C", "ExecuteUbergraph_w_mastery_category_type", FuncInfo);
 
 	Params::w_mastery_category_type_C_ExecuteUbergraph_w_mastery_category_type Parms{};
 
@@ -43,10 +41,8 @@ void Uw_mastery_category_type_C::ExecuteUbergraph_w_mastery_category_type(int32 
 
 void Uw_mastery_category_type_C::OnCurrentCategoryChanged(bool bIsCurrent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_type_C", "OnCurrentCategoryChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCurrentCategoryChanged", FnName));
 
 	Params::w_mastery_category_type_C_OnCurrentCategoryChanged Parms{};
 
@@ -61,10 +57,8 @@ void Uw_mastery_category_type_C::OnCurrentCategoryChanged(bool bIsCurrent)
 
 void Uw_mastery_category_type_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_type_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uw_mastery_category_type_C::Construct()
 
 void Uw_mastery_category_type_C::OnLoaded_38B726B54BB3E412F0E331A087C3F9E7(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_type_C", "OnLoaded_38B726B54BB3E412F0E331A087C3F9E7");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_38B726B54BB3E412F0E331A087C3F9E7", FnName));
 
 	Params::w_mastery_category_type_C_OnLoaded_38B726B54BB3E412F0E331A087C3F9E7 Parms{};
 

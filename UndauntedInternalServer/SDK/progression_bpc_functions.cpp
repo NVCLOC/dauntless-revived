@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uprogression_bpc_C::ExecuteUbergraph_progression_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "ExecuteUbergraph_progression_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "progression_bpc_C", "ExecuteUbergraph_progression_bpc", FuncInfo);
 
 	Params::progression_bpc_C_ExecuteUbergraph_progression_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uprogression_bpc_C::ExecuteUbergraph_progression_bpc(int32 EntryPoint)
 
 void Uprogression_bpc_C::OnPlayerHUDReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "OnPlayerHUDReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerHUDReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uprogression_bpc_C::OnPlayerHUDReady()
 
 void Uprogression_bpc_C::Client_Progression_Ready()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "Client Progression Ready");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Client Progression Ready", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uprogression_bpc_C::Client_Progression_Ready()
 
 void Uprogression_bpc_C::Request_Pending_Awards_from_Server()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "Request Pending Awards from Server");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Request Pending Awards from Server", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Uprogression_bpc_C::Request_Pending_Awards_from_Server()
 
 void Uprogression_bpc_C::Get_Pending_Awards(class UCanvasPanel* ProgressionContainerPanel_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "Get Pending Awards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Pending Awards", FnName));
 
 	Params::progression_bpc_C_Get_Pending_Awards Parms{};
 
@@ -101,14 +91,12 @@ void Uprogression_bpc_C::Get_Pending_Awards(class UCanvasPanel* ProgressionConta
 // Function progression_bpc.progression_bpc_C.Show Awards on Client
 // (Net, NetReliable, HasOutParams, NetClient, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fprogression_award>&Awards                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fprogression_award>&Awards                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uprogression_bpc_C::Show_Awards_on_Client(const TArray<struct Fprogression_award>& Awards)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "Show Awards on Client");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Awards on Client", FnName));
 
 	Params::progression_bpc_C_Show_Awards_on_Client Parms{};
 
@@ -125,10 +113,8 @@ void Uprogression_bpc_C::Show_Awards_on_Client(const TArray<struct Fprogression_
 
 void Uprogression_bpc_C::ProgressAwarded(const struct FProgressTrackReward& Reward)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "ProgressAwarded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProgressAwarded", FnName));
 
 	Params::progression_bpc_C_ProgressAwarded Parms{};
 
@@ -143,10 +129,8 @@ void Uprogression_bpc_C::ProgressAwarded(const struct FProgressTrackReward& Rewa
 
 void Uprogression_bpc_C::ProgressionReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "ProgressionReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProgressionReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -160,10 +144,8 @@ void Uprogression_bpc_C::ProgressionReady()
 
 bool Uprogression_bpc_C::CanAcceptProgress(class FName ProgressionTrack)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "CanAcceptProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanAcceptProgress", FnName));
 
 	Params::progression_bpc_C_CanAcceptProgress Parms{};
 
@@ -186,10 +168,8 @@ bool Uprogression_bpc_C::CanAcceptProgress(class FName ProgressionTrack)
 
 int32 Uprogression_bpc_C::HandlePlayerAwardedProgress(class FName ProgressionTrack, int32 RawIncreaseAmount, int32* IncreaseAmount, int32* NumRollOvers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "HandlePlayerAwardedProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePlayerAwardedProgress", FnName));
 
 	Params::progression_bpc_C_HandlePlayerAwardedProgress Parms{};
 
@@ -217,10 +197,8 @@ int32 Uprogression_bpc_C::HandlePlayerAwardedProgress(class FName ProgressionTra
 
 float Uprogression_bpc_C::Get_Normalized_Rank_Progress(int32 Total_Amount, int32 Remaining_Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "Get Normalized Rank Progress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Normalized Rank Progress", FnName));
 
 	Params::progression_bpc_C_Get_Normalized_Rank_Progress Parms{};
 
@@ -244,10 +222,8 @@ float Uprogression_bpc_C::Get_Normalized_Rank_Progress(int32 Total_Amount, int32
 
 void Uprogression_bpc_C::Get_Core_Progress(class FName CoreTrackId, int32 RawIncrease, int32* AdjustedIncrease, int32* NumCoresGranted, int32* NewTotal)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "Get Core Progress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Core Progress", FnName));
 
 	Params::progression_bpc_C_Get_Core_Progress Parms{};
 
@@ -271,14 +247,12 @@ void Uprogression_bpc_C::Get_Core_Progress(class FName CoreTrackId, int32 RawInc
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // struct FProgressTrackReward&            ProgressTrackReward                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// struct Fprogression_award*              progression_award                                      (Parm, OutParm, HasGetValueTypeHash)
+// struct Fprogression_award*              progression_award                                      (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
 
 void Uprogression_bpc_C::Handle_Core_Progression(struct FProgressTrackReward& ProgressTrackReward, struct Fprogression_award* progression_award)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "Handle Core Progression");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Handle Core Progression", FnName));
 
 	Params::progression_bpc_C_Handle_Core_Progression Parms{};
 
@@ -294,16 +268,14 @@ void Uprogression_bpc_C::Handle_Core_Progression(struct FProgressTrackReward& Pr
 
 
 // Function progression_bpc.progression_bpc_C.GetEntitlementBonus
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float*                                  Bonus                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uprogression_bpc_C::GetEntitlementBonus(float* Bonus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetEntitlementBonus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetEntitlementBonus", FnName));
 
 	Params::progression_bpc_C_GetEntitlementBonus Parms{};
 
@@ -315,17 +287,15 @@ void Uprogression_bpc_C::GetEntitlementBonus(float* Bonus)
 
 
 // Function progression_bpc.progression_bpc_C.Grant Progress Rewards
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fprogression_award>&      Awards                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fprogression_award>&      Awards                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool*                                   Success                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Uprogression_bpc_C::Grant_Progress_Rewards(TArray<struct Fprogression_award>& Awards, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "Grant Progress Rewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Grant Progress Rewards", FnName));
 
 	Params::progression_bpc_C_Grant_Progress_Rewards Parms{};
 
@@ -348,10 +318,8 @@ void Uprogression_bpc_C::Grant_Progress_Rewards(TArray<struct Fprogression_award
 
 void Uprogression_bpc_C::SetupTrackRanks(class UDataTable* RanksTable, struct Fprogression_track_data& ProgressionData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "SetupTrackRanks");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupTrackRanks", FnName));
 
 	Params::progression_bpc_C_SetupTrackRanks Parms{};
 
@@ -373,10 +341,8 @@ void Uprogression_bpc_C::SetupTrackRanks(class UDataTable* RanksTable, struct Fp
 
 void Uprogression_bpc_C::Ranks_Sorted_Insert(struct Fprogression_rank_table_row& Rank, class FName& RankId, struct Fprogression_track_data& ProgressionData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "Ranks Sorted Insert");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Ranks Sorted Insert", FnName));
 
 	Params::progression_bpc_C_Ranks_Sorted_Insert Parms{};
 
@@ -399,10 +365,8 @@ void Uprogression_bpc_C::Ranks_Sorted_Insert(struct Fprogression_rank_table_row&
 
 void Uprogression_bpc_C::DetermineMaxProgression(struct Fprogression_track_data& ProgressionData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "DetermineMaxProgression");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DetermineMaxProgression", FnName));
 
 	Params::progression_bpc_C_DetermineMaxProgression Parms{};
 
@@ -424,10 +388,8 @@ void Uprogression_bpc_C::DetermineMaxProgression(struct Fprogression_track_data&
 
 void Uprogression_bpc_C::DetermineRank(int32 ProgressAmount, struct Fprogression_track_data& ProgressionData, struct Fprogression_track_progress& TrackProgress, int32* AmountForNextRank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "DetermineRank");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DetermineRank", FnName));
 
 	Params::progression_bpc_C_DetermineRank Parms{};
 
@@ -452,10 +414,8 @@ void Uprogression_bpc_C::DetermineRank(int32 ProgressAmount, struct Fprogression
 
 void Uprogression_bpc_C::SetupProgressionData(class FName TrackName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "SetupProgressionData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupProgressionData", FnName));
 
 	Params::progression_bpc_C_SetupProgressionData Parms{};
 
@@ -475,10 +435,8 @@ void Uprogression_bpc_C::SetupProgressionData(class FName TrackName)
 
 void Uprogression_bpc_C::GetNextRank(struct Fprogression_track_data& ProgressionData, bool* HasNextRank, struct Fprogression_rank_table_row* Rank, class FName* RankId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetNextRank");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNextRank", FnName));
 
 	Params::progression_bpc_C_GetNextRank Parms{};
 
@@ -510,10 +468,8 @@ void Uprogression_bpc_C::GetNextRank(struct Fprogression_track_data& Progression
 
 void Uprogression_bpc_C::GetNewProgressTotal(int32 RawIncrease, int32 PreviousTotal, struct Fprogression_track_data& ProgressionData, int32* Increase, int32* NewTotal)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetNewProgressTotal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNewProgressTotal", FnName));
 
 	Params::progression_bpc_C_GetNewProgressTotal Parms{};
 
@@ -542,10 +498,8 @@ void Uprogression_bpc_C::GetNewProgressTotal(int32 RawIncrease, int32 PreviousTo
 
 bool Uprogression_bpc_C::CanTrackDataAcceptProgress(class FName ProgressionTrack, struct Fprogression_track_data& ProgressionData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "CanTrackDataAcceptProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanTrackDataAcceptProgress", FnName));
 
 	Params::progression_bpc_C_CanTrackDataAcceptProgress Parms{};
 
@@ -566,14 +520,12 @@ bool Uprogression_bpc_C::CanTrackDataAcceptProgress(class FName ProgressionTrack
 // int32                                   Increase                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct Fprogression_track_data&         ProgressionData                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
 // class FName                             Track                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// struct Fprogression_award*              progression_award                                      (Parm, OutParm, HasGetValueTypeHash)
+// struct Fprogression_award*              progression_award                                      (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
 
 void Uprogression_bpc_C::HandleGenericRankProgression(int32 Increase, struct Fprogression_track_data& ProgressionData, class FName Track, struct Fprogression_award* progression_award)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "HandleGenericRankProgression");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleGenericRankProgression", FnName));
 
 	Params::progression_bpc_C_HandleGenericRankProgression Parms{};
 
@@ -598,10 +550,8 @@ void Uprogression_bpc_C::HandleGenericRankProgression(int32 Increase, struct Fpr
 
 void Uprogression_bpc_C::GetTrackRanksTable(class FName Track, class UDataTable** Table)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetTrackRanksTable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTrackRanksTable", FnName));
 
 	Params::progression_bpc_C_GetTrackRanksTable Parms{};
 
@@ -622,10 +572,8 @@ void Uprogression_bpc_C::GetTrackRanksTable(class FName Track, class UDataTable*
 
 void Uprogression_bpc_C::GetNextRankProgress(struct Fprogression_track_progress& TrackProgress, float* Progress)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetNextRankProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNextRankProgress", FnName));
 
 	Params::progression_bpc_C_GetNextRankProgress Parms{};
 
@@ -648,10 +596,8 @@ void Uprogression_bpc_C::GetNextRankProgress(struct Fprogression_track_progress&
 
 void Uprogression_bpc_C::GetTrackNextRankProgress(class FName Track, float* Progress)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetTrackNextRankProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTrackNextRankProgress", FnName));
 
 	Params::progression_bpc_C_GetTrackNextRankProgress Parms{};
 
@@ -672,10 +618,8 @@ void Uprogression_bpc_C::GetTrackNextRankProgress(class FName Track, float* Prog
 
 void Uprogression_bpc_C::GetTrackRemainingPoints(class FName Track, int32* RemainingPoints)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetTrackRemainingPoints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTrackRemainingPoints", FnName));
 
 	Params::progression_bpc_C_GetTrackRemainingPoints Parms{};
 
@@ -696,10 +640,8 @@ void Uprogression_bpc_C::GetTrackRemainingPoints(class FName Track, int32* Remai
 
 void Uprogression_bpc_C::GetTrackCurrentRank(class FName Track, struct Fprogression_rank_table_row* Progress)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetTrackCurrentRank");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTrackCurrentRank", FnName));
 
 	Params::progression_bpc_C_GetTrackCurrentRank Parms{};
 
@@ -722,10 +664,8 @@ void Uprogression_bpc_C::GetTrackCurrentRank(class FName Track, struct Fprogress
 
 void Uprogression_bpc_C::GetTrackNextRank(class FName Track, struct Fprogression_rank_table_row* Rank, bool* HasNextRank, class FName* RankId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetTrackNextRank");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTrackNextRank", FnName));
 
 	Params::progression_bpc_C_GetTrackNextRank Parms{};
 
@@ -752,10 +692,8 @@ void Uprogression_bpc_C::GetTrackNextRank(class FName Track, struct Fprogression
 
 void Uprogression_bpc_C::GetTrackMeetsDependenciesToProgress(class FName Track, bool* HasNextRank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetTrackMeetsDependenciesToProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTrackMeetsDependenciesToProgress", FnName));
 
 	Params::progression_bpc_C_GetTrackMeetsDependenciesToProgress Parms{};
 
@@ -776,10 +714,8 @@ void Uprogression_bpc_C::GetTrackMeetsDependenciesToProgress(class FName Track, 
 
 bool Uprogression_bpc_C::ShouldGrantPrestigeProgress(class FName ProgressionTrack)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "ShouldGrantPrestigeProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldGrantPrestigeProgress", FnName));
 
 	Params::progression_bpc_C_ShouldGrantPrestigeProgress Parms{};
 
@@ -799,10 +735,8 @@ bool Uprogression_bpc_C::ShouldGrantPrestigeProgress(class FName ProgressionTrac
 
 bool Uprogression_bpc_C::ShouldDisplayPrestigeTrack(class FName Progression_Track)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "ShouldDisplayPrestigeTrack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldDisplayPrestigeTrack", FnName));
 
 	Params::progression_bpc_C_ShouldDisplayPrestigeTrack Parms{};
 
@@ -823,10 +757,8 @@ bool Uprogression_bpc_C::ShouldDisplayPrestigeTrack(class FName Progression_Trac
 
 void Uprogression_bpc_C::GetPrestigeRewardProgress(class FName Track, float* Progress, int32* RemainingPoints)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetPrestigeRewardProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPrestigeRewardProgress", FnName));
 
 	Params::progression_bpc_C_GetPrestigeRewardProgress Parms{};
 
@@ -850,10 +782,8 @@ void Uprogression_bpc_C::GetPrestigeRewardProgress(class FName Track, float* Pro
 
 void Uprogression_bpc_C::SetTrackRequiredPoints(class FName Track, struct Fprogression_track_data& TrackData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "SetTrackRequiredPoints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTrackRequiredPoints", FnName));
 
 	Params::progression_bpc_C_SetTrackRequiredPoints Parms{};
 
@@ -876,10 +806,8 @@ void Uprogression_bpc_C::SetTrackRequiredPoints(class FName Track, struct Fprogr
 
 void Uprogression_bpc_C::GetNextProgressRank(struct Fprogression_track_progress& Progress, bool* HasNextRank, struct Fprogression_rank_table_row* Rank, class FName* RankId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetNextProgressRank");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNextProgressRank", FnName));
 
 	Params::progression_bpc_C_GetNextProgressRank Parms{};
 
@@ -909,10 +837,8 @@ void Uprogression_bpc_C::GetNextProgressRank(struct Fprogression_track_progress&
 
 void Uprogression_bpc_C::GetCurrentProgressRank(struct Fprogression_track_progress& Progress, bool* Success, struct Fprogression_rank_table_row* Rank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetCurrentProgressRank");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentProgressRank", FnName));
 
 	Params::progression_bpc_C_GetCurrentProgressRank Parms{};
 
@@ -935,10 +861,8 @@ void Uprogression_bpc_C::GetCurrentProgressRank(struct Fprogression_track_progre
 
 void Uprogression_bpc_C::ClientSetupProgressionData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "ClientSetupProgressionData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientSetupProgressionData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -952,10 +876,8 @@ void Uprogression_bpc_C::ClientSetupProgressionData()
 
 class FText Uprogression_bpc_C::GetProgressionTrackDisplayName(const class FName& ProgressionTrack) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_bpc_C", "GetProgressionTrackDisplayName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetProgressionTrackDisplayName", FnName));
 
 	Params::progression_bpc_C_GetProgressionTrackDisplayName Parms{};
 

@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void IBPI_Impact_C::ApplyImpact(const struct FVector& Position, const struct FVector& Direction, float DurationScale, float MagnitudeScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_Impact_C", "ApplyImpact");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ApplyImpact", FnName));
 
 	Params::BPI_Impact_C_ApplyImpact Parms{};
 

@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
+#include "AnimGraphRuntime_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -24,19 +24,20 @@ class Ueblade_postprocess_animbp_new_C final : public UAnimInstance
 public:
 	uint8                                         Pad_278[0x8];                                      // 0x0278(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0280(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x0288(0x0030)()
-	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace;               // 0x02B8(0x0020)()
-	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;               // 0x02D8(0x0020)()
-	struct FAnimNode_LinkedInputPose              AnimGraphNode_LinkedInputPose;                     // 0x02F8(0x0078)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_4;                      // 0x0370(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_3;                      // 0x07B0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_2;                      // 0x0BF0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_1;                      // 0x1030(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics;                        // 0x1470(0x0440)()
+	struct FAnimNode_Root                         AnimGraphNode_Root_BF70894F461D77C0BE1AFC9DB36B46DB; // 0x0288(0x0030)()
+	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_E5ED99C9483BE13981C864AA101AE13C; // 0x02B8(0x0020)()
+	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_8221CD5C4B97FF426F8F7EA30227680A; // 0x02D8(0x0020)()
+	struct FAnimNode_LinkedInputPose              AnimGraphNode_LinkedInputPose_519FE1294E410E2A2717EDB91D8A2393; // 0x02F8(0x0070)()
+	uint8                                         Pad_368[0x8];                                      // 0x0368(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_1FD1423845712045BE5C8BB19CBABECF; // 0x0370(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_55B601EC404FF668EC2B8D9761C0AB1D; // 0x07B0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_6F59EE7A43FA7D080DBC779C5AACFDBF; // 0x0BF0(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_AF08E61C4C7BE8ACC168DA9F4C19895C; // 0x1030(0x0440)()
+	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_6176874743882571635D1399480B68D2; // 0x1470(0x0440)()
 
 public:
-	void ExecuteUbergraph_eblade_postprocess_animbp_new(int32 EntryPoint);
 	void AnimGraph(const struct FPoseLink& InPose, struct FPoseLink* AnimGraph_0);
+	void ExecuteUbergraph_eblade_postprocess_animbp_new(int32 EntryPoint);
 
 public:
 	static class UClass* StaticClass()

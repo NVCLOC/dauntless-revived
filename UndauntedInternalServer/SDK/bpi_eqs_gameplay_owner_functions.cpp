@@ -28,10 +28,8 @@ SDK_NAMESPACE_START
 
 void Ibpi_eqs_gameplay_owner_C::ModifyEQSGameplaySpawnPosPreCalc(const struct Feqs_spawn_query& EQSSpawnQuery, const struct FVector& InitialStartPosition, const struct FVector& InitialTargetPosition, class AActor* PossiblyNullTargetActor, struct FVector* NewStartPosition, bool* ModifiedPosition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_eqs_gameplay_owner_C", "ModifyEQSGameplaySpawnPosPreCalc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ModifyEQSGameplaySpawnPosPreCalc", FnName));
 
 	Params::bpi_eqs_gameplay_owner_C_ModifyEQSGameplaySpawnPosPreCalc Parms{};
 
@@ -62,10 +60,8 @@ void Ibpi_eqs_gameplay_owner_C::ModifyEQSGameplaySpawnPosPreCalc(const struct Fe
 
 void Ibpi_eqs_gameplay_owner_C::ModifyEQSGameplaySpawnPosPostCalc(const struct Feqs_spawn_query& EQSSpawnQuery, const struct FVector& StartPosition, const struct FVector& FinalTargetPosition, class AActor* PossiblyNullTargetActor, struct FVector* NewPosition, bool* ModifiedPosition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_eqs_gameplay_owner_C", "ModifyEQSGameplaySpawnPosPostCalc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ModifyEQSGameplaySpawnPosPostCalc", FnName));
 
 	Params::bpi_eqs_gameplay_owner_C_ModifyEQSGameplaySpawnPosPostCalc Parms{};
 
@@ -93,10 +89,8 @@ void Ibpi_eqs_gameplay_owner_C::ModifyEQSGameplaySpawnPosPostCalc(const struct F
 
 void Ibpi_eqs_gameplay_owner_C::EQSProjectileSpawned(class Aprojectile_base_bp_C* Projectile, const struct FVector& ProjectileTarget, const struct FGuid& Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_eqs_gameplay_owner_C", "EQSProjectileSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EQSProjectileSpawned", FnName));
 
 	Params::bpi_eqs_gameplay_owner_C_EQSProjectileSpawned Parms{};
 
@@ -117,10 +111,8 @@ void Ibpi_eqs_gameplay_owner_C::EQSProjectileSpawned(class Aprojectile_base_bp_C
 
 void Ibpi_eqs_gameplay_owner_C::ModifyEQSGameplayData(const struct Feqs_spawn_query& EQSSpawnQuery, struct Feqs_spawn_query* NewEQSSpawnQuery, bool* ModifiedData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_eqs_gameplay_owner_C", "ModifyEQSGameplayData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ModifyEQSGameplayData", FnName));
 
 	Params::bpi_eqs_gameplay_owner_C_ModifyEQSGameplayData Parms{};
 
@@ -144,10 +136,8 @@ void Ibpi_eqs_gameplay_owner_C::ModifyEQSGameplayData(const struct Feqs_spawn_qu
 
 void Ibpi_eqs_gameplay_owner_C::EQSActorSpawned(class AActor* Actor, const struct FGuid& Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_eqs_gameplay_owner_C", "EQSActorSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EQSActorSpawned", FnName));
 
 	Params::bpi_eqs_gameplay_owner_C_EQSActorSpawned Parms{};
 

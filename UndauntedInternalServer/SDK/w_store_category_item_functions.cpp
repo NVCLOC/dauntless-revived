@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_store_category_item_C::ExecuteUbergraph_w_store_category_item(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_category_item_C", "ExecuteUbergraph_w_store_category_item");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_store_category_item_C", "ExecuteUbergraph_w_store_category_item", FuncInfo);
 
 	Params::w_store_category_item_C_ExecuteUbergraph_w_store_category_item Parms{};
 
@@ -36,71 +34,13 @@ void Uw_store_category_item_C::ExecuteUbergraph_w_store_category_item(int32 Entr
 }
 
 
-// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonSelectEvent__DelegateSignature
+// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonSelectEvent__DelegateSignature()
+void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_category_item_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonSelectEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonSelectEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonSelectEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_category_item_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonSelectEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_category_item_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_category_item_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_category_item_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,24 +51,68 @@ void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_2_O
 
 void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_category_item_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
+// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
+void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_category_item_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonSelectEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonSelectEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonSelectEvent__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_store_category_item.w_store_category_item_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonSelectEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonSelectEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonSelectEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +123,8 @@ void Uw_store_category_item_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_0_O
 
 void Uw_store_category_item_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_category_item_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

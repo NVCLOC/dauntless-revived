@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubp_gamemode_behemoth_spawner_component_C::ExecuteUbergraph_bp_gamemode_behemoth_spawner_component(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "ExecuteUbergraph_bp_gamemode_behemoth_spawner_component");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bp_gamemode_behemoth_spawner_component_C", "ExecuteUbergraph_bp_gamemode_behemoth_spawner_component", FuncInfo);
 
 	Params::bp_gamemode_behemoth_spawner_component_C_ExecuteUbergraph_bp_gamemode_behemoth_spawner_component Parms{};
 
@@ -45,10 +43,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::ExecuteUbergraph_bp_gamemode_beh
 
 void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemoth(class UClass* SelectedMonsterClass_0, bool IntroCinematicsEnabled, const struct Fbehemoth_spawn_params& BehemothSpawnParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "SpawnBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBehemoth", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_SpawnBehemoth Parms{};
 
@@ -67,10 +63,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemoth(class UClass* Sele
 
 bool Ubp_gamemode_behemoth_spawner_component_C::ShouldShowBehemothIntros()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "ShouldShowBehemothIntros");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldShowBehemothIntros", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_ShouldShowBehemothIntros Parms{};
 
@@ -91,10 +85,8 @@ bool Ubp_gamemode_behemoth_spawner_component_C::ShouldShowBehemothIntros()
 
 void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemothAtPatrolPoint(class UClass* MonsterClass, class ABP_PatrolCenterPoint_C* PatrolPoint, class Abehemoth_cinematic_intro_marker_C* CinematicMarker, const struct Fbehemoth_spawn_params& SpawnParams, class AArchonBehemoth** Behemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "SpawnBehemothAtPatrolPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBehemothAtPatrolPoint", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_SpawnBehemothAtPatrolPoint Parms{};
 
@@ -111,17 +103,15 @@ void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemothAtPatrolPoint(class
 
 
 // Function bp_gamemode_behemoth_spawner_component.bp_gamemode_behemoth_spawner_component_C.SelectSpawnLocation
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class ABP_PatrolCenterPoint_C**         SelectedPatrolPoint_0                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Abehemoth_cinematic_intro_marker_C**SelectedCinematicMarker_0                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ubp_gamemode_behemoth_spawner_component_C::SelectSpawnLocation(class ABP_PatrolCenterPoint_C** SelectedPatrolPoint_0, class Abehemoth_cinematic_intro_marker_C** SelectedCinematicMarker_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "SelectSpawnLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectSpawnLocation", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_SelectSpawnLocation Parms{};
 
@@ -149,10 +139,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::SelectSpawnLocation(class ABP_Pa
 
 void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemothAtLocation(class UClass* MonsterClass, const struct FVector& Location, const struct FRotator& Rotation, int32 ZonePreset, const struct Fbehemoth_spawn_params& SpawnParams, bool TryToAlignToGround, class AArchonBehemoth** Behemoth, struct FTransform* SpawnTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "SpawnBehemothAtLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBehemothAtLocation", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_SpawnBehemothAtLocation Parms{};
 
@@ -181,10 +169,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemothAtLocation(class UC
 
 void Ubp_gamemode_behemoth_spawner_component_C::AddOffsetToLocation(const struct FVector& OriginalLocation, struct FVector* NewLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "AddOffsetToLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddOffsetToLocation", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_AddOffsetToLocation Parms{};
 
@@ -202,10 +188,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::AddOffsetToLocation(const struct
 
 void Ubp_gamemode_behemoth_spawner_component_C::Initialize()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "Initialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Initialize", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -221,10 +205,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::Initialize()
 
 void Ubp_gamemode_behemoth_spawner_component_C::TrySetBehemothPowerOverride(class AArchonBehemoth* Behemoth, const class FString& BehemothName, const struct FHunt_BehemothInfo& HuntBehemothInfo, bool* OverrideFound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "TrySetBehemothPowerOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TrySetBehemothPowerOverride", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_TrySetBehemothPowerOverride Parms{};
 
@@ -254,10 +236,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::TrySetBehemothPowerOverride(clas
 
 void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemothAtChallengeLevel(class FName BehemothName, const struct FVector& Location, const struct FRotator& Rotation, int32 ChallengeLevel, class UDataTable* ChallengeLevelTable, struct Fbehemoth_spawn_params& SpawnParams, bool TrackSpawnOnGameMode, int32 OptionalPowerOverride, class AArchonBehemoth** Behemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "SpawnBehemothAtChallengeLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBehemothAtChallengeLevel", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_SpawnBehemothAtChallengeLevel Parms{};
 
@@ -287,10 +267,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemothAtChallengeLevel(cl
 
 void Ubp_gamemode_behemoth_spawner_component_C::SetBehemothPowerOverride(class AArchonBehemoth* Behemoth, float Power)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "SetBehemothPowerOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBehemothPowerOverride", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_SetBehemothPowerOverride Parms{};
 
@@ -315,10 +293,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::SetBehemothPowerOverride(class A
 
 void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemothInternal(class UClass* BehemothClass, const struct FVector& Location, const struct FRotator& Rotation, struct Fbehemoth_spawn_params& SpawnParams, bool TryToAlignToGround, int32 BehemothLevel, class AArchonBehemoth** Behemoth, struct FTransform* SpawnTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "SpawnBehemothInternal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBehemothInternal", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_SpawnBehemothInternal Parms{};
 
@@ -355,10 +331,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemothInternal(class UCla
 
 void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemothAtChallengeLevelAtPatrolPoint(class FName BehemothName, int32 ChallengeLevel, class UDataTable* ChallengeLevelTable, struct Fbehemoth_spawn_params& SpawnParams, bool TrackSpawnOnGameMode, class AActor* PatrolPoint, int32 OptionalPowerOverride, class AArchonBehemoth** SpawnedBehemoth_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "SpawnBehemothAtChallengeLevelAtPatrolPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBehemothAtChallengeLevelAtPatrolPoint", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_SpawnBehemothAtChallengeLevelAtPatrolPoint Parms{};
 
@@ -380,16 +354,14 @@ void Ubp_gamemode_behemoth_spawner_component_C::SpawnBehemothAtChallengeLevelAtP
 
 
 // Function bp_gamemode_behemoth_spawner_component.bp_gamemode_behemoth_spawner_component_C.GetAllowedSpawnPoints
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class ABP_PatrolCenterPoint_C*>* SpawnPoints                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class ABP_PatrolCenterPoint_C*>* SpawnPoints                                            (Parm, OutParm, ZeroConstructor)
 
 void Ubp_gamemode_behemoth_spawner_component_C::GetAllowedSpawnPoints(TArray<class ABP_PatrolCenterPoint_C*>* SpawnPoints)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "GetAllowedSpawnPoints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAllowedSpawnPoints", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_GetAllowedSpawnPoints Parms{};
 
@@ -410,10 +382,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::GetAllowedSpawnPoints(TArray<cla
 
 void Ubp_gamemode_behemoth_spawner_component_C::Exploration_InitializeBehemothPowerAndScaling(class AArchonBehemoth* Behemoth, int32 BehemothLevel, bool* Succeeded, struct Fbehemoth_tuning_data* LevelTuningPreset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "Exploration_InitializeBehemothPowerAndScaling");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Exploration_InitializeBehemothPowerAndScaling", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_Exploration_InitializeBehemothPowerAndScaling Parms{};
 
@@ -433,18 +403,16 @@ void Ubp_gamemode_behemoth_spawner_component_C::Exploration_InitializeBehemothPo
 // Function bp_gamemode_behemoth_spawner_component.bp_gamemode_behemoth_spawner_component_C.SelectSpawnPointFromAvailableAndMarkers
 // (Private, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
-// TArray<class ABP_PatrolCenterPoint_C*>& LAvailableSpawnPoints                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<class Abehemoth_cinematic_intro_marker_C*>&LAvailableCinematicMarkers                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class ABP_PatrolCenterPoint_C*>& LAvailableSpawnPoints                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<class Abehemoth_cinematic_intro_marker_C*>&LAvailableCinematicMarkers                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    LUsePreferedSpawnLocation                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class ABP_PatrolCenterPoint_C**         SelectedPatrolPoint_0                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Abehemoth_cinematic_intro_marker_C**SelectedCinematicMarker_0                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ubp_gamemode_behemoth_spawner_component_C::SelectSpawnPointFromAvailableAndMarkers(TArray<class ABP_PatrolCenterPoint_C*>& LAvailableSpawnPoints, TArray<class Abehemoth_cinematic_intro_marker_C*>& LAvailableCinematicMarkers, bool LUsePreferedSpawnLocation, class ABP_PatrolCenterPoint_C** SelectedPatrolPoint_0, class Abehemoth_cinematic_intro_marker_C** SelectedCinematicMarker_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "SelectSpawnPointFromAvailableAndMarkers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectSpawnPointFromAvailableAndMarkers", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_SelectSpawnPointFromAvailableAndMarkers Parms{};
 
@@ -468,16 +436,14 @@ void Ubp_gamemode_behemoth_spawner_component_C::SelectSpawnPointFromAvailableAnd
 // Function bp_gamemode_behemoth_spawner_component.bp_gamemode_behemoth_spawner_component_C.FindSpawnPointForCinematicMarker
 // (Private, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
-// TArray<class ABP_PatrolCenterPoint_C*>& LAllowedSpawnPoints                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class ABP_PatrolCenterPoint_C*>& LAllowedSpawnPoints                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class Abehemoth_cinematic_intro_marker_C*CinematicMarker                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class ABP_PatrolCenterPoint_C**         FoundSpawnPoint                                        (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ubp_gamemode_behemoth_spawner_component_C::FindSpawnPointForCinematicMarker(TArray<class ABP_PatrolCenterPoint_C*>& LAllowedSpawnPoints, class Abehemoth_cinematic_intro_marker_C* CinematicMarker, class ABP_PatrolCenterPoint_C** FoundSpawnPoint) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "FindSpawnPointForCinematicMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindSpawnPointForCinematicMarker", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_FindSpawnPointForCinematicMarker Parms{};
 
@@ -500,10 +466,8 @@ void Ubp_gamemode_behemoth_spawner_component_C::FindSpawnPointForCinematicMarker
 
 void Ubp_gamemode_behemoth_spawner_component_C::GetMarkerClassForMonster(class UClass** CinematicMarkerClass) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_gamemode_behemoth_spawner_component_C", "GetMarkerClassForMonster");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerClassForMonster", FnName));
 
 	Params::bp_gamemode_behemoth_spawner_component_C_GetMarkerClassForMonster Parms{};
 

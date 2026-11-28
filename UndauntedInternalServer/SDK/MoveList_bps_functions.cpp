@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UMoveList_bps_C::ExecuteUbergraph_MoveList_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_bps_C", "ExecuteUbergraph_MoveList_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "MoveList_bps_C", "ExecuteUbergraph_MoveList_bps", FuncInfo);
 
 	Params::MoveList_bps_C_ExecuteUbergraph_MoveList_bps Parms{};
 
@@ -36,29 +34,13 @@ void UMoveList_bps_C::ExecuteUbergraph_MoveList_bps(int32 EntryPoint)
 }
 
 
-// Function MoveList_bps.MoveList_bps_C.OnScreenHideBeginEvent
-// (Event, Protected, BlueprintEvent)
-
-void UMoveList_bps_C::OnScreenHideBeginEvent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_bps_C", "OnScreenHideBeginEvent");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function MoveList_bps.MoveList_bps_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void UMoveList_bps_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_bps_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,16 +53,26 @@ void UMoveList_bps_C::Construct()
 
 class UWidget* UMoveList_bps_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_bps_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::MoveList_bps_C_GetDefaultFocusedWidget Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function MoveList_bps.MoveList_bps_C.OnScreenHideBeginEvent
+// (Event, Protected, BlueprintEvent)
+
+void UMoveList_bps_C::OnScreenHideBeginEvent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

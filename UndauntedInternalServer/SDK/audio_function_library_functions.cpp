@@ -23,15 +23,13 @@ SDK_NAMESPACE_START
 // class FName                             Character_Weapon_Specific                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // EArchonElementType                      Weapon_Element                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           Pawn_Owner                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UAkAudioBank*>&            Weapon_Audio_Banks                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UAkAudioBank*>&            Weapon_Audio_Banks                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uaudio_function_library_C::Audio___Weapon_Audio_Setup(class FName Character_Weapon, class FName Character_Weapon_Specific, EArchonElementType Weapon_Element, class AActor* Pawn_Owner, TArray<class UAkAudioBank*>& Weapon_Audio_Banks, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("audio_function_library_C", "Audio - Weapon Audio Setup");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "audio_function_library_C", "Audio - Weapon Audio Setup", FuncInfo);
 
 	Params::audio_function_library_C_Audio___Weapon_Audio_Setup Parms{};
 
@@ -51,17 +49,15 @@ void Uaudio_function_library_C::Audio___Weapon_Audio_Setup(class FName Character
 // Function audio_function_library.audio_function_library_C.FindElementalAudioFromPlayerWeapon
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FStruct_ElementToAKEvent>&ElementToAkStructArray                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FStruct_ElementToAKEvent>&ElementToAkStructArray                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AActor*                           WeaponOwner                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UAkAudioEvent**                   ElementalAkEvent                                       (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uaudio_function_library_C::FindElementalAudioFromPlayerWeapon(TArray<struct FStruct_ElementToAKEvent>& ElementToAkStructArray, class AActor* WeaponOwner, class UObject* __WorldContext, class UAkAudioEvent** ElementalAkEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("audio_function_library_C", "FindElementalAudioFromPlayerWeapon");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "audio_function_library_C", "FindElementalAudioFromPlayerWeapon", FuncInfo);
 
 	Params::audio_function_library_C_FindElementalAudioFromPlayerWeapon Parms{};
 
@@ -87,10 +83,8 @@ void Uaudio_function_library_C::FindElementalAudioFromPlayerWeapon(TArray<struct
 
 void Uaudio_function_library_C::SetSwitch_Character_Weapon_Elemental(class AActor* WeaponOwner, class AActor* TargetActor, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("audio_function_library_C", "SetSwitch_Character_Weapon_Elemental");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "audio_function_library_C", "SetSwitch_Character_Weapon_Elemental", FuncInfo);
 
 	Params::audio_function_library_C_SetSwitch_Character_Weapon_Elemental Parms{};
 
@@ -112,10 +106,8 @@ void Uaudio_function_library_C::SetSwitch_Character_Weapon_Elemental(class AActo
 
 void Uaudio_function_library_C::SetSwitchCharacter_Weapon(class AActor* WeaponOwner, class AActor* TargetActor, class UActorComponent* TargetComponent, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("audio_function_library_C", "SetSwitchCharacter_Weapon");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "audio_function_library_C", "SetSwitchCharacter_Weapon", FuncInfo);
 
 	Params::audio_function_library_C_SetSwitchCharacter_Weapon Parms{};
 
@@ -138,10 +130,8 @@ void Uaudio_function_library_C::SetSwitchCharacter_Weapon(class AActor* WeaponOw
 
 void Uaudio_function_library_C::SetRTPCWeapon_Impact_Caused_By(class AActor* InstigatingActor, class AActor* TargetActor, class UActorComponent* TargetComponent, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("audio_function_library_C", "SetRTPCWeapon_Impact_Caused_By");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "audio_function_library_C", "SetRTPCWeapon_Impact_Caused_By", FuncInfo);
 
 	Params::audio_function_library_C_SetRTPCWeapon_Impact_Caused_By Parms{};
 
@@ -164,10 +154,8 @@ void Uaudio_function_library_C::SetRTPCWeapon_Impact_Caused_By(class AActor* Ins
 
 void Uaudio_function_library_C::SetSwitchWeapon_Impact_Caused_By_Player(class AActor* InstigatingActor, class UActorComponent* TargetComponent, class AActor* TargetActor, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("audio_function_library_C", "SetSwitchWeapon_Impact_Caused_By_Player");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "audio_function_library_C", "SetSwitchWeapon_Impact_Caused_By_Player", FuncInfo);
 
 	Params::audio_function_library_C_SetSwitchWeapon_Impact_Caused_By_Player Parms{};
 
@@ -183,17 +171,15 @@ void Uaudio_function_library_C::SetSwitchWeapon_Impact_Caused_By_Player(class AA
 // Function audio_function_library.audio_function_library_C.FindElementalAudioFromOwnerDict
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// const TMap<EArchonElementType, class UAkAudioEvent*>&Elem2AkDict                                            (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<EArchonElementType, class UAkAudioEvent*>&Elem2AkDict                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // class UObject*                          Owner                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UAkAudioEvent**                   AkEvent                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uaudio_function_library_C::FindElementalAudioFromOwnerDict(const TMap<EArchonElementType, class UAkAudioEvent*>& Elem2AkDict, class UObject* Owner, class UObject* __WorldContext, class UAkAudioEvent** AkEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("audio_function_library_C", "FindElementalAudioFromOwnerDict");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "audio_function_library_C", "FindElementalAudioFromOwnerDict", FuncInfo);
 
 	Params::audio_function_library_C_FindElementalAudioFromOwnerDict Parms{};
 
@@ -217,10 +203,8 @@ void Uaudio_function_library_C::FindElementalAudioFromOwnerDict(const TMap<EArch
 
 void Uaudio_function_library_C::Audio___Weapon_Impact_Dummy(class FName PlayerWeaponType, class AActor* Pawn_Owner, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("audio_function_library_C", "Audio - Weapon Impact Dummy");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "audio_function_library_C", "Audio - Weapon Impact Dummy", FuncInfo);
 
 	Params::audio_function_library_C_Audio___Weapon_Impact_Dummy Parms{};
 

@@ -23,7 +23,7 @@ class Uterms_of_service_2016_11_29_bp_C final : public UObject
 public:
 	class FText                                   Title;                                             // 0x0028(0x0018)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance)
 	class FText                                   Date;                                              // 0x0040(0x0018)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance)
-	TArray<class FText>                           Paragraphs;                                        // 0x0058(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class FText>                           Paragraphs;                                        // 0x0058(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance)
 	struct FDateTime                              VersionDate;                                       // 0x0068(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 
 public:

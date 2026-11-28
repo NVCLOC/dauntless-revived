@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ujournal_tabs_widget_bpw_C::ExecuteUbergraph_journal_tabs_widget_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tabs_widget_bpw_C", "ExecuteUbergraph_journal_tabs_widget_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "journal_tabs_widget_bpw_C", "ExecuteUbergraph_journal_tabs_widget_bpw", FuncInfo);
 
 	Params::journal_tabs_widget_bpw_C_ExecuteUbergraph_journal_tabs_widget_bpw Parms{};
 
@@ -44,10 +42,8 @@ void Ujournal_tabs_widget_bpw_C::ExecuteUbergraph_journal_tabs_widget_bpw(int32 
 
 void Ujournal_tabs_widget_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tabs_widget_bpw_C", "UpdateButtonHints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateButtonHints", FnName));
 
 	Params::journal_tabs_widget_bpw_C_UpdateButtonHints Parms{};
 
@@ -65,10 +61,8 @@ void Ujournal_tabs_widget_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UT
 
 void Ujournal_tabs_widget_bpw_C::OnLoaded_A058EA6248D678A919D5DF91C8824F64(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tabs_widget_bpw_C", "OnLoaded_A058EA6248D678A919D5DF91C8824F64");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF91C8824F64", FnName));
 
 	Params::journal_tabs_widget_bpw_C_OnLoaded_A058EA6248D678A919D5DF91C8824F64 Parms{};
 
@@ -85,10 +79,8 @@ void Ujournal_tabs_widget_bpw_C::OnLoaded_A058EA6248D678A919D5DF91C8824F64(class
 
 void Ujournal_tabs_widget_bpw_C::OnLoaded_A058EA6248D678A919D5DF915EADBB73(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tabs_widget_bpw_C", "OnLoaded_A058EA6248D678A919D5DF915EADBB73");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF915EADBB73", FnName));
 
 	Params::journal_tabs_widget_bpw_C_OnLoaded_A058EA6248D678A919D5DF915EADBB73 Parms{};
 
@@ -99,16 +91,14 @@ void Ujournal_tabs_widget_bpw_C::OnLoaded_A058EA6248D678A919D5DF915EADBB73(class
 
 
 // Function journal_tabs_widget_bpw.journal_tabs_widget_bpw_C.GetButtons
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class Ujournal_tab_button_bpw_C*>*NewParam                                               (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class Ujournal_tab_button_bpw_C*>*NewParam                                               (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Ujournal_tabs_widget_bpw_C::GetButtons(TArray<class Ujournal_tab_button_bpw_C*>* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tabs_widget_bpw_C", "GetButtons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetButtons", FnName));
 
 	Params::journal_tabs_widget_bpw_C_GetButtons Parms{};
 

@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
+#include "eqs_gameplay_type_structs.hpp"
+#include "relative_or_world_structs.hpp"
 #include "eqs_aimed_projectile_data_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "AIModule_structs.hpp"
 #include "eqs_actor_data_structs.hpp"
-#include "relative_or_world_structs.hpp"
-#include "eqs_gameplay_type_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "eqs_lobbed_projectile_data_structs.hpp"
 
 
@@ -29,8 +29,8 @@ public:
 	float                                         Delay_2_0F6FEF5E4DB6107E59994DB604FB9EA9;          // 0x0000(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UEnvQuery*                              EQSTargetting_18_D3A83F2943DBCFF829F124A10BFA4803; // 0x0008(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FEnvNamedValue>                 EQSTargettingParams_38_5FA7000D4DE61ADAAB39238BAB512ABC; // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FVector>                        ManualTargetting_20_06ABC6B4463C399C7575658CA6622FB7; // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FEnvNamedValue>                 EQSTargettingParams_38_5FA7000D4DE61ADAAB39238BAB512ABC; // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FVector>                        ManualTargetting_20_06ABC6B4463C399C7575658CA6622FB7; // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	Erelative_or_world                            ManualTargettingType_42_C3D45180476D4A6DB3BD3080C7F555A0; // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	Eeqs_gameplay_type                            GameplayType_32_3EE299684A9BC408D65D888BCBBEB2EC;  // 0x0031(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_32[0xE];                                       // 0x0032(0x000E)(Fixing Size After Last Property [ Dumper-7 ])

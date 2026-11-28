@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucontrols_overlay_bpw_C::ExecuteUbergraph_controls_overlay_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("controls_overlay_bpw_C", "ExecuteUbergraph_controls_overlay_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "controls_overlay_bpw_C", "ExecuteUbergraph_controls_overlay_bpw", FuncInfo);
 
 	Params::controls_overlay_bpw_C_ExecuteUbergraph_controls_overlay_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ucontrols_overlay_bpw_C::ExecuteUbergraph_controls_overlay_bpw(int32 EntryP
 
 void Ucontrols_overlay_bpw_C::CloseControlOverlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("controls_overlay_bpw_C", "CloseControlOverlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseControlOverlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ucontrols_overlay_bpw_C::CloseControlOverlay()
 
 void Ucontrols_overlay_bpw_C::OnSynchronizeProperties()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("controls_overlay_bpw_C", "OnSynchronizeProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSynchronizeProperties", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Ucontrols_overlay_bpw_C::OnSynchronizeProperties()
 
 void Ucontrols_overlay_bpw_C::InputSwap(bool UsingGamepad_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("controls_overlay_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::controls_overlay_bpw_C_InputSwap Parms{};
 
@@ -89,10 +81,8 @@ void Ucontrols_overlay_bpw_C::InputSwap(bool UsingGamepad_0)
 
 void Ucontrols_overlay_bpw_C::SwaptoComboKeyOverlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("controls_overlay_bpw_C", "SwaptoComboKeyOverlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwaptoComboKeyOverlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Ucontrols_overlay_bpw_C::SwaptoComboKeyOverlay()
 
 void Ucontrols_overlay_bpw_C::SwaptoKeyBindingOverlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("controls_overlay_bpw_C", "SwaptoKeyBindingOverlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwaptoKeyBindingOverlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Ucontrols_overlay_bpw_C::SwaptoKeyBindingOverlay()
 
 void Ucontrols_overlay_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("controls_overlay_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -135,10 +121,8 @@ void Ucontrols_overlay_bpw_C::Construct()
 
 struct FEventReply Ucontrols_overlay_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("controls_overlay_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::controls_overlay_bpw_C_OnKeyDown Parms{};
 
@@ -160,10 +144,8 @@ struct FEventReply Ucontrols_overlay_bpw_C::OnKeyDown(const struct FGeometry& My
 
 struct FEventReply Ucontrols_overlay_bpw_C::OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("controls_overlay_bpw_C", "OnKeyUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyUp", FnName));
 
 	Params::controls_overlay_bpw_C_OnKeyUp Parms{};
 
@@ -183,10 +165,8 @@ struct FEventReply Ucontrols_overlay_bpw_C::OnKeyUp(const struct FGeometry& MyGe
 
 class FText Ucontrols_overlay_bpw_C::GetText_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("controls_overlay_bpw_C", "GetText_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetText_0", FnName));
 
 	Params::controls_overlay_bpw_C_GetText_0 Parms{};
 

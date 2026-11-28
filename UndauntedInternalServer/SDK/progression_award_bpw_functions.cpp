@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uprogression_award_bpw_C::ExecuteUbergraph_progression_award_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_award_bpw_C", "ExecuteUbergraph_progression_award_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "progression_award_bpw_C", "ExecuteUbergraph_progression_award_bpw", FuncInfo);
 
 	Params::progression_award_bpw_C_ExecuteUbergraph_progression_award_bpw Parms{};
 
@@ -39,14 +37,12 @@ void Uprogression_award_bpw_C::ExecuteUbergraph_progression_award_bpw(int32 Entr
 // Function progression_award_bpw.progression_award_bpw_C.ReceivedPatronBoostPlayers
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FString>&                  PatronBoostPlayers                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class FString>&                  PatronBoostPlayers                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uprogression_award_bpw_C::ReceivedPatronBoostPlayers(TArray<class FString>& PatronBoostPlayers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_award_bpw_C", "ReceivedPatronBoostPlayers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedPatronBoostPlayers", FnName));
 
 	Params::progression_award_bpw_C_ReceivedPatronBoostPlayers Parms{};
 
@@ -65,10 +61,8 @@ void Uprogression_award_bpw_C::ReceivedPatronBoostPlayers(TArray<class FString>&
 
 void Uprogression_award_bpw_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_award_bpw_C", "OnAnimationFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationFinished", FnName));
 
 	Params::progression_award_bpw_C_OnAnimationFinished Parms{};
 
@@ -85,10 +79,8 @@ void Uprogression_award_bpw_C::OnAnimationFinished(const class UWidgetAnimation*
 
 void Uprogression_award_bpw_C::Bar_Animation_Finished(const struct Fprogression_event& Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_award_bpw_C", "Bar Animation Finished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Bar Animation Finished", FnName));
 
 	Params::progression_award_bpw_C_Bar_Animation_Finished Parms{};
 
@@ -103,10 +95,8 @@ void Uprogression_award_bpw_C::Bar_Animation_Finished(const struct Fprogression_
 
 void Uprogression_award_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_award_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -120,10 +110,8 @@ void Uprogression_award_bpw_C::Construct()
 
 void Uprogression_award_bpw_C::Set_Rank_Number(class UTextBlock* Target, int32 Number)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_award_bpw_C", "Set Rank Number");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Rank Number", FnName));
 
 	Params::progression_award_bpw_C_Set_Rank_Number Parms{};
 
@@ -137,15 +125,13 @@ void Uprogression_award_bpw_C::Set_Rank_Number(class UTextBlock* Target, int32 N
 // Function progression_award_bpw.progression_award_bpw_C.Setup Events
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const struct Fprogression_award&        Grant_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+// const struct Fprogression_award&        Grant_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // float*                                  Duration                                               (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uprogression_award_bpw_C::Setup_Events(const struct Fprogression_award& Grant_0, float* Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_award_bpw_C", "Setup Events");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Events", FnName));
 
 	Params::progression_award_bpw_C_Setup_Events Parms{};
 
@@ -165,10 +151,8 @@ void Uprogression_award_bpw_C::Setup_Events(const struct Fprogression_award& Gra
 
 void Uprogression_award_bpw_C::Add_Bar_Animation_to_Panel(class UWidget* BarAnimation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_award_bpw_C", "Add Bar Animation to Panel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Add Bar Animation to Panel", FnName));
 
 	Params::progression_award_bpw_C_Add_Bar_Animation_to_Panel Parms{};
 

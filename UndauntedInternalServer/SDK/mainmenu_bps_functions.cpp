@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umainmenu_bps_C::ExecuteUbergraph_mainmenu_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_bps_C", "ExecuteUbergraph_mainmenu_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mainmenu_bps_C", "ExecuteUbergraph_mainmenu_bps", FuncInfo);
 
 	Params::mainmenu_bps_C_ExecuteUbergraph_mainmenu_bps Parms{};
 
@@ -36,15 +34,25 @@ void Umainmenu_bps_C::ExecuteUbergraph_mainmenu_bps(int32 EntryPoint)
 }
 
 
+// Function mainmenu_bps.mainmenu_bps_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void Umainmenu_bps_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function mainmenu_bps.mainmenu_bps_C.OnBackOnePanel
 // (Event, Protected, BlueprintEvent)
 
 void Umainmenu_bps_C::OnBackOnePanel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_bps_C", "OnBackOnePanel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBackOnePanel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,24 +63,8 @@ void Umainmenu_bps_C::OnBackOnePanel()
 
 void Umainmenu_bps_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_bps_C", "OnScreenHideBeginEvent");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function mainmenu_bps.mainmenu_bps_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void Umainmenu_bps_C::Construct()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mainmenu_bps_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

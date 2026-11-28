@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ibpi_gamestate_C::AuthSetDebugEQSGameplayEnabled(bool Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "AuthSetDebugEQSGameplayEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthSetDebugEQSGameplayEnabled", FnName));
 
 	Params::bpi_gamestate_C_AuthSetDebugEQSGameplayEnabled Parms{};
 
@@ -43,10 +41,8 @@ void Ibpi_gamestate_C::AuthSetDebugEQSGameplayEnabled(bool Enabled)
 
 void Ibpi_gamestate_C::AuthUpdateRemainingTime(float RemainingTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "AuthUpdateRemainingTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthUpdateRemainingTime", FnName));
 
 	Params::bpi_gamestate_C_AuthUpdateRemainingTime Parms{};
 
@@ -63,10 +59,8 @@ void Ibpi_gamestate_C::AuthUpdateRemainingTime(float RemainingTime)
 
 void Ibpi_gamestate_C::GetMissionTimeRemaining(float* TimeRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "GetMissionTimeRemaining");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMissionTimeRemaining", FnName));
 
 	Params::bpi_gamestate_C_GetMissionTimeRemaining Parms{};
 
@@ -84,10 +78,8 @@ void Ibpi_gamestate_C::GetMissionTimeRemaining(float* TimeRemaining)
 
 void Ibpi_gamestate_C::AuthInformMaxDangerActiveState(bool MaxDangerActive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "AuthInformMaxDangerActiveState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthInformMaxDangerActiveState", FnName));
 
 	Params::bpi_gamestate_C_AuthInformMaxDangerActiveState Parms{};
 
@@ -102,10 +94,8 @@ void Ibpi_gamestate_C::AuthInformMaxDangerActiveState(bool MaxDangerActive)
 
 void Ibpi_gamestate_C::PlayersArrivedOnIsland()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "PlayersArrivedOnIsland");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PlayersArrivedOnIsland", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -118,10 +108,8 @@ void Ibpi_gamestate_C::PlayersArrivedOnIsland()
 
 void Ibpi_gamestate_C::TrackBehemothSpawn(class AArchonBehemoth* NewBehemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "TrackBehemothSpawn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TrackBehemothSpawn", FnName));
 
 	Params::bpi_gamestate_C_TrackBehemothSpawn Parms{};
 
@@ -134,14 +122,12 @@ void Ibpi_gamestate_C::TrackBehemothSpawn(class AArchonBehemoth* NewBehemoth)
 // Function bpi_gamestate.bpi_gamestate_C.GetSpawnedBehemoths
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AArchonBehemoth*>*         SpawnedBehemoths                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBehemoth*>*         SpawnedBehemoths                                       (Parm, OutParm, ZeroConstructor)
 
 void Ibpi_gamestate_C::GetSpawnedBehemoths(TArray<class AArchonBehemoth*>* SpawnedBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "GetSpawnedBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSpawnedBehemoths", FnName));
 
 	Params::bpi_gamestate_C_GetSpawnedBehemoths Parms{};
 
@@ -159,10 +145,8 @@ void Ibpi_gamestate_C::GetSpawnedBehemoths(TArray<class AArchonBehemoth*>* Spawn
 
 void Ibpi_gamestate_C::SetCombatTextType(Ecombat_text_type CombatTextType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "SetCombatTextType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCombatTextType", FnName));
 
 	Params::bpi_gamestate_C_SetCombatTextType Parms{};
 
@@ -179,10 +163,8 @@ void Ibpi_gamestate_C::SetCombatTextType(Ecombat_text_type CombatTextType)
 
 void Ibpi_gamestate_C::GetMusicSystemActor(class AActor** Actor_BP_MusicSystem_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "GetMusicSystemActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMusicSystemActor", FnName));
 
 	Params::bpi_gamestate_C_GetMusicSystemActor Parms{};
 
@@ -201,10 +183,8 @@ void Ibpi_gamestate_C::GetMusicSystemActor(class AActor** Actor_BP_MusicSystem_)
 
 void Ibpi_gamestate_C::AuthBroadcastSetComponentActive(class UActorComponent* ActorComponent, bool NewActive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "AuthBroadcastSetComponentActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthBroadcastSetComponentActive", FnName));
 
 	Params::bpi_gamestate_C_AuthBroadcastSetComponentActive Parms{};
 
@@ -222,10 +202,8 @@ void Ibpi_gamestate_C::AuthBroadcastSetComponentActive(class UActorComponent* Ac
 
 void Ibpi_gamestate_C::HasGameStarted(bool* GameStarted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "HasGameStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"HasGameStarted", FnName));
 
 	Params::bpi_gamestate_C_HasGameStarted Parms{};
 
@@ -248,10 +226,8 @@ void Ibpi_gamestate_C::HasGameStarted(bool* GameStarted)
 
 void Ibpi_gamestate_C::BroadcastDebugSphere(const struct FVector& Center, float Radius, int32 Segments, const struct FLinearColor& Color, float Duration, float Thickness)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "BroadcastDebugSphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BroadcastDebugSphere", FnName));
 
 	Params::bpi_gamestate_C_BroadcastDebugSphere Parms{};
 
@@ -278,10 +254,8 @@ void Ibpi_gamestate_C::BroadcastDebugSphere(const struct FVector& Center, float 
 
 void Ibpi_gamestate_C::BroadcastDebugArrow(const struct FVector& Start, const struct FVector& End, float ArrowSize, const struct FLinearColor& Color, float Duration, float Thickness)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "BroadcastDebugArrow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BroadcastDebugArrow", FnName));
 
 	Params::bpi_gamestate_C_BroadcastDebugArrow Parms{};
 
@@ -305,10 +279,8 @@ void Ibpi_gamestate_C::BroadcastDebugArrow(const struct FVector& Start, const st
 
 void Ibpi_gamestate_C::BroadcastDebugTargetting(const struct Fbehemoth_targetting_data& TargettingData, const struct FTransform& SourceTransform, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "BroadcastDebugTargetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BroadcastDebugTargetting", FnName));
 
 	Params::bpi_gamestate_C_BroadcastDebugTargetting Parms{};
 
@@ -327,10 +299,8 @@ void Ibpi_gamestate_C::BroadcastDebugTargetting(const struct Fbehemoth_targettin
 
 void Ibpi_gamestate_C::AddSelectedBehemoth(class FName BehemothName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "AddSelectedBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddSelectedBehemoth", FnName));
 
 	Params::bpi_gamestate_C_AddSelectedBehemoth Parms{};
 
@@ -347,10 +317,8 @@ void Ibpi_gamestate_C::AddSelectedBehemoth(class FName BehemothName)
 
 void Ibpi_gamestate_C::RemoveSelectedBehemoth(class FName BehemothName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "RemoveSelectedBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RemoveSelectedBehemoth", FnName));
 
 	Params::bpi_gamestate_C_RemoveSelectedBehemoth Parms{};
 
@@ -363,14 +331,12 @@ void Ibpi_gamestate_C::RemoveSelectedBehemoth(class FName BehemothName)
 // Function bpi_gamestate.bpi_gamestate_C.GetTheSelectedBehemoths
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    AllTheSelectedBehemoths                                (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    AllTheSelectedBehemoths                                (Parm, OutParm, ZeroConstructor)
 
 void Ibpi_gamestate_C::GetTheSelectedBehemoths(TArray<class FName>* AllTheSelectedBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "GetTheSelectedBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetTheSelectedBehemoths", FnName));
 
 	Params::bpi_gamestate_C_GetTheSelectedBehemoths Parms{};
 
@@ -388,10 +354,8 @@ void Ibpi_gamestate_C::GetTheSelectedBehemoths(TArray<class FName>* AllTheSelect
 
 void Ibpi_gamestate_C::ShouldIgnoreFreebieLootForEarlyBehemoths(bool* IgnoreFreebieLootForEarlyBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "ShouldIgnoreFreebieLootForEarlyBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ShouldIgnoreFreebieLootForEarlyBehemoths", FnName));
 
 	Params::bpi_gamestate_C_ShouldIgnoreFreebieLootForEarlyBehemoths Parms{};
 
@@ -409,10 +373,8 @@ void Ibpi_gamestate_C::ShouldIgnoreFreebieLootForEarlyBehemoths(bool* IgnoreFree
 
 void Ibpi_gamestate_C::AuthPushChatMessage(const class FText& Message)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "AuthPushChatMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthPushChatMessage", FnName));
 
 	Params::bpi_gamestate_C_AuthPushChatMessage Parms{};
 
@@ -429,10 +391,8 @@ void Ibpi_gamestate_C::AuthPushChatMessage(const class FText& Message)
 
 void Ibpi_gamestate_C::IsCombatTextEnabled(bool* CombatTextEnabled) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "IsCombatTextEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsCombatTextEnabled", FnName));
 
 	Params::bpi_gamestate_C_IsCombatTextEnabled Parms{};
 
@@ -450,10 +410,8 @@ void Ibpi_gamestate_C::IsCombatTextEnabled(bool* CombatTextEnabled) const
 
 void Ibpi_gamestate_C::IsDebugEQSGameplayEnabled(bool* DebugEQSGameplayEnabled) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "IsDebugEQSGameplayEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsDebugEQSGameplayEnabled", FnName));
 
 	Params::bpi_gamestate_C_IsDebugEQSGameplayEnabled Parms{};
 
@@ -471,10 +429,8 @@ void Ibpi_gamestate_C::IsDebugEQSGameplayEnabled(bool* DebugEQSGameplayEnabled) 
 
 void Ibpi_gamestate_C::IsPowerAndResistanceEnabled(bool* PowerAndResistanceEnabled) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "IsPowerAndResistanceEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsPowerAndResistanceEnabled", FnName));
 
 	Params::bpi_gamestate_C_IsPowerAndResistanceEnabled Parms{};
 
@@ -492,10 +448,8 @@ void Ibpi_gamestate_C::IsPowerAndResistanceEnabled(bool* PowerAndResistanceEnabl
 
 void Ibpi_gamestate_C::GetCombatTextType(Ecombat_text_type* CombatTextType) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "GetCombatTextType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCombatTextType", FnName));
 
 	Params::bpi_gamestate_C_GetCombatTextType Parms{};
 
@@ -514,10 +468,8 @@ void Ibpi_gamestate_C::GetCombatTextType(Ecombat_text_type* CombatTextType) cons
 
 void Ibpi_gamestate_C::GetExpectedPlayerCount(int32* ExpectedPlayerCount, int32* DebugRawExpectedPlayerCountVariable) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamestate_C", "GetExpectedPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetExpectedPlayerCount", FnName));
 
 	Params::bpi_gamestate_C_GetExpectedPlayerCount Parms{};
 

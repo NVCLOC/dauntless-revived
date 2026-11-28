@@ -18,7 +18,7 @@ SDK_NAMESPACE_START
 struct Factor_list final
 {
 public:
-	TArray<class AActor*>                         ActorList_3_07C279FB421FFA9E1F85EBBA536FE0B8;      // 0x0000(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
+	TArray<class AActor*>                         ActorList_3_07C279FB421FFA9E1F85EBBA536FE0B8;      // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 };
 DUMPER7_ASSERTS_Factor_list;
 

@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -84,15 +84,6 @@ public:
 };
 DUMPER7_ASSERTS_skyfisher4_flying_kite_C_OnBlendedOut;
 
-// Function skyfisher4_flying_kite.skyfisher4_flying_kite_C.BP_OnEnter
-// 0x0008 (0x0008 - 0x0000)
-struct skyfisher4_flying_kite_C_BP_OnEnter final
-{
-public:
-	struct FOnEnterParams                         EnterParams;                                       // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor)
-};
-DUMPER7_ASSERTS_skyfisher4_flying_kite_C_BP_OnEnter;
-
 // Function skyfisher4_flying_kite.skyfisher4_flying_kite_C.BP_EvaluateTransitionToDestStates
 // 0x0018 (0x0018 - 0x0000)
 struct skyfisher4_flying_kite_C_BP_EvaluateTransitionToDestStates final
@@ -103,6 +94,15 @@ public:
 	class UArchonActivityStateNode*               CallFunc_BP_EvaluateTransitionToDestStates_ReturnValue; // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_skyfisher4_flying_kite_C_BP_EvaluateTransitionToDestStates;
+
+// Function skyfisher4_flying_kite.skyfisher4_flying_kite_C.BP_OnEnter
+// 0x0008 (0x0008 - 0x0000)
+struct skyfisher4_flying_kite_C_BP_OnEnter final
+{
+public:
+	struct FOnEnterParams                         EnterParams;                                       // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor)
+};
+DUMPER7_ASSERTS_skyfisher4_flying_kite_C_BP_OnEnter;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

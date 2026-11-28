@@ -12,8 +12,8 @@
 
 #include "name_float_struct_structs.hpp"
 #include "Engine_structs.hpp"
-#include "effect_magitudes_struct_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
+#include "effect_magitudes_struct_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -68,13 +68,13 @@ public:
 	class UAbilitySystemComponent*                CallFunc_GetAbilitySystemComponent_ReturnValue;    // 0x00F0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x00F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_F9[0x7];                                       // 0x00F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fname_float_struct>             K2Node_MakeArray_Array;                            // 0x0100(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	struct Feffect_magitudes_struct               K2Node_MakeStruct_effect_magitudes_struct;         // 0x0110(0x0018)(HasGetValueTypeHash)
+	TArray<struct Fname_float_struct>             K2Node_MakeArray_Array;                            // 0x0100(0x0010)(ZeroConstructor, ReferenceParm)
+	struct Feffect_magitudes_struct               K2Node_MakeStruct_effect_magitudes_struct;         // 0x0110(0x0018)(ZeroConstructor, HasGetValueTypeHash)
 	struct FActiveGameplayEffectHandle            CallFunc_Array_Get_Item;                           // 0x0128(0x0008)(NoDestructor, HasGetValueTypeHash)
-	TArray<struct Feffect_magitudes_struct>       K2Node_MakeArray_Array_1;                          // 0x0130(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Feffect_magitudes_struct>       K2Node_MakeArray_Array_1;                          // 0x0130(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_RemoveActiveGameplayEffect_ReturnValue;   // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_141[0x7];                                      // 0x0141(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FActiveGameplayEffectHandle>    CallFunc_ApplyGameplayEffects_AppliedSpecs;        // 0x0148(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FActiveGameplayEffectHandle>    CallFunc_ApplyGameplayEffects_AppliedSpecs;        // 0x0148(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0158(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x015C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_NotEqual_BoolBool_ReturnValue;            // 0x015D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

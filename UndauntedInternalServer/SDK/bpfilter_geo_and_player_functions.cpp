@@ -17,17 +17,15 @@
 SDK_NAMESPACE_START
 
 // Function bpfilter_geo_and_player.bpfilter_geo_and_player_C.PassesFilter
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // const struct FHitResult&                Result                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
 bool Ubpfilter_geo_and_player_C::PassesFilter(const struct FHitResult& Result) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpfilter_geo_and_player_C", "PassesFilter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PassesFilter", FnName));
 
 	Params::bpfilter_geo_and_player_C_PassesFilter Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABP_AoE_Consumable_Grenade_Base_C::ExecuteUbergraph_BP_AoE_Consumable_Grenade_Base(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AoE_Consumable_Grenade_Base_C", "ExecuteUbergraph_BP_AoE_Consumable_Grenade_Base");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_AoE_Consumable_Grenade_Base_C", "ExecuteUbergraph_BP_AoE_Consumable_Grenade_Base", FuncInfo);
 
 	Params::BP_AoE_Consumable_Grenade_Base_C_ExecuteUbergraph_BP_AoE_Consumable_Grenade_Base Parms{};
 
@@ -43,10 +41,8 @@ void ABP_AoE_Consumable_Grenade_Base_C::ExecuteUbergraph_BP_AoE_Consumable_Grena
 
 void ABP_AoE_Consumable_Grenade_Base_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AoE_Consumable_Grenade_Base_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::BP_AoE_Consumable_Grenade_Base_C_ReceiveTick Parms{};
 
@@ -64,10 +60,8 @@ void ABP_AoE_Consumable_Grenade_Base_C::ReceiveTick(float DeltaSeconds)
 
 void ABP_AoE_Consumable_Grenade_Base_C::GetCustomDamageScale(class AActor* TargetActor, float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_AoE_Consumable_Grenade_Base_C", "GetCustomDamageScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCustomDamageScale", FnName));
 
 	Params::BP_AoE_Consumable_Grenade_Base_C_GetCustomDamageScale Parms{};
 

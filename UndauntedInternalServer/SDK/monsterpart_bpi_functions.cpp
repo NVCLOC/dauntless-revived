@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Imonsterpart_bpi_C::GetBodyPartType(Ebehemoth_bodypart_type* BodyPartType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("monsterpart_bpi_C", "GetBodyPartType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBodyPartType", FnName));
 
 	Params::monsterpart_bpi_C_GetBodyPartType Parms{};
 
@@ -44,10 +42,8 @@ void Imonsterpart_bpi_C::GetBodyPartType(Ebehemoth_bodypart_type* BodyPartType)
 
 void Imonsterpart_bpi_C::GetCurrentPartType(Ebehemoth_part_type* PartType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("monsterpart_bpi_C", "GetCurrentPartType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentPartType", FnName));
 
 	Params::monsterpart_bpi_C_GetCurrentPartType Parms{};
 
@@ -61,14 +57,12 @@ void Imonsterpart_bpi_C::GetCurrentPartType(Ebehemoth_part_type* PartType)
 // Function monsterpart_bpi.monsterpart_bpi_C.GetSeverPhatBones
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    SeverPhatBones                                         (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    SeverPhatBones                                         (Parm, OutParm, ZeroConstructor)
 
 void Imonsterpart_bpi_C::GetSeverPhatBones(TArray<class FName>* SeverPhatBones)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("monsterpart_bpi_C", "GetSeverPhatBones");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSeverPhatBones", FnName));
 
 	Params::monsterpart_bpi_C_GetSeverPhatBones Parms{};
 
@@ -82,14 +76,12 @@ void Imonsterpart_bpi_C::GetSeverPhatBones(TArray<class FName>* SeverPhatBones)
 // Function monsterpart_bpi.monsterpart_bpi_C.GetPhatBones
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    PhATBones                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    PhATBones                                              (Parm, OutParm, ZeroConstructor)
 
 void Imonsterpart_bpi_C::GetPhatBones(TArray<class FName>* PhATBones)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("monsterpart_bpi_C", "GetPhatBones");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPhatBones", FnName));
 
 	Params::monsterpart_bpi_C_GetPhatBones Parms{};
 
@@ -110,10 +102,8 @@ void Imonsterpart_bpi_C::GetPhatBones(TArray<class FName>* PhATBones)
 
 void Imonsterpart_bpi_C::GetParticleAttachBoneAndLocationInterface(class USceneComponent** AttachComponent, class FName* BoneName, struct FVector* OffsetFromBone, struct FVector* FinalWorldLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("monsterpart_bpi_C", "GetParticleAttachBoneAndLocationInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetParticleAttachBoneAndLocationInterface", FnName));
 
 	Params::monsterpart_bpi_C_GetParticleAttachBoneAndLocationInterface Parms{};
 
@@ -140,10 +130,8 @@ void Imonsterpart_bpi_C::GetParticleAttachBoneAndLocationInterface(class USceneC
 
 void Imonsterpart_bpi_C::DisablePart(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("monsterpart_bpi_C", "DisablePart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DisablePart", FnName));
 
 	Params::monsterpart_bpi_C_DisablePart Parms{};
 
@@ -161,10 +149,8 @@ void Imonsterpart_bpi_C::DisablePart(bool* Success)
 
 void Imonsterpart_bpi_C::RestorePart(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("monsterpart_bpi_C", "RestorePart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RestorePart", FnName));
 
 	Params::monsterpart_bpi_C_RestorePart Parms{};
 
@@ -182,10 +168,8 @@ void Imonsterpart_bpi_C::RestorePart(bool* Success)
 
 void Imonsterpart_bpi_C::CanBeSelectedForFocusFire(bool* CanBeSelectedForFocusFire_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("monsterpart_bpi_C", "CanBeSelectedForFocusFire");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CanBeSelectedForFocusFire", FnName));
 
 	Params::monsterpart_bpi_C_CanBeSelectedForFocusFire Parms{};
 
@@ -203,10 +187,8 @@ void Imonsterpart_bpi_C::CanBeSelectedForFocusFire(bool* CanBeSelectedForFocusFi
 
 void Imonsterpart_bpi_C::GetVFXBoneName(class FName* BoneName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("monsterpart_bpi_C", "GetVFXBoneName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetVFXBoneName", FnName));
 
 	Params::monsterpart_bpi_C_GetVFXBoneName Parms{};
 
@@ -224,10 +206,8 @@ void Imonsterpart_bpi_C::GetVFXBoneName(class FName* BoneName)
 
 void Imonsterpart_bpi_C::GetPartName(class FName* PartName) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("monsterpart_bpi_C", "GetPartName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPartName", FnName));
 
 	Params::monsterpart_bpi_C_GetPartName Parms{};
 

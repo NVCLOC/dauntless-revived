@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void IBPI_CombatGameMode_C::On_Monster_Death(class AArchonBehemoth* Behemoth, float FightDuration, bool TriggerEndOfGameCeremony)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "On Monster Death");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"On Monster Death", FnName));
 
 	Params::BPI_CombatGameMode_C_On_Monster_Death Parms{};
 
@@ -47,10 +45,8 @@ void IBPI_CombatGameMode_C::On_Monster_Death(class AArchonBehemoth* Behemoth, fl
 
 void IBPI_CombatGameMode_C::Get_Remaining_Player_Rescues(int32* Remaining_Player_Rescue_Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "Get Remaining Player Rescues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Get Remaining Player Rescues", FnName));
 
 	Params::BPI_CombatGameMode_C_Get_Remaining_Player_Rescues Parms{};
 
@@ -66,10 +62,8 @@ void IBPI_CombatGameMode_C::Get_Remaining_Player_Rescues(int32* Remaining_Player
 
 void IBPI_CombatGameMode_C::Mission_Failure()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "Mission Failure");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Mission Failure", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -83,10 +77,8 @@ void IBPI_CombatGameMode_C::Mission_Failure()
 
 void IBPI_CombatGameMode_C::Debug_Get_Player_Color(int32 InColorIndex, struct FLinearColor* Linear_Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "Debug Get Player Color");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Debug Get Player Color", FnName));
 
 	Params::BPI_CombatGameMode_C_Debug_Get_Player_Color Parms{};
 
@@ -106,10 +98,8 @@ void IBPI_CombatGameMode_C::Debug_Get_Player_Color(int32 InColorIndex, struct FL
 
 void IBPI_CombatGameMode_C::Assign_Free_Player_Color_Index(int32* OutColorIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "Assign Free Player Color Index");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Assign Free Player Color Index", FnName));
 
 	Params::BPI_CombatGameMode_C_Assign_Free_Player_Color_Index Parms{};
 
@@ -127,10 +117,8 @@ void IBPI_CombatGameMode_C::Assign_Free_Player_Color_Index(int32* OutColorIndex)
 
 void IBPI_CombatGameMode_C::GetExpectedPlayerCount(int32* Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "GetExpectedPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetExpectedPlayerCount", FnName));
 
 	Params::BPI_CombatGameMode_C_GetExpectedPlayerCount Parms{};
 
@@ -149,10 +137,8 @@ void IBPI_CombatGameMode_C::GetExpectedPlayerCount(int32* Count)
 
 void IBPI_CombatGameMode_C::BindBehemothDeathEvent(class AArchonBehemoth* Behemoth, bool TriggerEndOfMission)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "BindBehemothDeathEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BindBehemothDeathEvent", FnName));
 
 	Params::BPI_CombatGameMode_C_BindBehemothDeathEvent Parms{};
 
@@ -170,10 +156,8 @@ void IBPI_CombatGameMode_C::BindBehemothDeathEvent(class AArchonBehemoth* Behemo
 
 void IBPI_CombatGameMode_C::RegisterPlayerRevived(class AArchonCharacter* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "RegisterPlayerRevived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RegisterPlayerRevived", FnName));
 
 	Params::BPI_CombatGameMode_C_RegisterPlayerRevived Parms{};
 
@@ -188,10 +172,8 @@ void IBPI_CombatGameMode_C::RegisterPlayerRevived(class AArchonCharacter* Player
 
 void IBPI_CombatGameMode_C::RegisterBehemothFlee()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "RegisterBehemothFlee");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RegisterBehemothFlee", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -200,15 +182,13 @@ void IBPI_CombatGameMode_C::RegisterBehemothFlee()
 // Function BPI_CombatGameMode.BPI_CombatGameMode_C.BehemothRequested
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const struct Fbehemoth_spawn_data&      BehemothSpawnData                                      (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+// const struct Fbehemoth_spawn_data&      BehemothSpawnData                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // const struct Fbehemoth_spawn_params&    BehemothSpawnParams                                    (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
 
 void IBPI_CombatGameMode_C::BehemothRequested(const struct Fbehemoth_spawn_data& BehemothSpawnData, const struct Fbehemoth_spawn_params& BehemothSpawnParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "BehemothRequested");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BehemothRequested", FnName));
 
 	Params::BPI_CombatGameMode_C_BehemothRequested Parms{};
 
@@ -224,10 +204,8 @@ void IBPI_CombatGameMode_C::BehemothRequested(const struct Fbehemoth_spawn_data&
 
 void IBPI_CombatGameMode_C::RegisterStartOfCombat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "RegisterStartOfCombat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RegisterStartOfCombat", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -236,14 +214,12 @@ void IBPI_CombatGameMode_C::RegisterStartOfCombat()
 // Function BPI_CombatGameMode.BPI_CombatGameMode_C.GetSpawnedBehemoths
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AArchonBehemoth*>*         Behemoths                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBehemoth*>*         Behemoths                                              (Parm, OutParm, ZeroConstructor)
 
 void IBPI_CombatGameMode_C::GetSpawnedBehemoths(TArray<class AArchonBehemoth*>* Behemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "GetSpawnedBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSpawnedBehemoths", FnName));
 
 	Params::BPI_CombatGameMode_C_GetSpawnedBehemoths Parms{};
 
@@ -261,10 +237,8 @@ void IBPI_CombatGameMode_C::GetSpawnedBehemoths(TArray<class AArchonBehemoth*>* 
 
 void IBPI_CombatGameMode_C::setDanger(float Danger)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "setDanger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"setDanger", FnName));
 
 	Params::BPI_CombatGameMode_C_setDanger Parms{};
 
@@ -281,10 +255,8 @@ void IBPI_CombatGameMode_C::setDanger(float Danger)
 
 void IBPI_CombatGameMode_C::SetDangerSystemOverride(bool TurnOn_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "SetDangerSystemOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetDangerSystemOverride", FnName));
 
 	Params::BPI_CombatGameMode_C_SetDangerSystemOverride Parms{};
 
@@ -299,10 +271,8 @@ void IBPI_CombatGameMode_C::SetDangerSystemOverride(bool TurnOn_)
 
 void IBPI_CombatGameMode_C::PlayIntroCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "PlayIntroCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PlayIntroCinematic", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -315,10 +285,8 @@ void IBPI_CombatGameMode_C::PlayIntroCinematic()
 
 void IBPI_CombatGameMode_C::SetMissionTimeRemaining(float MissionTimeRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "SetMissionTimeRemaining");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetMissionTimeRemaining", FnName));
 
 	Params::BPI_CombatGameMode_C_SetMissionTimeRemaining Parms{};
 
@@ -335,10 +303,8 @@ void IBPI_CombatGameMode_C::SetMissionTimeRemaining(float MissionTimeRemaining)
 
 void IBPI_CombatGameMode_C::DebugGetRawExpectedPlayerCountVariable(int32* RawExpectedPlayerCount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "DebugGetRawExpectedPlayerCountVariable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DebugGetRawExpectedPlayerCountVariable", FnName));
 
 	Params::BPI_CombatGameMode_C_DebugGetRawExpectedPlayerCountVariable Parms{};
 
@@ -354,10 +320,8 @@ void IBPI_CombatGameMode_C::DebugGetRawExpectedPlayerCountVariable(int32* RawExp
 
 void IBPI_CombatGameMode_C::PauseMissionTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "PauseMissionTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PauseMissionTimer", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -370,10 +334,8 @@ void IBPI_CombatGameMode_C::PauseMissionTimer()
 
 void IBPI_CombatGameMode_C::GetCurrentMissionInfo(struct FArchonLobbyMissionInfo* MissionInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "GetCurrentMissionInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentMissionInfo", FnName));
 
 	Params::BPI_CombatGameMode_C_GetCurrentMissionInfo Parms{};
 
@@ -391,10 +353,8 @@ void IBPI_CombatGameMode_C::GetCurrentMissionInfo(struct FArchonLobbyMissionInfo
 
 void IBPI_CombatGameMode_C::GetDangerLevel(float* Danger)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "GetDangerLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDangerLevel", FnName));
 
 	Params::BPI_CombatGameMode_C_GetDangerLevel Parms{};
 
@@ -412,10 +372,8 @@ void IBPI_CombatGameMode_C::GetDangerLevel(float* Danger)
 
 void IBPI_CombatGameMode_C::GetConnectedPlayerCount(int32* Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "GetConnectedPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetConnectedPlayerCount", FnName));
 
 	Params::BPI_CombatGameMode_C_GetConnectedPlayerCount Parms{};
 
@@ -436,10 +394,8 @@ void IBPI_CombatGameMode_C::GetConnectedPlayerCount(int32* Count)
 
 void IBPI_CombatGameMode_C::StartEndOfMatchCeremony(bool Success_, float Duration, class AArchonBehemoth* BehemothKilled, EndOfMatch_GameType GameModeType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "StartEndOfMatchCeremony");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StartEndOfMatchCeremony", FnName));
 
 	Params::BPI_CombatGameMode_C_StartEndOfMatchCeremony Parms{};
 
@@ -459,10 +415,8 @@ void IBPI_CombatGameMode_C::StartEndOfMatchCeremony(bool Success_, float Duratio
 
 void IBPI_CombatGameMode_C::GetGameModeTunables(struct Fgame_mode_tunables* GameModeTunables)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "GetGameModeTunables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetGameModeTunables", FnName));
 
 	Params::BPI_CombatGameMode_C_GetGameModeTunables Parms{};
 
@@ -480,10 +434,8 @@ void IBPI_CombatGameMode_C::GetGameModeTunables(struct Fgame_mode_tunables* Game
 
 void IBPI_CombatGameMode_C::SetGameModeTunables(const struct Fgame_mode_tunables& GameModeTunables)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "SetGameModeTunables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetGameModeTunables", FnName));
 
 	Params::BPI_CombatGameMode_C_SetGameModeTunables Parms{};
 
@@ -500,10 +452,8 @@ void IBPI_CombatGameMode_C::SetGameModeTunables(const struct Fgame_mode_tunables
 
 void IBPI_CombatGameMode_C::GetIsAnyBehemothInCombat(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "GetIsAnyBehemothInCombat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsAnyBehemothInCombat", FnName));
 
 	Params::BPI_CombatGameMode_C_GetIsAnyBehemothInCombat Parms{};
 
@@ -521,10 +471,8 @@ void IBPI_CombatGameMode_C::GetIsAnyBehemothInCombat(bool* Return)
 
 void IBPI_CombatGameMode_C::SetDangerSystemPaused(bool Paused)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "SetDangerSystemPaused");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetDangerSystemPaused", FnName));
 
 	Params::BPI_CombatGameMode_C_SetDangerSystemPaused Parms{};
 
@@ -542,10 +490,8 @@ void IBPI_CombatGameMode_C::SetDangerSystemPaused(bool Paused)
 
 void IBPI_CombatGameMode_C::GetKillLootOverrideForBehemoth(class FName BehemothName, int32* KillLootAmountOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "GetKillLootOverrideForBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetKillLootOverrideForBehemoth", FnName));
 
 	Params::BPI_CombatGameMode_C_GetKillLootOverrideForBehemoth Parms{};
 
@@ -566,10 +512,8 @@ void IBPI_CombatGameMode_C::GetKillLootOverrideForBehemoth(class FName BehemothN
 
 void IBPI_CombatGameMode_C::AreMultipleBehemothsActive(bool* MultiBehemothsActive, int32* NumBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "AreMultipleBehemothsActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AreMultipleBehemothsActive", FnName));
 
 	Params::BPI_CombatGameMode_C_AreMultipleBehemothsActive Parms{};
 
@@ -590,10 +534,8 @@ void IBPI_CombatGameMode_C::AreMultipleBehemothsActive(bool* MultiBehemothsActiv
 
 void IBPI_CombatGameMode_C::RegisterBehemothSpawned(class AArchonBehemoth* NewBehemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "RegisterBehemothSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RegisterBehemothSpawned", FnName));
 
 	Params::BPI_CombatGameMode_C_RegisterBehemothSpawned Parms{};
 
@@ -610,10 +552,8 @@ void IBPI_CombatGameMode_C::RegisterBehemothSpawned(class AArchonBehemoth* NewBe
 
 void IBPI_CombatGameMode_C::IsDangerMaxed(bool* DangerMaxed) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "IsDangerMaxed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsDangerMaxed", FnName));
 
 	Params::BPI_CombatGameMode_C_IsDangerMaxed Parms{};
 
@@ -631,10 +571,8 @@ void IBPI_CombatGameMode_C::IsDangerMaxed(bool* DangerMaxed) const
 
 void IBPI_CombatGameMode_C::IsExpeditionEnabled(bool* ExpeditionEnabled) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "IsExpeditionEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsExpeditionEnabled", FnName));
 
 	Params::BPI_CombatGameMode_C_IsExpeditionEnabled Parms{};
 
@@ -652,10 +590,8 @@ void IBPI_CombatGameMode_C::IsExpeditionEnabled(bool* ExpeditionEnabled) const
 
 void IBPI_CombatGameMode_C::UseNewHealthTuning(bool* UseNew) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "UseNewHealthTuning");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UseNewHealthTuning", FnName));
 
 	Params::BPI_CombatGameMode_C_UseNewHealthTuning Parms{};
 
@@ -673,10 +609,8 @@ void IBPI_CombatGameMode_C::UseNewHealthTuning(bool* UseNew) const
 
 void IBPI_CombatGameMode_C::GetTotalDangerAccrued(float* TotalDangerAccrued) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_CombatGameMode_C", "GetTotalDangerAccrued");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetTotalDangerAccrued", FnName));
 
 	Params::BPI_CombatGameMode_C_GetTotalDangerAccrued Parms{};
 

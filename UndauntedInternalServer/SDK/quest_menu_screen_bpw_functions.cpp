@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function quest_menu_screen_bpw.quest_menu_screen_bpw_C.ExecuteUbergraph_quest_menu_screen_bpw
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uquest_menu_screen_bpw_C::ExecuteUbergraph_quest_menu_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_menu_screen_bpw_C", "ExecuteUbergraph_quest_menu_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "quest_menu_screen_bpw_C", "ExecuteUbergraph_quest_menu_screen_bpw", FuncInfo);
 
 	Params::quest_menu_screen_bpw_C_ExecuteUbergraph_quest_menu_screen_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uquest_menu_screen_bpw_C::ExecuteUbergraph_quest_menu_screen_bpw(int32 Entr
 
 void Uquest_menu_screen_bpw_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_menu_screen_bpw_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uquest_menu_screen_bpw_C::OnScreenHideBeginEvent()
 
 void Uquest_menu_screen_bpw_C::OnTabSelected(const int32 TabIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_menu_screen_bpw_C", "OnTabSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTabSelected", FnName));
 
 	Params::quest_menu_screen_bpw_C_OnTabSelected Parms{};
 
@@ -75,10 +69,8 @@ void Uquest_menu_screen_bpw_C::OnTabSelected(const int32 TabIndex)
 
 void Uquest_menu_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_menu_screen_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uquest_menu_screen_bpw_C::Construct()
 
 void Uquest_menu_screen_bpw_C::BountyCTAVisibilityUpdated(ESlateVisibility TargetVis)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_menu_screen_bpw_C", "BountyCTAVisibilityUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BountyCTAVisibilityUpdated", FnName));
 
 	Params::quest_menu_screen_bpw_C_BountyCTAVisibilityUpdated Parms{};
 
@@ -109,10 +99,8 @@ void Uquest_menu_screen_bpw_C::BountyCTAVisibilityUpdated(ESlateVisibility Targe
 
 void Uquest_menu_screen_bpw_C::OnStoreButtonClicked()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_menu_screen_bpw_C", "OnStoreButtonClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStoreButtonClicked", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Uquest_menu_screen_bpw_C::OnStoreButtonClicked()
 
 void Uquest_menu_screen_bpw_C::OnBountySlotFocused()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_menu_screen_bpw_C", "OnBountySlotFocused");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBountySlotFocused", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void Uquest_menu_screen_bpw_C::OnBountySlotFocused()
 
 void Uquest_menu_screen_bpw_C::OnBountyItemFocused(const class FName& BountyId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_menu_screen_bpw_C", "OnBountyItemFocused");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBountyItemFocused", FnName));
 
 	Params::quest_menu_screen_bpw_C_OnBountyItemFocused Parms{};
 
@@ -159,10 +143,8 @@ void Uquest_menu_screen_bpw_C::OnBountyItemFocused(const class FName& BountyId)
 
 class UWidget* Uquest_menu_screen_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_menu_screen_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::quest_menu_screen_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -177,10 +159,8 @@ class UWidget* Uquest_menu_screen_bpw_C::GetDefaultFocusedWidget()
 
 void Uquest_menu_screen_bpw_C::ClearBurnBountyButton()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quest_menu_screen_bpw_C", "ClearBurnBountyButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearBurnBountyButton", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

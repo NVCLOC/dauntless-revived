@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "player_aiming_state_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "player_aim_type_enum_structs.hpp"
+#include "player_aiming_state_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "player_aim_request_structs.hpp"
+#include "player_aim_type_enum_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -54,7 +54,7 @@ public:
 	void StartAiming(const struct Fplayer_aim_request& Aim_Request);
 	void StopAiming();
 	void Internal_SetAnimState(Eplayer_aiming_state InputPin);
-	void GetCameraModifiers(float* CameraDistance, float* CameraFoV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed, float* CameraTimeConstant);
+	void GetCameraModifiers(float* CameraDistance, float* CameraFOV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed, float* CameraTimeConstant);
 	void TraceToTarget(float Radius, bool* Hit, struct FHitResult* OutHit, struct FVector* TraceStart, struct FVector* TraceEnd);
 	void DebugAllCollision(bool ShowDebug, bool TestComplexTrace, bool TestSingleTrace);
 

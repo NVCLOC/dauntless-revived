@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uspline_fx_spawner_bpc_C::ExecuteUbergraph_spline_fx_spawner_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spline_fx_spawner_bpc_C", "ExecuteUbergraph_spline_fx_spawner_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "spline_fx_spawner_bpc_C", "ExecuteUbergraph_spline_fx_spawner_bpc", FuncInfo);
 
 	Params::spline_fx_spawner_bpc_C_ExecuteUbergraph_spline_fx_spawner_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uspline_fx_spawner_bpc_C::ExecuteUbergraph_spline_fx_spawner_bpc(int32 Entr
 
 void Uspline_fx_spawner_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spline_fx_spawner_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::spline_fx_spawner_bpc_C_ReceiveTick Parms{};
 
@@ -68,10 +64,10 @@ void Uspline_fx_spawner_bpc_C::ReceiveTick(float DeltaSeconds)
 // class UAkAudioEvent*                    AKStopEvent                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UParticleSystem*                  ImpactParticle                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UAkAudioEvent*                    AkImpactEvent                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class USplineComponent*>&        SplineArray_0                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class USplineComponent*>&        SplineArray_0                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // float                                   MinLife__Seconds_                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   MaxLife__Seconds_                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class USceneComponent*>&         TargetArray__Scene_Component_                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class USceneComponent*>&         TargetArray__Scene_Component_                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // float                                   MinDelay                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   MaxDelay                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    PrintDistance__Debug_                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -82,10 +78,8 @@ void Uspline_fx_spawner_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uspline_fx_spawner_bpc_C::InitializeSplineFX(class AActor* ActorSource, const struct FVector& Location_Override__Optional_, float VerticalOffset_0, float SourceRadius_0, class UParticleSystem* ParticleSystem, class UAkAudioEvent* AKStartEvent, class UAkAudioEvent* AKStopEvent, class UParticleSystem* ImpactParticle, class UAkAudioEvent* AkImpactEvent, TArray<class USplineComponent*>& SplineArray_0, float MinLife__Seconds_, float MaxLife__Seconds_, TArray<class USceneComponent*>& TargetArray__Scene_Component_, float MinDelay, float MaxDelay, bool PrintDistance__Debug_, float MaxDistanceFalloff__Units__0, float MinDistanceSpeed__Multiplier_, float MaxDistanceSpeed__Multiplier_, bool RandomRotationOnX_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spline_fx_spawner_bpc_C", "InitializeSplineFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeSplineFX", FnName));
 
 	Params::spline_fx_spawner_bpc_C_InitializeSplineFX Parms{};
 
@@ -129,10 +123,8 @@ void Uspline_fx_spawner_bpc_C::InitializeSplineFX(class AActor* ActorSource, con
 
 void Uspline_fx_spawner_bpc_C::CalculateNextPosition(class USplineComponent* Spline, float NormalizedDistance, float RandomLifetime, float* NormalizedDistanceOut, struct FVector* PoisitionOnSpline, struct FRotator* RotationOnSpline)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spline_fx_spawner_bpc_C", "CalculateNextPosition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateNextPosition", FnName));
 
 	Params::spline_fx_spawner_bpc_C_CalculateNextPosition Parms{};
 
@@ -158,10 +150,8 @@ void Uspline_fx_spawner_bpc_C::CalculateNextPosition(class USplineComponent* Spl
 
 void Uspline_fx_spawner_bpc_C::DestroyRemainingParticles()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("spline_fx_spawner_bpc_C", "DestroyRemainingParticles");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyRemainingParticles", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

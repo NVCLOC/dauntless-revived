@@ -10,18 +10,18 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_escalation_hud.w_escalation_hud_C
-// 0x0008 (0x0378 - 0x0370)
+// 0x0008 (0x0370 - 0x0368)
 class Uw_escalation_hud_C final : public UEscalationHUDWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0370(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0368(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_w_escalation_hud(int32 EntryPoint);

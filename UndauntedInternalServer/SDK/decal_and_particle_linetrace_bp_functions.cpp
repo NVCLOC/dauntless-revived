@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Adecal_and_particle_linetrace_bp_C::ExecuteUbergraph_decal_and_particle_linetrace_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("decal_and_particle_linetrace_bp_C", "ExecuteUbergraph_decal_and_particle_linetrace_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "decal_and_particle_linetrace_bp_C", "ExecuteUbergraph_decal_and_particle_linetrace_bp", FuncInfo);
 
 	Params::decal_and_particle_linetrace_bp_C_ExecuteUbergraph_decal_and_particle_linetrace_bp Parms{};
 
@@ -41,10 +39,8 @@ void Adecal_and_particle_linetrace_bp_C::ExecuteUbergraph_decal_and_particle_lin
 
 void Adecal_and_particle_linetrace_bp_C::DestroyActor()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("decal_and_particle_linetrace_bp_C", "DestroyActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyActor", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Adecal_and_particle_linetrace_bp_C::DestroyActor()
 
 void Adecal_and_particle_linetrace_bp_C::SpawnEventOnTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("decal_and_particle_linetrace_bp_C", "SpawnEventOnTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnEventOnTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Adecal_and_particle_linetrace_bp_C::SpawnEventOnTimer()
 
 void Adecal_and_particle_linetrace_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("decal_and_particle_linetrace_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::decal_and_particle_linetrace_bp_C_ReceiveTick Parms{};
 
@@ -89,10 +81,8 @@ void Adecal_and_particle_linetrace_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Adecal_and_particle_linetrace_bp_C::EndNotifyState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("decal_and_particle_linetrace_bp_C", "EndNotifyState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndNotifyState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Adecal_and_particle_linetrace_bp_C::EndNotifyState()
 
 void Adecal_and_particle_linetrace_bp_C::BeginNotifyState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("decal_and_particle_linetrace_bp_C", "BeginNotifyState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginNotifyState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Adecal_and_particle_linetrace_bp_C::BeginNotifyState()
 
 void Adecal_and_particle_linetrace_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("decal_and_particle_linetrace_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -136,10 +122,8 @@ void Adecal_and_particle_linetrace_bp_C::ReceiveBeginPlay()
 
 void Adecal_and_particle_linetrace_bp_C::Spawn_Particle_For_Duration(const struct FVector& Location, const struct FRotator& Rotation_0, const struct Fdecal_and_particle_linetrace_struct& Particle, float RandomRotationValue_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("decal_and_particle_linetrace_bp_C", "Spawn Particle For Duration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Spawn Particle For Duration", FnName));
 
 	Params::decal_and_particle_linetrace_bp_C_Spawn_Particle_For_Duration Parms{};
 

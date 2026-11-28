@@ -10,23 +10,23 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
 #include "weapon_part_base_bpc_classes.hpp"
+#include "Engine_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass eb_special_part_base_bpc.eb_special_part_base_bpc_C
-// 0x0028 (0x0E00 - 0x0DD8)
+// 0x0028 (0x0DC0 - 0x0D98)
 class Ueb_special_part_base_bpc_C final : public Uweapon_part_base_bpc_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_eb_special_part_base_bpc_C;         // 0x0DD8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UTexture2D*                             AbilityActivationIcon;                             // 0x0DE0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UTexture2D*                             AbilityReactivationIcon;                           // 0x0DE8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class Uweapon_meter_bpc_C*                    MeterComponent;                                    // 0x0DF0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EArchonAttackActionKey                        CombatPrimaryKey;                                  // 0x0DF8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame_eb_special_part_base_bpc_C;         // 0x0D98(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UTexture2D*                             AbilityActivationIcon;                             // 0x0DA0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UTexture2D*                             AbilityReactivationIcon;                           // 0x0DA8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class Uweapon_meter_bpc_C*                    MeterComponent;                                    // 0x0DB0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EArchonAttackActionKey                        CombatPrimaryKey;                                  // 0x0DB8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_eb_special_part_base_bpc(int32 EntryPoint);

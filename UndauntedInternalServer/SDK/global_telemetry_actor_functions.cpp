@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aglobal_telemetry_actor_C::ExecuteUbergraph_global_telemetry_actor(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ExecuteUbergraph_global_telemetry_actor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "global_telemetry_actor_C", "ExecuteUbergraph_global_telemetry_actor", FuncInfo);
 
 	Params::global_telemetry_actor_C_ExecuteUbergraph_global_telemetry_actor Parms{};
 
@@ -45,10 +43,8 @@ void Aglobal_telemetry_actor_C::ExecuteUbergraph_global_telemetry_actor(int32 En
 
 void Aglobal_telemetry_actor_C::ClientPlayerFeedbackReport(TScriptInterface<class Iplayer_controller_interface_C> PlayerController, const class FString& Feedback_Category, const class FString& Feedback_Details)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerFeedbackReport");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerFeedbackReport", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerFeedbackReport Parms{};
 
@@ -71,10 +67,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerFeedbackReport(TScriptInterface<clas
 
 void Aglobal_telemetry_actor_C::ClientPlayerBugReport(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Bug_Category, const class FString& Bug_Expected, const class FString& Bug_Actual, const class FString& Bug_Repro)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerBugReport");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerBugReport", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerBugReport Parms{};
 
@@ -97,10 +91,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerBugReport(TScriptInterface<class Ipl
 
 void Aglobal_telemetry_actor_C::OnClientLoginComplete(const class FString& AccountId, bool bLoginSuccess, const class FString& Error)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "OnClientLoginComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnClientLoginComplete", FnName));
 
 	Params::global_telemetry_actor_C_OnClientLoginComplete Parms{};
 
@@ -122,10 +114,8 @@ void Aglobal_telemetry_actor_C::OnClientLoginComplete(const class FString& Accou
 
 void Aglobal_telemetry_actor_C::ClientPlayerCinematicEnded(TScriptInterface<class Iplayer_controller_interface_C> PlayerController, const class FString& Cinematic, const class FString& Reason, float EndTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerCinematicEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerCinematicEnded", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerCinematicEnded Parms{};
 
@@ -147,10 +137,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerCinematicEnded(TScriptInterface<clas
 
 void Aglobal_telemetry_actor_C::ClientPlayerCinematicStarted(TScriptInterface<class Iplayer_controller_interface_C> PlayerController, const class FString& Cinematic, float StartTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerCinematicStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerCinematicStarted", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerCinematicStarted Parms{};
 
@@ -171,10 +159,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerCinematicStarted(TScriptInterface<cl
 
 void Aglobal_telemetry_actor_C::ClientLoginScreenOptionsInteraction(const class FString& PlayerId, float Start_Time, float End_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientLoginScreenOptionsInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientLoginScreenOptionsInteraction", FnName));
 
 	Params::global_telemetry_actor_C_ClientLoginScreenOptionsInteraction Parms{};
 
@@ -193,10 +179,8 @@ void Aglobal_telemetry_actor_C::ClientLoginScreenOptionsInteraction(const class 
 
 void Aglobal_telemetry_actor_C::Bind_Client_FTUE_and_Login_Events(class Uglobal_event_dispatcher_C* Dispatcher)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Bind Client FTUE and Login Events");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Bind Client FTUE and Login Events", FnName));
 
 	Params::global_telemetry_actor_C_Bind_Client_FTUE_and_Login_Events Parms{};
 
@@ -216,10 +200,8 @@ void Aglobal_telemetry_actor_C::Bind_Client_FTUE_and_Login_Events(class Uglobal_
 
 void Aglobal_telemetry_actor_C::ClientPlayerCharacterCreatorInteraction(TScriptInterface<class Iplayer_controller_interface_C> PlayerController, float Start_Time, float End_Time, const class FString& Action)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerCharacterCreatorInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerCharacterCreatorInteraction", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerCharacterCreatorInteraction Parms{};
 
@@ -243,10 +225,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerCharacterCreatorInteraction(TScriptI
 
 void Aglobal_telemetry_actor_C::ClientPlayerCharacterCreateNewFinished(const class FString& PlayerId, const class FString& CharacterId, float Start_Time, float End_Time, const class FString& Reason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerCharacterCreateNewFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerCharacterCreateNewFinished", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerCharacterCreateNewFinished Parms{};
 
@@ -265,10 +245,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerCharacterCreateNewFinished(const cla
 
 void Aglobal_telemetry_actor_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -285,10 +263,8 @@ void Aglobal_telemetry_actor_C::ReceiveBeginPlay()
 
 void Aglobal_telemetry_actor_C::ClientPlayerTransmogItem(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class UArchonInventoryItem* Item, const class FString& TransmogId, const class FString& TokenId, int32 Num_Tokens_Consumed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerTransmogItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerTransmogItem", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerTransmogItem Parms{};
 
@@ -311,10 +287,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerTransmogItem(TScriptInterface<class 
 
 void Aglobal_telemetry_actor_C::ClientPlayerTransmogInteraction(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, float Start_Time, float End_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerTransmogInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerTransmogInteraction", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerTransmogInteraction Parms{};
 
@@ -333,10 +307,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerTransmogInteraction(TScriptInterface
 
 void Aglobal_telemetry_actor_C::Bind_Transmog_Events(class Uglobal_event_dispatcher_C* Dispatcher)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Bind Transmog Events");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Bind Transmog Events", FnName));
 
 	Params::global_telemetry_actor_C_Bind_Transmog_Events Parms{};
 
@@ -354,10 +326,8 @@ void Aglobal_telemetry_actor_C::Bind_Transmog_Events(class Uglobal_event_dispatc
 
 void Aglobal_telemetry_actor_C::ClientPlayerCharacterCreateNew(const class FString& PlayerId, const class FString& CharacterId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerCharacterCreateNew");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerCharacterCreateNew", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerCharacterCreateNew Parms{};
 
@@ -375,10 +345,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerCharacterCreateNew(const class FStri
 
 void Aglobal_telemetry_actor_C::Bind_Character_Creator_Events(class Uglobal_event_dispatcher_C* Dispatcher)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Bind Character Creator Events");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Bind Character Creator Events", FnName));
 
 	Params::global_telemetry_actor_C_Bind_Character_Creator_Events Parms{};
 
@@ -392,16 +360,14 @@ void Aglobal_telemetry_actor_C::Bind_Character_Creator_Events(class Uglobal_even
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // TScriptInterface<class Iplayer_controller_interface_C>PlayerControllerInterface                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class FName>&                    HuntIds                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class FName>&                    HuntIds                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    FindHuntsResult                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class FName                             TargetedBehemoth                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Aglobal_telemetry_actor_C::ClientAutoplayerWentOnHuntEvent(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, TArray<class FName>& HuntIds, bool FindHuntsResult, class FName TargetedBehemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientAutoplayerWentOnHuntEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientAutoplayerWentOnHuntEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientAutoplayerWentOnHuntEvent Parms{};
 
@@ -425,10 +391,8 @@ void Aglobal_telemetry_actor_C::ClientAutoplayerWentOnHuntEvent(TScriptInterface
 
 void Aglobal_telemetry_actor_C::ClientAutoplayerFailedToCraftEvent(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, const class FString& RecipeID, const class FString& FailReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientAutoplayerFailedToCraftEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientAutoplayerFailedToCraftEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientAutoplayerFailedToCraftEvent Parms{};
 
@@ -450,10 +414,8 @@ void Aglobal_telemetry_actor_C::ClientAutoplayerFailedToCraftEvent(TScriptInterf
 
 void Aglobal_telemetry_actor_C::ClientAutoplayerGrantedCraftingIngredientEvent(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, class FName ItemId, int32 ItemAmount, const class FString& RecipeID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientAutoplayerGrantedCraftingIngredientEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientAutoplayerGrantedCraftingIngredientEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientAutoplayerGrantedCraftingIngredientEvent Parms{};
 
@@ -475,10 +437,8 @@ void Aglobal_telemetry_actor_C::ClientAutoplayerGrantedCraftingIngredientEvent(T
 
 void Aglobal_telemetry_actor_C::ClientAutoplayerSuccessfulCraftEvent(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, const class FString& RecipeID, const class FString& CraftedItemID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientAutoplayerSuccessfulCraftEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientAutoplayerSuccessfulCraftEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientAutoplayerSuccessfulCraftEvent Parms{};
 
@@ -498,10 +458,8 @@ void Aglobal_telemetry_actor_C::ClientAutoplayerSuccessfulCraftEvent(TScriptInte
 
 void Aglobal_telemetry_actor_C::ClientAutoplayerWantsToCraftEvent(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, const class FString& RecipeID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientAutoplayerWantsToCraftEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientAutoplayerWantsToCraftEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientAutoplayerWantsToCraftEvent Parms{};
 
@@ -520,10 +478,8 @@ void Aglobal_telemetry_actor_C::ClientAutoplayerWantsToCraftEvent(TScriptInterfa
 
 void Aglobal_telemetry_actor_C::ClientAutoplayerFailedToFindHuntEvent(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class FName QuestID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientAutoplayerFailedToFindHuntEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientAutoplayerFailedToFindHuntEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientAutoplayerFailedToFindHuntEvent Parms{};
 
@@ -546,10 +502,8 @@ void Aglobal_telemetry_actor_C::ClientAutoplayerFailedToFindHuntEvent(TScriptInt
 
 void Aglobal_telemetry_actor_C::ClientAutoplayerCompletedQuestObjectiveEvent(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, class FName QuestID, class FName ItemId, int32 ItemAmount, const class FString& InteractTarget, int32 ObjectiveType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientAutoplayerCompletedQuestObjectiveEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientAutoplayerCompletedQuestObjectiveEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientAutoplayerCompletedQuestObjectiveEvent Parms{};
 
@@ -572,10 +526,8 @@ void Aglobal_telemetry_actor_C::ClientAutoplayerCompletedQuestObjectiveEvent(TSc
 
 void Aglobal_telemetry_actor_C::ClientAutoplayerRedeemedQuestEvent(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, class FName RedeemedQuestId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientAutoplayerRedeemedQuestEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientAutoplayerRedeemedQuestEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientAutoplayerRedeemedQuestEvent Parms{};
 
@@ -594,10 +546,8 @@ void Aglobal_telemetry_actor_C::ClientAutoplayerRedeemedQuestEvent(TScriptInterf
 
 void Aglobal_telemetry_actor_C::ClientAutoplayerAcceptedQuestEvent(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, class FName AcceptedQuestID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientAutoplayerAcceptedQuestEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientAutoplayerAcceptedQuestEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientAutoplayerAcceptedQuestEvent Parms{};
 
@@ -615,10 +565,8 @@ void Aglobal_telemetry_actor_C::ClientAutoplayerAcceptedQuestEvent(TScriptInterf
 
 void Aglobal_telemetry_actor_C::ClientAutoplayerStartedQuestProgressionEvent(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientAutoplayerStartedQuestProgressionEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientAutoplayerStartedQuestProgressionEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientAutoplayerStartedQuestProgressionEvent Parms{};
 
@@ -638,10 +586,8 @@ void Aglobal_telemetry_actor_C::ClientAutoplayerStartedQuestProgressionEvent(TSc
 
 void Aglobal_telemetry_actor_C::ClientPlayerTutorialEnd(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Tutorial_Name, float Start_Time, float End_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerTutorialEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerTutorialEnd", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerTutorialEnd Parms{};
 
@@ -661,10 +607,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerTutorialEnd(TScriptInterface<class I
 
 void Aglobal_telemetry_actor_C::Bind_Tutorial_Events(class Uglobal_event_dispatcher_C* Dispatcher)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Bind Tutorial Events");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Bind Tutorial Events", FnName));
 
 	Params::global_telemetry_actor_C_Bind_Tutorial_Events Parms{};
 
@@ -690,10 +634,8 @@ void Aglobal_telemetry_actor_C::Bind_Tutorial_Events(class Uglobal_event_dispatc
 
 void Aglobal_telemetry_actor_C::ServerMatchEnded(class AArchonPlayerController* Archon_Player_Controller, float Match_Duration, const class FString& Behemoth_Name, const class FString& Map_Name, bool Won_Match, const class FString& Additional_Behemoth_1, float Behemoth_Power, float Behemoth_Resistance, float Behemoth_Maxhealth, const class FString& Behemoth_Buffs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ServerMatchEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerMatchEnded", FnName));
 
 	Params::global_telemetry_actor_C_ServerMatchEnded Parms{};
 
@@ -719,10 +661,8 @@ void Aglobal_telemetry_actor_C::ServerMatchEnded(class AArchonPlayerController* 
 
 void Aglobal_telemetry_actor_C::ServerPlayerLoadoutReady(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ServerPlayerLoadoutReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerPlayerLoadoutReady", FnName));
 
 	Params::global_telemetry_actor_C_ServerPlayerLoadoutReady Parms{};
 
@@ -741,10 +681,8 @@ void Aglobal_telemetry_actor_C::ServerPlayerLoadoutReady(TScriptInterface<class 
 
 void Aglobal_telemetry_actor_C::ClientEventCoolMoment(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Title, const class FString& Details)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientEventCoolMoment");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientEventCoolMoment", FnName));
 
 	Params::global_telemetry_actor_C_ClientEventCoolMoment Parms{};
 
@@ -765,10 +703,8 @@ void Aglobal_telemetry_actor_C::ClientEventCoolMoment(TScriptInterface<class Ipl
 
 void Aglobal_telemetry_actor_C::ClientPlayerSetDyeEvent(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class UArchonInventoryItem_Armour* Armour, const struct FDyeVariant& Dye_Config)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerSetDyeEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerSetDyeEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerSetDyeEvent Parms{};
 
@@ -791,10 +727,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerSetDyeEvent(TScriptInterface<class I
 
 void Aglobal_telemetry_actor_C::ClientPlayerControllerMatchmakingEvent(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, float Matchmaking_Attempt_Start, const class FString& Event_Name, float Current_Time, int32 Matchmaking_Attempt_Counter)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerControllerMatchmakingEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerControllerMatchmakingEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerControllerMatchmakingEvent Parms{};
 
@@ -819,10 +753,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerControllerMatchmakingEvent(TScriptIn
 
 void Aglobal_telemetry_actor_C::ClientPlayerDialogueChoice(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, int32 Choice_Index, const class FString& Dialogue_Name, float Dialogue_Start_Time, float Dialogue_Choice_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerDialogueChoice");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerDialogueChoice", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerDialogueChoice Parms{};
 
@@ -847,10 +779,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerDialogueChoice(TScriptInterface<clas
 
 void Aglobal_telemetry_actor_C::ClientPlayerDialogueEnd(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Dialogue_Name, float Dialogue_Start_Time, float Dialogue_End_Time, bool Force_End)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerDialogueEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerDialogueEnd", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerDialogueEnd Parms{};
 
@@ -876,10 +806,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerDialogueEnd(TScriptInterface<class I
 
 void Aglobal_telemetry_actor_C::ClientPlayerDialogueLineEvent(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Dialogue_Name, float Dialogue_Start_Time, float Line_Start_Time, float Line_End_Time, bool Skipped)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerDialogueLineEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerDialogueLineEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerDialogueLineEvent Parms{};
 
@@ -906,10 +834,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerDialogueLineEvent(TScriptInterface<c
 
 void Aglobal_telemetry_actor_C::ClientPlayerThingsmithEvent(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class UArchonSpeaker* NPC_Identity, const class FString& Event_Name, float Widget_Start_Time, float Current_Time, const class FString& Selected_Recipe)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerThingsmithEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerThingsmithEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerThingsmithEvent Parms{};
 
@@ -936,10 +862,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerThingsmithEvent(TScriptInterface<cla
 
 void Aglobal_telemetry_actor_C::ClientPlayerQuestButtonEvent(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class FName Quest_Id, float Widget_Start_Time, float Current_Time, const class FString& Event_Name, class UArchonSpeaker* NPC_Identity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerQuestButtonEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerQuestButtonEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerQuestButtonEvent Parms{};
 
@@ -960,17 +884,15 @@ void Aglobal_telemetry_actor_C::ClientPlayerQuestButtonEvent(TScriptInterface<cl
 // TScriptInterface<class Iplayer_controller_interface_C>Player_Controller_Interface                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UArchonSpeaker*                   NPC_Identity                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Widget_Start_Time                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UQuest*>&                  Available_Quests                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<class UQuest*>&                  Redeemable_Quests                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuest*>&                  Available_Quests                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<class UQuest*>&                  Redeemable_Quests                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float                                   Current_Time                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const class FString&                    Event_Name                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 
 void Aglobal_telemetry_actor_C::ClientPlayerQuestBoardEvent(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class UArchonSpeaker* NPC_Identity, float Widget_Start_Time, TArray<class UQuest*>& Available_Quests, TArray<class UQuest*>& Redeemable_Quests, float Current_Time, const class FString& Event_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerQuestBoardEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerQuestBoardEvent", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerQuestBoardEvent Parms{};
 
@@ -996,10 +918,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerQuestBoardEvent(TScriptInterface<cla
 
 void Aglobal_telemetry_actor_C::ClientPlayerExitGame(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerExitGame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerExitGame", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerExitGame Parms{};
 
@@ -1017,10 +937,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerExitGame(TScriptInterface<class Ipla
 
 void Aglobal_telemetry_actor_C::ClientPlayerControllerInputType(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Input)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerControllerInputType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerControllerInputType", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerControllerInputType Parms{};
 
@@ -1041,10 +959,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerControllerInputType(TScriptInterface
 
 void Aglobal_telemetry_actor_C::ServerPlayerInteractionEvent(TScriptInterface<class Iplayer_interface_C> Player_Interface, const class FString& Interactable_Name, const struct FVector& Interactable_Location, const class FString& Event_Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ServerPlayerInteractionEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerPlayerInteractionEvent", FnName));
 
 	Params::global_telemetry_actor_C_ServerPlayerInteractionEvent Parms{};
 
@@ -1066,10 +982,8 @@ void Aglobal_telemetry_actor_C::ServerPlayerInteractionEvent(TScriptInterface<cl
 
 void Aglobal_telemetry_actor_C::ServerPlayerEdgeRecovery(TScriptInterface<class Iplayer_interface_C> Player_Interface, const class FString& Map_Name, const class FString& Edge_Recovery_Notes)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ServerPlayerEdgeRecovery");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerPlayerEdgeRecovery", FnName));
 
 	Params::global_telemetry_actor_C_ServerPlayerEdgeRecovery Parms{};
 
@@ -1089,10 +1003,8 @@ void Aglobal_telemetry_actor_C::ServerPlayerEdgeRecovery(TScriptInterface<class 
 
 void Aglobal_telemetry_actor_C::ServerPlayerUnstuck(TScriptInterface<class Iplayer_interface_C> Player_Interface, const class FString& Map_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ServerPlayerUnstuck");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerPlayerUnstuck", FnName));
 
 	Params::global_telemetry_actor_C_ServerPlayerUnstuck Parms{};
 
@@ -1112,10 +1024,8 @@ void Aglobal_telemetry_actor_C::ServerPlayerUnstuck(TScriptInterface<class Iplay
 
 void Aglobal_telemetry_actor_C::ClientPlayerControllerMatchRated(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, int32 Rating_Counter, int32 Rating)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "ClientPlayerControllerMatchRated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlayerControllerMatchRated", FnName));
 
 	Params::global_telemetry_actor_C_ClientPlayerControllerMatchRated Parms{};
 
@@ -1141,10 +1051,8 @@ void Aglobal_telemetry_actor_C::ClientPlayerControllerMatchRated(TScriptInterfac
 
 void Aglobal_telemetry_actor_C::Get_Player_Info(TScriptInterface<class Iplayer_interface_C> Player_Interface, struct FJsonBPObjectField* player_id, struct FJsonBPObjectField* character_id, struct FJsonBPObjectField* Position, struct FJsonBPObjectField* Facing, struct FJsonBPObjectField* Velocity, struct FJsonBPObjectField* Camera, struct FJsonBPObjectField* player_stats)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Get Player Info");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Player Info", FnName));
 
 	Params::global_telemetry_actor_C_Get_Player_Info Parms{};
 
@@ -1184,10 +1092,8 @@ void Aglobal_telemetry_actor_C::Get_Player_Info(TScriptInterface<class Iplayer_i
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Controller_Match_Rated(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, int32 Rating_Counter, int32 Rating)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Controller Match Rated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Controller Match Rated", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Controller_Match_Rated Parms{};
 
@@ -1207,10 +1113,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Controller_Match_Rated(TScrip
 
 void Aglobal_telemetry_actor_C::POST_Server_Player_Unstuck(TScriptInterface<class Iplayer_interface_C> Player_Interface, const class FString& Map_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Server Player Unstuck");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Unstuck", FnName));
 
 	Params::global_telemetry_actor_C_POST_Server_Player_Unstuck Parms{};
 
@@ -1230,10 +1134,8 @@ void Aglobal_telemetry_actor_C::POST_Server_Player_Unstuck(TScriptInterface<clas
 
 void Aglobal_telemetry_actor_C::POST_Server_Player_Edge_Recovery(TScriptInterface<class Iplayer_interface_C> Player_Interface, const class FString& Map_Name, const class FString& Edge_Recovery_Notes)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Server Player Edge Recovery");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Edge Recovery", FnName));
 
 	Params::global_telemetry_actor_C_POST_Server_Player_Edge_Recovery Parms{};
 
@@ -1255,10 +1157,8 @@ void Aglobal_telemetry_actor_C::POST_Server_Player_Edge_Recovery(TScriptInterfac
 
 void Aglobal_telemetry_actor_C::POST_Server_Player_Interaction_Event(TScriptInterface<class Iplayer_interface_C> Player_Interface, const class FString& Interactable_Name, const struct FVector& Interactable_Location, const class FString& Event_Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Server Player Interaction Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Interaction Event", FnName));
 
 	Params::global_telemetry_actor_C_POST_Server_Player_Interaction_Event Parms{};
 
@@ -1279,10 +1179,8 @@ void Aglobal_telemetry_actor_C::POST_Server_Player_Interaction_Event(TScriptInte
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Controller_Input_Type(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Input)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Controller Input Type");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Controller Input Type", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Controller_Input_Type Parms{};
 
@@ -1304,10 +1202,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Controller_Input_Type(TScript
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Bug_Report(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Bug_Category, const class FString& Bug_Expected, const class FString& Bug_Actual, const class FString& Bug_Repro)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Bug Report");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Bug Report", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Bug_Report Parms{};
 
@@ -1330,10 +1226,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Bug_Report(TScriptInterface<c
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Set_Dye_Colour(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class UArchonInventoryItem_Armour* Armour, const struct FDyeVariant& Dye)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Set Dye Colour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Set Dye Colour", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Set_Dye_Colour Parms{};
 
@@ -1352,10 +1246,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Set_Dye_Colour(TScriptInterfa
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Exit_Game(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Exit Game");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Exit Game", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Exit_Game Parms{};
 
@@ -1371,17 +1263,15 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Exit_Game(TScriptInterface<cl
 // TScriptInterface<class Iplayer_controller_interface_C>Player_Controller_Interface                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UArchonSpeaker*                   NPC_Identity                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Widget_Start_Time                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UQuest*>&                  Available_Quests                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<class UQuest*>&                  Redeemable_Quests                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuest*>&                  Available_Quests                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<class UQuest*>&                  Redeemable_Quests                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float                                   Current_Time                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const class FString&                    Event_Name                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Quest_Board_Event(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class UArchonSpeaker* NPC_Identity, float Widget_Start_Time, TArray<class UQuest*>& Available_Quests, TArray<class UQuest*>& Redeemable_Quests, float Current_Time, const class FString& Event_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Quest Board Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Quest Board Event", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Quest_Board_Event Parms{};
 
@@ -1412,10 +1302,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Quest_Board_Event(TScriptInte
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Quest_Button_Event(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class FName Quest_Id, float Widget_Start_Time, float Current_Time, const class FString& Event_Name, class UArchonSpeaker* NPC_Identity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Quest Button Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Quest Button Event", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Quest_Button_Event Parms{};
 
@@ -1442,10 +1330,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Quest_Button_Event(TScriptInt
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Thingsmith_Event(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class UArchonSpeaker* NPC_Identity, const class FString& Event_Name, float Widget_Start_Time, float Current_Time, const class FString& Selected_Recipe)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Thingsmith Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Thingsmith Event", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Thingsmith_Event Parms{};
 
@@ -1472,10 +1358,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Thingsmith_Event(TScriptInter
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Dialogue_Line_Event(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Dialogue_Name, float Dialogue_Start_Time, float Line_Start_Time, float Line_End_Time, bool Skipped)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Dialogue Line Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Dialogue Line Event", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Dialogue_Line_Event Parms{};
 
@@ -1501,10 +1385,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Dialogue_Line_Event(TScriptIn
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Dialogue_End(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Dialogue_Name, float Dialogue_Start_Time, float Dialogue_End_Time, bool Force_End)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Dialogue End");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Dialogue End", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Dialogue_End Parms{};
 
@@ -1529,10 +1411,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Dialogue_End(TScriptInterface
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Dialogue_Choice(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, int32 Choice_Index, const class FString& Dialogue_Name, float Dialogue_Start_Time, float Dialogue_Choice_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Dialogue Choice");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Dialogue Choice", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Dialogue_Choice Parms{};
 
@@ -1557,10 +1437,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Dialogue_Choice(TScriptInterf
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Controller_Matchmaking_Event(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, float Matchmaking_Attempt_Start, const class FString& Event_Name, float Current_Time, int32 Matchmaking_Attempt_Counter)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Controller Matchmaking Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Controller Matchmaking Event", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Controller_Matchmaking_Event Parms{};
 
@@ -1581,10 +1459,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Controller_Matchmaking_Event(
 
 void Aglobal_telemetry_actor_C::POST_Server_Player_Loadout_Ready(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Server Player Loadout Ready");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Player Loadout Ready", FnName));
 
 	Params::global_telemetry_actor_C_POST_Server_Player_Loadout_Ready Parms{};
 
@@ -1603,10 +1479,8 @@ void Aglobal_telemetry_actor_C::POST_Server_Player_Loadout_Ready(TScriptInterfac
 
 void Aglobal_telemetry_actor_C::POST_Client_Event_Cool_Moment(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Title, const class FString& Details)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Event Cool Moment");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Event Cool Moment", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Event_Cool_Moment Parms{};
 
@@ -1634,10 +1508,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Event_Cool_Moment(TScriptInterface<c
 
 void Aglobal_telemetry_actor_C::POST_Server_Match_Ended(class AArchonPlayerController* Archon_Player_Controller, float Match_Duration, const class FString& Behemoth_Name, const class FString& Map_Name, bool Won_Match, const class FString& Additional_Behemoth_1, float Behemoth_Power, float Behemoth_Resistance, float Behemoth_Maxhealth, const class FString& Behemoth_Buffs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Server Match Ended");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Server Match Ended", FnName));
 
 	Params::global_telemetry_actor_C_POST_Server_Match_Ended Parms{};
 
@@ -1666,10 +1538,8 @@ void Aglobal_telemetry_actor_C::POST_Server_Match_Ended(class AArchonPlayerContr
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Tutorial_End(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Dialogue_Name, float Dialogue_Start_Time, float Dialogue_End_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Tutorial End");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Tutorial End", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Tutorial_End Parms{};
 
@@ -1689,10 +1559,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Tutorial_End(TScriptInterface
 
 void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Started_Quest_Progression(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Autoplayer Started Quest Progression");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Autoplayer Started Quest Progression", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Autoplayer_Started_Quest_Progression Parms{};
 
@@ -1710,10 +1578,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Started_Quest_Progression
 
 void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Accepted_Quest(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, class FName AcceptedQuestID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Autoplayer Accepted Quest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Autoplayer Accepted Quest", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Autoplayer_Accepted_Quest Parms{};
 
@@ -1736,10 +1602,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Accepted_Quest(TScriptInt
 
 void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Completed_Quest_Objective(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, class FName QuestID, class FName ItemId, int32 ItemAmount, const class FString& InteractTarget, int32 ObjectiveType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Autoplayer Completed Quest Objective");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Autoplayer Completed Quest Objective", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Autoplayer_Completed_Quest_Objective Parms{};
 
@@ -1762,10 +1626,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Completed_Quest_Objective
 
 void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Redeemed_Quest(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, class FName RedeemedQuestId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Autoplayer Redeemed Quest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Autoplayer Redeemed Quest", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Autoplayer_Redeemed_Quest Parms{};
 
@@ -1780,16 +1642,14 @@ void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Redeemed_Quest(TScriptInt
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // TScriptInterface<class Iplayer_controller_interface_C>PlayerControllerInterface                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class FName>&                    HuntIds                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class FName>&                    HuntIds                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    FindHuntsResult                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class FName                             TargetedBehemoth                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Went_On_Hunt(TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface, TArray<class FName>& HuntIds, bool FindHuntsResult, class FName TargetedBehemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Autoplayer Went On Hunt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Autoplayer Went On Hunt", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Autoplayer_Went_On_Hunt Parms{};
 
@@ -1812,10 +1672,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Went_On_Hunt(TScriptInter
 
 void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Failed_To_Find_Hunt(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class FName Quest_Id)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Autoplayer Failed To Find Hunt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Autoplayer Failed To Find Hunt", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Autoplayer_Failed_To_Find_Hunt Parms{};
 
@@ -1834,10 +1692,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Failed_To_Find_Hunt(TScri
 
 void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Wants_To_Craft(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Recipe_ID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Autoplayer Wants To Craft");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Autoplayer Wants To Craft", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Autoplayer_Wants_To_Craft Parms{};
 
@@ -1857,10 +1713,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Wants_To_Craft(TScriptInt
 
 void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Failed_To_Craft(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Recipe_ID, const class FString& FailReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Autoplayer Failed To Craft");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Autoplayer Failed To Craft", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Autoplayer_Failed_To_Craft Parms{};
 
@@ -1881,10 +1735,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Failed_To_Craft(TScriptIn
 
 void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Successful_Craft(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Recipe_ID, const class FString& Crafted_Item_ID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Autoplayer Successful Craft");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Autoplayer Successful Craft", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Autoplayer_Successful_Craft Parms{};
 
@@ -1906,10 +1758,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Successful_Craft(TScriptI
 
 void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Granted_Crafting_Ingredient(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class FName Item_ID, int32 Item_Amount, const class FString& Recipe_ID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Autoplayer Granted Crafting Ingredient");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Autoplayer Granted Crafting Ingredient", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Autoplayer_Granted_Crafting_Ingredient Parms{};
 
@@ -1930,10 +1780,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Autoplayer_Granted_Crafting_Ingredie
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Character_Create_New(const class FString& player_id, const class FString& character_id)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Character Create New");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Character Create New", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Character_Create_New Parms{};
 
@@ -1953,10 +1801,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Character_Create_New(const cl
 
 void Aglobal_telemetry_actor_C::POST_Client_Game_Session_Start(const class FString& AccountId, bool Success, const class FString& ErrorResponse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Game Session Start");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Game Session Start", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Game_Session_Start Parms{};
 
@@ -1977,10 +1823,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Game_Session_Start(const class FStri
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Transmog_Interaction(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, float Start_Time, float End_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Transmog Interaction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Transmog Interaction", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Transmog_Interaction Parms{};
 
@@ -2003,10 +1847,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Transmog_Interaction(TScriptI
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Transmog_Item(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, class UArchonInventoryItem* Item, const class FString& TransmogId, const class FString& TokenId, int32 NumTokensConsumed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Transmog Item");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Transmog Item", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Transmog_Item Parms{};
 
@@ -2031,10 +1873,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Transmog_Item(TScriptInterfac
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Character_Create_New_Finished(const class FString& PlayerId, const class FString& CharacterId, float StartTime, float EndTime, const class FString& Action)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Character Create New Finished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Character Create New Finished", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Character_Create_New_Finished Parms{};
 
@@ -2058,10 +1898,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Character_Create_New_Finished
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Character_Creator_Interaction(TScriptInterface<class Iplayer_controller_interface_C> PlayerController, float StartTime, float EndTime, const class FString& Action)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Character Creator Interaction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Character Creator Interaction", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Character_Creator_Interaction Parms{};
 
@@ -2083,10 +1921,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Character_Creator_Interaction
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Options_Interaction(const class FString& PlayerId, float StartTime, float EndTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Options Interaction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Options Interaction", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Options_Interaction Parms{};
 
@@ -2107,10 +1943,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Options_Interaction(const cla
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Cinematic_Start(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Cinematic, float Start_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Cinematic Start");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Cinematic Start", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Cinematic_Start Parms{};
 
@@ -2132,10 +1966,8 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Cinematic_Start(TScriptInterf
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Cinematic_End(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Cinematic, const class FString& Reason, float End_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Cinematic End");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Cinematic End", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Cinematic_End Parms{};
 
@@ -2153,14 +1985,12 @@ void Aglobal_telemetry_actor_C::POST_Client_Player_Cinematic_End(TScriptInterfac
 // Parameters:
 // class UArchonInventoryItem_CellContainer*CellContainer                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const class FString&                    LogicalCellName                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-// TArray<struct FJsonBPObjectField>&      OutputJsonArray                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FJsonBPObjectField>&      OutputJsonArray                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Aglobal_telemetry_actor_C::HelperCaptureCellInfoFromInventoryToJson(class UArchonInventoryItem_CellContainer* CellContainer, const class FString& LogicalCellName, TArray<struct FJsonBPObjectField>& OutputJsonArray)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "HelperCaptureCellInfoFromInventoryToJson");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HelperCaptureCellInfoFromInventoryToJson", FnName));
 
 	Params::global_telemetry_actor_C_HelperCaptureCellInfoFromInventoryToJson Parms{};
 
@@ -2182,14 +2012,12 @@ void Aglobal_telemetry_actor_C::HelperCaptureCellInfoFromInventoryToJson(class U
 // const class FString&                    HuntID                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // const class FString&                    Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // const class FString&                    Atmosphere                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-// TArray<class AArchonBehemoth*>&         SpawnedBehemoths                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AArchonBehemoth*>&         SpawnedBehemoths                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Aglobal_telemetry_actor_C::Emit_Hunt_Started_Event(const class FString& PlayerId, const class FString& CharacterId, const class FString& HuntID, const class FString& Map, const class FString& Atmosphere, TArray<class AArchonBehemoth*>& SpawnedBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Emit Hunt Started Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Emit Hunt Started Event", FnName));
 
 	Params::global_telemetry_actor_C_Emit_Hunt_Started_Event Parms{};
 
@@ -2215,10 +2043,8 @@ void Aglobal_telemetry_actor_C::Emit_Hunt_Started_Event(const class FString& Pla
 
 void Aglobal_telemetry_actor_C::Emit_Intro_Cinematic_Client_Wait_Event(int32 ActualPlayerCount, int32 ExpectedPlayerCount, float WaitTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Emit Intro Cinematic Client Wait Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Emit Intro Cinematic Client Wait Event", FnName));
 
 	Params::global_telemetry_actor_C_Emit_Intro_Cinematic_Client_Wait_Event Parms{};
 
@@ -2240,10 +2066,8 @@ void Aglobal_telemetry_actor_C::Emit_Intro_Cinematic_Client_Wait_Event(int32 Act
 
 void Aglobal_telemetry_actor_C::Emit_Quick_Item_Used_Event(class AArchonPlayerController* Player_Controller, const class FString& Quick_Item_Name, const struct FVector& Position, float Game_Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Emit Quick Item Used Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Emit Quick Item Used Event", FnName));
 
 	Params::global_telemetry_actor_C_Emit_Quick_Item_Used_Event Parms{};
 
@@ -2266,10 +2090,8 @@ void Aglobal_telemetry_actor_C::Emit_Quick_Item_Used_Event(class AArchonPlayerCo
 
 void Aglobal_telemetry_actor_C::Emit_Quick_Item_Invalid_Access_Event(class AArchonPlayerController* Player, const struct FVector& Position, class UAnimMontage* Montage, const class FString& Quick_Item)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Emit Quick Item Invalid Access Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Emit Quick Item Invalid Access Event", FnName));
 
 	Params::global_telemetry_actor_C_Emit_Quick_Item_Invalid_Access_Event Parms{};
 
@@ -2290,10 +2112,8 @@ void Aglobal_telemetry_actor_C::Emit_Quick_Item_Invalid_Access_Event(class AArch
 
 void Aglobal_telemetry_actor_C::Emit_Lantern_Ability_Used_Event(class AArchonPlayerController* Player, const class FString& Lantern)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Emit Lantern Ability Used Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Emit Lantern Ability Used Event", FnName));
 
 	Params::global_telemetry_actor_C_Emit_Lantern_Ability_Used_Event Parms{};
 
@@ -2314,10 +2134,8 @@ void Aglobal_telemetry_actor_C::Emit_Lantern_Ability_Used_Event(class AArchonPla
 
 void Aglobal_telemetry_actor_C::Emit_City_Quest_Marker_Visible(class AArchonPlayerController* Player, const class FString& NPC, class UMarkerComponent* Marker, const struct FJsonBPValue& Quests)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Emit City Quest Marker Visible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Emit City Quest Marker Visible", FnName));
 
 	Params::global_telemetry_actor_C_Emit_City_Quest_Marker_Visible Parms{};
 
@@ -2341,10 +2159,8 @@ void Aglobal_telemetry_actor_C::Emit_City_Quest_Marker_Visible(class AArchonPlay
 
 void Aglobal_telemetry_actor_C::Emit_Inline_Purchase_Event(class AArchonPlayerController* Player, const class FString& SKU, const class FString& Item, const class FString& Status, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Emit Inline Purchase Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Emit Inline Purchase Event", FnName));
 
 	Params::global_telemetry_actor_C_Emit_Inline_Purchase_Event Parms{};
 
@@ -2369,10 +2185,8 @@ void Aglobal_telemetry_actor_C::Emit_Inline_Purchase_Event(class AArchonPlayerCo
 
 void Aglobal_telemetry_actor_C::Track_Player_Hunt_Inventory_Event(const class FString& PlayerId, const class FString& CharacterId, const class FString& HuntID, class AArchonLoadout* PlayerLoadout, class AArchonCharacter* Character)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "Track Player Hunt Inventory Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Track Player Hunt Inventory Event", FnName));
 
 	Params::global_telemetry_actor_C_Track_Player_Hunt_Inventory_Event Parms{};
 
@@ -2395,10 +2209,8 @@ void Aglobal_telemetry_actor_C::Track_Player_Hunt_Inventory_Event(const class FS
 
 void Aglobal_telemetry_actor_C::POST_Client_Player_Feedback_Report(TScriptInterface<class Iplayer_controller_interface_C> Player_Controller_Interface, const class FString& Feedback_Category, const class FString& Feedback_Details)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_telemetry_actor_C", "POST Client Player Feedback Report");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"POST Client Player Feedback Report", FnName));
 
 	Params::global_telemetry_actor_C_POST_Client_Player_Feedback_Report Parms{};
 

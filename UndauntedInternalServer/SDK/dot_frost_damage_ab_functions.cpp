@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udot_frost_damage_ab_C::ExecuteUbergraph_dot_frost_damage_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_frost_damage_ab_C", "ExecuteUbergraph_dot_frost_damage_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "dot_frost_damage_ab_C", "ExecuteUbergraph_dot_frost_damage_ab", FuncInfo);
 
 	Params::dot_frost_damage_ab_C_ExecuteUbergraph_dot_frost_damage_ab Parms{};
 
@@ -41,10 +39,8 @@ void Udot_frost_damage_ab_C::ExecuteUbergraph_dot_frost_damage_ab(int32 EntryPoi
 
 void Udot_frost_damage_ab_C::K2_ActivateAbility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_frost_damage_ab_C", "K2_ActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Udot_frost_damage_ab_C::K2_ActivateAbility()
 
 void Udot_frost_damage_ab_C::ApplyEffect(class AActor* TargetActor, const struct FGameplayEffectContextHandle& EffectContectHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_frost_damage_ab_C", "ApplyEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyEffect", FnName));
 
 	Params::dot_frost_damage_ab_C_ApplyEffect Parms{};
 
@@ -77,24 +71,20 @@ void Udot_frost_damage_ab_C::ApplyEffect(class AActor* TargetActor, const struct
 
 void Udot_frost_damage_ab_C::DisableOtherParts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_frost_damage_ab_C", "DisableOtherParts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableOtherParts", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function dot_frost_damage_ab.dot_frost_damage_ab_C.ScaleFreezeThresholdByFrostWeaponUsers
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Udot_frost_damage_ab_C::ScaleFreezeThresholdByFrostWeaponUsers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_frost_damage_ab_C", "ScaleFreezeThresholdByFrostWeaponUsers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScaleFreezeThresholdByFrostWeaponUsers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -108,10 +98,8 @@ void Udot_frost_damage_ab_C::ScaleFreezeThresholdByFrostWeaponUsers()
 
 void Udot_frost_damage_ab_C::IsFreezeUser(class AArchonCharacter* Player, bool* IsFreezeUser_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_frost_damage_ab_C", "IsFreezeUser");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsFreezeUser", FnName));
 
 	Params::dot_frost_damage_ab_C_IsFreezeUser Parms{};
 

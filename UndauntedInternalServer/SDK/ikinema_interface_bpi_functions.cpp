@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iikinema_interface_bpi_C::ToggleIkinema(bool EnableIKinema)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("ikinema_interface_bpi_C", "ToggleIkinema");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ToggleIkinema", FnName));
 
 	Params::ikinema_interface_bpi_C_ToggleIkinema Parms{};
 

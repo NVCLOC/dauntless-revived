@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ulifespan_skyfish_ai_bpc_C::ExecuteUbergraph_lifespan_skyfish_ai_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lifespan_skyfish_ai_bpc_C", "ExecuteUbergraph_lifespan_skyfish_ai_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "lifespan_skyfish_ai_bpc_C", "ExecuteUbergraph_lifespan_skyfish_ai_bpc", FuncInfo);
 
 	Params::lifespan_skyfish_ai_bpc_C_ExecuteUbergraph_lifespan_skyfish_ai_bpc Parms{};
 
@@ -36,29 +34,13 @@ void Ulifespan_skyfish_ai_bpc_C::ExecuteUbergraph_lifespan_skyfish_ai_bpc(int32 
 }
 
 
-// Function lifespan_skyfish_ai_bpc.lifespan_skyfish_ai_bpc_C.PopulateDebugLog
-// (Event, Public, BlueprintEvent)
-
-void Ulifespan_skyfish_ai_bpc_C::PopulateDebugLog()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lifespan_skyfish_ai_bpc_C", "PopulateDebugLog");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function lifespan_skyfish_ai_bpc.lifespan_skyfish_ai_bpc_C.AILoaded
 // (Event, Public, BlueprintEvent)
 
 void Ulifespan_skyfish_ai_bpc_C::AILoaded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lifespan_skyfish_ai_bpc_C", "AILoaded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AILoaded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +51,20 @@ void Ulifespan_skyfish_ai_bpc_C::AILoaded()
 
 void Ulifespan_skyfish_ai_bpc_C::HandleLifespanTimerComplete()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleLifespanTimerComplete", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("lifespan_skyfish_ai_bpc_C", "HandleLifespanTimerComplete");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function lifespan_skyfish_ai_bpc.lifespan_skyfish_ai_bpc_C.PopulateDebugLog
+// (Event, Public, BlueprintEvent)
+
+void Ulifespan_skyfish_ai_bpc_C::PopulateDebugLog()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateDebugLog", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Ulifespan_skyfish_ai_bpc_C::HandleLifespanTimerComplete()
 
 void Ulifespan_skyfish_ai_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lifespan_skyfish_ai_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

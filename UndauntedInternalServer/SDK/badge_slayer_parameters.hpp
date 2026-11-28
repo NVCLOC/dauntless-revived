@@ -43,8 +43,8 @@ public:
 	bool                                          CallFunc_GreaterEqual_FloatFloat_ReturnValue;      // 0x003D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_GreaterEqual_FloatFloat_ReturnValue_1;    // 0x003E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	Ebadge_elite_status                           K2Node_Select_Default;                             // 0x003F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0040(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x0050(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0040(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x0050(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0060(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0064(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };

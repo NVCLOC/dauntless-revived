@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_purchase_button_C::ExecuteUbergraph_w_purchase_button(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_button_C", "ExecuteUbergraph_w_purchase_button");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_purchase_button_C", "ExecuteUbergraph_w_purchase_button", FuncInfo);
 
 	Params::w_purchase_button_C_ExecuteUbergraph_w_purchase_button Parms{};
 
@@ -41,10 +39,8 @@ void Uw_purchase_button_C::ExecuteUbergraph_w_purchase_button(int32 EntryPoint)
 
 void Uw_purchase_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_button_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_purchase_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnB
 
 void Uw_purchase_button_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_button_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::w_purchase_button_C_OnInputSwap Parms{};
 
@@ -75,10 +69,8 @@ void Uw_purchase_button_C::OnInputSwap(const bool bUsingGamepad)
 
 void Uw_purchase_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_button_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uw_purchase_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnB
 
 void Uw_purchase_button_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_button_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -106,10 +96,8 @@ void Uw_purchase_button_C::Construct()
 
 void Uw_purchase_button_C::Set_Purchase_Label(const class FText& Item_Name, int32 Price)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_button_C", "Set Purchase Label");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Purchase Label", FnName));
 
 	Params::w_purchase_button_C_Set_Purchase_Label Parms{};
 

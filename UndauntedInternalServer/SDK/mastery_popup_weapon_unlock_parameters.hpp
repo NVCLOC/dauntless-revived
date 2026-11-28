@@ -65,15 +65,6 @@ public:
 };
 DUMPER7_ASSERTS_mastery_popup_weapon_unlock_C_ActivatePopup;
 
-// Function mastery_popup_weapon_unlock.mastery_popup_weapon_unlock_C.OnLoaded_C60F45C24091A4B2A94BD49836048245
-// 0x0008 (0x0008 - 0x0000)
-struct mastery_popup_weapon_unlock_C_OnLoaded_C60F45C24091A4B2A94BD49836048245 final
-{
-public:
-	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_mastery_popup_weapon_unlock_C_OnLoaded_C60F45C24091A4B2A94BD49836048245;
-
 // Function mastery_popup_weapon_unlock.mastery_popup_weapon_unlock_C.OnLoaded_C60F45C24091A4B2A94BD4980E54DAFD
 // 0x0008 (0x0008 - 0x0000)
 struct mastery_popup_weapon_unlock_C_OnLoaded_C60F45C24091A4B2A94BD4980E54DAFD final
@@ -82,6 +73,15 @@ public:
 	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_mastery_popup_weapon_unlock_C_OnLoaded_C60F45C24091A4B2A94BD4980E54DAFD;
+
+// Function mastery_popup_weapon_unlock.mastery_popup_weapon_unlock_C.OnLoaded_C60F45C24091A4B2A94BD49836048245
+// 0x0008 (0x0008 - 0x0000)
+struct mastery_popup_weapon_unlock_C_OnLoaded_C60F45C24091A4B2A94BD49836048245 final
+{
+public:
+	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_mastery_popup_weapon_unlock_C_OnLoaded_C60F45C24091A4B2A94BD49836048245;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

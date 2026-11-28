@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "dp_weapon_hand_enum_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_classes.hpp"
 #include "dp_weapon_attach_states_enum_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START

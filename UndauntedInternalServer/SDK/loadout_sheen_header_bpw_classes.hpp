@@ -10,24 +10,24 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass loadout_sheen_header_bpw.loadout_sheen_header_bpw_C
-// 0x0038 (0x0408 - 0x03D0)
+// 0x0038 (0x0400 - 0x03C8)
 class Uloadout_sheen_header_bpw_C final : public ULoadoutDyeSheenHeader
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class Uloadout_sheen_dye_button_bpw_C*        loadout_sheen_dye_button_bpw;                      // 0x03D8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Uloadout_sheen_dye_button_bpw_C*        loadout_sheen_dye_button_bpw_C_0;                  // 0x03E0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Uloadout_sheen_dye_button_bpw_C*        loadout_sheen_dye_button_bpw_C_1;                  // 0x03E8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Uloadout_sheen_dye_button_bpw_C*        loadout_sheen_dye_button_bpw_C_2;                  // 0x03F0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Uloadout_sheen_dye_button_bpw_C*        loadout_sheen_dye_button_bpw_C_3;                  // 0x03F8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Uloadout_sheen_dye_disclaimer_bpw_C*    SheenDyeDisclaimer;                                // 0x0400(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03C8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class Uloadout_sheen_dye_button_bpw_C*        loadout_sheen_dye_button_bpw;                      // 0x03D0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uloadout_sheen_dye_button_bpw_C*        loadout_sheen_dye_button_bpw_C_0;                  // 0x03D8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uloadout_sheen_dye_button_bpw_C*        loadout_sheen_dye_button_bpw_C_1;                  // 0x03E0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uloadout_sheen_dye_button_bpw_C*        loadout_sheen_dye_button_bpw_C_2;                  // 0x03E8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uloadout_sheen_dye_button_bpw_C*        loadout_sheen_dye_button_bpw_C_3;                  // 0x03F0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uloadout_sheen_dye_disclaimer_bpw_C*    SheenDyeDisclaimer;                                // 0x03F8(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_loadout_sheen_header_bpw(int32 EntryPoint);

@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass skyfish_destination_driven_interface.skyfish_destination_driven_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iskyfish_destination_driven_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iskyfish_destination_driven_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void SetNewDestination(const struct FVector2D& InNewDestination);
 	void SetNewDestinations(const TArray<struct FVector2D>& Destinations);

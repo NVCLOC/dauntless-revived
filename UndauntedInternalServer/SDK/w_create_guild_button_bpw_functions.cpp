@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_create_guild_button_bpw_C::ExecuteUbergraph_w_create_guild_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_create_guild_button_bpw_C", "ExecuteUbergraph_w_create_guild_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_create_guild_button_bpw_C", "ExecuteUbergraph_w_create_guild_button_bpw", FuncInfo);
 
 	Params::w_create_guild_button_bpw_C_ExecuteUbergraph_w_create_guild_button_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_create_guild_button_bpw_C::ExecuteUbergraph_w_create_guild_button_bpw(in
 
 void Uw_create_guild_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_create_guild_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_create_guild_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Uw_create_guild_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_create_guild_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_create_guild_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Uw_create_guild_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_create_guild_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Uw_create_guild_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Uw_create_guild_button_bpw_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_create_guild_button_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_create_guild_button_bpw_C_InputSwap Parms{};
 
@@ -103,10 +93,8 @@ void Uw_create_guild_button_bpw_C::InputSwap(const bool UsingGamepad)
 
 void Uw_create_guild_button_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_create_guild_button_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

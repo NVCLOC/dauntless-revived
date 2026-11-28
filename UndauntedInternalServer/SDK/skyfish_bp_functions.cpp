@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function skyfish_bp.skyfish_bp_C.ExecuteUbergraph_skyfish_bp
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Askyfish_bp_C::ExecuteUbergraph_skyfish_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "ExecuteUbergraph_skyfish_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfish_bp_C", "ExecuteUbergraph_skyfish_bp", FuncInfo);
 
 	Params::skyfish_bp_C_ExecuteUbergraph_skyfish_bp Parms{};
 
@@ -39,14 +37,12 @@ void Askyfish_bp_C::ExecuteUbergraph_skyfish_bp(int32 EntryPoint)
 // Function skyfish_bp.skyfish_bp_C.ServerSetNewDestinations
 // (Net, NetReliable, NetServer, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FVector2D>&         InNewDestination                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FVector2D>&         InNewDestination                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Askyfish_bp_C::ServerSetNewDestinations(const TArray<struct FVector2D>& InNewDestination)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "ServerSetNewDestinations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSetNewDestinations", FnName));
 
 	Params::skyfish_bp_C_ServerSetNewDestinations Parms{};
 
@@ -63,10 +59,8 @@ void Askyfish_bp_C::ServerSetNewDestinations(const TArray<struct FVector2D>& InN
 
 void Askyfish_bp_C::MulticastSetNewDestination(const struct FVector2D& InNewDestination)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "MulticastSetNewDestination");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastSetNewDestination", FnName));
 
 	Params::skyfish_bp_C_MulticastSetNewDestination Parms{};
 
@@ -83,10 +77,8 @@ void Askyfish_bp_C::MulticastSetNewDestination(const struct FVector2D& InNewDest
 
 void Askyfish_bp_C::OnSkyfishingStateChanged(EArchonSkyfishingState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "OnSkyfishingStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSkyfishingStateChanged", FnName));
 
 	Params::skyfish_bp_C_OnSkyfishingStateChanged Parms{};
 
@@ -103,10 +95,8 @@ void Askyfish_bp_C::OnSkyfishingStateChanged(EArchonSkyfishingState NewState)
 
 void Askyfish_bp_C::ServerSetNewDestination(const struct FVector2D& InNewDestination)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "ServerSetNewDestination");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSetNewDestination", FnName));
 
 	Params::skyfish_bp_C_ServerSetNewDestination Parms{};
 
@@ -124,10 +114,8 @@ void Askyfish_bp_C::ServerSetNewDestination(const struct FVector2D& InNewDestina
 
 void Askyfish_bp_C::DoPing(float InPingSize, float InPingDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "DoPing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoPing", FnName));
 
 	Params::skyfish_bp_C_DoPing Parms{};
 
@@ -145,10 +133,8 @@ void Askyfish_bp_C::DoPing(float InPingSize, float InPingDuration)
 
 void Askyfish_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::skyfish_bp_C_ReceiveTick Parms{};
 
@@ -163,10 +149,8 @@ void Askyfish_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Askyfish_bp_C::StopMovement()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "StopMovement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopMovement", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -177,10 +161,8 @@ void Askyfish_bp_C::StopMovement()
 
 void Askyfish_bp_C::ResumeMovement()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "ResumeMovement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResumeMovement", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -197,10 +179,8 @@ void Askyfish_bp_C::ResumeMovement()
 
 void Askyfish_bp_C::StartMovement(const struct FVector2D& InFromLocation, const struct FRotator& InFromRotation, const struct FVector2D& InToLocation, const struct FRotator& InToRotation, float InMoveDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "StartMovement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartMovement", FnName));
 
 	Params::skyfish_bp_C_StartMovement Parms{};
 
@@ -219,10 +199,8 @@ void Askyfish_bp_C::StartMovement(const struct FVector2D& InFromLocation, const 
 
 void Askyfish_bp_C::Escape()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "Escape");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Escape", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -233,10 +211,8 @@ void Askyfish_bp_C::Escape()
 
 void Askyfish_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -247,10 +223,8 @@ void Askyfish_bp_C::ReceiveBeginPlay()
 
 void Askyfish_bp_C::PingTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "PingTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PingTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -261,10 +235,8 @@ void Askyfish_bp_C::PingTimeline__UpdateFunc()
 
 void Askyfish_bp_C::PingTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "PingTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PingTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -275,10 +247,8 @@ void Askyfish_bp_C::PingTimeline__FinishedFunc()
 
 void Askyfish_bp_C::RotationTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "RotationTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotationTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -289,10 +259,8 @@ void Askyfish_bp_C::RotationTimeline__UpdateFunc()
 
 void Askyfish_bp_C::RotationTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "RotationTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotationTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -303,10 +271,8 @@ void Askyfish_bp_C::RotationTimeline__FinishedFunc()
 
 void Askyfish_bp_C::MovementTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "MovementTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MovementTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -317,10 +283,8 @@ void Askyfish_bp_C::MovementTimeline__UpdateFunc()
 
 void Askyfish_bp_C::MovementTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "MovementTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MovementTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -331,10 +295,8 @@ void Askyfish_bp_C::MovementTimeline__FinishedFunc()
 
 void Askyfish_bp_C::UpdateVisualState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "UpdateVisualState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateVisualState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -345,10 +307,8 @@ void Askyfish_bp_C::UpdateVisualState()
 
 void Askyfish_bp_C::HighlightSkyfish()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "HighlightSkyfish");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HighlightSkyfish", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -359,10 +319,8 @@ void Askyfish_bp_C::HighlightSkyfish()
 
 void Askyfish_bp_C::UnhighlightSkyfish()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "UnhighlightSkyfish");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnhighlightSkyfish", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -375,10 +333,8 @@ void Askyfish_bp_C::UnhighlightSkyfish()
 
 void Askyfish_bp_C::HandleSkyfishingStateChanged(EArchonSkyfishingState InNewSkyfishingState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "HandleSkyfishingStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleSkyfishingStateChanged", FnName));
 
 	Params::skyfish_bp_C_HandleSkyfishingStateChanged Parms{};
 
@@ -393,10 +349,8 @@ void Askyfish_bp_C::HandleSkyfishingStateChanged(EArchonSkyfishingState InNewSky
 
 void Askyfish_bp_C::AuthEscape()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "AuthEscape");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthEscape", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -409,10 +363,8 @@ void Askyfish_bp_C::AuthEscape()
 
 void Askyfish_bp_C::SetSkyfishLabel(const class FText& InLabelText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "SetSkyfishLabel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSkyfishLabel", FnName));
 
 	Params::skyfish_bp_C_SetSkyfishLabel Parms{};
 
@@ -427,10 +379,8 @@ void Askyfish_bp_C::SetSkyfishLabel(const class FText& InLabelText)
 
 void Askyfish_bp_C::ClearSkyfishLabel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "ClearSkyfishLabel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearSkyfishLabel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -441,10 +391,8 @@ void Askyfish_bp_C::ClearSkyfishLabel()
 
 void Askyfish_bp_C::SetSkyfishScaleBySpecies()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "SetSkyfishScaleBySpecies");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSkyfishScaleBySpecies", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -461,10 +409,8 @@ void Askyfish_bp_C::SetSkyfishScaleBySpecies()
 
 void Askyfish_bp_C::SetupMovement(const struct FVector2D& InFromLocation, const struct FRotator& InFromRotation, const struct FVector2D& InToLocation, const struct FRotator& InToRotation, float InMoveDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "SetupMovement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupMovement", FnName));
 
 	Params::skyfish_bp_C_SetupMovement Parms{};
 
@@ -485,10 +431,8 @@ void Askyfish_bp_C::SetupMovement(const struct FVector2D& InFromLocation, const 
 
 void Askyfish_bp_C::ModifyPosition(const struct FVector2D& InPositionMod)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "ModifyPosition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyPosition", FnName));
 
 	Params::skyfish_bp_C_ModifyPosition Parms{};
 
@@ -505,10 +449,8 @@ void Askyfish_bp_C::ModifyPosition(const struct FVector2D& InPositionMod)
 
 void Askyfish_bp_C::RegisterVelocitySource(TScriptInterface<class Iskyfish_velocity_source_interface_C> InVelocitySource)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "RegisterVelocitySource");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterVelocitySource", FnName));
 
 	Params::skyfish_bp_C_RegisterVelocitySource Parms{};
 
@@ -519,16 +461,14 @@ void Askyfish_bp_C::RegisterVelocitySource(TScriptInterface<class Iskyfish_veloc
 
 
 // Function skyfish_bp.skyfish_bp_C.CalculateVelocitySources
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float                                   B                                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Askyfish_bp_C::CalculateVelocitySources(float B)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "CalculateVelocitySources");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateVelocitySources", FnName));
 
 	Params::skyfish_bp_C_CalculateVelocitySources Parms{};
 
@@ -543,52 +483,44 @@ void Askyfish_bp_C::CalculateVelocitySources(float B)
 
 void Askyfish_bp_C::SetNewSkyfishTransform()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "SetNewSkyfishTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNewSkyfishTransform", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function skyfish_bp.skyfish_bp_C.OwningClientRequestNewDestination
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Askyfish_bp_C::OwningClientRequestNewDestination()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "OwningClientRequestNewDestination");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OwningClientRequestNewDestination", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function skyfish_bp.skyfish_bp_C.UpdateComponentsWithNewDestination
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Askyfish_bp_C::UpdateComponentsWithNewDestination()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "UpdateComponentsWithNewDestination");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateComponentsWithNewDestination", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function skyfish_bp.skyfish_bp_C.RemoveUnneededAIs
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Askyfish_bp_C::RemoveUnneededAIs()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "RemoveUnneededAIs");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveUnneededAIs", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -599,26 +531,22 @@ void Askyfish_bp_C::RemoveUnneededAIs()
 
 void Askyfish_bp_C::OnRep_Destinations()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "OnRep_Destinations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_Destinations", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function skyfish_bp.skyfish_bp_C.OwningClientRequestNewDestinations
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32                                   InNumDestinations                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Askyfish_bp_C::OwningClientRequestNewDestinations(int32 InNumDestinations)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_bp_C", "OwningClientRequestNewDestinations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OwningClientRequestNewDestinations", FnName));
 
 	Params::skyfish_bp_C_OwningClientRequestNewDestinations Parms{};
 

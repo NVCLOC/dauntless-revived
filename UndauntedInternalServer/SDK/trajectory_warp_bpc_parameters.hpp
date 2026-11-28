@@ -10,15 +10,15 @@
 
 #include "Basic.hpp"
 
-#include "ballistic_trajectory_request_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "trajectory_status_structs.hpp"
-#include "linear_trajectory_request_structs.hpp"
 #include "trajectory_trace_hit_strategy_structs.hpp"
-#include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
+#include "ballistic_trajectory_request_structs.hpp"
 #include "PhoenixGameplayCore_structs.hpp"
+#include "trajectory_status_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "linear_trajectory_request_structs.hpp"
+#include "Engine_structs.hpp"
+#include "Archon_structs.hpp"
 #include "jump_trajectory_request_structs.hpp"
 
 
@@ -64,7 +64,7 @@ public:
 	uint8                                         Pad_191[0x7];                                      // 0x0191(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 CallFunc_GetOwner_ReturnValue_1;                   // 0x0198(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 CallFunc_GetOwner_ReturnValue_2;                   // 0x01A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         K2Node_MakeArray_Array;                            // 0x01A8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         K2Node_MakeArray_Array;                            // 0x01A8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	float                                         K2Node_Event_DeltaSeconds;                         // 0x01B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1BC[0x4];                                      // 0x01BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct Flinear_trajectory_request             K2Node_CustomEvent_LinearTrajectoryRequest_1;      // 0x01C0(0x0050)(ConstParm, NoDestructor, ContainsInstancedReference, HasGetValueTypeHash)
@@ -285,7 +285,7 @@ public:
 	class AActor*                                 CallFunc_GetOwner_ReturnValue_1;                   // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_FindLobbedProjectileAim_Velocity;         // 0x0080(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_FindLobbedProjectileAim_TotalGravity;     // 0x008C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         K2Node_MakeArray_Array;                            // 0x0090(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         K2Node_MakeArray_Array;                            // 0x0090(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class AActor*                                 CallFunc_GetOwner_ReturnValue_2;                   // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue_1;        // 0x00A8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EnterTrajectoryWarpMode_Succeeded;        // 0x00B4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -293,7 +293,7 @@ public:
 	float                                         CallFunc_GetScaledCapsuleRadius_ReturnValue;       // 0x00B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x00BC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FHitResult                             CallFunc_Blueprint_PredictProjectilePath_ByObjectType_OutHit; // 0x00C0(0x0098)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
-	TArray<struct FVector>                        CallFunc_Blueprint_PredictProjectilePath_ByObjectType_OutPathPositions; // 0x0158(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FVector>                        CallFunc_Blueprint_PredictProjectilePath_ByObjectType_OutPathPositions; // 0x0158(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FVector                                CallFunc_Blueprint_PredictProjectilePath_ByObjectType_OutLastTraceDestination; // 0x0168(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Blueprint_PredictProjectilePath_ByObjectType_ReturnValue; // 0x0174(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_175[0x3];                                      // 0x0175(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -332,7 +332,7 @@ public:
 	uint8                                         Pad_55[0x3];                                       // 0x0055(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5C[0x4];                                       // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<EObjectTypeQuery>                      CallFunc_GetObjectTypesThisComponentRespondsTo_MatchingObjectTypes; // 0x0060(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<EObjectTypeQuery>                      CallFunc_GetObjectTypesThisComponentRespondsTo_MatchingObjectTypes; // 0x0060(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Variable;                                 // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0074(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EObjectTypeQuery                              CallFunc_Array_Get_Item;                           // 0x0078(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

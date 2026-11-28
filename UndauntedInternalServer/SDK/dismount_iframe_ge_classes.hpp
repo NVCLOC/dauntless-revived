@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass dismount_iframe_ge.dismount_iframe_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Udismount_iframe_ge_C final : public UGameplayEffect
 {
 public:

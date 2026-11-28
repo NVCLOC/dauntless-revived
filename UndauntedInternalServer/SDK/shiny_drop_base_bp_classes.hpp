@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "lobbed_projectile_base_bp_classes.hpp"
 #include "Archon_structs.hpp"
-#include "loot_condition_type_structs.hpp"
 #include "Engine_structs.hpp"
 #include "player_loot_instance_structs.hpp"
 #include "GameplayTags_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "loot_condition_type_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "lobbed_projectile_base_bp_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -35,15 +35,15 @@ public:
 	class FString                                 LootItemID;                                        // 0x0640(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
 	bool                                          GrantImmediately;                                  // 0x0650(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_651[0x7];                                      // 0x0651(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         DisallowedActors;                                  // 0x0658(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class AActor*>                         DisallowedActors;                                  // 0x0658(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	bool                                          DestroyOnPickup;                                   // 0x0668(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_669[0x3];                                      // 0x0669(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         LifeTime;                                          // 0x066C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fplayer_loot_instance>          PlayerLootInstances;                               // 0x0670(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnInstance, RepNotify, HasGetValueTypeHash)
+	TArray<struct Fplayer_loot_instance>          PlayerLootInstances;                               // 0x0670(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, RepNotify)
 	EItemRarityLevelType                          LocalRarity;                                       // 0x0680(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_681[0x7];                                      // 0x0681(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UMaterialInstanceDynamic*               ShinyObjectMaterialInstance;                       // 0x0688(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class APlayerState*>                   PlayerStatesWithLootAvailable;                     // 0x0690(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class APlayerState*>                   PlayerStatesWithLootAvailable;                     // 0x0690(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	Eloot_condition_type                          LootCondition;                                     // 0x06A0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_6A1[0x3];                                      // 0x06A1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   LootCategory;                                      // 0x06A4(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, IsPlainOldData, RepNotify, NoDestructor, HasGetValueTypeHash)
@@ -51,20 +51,19 @@ public:
 	bool                                          IsCollectable;                                     // 0x06AD(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          IsCosmeticOnly;                                    // 0x06AE(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_6AF[0x1];                                      // 0x06AF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class UClass*, class UStaticMesh*>       seasonal_shiny_mesh;                               // 0x06B0(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<class UClass*, class UStaticMesh*>       seasonal_shiny_mesh;                               // 0x06B0(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class FString                                 LootSource;                                        // 0x0700(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
 	class UStaticMesh*                            StaticMesh;                                        // 0x0710(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInterface*                     ShinyMaterial;                                     // 0x0718(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FGameplayTagContainer                  ShinyTags;                                         // 0x0720(0x0020)(Edit, BlueprintVisible)
 	struct FLinearColor                           ShinyColor;                                        // 0x0740(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UParticleSystemComponent*               ShinyPickupVFX;                                    // 0x0750(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class APlayerState*>                   L_PlayerStatesCopy;                                // 0x0758(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class APlayerState*>                   L_PlayerStatesCopy;                                // 0x0758(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	bool                                          Granted;                                           // 0x0768(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
 	void ExecuteUbergraph_shiny_drop_base_bp(int32 EntryPoint);
 	void ReceiveEndPlay(EEndPlayReason EndPlayReason);
-	void BeginPlayFromPool();
 	void Load_Shiny_Mesh(TSoftObjectPtr<class UObject> MeshAsset, TSoftObjectPtr<class UObject> Material_Asset, const struct FTransform& NewTransform);
 	void ShinyCollected(class AActor* Collector);
 	void BndEvt__PlayerAutoCollectRadius_K2Node_ComponentBoundEvent_1_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult);
@@ -87,6 +86,7 @@ public:
 	void RollBonusLootChance(class AArchonCharacter* Player, bool* RollSucceeded);
 	void SetGrantItemID(const class FString& GatherID, bool* Output);
 	void EnableHighlightForDuration(float Duration, bool* Output);
+	void BeginPlayFromPool();
 	void SetTrackingID(const struct FGuid& TrackingId, bool* Output);
 	void GetTrackingID(struct FGuid* TrackingId);
 	bool SetGatherableVisible(bool IsVisible);

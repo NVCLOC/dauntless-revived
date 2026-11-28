@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass progress_bar_bpw.progress_bar_bpw_C
-// 0x0000 (0x04D8 - 0x04D8)
+// 0x0000 (0x04D0 - 0x04D0)
 class Uprogress_bar_bpw_C final : public UArchonProgressBar
 {
 public:

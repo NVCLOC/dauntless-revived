@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubadge_notif_quest_main_C::ExecuteUbergraph_badge_notif_quest_main(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("badge_notif_quest_main_C", "ExecuteUbergraph_badge_notif_quest_main");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "badge_notif_quest_main_C", "ExecuteUbergraph_badge_notif_quest_main", FuncInfo);
 
 	Params::badge_notif_quest_main_C_ExecuteUbergraph_badge_notif_quest_main Parms{};
 
@@ -41,10 +39,8 @@ void Ubadge_notif_quest_main_C::ExecuteUbergraph_badge_notif_quest_main(int32 En
 
 void Ubadge_notif_quest_main_C::OnTrackingUpdated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("badge_notif_quest_main_C", "OnTrackingUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTrackingUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

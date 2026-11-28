@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
+#include "CoreUObject_structs.hpp"
+#include "projectile_homing_type_structs.hpp"
+#include "Engine_structs.hpp"
+#include "archon_impulse_structs.hpp"
+#include "projectile_movement_type_structs.hpp"
+#include "conditional_damage_row_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
-#include "projectile_homing_type_structs.hpp"
-#include "archon_impulse_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "conditional_damage_row_structs.hpp"
-#include "projectile_movement_type_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -50,13 +50,13 @@ public:
 	uint8                                         Pad_4B5[0x3];                                      // 0x04B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         ExplodeDelayOnTerrain;                             // 0x04B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4BC[0x4];                                      // 0x04BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Farchon_impulse>                ImpulsesToSpawnOnStop;                             // 0x04C0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Farchon_impulse>                ImpulsesToSpawnOnExplode;                          // 0x04D0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Farchon_impulse>                ImpulsesToSpawnOnHit;                              // 0x04E0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Farchon_impulse>                ImpulsesToSpawnOnStart;                            // 0x04F0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Farchon_impulse>                ImpulsesToSpawnOnStop;                             // 0x04C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct Farchon_impulse>                ImpulsesToSpawnOnExplode;                          // 0x04D0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct Farchon_impulse>                ImpulsesToSpawnOnHit;                              // 0x04E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct Farchon_impulse>                ImpulsesToSpawnOnStart;                            // 0x04F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          DisableCollisionOnStop;                            // 0x0500(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_501[0x7];                                      // 0x0501(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UClass*>                         BuffsToApplyOnHit;                                 // 0x0508(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UClass*>                         BuffsToApplyOnHit;                                 // 0x0508(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	Eprojectile_movement_type                     ProjectileMovementType;                            // 0x0518(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_519[0x3];                                      // 0x0519(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                LobbedProjectileTarget;                            // 0x051C(0x000C)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -82,7 +82,7 @@ public:
 	class FName                                   CollisionSweepCollisionProfileNames;               // 0x0568(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TMulticastInlineDelegate<void(class Aprojectile_base_bp_C* Projectile)> OnProjectileExploded;    // 0x0570(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(class Aprojectile_base_bp_C* Projectile)> OnProjectileStopped_Dispatcher; // 0x0580(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TArray<struct Fconditional_damage_row>        AdditionalDamageRows;                              // 0x0590(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fconditional_damage_row>        AdditionalDamageRows;                              // 0x0590(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance)
 	bool                                          BuffOnHitCanApplyToSelf;                           // 0x05A0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_5A1[0x3];                                      // 0x05A1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         Snap_to_Ground_Offset;                             // 0x05A4(0x0004)(Edit, BlueprintVisible, Net, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

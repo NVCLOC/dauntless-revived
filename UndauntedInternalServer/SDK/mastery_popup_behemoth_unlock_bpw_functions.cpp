@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umastery_popup_behemoth_unlock_bpw_C::ExecuteUbergraph_mastery_popup_behemoth_unlock_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_behemoth_unlock_bpw_C", "ExecuteUbergraph_mastery_popup_behemoth_unlock_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mastery_popup_behemoth_unlock_bpw_C", "ExecuteUbergraph_mastery_popup_behemoth_unlock_bpw", FuncInfo);
 
 	Params::mastery_popup_behemoth_unlock_bpw_C_ExecuteUbergraph_mastery_popup_behemoth_unlock_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Umastery_popup_behemoth_unlock_bpw_C::ExecuteUbergraph_mastery_popup_behemo
 
 void Umastery_popup_behemoth_unlock_bpw_C::ActivatePopup(const class FString& MasteryCardId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_behemoth_unlock_bpw_C", "ActivatePopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePopup", FnName));
 
 	Params::mastery_popup_behemoth_unlock_bpw_C_ActivatePopup Parms{};
 
@@ -61,10 +57,8 @@ void Umastery_popup_behemoth_unlock_bpw_C::ActivatePopup(const class FString& Ma
 
 void Umastery_popup_behemoth_unlock_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_behemoth_unlock_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Umastery_popup_behemoth_unlock_bpw_C::Construct()
 
 void Umastery_popup_behemoth_unlock_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_behemoth_unlock_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::mastery_popup_behemoth_unlock_bpw_C_PreConstruct Parms{};
 
@@ -97,32 +89,10 @@ void Umastery_popup_behemoth_unlock_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Umastery_popup_behemoth_unlock_bpw_C::OnLoaded_0091CC0F4FCD3727FB0C8EA8A952C632(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_behemoth_unlock_bpw_C", "OnLoaded_0091CC0F4FCD3727FB0C8EA8A952C632");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_0091CC0F4FCD3727FB0C8EA8A952C632", FnName));
 
 	Params::mastery_popup_behemoth_unlock_bpw_C_OnLoaded_0091CC0F4FCD3727FB0C8EA8A952C632 Parms{};
-
-	Parms.Loaded = Loaded;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function mastery_popup_behemoth_unlock_bpw.mastery_popup_behemoth_unlock_bpw_C.OnLoaded_8AB7A2AE4FA414B9B20FA486E403B5CD
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Umastery_popup_behemoth_unlock_bpw_C::OnLoaded_8AB7A2AE4FA414B9B20FA486E403B5CD(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_behemoth_unlock_bpw_C", "OnLoaded_8AB7A2AE4FA414B9B20FA486E403B5CD");
-
-	Params::mastery_popup_behemoth_unlock_bpw_C_OnLoaded_8AB7A2AE4FA414B9B20FA486E403B5CD Parms{};
 
 	Parms.Loaded = Loaded;
 
@@ -137,10 +107,8 @@ void Umastery_popup_behemoth_unlock_bpw_C::OnLoaded_8AB7A2AE4FA414B9B20FA486E403
 
 void Umastery_popup_behemoth_unlock_bpw_C::OnLoaded_8AB7A2AE4FA414B9B20FA486556D5067(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_behemoth_unlock_bpw_C", "OnLoaded_8AB7A2AE4FA414B9B20FA486556D5067");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_8AB7A2AE4FA414B9B20FA486556D5067", FnName));
 
 	Params::mastery_popup_behemoth_unlock_bpw_C_OnLoaded_8AB7A2AE4FA414B9B20FA486556D5067 Parms{};
 
@@ -157,12 +125,28 @@ void Umastery_popup_behemoth_unlock_bpw_C::OnLoaded_8AB7A2AE4FA414B9B20FA486556D
 
 void Umastery_popup_behemoth_unlock_bpw_C::OnLoaded_8AB7A2AE4FA414B9B20FA48681FBCC29(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_behemoth_unlock_bpw_C", "OnLoaded_8AB7A2AE4FA414B9B20FA48681FBCC29");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_8AB7A2AE4FA414B9B20FA48681FBCC29", FnName));
 
 	Params::mastery_popup_behemoth_unlock_bpw_C_OnLoaded_8AB7A2AE4FA414B9B20FA48681FBCC29 Parms{};
+
+	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function mastery_popup_behemoth_unlock_bpw.mastery_popup_behemoth_unlock_bpw_C.OnLoaded_8AB7A2AE4FA414B9B20FA486E403B5CD
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Umastery_popup_behemoth_unlock_bpw_C::OnLoaded_8AB7A2AE4FA414B9B20FA486E403B5CD(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_8AB7A2AE4FA414B9B20FA486E403B5CD", FnName));
+
+	Params::mastery_popup_behemoth_unlock_bpw_C_OnLoaded_8AB7A2AE4FA414B9B20FA486E403B5CD Parms{};
 
 	Parms.Loaded = Loaded;
 

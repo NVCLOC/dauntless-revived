@@ -91,8 +91,8 @@ public:
 	TScriptInterface<class Iplayer_interface_C>   K2Node_DynamicCast_AsPlayer_Interface_1;           // 0x0048(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_DynamicCast_bSuccess_2;                     // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_59[0x7];                                       // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FArchonAppearanceData                  CallFunc_GatherAppearanceData_ReturnValue;         // 0x0060(0x0040)()
-	class AArchonLoadout*                         CallFunc_GetLoadout_Loadout;                       // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AArchonLoadout*                         CallFunc_GetLoadout_Loadout;                       // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FArchonAppearanceData                  CallFunc_GatherAppearanceData_ReturnValue;         // 0x0068(0x0040)()
 };
 DUMPER7_ASSERTS_w_options_bindings_C_SetGenderIdentity;
 

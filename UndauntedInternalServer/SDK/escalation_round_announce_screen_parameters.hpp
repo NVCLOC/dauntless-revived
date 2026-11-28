@@ -39,7 +39,7 @@ public:
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue_1;    // 0x0420(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue_2;        // 0x0421(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_422[0x6];                                      // 0x0422(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_Event_BehemothIds;                          // 0x0428(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_Event_BehemothIds;                          // 0x0428(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x0438(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item_1;                         // 0x0440(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item_2;                         // 0x0448(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -61,7 +61,7 @@ public:
 	uint8                                         Pad_671[0x7];                                      // 0x0671(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0678(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x06B8(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x06F8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x06F8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0708(0x0018)()
 	bool                                          K2Node_Event_IsDesignTime;                         // 0x0720(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
@@ -81,7 +81,7 @@ DUMPER7_ASSERTS_escalation_round_announce_screen_C_PreConstruct;
 struct escalation_round_announce_screen_C_SetBehemothNames final
 {
 public:
-	TArray<class FName>                           BehemothIds;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           BehemothIds;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_escalation_round_announce_screen_C_SetBehemothNames;
 

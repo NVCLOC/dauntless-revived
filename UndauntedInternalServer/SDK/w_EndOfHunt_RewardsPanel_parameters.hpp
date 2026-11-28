@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "Engine_structs.hpp"
 #include "CoreXP_Types_structs.hpp"
 #include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -163,11 +163,11 @@ DUMPER7_ASSERTS_w_EndOfHunt_RewardsPanel_C_ExecuteUbergraph_w_EndOfHunt_RewardsP
 struct w_EndOfHunt_RewardsPanel_C_Gathered_MakeGridArrays final
 {
 public:
-	TArray<class Uw_EndOfHunt_GridItem_bpw_C*>    K2Node_MakeArray_Array;                            // 0x0000(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class Uw_EndOfHunt_GridItem_bpw_C*>    K2Node_MakeArray_Array_1;                          // 0x0010(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class Uw_EndOfHunt_GridItem_bpw_C*>    K2Node_MakeArray_Array_2;                          // 0x0020(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class Uw_EndOfHunt_GridItem_bpw_C*>    K2Node_MakeArray_Array_3;                          // 0x0030(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class Uw_EndOfHunt_GridItem_bpw_C*>    K2Node_MakeArray_Array_4;                          // 0x0040(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class Uw_EndOfHunt_GridItem_bpw_C*>    K2Node_MakeArray_Array;                            // 0x0000(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	TArray<class Uw_EndOfHunt_GridItem_bpw_C*>    K2Node_MakeArray_Array_1;                          // 0x0010(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	TArray<class Uw_EndOfHunt_GridItem_bpw_C*>    K2Node_MakeArray_Array_2;                          // 0x0020(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	TArray<class Uw_EndOfHunt_GridItem_bpw_C*>    K2Node_MakeArray_Array_3;                          // 0x0030(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	TArray<class Uw_EndOfHunt_GridItem_bpw_C*>    K2Node_MakeArray_Array_4;                          // 0x0040(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 };
 DUMPER7_ASSERTS_w_EndOfHunt_RewardsPanel_C_Gathered_MakeGridArrays;
 
@@ -208,8 +208,8 @@ DUMPER7_ASSERTS_w_EndOfHunt_RewardsPanel_C_Gathered_LoadGridData;
 struct w_EndOfHunt_RewardsPanel_C_Breakparts_MakeGridArrays final
 {
 public:
-	TArray<class Uw_EndOfHunt_BreakItem_bpw_C*>   K2Node_MakeArray_Array;                            // 0x0000(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class Uw_EndOfHunt_BreakItem_bpw_C*>   K2Node_MakeArray_Array_1;                          // 0x0010(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class Uw_EndOfHunt_BreakItem_bpw_C*>   K2Node_MakeArray_Array;                            // 0x0000(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	TArray<class Uw_EndOfHunt_BreakItem_bpw_C*>   K2Node_MakeArray_Array_1;                          // 0x0010(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 };
 DUMPER7_ASSERTS_w_EndOfHunt_RewardsPanel_C_Breakparts_MakeGridArrays;
 
@@ -244,7 +244,7 @@ public:
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0038(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0078(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0078(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0088(0x0018)()
 };
 DUMPER7_ASSERTS_w_EndOfHunt_RewardsPanel_C_Get_aethCore_txt_CoreStackCount_Text_0;
@@ -259,7 +259,7 @@ public:
 	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0038(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0078(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0078(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0088(0x0018)()
 };
 DUMPER7_ASSERTS_w_EndOfHunt_RewardsPanel_C_Get_styleCore_txt_StackCount_Text_0;
@@ -302,7 +302,7 @@ public:
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0080(0x0040)(HasGetValueTypeHash)
 	class FText                                   K2Node_Select_Default;                             // 0x00C0(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x00D8(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0118(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0118(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0128(0x0018)()
 };
 DUMPER7_ASSERTS_w_EndOfHunt_RewardsPanel_C_GetText_0;

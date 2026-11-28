@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass increase_part_max_health_ge.increase_part_max_health_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Uincrease_part_max_health_ge_C final : public UGameplayEffect
 {
 public:

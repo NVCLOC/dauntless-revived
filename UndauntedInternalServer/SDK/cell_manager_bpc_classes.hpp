@@ -26,27 +26,27 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	float                                         MagnitudeToApply;                                  // 0x00B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         RankToApply;                                       // 0x00BC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AArchonBuff*>                    AppliedBuffs;                                      // 0x00C0(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class AArchonBuff*>                    AppliedBuffs;                                      // 0x00C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	bool                                          IsApplyingEffects;                                 // 0x00D0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_D1[0x7];                                       // 0x00D1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAppliedCellEffectCounter>      CurrentEffectsBeingApplied;                        // 0x00D8(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnInstance, RepNotify, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      CurrentEffectsBeingApplied;                        // 0x00D8(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, RepNotify)
 	bool                                          HaveNewEffectsToApply;                             // 0x00E8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_E9[0x7];                                       // 0x00E9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAppliedCellEffectCounter>      NewEffectsToApply;                                 // 0x00F0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      NewEffectsToApply;                                 // 0x00F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          RemoveEffectsAfterApplyingIsDone;                  // 0x0100(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_101[0x3];                                      // 0x0101(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         MatchingRankIndex;                                 // 0x0104(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<TSoftClassPtr<class UClass>>           GameplayEffectsToApply;                            // 0x0108(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<TSoftClassPtr<class UClass>>           AbilitiesToApply;                                  // 0x0118(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<TSoftClassPtr<class UClass>>           BuffsToApply;                                      // 0x0128(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<TSoftClassPtr<class UClass>>           GameplayEffectsToApply;                            // 0x0108(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<TSoftClassPtr<class UClass>>           AbilitiesToApply;                                  // 0x0118(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<TSoftClassPtr<class UClass>>           BuffsToApply;                                      // 0x0128(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          MagnitudeEffectsApplied;                           // 0x0138(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          RankedEffectsApplied;                              // 0x0139(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_13A[0x6];                                      // 0x013A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AArchonBuff*>                    L_AppliedBuffs;                                    // 0x0140(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class AArchonBuff*>                    L_AppliedBuffs;                                    // 0x0140(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	TMulticastInlineDelegate<void()>              Client_CellEffectsChanged;                         // 0x0150(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TArray<struct FGameplayAbilitySpecHandle>     AppliedAbilities;                                  // 0x0160(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FAppliedCellEffectCounter>      BonusEffectsToAlwaysApply;                         // 0x0170(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FAppliedCellEffectCounter>      L_Effects;                                         // 0x0180(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FGameplayAbilitySpecHandle>     AppliedAbilities;                                  // 0x0160(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FAppliedCellEffectCounter>      BonusEffectsToAlwaysApply;                         // 0x0170(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FAppliedCellEffectCounter>      L_Effects;                                         // 0x0180(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          L_IsInCity;                                        // 0x0190(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
@@ -71,9 +71,9 @@ public:
 	void OnLoaded_F526342C4F02C9A0075E48B908F2675B(class UClass* Loaded);
 	void GetCurrentAppliedCellEffects(TArray<struct FAppliedCellEffectCounter>* AppliedCellEffects);
 	void SetCurrentEffects(TArray<struct FAppliedCellEffectCounter>& NewEffectsBeingApplied);
-	void OnRep_CurrentEffectsBeingApplied();
 	void AuthAddBonusEffect(const struct FAppliedCellEffectCounter& Effect);
 	void AuthClearBonusEffects();
+	void OnRep_CurrentEffectsBeingApplied();
 
 public:
 	static class UClass* StaticClass()

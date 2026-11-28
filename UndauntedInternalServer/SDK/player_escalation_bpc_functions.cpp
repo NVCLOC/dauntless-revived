@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_escalation_bpc_C::ExecuteUbergraph_player_escalation_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_escalation_bpc_C", "ExecuteUbergraph_player_escalation_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_escalation_bpc_C", "ExecuteUbergraph_player_escalation_bpc", FuncInfo);
 
 	Params::player_escalation_bpc_C_ExecuteUbergraph_player_escalation_bpc Parms{};
 
@@ -44,10 +42,8 @@ void Uplayer_escalation_bpc_C::ExecuteUbergraph_player_escalation_bpc(int32 Entr
 
 void Uplayer_escalation_bpc_C::OnRelicSelected(const struct FEscalationBuff& Relic, bool AdvancesEscalation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_escalation_bpc_C", "OnRelicSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRelicSelected", FnName));
 
 	Params::player_escalation_bpc_C_OnRelicSelected Parms{};
 
@@ -63,10 +59,8 @@ void Uplayer_escalation_bpc_C::OnRelicSelected(const struct FEscalationBuff& Rel
 
 void Uplayer_escalation_bpc_C::RelicSelected_VFXAndAudio()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_escalation_bpc_C", "RelicSelected_VFXAndAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RelicSelected_VFXAndAudio", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uplayer_escalation_bpc_C::RelicSelected_VFXAndAudio()
 
 void Uplayer_escalation_bpc_C::AuthSequenceMoveNext()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_escalation_bpc_C", "AuthSequenceMoveNext");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSequenceMoveNext", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,10 +85,8 @@ void Uplayer_escalation_bpc_C::AuthSequenceMoveNext()
 
 void Uplayer_escalation_bpc_C::AuthLinkSequenceMarker(class Uescalation_sequence_marker_bpc_C* NextSequenceMarker)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_escalation_bpc_C", "AuthLinkSequenceMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthLinkSequenceMarker", FnName));
 
 	Params::player_escalation_bpc_C_AuthLinkSequenceMarker Parms{};
 
@@ -114,10 +104,8 @@ void Uplayer_escalation_bpc_C::AuthLinkSequenceMarker(class Uescalation_sequence
 
 void Uplayer_escalation_bpc_C::ClientActivateEscalationVentPlatform(class Aescalation_vent_platform_bp_C* EscalationVentPlatform, class Uescalation_sequence_marker_bpc_C* NextSequenceNode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_escalation_bpc_C", "ClientActivateEscalationVentPlatform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientActivateEscalationVentPlatform", FnName));
 
 	Params::player_escalation_bpc_C_ClientActivateEscalationVentPlatform Parms{};
 
@@ -133,10 +121,8 @@ void Uplayer_escalation_bpc_C::ClientActivateEscalationVentPlatform(class Aescal
 
 void Uplayer_escalation_bpc_C::AuthActivateEscalationVentPlatform()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_escalation_bpc_C", "AuthActivateEscalationVentPlatform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthActivateEscalationVentPlatform", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -149,10 +135,8 @@ void Uplayer_escalation_bpc_C::AuthActivateEscalationVentPlatform()
 
 void Uplayer_escalation_bpc_C::HandleRelicSelected(const struct FEscalationBuff& Relic)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_escalation_bpc_C", "HandleRelicSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleRelicSelected", FnName));
 
 	Params::player_escalation_bpc_C_HandleRelicSelected Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aplayer_frozen_iceblock_bp_C::ExecuteUbergraph_player_frozen_iceblock_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "ExecuteUbergraph_player_frozen_iceblock_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_frozen_iceblock_bp_C", "ExecuteUbergraph_player_frozen_iceblock_bp", FuncInfo);
 
 	Params::player_frozen_iceblock_bp_C_ExecuteUbergraph_player_frozen_iceblock_bp Parms{};
 
@@ -44,10 +42,8 @@ void Aplayer_frozen_iceblock_bp_C::ExecuteUbergraph_player_frozen_iceblock_bp(in
 
 void Aplayer_frozen_iceblock_bp_C::SetData(float Duration, class Ustatus_effect_base_ab_C* Ability)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "SetData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetData", FnName));
 
 	Params::player_frozen_iceblock_bp_C_SetData Parms{};
 
@@ -63,10 +59,8 @@ void Aplayer_frozen_iceblock_bp_C::SetData(float Duration, class Ustatus_effect_
 
 void Aplayer_frozen_iceblock_bp_C::ClientDestructionVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "ClientDestructionVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientDestructionVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -84,10 +78,8 @@ void Aplayer_frozen_iceblock_bp_C::ClientDestructionVFX()
 
 void Aplayer_frozen_iceblock_bp_C::BndEvt__Shard_07_K2Node_ComponentBoundEvent_359_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "BndEvt__Shard_07_K2Node_ComponentBoundEvent_359_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Shard_07_K2Node_ComponentBoundEvent_359_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::player_frozen_iceblock_bp_C_BndEvt__Shard_07_K2Node_ComponentBoundEvent_359_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -118,10 +110,8 @@ void Aplayer_frozen_iceblock_bp_C::BndEvt__Shard_07_K2Node_ComponentBoundEvent_3
 
 void Aplayer_frozen_iceblock_bp_C::ReceivePointDamage(float Damage, const class UDamageType* DamageType, const struct FVector& HitLocation, const struct FVector& HitNormal, class UPrimitiveComponent* HitComponent, class FName BoneName, const struct FVector& ShotFromDirection, class AController* InstigatedBy, class AActor* DamageCauser, const struct FHitResult& HitInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "ReceivePointDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivePointDamage", FnName));
 
 	Params::player_frozen_iceblock_bp_C_ReceivePointDamage Parms{};
 
@@ -145,10 +135,8 @@ void Aplayer_frozen_iceblock_bp_C::ReceivePointDamage(float Damage, const class 
 
 void Aplayer_frozen_iceblock_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +147,8 @@ void Aplayer_frozen_iceblock_bp_C::ReceiveBeginPlay()
 
 void Aplayer_frozen_iceblock_bp_C::Server_DestroyedShard()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "Server_DestroyedShard");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_DestroyedShard", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -173,10 +159,8 @@ void Aplayer_frozen_iceblock_bp_C::Server_DestroyedShard()
 
 void Aplayer_frozen_iceblock_bp_C::ReceiveDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -187,10 +171,8 @@ void Aplayer_frozen_iceblock_bp_C::ReceiveDestroyed()
 
 void Aplayer_frozen_iceblock_bp_C::Timeline_6__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "Timeline_6__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_6__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +183,8 @@ void Aplayer_frozen_iceblock_bp_C::Timeline_6__UpdateFunc()
 
 void Aplayer_frozen_iceblock_bp_C::Timeline_6__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "Timeline_6__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_6__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,10 +195,8 @@ void Aplayer_frozen_iceblock_bp_C::Timeline_6__FinishedFunc()
 
 void Aplayer_frozen_iceblock_bp_C::ShardSpawn()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "ShardSpawn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShardSpawn", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -229,10 +207,8 @@ void Aplayer_frozen_iceblock_bp_C::ShardSpawn()
 
 void Aplayer_frozen_iceblock_bp_C::DestroyShard()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_frozen_iceblock_bp_C", "DestroyShard");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyShard", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

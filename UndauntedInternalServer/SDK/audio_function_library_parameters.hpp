@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "AkAudio_structs.hpp"
 #include "Struct_ElementToAKEvent_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "Archon_structs.hpp"
 
 
@@ -28,7 +28,7 @@ public:
 	EArchonElementType                            Weapon_Element;                                    // 0x0010(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 Pawn_Owner;                                        // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UAkAudioBank*>                   Weapon_Audio_Banks;                                // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UAkAudioBank*>                   Weapon_Audio_Banks;                                // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0030(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAkAudioBank*                           AudioBank_ImpactElemental;                         // 0x0038(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Character_Weapon_RTPC;                             // 0x0040(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -66,7 +66,7 @@ DUMPER7_ASSERTS_audio_function_library_C_Audio___Weapon_Audio_Setup;
 struct audio_function_library_C_FindElementalAudioFromPlayerWeapon final
 {
 public:
-	TArray<struct FStruct_ElementToAKEvent>       ElementToAkStructArray;                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToAKEvent>       ElementToAkStructArray;                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class AActor*                                 WeaponOwner;                                       // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAkAudioEvent*                          ElementalAkEvent;                                  // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -235,7 +235,7 @@ DUMPER7_ASSERTS_audio_function_library_C_SetSwitchWeapon_Impact_Caused_By_Player
 struct audio_function_library_C_FindElementalAudioFromOwnerDict final
 {
 public:
-	TMap<EArchonElementType, class UAkAudioEvent*> Elem2AkDict;                                      // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm)
+	TMap<EArchonElementType, class UAkAudioEvent*> Elem2AkDict;                                      // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 	class UObject*                                Owner;                                             // 0x0050(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0058(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAkAudioEvent*                          AkEvent;                                           // 0x0060(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

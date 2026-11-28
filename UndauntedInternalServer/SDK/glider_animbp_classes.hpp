@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
+#include "AnimGraphRuntime_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "PhoenixAnimationCore_classes.hpp"
 
@@ -19,38 +19,29 @@
 SDK_NAMESPACE_START
 
 // AnimBlueprintGeneratedClass glider_animbp.glider_animbp_C
-// 0x1000 (0x12D0 - 0x02D0)
+// 0x02F0 (0x05C0 - 0x02D0)
 class Uglider_animbp_C final : public UPhxBaseAnimInstance
 {
 public:
 	uint8                                         Pad_2C8[0x8];                                      // 0x02C8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x02D8(0x0030)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult;                    // 0x0308(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer;                      // 0x0330(0x0078)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_1;                       // 0x03A8(0x0030)()
-	struct FAnimNode_BlendSpacePlayer             AnimGraphNode_BlendSpacePlayer;                    // 0x03D8(0x00E0)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult;                         // 0x04B8(0x0030)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine;                        // 0x04E8(0x00B0)()
-	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;               // 0x0598(0x0020)()
-	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace;               // 0x05B8(0x0020)()
-	uint8                                         Pad_5D8[0x8];                                      // 0x05D8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_2;                      // 0x05E0(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics_1;                      // 0x0A20(0x0440)()
-	struct FAnimNode_AnimDynamics                 AnimGraphNode_AnimDynamics;                        // 0x0E60(0x0440)()
-	float                                         TurnControlBS;                                     // 0x12A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         ForwardControlBS;                                  // 0x12A4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         PitchAngle;                                        // 0x12A8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FRotator                               PreviousPawnRotation;                              // 0x12AC(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	struct FRotator                               RelativeRotation;                                  // 0x12B8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          EnableAnimDynamics;                                // 0x12C4(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FAnimNode_Root                         AnimGraphNode_Root_A6A9ACBA432D69032D8198B4E0397491; // 0x02D8(0x0030)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_E8036B29445C710D84ADBFA597B2B08F; // 0x0308(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_31CB6D0B402952DA1AF64D8DCDF850AA; // 0x0330(0x0078)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_39C3C23C44B31FD78346D5B2A17E41FD; // 0x03A8(0x0030)()
+	struct FAnimNode_BlendSpacePlayer             AnimGraphNode_BlendSpacePlayer_F6E7CBCB42AAF94E691FC5BA716868D9; // 0x03D8(0x00E0)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_5CF2F8BA41077D57A60DAB92546DC647; // 0x04B8(0x0030)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_291AD5764807C8225B4CBCAB6AEFD211; // 0x04E8(0x00B0)()
+	float                                         TurnControlBS;                                     // 0x0598(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         ForwardControlBS;                                  // 0x059C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         PitchAngle;                                        // 0x05A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FRotator                               PreviousPawnRotation;                              // 0x05A4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FRotator                               RelativeRotation;                                  // 0x05B0(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
 	void ExecuteUbergraph_glider_animbp(int32 EntryPoint);
-	void AnimNotify_OnEnteredLoop();
-	void AnimNotify_OnTakeoff();
-	void BlueprintUpdateAnimation(float DeltaTimeX);
 	void EvaluateGraphExposedInputs_ExecuteUbergraph_glider_animbp_AnimGraphNode_TransitionResult_E8036B29445C710D84ADBFA597B2B08F();
+	void BlueprintUpdateAnimation(float DeltaTimeX);
 	void AnimGraph(struct FPoseLink* AnimGraph_0);
 
 public:

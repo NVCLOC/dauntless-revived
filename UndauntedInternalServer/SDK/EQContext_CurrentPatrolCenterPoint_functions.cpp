@@ -17,7 +17,7 @@
 SDK_NAMESPACE_START
 
 // Function EQContext_CurrentPatrolCenterPoint.EQContext_CurrentPatrolCenterPoint_C.ProvideSingleActor
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // class UObject*                          QuerierObject                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           QuerierActor                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void UEQContext_CurrentPatrolCenterPoint_C::ProvideSingleActor(class UObject* QuerierObject, class AActor* QuerierActor, class AActor** ResultingActor) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EQContext_CurrentPatrolCenterPoint_C", "ProvideSingleActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProvideSingleActor", FnName));
 
 	Params::EQContext_CurrentPatrolCenterPoint_C_ProvideSingleActor Parms{};
 

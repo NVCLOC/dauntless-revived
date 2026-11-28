@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Ubehemoth_content_spec_C::Initialize_INTERNAL(class FName BehemothName_0, int32 BehemothStarRating_0, const struct FDataTableRowHandle& TuningPresetRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_content_spec_C", "Initialize_INTERNAL");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Initialize_INTERNAL", FnName));
 
 	Params::behemoth_content_spec_C_Initialize_INTERNAL Parms{};
 
@@ -50,10 +48,8 @@ void Ubehemoth_content_spec_C::Initialize_INTERNAL(class FName BehemothName_0, i
 
 void Ubehemoth_content_spec_C::InitializeWithPower(class FName BehemothName_0, int32 BehemothStarRating_0, int32 BehemothPowerAndResist_0, const struct FDataTableRowHandle& TuningPresetRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_content_spec_C", "InitializeWithPower");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeWithPower", FnName));
 
 	Params::behemoth_content_spec_C_InitializeWithPower Parms{};
 
@@ -76,10 +72,8 @@ void Ubehemoth_content_spec_C::InitializeWithPower(class FName BehemothName_0, i
 
 void Ubehemoth_content_spec_C::InitializeWithChallengeLevel(class FName BehemothName_0, int32 BehemothLevel_0, int32 BehemothStarRating_0, const struct FDataTableRowHandle& TuningPresetRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_content_spec_C", "InitializeWithChallengeLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeWithChallengeLevel", FnName));
 
 	Params::behemoth_content_spec_C_InitializeWithChallengeLevel Parms{};
 

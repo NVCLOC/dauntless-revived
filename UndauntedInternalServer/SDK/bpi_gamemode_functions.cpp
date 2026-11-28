@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 bool Ibpi_gamemode_C::DidSetupIntroCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamemode_C", "DidSetupIntroCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DidSetupIntroCinematic", FnName));
 
 	Params::bpi_gamemode_C_DidSetupIntroCinematic Parms{};
 
@@ -43,10 +41,8 @@ bool Ibpi_gamemode_C::DidSetupIntroCinematic()
 
 void Ibpi_gamemode_C::TriggerIntroCinematic(class APlayerController* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamemode_C", "TriggerIntroCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TriggerIntroCinematic", FnName));
 
 	Params::bpi_gamemode_C_TriggerIntroCinematic Parms{};
 
@@ -61,10 +57,8 @@ void Ibpi_gamemode_C::TriggerIntroCinematic(class APlayerController* Player)
 
 void Ibpi_gamemode_C::TriggerEndOfHuntSequence()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamemode_C", "TriggerEndOfHuntSequence");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TriggerEndOfHuntSequence", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Ibpi_gamemode_C::TriggerEndOfHuntSequence()
 
 void Ibpi_gamemode_C::MoveCharactersToArrival()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamemode_C", "MoveCharactersToArrival");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"MoveCharactersToArrival", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Ibpi_gamemode_C::MoveCharactersToArrival()
 
 void Ibpi_gamemode_C::IsIntroCinematicEnabled(bool* Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamemode_C", "IsIntroCinematicEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsIntroCinematicEnabled", FnName));
 
 	Params::bpi_gamemode_C_IsIntroCinematicEnabled Parms{};
 
@@ -108,14 +98,12 @@ void Ibpi_gamemode_C::IsIntroCinematicEnabled(bool* Enabled)
 // Function bpi_gamemode.bpi_gamemode_C.GetCurrentSpawnedBehemoths
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AArchonBehemoth*>*         CurrentSpawnedBehemoths                                (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBehemoth*>*         CurrentSpawnedBehemoths                                (Parm, OutParm, ZeroConstructor)
 
 void Ibpi_gamemode_C::GetCurrentSpawnedBehemoths(TArray<class AArchonBehemoth*>* CurrentSpawnedBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamemode_C", "GetCurrentSpawnedBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentSpawnedBehemoths", FnName));
 
 	Params::bpi_gamemode_C_GetCurrentSpawnedBehemoths Parms{};
 
@@ -133,10 +121,8 @@ void Ibpi_gamemode_C::GetCurrentSpawnedBehemoths(TArray<class AArchonBehemoth*>*
 
 void Ibpi_gamemode_C::GetMusicSystem(TScriptInterface<class IBPI_MusicSystem_C>* MusicSystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamemode_C", "GetMusicSystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMusicSystem", FnName));
 
 	Params::bpi_gamemode_C_GetMusicSystem Parms{};
 
@@ -154,10 +140,8 @@ void Ibpi_gamemode_C::GetMusicSystem(TScriptInterface<class IBPI_MusicSystem_C>*
 
 void Ibpi_gamemode_C::SetAtmosphereSpawner(class AAtmosphereSpawner* AtmosphereSpawner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamemode_C", "SetAtmosphereSpawner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetAtmosphereSpawner", FnName));
 
 	Params::bpi_gamemode_C_SetAtmosphereSpawner Parms{};
 
@@ -174,10 +158,8 @@ void Ibpi_gamemode_C::SetAtmosphereSpawner(class AAtmosphereSpawner* AtmosphereS
 
 void Ibpi_gamemode_C::PlayerCharacterSpawned(class AArchonCharacter* PlayerCharacter)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamemode_C", "PlayerCharacterSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PlayerCharacterSpawned", FnName));
 
 	Params::bpi_gamemode_C_PlayerCharacterSpawned Parms{};
 
@@ -194,10 +176,8 @@ void Ibpi_gamemode_C::PlayerCharacterSpawned(class AArchonCharacter* PlayerChara
 
 void Ibpi_gamemode_C::GetGameModeType(Egame_mode_type* GameModeType) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_gamemode_C", "GetGameModeType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetGameModeType", FnName));
 
 	Params::bpi_gamemode_C_GetGameModeType Parms{};
 

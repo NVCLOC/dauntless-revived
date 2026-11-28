@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass base_rewards_bpw.base_rewards_bpw_C
-// 0x0000 (0x0330 - 0x0330)
+// 0x0000 (0x0328 - 0x0328)
 class Ubase_rewards_bpw_C final : public UBaseRewardsWidget
 {
 public:

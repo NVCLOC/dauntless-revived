@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uweapon_sheathe_bpc_C::ExecuteUbergraph_weapon_sheathe_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "ExecuteUbergraph_weapon_sheathe_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "weapon_sheathe_bpc_C", "ExecuteUbergraph_weapon_sheathe_bpc", FuncInfo);
 
 	Params::weapon_sheathe_bpc_C_ExecuteUbergraph_weapon_sheathe_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uweapon_sheathe_bpc_C::ExecuteUbergraph_weapon_sheathe_bpc(int32 EntryPoint
 
 void Uweapon_sheathe_bpc_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::weapon_sheathe_bpc_C_ReceiveEndPlay Parms{};
 
@@ -63,10 +59,8 @@ void Uweapon_sheathe_bpc_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void Uweapon_sheathe_bpc_C::OnAnimInstanceChanged(class UAnimInstance* NewAnimInstance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "OnAnimInstanceChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimInstanceChanged", FnName));
 
 	Params::weapon_sheathe_bpc_C_OnAnimInstanceChanged Parms{};
 
@@ -81,10 +75,8 @@ void Uweapon_sheathe_bpc_C::OnAnimInstanceChanged(class UAnimInstance* NewAnimIn
 
 void Uweapon_sheathe_bpc_C::ToggleSheatheWeapon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "ToggleSheatheWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleSheatheWeapon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void Uweapon_sheathe_bpc_C::ToggleSheatheWeapon()
 
 void Uweapon_sheathe_bpc_C::SetUnarmed(bool Unarmed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "SetUnarmed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetUnarmed", FnName));
 
 	Params::weapon_sheathe_bpc_C_SetUnarmed Parms{};
 
@@ -115,10 +105,8 @@ void Uweapon_sheathe_bpc_C::SetUnarmed(bool Unarmed)
 
 void Uweapon_sheathe_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +119,8 @@ void Uweapon_sheathe_bpc_C::ReceiveBeginPlay()
 
 void Uweapon_sheathe_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::weapon_sheathe_bpc_C_ReceiveTick Parms{};
 
@@ -151,10 +137,8 @@ void Uweapon_sheathe_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uweapon_sheathe_bpc_C::Server_CallOnUnSheatheWeaponEnd(bool Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "Server_CallOnUnSheatheWeaponEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_CallOnUnSheatheWeaponEnd", FnName));
 
 	Params::weapon_sheathe_bpc_C_Server_CallOnUnSheatheWeaponEnd Parms{};
 
@@ -171,10 +155,8 @@ void Uweapon_sheathe_bpc_C::Server_CallOnUnSheatheWeaponEnd(bool Success)
 
 void Uweapon_sheathe_bpc_C::MulticastOnUnSheatheWeaponAnimEnd(bool Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "MulticastOnUnSheatheWeaponAnimEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnUnSheatheWeaponAnimEnd", FnName));
 
 	Params::weapon_sheathe_bpc_C_MulticastOnUnSheatheWeaponAnimEnd Parms{};
 
@@ -189,10 +171,8 @@ void Uweapon_sheathe_bpc_C::MulticastOnUnSheatheWeaponAnimEnd(bool Success)
 
 void Uweapon_sheathe_bpc_C::ServerSheatheWeapon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "ServerSheatheWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSheatheWeapon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -203,10 +183,8 @@ void Uweapon_sheathe_bpc_C::ServerSheatheWeapon()
 
 void Uweapon_sheathe_bpc_C::ServerUnSheatheWeapon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "ServerUnSheatheWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerUnSheatheWeapon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -219,10 +197,8 @@ void Uweapon_sheathe_bpc_C::ServerUnSheatheWeapon()
 
 void Uweapon_sheathe_bpc_C::Server_CallOnSheatheWeaponEnd(bool Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "Server_CallOnSheatheWeaponEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_CallOnSheatheWeaponEnd", FnName));
 
 	Params::weapon_sheathe_bpc_C_Server_CallOnSheatheWeaponEnd Parms{};
 
@@ -239,10 +215,8 @@ void Uweapon_sheathe_bpc_C::Server_CallOnSheatheWeaponEnd(bool Success)
 
 void Uweapon_sheathe_bpc_C::MulticastOnSheatheWeaponAnimEnd(bool Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "MulticastOnSheatheWeaponAnimEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnSheatheWeaponAnimEnd", FnName));
 
 	Params::weapon_sheathe_bpc_C_MulticastOnSheatheWeaponAnimEnd Parms{};
 
@@ -260,10 +234,8 @@ void Uweapon_sheathe_bpc_C::MulticastOnSheatheWeaponAnimEnd(bool Success)
 
 void Uweapon_sheathe_bpc_C::OnMontageBlendingOut_Event_0(class UAnimMontage* Montage, bool bInterrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "OnMontageBlendingOut_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMontageBlendingOut_Event_0", FnName));
 
 	Params::weapon_sheathe_bpc_C_OnMontageBlendingOut_Event_0 Parms{};
 
@@ -281,10 +253,8 @@ void Uweapon_sheathe_bpc_C::OnMontageBlendingOut_Event_0(class UAnimMontage* Mon
 
 void Uweapon_sheathe_bpc_C::Server_UpdateSheatheStatus(EWeaponSheatheState ClientSheatheState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "Server_UpdateSheatheStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_UpdateSheatheStatus", FnName));
 
 	Params::weapon_sheathe_bpc_C_Server_UpdateSheatheStatus Parms{};
 
@@ -301,10 +271,8 @@ void Uweapon_sheathe_bpc_C::Server_UpdateSheatheStatus(EWeaponSheatheState Clien
 
 void Uweapon_sheathe_bpc_C::OnSheathStateBegin_Event(EWeaponSheatheState State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "OnSheathStateBegin_Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSheathStateBegin_Event", FnName));
 
 	Params::weapon_sheathe_bpc_C_OnSheathStateBegin_Event Parms{};
 
@@ -321,10 +289,8 @@ void Uweapon_sheathe_bpc_C::OnSheathStateBegin_Event(EWeaponSheatheState State)
 
 void Uweapon_sheathe_bpc_C::SetUnSheatheWeapon(bool PlayAnim)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "SetUnSheatheWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetUnSheatheWeapon", FnName));
 
 	Params::weapon_sheathe_bpc_C_SetUnSheatheWeapon Parms{};
 
@@ -341,10 +307,8 @@ void Uweapon_sheathe_bpc_C::SetUnSheatheWeapon(bool PlayAnim)
 
 void Uweapon_sheathe_bpc_C::SetSheatheWeapon(bool PlayAnim)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "SetSheatheWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSheatheWeapon", FnName));
 
 	Params::weapon_sheathe_bpc_C_SetSheatheWeapon Parms{};
 
@@ -357,18 +321,16 @@ void Uweapon_sheathe_bpc_C::SetSheatheWeapon(bool PlayAnim)
 // Function weapon_sheathe_bpc.weapon_sheathe_bpc_C.DebugInfo
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Uweapon_sheathe_bpc_C::DebugInfo(bool enable)
+void Uweapon_sheathe_bpc_C::DebugInfo(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "DebugInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugInfo", FnName));
 
 	Params::weapon_sheathe_bpc_C_DebugInfo Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -381,10 +343,8 @@ void Uweapon_sheathe_bpc_C::DebugInfo(bool enable)
 
 void Uweapon_sheathe_bpc_C::GetWeaponSheatheState(EWeaponSheatheState* SheatheState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "GetWeaponSheatheState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponSheatheState", FnName));
 
 	Params::weapon_sheathe_bpc_C_GetWeaponSheatheState Parms{};
 
@@ -402,10 +362,8 @@ void Uweapon_sheathe_bpc_C::GetWeaponSheatheState(EWeaponSheatheState* SheatheSt
 
 void Uweapon_sheathe_bpc_C::Private_GetAnimSet(struct Factions_animset_str* AnimSet_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "Private_GetAnimSet");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Private_GetAnimSet", FnName));
 
 	Params::weapon_sheathe_bpc_C_Private_GetAnimSet Parms{};
 
@@ -423,10 +381,8 @@ void Uweapon_sheathe_bpc_C::Private_GetAnimSet(struct Factions_animset_str* Anim
 
 void Uweapon_sheathe_bpc_C::Private_CanPerformSheathe(bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "Private_CanPerformSheathe");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Private_CanPerformSheathe", FnName));
 
 	Params::weapon_sheathe_bpc_C_Private_CanPerformSheathe Parms{};
 
@@ -444,10 +400,8 @@ void Uweapon_sheathe_bpc_C::Private_CanPerformSheathe(bool* Result)
 
 void Uweapon_sheathe_bpc_C::LocalSetSheatheState(EWeaponSheatheState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "LocalSetSheatheState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LocalSetSheatheState", FnName));
 
 	Params::weapon_sheathe_bpc_C_LocalSetSheatheState Parms{};
 
@@ -465,10 +419,8 @@ void Uweapon_sheathe_bpc_C::LocalSetSheatheState(EWeaponSheatheState NewState)
 
 void Uweapon_sheathe_bpc_C::TrySetSheatheState(EWeaponSheatheState SheathState, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "TrySetSheatheState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TrySetSheatheState", FnName));
 
 	Params::weapon_sheathe_bpc_C_TrySetSheatheState Parms{};
 
@@ -490,10 +442,8 @@ void Uweapon_sheathe_bpc_C::TrySetSheatheState(EWeaponSheatheState SheathState, 
 
 void Uweapon_sheathe_bpc_C::IsMontageRelevantToCurrentSheathing(class UAnimMontage* Montage, bool* IsRelevant, bool* IsSheathing)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "IsMontageRelevantToCurrentSheathing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsMontageRelevantToCurrentSheathing", FnName));
 
 	Params::weapon_sheathe_bpc_C_IsMontageRelevantToCurrentSheathing Parms{};
 
@@ -516,10 +466,8 @@ void Uweapon_sheathe_bpc_C::IsMontageRelevantToCurrentSheathing(class UAnimMonta
 
 void Uweapon_sheathe_bpc_C::IsLocalPlayerOrBot(bool* IsLocalPlayerOrBot_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "IsLocalPlayerOrBot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLocalPlayerOrBot", FnName));
 
 	Params::weapon_sheathe_bpc_C_IsLocalPlayerOrBot Parms{};
 
@@ -535,10 +483,8 @@ void Uweapon_sheathe_bpc_C::IsLocalPlayerOrBot(bool* IsLocalPlayerOrBot_0)
 
 void Uweapon_sheathe_bpc_C::OnRep_SheatheState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "OnRep_SheatheState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_SheatheState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -552,10 +498,8 @@ void Uweapon_sheathe_bpc_C::OnRep_SheatheState()
 
 void Uweapon_sheathe_bpc_C::BeginForceSheatheWeapon(bool PlayAnim, bool* Entered_forced_state)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "BeginForceSheatheWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginForceSheatheWeapon", FnName));
 
 	Params::weapon_sheathe_bpc_C_BeginForceSheatheWeapon Parms{};
 
@@ -576,10 +520,8 @@ void Uweapon_sheathe_bpc_C::BeginForceSheatheWeapon(bool PlayAnim, bool* Entered
 
 void Uweapon_sheathe_bpc_C::EndForceSheatheWeapon(bool PlayAnim, bool* ExitedForceState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "EndForceSheatheWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndForceSheatheWeapon", FnName));
 
 	Params::weapon_sheathe_bpc_C_EndForceSheatheWeapon Parms{};
 
@@ -601,10 +543,8 @@ void Uweapon_sheathe_bpc_C::EndForceSheatheWeapon(bool PlayAnim, bool* ExitedFor
 
 bool Uweapon_sheathe_bpc_C::TryHandleInput(class FName Input, EArchonInputEvent InputEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "TryHandleInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryHandleInput", FnName));
 
 	Params::weapon_sheathe_bpc_C_TryHandleInput Parms{};
 
@@ -626,10 +566,8 @@ bool Uweapon_sheathe_bpc_C::TryHandleInput(class FName Input, EArchonInputEvent 
 
 EArchonInputResponse Uweapon_sheathe_bpc_C::GetResponseToInput(class FName Input, EArchonInputEvent InputEvent) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_bpc_C", "GetResponseToInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetResponseToInput", FnName));
 
 	Params::weapon_sheathe_bpc_C_GetResponseToInput Parms{};
 

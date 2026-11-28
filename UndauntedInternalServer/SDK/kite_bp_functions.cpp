@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Akite_bp_C::ExecuteUbergraph_kite_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "ExecuteUbergraph_kite_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "kite_bp_C", "ExecuteUbergraph_kite_bp", FuncInfo);
 
 	Params::kite_bp_C_ExecuteUbergraph_kite_bp Parms{};
 
@@ -43,10 +41,8 @@ void Akite_bp_C::ExecuteUbergraph_kite_bp(int32 EntryPoint)
 
 void Akite_bp_C::ClientSetPlaneBounds(const struct FPlaneBounds& InKiteBounds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "ClientSetPlaneBounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientSetPlaneBounds", FnName));
 
 	Params::kite_bp_C_ClientSetPlaneBounds Parms{};
 
@@ -63,10 +59,8 @@ void Akite_bp_C::ClientSetPlaneBounds(const struct FPlaneBounds& InKiteBounds)
 
 void Akite_bp_C::AuthSetPlaneBounds(const struct FPlaneBounds& InKiteBounds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "AuthSetPlaneBounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetPlaneBounds", FnName));
 
 	Params::kite_bp_C_AuthSetPlaneBounds Parms{};
 
@@ -83,10 +77,8 @@ void Akite_bp_C::AuthSetPlaneBounds(const struct FPlaneBounds& InKiteBounds)
 
 void Akite_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::kite_bp_C_ReceiveTick Parms{};
 
@@ -103,10 +95,8 @@ void Akite_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Akite_bp_C::ChangeTargetVelocity(const struct FVector2D& InNewVelocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "ChangeTargetVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChangeTargetVelocity", FnName));
 
 	Params::kite_bp_C_ChangeTargetVelocity Parms{};
 
@@ -121,10 +111,8 @@ void Akite_bp_C::ChangeTargetVelocity(const struct FVector2D& InNewVelocity)
 
 void Akite_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -135,10 +123,8 @@ void Akite_bp_C::ReceiveBeginPlay()
 
 void Akite_bp_C::FlyToTarget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "FlyToTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FlyToTarget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -151,10 +137,8 @@ void Akite_bp_C::FlyToTarget()
 
 void Akite_bp_C::AuthFlyToTarget(const struct FTransform& InTargetTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "AuthFlyToTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthFlyToTarget", FnName));
 
 	Params::kite_bp_C_AuthFlyToTarget Parms{};
 
@@ -169,10 +153,8 @@ void Akite_bp_C::AuthFlyToTarget(const struct FTransform& InTargetTransform)
 
 void Akite_bp_C::KiteFlyToLocation__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "KiteFlyToLocation__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"KiteFlyToLocation__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -183,10 +165,8 @@ void Akite_bp_C::KiteFlyToLocation__UpdateFunc()
 
 void Akite_bp_C::KiteFlyToLocation__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "KiteFlyToLocation__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"KiteFlyToLocation__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -197,10 +177,8 @@ void Akite_bp_C::KiteFlyToLocation__FinishedFunc()
 
 void Akite_bp_C::OnRep_TargetTransform()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "OnRep_TargetTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_TargetTransform", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -214,10 +192,8 @@ void Akite_bp_C::OnRep_TargetTransform()
 
 void Akite_bp_C::GetKiteVector(const struct FVector2D& InPoint, struct FVector* OutVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "GetKiteVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetKiteVector", FnName));
 
 	Params::kite_bp_C_GetKiteVector Parms{};
 
@@ -235,10 +211,8 @@ void Akite_bp_C::GetKiteVector(const struct FVector2D& InPoint, struct FVector* 
 
 void Akite_bp_C::UpdateVelocity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "UpdateVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateVelocity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -254,10 +228,8 @@ void Akite_bp_C::UpdateVelocity()
 
 void Akite_bp_C::AccelerateVelocityToTarget(float InCurrentVelocity, float InTargetVelocity, float InAcceleration, float* OutNewVelocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "AccelerateVelocityToTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AccelerateVelocityToTarget", FnName));
 
 	Params::kite_bp_C_AccelerateVelocityToTarget Parms{};
 
@@ -279,10 +251,8 @@ void Akite_bp_C::AccelerateVelocityToTarget(float InCurrentVelocity, float InTar
 
 void Akite_bp_C::UpdatePosition(float InTimeDelta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "UpdatePosition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePosition", FnName));
 
 	Params::kite_bp_C_UpdatePosition Parms{};
 
@@ -299,10 +269,8 @@ void Akite_bp_C::UpdatePosition(float InTimeDelta)
 
 void Akite_bp_C::StartKiteFlyingMinigame(const struct FPlaneBounds& InKitePlaneBounds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "StartKiteFlyingMinigame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartKiteFlyingMinigame", FnName));
 
 	Params::kite_bp_C_StartKiteFlyingMinigame Parms{};
 
@@ -317,10 +285,8 @@ void Akite_bp_C::StartKiteFlyingMinigame(const struct FPlaneBounds& InKitePlaneB
 
 void Akite_bp_C::SetupKiteStats()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "SetupKiteStats");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupKiteStats", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -331,10 +297,8 @@ void Akite_bp_C::SetupKiteStats()
 
 void Akite_bp_C::OnRep_KiteStats()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("kite_bp_C", "OnRep_KiteStats");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_KiteStats", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
-#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
+#include "AnimGraphRuntime_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "Archon_structs.hpp"
 #include "PhoenixAnimationCore_classes.hpp"
 
 
@@ -26,26 +26,23 @@ class Uplayer_gliding_animbp_C final : public UPhxBaseAnimInstance
 public:
 	uint8                                         Pad_2C8[0x8];                                      // 0x02C8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x02D8(0x0030)()
-	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult;                    // 0x0308(0x0028)()
-	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer;                      // 0x0330(0x0078)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_1;                       // 0x03A8(0x0030)()
-	struct FAnimNode_BlendSpacePlayer             AnimGraphNode_BlendSpacePlayer;                    // 0x03D8(0x00E0)()
-	struct FAnimNode_StateResult                  AnimGraphNode_StateResult;                         // 0x04B8(0x0030)()
-	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine;                        // 0x04E8(0x00B0)()
+	struct FAnimNode_Root                         AnimGraphNode_Root_C4A1BB824FB334107880F98D7E029A47; // 0x02D8(0x0030)()
+	struct FAnimNode_TransitionResult             AnimGraphNode_TransitionResult_434AB8314D37D30A0D3AAA898C3D7884; // 0x0308(0x0028)()
+	struct FAnimNode_SequencePlayer               AnimGraphNode_SequencePlayer_403F7F3F496FE83B04C3EC9B25CE729D; // 0x0330(0x0078)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_0FEF76FA40C10EE12E64948E5DA3E2C1; // 0x03A8(0x0030)()
+	struct FAnimNode_BlendSpacePlayer             AnimGraphNode_BlendSpacePlayer_068BF5874E10F51B6E42EE824C96D7B6; // 0x03D8(0x00E0)()
+	struct FAnimNode_StateResult                  AnimGraphNode_StateResult_8CFD31A44E4B071F40206E9E72F552A1; // 0x04B8(0x0030)()
+	struct FAnimNode_StateMachine                 AnimGraphNode_StateMachine_FC7CDF8C4C6C720A0A0946AAB73B4E78; // 0x04E8(0x00B0)()
 	struct FVector                                CurrentVelocity;                                   // 0x0598(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         ForwardSpeed;                                      // 0x05A4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         RightSpeed;                                        // 0x05A8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         ForwardControlBS;                                  // 0x05AC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         DesiredForwardControlBS;                           // 0x05B0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         TurnControlBS;                                     // 0x05B4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         PitchAngle;                                        // 0x05B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_5BC[0x4];                                      // 0x05BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         TurnControlBS;                                     // 0x05B0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         PitchAngle;                                        // 0x05B4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5B8[0x8];                                      // 0x05B8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             PreviousPawnTransform;                             // 0x05C0(0x0030)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	class Uplayer_glide_bpc_C*                    PlayerGlidingComponent;                            // 0x05F0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EArchonGlidingState                           CurrentGlidingState;                               // 0x05F8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_5F9[0x3];                                      // 0x05F9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         DesiredTurnControlBS;                              // 0x05FC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_player_gliding_animbp(int32 EntryPoint);

@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -99,16 +99,16 @@ public:
 DUMPER7_ASSERTS_MyGameInstance_C_StartPlayingState;
 
 // Function MyGameInstance.MyGameInstance_C.LookupCellCatalogRow
-// 0x05D8 (0x05D8 - 0x0000)
+// 0x05B8 (0x05B8 - 0x0000)
 struct MyGameInstance_C_LookupCellCatalogRow final
 {
 public:
 	class FName                                   RowName;                                           // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FCellCatalogTableData                  OutRow;                                            // 0x0008(0x02E0)(Parm, OutParm)
-	bool                                          ReturnValue;                                       // 0x02E8(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2E9[0x7];                                      // 0x02E9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FCellCatalogTableData                  CallFunc_LookupCellCatalogRow_CellCatalogRow;      // 0x02F0(0x02E0)()
-	bool                                          CallFunc_LookupCellCatalogRow_FoundRow;            // 0x05D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FCellCatalogTableData                  OutRow;                                            // 0x0008(0x02D0)(Parm, OutParm)
+	bool                                          ReturnValue;                                       // 0x02D8(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2D9[0x7];                                      // 0x02D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FCellCatalogTableData                  CallFunc_LookupCellCatalogRow_CellCatalogRow;      // 0x02E0(0x02D0)()
+	bool                                          CallFunc_LookupCellCatalogRow_FoundRow;            // 0x05B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_MyGameInstance_C_LookupCellCatalogRow;
 

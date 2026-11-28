@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IBPHI_ArchonHud_C::Set_HUD_Visibility(bool Visibility)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPHI_ArchonHud_C", "Set HUD Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Set HUD Visibility", FnName));
 
 	Params::BPHI_ArchonHud_C_Set_HUD_Visibility Parms{};
 
@@ -41,10 +39,8 @@ void IBPHI_ArchonHud_C::Set_HUD_Visibility(bool Visibility)
 
 void IBPHI_ArchonHud_C::Toggle_HUD_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPHI_ArchonHud_C", "Toggle HUD Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Toggle HUD Visibility", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }

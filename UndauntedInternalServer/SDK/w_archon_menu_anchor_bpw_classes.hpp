@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_archon_menu_anchor_bpw.w_archon_menu_anchor_bpw_C
-// 0x0000 (0x02D8 - 0x02D8)
+// 0x0000 (0x02D0 - 0x02D0)
 class Uw_archon_menu_anchor_bpw_C final : public UUserWidget
 {
 public:

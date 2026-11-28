@@ -10,16 +10,19 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_classes.hpp"
 #include "EquipmentVendor_structs.hpp"
+#include "CoreUObject_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass interactable_npc_interface.interactable_npc_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iinteractable_npc_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iinteractable_npc_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	bool Has_Redeemable_Quests();
 	bool Has_Available_Quests();

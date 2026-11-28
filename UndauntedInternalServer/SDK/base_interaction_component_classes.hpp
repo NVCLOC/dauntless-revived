@@ -23,13 +23,13 @@ class Ubase_interaction_component_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<class APawn*>                          DisAllowedInteractors;                             // 0x00B8(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, AdvancedDisplay, HasGetValueTypeHash)
-	TArray<class APawn*>                          AllowedInteractors;                                // 0x00C8(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, AdvancedDisplay, HasGetValueTypeHash)
+	TArray<class APawn*>                          DisAllowedInteractors;                             // 0x00B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, AdvancedDisplay)
+	TArray<class APawn*>                          AllowedInteractors;                                // 0x00C8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, AdvancedDisplay)
 	class UWidgetComponent*                       InteractionCallout;                                // 0x00D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	class UPrimitiveComponent*                    ComponentToHighlight;                              // 0x00E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	float                                         InteractionDuration;                               // 0x00E8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_EC[0x4];                                       // 0x00EC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fpawn_timer_struct>             Pawn_To_Timer_array;                               // 0x00F0(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnInstance, AdvancedDisplay, HasGetValueTypeHash)
+	TArray<struct Fpawn_timer_struct>             Pawn_To_Timer_array;                               // 0x00F0(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, AdvancedDisplay)
 	TSoftObjectPtr<class UAnimMontage>            PlayerInteractionMontage;                          // 0x0100(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	bool                                          IsPerPlayerinteraction;                            // 0x0128(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          InteractionActive;                                 // 0x0129(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -40,7 +40,7 @@ public:
 	bool                                          AllowChainedSuccess_;                              // 0x0138(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          Allow_Mesh_Highlight_;                             // 0x0139(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_13A[0x6];                                      // 0x013A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UPrimitiveComponent*>            ComponentArrayToHighlight;                         // 0x0140(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, AdvancedDisplay, HasGetValueTypeHash)
+	TArray<class UPrimitiveComponent*>            ComponentArrayToHighlight;                         // 0x0140(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference, AdvancedDisplay)
 	class UAnimMontage*                           L_LoadedMontage;                                   // 0x0150(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

@@ -34,8 +34,8 @@ public:
 	void ExecuteUbergraph_skyfishing_pier_bp(int32 EntryPoint);
 	void Music_Skyfishing_Start();
 	void ClientSetLocalInteraction(bool bHideAndDisable);
-	void ReceiveBeginPlay();
 	void OnUserCompletedInteraction(class UArchonInteractionUserComponent* User);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

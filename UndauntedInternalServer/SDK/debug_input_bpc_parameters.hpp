@@ -43,14 +43,14 @@ public:
 };
 DUMPER7_ASSERTS_debug_input_bpc_C_ExecuteUbergraph_debug_input_bpc;
 
-// Function debug_input_bpc.debug_input_bpc_C.HandleResetCameraReleased
+// Function debug_input_bpc.debug_input_bpc_C.HandleInteractPress
 // 0x0018 (0x0018 - 0x0000)
-struct debug_input_bpc_C_HandleResetCameraReleased final
+struct debug_input_bpc_C_HandleInteractPress final
 {
 public:
 	struct FKey                                   Key;                                               // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_debug_input_bpc_C_HandleResetCameraReleased;
+DUMPER7_ASSERTS_debug_input_bpc_C_HandleInteractPress;
 
 // Function debug_input_bpc.debug_input_bpc_C.HandleInteractReleased
 // 0x0018 (0x0018 - 0x0000)
@@ -61,15 +61,6 @@ public:
 };
 DUMPER7_ASSERTS_debug_input_bpc_C_HandleInteractReleased;
 
-// Function debug_input_bpc.debug_input_bpc_C.HandleSprintReleased
-// 0x0018 (0x0018 - 0x0000)
-struct debug_input_bpc_C_HandleSprintReleased final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_debug_input_bpc_C_HandleSprintReleased;
-
 // Function debug_input_bpc.debug_input_bpc_C.HandleResetCameraPress
 // 0x0018 (0x0018 - 0x0000)
 struct debug_input_bpc_C_HandleResetCameraPress final
@@ -79,14 +70,14 @@ public:
 };
 DUMPER7_ASSERTS_debug_input_bpc_C_HandleResetCameraPress;
 
-// Function debug_input_bpc.debug_input_bpc_C.HandleInteractPress
+// Function debug_input_bpc.debug_input_bpc_C.HandleResetCameraReleased
 // 0x0018 (0x0018 - 0x0000)
-struct debug_input_bpc_C_HandleInteractPress final
+struct debug_input_bpc_C_HandleResetCameraReleased final
 {
 public:
 	struct FKey                                   Key;                                               // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_debug_input_bpc_C_HandleInteractPress;
+DUMPER7_ASSERTS_debug_input_bpc_C_HandleResetCameraReleased;
 
 // Function debug_input_bpc.debug_input_bpc_C.HandleSprintPress
 // 0x0018 (0x0018 - 0x0000)
@@ -96,6 +87,15 @@ public:
 	struct FKey                                   Key;                                               // 0x0000(0x0018)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_debug_input_bpc_C_HandleSprintPress;
+
+// Function debug_input_bpc.debug_input_bpc_C.HandleSprintReleased
+// 0x0018 (0x0018 - 0x0000)
+struct debug_input_bpc_C_HandleSprintReleased final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_debug_input_bpc_C_HandleSprintReleased;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

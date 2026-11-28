@@ -17,18 +17,16 @@
 SDK_NAMESPACE_START
 
 // Function closest_behemoth_to_querier_eqc.closest_behemoth_to_querier_eqc_C.ProvideActorsSet
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // class UObject*                          QuerierObject                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           QuerierActor                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>*                  ResultingActorsSet                                     (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  ResultingActorsSet                                     (Parm, OutParm, ZeroConstructor)
 
 void Uclosest_behemoth_to_querier_eqc_C::ProvideActorsSet(class UObject* QuerierObject, class AActor* QuerierActor, TArray<class AActor*>* ResultingActorsSet) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("closest_behemoth_to_querier_eqc_C", "ProvideActorsSet");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProvideActorsSet", FnName));
 
 	Params::closest_behemoth_to_querier_eqc_C_ProvideActorsSet Parms{};
 

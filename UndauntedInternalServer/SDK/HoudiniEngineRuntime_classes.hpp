@@ -19,117 +19,6 @@
 
 SDK_NAMESPACE_START
 
-// Class HoudiniEngineRuntime.HoudiniActor
-// 0x0000 (0x0220 - 0x0220)
-class AHoudiniActor final : public AActor
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniActor")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniActor")
-	}
-	static class AHoudiniActor* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<AHoudiniActor>();
-	}
-};
-DUMPER7_ASSERTS_AHoudiniActor;
-
-// Class HoudiniEngineRuntime.HoudiniGenerator
-// 0x0018 (0x0040 - 0x0028)
-class UHoudiniGenerator : public UObject
-{
-public:
-	uint8                                         Pad_28[0x18];                                      // 0x0028(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniGenerator")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniGenerator")
-	}
-	static class UHoudiniGenerator* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniGenerator>();
-	}
-};
-DUMPER7_ASSERTS_UHoudiniGenerator;
-
-// Class HoudiniEngineRuntime.HoudiniGeneratorZoneModifier
-// 0x0028 (0x0068 - 0x0040)
-class UHoudiniGeneratorZoneModifier final : public UHoudiniGenerator
-{
-public:
-	uint8                                         Pad_40[0x28];                                      // 0x0040(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniGeneratorZoneModifier")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniGeneratorZoneModifier")
-	}
-	static class UHoudiniGeneratorZoneModifier* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniGeneratorZoneModifier>();
-	}
-};
-DUMPER7_ASSERTS_UHoudiniGeneratorZoneModifier;
-
-// Class HoudiniEngineRuntime.HoudiniArchonLevelGraph
-// 0x0048 (0x0070 - 0x0028)
-class UHoudiniArchonLevelGraph final : public UObject
-{
-public:
-	TArray<struct FHoudiniArchonLevelGraphZone>   Zones;                                             // 0x0028(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TArray<struct FHoudiniArchonLevelGraphLink>   Links;                                             // 0x0038(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_48[0x28];                                      // 0x0048(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniArchonLevelGraph")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniArchonLevelGraph")
-	}
-	static class UHoudiniArchonLevelGraph* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniArchonLevelGraph>();
-	}
-};
-DUMPER7_ASSERTS_UHoudiniArchonLevelGraph;
-
-// Class HoudiniEngineRuntime.HoudiniArchonLevelGraphActor
-// 0x0000 (0x0220 - 0x0220)
-class AHoudiniArchonLevelGraphActor final : public AActor
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniArchonLevelGraphActor")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniArchonLevelGraphActor")
-	}
-	static class AHoudiniArchonLevelGraphActor* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<AHoudiniArchonLevelGraphActor>();
-	}
-};
-DUMPER7_ASSERTS_AHoudiniArchonLevelGraphActor;
-
 // Class HoudiniEngineRuntime.HoudiniPackedObject
 // 0x0018 (0x0040 - 0x0028)
 class UHoudiniPackedObject : public UObject
@@ -153,6 +42,46 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniPackedObject;
 
+// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonLevelGraph
+// 0x0000 (0x0040 - 0x0040)
+class UHoudiniPackedObjectArchonLevelGraph final : public UHoudiniPackedObject
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonLevelGraph")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonLevelGraph")
+	}
+	static class UHoudiniPackedObjectArchonLevelGraph* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniPackedObjectArchonLevelGraph>();
+	}
+};
+DUMPER7_ASSERTS_UHoudiniPackedObjectArchonLevelGraph;
+
+// Class HoudiniEngineRuntime.HoudiniActor
+// 0x0000 (0x0220 - 0x0220)
+class AHoudiniActor final : public AActor
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniActor")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniActor")
+	}
+	static class AHoudiniActor* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<AHoudiniActor>();
+	}
+};
+DUMPER7_ASSERTS_AHoudiniActor;
+
 // Class HoudiniEngineRuntime.HoudiniPackedObjectActor
 // 0x0000 (0x0040 - 0x0040)
 class UHoudiniPackedObjectActor : public UHoudiniPackedObject
@@ -173,25 +102,110 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniPackedObjectActor;
 
-// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonLevelGraphZone
+// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonLevelGraphArena
 // 0x0000 (0x0040 - 0x0040)
-class UHoudiniPackedObjectArchonLevelGraphZone final : public UHoudiniPackedObjectActor
+class UHoudiniPackedObjectArchonLevelGraphArena final : public UHoudiniPackedObjectActor
 {
 public:
 	static class UClass* StaticClass()
 	{
-		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonLevelGraphZone")
+		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonLevelGraphArena")
 	}
 	static const class FName& StaticName()
 	{
-		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonLevelGraphZone")
+		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonLevelGraphArena")
 	}
-	static class UHoudiniPackedObjectArchonLevelGraphZone* GetDefaultObj()
+	static class UHoudiniPackedObjectArchonLevelGraphArena* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UHoudiniPackedObjectArchonLevelGraphZone>();
+		return GetDefaultObjImpl<UHoudiniPackedObjectArchonLevelGraphArena>();
 	}
 };
-DUMPER7_ASSERTS_UHoudiniPackedObjectArchonLevelGraphZone;
+DUMPER7_ASSERTS_UHoudiniPackedObjectArchonLevelGraphArena;
+
+// Class HoudiniEngineRuntime.HoudiniArchonLevelGraph
+// 0x0048 (0x0070 - 0x0028)
+class UHoudiniArchonLevelGraph final : public UObject
+{
+public:
+	TArray<struct FHoudiniArchonLevelGraphZone>   Zones;                                             // 0x0028(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FHoudiniArchonLevelGraphLink>   Links;                                             // 0x0038(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	uint8                                         Pad_48[0x28];                                      // 0x0048(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniArchonLevelGraph")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniArchonLevelGraph")
+	}
+	static class UHoudiniArchonLevelGraph* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniArchonLevelGraph>();
+	}
+};
+DUMPER7_ASSERTS_UHoudiniArchonLevelGraph;
+
+// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonLevelGraphBridge
+// 0x0000 (0x0040 - 0x0040)
+class UHoudiniPackedObjectArchonLevelGraphBridge final : public UHoudiniPackedObjectActor
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonLevelGraphBridge")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonLevelGraphBridge")
+	}
+	static class UHoudiniPackedObjectArchonLevelGraphBridge* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniPackedObjectArchonLevelGraphBridge>();
+	}
+};
+DUMPER7_ASSERTS_UHoudiniPackedObjectArchonLevelGraphBridge;
+
+// Class HoudiniEngineRuntime.HoudiniArchonLevelGraphActor
+// 0x0000 (0x0220 - 0x0220)
+class AHoudiniArchonLevelGraphActor final : public AActor
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniArchonLevelGraphActor")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniArchonLevelGraphActor")
+	}
+	static class AHoudiniArchonLevelGraphActor* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<AHoudiniArchonLevelGraphActor>();
+	}
+};
+DUMPER7_ASSERTS_AHoudiniArchonLevelGraphActor;
+
+// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonLevelGraphOutcrop
+// 0x0000 (0x0040 - 0x0040)
+class UHoudiniPackedObjectArchonLevelGraphOutcrop final : public UHoudiniPackedObjectActor
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonLevelGraphOutcrop")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonLevelGraphOutcrop")
+	}
+	static class UHoudiniPackedObjectArchonLevelGraphOutcrop* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniPackedObjectArchonLevelGraphOutcrop>();
+	}
+};
+DUMPER7_ASSERTS_UHoudiniPackedObjectArchonLevelGraphOutcrop;
 
 // Class HoudiniEngineRuntime.HoudiniAsset
 // 0x0030 (0x0058 - 0x0028)
@@ -229,25 +243,25 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniAsset;
 
-// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonLevelGraphOutcrop
+// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonLevelGraphZone
 // 0x0000 (0x0040 - 0x0040)
-class UHoudiniPackedObjectArchonLevelGraphOutcrop final : public UHoudiniPackedObjectActor
+class UHoudiniPackedObjectArchonLevelGraphZone final : public UHoudiniPackedObjectActor
 {
 public:
 	static class UClass* StaticClass()
 	{
-		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonLevelGraphOutcrop")
+		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonLevelGraphZone")
 	}
 	static const class FName& StaticName()
 	{
-		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonLevelGraphOutcrop")
+		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonLevelGraphZone")
 	}
-	static class UHoudiniPackedObjectArchonLevelGraphOutcrop* GetDefaultObj()
+	static class UHoudiniPackedObjectArchonLevelGraphZone* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UHoudiniPackedObjectArchonLevelGraphOutcrop>();
+		return GetDefaultObjImpl<UHoudiniPackedObjectArchonLevelGraphZone>();
 	}
 };
-DUMPER7_ASSERTS_UHoudiniPackedObjectArchonLevelGraphOutcrop;
+DUMPER7_ASSERTS_UHoudiniPackedObjectArchonLevelGraphZone;
 
 // Class HoudiniEngineRuntime.HoudiniAssetActor
 // 0x0010 (0x0230 - 0x0220)
@@ -273,46 +287,46 @@ public:
 };
 DUMPER7_ASSERTS_AHoudiniAssetActor;
 
-// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonBiomeRecipe
+// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonMaterialRecipe
 // 0x0000 (0x0040 - 0x0040)
-class UHoudiniPackedObjectArchonBiomeRecipe final : public UHoudiniPackedObject
+class UHoudiniPackedObjectArchonMaterialRecipe final : public UHoudiniPackedObject
 {
 public:
 	static class UClass* StaticClass()
 	{
-		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonBiomeRecipe")
+		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonMaterialRecipe")
 	}
 	static const class FName& StaticName()
 	{
-		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonBiomeRecipe")
+		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonMaterialRecipe")
 	}
-	static class UHoudiniPackedObjectArchonBiomeRecipe* GetDefaultObj()
+	static class UHoudiniPackedObjectArchonMaterialRecipe* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UHoudiniPackedObjectArchonBiomeRecipe>();
+		return GetDefaultObjImpl<UHoudiniPackedObjectArchonMaterialRecipe>();
 	}
 };
-DUMPER7_ASSERTS_UHoudiniPackedObjectArchonBiomeRecipe;
+DUMPER7_ASSERTS_UHoudiniPackedObjectArchonMaterialRecipe;
 
 // Class HoudiniEngineRuntime.HoudiniAssetComponent
-// 0x0230 (0x0640 - 0x0410)
+// 0x0230 (0x0610 - 0x03E0)
 class UHoudiniAssetComponent final : public UPrimitiveComponent
 {
 public:
-	uint8                                         bGeneratedDoubleSidedGeometry : 1;                 // 0x0408(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_409[0x7];                                      // 0x0409(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UPhysicalMaterial*                      GeneratedPhysMaterial;                             // 0x0410(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ECollisionTraceFlag                           GeneratedCollisionTraceFlag;                       // 0x0418(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_419[0x3];                                      // 0x0419(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         GeneratedLightMapResolution;                       // 0x041C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         GeneratedLpvBiasMultiplier;                        // 0x0420(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FWalkableSlopeOverride                 GeneratedWalkableSlopeOverride;                    // 0x0424(0x0010)(Edit, IsPlainOldData, NoDestructor, AdvancedDisplay, NativeAccessSpecifierPublic)
-	int32                                         GeneratedLightMapCoordinateIndex;                  // 0x0434(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         bGeneratedUseMaximumStreamingTexelRatio : 1;       // 0x0438(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
-	uint8                                         Pad_439[0x3];                                      // 0x0439(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         GeneratedStreamingDistanceMultiplier;              // 0x043C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UFoliageType_InstancedStaticMesh*       GeneratedFoliageDefaultSettings;                   // 0x0440(0x0008)(Edit, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, AdvancedDisplay, PersistentInstance, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UAssetUserData*>                 GeneratedAssetUserData;                            // 0x0448(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_458[0x1E8];                                    // 0x0458(0x01E8)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         bGeneratedDoubleSidedGeometry : 1;                 // 0x03D8(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_3D9[0x7];                                      // 0x03D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UPhysicalMaterial*                      GeneratedPhysMaterial;                             // 0x03E0(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ECollisionTraceFlag                           GeneratedCollisionTraceFlag;                       // 0x03E8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_3E9[0x3];                                      // 0x03E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         GeneratedLightMapResolution;                       // 0x03EC(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         GeneratedLpvBiasMultiplier;                        // 0x03F0(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FWalkableSlopeOverride                 GeneratedWalkableSlopeOverride;                    // 0x03F4(0x0010)(Edit, IsPlainOldData, NoDestructor, AdvancedDisplay, NativeAccessSpecifierPublic)
+	int32                                         GeneratedLightMapCoordinateIndex;                  // 0x0404(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         bGeneratedUseMaximumStreamingTexelRatio : 1;       // 0x0408(0x0001)(BitIndex: 0x00, PropSize: 0x0001 (Edit, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic))
+	uint8                                         Pad_409[0x3];                                      // 0x0409(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         GeneratedStreamingDistanceMultiplier;              // 0x040C(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UFoliageType_InstancedStaticMesh*       GeneratedFoliageDefaultSettings;                   // 0x0410(0x0008)(Edit, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, AdvancedDisplay, PersistentInstance, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UAssetUserData*>                 GeneratedAssetUserData;                            // 0x0418(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, AdvancedDisplay, NativeAccessSpecifierPublic)
+	uint8                                         Pad_428[0x1E8];                                    // 0x0428(0x01E8)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	int32 GetAssetId() const;
@@ -355,26 +369,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UHoudiniAssetParameter;
-
-// Class HoudiniEngineRuntime.HoudiniGeneratorVectorfield
-// 0x0000 (0x0040 - 0x0040)
-class UHoudiniGeneratorVectorfield final : public UHoudiniGenerator
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniGeneratorVectorfield")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniGeneratorVectorfield")
-	}
-	static class UHoudiniGeneratorVectorfield* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniGeneratorVectorfield>();
-	}
-};
-DUMPER7_ASSERTS_UHoudiniGeneratorVectorfield;
 
 // Class HoudiniEngineRuntime.HoudiniAssetInput
 // 0x0040 (0x00D8 - 0x0098)
@@ -492,26 +486,6 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniAssetParameterButton;
 
-// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonLevelGraphBridge
-// 0x0000 (0x0040 - 0x0040)
-class UHoudiniPackedObjectArchonLevelGraphBridge final : public UHoudiniPackedObjectActor
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonLevelGraphBridge")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonLevelGraphBridge")
-	}
-	static class UHoudiniPackedObjectArchonLevelGraphBridge* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniPackedObjectArchonLevelGraphBridge>();
-	}
-};
-DUMPER7_ASSERTS_UHoudiniPackedObjectArchonLevelGraphBridge;
-
 // Class HoudiniEngineRuntime.HoudiniAssetParameterChoice
 // 0x0038 (0x00D0 - 0x0098)
 class UHoudiniAssetParameterChoice final : public UHoudiniAssetParameter
@@ -581,26 +555,6 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniAssetParameterFile;
 
-// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonSubBiomeRecipe
-// 0x0000 (0x0040 - 0x0040)
-class UHoudiniPackedObjectArchonSubBiomeRecipe final : public UHoudiniPackedObject
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonSubBiomeRecipe")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonSubBiomeRecipe")
-	}
-	static class UHoudiniPackedObjectArchonSubBiomeRecipe* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniPackedObjectArchonSubBiomeRecipe>();
-	}
-};
-DUMPER7_ASSERTS_UHoudiniPackedObjectArchonSubBiomeRecipe;
-
 // Class HoudiniEngineRuntime.HoudiniAssetParameterFloat
 // 0x0030 (0x00C8 - 0x0098)
 class UHoudiniAssetParameterFloat : public UHoudiniAssetParameter
@@ -663,26 +617,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UHoudiniAssetParameterFolderList;
-
-// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonLevelGraph
-// 0x0000 (0x0040 - 0x0040)
-class UHoudiniPackedObjectArchonLevelGraph final : public UHoudiniPackedObject
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonLevelGraph")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonLevelGraph")
-	}
-	static class UHoudiniPackedObjectArchonLevelGraph* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniPackedObjectArchonLevelGraph>();
-	}
-};
-DUMPER7_ASSERTS_UHoudiniPackedObjectArchonLevelGraph;
 
 // Class HoudiniEngineRuntime.HoudiniAssetParameterInt
 // 0x0030 (0x00C8 - 0x0098)
@@ -993,60 +927,17 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniBlueprintFunctionLibrary;
 
-// Class HoudiniEngineRuntime.HoudiniGeneratorBrush
-// 0x0008 (0x0048 - 0x0040)
-class UHoudiniGeneratorBrush : public UHoudiniGenerator
-{
-public:
-	uint8                                         Pad_40[0x8];                                       // 0x0040(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniGeneratorBrush")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniGeneratorBrush")
-	}
-	static class UHoudiniGeneratorBrush* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniGeneratorBrush>();
-	}
-};
-DUMPER7_ASSERTS_UHoudiniGeneratorBrush;
-
-// Class HoudiniEngineRuntime.HoudiniGeneratorNavmeshVolume
-// 0x0000 (0x0048 - 0x0048)
-class UHoudiniGeneratorNavmeshVolume final : public UHoudiniGeneratorBrush
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniGeneratorNavmeshVolume")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniGeneratorNavmeshVolume")
-	}
-	static class UHoudiniGeneratorNavmeshVolume* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniGeneratorNavmeshVolume>();
-	}
-};
-DUMPER7_ASSERTS_UHoudiniGeneratorNavmeshVolume;
-
 // Class HoudiniEngineRuntime.HoudiniBlueprintPatternHandleComponent
-// 0x0020 (0x0430 - 0x0410)
+// 0x0020 (0x0400 - 0x03E0)
 class UHoudiniBlueprintPatternHandleComponent final : public UPrimitiveComponent
 {
 public:
-	struct FVector                                BoxExtent;                                         // 0x0408(0x000C)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         HandleIndex;                                       // 0x0414(0x0004)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         HandleOrder;                                       // 0x0418(0x0004)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_41C[0x4];                                      // 0x041C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UStaticMeshComponent*                   StaticMeshComponent;                               // 0x0420(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_428[0x8];                                      // 0x0428(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	struct FVector                                BoxExtent;                                         // 0x03D8(0x000C)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         HandleIndex;                                       // 0x03E4(0x0004)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         HandleOrder;                                       // 0x03E8(0x0004)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_3EC[0x4];                                      // 0x03EC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UStaticMeshComponent*                   StaticMeshComponent;                               // 0x03F0(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_3F8[0x8];                                      // 0x03F8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -1107,25 +998,51 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniEngineBrushBuilder;
 
-// Class HoudiniEngineRuntime.HoudiniGeneratorInstances
-// 0x0000 (0x0040 - 0x0040)
-class UHoudiniGeneratorInstances final : public UHoudiniGenerator
+// Class HoudiniEngineRuntime.HoudiniGenerator
+// 0x0018 (0x0040 - 0x0028)
+class UHoudiniGenerator : public UObject
 {
+public:
+	uint8                                         Pad_28[0x18];                                      // 0x0028(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
 public:
 	static class UClass* StaticClass()
 	{
-		STATIC_CLASS_IMPL("HoudiniGeneratorInstances")
+		STATIC_CLASS_IMPL("HoudiniGenerator")
 	}
 	static const class FName& StaticName()
 	{
-		STATIC_NAME_IMPL(L"HoudiniGeneratorInstances")
+		STATIC_NAME_IMPL(L"HoudiniGenerator")
 	}
-	static class UHoudiniGeneratorInstances* GetDefaultObj()
+	static class UHoudiniGenerator* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UHoudiniGeneratorInstances>();
+		return GetDefaultObjImpl<UHoudiniGenerator>();
 	}
 };
-DUMPER7_ASSERTS_UHoudiniGeneratorInstances;
+DUMPER7_ASSERTS_UHoudiniGenerator;
+
+// Class HoudiniEngineRuntime.HoudiniGeneratorBrush
+// 0x0008 (0x0048 - 0x0040)
+class UHoudiniGeneratorBrush : public UHoudiniGenerator
+{
+public:
+	uint8                                         Pad_40[0x8];                                       // 0x0040(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniGeneratorBrush")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniGeneratorBrush")
+	}
+	static class UHoudiniGeneratorBrush* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniGeneratorBrush>();
+	}
+};
+DUMPER7_ASSERTS_UHoudiniGeneratorBrush;
 
 // Class HoudiniEngineRuntime.HoudiniGeneratorAudioVolume
 // 0x0000 (0x0048 - 0x0048)
@@ -1233,6 +1150,26 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniGeneratorInstancedFoliage;
 
+// Class HoudiniEngineRuntime.HoudiniGeneratorInstances
+// 0x0000 (0x0040 - 0x0040)
+class UHoudiniGeneratorInstances final : public UHoudiniGenerator
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniGeneratorInstances")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniGeneratorInstances")
+	}
+	static class UHoudiniGeneratorInstances* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniGeneratorInstances>();
+	}
+};
+DUMPER7_ASSERTS_UHoudiniGeneratorInstances;
+
 // Class HoudiniEngineRuntime.HoudiniGeneratorLandscape
 // 0x0060 (0x00A0 - 0x0040)
 class UHoudiniGeneratorLandscape final : public UHoudiniGenerator
@@ -1255,6 +1192,26 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UHoudiniGeneratorLandscape;
+
+// Class HoudiniEngineRuntime.HoudiniGeneratorNavmeshVolume
+// 0x0000 (0x0048 - 0x0048)
+class UHoudiniGeneratorNavmeshVolume final : public UHoudiniGeneratorBrush
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniGeneratorNavmeshVolume")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniGeneratorNavmeshVolume")
+	}
+	static class UHoudiniGeneratorNavmeshVolume* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniGeneratorNavmeshVolume>();
+	}
+};
+DUMPER7_ASSERTS_UHoudiniGeneratorNavmeshVolume;
 
 // Class HoudiniEngineRuntime.HoudiniGeneratorPlayerStart
 // 0x0000 (0x0040 - 0x0040)
@@ -1419,6 +1376,26 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniGeneratorTriggerVolume;
 
+// Class HoudiniEngineRuntime.HoudiniGeneratorVectorfield
+// 0x0000 (0x0040 - 0x0040)
+class UHoudiniGeneratorVectorfield final : public UHoudiniGenerator
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniGeneratorVectorfield")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniGeneratorVectorfield")
+	}
+	static class UHoudiniGeneratorVectorfield* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniGeneratorVectorfield>();
+	}
+};
+DUMPER7_ASSERTS_UHoudiniGeneratorVectorfield;
+
 // Class HoudiniEngineRuntime.HoudiniGeneratorVolumes
 // 0x0010 (0x0050 - 0x0040)
 class UHoudiniGeneratorVolumes final : public UHoudiniGenerator
@@ -1441,6 +1418,29 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UHoudiniGeneratorVolumes;
+
+// Class HoudiniEngineRuntime.HoudiniGeneratorZoneModifier
+// 0x0028 (0x0068 - 0x0040)
+class UHoudiniGeneratorZoneModifier final : public UHoudiniGenerator
+{
+public:
+	uint8                                         Pad_40[0x28];                                      // 0x0040(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniGeneratorZoneModifier")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniGeneratorZoneModifier")
+	}
+	static class UHoudiniGeneratorZoneModifier* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniGeneratorZoneModifier>();
+	}
+};
+DUMPER7_ASSERTS_UHoudiniGeneratorZoneModifier;
 
 // Class HoudiniEngineRuntime.HoudiniInput
 // 0x0040 (0x0068 - 0x0028)
@@ -1473,6 +1473,26 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniInput;
 
+// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonBiomeRecipe
+// 0x0000 (0x0040 - 0x0040)
+class UHoudiniPackedObjectArchonBiomeRecipe final : public UHoudiniPackedObject
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonBiomeRecipe")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonBiomeRecipe")
+	}
+	static class UHoudiniPackedObjectArchonBiomeRecipe* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UHoudiniPackedObjectArchonBiomeRecipe>();
+	}
+};
+DUMPER7_ASSERTS_UHoudiniPackedObjectArchonBiomeRecipe;
+
 // Class HoudiniEngineRuntime.HoudiniPackedObjectArchonFoliageRecipe
 // 0x0000 (0x0040 - 0x0040)
 class UHoudiniPackedObjectArchonFoliageRecipe final : public UHoudiniPackedObject
@@ -1493,45 +1513,25 @@ public:
 };
 DUMPER7_ASSERTS_UHoudiniPackedObjectArchonFoliageRecipe;
 
-// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonLevelGraphArena
+// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonSubBiomeRecipe
 // 0x0000 (0x0040 - 0x0040)
-class UHoudiniPackedObjectArchonLevelGraphArena final : public UHoudiniPackedObjectActor
+class UHoudiniPackedObjectArchonSubBiomeRecipe final : public UHoudiniPackedObject
 {
 public:
 	static class UClass* StaticClass()
 	{
-		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonLevelGraphArena")
+		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonSubBiomeRecipe")
 	}
 	static const class FName& StaticName()
 	{
-		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonLevelGraphArena")
+		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonSubBiomeRecipe")
 	}
-	static class UHoudiniPackedObjectArchonLevelGraphArena* GetDefaultObj()
+	static class UHoudiniPackedObjectArchonSubBiomeRecipe* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UHoudiniPackedObjectArchonLevelGraphArena>();
+		return GetDefaultObjImpl<UHoudiniPackedObjectArchonSubBiomeRecipe>();
 	}
 };
-DUMPER7_ASSERTS_UHoudiniPackedObjectArchonLevelGraphArena;
-
-// Class HoudiniEngineRuntime.HoudiniPackedObjectArchonMaterialRecipe
-// 0x0000 (0x0040 - 0x0040)
-class UHoudiniPackedObjectArchonMaterialRecipe final : public UHoudiniPackedObject
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("HoudiniPackedObjectArchonMaterialRecipe")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"HoudiniPackedObjectArchonMaterialRecipe")
-	}
-	static class UHoudiniPackedObjectArchonMaterialRecipe* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UHoudiniPackedObjectArchonMaterialRecipe>();
-	}
-};
-DUMPER7_ASSERTS_UHoudiniPackedObjectArchonMaterialRecipe;
+DUMPER7_ASSERTS_UHoudiniPackedObjectArchonSubBiomeRecipe;
 
 // Class HoudiniEngineRuntime.HoudiniPackedObjectArchonSubBiomeRegionRecipe
 // 0x0000 (0x0040 - 0x0040)
@@ -2138,7 +2138,7 @@ public:
 	uint8                                         Pad_199[0x3];                                      // 0x0199(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         StreamingDistanceMultiplier;                       // 0x019C(0x0004)(Edit, ZeroConstructor, Config, GlobalConfig, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UFoliageType_InstancedStaticMesh*       FoliageDefaultSettings;                            // 0x01A0(0x0008)(Edit, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, AdvancedDisplay, PersistentInstance, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UAssetUserData*>                 AssetUserData;                                     // 0x01A8(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, AdvancedDisplay, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UAssetUserData*>                 AssetUserData;                                     // 0x01A8(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, AdvancedDisplay, NativeAccessSpecifierPublic)
 	bool                                          bUseFullPrecisionUVs;                              // 0x01B8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_1B9[0x3];                                      // 0x01B9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         SrcLightmapIndex;                                  // 0x01BC(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)

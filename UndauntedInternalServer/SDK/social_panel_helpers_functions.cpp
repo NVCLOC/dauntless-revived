@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Usocial_panel_helpers_C::GetNameInputFieldHintTextValue(class UObject* WorldContextObject, class UObject* __WorldContext, class FText* NameInputFieldHintText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("social_panel_helpers_C", "GetNameInputFieldHintTextValue");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "social_panel_helpers_C", "GetNameInputFieldHintTextValue", FuncInfo);
 
 	Params::social_panel_helpers_C_GetNameInputFieldHintTextValue Parms{};
 

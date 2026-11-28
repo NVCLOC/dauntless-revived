@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucomm_wheel_12_bpw_C::ExecuteUbergraph_comm_wheel_12_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "ExecuteUbergraph_comm_wheel_12_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "comm_wheel_12_bpw_C", "ExecuteUbergraph_comm_wheel_12_bpw", FuncInfo);
 
 	Params::comm_wheel_12_bpw_C_ExecuteUbergraph_comm_wheel_12_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ucomm_wheel_12_bpw_C::ExecuteUbergraph_comm_wheel_12_bpw(int32 EntryPoint)
 
 void Ucomm_wheel_12_bpw_C::On_Emote_6()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "On Emote 6");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Emote 6", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ucomm_wheel_12_bpw_C::On_Emote_6()
 
 void Ucomm_wheel_12_bpw_C::On_Emote_5()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "On Emote 5");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Emote 5", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Ucomm_wheel_12_bpw_C::On_Emote_5()
 
 void Ucomm_wheel_12_bpw_C::CustomEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "CustomEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Ucomm_wheel_12_bpw_C::CustomEvent()
 
 void Ucomm_wheel_12_bpw_C::OnQuickEmoji()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "OnQuickEmoji");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnQuickEmoji", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Ucomm_wheel_12_bpw_C::OnQuickEmoji()
 
 void Ucomm_wheel_12_bpw_C::On_QuickChat_Close(class UArchonScreen* ArchonScreen)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "On QuickChat Close");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On QuickChat Close", FnName));
 
 	Params::comm_wheel_12_bpw_C_On_QuickChat_Close Parms{};
 
@@ -117,10 +105,8 @@ void Ucomm_wheel_12_bpw_C::On_QuickChat_Close(class UArchonScreen* ArchonScreen)
 
 void Ucomm_wheel_12_bpw_C::OnQuickChat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "OnQuickChat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnQuickChat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -133,10 +119,8 @@ void Ucomm_wheel_12_bpw_C::OnQuickChat()
 
 void Ucomm_wheel_12_bpw_C::CannotUseOrPerform(class Uw_context_menu_action_hex_icon_C* HexIcon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "CannotUseOrPerform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CannotUseOrPerform", FnName));
 
 	Params::comm_wheel_12_bpw_C_CannotUseOrPerform Parms{};
 
@@ -151,10 +135,8 @@ void Ucomm_wheel_12_bpw_C::CannotUseOrPerform(class Uw_context_menu_action_hex_i
 
 void Ucomm_wheel_12_bpw_C::Update_Cooldowns()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Update Cooldowns");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Cooldowns", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -165,10 +147,8 @@ void Ucomm_wheel_12_bpw_C::Update_Cooldowns()
 
 void Ucomm_wheel_12_bpw_C::Update_Input()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Update Input");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Input", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -181,10 +161,8 @@ void Ucomm_wheel_12_bpw_C::Update_Input()
 
 void Ucomm_wheel_12_bpw_C::Update_Selector_Strength(float Strength)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Update Selector Strength");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Selector Strength", FnName));
 
 	Params::comm_wheel_12_bpw_C_Update_Selector_Strength Parms{};
 
@@ -199,10 +177,8 @@ void Ucomm_wheel_12_bpw_C::Update_Selector_Strength(float Strength)
 
 void Ucomm_wheel_12_bpw_C::Close_Wheel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Close Wheel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close Wheel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -213,10 +189,8 @@ void Ucomm_wheel_12_bpw_C::Close_Wheel()
 
 void Ucomm_wheel_12_bpw_C::On_Emote_4()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "On Emote 4");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Emote 4", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -227,10 +201,8 @@ void Ucomm_wheel_12_bpw_C::On_Emote_4()
 
 void Ucomm_wheel_12_bpw_C::On_Emote_3()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "On Emote 3");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Emote 3", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -241,10 +213,8 @@ void Ucomm_wheel_12_bpw_C::On_Emote_3()
 
 void Ucomm_wheel_12_bpw_C::On_Emote_2()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "On Emote 2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Emote 2", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -255,10 +225,8 @@ void Ucomm_wheel_12_bpw_C::On_Emote_2()
 
 void Ucomm_wheel_12_bpw_C::On_Emote_1()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "On Emote 1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Emote 1", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -269,10 +237,8 @@ void Ucomm_wheel_12_bpw_C::On_Emote_1()
 
 void Ucomm_wheel_12_bpw_C::On_Banner_Selected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "On Banner Selected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Banner Selected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -283,10 +249,8 @@ void Ucomm_wheel_12_bpw_C::On_Banner_Selected()
 
 void Ucomm_wheel_12_bpw_C::On_Flare_Selected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "On Flare Selected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Flare Selected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -299,10 +263,8 @@ void Ucomm_wheel_12_bpw_C::On_Flare_Selected()
 
 void Ucomm_wheel_12_bpw_C::Update_Angle_from_Vector(const struct FVector& Vector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Update Angle from Vector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Angle from Vector", FnName));
 
 	Params::comm_wheel_12_bpw_C_Update_Angle_from_Vector Parms{};
 
@@ -317,10 +279,8 @@ void Ucomm_wheel_12_bpw_C::Update_Angle_from_Vector(const struct FVector& Vector
 
 void Ucomm_wheel_12_bpw_C::Hide_Selector()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Hide Selector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Selector", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -331,10 +291,8 @@ void Ucomm_wheel_12_bpw_C::Hide_Selector()
 
 void Ucomm_wheel_12_bpw_C::Show_Selector()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Show Selector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Selector", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -345,10 +303,8 @@ void Ucomm_wheel_12_bpw_C::Show_Selector()
 
 void Ucomm_wheel_12_bpw_C::Update_Visual_Selection()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Update Visual Selection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Visual Selection", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -359,10 +315,8 @@ void Ucomm_wheel_12_bpw_C::Update_Visual_Selection()
 
 void Ucomm_wheel_12_bpw_C::Update_Selection()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Update Selection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Selection", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -373,10 +327,8 @@ void Ucomm_wheel_12_bpw_C::Update_Selection()
 
 void Ucomm_wheel_12_bpw_C::Confirm_Action()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Confirm Action");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Confirm Action", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -390,10 +342,8 @@ void Ucomm_wheel_12_bpw_C::Confirm_Action()
 
 void Ucomm_wheel_12_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::comm_wheel_12_bpw_C_Tick Parms{};
 
@@ -409,10 +359,8 @@ void Ucomm_wheel_12_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDelt
 
 void Ucomm_wheel_12_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -427,10 +375,8 @@ void Ucomm_wheel_12_bpw_C::Construct()
 
 struct FEventReply Ucomm_wheel_12_bpw_C::OnAnalogValueChanged(const struct FGeometry& MyGeometry, const struct FAnalogInputEvent& InAnalogInputEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "OnAnalogValueChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnalogValueChanged", FnName));
 
 	Params::comm_wheel_12_bpw_C_OnAnalogValueChanged Parms{};
 
@@ -452,10 +398,8 @@ struct FEventReply Ucomm_wheel_12_bpw_C::OnAnalogValueChanged(const struct FGeom
 
 struct FEventReply Ucomm_wheel_12_bpw_C::OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "OnKeyUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyUp", FnName));
 
 	Params::comm_wheel_12_bpw_C_OnKeyUp Parms{};
 
@@ -478,10 +422,8 @@ struct FEventReply Ucomm_wheel_12_bpw_C::OnKeyUp(const struct FGeometry& MyGeome
 
 void Ucomm_wheel_12_bpw_C::Get_Flare_Properties(class UArchonInventoryItem_QuickItem* QuickItem, class FText* Display_Name, TSoftObjectPtr<class UTexture2D>* Icon, EItemRarityLevelType* Rarity_Level)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Get Flare Properties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Flare Properties", FnName));
 
 	Params::comm_wheel_12_bpw_C_Get_Flare_Properties Parms{};
 
@@ -507,10 +449,8 @@ void Ucomm_wheel_12_bpw_C::Get_Flare_Properties(class UArchonInventoryItem_Quick
 
 void Ucomm_wheel_12_bpw_C::Get_Banner_ItemId(class FString* AnimationItemID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Get Banner ItemId");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Banner ItemId", FnName));
 
 	Params::comm_wheel_12_bpw_C_Get_Banner_ItemId Parms{};
 
@@ -529,10 +469,8 @@ void Ucomm_wheel_12_bpw_C::Get_Banner_ItemId(class FString* AnimationItemID)
 
 void Ucomm_wheel_12_bpw_C::Get_Emote_ItemId(int32 Index_0, class FString* ItemId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Get Emote ItemId");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Emote ItemId", FnName));
 
 	Params::comm_wheel_12_bpw_C_Get_Emote_ItemId Parms{};
 
@@ -552,10 +490,8 @@ void Ucomm_wheel_12_bpw_C::Get_Emote_ItemId(int32 Index_0, class FString* ItemId
 
 void Ucomm_wheel_12_bpw_C::Find_Selected_Action_Index(int32* Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Find Selected Action Index");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Find Selected Action Index", FnName));
 
 	Params::comm_wheel_12_bpw_C_Find_Selected_Action_Index Parms{};
 
@@ -574,10 +510,8 @@ void Ucomm_wheel_12_bpw_C::Find_Selected_Action_Index(int32* Index_0)
 
 void Ucomm_wheel_12_bpw_C::Get_Action_Widget_Angle(int32 Index_0, float* Angle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "Get Action Widget Angle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Action Widget Angle", FnName));
 
 	Params::comm_wheel_12_bpw_C_Get_Action_Widget_Angle Parms{};
 
@@ -599,10 +533,8 @@ void Ucomm_wheel_12_bpw_C::Get_Action_Widget_Angle(int32 Index_0, float* Angle)
 
 struct FEventReply Ucomm_wheel_12_bpw_C::OnMouseButtonUp(const struct FGeometry& MyGeometry, const struct FPointerEvent& MouseEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "OnMouseButtonUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseButtonUp", FnName));
 
 	Params::comm_wheel_12_bpw_C_OnMouseButtonUp Parms{};
 
@@ -623,10 +555,8 @@ struct FEventReply Ucomm_wheel_12_bpw_C::OnMouseButtonUp(const struct FGeometry&
 
 void Ucomm_wheel_12_bpw_C::FindFlareQuickItem(class UArchonInventoryItem_QuickItem** Quick_Item, int32* Slot_Index)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "FindFlareQuickItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindFlareQuickItem", FnName));
 
 	Params::comm_wheel_12_bpw_C_FindFlareQuickItem Parms{};
 
@@ -647,10 +577,8 @@ void Ucomm_wheel_12_bpw_C::FindFlareQuickItem(class UArchonInventoryItem_QuickIt
 
 class UWidget* Ucomm_wheel_12_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::comm_wheel_12_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -668,10 +596,8 @@ class UWidget* Ucomm_wheel_12_bpw_C::GetDefaultFocusedWidget()
 
 void Ucomm_wheel_12_bpw_C::GetStickInput(float* Stick_X, float* Stick_Y)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_12_bpw_C", "GetStickInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetStickInput", FnName));
 
 	Params::comm_wheel_12_bpw_C_GetStickInput Parms{};
 

@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass story_quest_menu_bpw.story_quest_menu_bpw_C
-// 0x0000 (0x0388 - 0x0388)
+// 0x0000 (0x0380 - 0x0380)
 class Ustory_quest_menu_bpw_C final : public UJournalQuestPanel
 {
 public:

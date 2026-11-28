@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uui_dust_loop2_C::ExecuteUbergraph_ui_dust_loop2(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ui_dust_loop2_C", "ExecuteUbergraph_ui_dust_loop2");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ui_dust_loop2_C", "ExecuteUbergraph_ui_dust_loop2", FuncInfo);
 
 	Params::ui_dust_loop2_C_ExecuteUbergraph_ui_dust_loop2 Parms{};
 
@@ -41,10 +39,8 @@ void Uui_dust_loop2_C::ExecuteUbergraph_ui_dust_loop2(int32 EntryPoint)
 
 void Uui_dust_loop2_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ui_dust_loop2_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

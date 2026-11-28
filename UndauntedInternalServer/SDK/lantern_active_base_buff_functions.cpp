@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Alantern_active_base_buff_C::ExecuteUbergraph_lantern_active_base_buff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_active_base_buff_C", "ExecuteUbergraph_lantern_active_base_buff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "lantern_active_base_buff_C", "ExecuteUbergraph_lantern_active_base_buff", FuncInfo);
 
 	Params::lantern_active_base_buff_C_ExecuteUbergraph_lantern_active_base_buff Parms{};
 
@@ -41,10 +39,20 @@ void Alantern_active_base_buff_C::ExecuteUbergraph_lantern_active_base_buff(int3
 
 void Alantern_active_base_buff_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_active_base_buff_C", "MulticastOnAdded");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function lantern_active_base_buff.lantern_active_base_buff_C.ReceiveDestroyed
+// (Event, Public, BlueprintEvent)
+
+void Alantern_active_base_buff_C::ReceiveDestroyed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +65,8 @@ void Alantern_active_base_buff_C::MulticastOnAdded()
 
 void Alantern_active_base_buff_C::GetLantern(class AArchonLantern** Lantern)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_active_base_buff_C", "GetLantern");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLantern", FnName));
 
 	Params::lantern_active_base_buff_C_GetLantern Parms{};
 
@@ -68,20 +74,6 @@ void Alantern_active_base_buff_C::GetLantern(class AArchonLantern** Lantern)
 
 	if (Lantern != nullptr)
 		*Lantern = Parms.Lantern;
-}
-
-
-// Function lantern_active_base_buff.lantern_active_base_buff_C.ReceiveDestroyed
-// (Event, Public, BlueprintEvent)
-
-void Alantern_active_base_buff_C::ReceiveDestroyed()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_active_base_buff_C", "ReceiveDestroyed");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

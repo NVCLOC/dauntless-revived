@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uskyfishing_input_bpc_C::ExecuteUbergraph_skyfishing_input_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "ExecuteUbergraph_skyfishing_input_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfishing_input_bpc_C", "ExecuteUbergraph_skyfishing_input_bpc", FuncInfo);
 
 	Params::skyfishing_input_bpc_C_ExecuteUbergraph_skyfishing_input_bpc Parms{};
 
@@ -36,127 +34,13 @@ void Uskyfishing_input_bpc_C::ExecuteUbergraph_skyfishing_input_bpc(int32 EntryP
 }
 
 
-// Function skyfishing_input_bpc.skyfishing_input_bpc_C.SkyfishingKiteRightReleased
-// (BlueprintCallable, BlueprintEvent)
-
-void Uskyfishing_input_bpc_C::SkyfishingKiteRightReleased()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "SkyfishingKiteRightReleased");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function skyfishing_input_bpc.skyfishing_input_bpc_C.SkyfishingKiteLeftReleased
-// (BlueprintCallable, BlueprintEvent)
-
-void Uskyfishing_input_bpc_C::SkyfishingKiteLeftReleased()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "SkyfishingKiteLeftReleased");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function skyfishing_input_bpc.skyfishing_input_bpc_C.SkyfishingKiteDownReleased
-// (BlueprintCallable, BlueprintEvent)
-
-void Uskyfishing_input_bpc_C::SkyfishingKiteDownReleased()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "SkyfishingKiteDownReleased");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function skyfishing_input_bpc.skyfishing_input_bpc_C.SkyfishingKiteUpReleased
-// (BlueprintCallable, BlueprintEvent)
-
-void Uskyfishing_input_bpc_C::SkyfishingKiteUpReleased()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "SkyfishingKiteUpReleased");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function skyfishing_input_bpc.skyfishing_input_bpc_C.HandleMoveKiteRight
-// (BlueprintCallable, BlueprintEvent)
-
-void Uskyfishing_input_bpc_C::HandleMoveKiteRight()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "HandleMoveKiteRight");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function skyfishing_input_bpc.skyfishing_input_bpc_C.HandleMoveKiteLeft
-// (BlueprintCallable, BlueprintEvent)
-
-void Uskyfishing_input_bpc_C::HandleMoveKiteLeft()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "HandleMoveKiteLeft");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function skyfishing_input_bpc.skyfishing_input_bpc_C.HandleMoveKiteDown
-// (BlueprintCallable, BlueprintEvent)
-
-void Uskyfishing_input_bpc_C::HandleMoveKiteDown()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "HandleMoveKiteDown");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function skyfishing_input_bpc.skyfishing_input_bpc_C.HandleMoveKiteUp
-// (BlueprintCallable, BlueprintEvent)
-
-void Uskyfishing_input_bpc_C::HandleMoveKiteUp()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "HandleMoveKiteUp");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function skyfishing_input_bpc.skyfishing_input_bpc_C.HandleDodgePress
 // (BlueprintCallable, BlueprintEvent)
 
 void Uskyfishing_input_bpc_C::HandleDodgePress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "HandleDodgePress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleDodgePress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +51,104 @@ void Uskyfishing_input_bpc_C::HandleDodgePress()
 
 void Uskyfishing_input_bpc_C::HandleInteractPress()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleInteractPress", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfishing_input_bpc_C", "HandleInteractPress");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function skyfishing_input_bpc.skyfishing_input_bpc_C.HandleMoveKiteDown
+// (BlueprintCallable, BlueprintEvent)
+
+void Uskyfishing_input_bpc_C::HandleMoveKiteDown()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleMoveKiteDown", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function skyfishing_input_bpc.skyfishing_input_bpc_C.HandleMoveKiteLeft
+// (BlueprintCallable, BlueprintEvent)
+
+void Uskyfishing_input_bpc_C::HandleMoveKiteLeft()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleMoveKiteLeft", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function skyfishing_input_bpc.skyfishing_input_bpc_C.HandleMoveKiteRight
+// (BlueprintCallable, BlueprintEvent)
+
+void Uskyfishing_input_bpc_C::HandleMoveKiteRight()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleMoveKiteRight", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function skyfishing_input_bpc.skyfishing_input_bpc_C.HandleMoveKiteUp
+// (BlueprintCallable, BlueprintEvent)
+
+void Uskyfishing_input_bpc_C::HandleMoveKiteUp()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleMoveKiteUp", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function skyfishing_input_bpc.skyfishing_input_bpc_C.SkyfishingKiteDownReleased
+// (BlueprintCallable, BlueprintEvent)
+
+void Uskyfishing_input_bpc_C::SkyfishingKiteDownReleased()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkyfishingKiteDownReleased", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function skyfishing_input_bpc.skyfishing_input_bpc_C.SkyfishingKiteLeftReleased
+// (BlueprintCallable, BlueprintEvent)
+
+void Uskyfishing_input_bpc_C::SkyfishingKiteLeftReleased()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkyfishingKiteLeftReleased", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function skyfishing_input_bpc.skyfishing_input_bpc_C.SkyfishingKiteRightReleased
+// (BlueprintCallable, BlueprintEvent)
+
+void Uskyfishing_input_bpc_C::SkyfishingKiteRightReleased()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkyfishingKiteRightReleased", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function skyfishing_input_bpc.skyfishing_input_bpc_C.SkyfishingKiteUpReleased
+// (BlueprintCallable, BlueprintEvent)
+
+void Uskyfishing_input_bpc_C::SkyfishingKiteUpReleased()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkyfishingKiteUpReleased", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

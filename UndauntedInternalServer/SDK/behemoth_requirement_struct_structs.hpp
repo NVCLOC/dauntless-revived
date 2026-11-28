@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "simplified_blackboard_key_data_structs.hpp"
-#include "behemoth_states_enum_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "behemoth_states_enum_structs.hpp"
 #include "require_or_exclude_structs.hpp"
 #include "behemoth_req_state_type_structs.hpp"
 #include "Enum_CompareOperators_structs.hpp"
@@ -43,7 +43,7 @@ public:
 	uint8                                         Pad_6D[0x3];                                       // 0x006D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   RequireBehemothFunctionSuccess_39_046856314C52F25D595DB3877606FB0D; // 0x0070(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   RequireIntactPartName_61_5D1213C743B5E0D12CD8D994104EBD02; // 0x0078(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fpart_requirement                      PartRequirements_65_1261C89D452F7CED29F782B3861EA152; // 0x0080(0x0038)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	struct Fpart_requirement                      PartRequirements_65_1261C89D452F7CED29F782B3861EA152; // 0x0080(0x0038)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
 	struct FGameplayTagContainer                  RequireTagsOnBehemothAbilitySystem_68_8E32931843D7F8769E0806B02A8557C2; // 0x00B8(0x0020)(Edit, BlueprintVisible)
 	struct FGameplayTagContainer                  ExcludeTagsOnBehemothAbilitySystem_70_803C85474383E477E08DB38B6749A55A; // 0x00D8(0x0020)(Edit, BlueprintVisible)
 	struct FGameplayTagQuery                      MetadataTagQuery_75_79B6B5AA4B41FF9B7B494BA6D19BE89D; // 0x00F8(0x0048)(Edit, BlueprintVisible)

@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_camera.BPI_camera_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_camera_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_camera_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void ToggleSprintCamera(bool On);
 	void EnableCameraInput();

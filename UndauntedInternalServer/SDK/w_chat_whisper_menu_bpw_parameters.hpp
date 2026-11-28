@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "SlateCore_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "InputCore_structs.hpp"
 #include "UMG_structs.hpp"
 
@@ -194,7 +194,7 @@ struct w_chat_whisper_menu_bpw_C_PopulateWhisperMenu final
 public:
 	class UChatClient*                            CallFunc_GetChatClient_ReturnValue;                // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct FRecentWhisperConversation>     CallFunc_GetRecentWhisperConversations_ReturnValue; // 0x0018(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FRecentWhisperConversation>     CallFunc_GetRecentWhisperConversations_ReturnValue; // 0x0018(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0028(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_3C[0x4];                                       // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -228,8 +228,8 @@ public:
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0160(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable_1;                   // 0x0164(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UArchonFriends*                         CallFunc_GetFriendsClient_ReturnValue_1;           // 0x0168(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FArchonFriend>                  CallFunc_GetFriendsList_DauntlessFriends;          // 0x0170(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FArchonFriend>                  CallFunc_GetFriendsList_ThirdPartyFriends;         // 0x0180(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FArchonFriend>                  CallFunc_GetFriendsList_DauntlessFriends;          // 0x0170(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct FArchonFriend>                  CallFunc_GetFriendsList_ThirdPartyFriends;         // 0x0180(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsValid_ReturnValue_2;                    // 0x0190(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_191[0x7];                                      // 0x0191(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FArchonFriend                          CallFunc_Array_Get_Item_1;                         // 0x0198(0x0048)()
@@ -310,7 +310,7 @@ public:
 	bool                                          bAddedRecentPlayer;                                // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UArchonFriends*                         CallFunc_GetFriendsClient_ReturnValue;             // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FArchonRecentPlayer>            CallFunc_GetRecentPlayers_ReturnValue;             // 0x0010(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FArchonRecentPlayer>            CallFunc_GetRecentPlayers_ReturnValue;             // 0x0010(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_21[0x3];                                       // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

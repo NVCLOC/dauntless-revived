@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "mesh_swap_interaction_bp_classes.hpp"
 #include "Engine_structs.hpp"
+#include "mesh_swap_interaction_bp_classes.hpp"
 
 
 SDK_NAMESPACE_START

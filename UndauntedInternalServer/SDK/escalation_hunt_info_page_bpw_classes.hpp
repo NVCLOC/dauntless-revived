@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass escalation_hunt_info_page_bpw.escalation_hunt_info_page_bpw_C
-// 0x0008 (0x0418 - 0x0410)
+// 0x0008 (0x0410 - 0x0408)
 class Uescalation_hunt_info_page_bpw_C final : public UEscalationHuntInfoPage
 {
 public:
-	class UImage*                                 Image_87;                                          // 0x0410(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UImage*                                 Image_87;                                          // 0x0408(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_keybinding_C::ExecuteUbergraph_w_options_keybinding(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_C", "ExecuteUbergraph_w_options_keybinding");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_keybinding_C", "ExecuteUbergraph_w_options_keybinding", FuncInfo);
 
 	Params::w_options_keybinding_C_ExecuteUbergraph_w_options_keybinding Parms{};
 
@@ -36,29 +34,25 @@ void Uw_options_keybinding_C::ExecuteUbergraph_w_options_keybinding(int32 EntryP
 }
 
 
-// Function w_options_keybinding.w_options_keybinding_C.OnViewModelUpdate
-// (Event, Protected, BlueprintEvent)
-
-void Uw_options_keybinding_C::OnViewModelUpdate()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_C", "OnViewModelUpdate");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_options_keybinding.w_options_keybinding_C.BndEvt__RowButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
 void Uw_options_keybinding_C::BndEvt__RowButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__RowButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_keybinding_C", "BndEvt__RowButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_options_keybinding.w_options_keybinding_C.OnViewModelUpdate
+// (Event, Protected, BlueprintEvent)
+
+void Uw_options_keybinding_C::OnViewModelUpdate()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewModelUpdate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

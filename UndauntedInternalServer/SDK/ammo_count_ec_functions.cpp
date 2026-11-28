@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 bool Uammo_count_ec_C::Evaluate(const struct FConditionParams& Params_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_count_ec_C", "Evaluate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate", FnName));
 
 	Params::ammo_count_ec_C_Evaluate Parms{};
 
@@ -46,10 +44,8 @@ bool Uammo_count_ec_C::Evaluate(const struct FConditionParams& Params_0) const
 
 class FString Uammo_count_ec_C::GetConditionName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_count_ec_C", "GetConditionName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetConditionName", FnName));
 
 	Params::ammo_count_ec_C_GetConditionName Parms{};
 

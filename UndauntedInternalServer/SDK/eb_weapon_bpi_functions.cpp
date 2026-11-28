@@ -21,10 +21,8 @@ SDK_NAMESPACE_START
 
 void Ieb_weapon_bpi_C::Evaluate_Ember_Charge()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("eb_weapon_bpi_C", "Evaluate Ember Charge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Evaluate Ember Charge", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -33,18 +31,16 @@ void Ieb_weapon_bpi_C::Evaluate_Ember_Charge()
 // Function eb_weapon_bpi.eb_weapon_bpi_C.EnableSuperModeEffects
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Ieb_weapon_bpi_C::EnableSuperModeEffects(bool enable)
+void Ieb_weapon_bpi_C::EnableSuperModeEffects(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("eb_weapon_bpi_C", "EnableSuperModeEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EnableSuperModeEffects", FnName));
 
 	Params::eb_weapon_bpi_C_EnableSuperModeEffects Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	AsUObject()->ProcessEvent(Func, &Parms);
 }
@@ -57,10 +53,8 @@ void Ieb_weapon_bpi_C::EnableSuperModeEffects(bool enable)
 
 void Ieb_weapon_bpi_C::GetMeterCharge(float* CurrentCharge)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("eb_weapon_bpi_C", "GetMeterCharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMeterCharge", FnName));
 
 	Params::eb_weapon_bpi_C_GetMeterCharge Parms{};
 
@@ -78,10 +72,8 @@ void Ieb_weapon_bpi_C::GetMeterCharge(float* CurrentCharge)
 
 void Ieb_weapon_bpi_C::GetMaxMeterCharge(float* MaxCharge)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("eb_weapon_bpi_C", "GetMaxMeterCharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMaxMeterCharge", FnName));
 
 	Params::eb_weapon_bpi_C_GetMaxMeterCharge Parms{};
 

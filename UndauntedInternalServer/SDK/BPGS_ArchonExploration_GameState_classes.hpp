@@ -17,17 +17,17 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPGS_ArchonExploration_GameState.BPGS_ArchonExploration_GameState_C
-// 0x0040 (0x04E8 - 0x04A8)
+// 0x0040 (0x04D8 - 0x0498)
 class ABPGS_ArchonExploration_GameState_C : public ABPGS_Archon_GameState_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BPGS_ArchonExploration_GameState_C; // 0x04A8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UExplorationGameStateComponent*         ExplorationGameState;                              // 0x04B0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class UPhxGameContentComponent*               PhxGameContent;                                    // 0x04B8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class Uisland_content_location_manager_bpc_C* island_content_location_manager_bpc;               // 0x04C0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	class Utime_limit_gc_C*                       PublicEventTimeLimitContent;                       // 0x04C8(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class Udanger_meter_gc_C*>             ActiveDangerMeters;                                // 0x04D0(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnInstance, HasGetValueTypeHash)
-	int32                                         NumTreasureCrystalsBroken;                         // 0x04E0(0x0004)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, RepNotify, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BPGS_ArchonExploration_GameState_C; // 0x0498(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UExplorationGameStateComponent*         ExplorationGameState;                              // 0x04A0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class UPhxGameContentComponent*               PhxGameContent;                                    // 0x04A8(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class Uisland_content_location_manager_bpc_C* island_content_location_manager_bpc;               // 0x04B0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class Utime_limit_gc_C*                       PublicEventTimeLimitContent;                       // 0x04B8(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class Udanger_meter_gc_C*>             ActiveDangerMeters;                                // 0x04C0(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance)
+	int32                                         NumTreasureCrystalsBroken;                         // 0x04D0(0x0004)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, RepNotify, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_BPGS_ArchonExploration_GameState(int32 EntryPoint);

@@ -13,17 +13,20 @@
 #include "LocalizationFramework_structs.hpp"
 #include "CoreUObject_classes.hpp"
 #include "jump_type_enum_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_structs.hpp"
 #include "CinematicPlayerState_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass player_interface.player_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iplayer_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iplayer_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetIsJumping(bool* Is_Jumping_);
 	void RemoveDebugComponent(class UActorComponent* Comp);
@@ -55,7 +58,7 @@ public:
 	void GetBodyType(ECharacterBodyType* BodyType);
 	void SetBodyType(ECharacterBodyType BodyType);
 	void GetHairSlotComponent(class USkeletalMeshComponent** HairSlotComponent);
-	void DoEmote(int32 EmoteId);
+	void DoEmote(int32 emoteID);
 	void GetLantern(class AArchonLantern** Lantern);
 	void UpdateHighlightComponents();
 	void GetHeadSlotComponent_(class USkeletalMeshComponent** Head_Slot_Component);
@@ -73,7 +76,7 @@ public:
 	void GetCinematicState(ECinematicPlayerState* State);
 	void SetCinematicState(ECinematicPlayerState CinematicState, ECinematicPlayerState* CinematicStte);
 	void EnableIKinema(bool EnableIKinema_0);
-	void SetMaxDesiredLocoState(bool enable, EArchonLocomotionState MaxDesiredLocoState);
+	void SetMaxDesiredLocoState(bool Enable, EArchonLocomotionState MaxDesiredLocoState);
 	void GetLoadout(class AArchonLoadout** LOADOUT);
 	void StartAiming();
 	void StopAiming();
@@ -100,7 +103,7 @@ public:
 	void GetWeaponAbilityDamageRowOverride(class FName* WeaponAbilityDamageRowOverride);
 	void ApplyShouldCheatDeathFromAboutToDie();
 	void GetFacialHairSlotComponent(class USkeletalMeshComponent** Facial_Hair_Slot);
-	void SetEmoteTurnWarpEnabled(bool enable);
+	void SetEmoteTurnWarpEnabled(bool Enable);
 	void IsHelmVisible(bool* Visible);
 	void GetNumPlayersReviving(int32* NumPlayers);
 	void GetIsSprinting(bool* Return);
@@ -138,13 +141,13 @@ public:
 	void IsIkinemaEnabled(bool* Return);
 	void ClampCamera(bool Clamp);
 	void SetStrafeSpeedMod(float SpeedMod);
-	void EnableWeatherParticles(bool enable);
+	void EnableWeatherParticles(bool Enable);
 	void EndCameraTransitionOut();
 	void GetIsValidSprintAttempt(bool* Valid);
 	void GetPlayerStates(struct Fplayer_states_struct* States);
 	void ServerBleedHitVFXInterface();
 	void GetPlayerSkinMaterials(TArray<class UMaterialInstanceDynamic*>* PlayerSkinMaterials);
-	void SetPelvisCorrection(bool enable);
+	void SetPelvisCorrection(bool Enable);
 	void GetPelvisCorrection(bool* Enabled);
 	void ResyncMovementMode(EMovementMode NewMovement, uint8 NewCustomMovementMode, const struct FTransform& NewTransform);
 	void SetCollisionWithAMonster(bool Enabled, bool* Return);

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UAnimNotify_AkEvent_LocalPlayerSwitched_C::PlayEvent(class USceneComponent* TargetComponent) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AnimNotify_AkEvent_LocalPlayerSwitched_C", "PlayEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEvent", FnName));
 
 	Params::AnimNotify_AkEvent_LocalPlayerSwitched_C_PlayEvent Parms{};
 
@@ -44,10 +42,8 @@ void UAnimNotify_AkEvent_LocalPlayerSwitched_C::PlayEvent(class USceneComponent*
 
 bool UAnimNotify_AkEvent_LocalPlayerSwitched_C::OnAnimNotifyCreated(struct FAnimNotifyEvent& ContainingAnimNotifyEvent) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AnimNotify_AkEvent_LocalPlayerSwitched_C", "OnAnimNotifyCreated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimNotifyCreated", FnName));
 
 	Params::AnimNotify_AkEvent_LocalPlayerSwitched_C_OnAnimNotifyCreated Parms{};
 

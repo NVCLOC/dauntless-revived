@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
+#include "Archon_structs.hpp"
 #include "game_content_description_structs.hpp"
 
 
@@ -32,7 +32,7 @@ public:
 	TMulticastInlineDelegate<void(class AActor* OldArea, class AActor* NewArea)> ClientOnAreaChanged; // 0x00C8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	class AActor*                                 LastArea;                                          // 0x00D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TMulticastInlineDelegate<void(EPlayerAreaState AreaState_0, class AActor* AreaActor)> ClientOnAreaStateChanged; // 0x00E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TArray<class UPhxBaseGameContent*>            L_ContentsToCheck;                                 // 0x00F0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class UPhxBaseGameContent*>            L_ContentsToCheck;                                 // 0x00F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct Fgame_content_description              L_ContentDescription;                              // 0x0100(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	TMulticastInlineDelegate<void(const struct Fgame_content_description& ContentDescription, EPlayerAreaState AreaState_0)> ClientOnAreaMessage; // 0x0150(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 

@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_classes.hpp"
 #include "badge_elite_status_structs.hpp"
+#include "Engine_classes.hpp"
 #include "rankings_enum_structs.hpp"
 
 
@@ -37,7 +37,7 @@ public:
 	float                                         Ranking_TeamDangerWeight;                          // 0x00DC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Ranking_TeamBaseScore;                             // 0x00E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_E4[0x4];                                       // 0x00E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UClass*>                         AvailableBadges;                                   // 0x00E8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UClass*>                         AvailableBadges;                                   // 0x00E8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void CalculateRankForPlayer(class AArchonPlayerState* PlayerState, float TotalDamageFromEveryone, int32 ValidPlayerCount, float* Score, Erankings_enum* Ranking);

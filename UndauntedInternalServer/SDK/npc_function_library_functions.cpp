@@ -28,10 +28,8 @@ SDK_NAMESPACE_START
 
 void Unpc_function_library_C::DoesPlayerMeetRequirement(class APlayerController* PlayerController, TScriptInterface<class Iinteractable_npc_interface_C> Vendor, const struct FScreenAccessRequirement& Requirements, class UObject* __WorldContext, bool* MeetsRequirement, class FText* FailureReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_function_library_C", "DoesPlayerMeetRequirement");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_function_library_C", "DoesPlayerMeetRequirement", FuncInfo);
 
 	Params::npc_function_library_C_DoesPlayerMeetRequirement Parms{};
 
@@ -51,17 +49,15 @@ void Unpc_function_library_C::DoesPlayerMeetRequirement(class APlayerController*
 
 
 // Function npc_function_library.npc_function_library_C.SetAllPlayersVisibility
-// (Static, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    Visible                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Unpc_function_library_C::SetAllPlayersVisibility(bool Visible, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("npc_function_library_C", "SetAllPlayersVisibility");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "npc_function_library_C", "SetAllPlayersVisibility", FuncInfo);
 
 	Params::npc_function_library_C_SetAllPlayersVisibility Parms{};
 

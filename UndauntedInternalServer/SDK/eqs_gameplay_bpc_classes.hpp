@@ -10,15 +10,15 @@
 
 #include "Basic.hpp"
 
-#include "eqs_gameplay_type_structs.hpp"
+#include "persistent_eqs_spawn_data_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "persistent_eqs_spawn_data_structs.hpp"
-#include "AIModule_structs.hpp"
-#include "GameplayTags_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "eqs_spawn_query_structs.hpp"
 #include "persistent_request_result_structs.hpp"
+#include "eqs_spawn_query_structs.hpp"
+#include "GameplayTags_structs.hpp"
+#include "AIModule_structs.hpp"
+#include "eqs_gameplay_type_structs.hpp"
 #include "eqs_result_iteration_method_structs.hpp"
 
 
@@ -34,17 +34,17 @@ public:
 	struct FVector                                L_ProjectileTargetPos;                             // 0x00C8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_D4[0x4];                                       // 0x00D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class APawn*                                  PossiblyNullOwningPawn;                            // 0x00D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UClass*>                         L_BuffClasses;                                     // 0x00E0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class UClass*>                         L_BuffClasses;                                     // 0x00E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	int32                                         L_MaxTargets;                                      // 0x00F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         L_CurrentTargets;                                  // 0x00F4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 PossiblyNullTargetActor;                           // 0x00F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                L_ProjectileStartPos;                              // 0x0100(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_10C[0x4];                                      // 0x010C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fpersistent_eqs_spawn_data>     OngoingProjectileRequests;                         // 0x0110(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<int32>                                 L_AvailIndexes;                                    // 0x0120(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fpersistent_eqs_spawn_data>     OngoingProjectileRequests;                         // 0x0110(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<int32>                                 L_AvailIndexes;                                    // 0x0120(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	int32                                         L_Index;                                           // 0x0130(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_134[0x4];                                      // 0x0134(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Feqs_spawn_query>               ProjectileQueries;                                 // 0x0138(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Feqs_spawn_query>               ProjectileQueries;                                 // 0x0138(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	int32                                         L_FoundQueryIndex;                                 // 0x0148(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_14C[0x4];                                      // 0x014C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct Feqs_spawn_query                       EQSSpawnQuery;                                     // 0x0150(0x0340)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)

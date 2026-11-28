@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass behemoth_progress_backplate_bpw.behemoth_progress_backplate_bpw_C
-// 0x0000 (0x02D8 - 0x02D8)
+// 0x0000 (0x02D0 - 0x02D0)
 class Ubehemoth_progress_backplate_bpw_C final : public UUserWidget
 {
 public:

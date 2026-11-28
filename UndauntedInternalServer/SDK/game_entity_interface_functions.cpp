@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Igame_entity_interface_C::GetLookAtVector(struct FVector* LookAtVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "GetLookAtVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetLookAtVector", FnName));
 
 	Params::game_entity_interface_C_GetLookAtVector Parms{};
 
@@ -44,10 +42,8 @@ void Igame_entity_interface_C::GetLookAtVector(struct FVector* LookAtVector)
 
 void Igame_entity_interface_C::GetLookAtAlpha(float* LookAtAlpha)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "GetLookAtAlpha");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetLookAtAlpha", FnName));
 
 	Params::game_entity_interface_C_GetLookAtAlpha Parms{};
 
@@ -65,10 +61,8 @@ void Igame_entity_interface_C::GetLookAtAlpha(float* LookAtAlpha)
 
 void Igame_entity_interface_C::GetDefaultElementalAttackType(EArchonElementType* DefaultElementalAttackType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "GetDefaultElementalAttackType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDefaultElementalAttackType", FnName));
 
 	Params::game_entity_interface_C_GetDefaultElementalAttackType Parms{};
 
@@ -87,10 +81,8 @@ void Igame_entity_interface_C::GetDefaultElementalAttackType(EArchonElementType*
 
 void Igame_entity_interface_C::CanHitCBPushPullTarget(class UPrimitiveComponent* ComponentHit, bool* Hits_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "CanHitCBPushPullTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CanHitCBPushPullTarget", FnName));
 
 	Params::game_entity_interface_C_CanHitCBPushPullTarget Parms{};
 
@@ -110,10 +102,8 @@ void Igame_entity_interface_C::CanHitCBPushPullTarget(class UPrimitiveComponent*
 
 void Igame_entity_interface_C::GetMeterGainScale(float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "GetMeterGainScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMeterGainScale", FnName));
 
 	Params::game_entity_interface_C_GetMeterGainScale Parms{};
 
@@ -132,10 +122,8 @@ void Igame_entity_interface_C::GetMeterGainScale(float* Scale)
 
 void Igame_entity_interface_C::AllowBeamToPierce(struct FHitResult& Hit, bool* Pierce_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "AllowBeamToPierce");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AllowBeamToPierce", FnName));
 
 	Params::game_entity_interface_C_AllowBeamToPierce Parms{};
 
@@ -157,10 +145,8 @@ void Igame_entity_interface_C::AllowBeamToPierce(struct FHitResult& Hit, bool* P
 
 void Igame_entity_interface_C::ShouldPlayMonsterHitSounds(bool* ShouldPlayMonsterHitSounds_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "ShouldPlayMonsterHitSounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ShouldPlayMonsterHitSounds", FnName));
 
 	Params::game_entity_interface_C_ShouldPlayMonsterHitSounds Parms{};
 
@@ -174,14 +160,12 @@ void Igame_entity_interface_C::ShouldPlayMonsterHitSounds(bool* ShouldPlayMonste
 // Function game_entity_interface.game_entity_interface_C.GetLockOnSockets
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    SocketNames                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    SocketNames                                            (Parm, OutParm, ZeroConstructor)
 
 void Igame_entity_interface_C::GetLockOnSockets(TArray<class FName>* SocketNames)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "GetLockOnSockets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetLockOnSockets", FnName));
 
 	Params::game_entity_interface_C_GetLockOnSockets Parms{};
 
@@ -199,10 +183,8 @@ void Igame_entity_interface_C::GetLockOnSockets(TArray<class FName>* SocketNames
 
 void Igame_entity_interface_C::SetCameraLockOnTargetSocket(class FName TargetSocket)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "SetCameraLockOnTargetSocket");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCameraLockOnTargetSocket", FnName));
 
 	Params::game_entity_interface_C_SetCameraLockOnTargetSocket Parms{};
 
@@ -217,10 +199,8 @@ void Igame_entity_interface_C::SetCameraLockOnTargetSocket(class FName TargetSoc
 
 void Igame_entity_interface_C::ClearLockOnCameraTarget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "ClearLockOnCameraTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ClearLockOnCameraTarget", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -233,10 +213,8 @@ void Igame_entity_interface_C::ClearLockOnCameraTarget()
 
 void Igame_entity_interface_C::GetMesh(class USkeletalMeshComponent** SkeletalMesh) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "GetMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMesh", FnName));
 
 	Params::game_entity_interface_C_GetMesh Parms{};
 
@@ -254,10 +232,8 @@ void Igame_entity_interface_C::GetMesh(class USkeletalMeshComponent** SkeletalMe
 
 void Igame_entity_interface_C::GetFallbackProjectileSpawnOffset(struct FVector* Offset) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "GetFallbackProjectileSpawnOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetFallbackProjectileSpawnOffset", FnName));
 
 	Params::game_entity_interface_C_GetFallbackProjectileSpawnOffset Parms{};
 
@@ -275,10 +251,8 @@ void Igame_entity_interface_C::GetFallbackProjectileSpawnOffset(struct FVector* 
 
 void Igame_entity_interface_C::IgnoreEQSCharacterCapsuleAdjust(bool* IgnoreEQSCharacterCapsuleAdjust_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("game_entity_interface_C", "IgnoreEQSCharacterCapsuleAdjust");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IgnoreEQSCharacterCapsuleAdjust", FnName));
 
 	Params::game_entity_interface_C_IgnoreEQSCharacterCapsuleAdjust Parms{};
 

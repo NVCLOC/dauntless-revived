@@ -133,6 +133,15 @@ public:
 };
 DUMPER7_ASSERTS_ConfirmPopup_bpw_C_Visible_for_Keyboard;
 
+// Function ConfirmPopup_bpw.ConfirmPopup_bpw_C.GetDefaultFocusedWidget
+// 0x0008 (0x0008 - 0x0000)
+struct ConfirmPopup_bpw_C_GetDefaultFocusedWidget final
+{
+public:
+	class UWidget*                                ReturnValue;                                       // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_ConfirmPopup_bpw_C_GetDefaultFocusedWidget;
+
 // Function ConfirmPopup_bpw.ConfirmPopup_bpw_C.Set Button Labels
 // 0x0030 (0x0030 - 0x0000)
 struct ConfirmPopup_bpw_C_Set_Button_Labels final
@@ -142,15 +151,6 @@ public:
 	class FText                                   Cancel;                                            // 0x0018(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm)
 };
 DUMPER7_ASSERTS_ConfirmPopup_bpw_C_Set_Button_Labels;
-
-// Function ConfirmPopup_bpw.ConfirmPopup_bpw_C.GetDefaultFocusedWidget
-// 0x0008 (0x0008 - 0x0000)
-struct ConfirmPopup_bpw_C_GetDefaultFocusedWidget final
-{
-public:
-	class UWidget*                                ReturnValue;                                       // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_ConfirmPopup_bpw_C_GetDefaultFocusedWidget;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

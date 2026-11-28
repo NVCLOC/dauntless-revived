@@ -29,10 +29,8 @@ SDK_NAMESPACE_START
 
 void Umatchmaking_status_helpers_C::GetMatchmakingStatusDisplayableHuntData(class FName HuntID, class UObject* WorldContext, class UObject* __WorldContext, bool* FoundHuntData, struct FPlayerHuntTableData* HuntData, class FName* DisplayHuntID, bool* IsQuestHunt)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("matchmaking_status_helpers_C", "GetMatchmakingStatusDisplayableHuntData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "matchmaking_status_helpers_C", "GetMatchmakingStatusDisplayableHuntData", FuncInfo);
 
 	Params::matchmaking_status_helpers_C_GetMatchmakingStatusDisplayableHuntData Parms{};
 

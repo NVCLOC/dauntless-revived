@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ulinked_slot_ready_bpw_C::ExecuteUbergraph_linked_slot_ready_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("linked_slot_ready_bpw_C", "ExecuteUbergraph_linked_slot_ready_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "linked_slot_ready_bpw_C", "ExecuteUbergraph_linked_slot_ready_bpw", FuncInfo);
 
 	Params::linked_slot_ready_bpw_C_ExecuteUbergraph_linked_slot_ready_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Ulinked_slot_ready_bpw_C::ExecuteUbergraph_linked_slot_ready_bpw(int32 Entr
 
 void Ulinked_slot_ready_bpw_C::OnAnimationStarted(const class UWidgetAnimation* Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("linked_slot_ready_bpw_C", "OnAnimationStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationStarted", FnName));
 
 	Params::linked_slot_ready_bpw_C_OnAnimationStarted Parms{};
 

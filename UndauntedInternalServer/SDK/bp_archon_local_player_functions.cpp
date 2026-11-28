@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubp_archon_local_player_C::ExecuteUbergraph_bp_archon_local_player(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "ExecuteUbergraph_bp_archon_local_player");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bp_archon_local_player_C", "ExecuteUbergraph_bp_archon_local_player", FuncInfo);
 
 	Params::bp_archon_local_player_C_ExecuteUbergraph_bp_archon_local_player Parms{};
 
@@ -43,10 +41,8 @@ void Ubp_archon_local_player_C::ExecuteUbergraph_bp_archon_local_player(int32 En
 
 void Ubp_archon_local_player_C::OnPlayerBlocked(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnPlayerBlocked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerBlocked", FnName));
 
 	Params::bp_archon_local_player_C_OnPlayerBlocked Parms{};
 
@@ -63,10 +59,8 @@ void Ubp_archon_local_player_C::OnPlayerBlocked(const class UArchonSocialUser* U
 
 void Ubp_archon_local_player_C::OnPlayerUnblocked(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnPlayerUnblocked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerUnblocked", FnName));
 
 	Params::bp_archon_local_player_C_OnPlayerUnblocked Parms{};
 
@@ -83,10 +77,8 @@ void Ubp_archon_local_player_C::OnPlayerUnblocked(const class UArchonSocialUser*
 
 void Ubp_archon_local_player_C::OnGuildInviteFailed(EGuildInviteError ErrorReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnGuildInviteFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGuildInviteFailed", FnName));
 
 	Params::bp_archon_local_player_C_OnGuildInviteFailed Parms{};
 
@@ -103,10 +95,8 @@ void Ubp_archon_local_player_C::OnGuildInviteFailed(EGuildInviteError ErrorReaso
 
 void Ubp_archon_local_player_C::OnGuildLeaderChanged(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnGuildLeaderChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGuildLeaderChanged", FnName));
 
 	Params::bp_archon_local_player_C_OnGuildLeaderChanged Parms{};
 
@@ -123,10 +113,8 @@ void Ubp_archon_local_player_C::OnGuildLeaderChanged(const class UArchonSocialUs
 
 void Ubp_archon_local_player_C::OnGuildMemberDemoted(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnGuildMemberDemoted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGuildMemberDemoted", FnName));
 
 	Params::bp_archon_local_player_C_OnGuildMemberDemoted Parms{};
 
@@ -143,10 +131,8 @@ void Ubp_archon_local_player_C::OnGuildMemberDemoted(const class UArchonSocialUs
 
 void Ubp_archon_local_player_C::OnGuildMemberInviteReceived(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnGuildMemberInviteReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGuildMemberInviteReceived", FnName));
 
 	Params::bp_archon_local_player_C_OnGuildMemberInviteReceived Parms{};
 
@@ -163,10 +149,8 @@ void Ubp_archon_local_player_C::OnGuildMemberInviteReceived(const class UArchonS
 
 void Ubp_archon_local_player_C::OnGuildMemberInviteSent(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnGuildMemberInviteSent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGuildMemberInviteSent", FnName));
 
 	Params::bp_archon_local_player_C_OnGuildMemberInviteSent Parms{};
 
@@ -183,10 +167,8 @@ void Ubp_archon_local_player_C::OnGuildMemberInviteSent(const class UArchonSocia
 
 void Ubp_archon_local_player_C::OnGuildMemberKicked(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnGuildMemberKicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGuildMemberKicked", FnName));
 
 	Params::bp_archon_local_player_C_OnGuildMemberKicked Parms{};
 
@@ -203,10 +185,8 @@ void Ubp_archon_local_player_C::OnGuildMemberKicked(const class UArchonSocialUse
 
 void Ubp_archon_local_player_C::OnGuildMemberPromoted(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnGuildMemberPromoted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGuildMemberPromoted", FnName));
 
 	Params::bp_archon_local_player_C_OnGuildMemberPromoted Parms{};
 
@@ -225,10 +205,8 @@ void Ubp_archon_local_player_C::OnGuildMemberPromoted(const class UArchonSocialU
 
 void Ubp_archon_local_player_C::OnGuildRequestError(const class UArchonSocialUser* User, EGuildRequestError GuildRequestError, EGuildRequestType GuildRequestType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnGuildRequestError");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGuildRequestError", FnName));
 
 	Params::bp_archon_local_player_C_OnGuildRequestError Parms{};
 
@@ -247,10 +225,8 @@ void Ubp_archon_local_player_C::OnGuildRequestError(const class UArchonSocialUse
 
 void Ubp_archon_local_player_C::OnLinkedSlayersMemberInviteSent(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnLinkedSlayersMemberInviteSent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLinkedSlayersMemberInviteSent", FnName));
 
 	Params::bp_archon_local_player_C_OnLinkedSlayersMemberInviteSent Parms{};
 
@@ -268,10 +244,8 @@ void Ubp_archon_local_player_C::OnLinkedSlayersMemberInviteSent(const class UArc
 
 void Ubp_archon_local_player_C::OnFriendInviteAccepted(const class UArchonSocialUser* User, bool IsUnidirectionalFriend)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnFriendInviteAccepted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFriendInviteAccepted", FnName));
 
 	Params::bp_archon_local_player_C_OnFriendInviteAccepted Parms{};
 
@@ -289,10 +263,8 @@ void Ubp_archon_local_player_C::OnFriendInviteAccepted(const class UArchonSocial
 
 void Ubp_archon_local_player_C::OnFriendInviteFailed(EFriendInviteError ErrorReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnFriendInviteFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFriendInviteFailed", FnName));
 
 	Params::bp_archon_local_player_C_OnFriendInviteFailed Parms{};
 
@@ -309,10 +281,8 @@ void Ubp_archon_local_player_C::OnFriendInviteFailed(EFriendInviteError ErrorRea
 
 void Ubp_archon_local_player_C::OnFriendInviteReceived(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnFriendInviteReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFriendInviteReceived", FnName));
 
 	Params::bp_archon_local_player_C_OnFriendInviteReceived Parms{};
 
@@ -329,10 +299,8 @@ void Ubp_archon_local_player_C::OnFriendInviteReceived(const class UArchonSocial
 
 void Ubp_archon_local_player_C::OnFriendInviteSent(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnFriendInviteSent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFriendInviteSent", FnName));
 
 	Params::bp_archon_local_player_C_OnFriendInviteSent Parms{};
 
@@ -349,10 +317,8 @@ void Ubp_archon_local_player_C::OnFriendInviteSent(const class UArchonSocialUser
 
 void Ubp_archon_local_player_C::OnLinkedSlayersMemberInviteReceived(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnLinkedSlayersMemberInviteReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLinkedSlayersMemberInviteReceived", FnName));
 
 	Params::bp_archon_local_player_C_OnLinkedSlayersMemberInviteReceived Parms{};
 
@@ -369,10 +335,8 @@ void Ubp_archon_local_player_C::OnLinkedSlayersMemberInviteReceived(const class 
 
 void Ubp_archon_local_player_C::OnPartyMemberPromoted(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnPartyMemberPromoted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPartyMemberPromoted", FnName));
 
 	Params::bp_archon_local_player_C_OnPartyMemberPromoted Parms{};
 
@@ -391,10 +355,8 @@ void Ubp_archon_local_player_C::OnPartyMemberPromoted(const class UArchonSocialU
 
 void Ubp_archon_local_player_C::OnLinkedSlayerRequestError(const class UArchonSocialUser* User, ELinkRequestError GuildRequestError, ELinkedSlayerRequestType GuildRequestType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnLinkedSlayerRequestError");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLinkedSlayerRequestError", FnName));
 
 	Params::bp_archon_local_player_C_OnLinkedSlayerRequestError Parms{};
 
@@ -411,10 +373,8 @@ void Ubp_archon_local_player_C::OnLinkedSlayerRequestError(const class UArchonSo
 
 void Ubp_archon_local_player_C::HandlePartyMemberJoins()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "HandlePartyMemberJoins");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePartyMemberJoins", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -428,10 +388,8 @@ void Ubp_archon_local_player_C::HandlePartyMemberJoins()
 
 void Ubp_archon_local_player_C::OnPartyInviteFailed(const class UArchonSocialUser* User, EPartyInviteError ErrorReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnPartyInviteFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPartyInviteFailed", FnName));
 
 	Params::bp_archon_local_player_C_OnPartyInviteFailed Parms{};
 
@@ -449,10 +407,8 @@ void Ubp_archon_local_player_C::OnPartyInviteFailed(const class UArchonSocialUse
 
 void Ubp_archon_local_player_C::OnPartyInviteReceived(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnPartyInviteReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPartyInviteReceived", FnName));
 
 	Params::bp_archon_local_player_C_OnPartyInviteReceived Parms{};
 
@@ -469,10 +425,8 @@ void Ubp_archon_local_player_C::OnPartyInviteReceived(const class UArchonSocialU
 
 void Ubp_archon_local_player_C::OnPartyInviteSent(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnPartyInviteSent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPartyInviteSent", FnName));
 
 	Params::bp_archon_local_player_C_OnPartyInviteSent Parms{};
 
@@ -489,10 +443,8 @@ void Ubp_archon_local_player_C::OnPartyInviteSent(const class UArchonSocialUser*
 
 void Ubp_archon_local_player_C::OnPartyMemberJoined(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnPartyMemberJoined");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPartyMemberJoined", FnName));
 
 	Params::bp_archon_local_player_C_OnPartyMemberJoined Parms{};
 
@@ -509,10 +461,8 @@ void Ubp_archon_local_player_C::OnPartyMemberJoined(const class UArchonSocialUse
 
 void Ubp_archon_local_player_C::OnPartyMemberLeft(const class UArchonSocialUser* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnPartyMemberLeft");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPartyMemberLeft", FnName));
 
 	Params::bp_archon_local_player_C_OnPartyMemberLeft Parms{};
 
@@ -530,10 +480,8 @@ void Ubp_archon_local_player_C::OnPartyMemberLeft(const class UArchonSocialUser*
 
 void Ubp_archon_local_player_C::OnLinkedSlayerInviteCanceled(const class UArchonSocialUser* User, const ELinkInviteDirection& Direction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnLinkedSlayerInviteCanceled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLinkedSlayerInviteCanceled", FnName));
 
 	Params::bp_archon_local_player_C_OnLinkedSlayerInviteCanceled Parms{};
 
@@ -552,10 +500,8 @@ void Ubp_archon_local_player_C::OnLinkedSlayerInviteCanceled(const class UArchon
 
 void Ubp_archon_local_player_C::OnLinkedSlayerInviteDeclined(const class UArchonSocialUser* User, const ELinkInviteDirection& Direction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnLinkedSlayerInviteDeclined");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLinkedSlayerInviteDeclined", FnName));
 
 	Params::bp_archon_local_player_C_OnLinkedSlayerInviteDeclined Parms{};
 
@@ -574,10 +520,8 @@ void Ubp_archon_local_player_C::OnLinkedSlayerInviteDeclined(const class UArchon
 
 void Ubp_archon_local_player_C::OnLinkedSlayerInviteAccepted(const class UArchonSocialUser* User, const ELinkInviteDirection& Direction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "OnLinkedSlayerInviteAccepted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLinkedSlayerInviteAccepted", FnName));
 
 	Params::bp_archon_local_player_C_OnLinkedSlayerInviteAccepted Parms{};
 
@@ -598,10 +542,8 @@ void Ubp_archon_local_player_C::OnLinkedSlayerInviteAccepted(const class UArchon
 
 void Ubp_archon_local_player_C::HandlePlayerNotification(class UArchonSocialUser* User, const class FText& ToastText, const class FText& ChatText, class UTexture2D* Icon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_local_player_C", "HandlePlayerNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePlayerNotification", FnName));
 
 	Params::bp_archon_local_player_C_HandlePlayerNotification Parms{};
 

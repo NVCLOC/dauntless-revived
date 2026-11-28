@@ -10,36 +10,36 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "SlateCore_structs.hpp"
+#include "Archon_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass QuickChat_Item_bpw.QuickChat_Item_bpw_C
-// 0x0078 (0x0450 - 0x03D8)
+// 0x0078 (0x0448 - 0x03D0)
 class UQuickChat_Item_bpw_C final : public UArchonRadialMenuItem
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UWidgetAnimation*                       HighlightOff;                                      // 0x03E0(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
-	class UWidgetAnimation*                       HighlightOn;                                       // 0x03E8(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
-	class UWidgetAnimation*                       Handled;                                           // 0x03F0(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
-	struct FSlateColor                            NormalColor;                                       // 0x03F8(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance)
-	struct FSlateColor                            SelectedColor;                                     // 0x0420(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance)
-	bool                                          bNotHandlingAction;                                // 0x0448(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UWidgetAnimation*                       HighlightOff;                                      // 0x03D8(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
+	class UWidgetAnimation*                       HighlightOn;                                       // 0x03E0(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
+	class UWidgetAnimation*                       Handled;                                           // 0x03E8(0x0008)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Transient, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash)
+	struct FSlateColor                            NormalColor;                                       // 0x03F0(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance)
+	struct FSlateColor                            SelectedColor;                                     // 0x0418(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance)
+	bool                                          bNotHandlingAction;                                // 0x0440(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:
 	void ExecuteUbergraph_QuickChat_Item_bpw(int32 EntryPoint);
-	void HandleActionFinished();
-	void HandleAction();
-	void Selected();
-	void UnSelected();
-	void Construct();
 	void AnimationCompleted();
+	void Construct();
+	void HandleAction();
+	void HandleActionFinished();
+	void Selected();
 	void SequenceEvent__ENTRYPOINTQuickChat_Item_bpw_0();
+	void UnSelected();
 
 public:
 	static class UClass* StaticClass()

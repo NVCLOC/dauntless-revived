@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass vfx_override_bpi.vfx_override_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Ivfx_override_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Ivfx_override_bpi_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void OverrideVFX(const struct FVector& Location, const struct FRotator& Rotation, class AActor* Owner);
 

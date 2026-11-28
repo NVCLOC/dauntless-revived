@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass loadout_sheen_dye_disclaimer_bpw.loadout_sheen_dye_disclaimer_bpw_C
-// 0x0000 (0x02D8 - 0x02D8)
+// 0x0000 (0x02D0 - 0x02D0)
 class Uloadout_sheen_dye_disclaimer_bpw_C final : public UUserWidget
 {
 public:

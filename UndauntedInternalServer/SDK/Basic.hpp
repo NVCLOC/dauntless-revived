@@ -48,7 +48,9 @@
 
 SDK_NAMESPACE_START
 
+#ifndef IMPORT_CPP_SDK_INTO_IDA
 using namespace UC;
+#endif // IMPORT_CPP_SDK_INTO_IDA
 
 #include "../NameCollisions.inl"
 
@@ -59,13 +61,26 @@ using namespace UC;
 */
 namespace Offsets
 {
-	// 1.4.3 (build 237438) RVAs, dumped with Dumper-7 v7.1.0 from the live client.
-	constexpr int32 GObjects          = 0x053C22B0;
-	constexpr int32 AppendString      = 0x0182B560;
-	constexpr int32 GNames            = 0x053A8780;
-	constexpr int32 GWorld            = 0x054DD610;
-	constexpr int32 ProcessEvent      = 0x019EE800;
-	constexpr int32 ProcessEventIdx   = 0x00000042;
+	constexpr int32 GObjects             = 0x053C22B0;
+	constexpr int32 AppendString         = 0x0182B560;
+	constexpr int32 GNames               = 0x053A8780;
+	constexpr int32 GWorld               = 0x054DD610;
+	constexpr int32 ProcessEvent         = 0x019EE800;
+	constexpr int32 ProcessEventIdx      = 0x00000042;
+	constexpr int32 FindFunctionChecked  = 0x019E4E60;
+}
+
+// Forward declarations because in-line forward declarations make the compiler think 'GetStaticClass()' is a class template
+class UClass;
+class UObject;
+class UFunction;
+class UScriptStruct;
+class FName;
+
+namespace MIPad
+{
+	template<unsigned long long N, unsigned long long Tag>
+	struct alignas(1) Pad { unsigned char _pad[N]; };
 }
 
 namespace InSDKUtils
@@ -86,15 +101,16 @@ namespace InSDKUtils
 	{
 		return Function(std::forward<ParamTypes>(Args)...);
 	}
+
+	inline UFunction* FindFunctionChecked(const UObject* Obj, const FName& Name)
+	{
+		using FFindFunctionCheckedType = UFunction*(__fastcall*)(const UObject*, uint64);
+		auto FindFunctionCheckedAddress = reinterpret_cast<FFindFunctionCheckedType>(GetImageBase() + Offsets::FindFunctionChecked);
+
+		return CallGameFunction(FindFunctionCheckedAddress, Obj, *reinterpret_cast<const uint64*>(&Name));
+	}
 }
 
-
-// Forward declarations because in-line forward declarations make the compiler think 'GetStaticClass()' is a class template
-class UClass;
-class UObject;
-class UFunction;
-class UScriptStruct;
-class FName;
 
 namespace BasicFilesImplUtils
 {
@@ -111,6 +127,10 @@ namespace BasicFilesImplUtils
 	UObject* GetObjectByIndex(int32 Index);
 
 	UFunction* FindFunctionByFName(const FName* Name);
+
+	UFunction* FindFunctionViaClass(UClass* SearchClass, const char* OuterClassName, const char* FuncName);
+
+	uint64 GetObjectOuterFNameAsUInt64(UObject* Obj);
 
 	FName StringToName(const wchar_t* Name);
 
@@ -216,6 +236,10 @@ ClassType* GetDefaultObjImpl()
     static FName Name = FName(); \
     return GetStaticName(NameString, Name); \
 }
+
+struct ReloadableFuncInfo;
+
+UFunction* GetStaticFunction(UClass* SearchClass, const char* OuterClassName, const char* FuncName, ReloadableFuncInfo& FuncInfo);
 
 // Predefined struct FUObjectItem
 // 0x0018 (0x0018 - 0x0000)
@@ -382,8 +406,8 @@ public:
 	
 	std::string GetRawString() const
 	{
-		//wchar_t buffer[1024];
-	    FString TempString;
+		wchar_t buffer[1024];
+	    FString TempString(buffer, 0, 1024);
 	
 		if (!AppendString)
 			InitInternal();
@@ -439,7 +463,7 @@ public:
 		return ClassPtr;
 	}
 
-	template<typename Target, typename = std::enable_if<std::is_base_of_v<Target, ClassType>, bool>::type>
+	template<typename Target, typename = typename std::enable_if<std::is_base_of_v<Target, ClassType>, bool>::type>
 	inline operator TSubclassOf<Target>() const
 	{
 		return ClassPtr;
@@ -530,6 +554,7 @@ public:
 	int32                                         ObjectSerialNumber;                                // 0x0004(0x0004)(NOT AUTO-GENERATED PROPERTY)
 
 public:
+	bool IsValid() const;
 	class UObject* Get() const;
 	class UObject* operator->() const;
 	bool operator==(const FWeakObjectPtr& Other) const;
@@ -677,89 +702,6 @@ class TScriptInterface final : public FScriptInterface
 {
 };
 
-// Predefined struct FFieldPath
-// 0x0020 (0x0020 - 0x0000)
-class FFieldPath
-{
-public:
-	class FField*                                 ResolvedField;                                     // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	TWeakObjectPtr<class UStruct>                 ResolvedOwner;                                     // 0x0008(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	TArray<FName>                                 Path;                                              // 0x0010(0x0010)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FFieldPath;
-
-// Predefined struct TFieldPath
-// 0x0000 (0x0020 - 0x0020)
-template<class PropertyType>
-class TFieldPath final : public FFieldPath
-{
-};
-
-
-template<typename OptionalType, bool bIsIntrusiveUnsetCheck = false>
-class TOptional
-{
-private:
-	template<int32 TypeSize>
-	struct OptionalWithBool
-	{
-		static_assert(TypeSize > 0x0, "TOptional can not store an empty type!");
-
-		uint8 Value[TypeSize];
-		bool bIsSet;
-	};
-
-private:
-	using ValueType = std::conditional_t<bIsIntrusiveUnsetCheck, uint8[sizeof(OptionalType)], OptionalWithBool<sizeof(OptionalType)>>;
-
-private:
-	alignas(OptionalType) ValueType StoredValue;
-
-private:
-	inline uint8* GetValueBytes()
-	{
-		if constexpr (!bIsIntrusiveUnsetCheck)
-			return StoredValue.Value;
-
-		return StoredValue;
-	}
-
-	inline const uint8* GetValueBytes() const
-	{
-		if constexpr (!bIsIntrusiveUnsetCheck)
-			return StoredValue.Value;
-
-		return StoredValue;
-	}
-public:
-
-	inline OptionalType& GetValueRef()
-	{
-		return *reinterpret_cast<OptionalType*>(GetValueBytes());
-	}
-
-	inline const OptionalType& GetValueRef() const
-	{
-		return *reinterpret_cast<const OptionalType*>(GetValueBytes());
-	}
-
-	inline bool IsSet() const
-	{
-		if constexpr (!bIsIntrusiveUnsetCheck)
-			return StoredValue.bIsSet;
-
-		constexpr char ZeroBytes[sizeof(OptionalType)];
-
-		return memcmp(GetValueBytes(), &ZeroBytes, sizeof(OptionalType)) == 0;
-	}
-
-	inline explicit operator bool() const
-	{
-		return IsSet();
-	}
-};
-
-
 // Predefined struct FScriptDelegate
 // 0x0010 (0x0010 - 0x0000)
 struct FScriptDelegate
@@ -776,7 +718,6 @@ template<typename FunctionSignature>
 class TDelegate
 {
 public:
-	static_assert(false, "TDelegate should be used with a function signature. Something might be wrong in the SDK-Generator.");
 	uint8                                         Pad_0[0x10];                                       // 0x0000(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 
@@ -795,7 +736,6 @@ template<typename FunctionSignature>
 class TMulticastInlineDelegate
 {
 public:
-	static_assert(false, "TMulticastInlineDelegate should be used with a function signature. Something might be wrong in the SDK-Generator.");
 	uint8                                         Pad_0[0x10];                                       // 0x0000(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 
@@ -850,6 +790,16 @@ public:
 	{
 		return EnumValue <=> static_cast<UnderlyingType>(Other);
 	}
+
+	constexpr operator EnumType() const
+	{
+		return static_cast<EnumType>(EnumValue);
+	}
+
+	constexpr explicit operator UnderlyingType() const
+	{
+		return EnumValue;
+	}
 };
 
 template<typename EnumType>
@@ -878,28 +828,36 @@ using T8ByteEnum = TFixedSizeEnum<EnumType, uint64>;
 
 
 #define UE_ENUM_OPERATORS(EEnumClassType)																													\
-																																							\
+																																										\
 inline constexpr EEnumClassType operator|(EEnumClassType Left, EEnumClassType Right)															 			\
-{																																							\
+{																																										\
 	using EnumUnderlayingType = std::underlying_type<EEnumClassType>::type;																					\
 																																							\
 	return static_cast<EEnumClassType>(static_cast<EnumUnderlayingType>(Left) | static_cast<EnumUnderlayingType>(Right));									\
-}																																							\
-																																							\
+}																																										\
+																																										\
 inline EEnumClassType& operator|=(EEnumClassType& Left, EEnumClassType Right)																				\
-{																																							\
+{																																										\
     using EnumUnderlayingType = std::underlying_type<EEnumClassType>::type;																					\
 																																							\
     reinterpret_cast<EnumUnderlayingType&>(Left) |= static_cast<EnumUnderlayingType>(Right);																\
 	return Left;																																			\
-}																																							\
+}																																										\
+																																										\
+inline EEnumClassType& operator|=(EEnumClassType& Left, std::underlying_type<EEnumClassType>::type Right)													\
+{																																										\
+	using EnumUnderlayingType = std::underlying_type<EEnumClassType>::type;																					\
 																																							\
+	reinterpret_cast<EnumUnderlayingType&>(Left) |= Right;																									\
+	return Left;																																			\
+}																																										\
+																																										\
 inline bool operator&(EEnumClassType Left, EEnumClassType Right)																							\
-{																																							\
+{																																										\
 	using EnumUnderlayingType = std::underlying_type<EEnumClassType>::type;																					\
 																																							\
 	return ((static_cast<EnumUnderlayingType>(Left) & static_cast<EnumUnderlayingType>(Right)) == static_cast<EnumUnderlayingType>(Right));					\
-}
+}																																										
 
 enum class EObjectFlags : uint32
 {
@@ -1152,172 +1110,29 @@ UE_ENUM_OPERATORS(EClassFlags);
 UE_ENUM_OPERATORS(EClassCastFlags);
 UE_ENUM_OPERATORS(EPropertyFlags);
 
-// Predefined struct FFieldClass
-// 0x0028 (0x0028 - 0x0000)
-class FFieldClass
+struct ReloadableFuncInfo
 {
-public:
-	FName                                         Name;                                              // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	uint64                                        Id;                                                // 0x0008(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	uint64                                        CastFlags;                                         // 0x0010(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	EClassFlags                                   ClassFlags;                                        // 0x0018(0x0004)(NOT AUTO-GENERATED PROPERTY)
-	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FFieldClass*                            SuperClass;                                        // 0x0020(0x0008)(NOT AUTO-GENERATED PROPERTY)
+    int32 Index = 0;
+    FName Name;
+    FName OuterName;
 };
-DUMPER7_ASSERTS_FFieldClass;
 
-// Predefined struct FFieldVariant
-// 0x0010 (0x0010 - 0x0000)
-class FFieldVariant
+
+/* Workaround for clang not supporting the statement from #else. */
+template<typename Derived, typename Interface>
+consteval size_t GetInterfaceOffset()
 {
-public:
-	using ContainerType = union { class FField* Field; class UObject* Object; };
-
-	ContainerType                                 Container;                                         // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	bool                                          bIsUObject;                                        // 0x0008(0x0001)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FFieldVariant;
-
-// Predefined struct FField
-// 0x0038 (0x0038 - 0x0000)
-class FField
-{
-public:
-	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	class FFieldClass*                            ClassPrivate;                                      // 0x0008(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	FFieldVariant                                 Owner;                                             // 0x0010(0x0010)(NOT AUTO-GENERATED PROPERTY)
-	class FField*                                 Next;                                              // 0x0020(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	FName                                         Name;                                              // 0x0028(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	int32                                         ObjFlags;                                          // 0x0030(0x0004)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FField;
-
-// Predefined struct FProperty
-// 0x0040 (0x0078 - 0x0038)
-class FProperty : public FField
-{
-public:
-	int32                                         ArrayDim;                                          // 0x0038(0x0004)(NOT AUTO-GENERATED PROPERTY)
-	int32                                         ElementSize;                                       // 0x003C(0x0004)(NOT AUTO-GENERATED PROPERTY)
-	uint64                                        PropertyFlags;                                     // 0x0040(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	uint8                                         Pad_48[0x4];                                       // 0x0048(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Offset;                                            // 0x004C(0x0004)(NOT AUTO-GENERATED PROPERTY)
-	uint8                                         Pad_50[0x28];                                      // 0x0050(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FProperty;
-
-// Predefined struct FByteProperty
-// 0x0008 (0x0080 - 0x0078)
-class FByteProperty final : public FProperty
-{
-public:
-	class UEnum*                                  Enum;                                              // 0x0078(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FByteProperty;
-
-// Predefined struct FBoolProperty
-// 0x0008 (0x0080 - 0x0078)
-class FBoolProperty final : public FProperty
-{
-public:
-	uint8                                         FieldSize;                                         // 0x0078(0x0001)(NOT AUTO-GENERATED PROPERTY)
-	uint8                                         ByteOffset;                                        // 0x0079(0x0001)(NOT AUTO-GENERATED PROPERTY)
-	uint8                                         ByteMask;                                          // 0x007A(0x0001)(NOT AUTO-GENERATED PROPERTY)
-	uint8                                         FieldMask;                                         // 0x007B(0x0001)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FBoolProperty;
-
-// Predefined struct FObjectPropertyBase
-// 0x0008 (0x0080 - 0x0078)
-class FObjectPropertyBase : public FProperty
-{
-public:
-	class UClass*                                 PropertyClass;                                     // 0x0078(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FObjectPropertyBase;
-
-// Predefined struct FClassProperty
-// 0x0008 (0x0088 - 0x0080)
-class FClassProperty final : public FObjectPropertyBase
-{
-public:
-	class UClass*                                 MetaClass;                                         // 0x0080(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FClassProperty;
-
-// Predefined struct FStructProperty
-// 0x0008 (0x0080 - 0x0078)
-class FStructProperty final : public FProperty
-{
-public:
-	class UStruct*                                Struct;                                            // 0x0078(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FStructProperty;
-
-// Predefined struct FArrayProperty
-// 0x0008 (0x0080 - 0x0078)
-class FArrayProperty final : public FProperty
-{
-public:
-	class FProperty*                              InnerProperty;                                     // 0x0078(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FArrayProperty;
-
-// Predefined struct FDelegateProperty
-// 0x0008 (0x0080 - 0x0078)
-class FDelegateProperty final : public FProperty
-{
-public:
-	class UFunction*                              SignatureFunction;                                 // 0x0078(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FDelegateProperty;
-
-// Predefined struct FMapProperty
-// 0x0010 (0x0088 - 0x0078)
-class FMapProperty final : public FProperty
-{
-public:
-	class FProperty*                              KeyProperty;                                       // 0x0078(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	class FProperty*                              ValueProperty;                                     // 0x0080(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FMapProperty;
-
-// Predefined struct FSetProperty
-// 0x0008 (0x0080 - 0x0078)
-class FSetProperty final : public FProperty
-{
-public:
-	class FProperty*                              ElementProperty;                                   // 0x0078(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FSetProperty;
-
-// Predefined struct FEnumProperty
-// 0x0010 (0x0088 - 0x0078)
-class FEnumProperty final : public FProperty
-{
-public:
-	class FProperty*                              UnderlayingProperty;                               // 0x0078(0x0008)(NOT AUTO-GENERATED PROPERTY)
-	class UEnum*                                  Enum;                                              // 0x0080(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FEnumProperty;
-
-// Predefined struct FFieldPathProperty
-// 0x0008 (0x0080 - 0x0078)
-class FFieldPathProperty final : public FProperty
-{
-public:
-	class FFieldClass*                            FieldClass;                                        // 0x0078(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FFieldPathProperty;
-
-// Predefined struct FOptionalProperty
-// 0x0008 (0x0080 - 0x0078)
-class FOptionalProperty final : public FProperty
-{
-public:
-	class FProperty*                              ValueProperty;                                     // 0x0078(0x0008)(NOT AUTO-GENERATED PROPERTY)
-};
-DUMPER7_ASSERTS_FOptionalProperty;
+#if defined(__clang__)
+    return __builtin_constant_p(0)
+        ? reinterpret_cast<const char*>(
+              &static_cast<const Interface*>(
+                  reinterpret_cast<const Derived*>(0x1000))->VTable)
+            - reinterpret_cast<const char*>(0x1000)
+        : 0;
+#else
+    return offsetof(Derived, Interface::VTable);
+#endif
+}
 
 namespace CyclicDependencyFixupImpl
 {

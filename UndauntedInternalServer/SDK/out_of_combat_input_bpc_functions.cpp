@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uout_of_combat_input_bpc_C::ExecuteUbergraph_out_of_combat_input_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("out_of_combat_input_bpc_C", "ExecuteUbergraph_out_of_combat_input_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "out_of_combat_input_bpc_C", "ExecuteUbergraph_out_of_combat_input_bpc", FuncInfo);
 
 	Params::out_of_combat_input_bpc_C_ExecuteUbergraph_out_of_combat_input_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uout_of_combat_input_bpc_C::ExecuteUbergraph_out_of_combat_input_bpc(int32 
 
 void Uout_of_combat_input_bpc_C::HandleLanternAbilityPress_OutOfCombat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("out_of_combat_input_bpc_C", "HandleLanternAbilityPress_OutOfCombat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleLanternAbilityPress_OutOfCombat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uout_of_combat_input_bpc_C::HandleLanternAbilityPress_OutOfCombat()
 
 void Uout_of_combat_input_bpc_C::HandleSpecialActionPress_OutOfCombat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("out_of_combat_input_bpc_C", "HandleSpecialActionPress_OutOfCombat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleSpecialActionPress_OutOfCombat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

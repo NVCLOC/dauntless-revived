@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Astatus_effect_frozen_escapable_debuff_C::ExecuteUbergraph_status_effect_frozen_escapable_debuff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_escapable_debuff_C", "ExecuteUbergraph_status_effect_frozen_escapable_debuff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "status_effect_frozen_escapable_debuff_C", "ExecuteUbergraph_status_effect_frozen_escapable_debuff", FuncInfo);
 
 	Params::status_effect_frozen_escapable_debuff_C_ExecuteUbergraph_status_effect_frozen_escapable_debuff Parms{};
 
@@ -41,10 +39,8 @@ void Astatus_effect_frozen_escapable_debuff_C::ExecuteUbergraph_status_effect_fr
 
 void Astatus_effect_frozen_escapable_debuff_C::Multicast_OnRemoved()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_escapable_debuff_C", "Multicast_OnRemoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multicast_OnRemoved", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -59,10 +55,8 @@ void Astatus_effect_frozen_escapable_debuff_C::Multicast_OnRemoved()
 
 void Astatus_effect_frozen_escapable_debuff_C::ClientOnDodgeKeyPressed(class FName InputActionName, const struct FKeyEvent& KeyEvent, EInputEvent Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_escapable_debuff_C", "ClientOnDodgeKeyPressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientOnDodgeKeyPressed", FnName));
 
 	Params::status_effect_frozen_escapable_debuff_C_ClientOnDodgeKeyPressed Parms{};
 
@@ -79,10 +73,8 @@ void Astatus_effect_frozen_escapable_debuff_C::ClientOnDodgeKeyPressed(class FNa
 
 void Astatus_effect_frozen_escapable_debuff_C::OnRemoved()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_escapable_debuff_C", "OnRemoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRemoved", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,10 +85,8 @@ void Astatus_effect_frozen_escapable_debuff_C::OnRemoved()
 
 void Astatus_effect_frozen_escapable_debuff_C::ReduceTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_escapable_debuff_C", "ReduceTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReduceTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -107,10 +97,8 @@ void Astatus_effect_frozen_escapable_debuff_C::ReduceTimer()
 
 void Astatus_effect_frozen_escapable_debuff_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_escapable_debuff_C", "MulticastOnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -121,10 +109,8 @@ void Astatus_effect_frozen_escapable_debuff_C::MulticastOnAdded()
 
 void Astatus_effect_frozen_escapable_debuff_C::RefreshFrozenGE()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_escapable_debuff_C", "RefreshFrozenGE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshFrozenGE", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -137,10 +123,8 @@ void Astatus_effect_frozen_escapable_debuff_C::RefreshFrozenGE()
 
 void Astatus_effect_frozen_escapable_debuff_C::ServerUpdateDuration(float NewDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_escapable_debuff_C", "ServerUpdateDuration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerUpdateDuration", FnName));
 
 	Params::status_effect_frozen_escapable_debuff_C_ServerUpdateDuration Parms{};
 
@@ -155,10 +139,8 @@ void Astatus_effect_frozen_escapable_debuff_C::ServerUpdateDuration(float NewDur
 
 void Astatus_effect_frozen_escapable_debuff_C::ClientReduceTime()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_escapable_debuff_C", "ClientReduceTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientReduceTime", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -169,10 +151,8 @@ void Astatus_effect_frozen_escapable_debuff_C::ClientReduceTime()
 
 void Astatus_effect_frozen_escapable_debuff_C::OnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_escapable_debuff_C", "OnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

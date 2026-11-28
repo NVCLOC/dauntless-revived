@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "Archon_structs.hpp"
 #include "weapon_part_emitter_struct_structs.hpp"
 #include "Engine_classes.hpp"
-#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -24,7 +24,7 @@ class Uweapon_part_fx_ns_C final : public UAnimNotifyState
 public:
 	EWeaponPartType                               WeaponPartType;                                    // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fweapon_part_emitter_struct>    VFX;                                               // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fweapon_part_emitter_struct>    VFX;                                               // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          ReplicateToOtherClients_;                          // 0x0048(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 public:

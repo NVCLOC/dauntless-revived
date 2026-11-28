@@ -18,7 +18,7 @@ SDK_NAMESPACE_START
 struct Fint_list final
 {
 public:
-	TArray<int32>                                 IntList_3_F315F5EF452845BF775EB2A50CF0F96B;        // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<int32>                                 IntList_3_F315F5EF452845BF775EB2A50CF0F96B;        // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fint_list;
 

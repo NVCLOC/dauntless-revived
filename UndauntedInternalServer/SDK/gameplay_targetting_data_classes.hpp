@@ -21,8 +21,8 @@ SDK_NAMESPACE_START
 class Ugameplay_targetting_data_C final : public UObject
 {
 public:
-	TArray<class AActor*>                         ActorList;                                         // 0x0028(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FVector>                        PositionList;                                      // 0x0038(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class AActor*>                         ActorList;                                         // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
+	TArray<struct FVector>                        PositionList;                                      // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void GetActors(TArray<class AActor*>* ActorData);

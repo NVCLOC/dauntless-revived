@@ -27,10 +27,8 @@ SDK_NAMESPACE_START
 
 void Utargeting_function_library_C::FindCameraGroundTarget(class AActor* CameraOwnerActor, float AbilityMaxRange, bool DragDebug, class UObject* __WorldContext, struct FVector* TargetLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindCameraGroundTarget");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindCameraGroundTarget", FuncInfo);
 
 	Params::targeting_function_library_C_FindCameraGroundTarget Parms{};
 
@@ -61,10 +59,8 @@ void Utargeting_function_library_C::FindCameraGroundTarget(class AActor* CameraO
 
 void Utargeting_function_library_C::FindSpotInFrontOfLocation(const struct FVector& StartLocation, const struct FRotator& StartRotation, float HeightOffset, float ForwardOffset, float RightOffset, class UObject* __WorldContext, bool* SpotFound, struct FVector* NewLocation, struct FRotator* NewRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindSpotInFrontOfLocation");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindSpotInFrontOfLocation", FuncInfo);
 
 	Params::targeting_function_library_C_FindSpotInFrontOfLocation Parms{};
 
@@ -100,10 +96,8 @@ void Utargeting_function_library_C::FindSpotInFrontOfLocation(const struct FVect
 
 void Utargeting_function_library_C::FindPointAtRangeFromCharacterBasedOnCamera(class AActor* CameraOwnerActor, float MaxRange, bool DrawDebugLine, class UObject* __WorldContext, struct FVector* Location, struct FRotator* CameraRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindPointAtRangeFromCharacterBasedOnCamera");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindPointAtRangeFromCharacterBasedOnCamera", FuncInfo);
 
 	Params::targeting_function_library_C_FindPointAtRangeFromCharacterBasedOnCamera Parms{};
 
@@ -132,10 +126,8 @@ void Utargeting_function_library_C::FindPointAtRangeFromCharacterBasedOnCamera(c
 
 void Utargeting_function_library_C::DebugDrawGroundSphere(bool Draw, const struct FVector& Location, const class FString& Print, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "DebugDrawGroundSphere");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "DebugDrawGroundSphere", FuncInfo);
 
 	Params::targeting_function_library_C_DebugDrawGroundSphere Parms{};
 
@@ -149,20 +141,18 @@ void Utargeting_function_library_C::DebugDrawGroundSphere(bool Draw, const struc
 
 
 // Function targeting_function_library.targeting_function_library_C.GetLocationsInALine
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           CameraOwnerActor                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   MaxDistance                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   NumLocations                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FVector>*                 Locs                                                   (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FVector>*                 Locs                                                   (Parm, OutParm, ZeroConstructor)
 
 void Utargeting_function_library_C::GetLocationsInALine(class AActor* CameraOwnerActor, float MaxDistance, float NumLocations, class UObject* __WorldContext, TArray<struct FVector>* Locs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "GetLocationsInALine");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "GetLocationsInALine", FuncInfo);
 
 	Params::targeting_function_library_C_GetLocationsInALine Parms{};
 
@@ -179,7 +169,7 @@ void Utargeting_function_library_C::GetLocationsInALine(class AActor* CameraOwne
 
 
 // Function targeting_function_library.targeting_function_library_C.FindClosestBehemothToLocation
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   Location                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   MaxSearchRange                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -189,10 +179,8 @@ void Utargeting_function_library_C::GetLocationsInALine(class AActor* CameraOwne
 
 void Utargeting_function_library_C::FindClosestBehemothToLocation(const struct FVector& Location, float MaxSearchRange, bool Rough, class UObject* __WorldContext, class AArchonBehemoth** ClosestBehe)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindClosestBehemothToLocation");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindClosestBehemothToLocation", FuncInfo);
 
 	Params::targeting_function_library_C_FindClosestBehemothToLocation Parms{};
 
@@ -209,20 +197,18 @@ void Utargeting_function_library_C::FindClosestBehemothToLocation(const struct F
 
 
 // Function targeting_function_library.targeting_function_library_C.FindClosestPlayerToLocation
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   Location                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   MaxSearchRange                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonCharacter*>&        CharsToExclude                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AArchonCharacter*>&        CharsToExclude                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AArchonCharacter**                Slayer                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Utargeting_function_library_C::FindClosestPlayerToLocation(const struct FVector& Location, float MaxSearchRange, TArray<class AArchonCharacter*>& CharsToExclude, class UObject* __WorldContext, class AArchonCharacter** Slayer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindClosestPlayerToLocation");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindClosestPlayerToLocation", FuncInfo);
 
 	Params::targeting_function_library_C_FindClosestPlayerToLocation Parms{};
 
@@ -241,21 +227,19 @@ void Utargeting_function_library_C::FindClosestPlayerToLocation(const struct FVe
 
 
 // Function targeting_function_library.targeting_function_library_C.FindLocationsInRange
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   CenterLocation                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Range                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32                                   NumPoints                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   MinRange                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FVector>*                 Points                                                 (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FVector>*                 Points                                                 (Parm, OutParm, ZeroConstructor)
 
 void Utargeting_function_library_C::FindLocationsInRange(const struct FVector& CenterLocation, float Range, int32 NumPoints, float MinRange, class UObject* __WorldContext, TArray<struct FVector>* Points)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindLocationsInRange");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindLocationsInRange", FuncInfo);
 
 	Params::targeting_function_library_C_FindLocationsInRange Parms{};
 
@@ -286,10 +270,8 @@ void Utargeting_function_library_C::FindLocationsInRange(const struct FVector& C
 
 void Utargeting_function_library_C::GetForwardJumpLocation(class AActor* Jumper, float JumpDistance, float MaxHeight, bool IsStrafing, float ZOffsetToTraceFromSource, class UObject* __WorldContext, bool* LocationFound, struct FVector* FurthestValidLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "GetForwardJumpLocation");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "GetForwardJumpLocation", FuncInfo);
 
 	Params::targeting_function_library_C_GetForwardJumpLocation Parms{};
 
@@ -322,10 +304,8 @@ void Utargeting_function_library_C::GetForwardJumpLocation(class AActor* Jumper,
 
 void Utargeting_function_library_C::FindPointAtRangeFromCharacterBasedOnCharacterFacing(class AActor* CameraOwnerActor, float MaxRange, bool DrawDebugLine, class UObject* __WorldContext, struct FVector* Location, struct FRotator* CameraRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindPointAtRangeFromCharacterBasedOnCharacterFacing");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindPointAtRangeFromCharacterBasedOnCharacterFacing", FuncInfo);
 
 	Params::targeting_function_library_C_FindPointAtRangeFromCharacterBasedOnCharacterFacing Parms{};
 
@@ -354,10 +334,8 @@ void Utargeting_function_library_C::FindPointAtRangeFromCharacterBasedOnCharacte
 
 void Utargeting_function_library_C::DebugDrawTargetting(struct Fbehemoth_targetting_data& TargettingData, const struct FTransform& SourceTransform, float Duration, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "DebugDrawTargetting");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "DebugDrawTargetting", FuncInfo);
 
 	Params::targeting_function_library_C_DebugDrawTargetting Parms{};
 
@@ -386,10 +364,8 @@ void Utargeting_function_library_C::DebugDrawTargetting(struct Fbehemoth_targett
 
 void Utargeting_function_library_C::GetForwardJumpLocationUnoccupied(class AActor* Jumper, float JumpDistance, float MaxHeight, bool IsStrafing, const struct FVector& ManualCandidate, class UObject* __WorldContext, bool* LocationFound, struct FVector* FurthestValidLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "GetForwardJumpLocationUnoccupied");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "GetForwardJumpLocationUnoccupied", FuncInfo);
 
 	Params::targeting_function_library_C_GetForwardJumpLocationUnoccupied Parms{};
 
@@ -411,7 +387,7 @@ void Utargeting_function_library_C::GetForwardJumpLocationUnoccupied(class AActo
 
 
 // Function targeting_function_library.targeting_function_library_C.FindGoodPositionAdjacentToBehemoth
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   NearPosition                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   ApproachVector                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -427,10 +403,8 @@ void Utargeting_function_library_C::GetForwardJumpLocationUnoccupied(class AActo
 
 void Utargeting_function_library_C::FindGoodPositionAdjacentToBehemoth(const struct FVector& NearPosition, const struct FVector& ApproachVector, bool Debug, float ForwardFudgeFactor, const struct FVector& StartPosition, float MaxSearchRange, Efind_near_behemoth_strategy Strategy, class UObject* __WorldContext, struct FVector* Location, bool* JumpedBehemoth, bool* FoundBehemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindGoodPositionAdjacentToBehemoth");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindGoodPositionAdjacentToBehemoth", FuncInfo);
 
 	Params::targeting_function_library_C_FindGoodPositionAdjacentToBehemoth Parms{};
 
@@ -457,7 +431,7 @@ void Utargeting_function_library_C::FindGoodPositionAdjacentToBehemoth(const str
 
 
 // Function targeting_function_library.targeting_function_library_C.PartSearch
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    Debug                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FVector&                   Location                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -465,14 +439,12 @@ void Utargeting_function_library_C::FindGoodPositionAdjacentToBehemoth(const str
 // float                                   DistanceOverride                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   Found                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class UPrimitiveComponent*>*     OutComponents                                          (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>*     OutComponents                                          (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Utargeting_function_library_C::PartSearch(bool Debug, const struct FVector& Location, bool Rough, float DistanceOverride, class UObject* __WorldContext, bool* Found, TArray<class UPrimitiveComponent*>* OutComponents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "PartSearch");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "PartSearch", FuncInfo);
 
 	Params::targeting_function_library_C_PartSearch Parms{};
 
@@ -493,18 +465,16 @@ void Utargeting_function_library_C::PartSearch(bool Debug, const struct FVector&
 
 
 // Function targeting_function_library.targeting_function_library_C.FindLowestHealthPlayer
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AArchonCharacter*>&        CharsToExclude                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AArchonCharacter*>&        CharsToExclude                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AArchonCharacter**                Slayer                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Utargeting_function_library_C::FindLowestHealthPlayer(TArray<class AArchonCharacter*>& CharsToExclude, class UObject* __WorldContext, class AArchonCharacter** Slayer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindLowestHealthPlayer");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindLowestHealthPlayer", FuncInfo);
 
 	Params::targeting_function_library_C_FindLowestHealthPlayer Parms{};
 
@@ -532,10 +502,8 @@ void Utargeting_function_library_C::FindLowestHealthPlayer(TArray<class AArchonC
 
 void Utargeting_function_library_C::GetJumpAimingPosition(class USceneComponent* Camera, class AActor* Character, float SearchDistance, class UObject* __WorldContext, struct FVector* NearPosition, struct FVector* ApproachVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "GetJumpAimingPosition");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "GetJumpAimingPosition", FuncInfo);
 
 	Params::targeting_function_library_C_GetJumpAimingPosition Parms{};
 
@@ -560,7 +528,7 @@ void Utargeting_function_library_C::GetJumpAimingPosition(class USceneComponent*
 // const struct FVector&                   StartPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   EndPoint                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   CheckIntervalDistance                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>&                  ActorsToIgnore                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  ActorsToIgnore                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float                                   AmountUpToStart                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   DistanceToTraceDown                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -568,10 +536,8 @@ void Utargeting_function_library_C::GetJumpAimingPosition(class USceneComponent*
 
 void Utargeting_function_library_C::GetAverageGroundDelta(const struct FVector& StartPoint, const struct FVector& EndPoint, float CheckIntervalDistance, TArray<class AActor*>& ActorsToIgnore, float AmountUpToStart, float DistanceToTraceDown, class UObject* __WorldContext, float* AvgHeightDeltaFromStart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "GetAverageGroundDelta");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "GetAverageGroundDelta", FuncInfo);
 
 	Params::targeting_function_library_C_GetAverageGroundDelta Parms{};
 
@@ -593,7 +559,7 @@ void Utargeting_function_library_C::GetAverageGroundDelta(const struct FVector& 
 
 
 // Function targeting_function_library.targeting_function_library_C.PushVectorForward
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   Source                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   Target                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -604,10 +570,8 @@ void Utargeting_function_library_C::GetAverageGroundDelta(const struct FVector& 
 
 void Utargeting_function_library_C::PushVectorForward(const struct FVector& Source, const struct FVector& Target, float AmountToPushForward, bool RequireNewPositionOnGround, class UObject* __WorldContext, struct FVector* Position)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "PushVectorForward");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "PushVectorForward", FuncInfo);
 
 	Params::targeting_function_library_C_PushVectorForward Parms{};
 
@@ -625,7 +589,7 @@ void Utargeting_function_library_C::PushVectorForward(const struct FVector& Sour
 
 
 // Function targeting_function_library.targeting_function_library_C.FindClosePositionFromMeToBehemoth
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   Location                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   ApproachVector                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -638,10 +602,8 @@ void Utargeting_function_library_C::PushVectorForward(const struct FVector& Sour
 
 void Utargeting_function_library_C::FindClosePositionFromMeToBehemoth(const struct FVector& Location, const struct FVector& ApproachVector, float MaxSearchRange, class AActor* Behemoth, float CheckDistanceOverride, int32 MaxIterations, class UObject* __WorldContext, struct FVector* Final)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindClosePositionFromMeToBehemoth");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindClosePositionFromMeToBehemoth", FuncInfo);
 
 	Params::targeting_function_library_C_FindClosePositionFromMeToBehemoth Parms{};
 
@@ -661,7 +623,7 @@ void Utargeting_function_library_C::FindClosePositionFromMeToBehemoth(const stru
 
 
 // Function targeting_function_library.targeting_function_library_C.AuthFindClosestBehemothWithinArc
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   Location                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   ArcDirection                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -674,10 +636,8 @@ void Utargeting_function_library_C::FindClosePositionFromMeToBehemoth(const stru
 
 void Utargeting_function_library_C::AuthFindClosestBehemothWithinArc(const struct FVector& Location, const struct FVector& ArcDirection, float MaxRange, float MinAngle, bool OnlyLiveBehemoths, const class UObject* WorldContextObject, class UObject* __WorldContext, class AArchonBehemoth** ClosestBehemothWithinArc)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "AuthFindClosestBehemothWithinArc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "AuthFindClosestBehemothWithinArc", FuncInfo);
 
 	Params::targeting_function_library_C_AuthFindClosestBehemothWithinArc Parms{};
 
@@ -697,7 +657,7 @@ void Utargeting_function_library_C::AuthFindClosestBehemothWithinArc(const struc
 
 
 // Function targeting_function_library.targeting_function_library_C.FindClosePositionFromMeToBehemothLocation
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   Location                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   ApproachVector                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -710,10 +670,8 @@ void Utargeting_function_library_C::AuthFindClosestBehemothWithinArc(const struc
 
 void Utargeting_function_library_C::FindClosePositionFromMeToBehemothLocation(const struct FVector& Location, const struct FVector& ApproachVector, float MaxSearchRange, float CheckDistanceOverride, int32 MaxIterations, const struct FVector& BehemothLocation, class UObject* __WorldContext, struct FVector* Final)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "FindClosePositionFromMeToBehemothLocation");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "FindClosePositionFromMeToBehemothLocation", FuncInfo);
 
 	Params::targeting_function_library_C_FindClosePositionFromMeToBehemothLocation Parms{};
 
@@ -733,19 +691,17 @@ void Utargeting_function_library_C::FindClosePositionFromMeToBehemothLocation(co
 
 
 // Function targeting_function_library.targeting_function_library_C.GetLivePlayersInArea
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   CenterPoint                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Radius                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonCharacter*>*        Players                                                (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonCharacter*>*        Players                                                (Parm, OutParm, ZeroConstructor)
 
 void Utargeting_function_library_C::GetLivePlayersInArea(const struct FVector& CenterPoint, float Radius, class UObject* __WorldContext, TArray<class AArchonCharacter*>* Players)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "GetLivePlayersInArea");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "GetLivePlayersInArea", FuncInfo);
 
 	Params::targeting_function_library_C_GetLivePlayersInArea Parms{};
 
@@ -761,19 +717,17 @@ void Utargeting_function_library_C::GetLivePlayersInArea(const struct FVector& C
 
 
 // Function targeting_function_library.targeting_function_library_C.GetLiveAndDeadPlayersInArea
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   CenterPoint                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Radius                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonCharacter*>*        Players                                                (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonCharacter*>*        Players                                                (Parm, OutParm, ZeroConstructor)
 
 void Utargeting_function_library_C::GetLiveAndDeadPlayersInArea(const struct FVector& CenterPoint, float Radius, class UObject* __WorldContext, TArray<class AArchonCharacter*>* Players)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targeting_function_library_C", "GetLiveAndDeadPlayersInArea");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targeting_function_library_C", "GetLiveAndDeadPlayersInArea", FuncInfo);
 
 	Params::targeting_function_library_C_GetLiveAndDeadPlayersInArea Parms{};
 

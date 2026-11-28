@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_BehemothSlainMessage_Bpw_C::ExecuteUbergraph_w_BehemothSlainMessage_Bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_BehemothSlainMessage_Bpw_C", "ExecuteUbergraph_w_BehemothSlainMessage_Bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_BehemothSlainMessage_Bpw_C", "ExecuteUbergraph_w_BehemothSlainMessage_Bpw", FuncInfo);
 
 	Params::w_BehemothSlainMessage_Bpw_C_ExecuteUbergraph_w_BehemothSlainMessage_Bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_BehemothSlainMessage_Bpw_C::ExecuteUbergraph_w_BehemothSlainMessage_Bpw(
 
 void Uw_BehemothSlainMessage_Bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_BehemothSlainMessage_Bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_BehemothSlainMessage_Bpw_C::Construct()
 
 void Uw_BehemothSlainMessage_Bpw_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_BehemothSlainMessage_Bpw_C", "OnAnimationFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationFinished", FnName));
 
 	Params::w_BehemothSlainMessage_Bpw_C_OnAnimationFinished Parms{};
 
@@ -75,10 +69,8 @@ void Uw_BehemothSlainMessage_Bpw_C::OnAnimationFinished(const class UWidgetAnima
 
 void Uw_BehemothSlainMessage_Bpw_C::PlayBehemothSlainText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_BehemothSlainMessage_Bpw_C", "PlayBehemothSlainText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayBehemothSlainText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uw_BehemothSlainMessage_Bpw_C::PlayBehemothSlainText()
 
 class FText Uw_BehemothSlainMessage_Bpw_C::SetText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_BehemothSlainMessage_Bpw_C", "SetText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetText", FnName));
 
 	Params::w_BehemothSlainMessage_Bpw_C_SetText Parms{};
 

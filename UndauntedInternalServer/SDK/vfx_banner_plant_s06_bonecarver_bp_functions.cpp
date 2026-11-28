@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Avfx_banner_plant_s06_bonecarver_bp_C::ExecuteUbergraph_vfx_banner_plant_s06_bonecarver_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06_bonecarver_bp_C", "ExecuteUbergraph_vfx_banner_plant_s06_bonecarver_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "vfx_banner_plant_s06_bonecarver_bp_C", "ExecuteUbergraph_vfx_banner_plant_s06_bonecarver_bp", FuncInfo);
 
 	Params::vfx_banner_plant_s06_bonecarver_bp_C_ExecuteUbergraph_vfx_banner_plant_s06_bonecarver_bp Parms{};
 
@@ -41,52 +39,8 @@ void Avfx_banner_plant_s06_bonecarver_bp_C::ExecuteUbergraph_vfx_banner_plant_s0
 
 void Avfx_banner_plant_s06_bonecarver_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06_bonecarver_bp_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s06_bonecarver_bp.vfx_banner_plant_s06_bonecarver_bp_C.Timeline_0__SpawnParticle__EventFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s06_bonecarver_bp_C::Timeline_0__SpawnParticle__EventFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06_bonecarver_bp_C", "Timeline_0__SpawnParticle__EventFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s06_bonecarver_bp.vfx_banner_plant_s06_bonecarver_bp_C.Timeline_0__NewTrack_1__EventFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s06_bonecarver_bp_C::Timeline_0__NewTrack_1__EventFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06_bonecarver_bp_C", "Timeline_0__NewTrack_1__EventFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s06_bonecarver_bp.vfx_banner_plant_s06_bonecarver_bp_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s06_bonecarver_bp_C::Timeline_0__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06_bonecarver_bp_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +51,44 @@ void Avfx_banner_plant_s06_bonecarver_bp_C::Timeline_0__UpdateFunc()
 
 void Avfx_banner_plant_s06_bonecarver_bp_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s06_bonecarver_bp_C", "Timeline_0__FinishedFunc");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s06_bonecarver_bp.vfx_banner_plant_s06_bonecarver_bp_C.Timeline_0__NewTrack_1__EventFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s06_bonecarver_bp_C::Timeline_0__NewTrack_1__EventFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__NewTrack_1__EventFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s06_bonecarver_bp.vfx_banner_plant_s06_bonecarver_bp_C.Timeline_0__SpawnParticle__EventFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s06_bonecarver_bp_C::Timeline_0__SpawnParticle__EventFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__SpawnParticle__EventFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s06_bonecarver_bp.vfx_banner_plant_s06_bonecarver_bp_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s06_bonecarver_bp_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

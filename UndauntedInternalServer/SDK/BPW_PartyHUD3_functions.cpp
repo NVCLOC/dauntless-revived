@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UBPW_PartyHUD3_C::ExecuteUbergraph_BPW_PartyHUD3(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_PartyHUD3_C", "ExecuteUbergraph_BPW_PartyHUD3");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPW_PartyHUD3_C", "ExecuteUbergraph_BPW_PartyHUD3", FuncInfo);
 
 	Params::BPW_PartyHUD3_C_ExecuteUbergraph_BPW_PartyHUD3 Parms{};
 
@@ -36,29 +34,13 @@ void UBPW_PartyHUD3_C::ExecuteUbergraph_BPW_PartyHUD3(int32 EntryPoint)
 }
 
 
-// Function BPW_PartyHUD3.BPW_PartyHUD3_C.ShowOnlineFriendsGroup
-// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Function BPW_PartyHUD3.BPW_PartyHUD3_C.BndEvt__OpenSocialPanelButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
 
-void UBPW_PartyHUD3_C::ShowOnlineFriendsGroup()
+void UBPW_PartyHUD3_C::BndEvt__OpenSocialPanelButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_PartyHUD3_C", "ShowOnlineFriendsGroup");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BPW_PartyHUD3.BPW_PartyHUD3_C.HideOnlineFriendsGroup
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void UBPW_PartyHUD3_C::HideOnlineFriendsGroup()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_PartyHUD3_C", "HideOnlineFriendsGroup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__OpenSocialPanelButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,24 +51,8 @@ void UBPW_PartyHUD3_C::HideOnlineFriendsGroup()
 
 void UBPW_PartyHUD3_C::BndEvt__OpenSocialPanelButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_PartyHUD3_C", "BndEvt__OpenSocialPanelButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function BPW_PartyHUD3.BPW_PartyHUD3_C.BndEvt__OpenSocialPanelButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void UBPW_PartyHUD3_C::BndEvt__OpenSocialPanelButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_PartyHUD3_C", "BndEvt__OpenSocialPanelButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__OpenSocialPanelButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +63,32 @@ void UBPW_PartyHUD3_C::BndEvt__OpenSocialPanelButton_K2Node_ComponentBoundEvent_
 
 void UBPW_PartyHUD3_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_PartyHUD3_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BPW_PartyHUD3.BPW_PartyHUD3_C.HideOnlineFriendsGroup
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void UBPW_PartyHUD3_C::HideOnlineFriendsGroup()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideOnlineFriendsGroup", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BPW_PartyHUD3.BPW_PartyHUD3_C.ShowOnlineFriendsGroup
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void UBPW_PartyHUD3_C::ShowOnlineFriendsGroup()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowOnlineFriendsGroup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

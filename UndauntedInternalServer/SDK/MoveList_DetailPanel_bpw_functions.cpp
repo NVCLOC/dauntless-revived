@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UMoveList_DetailPanel_bpw_C::ExecuteUbergraph_MoveList_DetailPanel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_DetailPanel_bpw_C", "ExecuteUbergraph_MoveList_DetailPanel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "MoveList_DetailPanel_bpw_C", "ExecuteUbergraph_MoveList_DetailPanel_bpw", FuncInfo);
 
 	Params::MoveList_DetailPanel_bpw_C_ExecuteUbergraph_MoveList_DetailPanel_bpw Parms{};
 
@@ -41,10 +39,8 @@ void UMoveList_DetailPanel_bpw_C::ExecuteUbergraph_MoveList_DetailPanel_bpw(int3
 
 void UMoveList_DetailPanel_bpw_C::OnVisualsUpdated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_DetailPanel_bpw_C", "OnVisualsUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnVisualsUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

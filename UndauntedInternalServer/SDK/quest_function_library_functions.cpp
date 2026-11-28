@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Uquest_function_library_C::PlayerHasQuestHunt(class AArchonPlayerController* Player, class UObject* __WorldContext, bool* HasQuestHunt)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("quest_function_library_C", "PlayerHasQuestHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "quest_function_library_C", "PlayerHasQuestHunt", FuncInfo);
 
 	Params::quest_function_library_C_PlayerHasQuestHunt Parms{};
 
@@ -47,14 +45,12 @@ void Uquest_function_library_C::PlayerHasQuestHunt(class AArchonPlayerController
 // Parameters:
 // class UQuest*                           Quest                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fui_struct_reward_display_details>*RewardData                                             (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fui_struct_reward_display_details>*RewardData                                             (Parm, OutParm, ZeroConstructor)
 
 void Uquest_function_library_C::GetQuestRewardUIData(class UQuest* Quest, class UObject* __WorldContext, TArray<struct Fui_struct_reward_display_details>* RewardData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("quest_function_library_C", "GetQuestRewardUIData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "quest_function_library_C", "GetQuestRewardUIData", FuncInfo);
 
 	Params::quest_function_library_C_GetQuestRewardUIData Parms{};
 

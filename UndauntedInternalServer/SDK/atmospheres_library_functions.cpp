@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Uatmospheres_library_C::GetNextAtmosphereIndex(int32 CurrentIndex, class AAtmosphereSpawner* AtmosphereSpawner, class UObject* __WorldContext, int32* NewIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("atmospheres_library_C", "GetNextAtmosphereIndex");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "atmospheres_library_C", "GetNextAtmosphereIndex", FuncInfo);
 
 	Params::atmospheres_library_C_GetNextAtmosphereIndex Parms{};
 
@@ -57,10 +55,8 @@ void Uatmospheres_library_C::GetNextAtmosphereIndex(int32 CurrentIndex, class AA
 
 void Uatmospheres_library_C::LoadAtmosphereHelper(class AAtmosphereSpawner* AtmosphereSpawner, int32 CurrentAtmosphereIndex, int32 DesiredAtmosphereIndex, class UObject* __WorldContext, int32* ActiveAtmosphereIndex, TSoftClassPtr<class UClass>* SelectedTODClass, bool* AtmosphereValid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("atmospheres_library_C", "LoadAtmosphereHelper");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "atmospheres_library_C", "LoadAtmosphereHelper", FuncInfo);
 
 	Params::atmospheres_library_C_LoadAtmosphereHelper Parms{};
 
@@ -96,10 +92,8 @@ void Uatmospheres_library_C::LoadAtmosphereHelper(class AAtmosphereSpawner* Atmo
 
 void Uatmospheres_library_C::SpawnAtmosphereHelper(class ACloudConfiguration* OldCloudConfiguration, class AAtmosphereBase* OldAtmosphere, class AAtmosphereBase* NewAtmosphere, class AAtmosphereSpawner* Atmosphere_Spawner, class UObject* __WorldContext, bool* SpawnClouds, class UClass** CloudConfigurationClass, struct FTransform* CloudConfigurationTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("atmospheres_library_C", "SpawnAtmosphereHelper");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "atmospheres_library_C", "SpawnAtmosphereHelper", FuncInfo);
 
 	Params::atmospheres_library_C_SpawnAtmosphereHelper Parms{};
 
@@ -131,10 +125,8 @@ void Uatmospheres_library_C::SpawnAtmosphereHelper(class ACloudConfiguration* Ol
 
 void Uatmospheres_library_C::SpawnCloudConfigurationHelper(class ACloudConfiguration* NewCloudConfiguration, class AAtmosphereSpawner* AtmosphereSpawner, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("atmospheres_library_C", "SpawnCloudConfigurationHelper");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "atmospheres_library_C", "SpawnCloudConfigurationHelper", FuncInfo);
 
 	Params::atmospheres_library_C_SpawnCloudConfigurationHelper Parms{};
 
@@ -147,7 +139,7 @@ void Uatmospheres_library_C::SpawnCloudConfigurationHelper(class ACloudConfigura
 
 
 // Function atmospheres_library.atmospheres_library_C.GetAtmosphereSpawner
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AGameMode*                        GameMode                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -156,10 +148,8 @@ void Uatmospheres_library_C::SpawnCloudConfigurationHelper(class ACloudConfigura
 
 void Uatmospheres_library_C::GetAtmosphereSpawner(class AGameMode* GameMode, class UObject* __WorldContext, class AAtmosphereSpawner** AtmosphereSpawner, class AAtmosphereSpawner** AirshipAtmosphereSpawner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("atmospheres_library_C", "GetAtmosphereSpawner");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "atmospheres_library_C", "GetAtmosphereSpawner", FuncInfo);
 
 	Params::atmospheres_library_C_GetAtmosphereSpawner Parms{};
 
@@ -177,7 +167,7 @@ void Uatmospheres_library_C::GetAtmosphereSpawner(class AGameMode* GameMode, cla
 
 
 // Function atmospheres_library.atmospheres_library_C.GetCurrentAtmosphere
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AGameMode*                        GameMode                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -185,10 +175,8 @@ void Uatmospheres_library_C::GetAtmosphereSpawner(class AGameMode* GameMode, cla
 
 void Uatmospheres_library_C::GetCurrentAtmosphere(class AGameMode* GameMode, class UObject* __WorldContext, class AAtmosphereBase** CurrentAtmosphere)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("atmospheres_library_C", "GetCurrentAtmosphere");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "atmospheres_library_C", "GetCurrentAtmosphere", FuncInfo);
 
 	Params::atmospheres_library_C_GetCurrentAtmosphere Parms{};
 
@@ -203,7 +191,7 @@ void Uatmospheres_library_C::GetCurrentAtmosphere(class AGameMode* GameMode, cla
 
 
 // Function atmospheres_library.atmospheres_library_C.GetCurrentCloudConfiguration
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AAtmosphereSpawner*               AtmosphereSpawner                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -211,10 +199,8 @@ void Uatmospheres_library_C::GetCurrentAtmosphere(class AGameMode* GameMode, cla
 
 void Uatmospheres_library_C::GetCurrentCloudConfiguration(class AAtmosphereSpawner* AtmosphereSpawner, class UObject* __WorldContext, class ACloudConfiguration** CurrentCloudConfiguration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("atmospheres_library_C", "GetCurrentCloudConfiguration");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "atmospheres_library_C", "GetCurrentCloudConfiguration", FuncInfo);
 
 	Params::atmospheres_library_C_GetCurrentCloudConfiguration Parms{};
 
@@ -237,10 +223,8 @@ void Uatmospheres_library_C::GetCurrentCloudConfiguration(class AAtmosphereSpawn
 
 void Uatmospheres_library_C::GetRandomAtmosphereIndex(class AAtmosphereSpawner* AtmosphereSpawner, class UObject* __WorldContext, int32* NewAtmosphereIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("atmospheres_library_C", "GetRandomAtmosphereIndex");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "atmospheres_library_C", "GetRandomAtmosphereIndex", FuncInfo);
 
 	Params::atmospheres_library_C_GetRandomAtmosphereIndex Parms{};
 

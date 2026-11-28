@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uidentity_screen_bpw_C::ExecuteUbergraph_identity_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("identity_screen_bpw_C", "ExecuteUbergraph_identity_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "identity_screen_bpw_C", "ExecuteUbergraph_identity_screen_bpw", FuncInfo);
 
 	Params::identity_screen_bpw_C_ExecuteUbergraph_identity_screen_bpw Parms{};
 
@@ -41,92 +39,8 @@ void Uidentity_screen_bpw_C::ExecuteUbergraph_identity_screen_bpw(int32 EntryPoi
 
 void Uidentity_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("identity_screen_bpw_C", "Construct");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function identity_screen_bpw.identity_screen_bpw_C.OnAnimationFinished
-// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
-// Parameters:
-// const class UWidgetAnimation*           Animation                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uidentity_screen_bpw_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("identity_screen_bpw_C", "OnAnimationFinished");
-
-	Params::identity_screen_bpw_C_OnAnimationFinished Parms{};
-
-	Parms.Animation = Animation;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function identity_screen_bpw.identity_screen_bpw_C.OnScreenHideBeginEvent
-// (Event, Protected, BlueprintEvent)
-
-void Uidentity_screen_bpw_C::OnScreenHideBeginEvent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("identity_screen_bpw_C", "OnScreenHideBeginEvent");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function identity_screen_bpw.identity_screen_bpw_C.OnPaperDollReady
-// (Event, Protected, BlueprintEvent)
-// Parameters:
-// class APaperDoll*                       PaperDoll                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uidentity_screen_bpw_C::OnPaperDollReady(class APaperDoll* PaperDoll)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("identity_screen_bpw_C", "OnPaperDollReady");
-
-	Params::identity_screen_bpw_C_OnPaperDollReady Parms{};
-
-	Parms.PaperDoll = PaperDoll;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function identity_screen_bpw.identity_screen_bpw_C.OnAssignPanelClosed
-// (Event, Protected, BlueprintEvent)
-
-void Uidentity_screen_bpw_C::OnAssignPanelClosed()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("identity_screen_bpw_C", "OnAssignPanelClosed");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function identity_screen_bpw.identity_screen_bpw_C.OnAssignPanelOpened
-// (Event, Protected, BlueprintEvent)
-
-void Uidentity_screen_bpw_C::OnAssignPanelOpened()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("identity_screen_bpw_C", "OnAssignPanelOpened");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,16 +53,86 @@ void Uidentity_screen_bpw_C::OnAssignPanelOpened()
 
 class UWidget* Uidentity_screen_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("identity_screen_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::identity_screen_bpw_C_GetDefaultFocusedWidget Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function identity_screen_bpw.identity_screen_bpw_C.OnAnimationFinished
+// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
+// Parameters:
+// const class UWidgetAnimation*           Animation                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uidentity_screen_bpw_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationFinished", FnName));
+
+	Params::identity_screen_bpw_C_OnAnimationFinished Parms{};
+
+	Parms.Animation = Animation;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function identity_screen_bpw.identity_screen_bpw_C.OnAssignPanelClosed
+// (Event, Protected, BlueprintEvent)
+
+void Uidentity_screen_bpw_C::OnAssignPanelClosed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAssignPanelClosed", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function identity_screen_bpw.identity_screen_bpw_C.OnAssignPanelOpened
+// (Event, Protected, BlueprintEvent)
+
+void Uidentity_screen_bpw_C::OnAssignPanelOpened()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAssignPanelOpened", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function identity_screen_bpw.identity_screen_bpw_C.OnPaperDollReady
+// (Event, Protected, BlueprintEvent)
+// Parameters:
+// class APaperDoll*                       PaperDoll                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uidentity_screen_bpw_C::OnPaperDollReady(class APaperDoll* PaperDoll)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPaperDollReady", FnName));
+
+	Params::identity_screen_bpw_C_OnPaperDollReady Parms{};
+
+	Parms.PaperDoll = PaperDoll;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function identity_screen_bpw.identity_screen_bpw_C.OnScreenHideBeginEvent
+// (Event, Protected, BlueprintEvent)
+
+void Uidentity_screen_bpw_C::OnScreenHideBeginEvent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_shoot_ns_C::GetRepeaterPartMarkingData(struct Fdp_part_tracker_data_bps* PartMarkingData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_shoot_ns_C", "GetRepeaterPartMarkingData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRepeaterPartMarkingData", FnName));
 
 	Params::player_shoot_ns_C_GetRepeaterPartMarkingData Parms{};
 
@@ -44,10 +42,8 @@ void Uplayer_shoot_ns_C::GetRepeaterPartMarkingData(struct Fdp_part_tracker_data
 
 void Uplayer_shoot_ns_C::GetPistolsHipAttachState(Edp_weapon_attach_states_enum* AttachState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_shoot_ns_C", "GetPistolsHipAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPistolsHipAttachState", FnName));
 
 	Params::player_shoot_ns_C_GetPistolsHipAttachState Parms{};
 
@@ -65,10 +61,8 @@ void Uplayer_shoot_ns_C::GetPistolsHipAttachState(Edp_weapon_attach_states_enum*
 
 void Uplayer_shoot_ns_C::GetBarrelMesh(class USceneComponent** BarrelMesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_shoot_ns_C", "GetBarrelMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBarrelMesh", FnName));
 
 	Params::player_shoot_ns_C_GetBarrelMesh Parms{};
 
@@ -86,10 +80,8 @@ void Uplayer_shoot_ns_C::GetBarrelMesh(class USceneComponent** BarrelMesh)
 
 void Uplayer_shoot_ns_C::GetDPElementalType(EArchonElementType* Element)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_shoot_ns_C", "GetDPElementalType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDPElementalType", FnName));
 
 	Params::player_shoot_ns_C_GetDPElementalType Parms{};
 
@@ -107,10 +99,8 @@ void Uplayer_shoot_ns_C::GetDPElementalType(EArchonElementType* Element)
 
 void Uplayer_shoot_ns_C::GetDefaultAimRequest(struct Fplayer_aim_request* Default_Aim_Request)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_shoot_ns_C", "GetDefaultAimRequest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultAimRequest", FnName));
 
 	Params::player_shoot_ns_C_GetDefaultAimRequest Parms{};
 
@@ -131,10 +121,8 @@ void Uplayer_shoot_ns_C::GetDefaultAimRequest(struct Fplayer_aim_request* Defaul
 
 bool Uplayer_shoot_ns_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_shoot_ns_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::player_shoot_ns_C_Received_NotifyBegin Parms{};
 

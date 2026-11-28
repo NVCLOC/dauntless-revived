@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abehemoth_umbral_debuff_C::ExecuteUbergraph_behemoth_umbral_debuff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_umbral_debuff_C", "ExecuteUbergraph_behemoth_umbral_debuff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "behemoth_umbral_debuff_C", "ExecuteUbergraph_behemoth_umbral_debuff", FuncInfo);
 
 	Params::behemoth_umbral_debuff_C_ExecuteUbergraph_behemoth_umbral_debuff Parms{};
 
@@ -36,15 +34,13 @@ void Abehemoth_umbral_debuff_C::ExecuteUbergraph_behemoth_umbral_debuff(int32 En
 }
 
 
-// Function behemoth_umbral_debuff.behemoth_umbral_debuff_C.OnRemoved
-// (BlueprintAuthorityOnly, Event, Public, BlueprintEvent)
+// Function behemoth_umbral_debuff.behemoth_umbral_debuff_C.AuthApplyPartDamage
+// (BlueprintCallable, BlueprintEvent)
 
-void Abehemoth_umbral_debuff_C::OnRemoved()
+void Abehemoth_umbral_debuff_C::AuthApplyPartDamage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_umbral_debuff_C", "OnRemoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthApplyPartDamage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,38 +51,8 @@ void Abehemoth_umbral_debuff_C::OnRemoved()
 
 void Abehemoth_umbral_debuff_C::AuthDoDamage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_umbral_debuff_C", "AuthDoDamage");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function behemoth_umbral_debuff.behemoth_umbral_debuff_C.AuthApplyPartDamage
-// (BlueprintCallable, BlueprintEvent)
-
-void Abehemoth_umbral_debuff_C::AuthApplyPartDamage()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_umbral_debuff_C", "AuthApplyPartDamage");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function behemoth_umbral_debuff.behemoth_umbral_debuff_C.OnAdded
-// (BlueprintAuthorityOnly, Event, Public, BlueprintEvent)
-
-void Abehemoth_umbral_debuff_C::OnAdded()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_umbral_debuff_C", "OnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthDoDamage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +63,32 @@ void Abehemoth_umbral_debuff_C::OnAdded()
 
 void Abehemoth_umbral_debuff_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_umbral_debuff_C", "MulticastOnAdded");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function behemoth_umbral_debuff.behemoth_umbral_debuff_C.OnAdded
+// (BlueprintAuthorityOnly, Event, Public, BlueprintEvent)
+
+void Abehemoth_umbral_debuff_C::OnAdded()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdded", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function behemoth_umbral_debuff.behemoth_umbral_debuff_C.OnRemoved
+// (BlueprintAuthorityOnly, Event, Public, BlueprintEvent)
+
+void Abehemoth_umbral_debuff_C::OnRemoved()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRemoved", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

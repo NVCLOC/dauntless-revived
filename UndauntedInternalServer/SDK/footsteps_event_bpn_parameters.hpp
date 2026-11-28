@@ -10,17 +10,17 @@
 
 #include "Basic.hpp"
 
-#include "player_requirements_str_structs.hpp"
 #include "LocalizationFramework_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "player_states_struct_structs.hpp"
+#include "CinematicPlayerState_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
-#include "debris_vfx_struct_structs.hpp"
-#include "CinematicPlayerState_structs.hpp"
+#include "player_requirements_str_structs.hpp"
 #include "jump_type_enum_structs.hpp"
-#include "debris_vfx_intensity_emitter_struct_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "debris_vfx_struct_structs.hpp"
+#include "debris_vfx_intensity_emitter_struct_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -175,7 +175,7 @@ DUMPER7_ASSERTS_footsteps_event_bpn_C_GetIsLocalPlayerAudioEnabled;
 struct footsteps_event_bpn_C_GetWeaponMaterials final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       MaterialInstances;                                 // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       MaterialInstances;                                 // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_footsteps_event_bpn_C_GetWeaponMaterials;
 
@@ -184,7 +184,7 @@ DUMPER7_ASSERTS_footsteps_event_bpn_C_GetWeaponMaterials;
 struct footsteps_event_bpn_C_GetBodyMaterials final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       MaterialInstances;                                 // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       MaterialInstances;                                 // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_footsteps_event_bpn_C_GetBodyMaterials;
 
@@ -375,7 +375,7 @@ DUMPER7_ASSERTS_footsteps_event_bpn_C_IsInteracting;
 struct footsteps_event_bpn_C_GetDynamicMaterials final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       DynamicMaterials;                                  // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       DynamicMaterials;                                  // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_footsteps_event_bpn_C_GetDynamicMaterials;
 
@@ -448,7 +448,7 @@ DUMPER7_ASSERTS_footsteps_event_bpn_C_GetBodyType;
 struct footsteps_event_bpn_C_GetWeaponMesh final
 {
 public:
-	TArray<class USkeletalMeshComponent*>         Mesh;                                              // 0x0000(0x0010)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class USkeletalMeshComponent*>         Mesh;                                              // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 };
 DUMPER7_ASSERTS_footsteps_event_bpn_C_GetWeaponMesh;
 
@@ -529,7 +529,7 @@ DUMPER7_ASSERTS_footsteps_event_bpn_C_GetBleedOutTimer;
 struct footsteps_event_bpn_C_GatherStringDataInterface final
 {
 public:
-	TArray<struct FAppearanceStringData>          AssetData;                                         // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct FAppearanceStringData>          AssetData;                                         // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_footsteps_event_bpn_C_GatherStringDataInterface;
 
@@ -641,7 +641,7 @@ DUMPER7_ASSERTS_footsteps_event_bpn_C_GetPlayerStates;
 struct footsteps_event_bpn_C_GetPlayerSkinMaterials final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       PlayerSkinMaterials;                               // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       PlayerSkinMaterials;                               // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_footsteps_event_bpn_C_GetPlayerSkinMaterials;
 
@@ -687,7 +687,7 @@ public:
 	class FName                                   FootstepSocket;                                    // 0x0014(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FRotator                               Actor_Rotation;                                    // 0x001C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	class UParticleSystem*                        Particle_System_To_Use;                            // 0x0028(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fdebris_vfx_intensity_emitter_struct> Emitter_Info;                                // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fdebris_vfx_intensity_emitter_struct> Emitter_Info;                                // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FRotator                               Partical_Sytem_Rotation;                           // 0x0040(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UParticleSystemComponent*               SpawnedParticalSystem;                             // 0x0050(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -701,7 +701,7 @@ public:
 	struct FVector                                CallFunc_GetVelocity_ReturnValue;                  // 0x007C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_VSize_ReturnValue;                        // 0x0088(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_8C[0x4];                                       // 0x008C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         K2Node_MakeArray_Array;                            // 0x0090(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         K2Node_MakeArray_Array;                            // 0x0090(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Greater_FloatFloat_ReturnValue;           // 0x00A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Greater_FloatFloat_ReturnValue_1;         // 0x00A1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Greater_FloatFloat_ReturnValue_2;         // 0x00A2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -807,7 +807,7 @@ public:
 	uint8                                         Pad_19[0x3];                                       // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   SurfaceName;                                       // 0x001C(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0028(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0028(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Conv_ByteToInt_ReturnValue;               // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x003C(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])

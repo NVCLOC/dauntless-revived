@@ -11,9 +11,9 @@
 #include "Basic.hpp"
 
 #include "Archon_structs.hpp"
-#include "AkAudio_structs.hpp"
 #include "InputCore_structs.hpp"
 #include "SlateCore_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "UMG_structs.hpp"
 
 
@@ -43,14 +43,14 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_1;            // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0060(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0060(0x0010)(ZeroConstructor, ReferenceParm)
 	class AArchonPlayerController*                K2Node_DynamicCast_AsArchon_Player_Controller_1;   // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0078(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_79[0x3];                                       // 0x0079(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x007C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_81[0x7];                                       // 0x0081(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue_1;             // 0x0088(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue_1;             // 0x0088(0x0010)(ZeroConstructor, ReferenceParm)
 	class UQuest*                                 CallFunc_Array_Get_Item;                           // 0x0098(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x00A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -80,7 +80,7 @@ public:
 	TSoftClassPtr<class UClass>                   K2Node_CustomEvent_ScreenClass;                    // 0x0258(0x0028)(ConstParm, HasGetValueTypeHash)
 	EScreenAccessButtonSubType                    K2Node_CustomEvent_SubType;                        // 0x0280(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_281[0x7];                                      // 0x0281(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue_2;             // 0x0288(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue_2;             // 0x0288(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsValidSoftClassReference_ReturnValue;    // 0x0298(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_299[0x7];                                      // 0x0299(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UQuest*                                 CallFunc_Array_Get_Item_3;                         // 0x02A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -172,7 +172,7 @@ DUMPER7_ASSERTS_w_npc_interact_choice_bpw_C_GetDefaultFocusedWidget;
 struct w_npc_interact_choice_bpw_C_TryHandleAudioEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Temp_bool_True_if_break_was_hit_Variable;          // 0x0014(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_15[0x3];                                       // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -197,7 +197,7 @@ DUMPER7_ASSERTS_w_npc_interact_choice_bpw_C_TryHandleAudioEvent;
 struct w_npc_interact_choice_bpw_C_TryGetDialogEvent final
 {
 public:
-	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                QuestEvents;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class Uquest_event_dialogue2_bp_C*            ChosenEvent;                                       // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x001C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

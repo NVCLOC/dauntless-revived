@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aisland_arrival_cinematic_trigger_bp_C::ExecuteUbergraph_island_arrival_cinematic_trigger_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "ExecuteUbergraph_island_arrival_cinematic_trigger_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "island_arrival_cinematic_trigger_bp_C", "ExecuteUbergraph_island_arrival_cinematic_trigger_bp", FuncInfo);
 
 	Params::island_arrival_cinematic_trigger_bp_C_ExecuteUbergraph_island_arrival_cinematic_trigger_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::ExecuteUbergraph_island_arrival_cin
 
 void Aisland_arrival_cinematic_trigger_bp_C::ClientPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "ClientPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::ClientPlay()
 
 void Aisland_arrival_cinematic_trigger_bp_C::AtmosphereReady(class AAtmosphereBase* SpawnedAtmosphere)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "AtmosphereReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AtmosphereReady", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_AtmosphereReady Parms{};
 
@@ -75,10 +69,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::AtmosphereReady(class AAtmosphereBa
 
 void Aisland_arrival_cinematic_trigger_bp_C::SetupClientPrerequisites()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "SetupClientPrerequisites");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupClientPrerequisites", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::SetupClientPrerequisites()
 
 void Aisland_arrival_cinematic_trigger_bp_C::OnSequenceEnd()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "OnSequenceEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSequenceEnd", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::OnSequenceEnd()
 
 void Aisland_arrival_cinematic_trigger_bp_C::OnClientPlaybackStopped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "OnClientPlaybackStopped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnClientPlaybackStopped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::OnClientPlaybackStopped()
 
 void Aisland_arrival_cinematic_trigger_bp_C::SkipCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "SkipCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkipCinematic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +117,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::SkipCinematic()
 
 void Aisland_arrival_cinematic_trigger_bp_C::LoadIntroAnimSequences()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "LoadIntroAnimSequences");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadIntroAnimSequences", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +129,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::LoadIntroAnimSequences()
 
 void Aisland_arrival_cinematic_trigger_bp_C::RetrieveIntroAnimSequencesFromLoadout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "RetrieveIntroAnimSequencesFromLoadout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RetrieveIntroAnimSequencesFromLoadout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +141,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::RetrieveIntroAnimSequencesFromLoado
 
 void Aisland_arrival_cinematic_trigger_bp_C::Play()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "Play");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -173,10 +153,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::Play()
 
 void Aisland_arrival_cinematic_trigger_bp_C::PlayAKEvents()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "PlayAKEvents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayAKEvents", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -187,10 +165,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::PlayAKEvents()
 
 void Aisland_arrival_cinematic_trigger_bp_C::Reload()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "Reload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Reload", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +177,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::Reload()
 
 void Aisland_arrival_cinematic_trigger_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,10 +189,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::ReceiveBeginPlay()
 
 void Aisland_arrival_cinematic_trigger_bp_C::SetCinematicMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "SetCinematicMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCinematicMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -231,10 +203,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::SetCinematicMaterials()
 
 void Aisland_arrival_cinematic_trigger_bp_C::SetClientCinematicState(ECinematicPlayerState CinematicState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "SetClientCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetClientCinematicState", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_SetClientCinematicState Parms{};
 
@@ -251,10 +221,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::SetClientCinematicState(ECinematicP
 
 void Aisland_arrival_cinematic_trigger_bp_C::SwapCineMatsOut(class AArchonCharacter* Player_Char)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "SwapCineMatsOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwapCineMatsOut", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_SwapCineMatsOut Parms{};
 
@@ -269,10 +237,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::SwapCineMatsOut(class AArchonCharac
 
 void Aisland_arrival_cinematic_trigger_bp_C::ToggleShowSequenceTime()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "ToggleShowSequenceTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleShowSequenceTime", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -285,10 +251,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::ToggleShowSequenceTime()
 
 void Aisland_arrival_cinematic_trigger_bp_C::BlendCameraOut(float BlendTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "BlendCameraOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlendCameraOut", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_BlendCameraOut Parms{};
 
@@ -305,10 +269,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::BlendCameraOut(float BlendTime)
 
 void Aisland_arrival_cinematic_trigger_bp_C::OnLoaded_1ED62F8342AB86FA7ED104AA310B72BA(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "OnLoaded_1ED62F8342AB86FA7ED104AA310B72BA");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_1ED62F8342AB86FA7ED104AA310B72BA", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_OnLoaded_1ED62F8342AB86FA7ED104AA310B72BA Parms{};
 
@@ -325,10 +287,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::OnLoaded_1ED62F8342AB86FA7ED104AA31
 
 void Aisland_arrival_cinematic_trigger_bp_C::OnLoaded_8347F64641BB2533ABF4DD96DEEC358E(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "OnLoaded_8347F64641BB2533ABF4DD96DEEC358E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_8347F64641BB2533ABF4DD96DEEC358E", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_OnLoaded_8347F64641BB2533ABF4DD96DEEC358E Parms{};
 
@@ -343,10 +303,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::OnLoaded_8347F64641BB2533ABF4DD96DE
 
 void Aisland_arrival_cinematic_trigger_bp_C::OnRep_SlayerActors()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "OnRep_SlayerActors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_SlayerActors", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -360,10 +318,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::OnRep_SlayerActors()
 
 void Aisland_arrival_cinematic_trigger_bp_C::SetActorAndMeshHidden(class AActor* Actor, bool Hidden)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "SetActorAndMeshHidden");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetActorAndMeshHidden", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_SetActorAndMeshHidden Parms{};
 
@@ -375,17 +331,15 @@ void Aisland_arrival_cinematic_trigger_bp_C::SetActorAndMeshHidden(class AActor*
 
 
 // Function island_arrival_cinematic_trigger_bp.island_arrival_cinematic_trigger_bp_C.SetActorAnimSequence
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class ULevelSequencePlayer*             LevelSequencePlayer                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Aisland_arrival_cinematic_trigger_bp_C::SetActorAnimSequence(class ULevelSequencePlayer* LevelSequencePlayer, class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "SetActorAnimSequence");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetActorAnimSequence", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_SetActorAnimSequence Parms{};
 
@@ -403,10 +357,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::SetActorAnimSequence(class ULevelSe
 
 void Aisland_arrival_cinematic_trigger_bp_C::GetDefaultActorAnimSequence(class UAnimSequenceBase** ActorAnimSequence)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "GetDefaultActorAnimSequence");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultActorAnimSequence", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_GetDefaultActorAnimSequence Parms{};
 
@@ -426,10 +378,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::GetDefaultActorAnimSequence(class U
 
 void Aisland_arrival_cinematic_trigger_bp_C::GetEquippedIntroAnimSequenceAsset(class AActor* Object, TSoftObjectPtr<class UAnimSequenceBase>* AnimSequenceAsset, bool* Valid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "GetEquippedIntroAnimSequenceAsset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetEquippedIntroAnimSequenceAsset", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_GetEquippedIntroAnimSequenceAsset Parms{};
 
@@ -450,10 +400,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::GetEquippedIntroAnimSequenceAsset(c
 
 void Aisland_arrival_cinematic_trigger_bp_C::OnRep_IntroAnimSequenceRefs()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "OnRep_IntroAnimSequenceRefs");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_IntroAnimSequenceRefs", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -464,10 +412,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::OnRep_IntroAnimSequenceRefs()
 
 void Aisland_arrival_cinematic_trigger_bp_C::OnRep_IslandAtmosphereSpawner()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "OnRep_IslandAtmosphereSpawner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_IslandAtmosphereSpawner", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -480,10 +426,8 @@ void Aisland_arrival_cinematic_trigger_bp_C::OnRep_IslandAtmosphereSpawner()
 
 bool Aisland_arrival_cinematic_trigger_bp_C::HasFinishedLoading() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "HasFinishedLoading");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasFinishedLoading", FnName));
 
 	Params::island_arrival_cinematic_trigger_bp_C_HasFinishedLoading Parms{};
 
@@ -498,10 +442,8 @@ bool Aisland_arrival_cinematic_trigger_bp_C::HasFinishedLoading() const
 
 void Aisland_arrival_cinematic_trigger_bp_C::OutputDebugInformation() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_arrival_cinematic_trigger_bp_C", "OutputDebugInformation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OutputDebugInformation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

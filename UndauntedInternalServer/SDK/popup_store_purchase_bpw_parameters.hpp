@@ -11,10 +11,10 @@
 #include "Basic.hpp"
 
 #include "AkAudio_structs.hpp"
-#include "Eui_character_screen_mode_structs.hpp"
 #include "OnlineSubsystemPhoenix_structs.hpp"
 #include "UMG_structs.hpp"
 #include "InputCore_structs.hpp"
+#include "Eui_character_screen_mode_structs.hpp"
 #include "SlateCore_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
@@ -25,7 +25,7 @@ SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function popup_store_purchase_bpw.popup_store_purchase_bpw_C.ExecuteUbergraph_popup_store_purchase_bpw
-// 0x0B80 (0x0B80 - 0x0000)
+// 0x0B70 (0x0B70 - 0x0000)
 struct popup_store_purchase_bpw_C_ExecuteUbergraph_popup_store_purchase_bpw final
 {
 public:
@@ -88,7 +88,7 @@ public:
 	TDelegate<void(Eui_character_screen_mode Previous_Screen)> K2Node_CreateDelegate_OutputDelegate_4; // 0x0258(0x0010)(ZeroConstructor, NoDestructor)
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_2;          // 0x0268(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0280(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x02C0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x02C0(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x02D0(0x0018)()
 	class AArchonInventory*                       CallFunc_GetLocalInventory_LocalInventory;         // 0x02E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonInventory*                       CallFunc_GetLocalInventory_LocalInventory_1;       // 0x02F0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -96,7 +96,7 @@ public:
 	class AArchonInventory*                       CallFunc_GetLocalInventory_LocalInventory_2;       // 0x0300(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_3;          // 0x0308(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x0320(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0360(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0360(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0370(0x0018)()
 	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_2;            // 0x0388(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonPlayerController*                K2Node_DynamicCast_AsArchon_Player_Controller;     // 0x0390(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -142,14 +142,14 @@ public:
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_4;          // 0x04B8(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_2;            // 0x04D0(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_3;            // 0x0510(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x0550(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_3;                          // 0x0560(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x0550(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_3;                          // 0x0560(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_2;                     // 0x0570(0x0018)()
 	class FText                                   CallFunc_Format_ReturnValue_3;                     // 0x0588(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_4;            // 0x05A0(0x0040)(HasGetValueTypeHash)
 	float                                         CallFunc_GetGameTimeInSeconds_ReturnValue;         // 0x05E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5E4[0x4];                                      // 0x05E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_4;                          // 0x05E8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_4;                          // 0x05E8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_4;                     // 0x05F8(0x0018)()
 	bool                                          CallFunc_ShouldRefreshInventory_ReturnValue;       // 0x0610(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_OfferHasEntitlements_ReturnValue;         // 0x0611(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -215,14 +215,14 @@ public:
 	uint8                                         CallFunc_Conv_IntToByte_ReturnValue;               // 0x07E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         CallFunc_GetValidValue_ReturnValue;                // 0x07E9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_7EA[0x6];                                      // 0x07EA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x07F0(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0B28(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_B29[0x3];                                      // 0x0B29(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FVector2D                              K2Node_Select_Default_5;                           // 0x0B2C(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FLinearColor                           CallFunc_GetRarityColour_Linear_Colour;            // 0x0B34(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_B44[0x4];                                      // 0x0B44(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSlateColor                            CallFunc_GetRarityColour_Slate_Colour__UI_;        // 0x0B48(0x0028)()
-	struct FLinearColor                           K2Node_MakeStruct_LinearColor;                     // 0x0B70(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x07F0(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0B18(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_B19[0x3];                                      // 0x0B19(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FVector2D                              K2Node_Select_Default_5;                           // 0x0B1C(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FLinearColor                           CallFunc_GetRarityColour_Linear_Colour;            // 0x0B24(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_B34[0x4];                                      // 0x0B34(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSlateColor                            CallFunc_GetRarityColour_Slate_Colour__UI_;        // 0x0B38(0x0028)()
+	struct FLinearColor                           K2Node_MakeStruct_LinearColor;                     // 0x0B60(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_popup_store_purchase_bpw_C_ExecuteUbergraph_popup_store_purchase_bpw;
 
@@ -384,7 +384,7 @@ public:
 	bool                                          Temp_bool_Variable;                                // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x0019(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1A[0x6];                                       // 0x001A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class Aglobal_telemetry_actor_C*>      CallFunc_GetAllActorsOfClass_OutActors;            // 0x0020(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class Aglobal_telemetry_actor_C*>      CallFunc_GetAllActorsOfClass_OutActors;            // 0x0020(0x0010)(ZeroConstructor, ReferenceParm)
 	float                                         CallFunc_GetGameTimeInSeconds_ReturnValue;         // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_34[0x4];                                       // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class Aglobal_telemetry_actor_C*              CallFunc_Array_Get_Item;                           // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

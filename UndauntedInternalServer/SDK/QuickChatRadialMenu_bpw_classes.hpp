@@ -10,19 +10,19 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "UMG_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass QuickChatRadialMenu_bpw.QuickChatRadialMenu_bpw_C
-// 0x0008 (0x0420 - 0x0418)
+// 0x0008 (0x0418 - 0x0410)
 class UQuickChatRadialMenu_bpw_C final : public UQuickChatRadialMenu
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0418(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0410(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_QuickChatRadialMenu_bpw(int32 EntryPoint);

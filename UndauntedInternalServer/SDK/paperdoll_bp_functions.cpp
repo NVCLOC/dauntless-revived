@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Apaperdoll_bp_C::ExecuteUbergraph_paperdoll_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ExecuteUbergraph_paperdoll_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "paperdoll_bp_C", "ExecuteUbergraph_paperdoll_bp", FuncInfo);
 
 	Params::paperdoll_bp_C_ExecuteUbergraph_paperdoll_bp Parms{};
 
@@ -41,10 +39,8 @@ void Apaperdoll_bp_C::ExecuteUbergraph_paperdoll_bp(int32 EntryPoint)
 
 void Apaperdoll_bp_C::OnBackgroundUpdated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnBackgroundUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBackgroundUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Apaperdoll_bp_C::OnBackgroundUpdated()
 
 void Apaperdoll_bp_C::UnhideFirstTimeOnDelay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "UnhideFirstTimeOnDelay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnhideFirstTimeOnDelay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Apaperdoll_bp_C::UnhideFirstTimeOnDelay()
 
 void Apaperdoll_bp_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::paperdoll_bp_C_ReceiveEndPlay Parms{};
 
@@ -91,10 +83,8 @@ void Apaperdoll_bp_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void Apaperdoll_bp_C::OnHiddenInGame(const bool bIsHidden)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnHiddenInGame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHiddenInGame", FnName));
 
 	Params::paperdoll_bp_C_OnHiddenInGame Parms{};
 
@@ -107,14 +97,12 @@ void Apaperdoll_bp_C::OnHiddenInGame(const bool bIsHidden)
 // Function paperdoll_bp.paperdoll_bp_C.OnAppearanceStringDataUpdated
 // (Event, Protected, HasOutParams, BlueprintEvent)
 // Parameters:
-// const TArray<struct FAppearanceStringData>&StringData                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FAppearanceStringData>&StringData                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Apaperdoll_bp_C::OnAppearanceStringDataUpdated(const TArray<struct FAppearanceStringData>& StringData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnAppearanceStringDataUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAppearanceStringDataUpdated", FnName));
 
 	Params::paperdoll_bp_C_OnAppearanceStringDataUpdated Parms{};
 
@@ -129,10 +117,8 @@ void Apaperdoll_bp_C::OnAppearanceStringDataUpdated(const TArray<struct FAppeara
 
 void Apaperdoll_bp_C::OnScreenContextUpdated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnScreenContextUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenContextUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -143,10 +129,8 @@ void Apaperdoll_bp_C::OnScreenContextUpdated()
 
 void Apaperdoll_bp_C::OnStopPresentationCamera()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnStopPresentationCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStopPresentationCamera", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +143,8 @@ void Apaperdoll_bp_C::OnStopPresentationCamera()
 
 void Apaperdoll_bp_C::OnAnimatePresentationCamera(const float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnAnimatePresentationCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimatePresentationCamera", FnName));
 
 	Params::paperdoll_bp_C_OnAnimatePresentationCamera Parms{};
 
@@ -179,10 +161,8 @@ void Apaperdoll_bp_C::OnAnimatePresentationCamera(const float Duration)
 
 void Apaperdoll_bp_C::OnPresentationStateEnding(const EArchonCharacterPresentation EndingState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnPresentationStateEnding");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPresentationStateEnding", FnName));
 
 	Params::paperdoll_bp_C_OnPresentationStateEnding Parms{};
 
@@ -199,10 +179,8 @@ void Apaperdoll_bp_C::OnPresentationStateEnding(const EArchonCharacterPresentati
 
 void Apaperdoll_bp_C::OnPresentationStateUpdated(const EArchonCharacterPresentation NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnPresentationStateUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPresentationStateUpdated", FnName));
 
 	Params::paperdoll_bp_C_OnPresentationStateUpdated Parms{};
 
@@ -217,10 +195,8 @@ void Apaperdoll_bp_C::OnPresentationStateUpdated(const EArchonCharacterPresentat
 
 void Apaperdoll_bp_C::Update_Beard_Asset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "Update Beard Asset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Beard Asset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -231,10 +207,8 @@ void Apaperdoll_bp_C::Update_Beard_Asset()
 
 void Apaperdoll_bp_C::Update_Hair_Asset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "Update Hair Asset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Hair Asset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -247,10 +221,8 @@ void Apaperdoll_bp_C::Update_Hair_Asset()
 
 void Apaperdoll_bp_C::OnAppearanceUpdated(const struct FArchonAppearanceData& AppearanceData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnAppearanceUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAppearanceUpdated", FnName));
 
 	Params::paperdoll_bp_C_OnAppearanceUpdated Parms{};
 
@@ -265,10 +237,8 @@ void Apaperdoll_bp_C::OnAppearanceUpdated(const struct FArchonAppearanceData& Ap
 
 void Apaperdoll_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -279,10 +249,8 @@ void Apaperdoll_bp_C::ReceiveBeginPlay()
 
 void Apaperdoll_bp_C::OnDelayedEntitlementReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnDelayedEntitlementReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDelayedEntitlementReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -296,10 +264,8 @@ void Apaperdoll_bp_C::OnDelayedEntitlementReady()
 
 void Apaperdoll_bp_C::DisplayEntitlementAfterDelay(const class FString& Entitlement, const float Delay)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "DisplayEntitlementAfterDelay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisplayEntitlementAfterDelay", FnName));
 
 	Params::paperdoll_bp_C_DisplayEntitlementAfterDelay Parms{};
 
@@ -315,10 +281,8 @@ void Apaperdoll_bp_C::DisplayEntitlementAfterDelay(const class FString& Entitlem
 
 void Apaperdoll_bp_C::ClearDelayedItemTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ClearDelayedItemTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearDelayedItemTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -329,10 +293,8 @@ void Apaperdoll_bp_C::ClearDelayedItemTimer()
 
 void Apaperdoll_bp_C::On_Delayed_Item_Ready()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "On Delayed Item Ready");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Delayed Item Ready", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -346,10 +308,8 @@ void Apaperdoll_bp_C::On_Delayed_Item_Ready()
 
 void Apaperdoll_bp_C::DisplayCatalogItemAfterDelay(const class FString& ItemId, const float Delay)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "DisplayCatalogItemAfterDelay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisplayCatalogItemAfterDelay", FnName));
 
 	Params::paperdoll_bp_C_DisplayCatalogItemAfterDelay Parms{};
 
@@ -367,10 +327,8 @@ void Apaperdoll_bp_C::DisplayCatalogItemAfterDelay(const class FString& ItemId, 
 
 void Apaperdoll_bp_C::OnWeaponPartChanged(const TSoftObjectPtr<class USkeletalMesh>& SkeletalMesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnWeaponPartChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWeaponPartChanged", FnName));
 
 	Params::paperdoll_bp_C_OnWeaponPartChanged Parms{};
 
@@ -390,10 +348,8 @@ void Apaperdoll_bp_C::OnWeaponPartChanged(const TSoftObjectPtr<class USkeletalMe
 
 void Apaperdoll_bp_C::OnCraftingItemChanged(EItemGroupType InItemGroupType, ECharacterBodyType InBodyType, const class FString& InItemId, class UObject* ItemObject)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnCraftingItemChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCraftingItemChanged", FnName));
 
 	Params::paperdoll_bp_C_OnCraftingItemChanged Parms{};
 
@@ -411,10 +367,8 @@ void Apaperdoll_bp_C::OnCraftingItemChanged(EItemGroupType InItemGroupType, ECha
 
 void Apaperdoll_bp_C::OnHelmetVisibilityChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnHelmetVisibilityChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHelmetVisibilityChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -428,10 +382,8 @@ void Apaperdoll_bp_C::OnHelmetVisibilityChanged()
 
 void Apaperdoll_bp_C::OnArmourEquippingHiddenStateChange(bool bIsHidden, EArmorType ArmourType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnArmourEquippingHiddenStateChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnArmourEquippingHiddenStateChange", FnName));
 
 	Params::paperdoll_bp_C_OnArmourEquippingHiddenStateChange Parms{};
 
@@ -447,10 +399,8 @@ void Apaperdoll_bp_C::OnArmourEquippingHiddenStateChange(bool bIsHidden, EArmorT
 
 void Apaperdoll_bp_C::Return_Pistols_to_Hips()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "Return Pistols to Hips");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Return Pistols to Hips", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -463,10 +413,8 @@ void Apaperdoll_bp_C::Return_Pistols_to_Hips()
 
 void Apaperdoll_bp_C::ToggleHideWeapon(bool Hide_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ToggleHideWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleHideWeapon", FnName));
 
 	Params::paperdoll_bp_C_ToggleHideWeapon Parms{};
 
@@ -483,10 +431,8 @@ void Apaperdoll_bp_C::ToggleHideWeapon(bool Hide_)
 
 void Apaperdoll_bp_C::OnFlareDismissed(class AActor* FlareActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnFlareDismissed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFlareDismissed", FnName));
 
 	Params::paperdoll_bp_C_OnFlareDismissed Parms{};
 
@@ -506,10 +452,8 @@ void Apaperdoll_bp_C::OnFlareDismissed(class AActor* FlareActor)
 
 void Apaperdoll_bp_C::OnExplodeFlare(TSubclassOf<class UGameplayAbility> FlareAbilityClass, const class FString& FlareItemId, bool bUseThisTransform, const struct FTransform& FlareSpawnTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnExplodeFlare");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExplodeFlare", FnName));
 
 	Params::paperdoll_bp_C_OnExplodeFlare Parms{};
 
@@ -529,10 +473,8 @@ void Apaperdoll_bp_C::OnExplodeFlare(TSubclassOf<class UGameplayAbility> FlareAb
 
 void Apaperdoll_bp_C::OnBannerAdded(class AArchonBanner* AddedBanner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnBannerAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBannerAdded", FnName));
 
 	Params::paperdoll_bp_C_OnBannerAdded Parms{};
 
@@ -550,10 +492,8 @@ void Apaperdoll_bp_C::OnBannerAdded(class AArchonBanner* AddedBanner)
 
 void Apaperdoll_bp_C::OnBannerDismissed(class AArchonBanner* DismissedBanner, const bool bSkipAnimation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnBannerDismissed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBannerDismissed", FnName));
 
 	Params::paperdoll_bp_C_OnBannerDismissed Parms{};
 
@@ -571,10 +511,8 @@ void Apaperdoll_bp_C::OnBannerDismissed(class AArchonBanner* DismissedBanner, co
 
 void Apaperdoll_bp_C::OnBannerPlant(const TSoftObjectPtr<class UAnimSequenceBase>& Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnBannerPlant");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBannerPlant", FnName));
 
 	Params::paperdoll_bp_C_OnBannerPlant Parms{};
 
@@ -591,10 +529,8 @@ void Apaperdoll_bp_C::OnBannerPlant(const TSoftObjectPtr<class UAnimSequenceBase
 
 void Apaperdoll_bp_C::OnPlayEmote(const TSoftObjectPtr<class UAnimSequenceBase>& Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnPlayEmote");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayEmote", FnName));
 
 	Params::paperdoll_bp_C_OnPlayEmote Parms{};
 
@@ -608,14 +544,12 @@ void Apaperdoll_bp_C::OnPlayEmote(const TSoftObjectPtr<class UAnimSequenceBase>&
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    InitialSetup                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// const TArray<struct FAppearanceStringData>&Appearance_Settings                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FAppearanceStringData>&Appearance_Settings                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Apaperdoll_bp_C::GraphUpdateAppearance(bool InitialSetup, const TArray<struct FAppearanceStringData>& Appearance_Settings)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GraphUpdateAppearance");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GraphUpdateAppearance", FnName));
 
 	Params::paperdoll_bp_C_GraphUpdateAppearance Parms{};
 
@@ -633,10 +567,8 @@ void Apaperdoll_bp_C::GraphUpdateAppearance(bool InitialSetup, const TArray<stru
 
 void Apaperdoll_bp_C::SetSkinColourOnArmour(const struct FLinearColor& SkinValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetSkinColourOnArmour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSkinColourOnArmour", FnName));
 
 	Params::paperdoll_bp_C_SetSkinColourOnArmour Parms{};
 
@@ -653,10 +585,8 @@ void Apaperdoll_bp_C::SetSkinColourOnArmour(const struct FLinearColor& SkinValue
 
 void Apaperdoll_bp_C::ToggleHideCustomFunction(bool Hide)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ToggleHideCustomFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleHideCustomFunction", FnName));
 
 	Params::paperdoll_bp_C_ToggleHideCustomFunction Parms{};
 
@@ -675,10 +605,8 @@ void Apaperdoll_bp_C::ToggleHideCustomFunction(bool Hide)
 
 void Apaperdoll_bp_C::SetDPAttachState(Edp_weapon_attach_states_enum AttachState, Edp_weapon_attach_states_enum OverrideAttachState, bool OverrideOnly)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetDPAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDPAttachState", FnName));
 
 	Params::paperdoll_bp_C_SetDPAttachState Parms{};
 
@@ -698,10 +626,8 @@ void Apaperdoll_bp_C::SetDPAttachState(Edp_weapon_attach_states_enum AttachState
 
 void Apaperdoll_bp_C::SetDepthStencil(bool ToggleCustomDepth, int32 SetStencilValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetDepthStencil");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDepthStencil", FnName));
 
 	Params::paperdoll_bp_C_SetDepthStencil Parms{};
 
@@ -719,10 +645,8 @@ void Apaperdoll_bp_C::SetDepthStencil(bool ToggleCustomDepth, int32 SetStencilVa
 
 void Apaperdoll_bp_C::SetIsJumping(bool IsJumping)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetIsJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsJumping", FnName));
 
 	Params::paperdoll_bp_C_SetIsJumping Parms{};
 
@@ -740,10 +664,8 @@ void Apaperdoll_bp_C::SetIsJumping(bool IsJumping)
 
 void Apaperdoll_bp_C::SetJumping(Ejump_type_enum JumpType, bool IsJumping)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetJumping", FnName));
 
 	Params::paperdoll_bp_C_SetJumping Parms{};
 
@@ -761,10 +683,8 @@ void Apaperdoll_bp_C::SetJumping(Ejump_type_enum JumpType, bool IsJumping)
 
 void Apaperdoll_bp_C::SetSprintInput(bool NewValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetSprintInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSprintInput", FnName));
 
 	Params::paperdoll_bp_C_SetSprintInput Parms{};
 
@@ -779,10 +699,8 @@ void Apaperdoll_bp_C::SetSprintInput(bool NewValue)
 
 void Apaperdoll_bp_C::StartCameraFadeIn()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "StartCameraFadeIn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartCameraFadeIn", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -793,10 +711,8 @@ void Apaperdoll_bp_C::StartCameraFadeIn()
 
 void Apaperdoll_bp_C::ResetInputTurnRate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ResetInputTurnRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetInputTurnRate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -809,10 +725,8 @@ void Apaperdoll_bp_C::ResetInputTurnRate()
 
 void Apaperdoll_bp_C::ScaleInputTurnRate(float Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ScaleInputTurnRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScaleInputTurnRate", FnName));
 
 	Params::paperdoll_bp_C_ScaleInputTurnRate Parms{};
 
@@ -831,10 +745,8 @@ void Apaperdoll_bp_C::ScaleInputTurnRate(float Scale)
 
 void Apaperdoll_bp_C::ResyncMovementMode(EMovementMode NewMovement, uint8 NewCustomMovementMode, const struct FTransform& NewTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ResyncMovementMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResyncMovementMode", FnName));
 
 	Params::paperdoll_bp_C_ResyncMovementMode Parms{};
 
@@ -849,18 +761,16 @@ void Apaperdoll_bp_C::ResyncMovementMode(EMovementMode NewMovement, uint8 NewCus
 // Function paperdoll_bp.paperdoll_bp_C.SetPelvisCorrection
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Apaperdoll_bp_C::SetPelvisCorrection(bool enable)
+void Apaperdoll_bp_C::SetPelvisCorrection(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetPelvisCorrection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPelvisCorrection", FnName));
 
 	Params::paperdoll_bp_C_SetPelvisCorrection Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -871,10 +781,8 @@ void Apaperdoll_bp_C::SetPelvisCorrection(bool enable)
 
 void Apaperdoll_bp_C::ServerBleedHitVFXInterface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ServerBleedHitVFXInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerBleedHitVFXInterface", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -885,10 +793,8 @@ void Apaperdoll_bp_C::ServerBleedHitVFXInterface()
 
 void Apaperdoll_bp_C::EndCameraTransitionOut()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "EndCameraTransitionOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndCameraTransitionOut", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -897,18 +803,16 @@ void Apaperdoll_bp_C::EndCameraTransitionOut()
 // Function paperdoll_bp.paperdoll_bp_C.EnableWeatherParticles
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Apaperdoll_bp_C::EnableWeatherParticles(bool enable)
+void Apaperdoll_bp_C::EnableWeatherParticles(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "EnableWeatherParticles");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableWeatherParticles", FnName));
 
 	Params::paperdoll_bp_C_EnableWeatherParticles Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -921,10 +825,8 @@ void Apaperdoll_bp_C::EnableWeatherParticles(bool enable)
 
 void Apaperdoll_bp_C::SetStrafeSpeedMod(float SpeedMod)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetStrafeSpeedMod");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetStrafeSpeedMod", FnName));
 
 	Params::paperdoll_bp_C_SetStrafeSpeedMod Parms{};
 
@@ -941,10 +843,8 @@ void Apaperdoll_bp_C::SetStrafeSpeedMod(float SpeedMod)
 
 void Apaperdoll_bp_C::ClampCamera(bool Clamp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ClampCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClampCamera", FnName));
 
 	Params::paperdoll_bp_C_ClampCamera Parms{};
 
@@ -962,10 +862,8 @@ void Apaperdoll_bp_C::ClampCamera(bool Clamp)
 
 void Apaperdoll_bp_C::StartCameraTransitionBlendOut(class UCurveFloat* TargetCurve, float CameraTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "StartCameraTransitionBlendOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartCameraTransitionBlendOut", FnName));
 
 	Params::paperdoll_bp_C_StartCameraTransitionBlendOut Parms{};
 
@@ -991,10 +889,8 @@ void Apaperdoll_bp_C::StartCameraTransitionBlendOut(class UCurveFloat* TargetCur
 
 void Apaperdoll_bp_C::StartCameraTransition(class UCurveFloat* TargetCurve, const struct FVector& CameraOffsetNoLag, const struct FVector& CameraOffset, const struct FVector& CameraTargetOffset, float CameraArmLengthOffset, float CameraTime, float CameraFOVDelta, float CameraLagSpeed, bool ApplyAsDelta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "StartCameraTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartCameraTransition", FnName));
 
 	Params::paperdoll_bp_C_StartCameraTransition Parms{};
 
@@ -1017,10 +913,8 @@ void Apaperdoll_bp_C::StartCameraTransition(class UCurveFloat* TargetCurve, cons
 
 void Apaperdoll_bp_C::RecoverFromFall()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "RecoverFromFall");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RecoverFromFall", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1033,10 +927,8 @@ void Apaperdoll_bp_C::RecoverFromFall()
 
 void Apaperdoll_bp_C::SetIsInCave(bool IsInCave)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetIsInCave");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsInCave", FnName));
 
 	Params::paperdoll_bp_C_SetIsInCave Parms{};
 
@@ -1053,10 +945,8 @@ void Apaperdoll_bp_C::SetIsInCave(bool IsInCave)
 
 void Apaperdoll_bp_C::SetAutoPlayerAutorunInterface(bool Autorun)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetAutoPlayerAutorunInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAutoPlayerAutorunInterface", FnName));
 
 	Params::paperdoll_bp_C_SetAutoPlayerAutorunInterface Parms{};
 
@@ -1073,10 +963,8 @@ void Apaperdoll_bp_C::SetAutoPlayerAutorunInterface(bool Autorun)
 
 void Apaperdoll_bp_C::SetLookAtEnabled(bool Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetLookAtEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLookAtEnabled", FnName));
 
 	Params::paperdoll_bp_C_SetLookAtEnabled Parms{};
 
@@ -1093,10 +981,8 @@ void Apaperdoll_bp_C::SetLookAtEnabled(bool Enabled)
 
 void Apaperdoll_bp_C::SetLanternGlowIntensity(float emissive_value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetLanternGlowIntensity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLanternGlowIntensity", FnName));
 
 	Params::paperdoll_bp_C_SetLanternGlowIntensity Parms{};
 
@@ -1113,10 +999,8 @@ void Apaperdoll_bp_C::SetLanternGlowIntensity(float emissive_value)
 
 void Apaperdoll_bp_C::SetGenderIdentity(ECharacterGender GenderId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGenderIdentity", FnName));
 
 	Params::paperdoll_bp_C_SetGenderIdentity Parms{};
 
@@ -1133,10 +1017,8 @@ void Apaperdoll_bp_C::SetGenderIdentity(ECharacterGender GenderId)
 
 void Apaperdoll_bp_C::SetAutoPlayerActiveInterface(bool AutoPlayerActive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetAutoPlayerActiveInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAutoPlayerActiveInterface", FnName));
 
 	Params::paperdoll_bp_C_SetAutoPlayerActiveInterface Parms{};
 
@@ -1151,10 +1033,8 @@ void Apaperdoll_bp_C::SetAutoPlayerActiveInterface(bool AutoPlayerActive)
 
 void Apaperdoll_bp_C::TriggerBannerPlantInterface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "TriggerBannerPlantInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerBannerPlantInterface", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1167,10 +1047,8 @@ void Apaperdoll_bp_C::TriggerBannerPlantInterface()
 
 void Apaperdoll_bp_C::TriggerEmoteInterface(int32 EmoteIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "TriggerEmoteInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEmoteInterface", FnName));
 
 	Params::paperdoll_bp_C_TriggerEmoteInterface Parms{};
 
@@ -1187,10 +1065,8 @@ void Apaperdoll_bp_C::TriggerEmoteInterface(int32 EmoteIndex)
 
 void Apaperdoll_bp_C::RotateCameratoTargetInterface(const struct FRotator& TargetRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "RotateCameratoTargetInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotateCameratoTargetInterface", FnName));
 
 	Params::paperdoll_bp_C_RotateCameratoTargetInterface Parms{};
 
@@ -1205,10 +1081,8 @@ void Apaperdoll_bp_C::RotateCameratoTargetInterface(const struct FRotator& Targe
 
 void Apaperdoll_bp_C::HidePlayerMarker()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "HidePlayerMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HidePlayerMarker", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1219,10 +1093,8 @@ void Apaperdoll_bp_C::HidePlayerMarker()
 
 void Apaperdoll_bp_C::ShowPlayerMarker()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ShowPlayerMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowPlayerMarker", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1231,18 +1103,16 @@ void Apaperdoll_bp_C::ShowPlayerMarker()
 // Function paperdoll_bp.paperdoll_bp_C.SetEmoteTurnWarpEnabled
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Apaperdoll_bp_C::SetEmoteTurnWarpEnabled(bool enable)
+void Apaperdoll_bp_C::SetEmoteTurnWarpEnabled(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetEmoteTurnWarpEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmoteTurnWarpEnabled", FnName));
 
 	Params::paperdoll_bp_C_SetEmoteTurnWarpEnabled Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -1253,10 +1123,8 @@ void Apaperdoll_bp_C::SetEmoteTurnWarpEnabled(bool enable)
 
 void Apaperdoll_bp_C::ApplyShouldCheatDeathFromAboutToDie()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ApplyShouldCheatDeathFromAboutToDie");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyShouldCheatDeathFromAboutToDie", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1267,10 +1135,8 @@ void Apaperdoll_bp_C::ApplyShouldCheatDeathFromAboutToDie()
 
 void Apaperdoll_bp_C::ClearWeaponAbilityDamageRowOverride()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ClearWeaponAbilityDamageRowOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearWeaponAbilityDamageRowOverride", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1283,10 +1149,8 @@ void Apaperdoll_bp_C::ClearWeaponAbilityDamageRowOverride()
 
 void Apaperdoll_bp_C::SetWeaponAbilityDamageRowOverride(class FName WeaponAbilityDamageRowOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetWeaponAbilityDamageRowOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWeaponAbilityDamageRowOverride", FnName));
 
 	Params::paperdoll_bp_C_SetWeaponAbilityDamageRowOverride Parms{};
 
@@ -1301,10 +1165,8 @@ void Apaperdoll_bp_C::SetWeaponAbilityDamageRowOverride(class FName WeaponAbilit
 
 void Apaperdoll_bp_C::EnableLocoTransitions()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "EnableLocoTransitions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableLocoTransitions", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1315,10 +1177,8 @@ void Apaperdoll_bp_C::EnableLocoTransitions()
 
 void Apaperdoll_bp_C::DisableLocoTransitions()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "DisableLocoTransitions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableLocoTransitions", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1329,10 +1189,8 @@ void Apaperdoll_bp_C::DisableLocoTransitions()
 
 void Apaperdoll_bp_C::RemoveEmpoweredWeaponEffectsStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "RemoveEmpoweredWeaponEffectsStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveEmpoweredWeaponEffectsStack", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1343,10 +1201,8 @@ void Apaperdoll_bp_C::RemoveEmpoweredWeaponEffectsStack()
 
 void Apaperdoll_bp_C::AddEmpoweredWeaponEffectsStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "AddEmpoweredWeaponEffectsStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddEmpoweredWeaponEffectsStack", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1360,10 +1216,8 @@ void Apaperdoll_bp_C::AddEmpoweredWeaponEffectsStack()
 
 void Apaperdoll_bp_C::SetMontagePauseWindow(float PlayRate, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetMontagePauseWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMontagePauseWindow", FnName));
 
 	Params::paperdoll_bp_C_SetMontagePauseWindow Parms{};
 
@@ -1381,10 +1235,8 @@ void Apaperdoll_bp_C::SetMontagePauseWindow(float PlayRate, float Duration)
 
 void Apaperdoll_bp_C::SetHelmHidingSetting(const class FString& helm_hide_setting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetHelmHidingSetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetHelmHidingSetting", FnName));
 
 	Params::paperdoll_bp_C_SetHelmHidingSetting Parms{};
 
@@ -1401,10 +1253,8 @@ void Apaperdoll_bp_C::SetHelmHidingSetting(const class FString& helm_hide_settin
 
 void Apaperdoll_bp_C::TogglePlayerFade(bool Fade)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "TogglePlayerFade");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TogglePlayerFade", FnName));
 
 	Params::paperdoll_bp_C_TogglePlayerFade Parms{};
 
@@ -1419,10 +1269,8 @@ void Apaperdoll_bp_C::TogglePlayerFade(bool Fade)
 
 void Apaperdoll_bp_C::UpdateHasLoadedInt()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "UpdateHasLoadedInt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHasLoadedInt", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1433,10 +1281,8 @@ void Apaperdoll_bp_C::UpdateHasLoadedInt()
 
 void Apaperdoll_bp_C::StopAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "StopAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopAiming", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1447,10 +1293,8 @@ void Apaperdoll_bp_C::StopAiming()
 
 void Apaperdoll_bp_C::StartAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "StartAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartAiming", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1459,19 +1303,17 @@ void Apaperdoll_bp_C::StartAiming()
 // Function paperdoll_bp.paperdoll_bp_C.SetMaxDesiredLocoState
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // EArchonLocomotionState                  MaxDesiredLocoState                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Apaperdoll_bp_C::SetMaxDesiredLocoState(bool enable, EArchonLocomotionState MaxDesiredLocoState)
+void Apaperdoll_bp_C::SetMaxDesiredLocoState(bool Enable, EArchonLocomotionState MaxDesiredLocoState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetMaxDesiredLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaxDesiredLocoState", FnName));
 
 	Params::paperdoll_bp_C_SetMaxDesiredLocoState Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 	Parms.MaxDesiredLocoState = MaxDesiredLocoState;
 
 	UObject::ProcessEvent(Func, &Parms);
@@ -1485,10 +1327,8 @@ void Apaperdoll_bp_C::SetMaxDesiredLocoState(bool enable, EArchonLocomotionState
 
 void Apaperdoll_bp_C::EnableIKinema(bool EnableIKinema_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "EnableIKinema");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableIKinema", FnName));
 
 	Params::paperdoll_bp_C_EnableIKinema Parms{};
 
@@ -1505,10 +1345,8 @@ void Apaperdoll_bp_C::EnableIKinema(bool EnableIKinema_0)
 
 void Apaperdoll_bp_C::EnterBleedout(float DurationPerBleedoutLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "EnterBleedout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnterBleedout", FnName));
 
 	Params::paperdoll_bp_C_EnterBleedout Parms{};
 
@@ -1525,10 +1363,8 @@ void Apaperdoll_bp_C::EnterBleedout(float DurationPerBleedoutLevel)
 
 void Apaperdoll_bp_C::Set_Dodge_And_Jump_Enable_State(bool Enabled_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "Set Dodge And Jump Enable State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Dodge And Jump Enable State", FnName));
 
 	Params::paperdoll_bp_C_Set_Dodge_And_Jump_Enable_State Parms{};
 
@@ -1548,10 +1384,8 @@ void Apaperdoll_bp_C::Set_Dodge_And_Jump_Enable_State(bool Enabled_)
 
 void Apaperdoll_bp_C::PlayNetworkedMontage(class UAnimMontage* Montage, float ScaleFactor, float PlayRate, class FName Section)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "PlayNetworkedMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayNetworkedMontage", FnName));
 
 	Params::paperdoll_bp_C_PlayNetworkedMontage Parms{};
 
@@ -1571,10 +1405,8 @@ void Apaperdoll_bp_C::PlayNetworkedMontage(class UAnimMontage* Montage, float Sc
 
 void Apaperdoll_bp_C::UpdateTranslateWarpTargetPosition(const struct FVector& Position)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "UpdateTranslateWarpTargetPosition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTranslateWarpTargetPosition", FnName));
 
 	Params::paperdoll_bp_C_UpdateTranslateWarpTargetPosition Parms{};
 
@@ -1591,10 +1423,8 @@ void Apaperdoll_bp_C::UpdateTranslateWarpTargetPosition(const struct FVector& Po
 
 void Apaperdoll_bp_C::SetEarlyOutOfMontage(bool EarlyOutOfMontage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetEarlyOutOfMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEarlyOutOfMontage", FnName));
 
 	Params::paperdoll_bp_C_SetEarlyOutOfMontage Parms{};
 
@@ -1609,10 +1439,8 @@ void Apaperdoll_bp_C::SetEarlyOutOfMontage(bool EarlyOutOfMontage)
 
 void Apaperdoll_bp_C::UpdateHighlightComponents()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "UpdateHighlightComponents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHighlightComponents", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1621,18 +1449,16 @@ void Apaperdoll_bp_C::UpdateHighlightComponents()
 // Function paperdoll_bp.paperdoll_bp_C.DoEmote
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EmoteId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   emoteID                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Apaperdoll_bp_C::DoEmote(int32 EmoteId)
+void Apaperdoll_bp_C::DoEmote(int32 emoteID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "DoEmote");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoEmote", FnName));
 
 	Params::paperdoll_bp_C_DoEmote Parms{};
 
-	Parms.EmoteId = EmoteId;
+	Parms.emoteID = emoteID;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -1645,10 +1471,8 @@ void Apaperdoll_bp_C::DoEmote(int32 EmoteId)
 
 void Apaperdoll_bp_C::SetBodyType(ECharacterBodyType BodyType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetBodyType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBodyType", FnName));
 
 	Params::paperdoll_bp_C_SetBodyType Parms{};
 
@@ -1665,10 +1489,8 @@ void Apaperdoll_bp_C::SetBodyType(ECharacterBodyType BodyType_0)
 
 void Apaperdoll_bp_C::UnregisterInteraction(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "UnregisterInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnregisterInteraction", FnName));
 
 	Params::paperdoll_bp_C_UnregisterInteraction Parms{};
 
@@ -1685,10 +1507,8 @@ void Apaperdoll_bp_C::UnregisterInteraction(class AActor* Actor)
 
 void Apaperdoll_bp_C::RegisterInteraction(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "RegisterInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterInteraction", FnName));
 
 	Params::paperdoll_bp_C_RegisterInteraction Parms{};
 
@@ -1703,10 +1523,8 @@ void Apaperdoll_bp_C::RegisterInteraction(class AActor* Actor)
 
 void Apaperdoll_bp_C::SingleClientNameplateInit()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SingleClientNameplateInit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SingleClientNameplateInit", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1720,10 +1538,8 @@ void Apaperdoll_bp_C::SingleClientNameplateInit()
 
 void Apaperdoll_bp_C::ReviveFromBleedOut(class APawn* RevivingPawn, const struct FGameplayTag& Revive_Tag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ReviveFromBleedOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReviveFromBleedOut", FnName));
 
 	Params::paperdoll_bp_C_ReviveFromBleedOut Parms{};
 
@@ -1737,14 +1553,12 @@ void Apaperdoll_bp_C::ReviveFromBleedOut(class APawn* RevivingPawn, const struct
 // Function paperdoll_bp.paperdoll_bp_C.ApplyStringDataInterface
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FAppearanceStringData>&String_Data                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FAppearanceStringData>&String_Data                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Apaperdoll_bp_C::ApplyStringDataInterface(const TArray<struct FAppearanceStringData>& String_Data)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ApplyStringDataInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyStringDataInterface", FnName));
 
 	Params::paperdoll_bp_C_ApplyStringDataInterface Parms{};
 
@@ -1759,10 +1573,8 @@ void Apaperdoll_bp_C::ApplyStringDataInterface(const TArray<struct FAppearanceSt
 
 void Apaperdoll_bp_C::CallLegalStuck()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "CallLegalStuck");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CallLegalStuck", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1775,10 +1587,8 @@ void Apaperdoll_bp_C::CallLegalStuck()
 
 void Apaperdoll_bp_C::RemoveDebugComponent(class UActorComponent* Comp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "RemoveDebugComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveDebugComponent", FnName));
 
 	Params::paperdoll_bp_C_RemoveDebugComponent Parms{};
 
@@ -1793,10 +1603,8 @@ void Apaperdoll_bp_C::RemoveDebugComponent(class UActorComponent* Comp)
 
 void Apaperdoll_bp_C::ClearLockOnCameraTarget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ClearLockOnCameraTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearLockOnCameraTarget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1809,10 +1617,8 @@ void Apaperdoll_bp_C::ClearLockOnCameraTarget()
 
 void Apaperdoll_bp_C::SetCameraLockOnTargetSocket(class FName TargetSocket)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetCameraLockOnTargetSocket");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCameraLockOnTargetSocket", FnName));
 
 	Params::paperdoll_bp_C_SetCameraLockOnTargetSocket Parms{};
 
@@ -1829,10 +1635,8 @@ void Apaperdoll_bp_C::SetCameraLockOnTargetSocket(class FName TargetSocket)
 
 void Apaperdoll_bp_C::OnLoaded_37DE513F4849804BE4D217B48B27AC50(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnLoaded_37DE513F4849804BE4D217B48B27AC50");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_37DE513F4849804BE4D217B48B27AC50", FnName));
 
 	Params::paperdoll_bp_C_OnLoaded_37DE513F4849804BE4D217B48B27AC50 Parms{};
 
@@ -1849,10 +1653,8 @@ void Apaperdoll_bp_C::OnLoaded_37DE513F4849804BE4D217B48B27AC50(class UObject* L
 
 void Apaperdoll_bp_C::OnLoaded_67329ED64068B1C216FA7BA1547C6C35(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnLoaded_67329ED64068B1C216FA7BA1547C6C35");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_67329ED64068B1C216FA7BA1547C6C35", FnName));
 
 	Params::paperdoll_bp_C_OnLoaded_67329ED64068B1C216FA7BA1547C6C35 Parms{};
 
@@ -1869,10 +1671,8 @@ void Apaperdoll_bp_C::OnLoaded_67329ED64068B1C216FA7BA1547C6C35(class UObject* L
 
 void Apaperdoll_bp_C::OnLoaded_7D7BD53F4D6F76C1ADDC25912B75E872(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnLoaded_7D7BD53F4D6F76C1ADDC25912B75E872");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_7D7BD53F4D6F76C1ADDC25912B75E872", FnName));
 
 	Params::paperdoll_bp_C_OnLoaded_7D7BD53F4D6F76C1ADDC25912B75E872 Parms{};
 
@@ -1889,10 +1689,8 @@ void Apaperdoll_bp_C::OnLoaded_7D7BD53F4D6F76C1ADDC25912B75E872(class UObject* L
 
 void Apaperdoll_bp_C::OnCompleted_326D1768499A4640823201A2C5B10407(class FName NotifyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnCompleted_326D1768499A4640823201A2C5B10407");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCompleted_326D1768499A4640823201A2C5B10407", FnName));
 
 	Params::paperdoll_bp_C_OnCompleted_326D1768499A4640823201A2C5B10407 Parms{};
 
@@ -1909,10 +1707,8 @@ void Apaperdoll_bp_C::OnCompleted_326D1768499A4640823201A2C5B10407(class FName N
 
 void Apaperdoll_bp_C::OnBlendOut_326D1768499A4640823201A2C5B10407(class FName NotifyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnBlendOut_326D1768499A4640823201A2C5B10407");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBlendOut_326D1768499A4640823201A2C5B10407", FnName));
 
 	Params::paperdoll_bp_C_OnBlendOut_326D1768499A4640823201A2C5B10407 Parms{};
 
@@ -1929,10 +1725,8 @@ void Apaperdoll_bp_C::OnBlendOut_326D1768499A4640823201A2C5B10407(class FName No
 
 void Apaperdoll_bp_C::OnInterrupted_326D1768499A4640823201A2C5B10407(class FName NotifyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnInterrupted_326D1768499A4640823201A2C5B10407");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInterrupted_326D1768499A4640823201A2C5B10407", FnName));
 
 	Params::paperdoll_bp_C_OnInterrupted_326D1768499A4640823201A2C5B10407 Parms{};
 
@@ -1949,10 +1743,8 @@ void Apaperdoll_bp_C::OnInterrupted_326D1768499A4640823201A2C5B10407(class FName
 
 void Apaperdoll_bp_C::OnNotifyBegin_326D1768499A4640823201A2C5B10407(class FName NotifyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnNotifyBegin_326D1768499A4640823201A2C5B10407");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNotifyBegin_326D1768499A4640823201A2C5B10407", FnName));
 
 	Params::paperdoll_bp_C_OnNotifyBegin_326D1768499A4640823201A2C5B10407 Parms{};
 
@@ -1969,10 +1761,8 @@ void Apaperdoll_bp_C::OnNotifyBegin_326D1768499A4640823201A2C5B10407(class FName
 
 void Apaperdoll_bp_C::OnNotifyEnd_326D1768499A4640823201A2C5B10407(class FName NotifyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnNotifyEnd_326D1768499A4640823201A2C5B10407");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNotifyEnd_326D1768499A4640823201A2C5B10407", FnName));
 
 	Params::paperdoll_bp_C_OnNotifyEnd_326D1768499A4640823201A2C5B10407 Parms{};
 
@@ -1989,10 +1779,8 @@ void Apaperdoll_bp_C::OnNotifyEnd_326D1768499A4640823201A2C5B10407(class FName N
 
 void Apaperdoll_bp_C::OnLoaded_C23F438F4B4E73CDDD7E32BCD48B2439(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnLoaded_C23F438F4B4E73CDDD7E32BCD48B2439");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_C23F438F4B4E73CDDD7E32BCD48B2439", FnName));
 
 	Params::paperdoll_bp_C_OnLoaded_C23F438F4B4E73CDDD7E32BCD48B2439 Parms{};
 
@@ -2009,10 +1797,8 @@ void Apaperdoll_bp_C::OnLoaded_C23F438F4B4E73CDDD7E32BCD48B2439(class UObject* L
 
 void Apaperdoll_bp_C::OnCompleted_49447AAA452E1E736417DFA39892AF3F(class FName NotifyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnCompleted_49447AAA452E1E736417DFA39892AF3F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCompleted_49447AAA452E1E736417DFA39892AF3F", FnName));
 
 	Params::paperdoll_bp_C_OnCompleted_49447AAA452E1E736417DFA39892AF3F Parms{};
 
@@ -2029,10 +1815,8 @@ void Apaperdoll_bp_C::OnCompleted_49447AAA452E1E736417DFA39892AF3F(class FName N
 
 void Apaperdoll_bp_C::OnBlendOut_49447AAA452E1E736417DFA39892AF3F(class FName NotifyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnBlendOut_49447AAA452E1E736417DFA39892AF3F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBlendOut_49447AAA452E1E736417DFA39892AF3F", FnName));
 
 	Params::paperdoll_bp_C_OnBlendOut_49447AAA452E1E736417DFA39892AF3F Parms{};
 
@@ -2049,10 +1833,8 @@ void Apaperdoll_bp_C::OnBlendOut_49447AAA452E1E736417DFA39892AF3F(class FName No
 
 void Apaperdoll_bp_C::OnInterrupted_49447AAA452E1E736417DFA39892AF3F(class FName NotifyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnInterrupted_49447AAA452E1E736417DFA39892AF3F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInterrupted_49447AAA452E1E736417DFA39892AF3F", FnName));
 
 	Params::paperdoll_bp_C_OnInterrupted_49447AAA452E1E736417DFA39892AF3F Parms{};
 
@@ -2069,10 +1851,8 @@ void Apaperdoll_bp_C::OnInterrupted_49447AAA452E1E736417DFA39892AF3F(class FName
 
 void Apaperdoll_bp_C::OnNotifyBegin_49447AAA452E1E736417DFA39892AF3F(class FName NotifyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnNotifyBegin_49447AAA452E1E736417DFA39892AF3F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNotifyBegin_49447AAA452E1E736417DFA39892AF3F", FnName));
 
 	Params::paperdoll_bp_C_OnNotifyBegin_49447AAA452E1E736417DFA39892AF3F Parms{};
 
@@ -2089,10 +1869,8 @@ void Apaperdoll_bp_C::OnNotifyBegin_49447AAA452E1E736417DFA39892AF3F(class FName
 
 void Apaperdoll_bp_C::OnNotifyEnd_49447AAA452E1E736417DFA39892AF3F(class FName NotifyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnNotifyEnd_49447AAA452E1E736417DFA39892AF3F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNotifyEnd_49447AAA452E1E736417DFA39892AF3F", FnName));
 
 	Params::paperdoll_bp_C_OnNotifyEnd_49447AAA452E1E736417DFA39892AF3F Parms{};
 
@@ -2109,10 +1887,8 @@ void Apaperdoll_bp_C::OnNotifyEnd_49447AAA452E1E736417DFA39892AF3F(class FName N
 
 void Apaperdoll_bp_C::OnLoaded_E607C2334ACF942F2812A7886C9A8921(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnLoaded_E607C2334ACF942F2812A7886C9A8921");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_E607C2334ACF942F2812A7886C9A8921", FnName));
 
 	Params::paperdoll_bp_C_OnLoaded_E607C2334ACF942F2812A7886C9A8921 Parms{};
 
@@ -2129,10 +1905,8 @@ void Apaperdoll_bp_C::OnLoaded_E607C2334ACF942F2812A7886C9A8921(class UObject* L
 
 void Apaperdoll_bp_C::OnLoaded_0BA4ABEC4D2C4699D8910C873AAC9D4D(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnLoaded_0BA4ABEC4D2C4699D8910C873AAC9D4D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_0BA4ABEC4D2C4699D8910C873AAC9D4D", FnName));
 
 	Params::paperdoll_bp_C_OnLoaded_0BA4ABEC4D2C4699D8910C873AAC9D4D Parms{};
 
@@ -2147,10 +1921,8 @@ void Apaperdoll_bp_C::OnLoaded_0BA4ABEC4D2C4699D8910C873AAC9D4D(class UObject* L
 
 void Apaperdoll_bp_C::Presentation_Camera_Transition__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "Presentation Camera Transition__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Presentation Camera Transition__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2161,24 +1933,20 @@ void Apaperdoll_bp_C::Presentation_Camera_Transition__UpdateFunc()
 
 void Apaperdoll_bp_C::Presentation_Camera_Transition__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "Presentation Camera Transition__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Presentation Camera Transition__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function paperdoll_bp.paperdoll_bp_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
 void Apaperdoll_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2189,10 +1957,8 @@ void Apaperdoll_bp_C::UserConstructionScript()
 
 void Apaperdoll_bp_C::Set_Body_Type()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "Set Body Type");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Body Type", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2203,24 +1969,20 @@ void Apaperdoll_bp_C::Set_Body_Type()
 
 void Apaperdoll_bp_C::StopAudioOnSkelMesh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "StopAudioOnSkelMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopAudioOnSkelMesh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function paperdoll_bp.paperdoll_bp_C.ReEquip Gear
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Apaperdoll_bp_C::ReEquip_Gear()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ReEquip Gear");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReEquip Gear", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2233,10 +1995,8 @@ void Apaperdoll_bp_C::ReEquip_Gear()
 
 class UCameraComponent* Apaperdoll_bp_C::GetCamera()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCamera", FnName));
 
 	Params::paperdoll_bp_C_GetCamera Parms{};
 
@@ -2251,10 +2011,8 @@ class UCameraComponent* Apaperdoll_bp_C::GetCamera()
 
 void Apaperdoll_bp_C::UpdatePaperDollBackground()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "UpdatePaperDollBackground");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePaperDollBackground", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2265,10 +2023,8 @@ void Apaperdoll_bp_C::UpdatePaperDollBackground()
 
 void Apaperdoll_bp_C::UpdateCraftingBackground()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "UpdateCraftingBackground");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCraftingBackground", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2284,10 +2040,8 @@ void Apaperdoll_bp_C::UpdateCraftingBackground()
 
 void Apaperdoll_bp_C::Adjust_Crafting_Camera(EItemGroupType ItemGroupType_0, ECharacterBodyType BodyType_0, const class FString& ItemId, class UObject* ItemObject)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "Adjust Crafting Camera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Adjust Crafting Camera", FnName));
 
 	Params::paperdoll_bp_C_Adjust_Crafting_Camera Parms{};
 
@@ -2309,10 +2063,8 @@ void Apaperdoll_bp_C::Adjust_Crafting_Camera(EItemGroupType ItemGroupType_0, ECh
 
 void Apaperdoll_bp_C::SetSpawnerOffsetByType(EItemGroupType ItemGroupType_0, struct FVector* OffsetPosition, struct FRotator* OffsetRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetSpawnerOffsetByType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSpawnerOffsetByType", FnName));
 
 	Params::paperdoll_bp_C_SetSpawnerOffsetByType Parms{};
 
@@ -2338,10 +2090,8 @@ void Apaperdoll_bp_C::SetSpawnerOffsetByType(EItemGroupType ItemGroupType_0, str
 
 void Apaperdoll_bp_C::AdjustCraftingCameraMesh(class USkeletalMesh* Mesh, class UObject* ItemObject, ECharacterBodyType BodyType_0, const class FString& ItemId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "AdjustCraftingCameraMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustCraftingCameraMesh", FnName));
 
 	Params::paperdoll_bp_C_AdjustCraftingCameraMesh Parms{};
 
@@ -2362,10 +2112,8 @@ void Apaperdoll_bp_C::AdjustCraftingCameraMesh(class USkeletalMesh* Mesh, class 
 
 void Apaperdoll_bp_C::Adjust_Crafting_Camera_DOF(class UObject* TargetObject, EItemGroupType ItemGroupType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "Adjust Crafting Camera DOF");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Adjust Crafting Camera DOF", FnName));
 
 	Params::paperdoll_bp_C_Adjust_Crafting_Camera_DOF Parms{};
 
@@ -2383,10 +2131,8 @@ void Apaperdoll_bp_C::Adjust_Crafting_Camera_DOF(class UObject* TargetObject, EI
 
 void Apaperdoll_bp_C::GetFlareLocation(struct FTransform* Transform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetFlareLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFlareLocation", FnName));
 
 	Params::paperdoll_bp_C_GetFlareLocation Parms{};
 
@@ -2402,10 +2148,8 @@ void Apaperdoll_bp_C::GetFlareLocation(struct FTransform* Transform)
 
 void Apaperdoll_bp_C::UpdatePedestal()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "UpdatePedestal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePedestal", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2414,7 +2158,7 @@ void Apaperdoll_bp_C::UpdatePedestal()
 // Function paperdoll_bp.paperdoll_bp_C.HideSkinUnderArmor
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UTexture2D*                       CutMask                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // EArmorType                              ArmourType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Aarmour_part_base_bp_C*           ArmourPart                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -2423,10 +2167,8 @@ void Apaperdoll_bp_C::UpdatePedestal()
 
 void Apaperdoll_bp_C::HideSkinUnderArmor(TArray<class UMaterialInstanceDynamic*>& SkinDynamicMats, class UTexture2D* CutMask, EArmorType ArmourType, class Aarmour_part_base_bp_C* ArmourPart, class USkeletalMesh* SkinMesh, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "HideSkinUnderArmor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideSkinUnderArmor", FnName));
 
 	Params::paperdoll_bp_C_HideSkinUnderArmor Parms{};
 
@@ -2453,10 +2195,8 @@ void Apaperdoll_bp_C::HideSkinUnderArmor(TArray<class UMaterialInstanceDynamic*>
 
 void Apaperdoll_bp_C::GetMorphTargetDriver(class USkeletalMeshComponent** MorphTargetOwner, class USkeletalMeshComponent** AnimInstanceOwner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetMorphTargetDriver");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMorphTargetDriver", FnName));
 
 	Params::paperdoll_bp_C_GetMorphTargetDriver Parms{};
 
@@ -2477,10 +2217,8 @@ void Apaperdoll_bp_C::GetMorphTargetDriver(class USkeletalMeshComponent** MorphT
 
 void Apaperdoll_bp_C::GetOwnedWeapon(class AArchonWeapon** Weapon_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetOwnedWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetOwnedWeapon", FnName));
 
 	Params::paperdoll_bp_C_GetOwnedWeapon Parms{};
 
@@ -2499,10 +2237,8 @@ void Apaperdoll_bp_C::GetOwnedWeapon(class AArchonWeapon** Weapon_0)
 
 void Apaperdoll_bp_C::GetDPAttachState(Edp_weapon_attach_states_enum* AttachState, Edp_weapon_attach_states_enum* OverrideAttachState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetDPAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDPAttachState", FnName));
 
 	Params::paperdoll_bp_C_GetDPAttachState Parms{};
 
@@ -2523,10 +2259,8 @@ void Apaperdoll_bp_C::GetDPAttachState(Edp_weapon_attach_states_enum* AttachStat
 
 void Apaperdoll_bp_C::IsIkinemaEnabled(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsIkinemaEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsIkinemaEnabled", FnName));
 
 	Params::paperdoll_bp_C_IsIkinemaEnabled Parms{};
 
@@ -2544,10 +2278,8 @@ void Apaperdoll_bp_C::IsIkinemaEnabled(bool* Return)
 
 void Apaperdoll_bp_C::CanMove(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "CanMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanMove", FnName));
 
 	Params::paperdoll_bp_C_CanMove Parms{};
 
@@ -2565,10 +2297,8 @@ void Apaperdoll_bp_C::CanMove(bool* Return)
 
 void Apaperdoll_bp_C::GetDesiredLocomotionState(EArchonLocomotionState* DesiredLocomotionState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetDesiredLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDesiredLocomotionState", FnName));
 
 	Params::paperdoll_bp_C_GetDesiredLocomotionState Parms{};
 
@@ -2586,10 +2316,8 @@ void Apaperdoll_bp_C::GetDesiredLocomotionState(EArchonLocomotionState* DesiredL
 
 void Apaperdoll_bp_C::GetJumpType(Ejump_type_enum* JumpType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetJumpType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetJumpType", FnName));
 
 	Params::paperdoll_bp_C_GetJumpType Parms{};
 
@@ -2607,10 +2335,8 @@ void Apaperdoll_bp_C::GetJumpType(Ejump_type_enum* JumpType)
 
 void Apaperdoll_bp_C::IsInEdgeRecovery(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsInEdgeRecovery");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInEdgeRecovery", FnName));
 
 	Params::paperdoll_bp_C_IsInEdgeRecovery Parms{};
 
@@ -2628,10 +2354,8 @@ void Apaperdoll_bp_C::IsInEdgeRecovery(bool* Return)
 
 void Apaperdoll_bp_C::IsStrafing(bool* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsStrafing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsStrafing", FnName));
 
 	Params::paperdoll_bp_C_IsStrafing Parms{};
 
@@ -2649,10 +2373,8 @@ void Apaperdoll_bp_C::IsStrafing(bool* NewParam)
 
 void Apaperdoll_bp_C::IsVentJumping(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsVentJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsVentJumping", FnName));
 
 	Params::paperdoll_bp_C_IsVentJumping Parms{};
 
@@ -2670,10 +2392,8 @@ void Apaperdoll_bp_C::IsVentJumping(bool* Return)
 
 void Apaperdoll_bp_C::IsAPlayerCharacter(bool* IsAPlayerCharacter_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsAPlayerCharacter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsAPlayerCharacter", FnName));
 
 	Params::paperdoll_bp_C_IsAPlayerCharacter Parms{};
 
@@ -2691,10 +2411,8 @@ void Apaperdoll_bp_C::IsAPlayerCharacter(bool* IsAPlayerCharacter_0)
 
 void Apaperdoll_bp_C::GetIsInCave(bool* IsInCave)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsInCave");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInCave", FnName));
 
 	Params::paperdoll_bp_C_GetIsInCave Parms{};
 
@@ -2712,10 +2430,8 @@ void Apaperdoll_bp_C::GetIsInCave(bool* IsInCave)
 
 void Apaperdoll_bp_C::GetIsDodgingInterface(bool* IsDodging)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsDodgingInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsDodgingInterface", FnName));
 
 	Params::paperdoll_bp_C_GetIsDodgingInterface Parms{};
 
@@ -2733,10 +2449,8 @@ void Apaperdoll_bp_C::GetIsDodgingInterface(bool* IsDodging)
 
 void Apaperdoll_bp_C::GetIsAttackingInterface(bool* IsAttacking)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsAttackingInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsAttackingInterface", FnName));
 
 	Params::paperdoll_bp_C_GetIsAttackingInterface Parms{};
 
@@ -2754,10 +2468,8 @@ void Apaperdoll_bp_C::GetIsAttackingInterface(bool* IsAttacking)
 
 void Apaperdoll_bp_C::GetCurrentLocomotionState(EArchonLocomotionState* State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetCurrentLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentLocomotionState", FnName));
 
 	Params::paperdoll_bp_C_GetCurrentLocomotionState Parms{};
 
@@ -2775,10 +2487,8 @@ void Apaperdoll_bp_C::GetCurrentLocomotionState(EArchonLocomotionState* State)
 
 void Apaperdoll_bp_C::GetHairColour(struct FLinearColor* hair_colour)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetHairColour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHairColour", FnName));
 
 	Params::paperdoll_bp_C_GetHairColour Parms{};
 
@@ -2796,10 +2506,8 @@ void Apaperdoll_bp_C::GetHairColour(struct FLinearColor* hair_colour)
 
 bool Apaperdoll_bp_C::CanPerformEmote()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "CanPerformEmote");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanPerformEmote", FnName));
 
 	Params::paperdoll_bp_C_CanPerformEmote Parms{};
 
@@ -2816,10 +2524,8 @@ bool Apaperdoll_bp_C::CanPerformEmote()
 
 void Apaperdoll_bp_C::GetIsLocalPlayerAudioEnabled(bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsLocalPlayerAudioEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsLocalPlayerAudioEnabled", FnName));
 
 	Params::paperdoll_bp_C_GetIsLocalPlayerAudioEnabled Parms{};
 
@@ -2831,16 +2537,14 @@ void Apaperdoll_bp_C::GetIsLocalPlayerAudioEnabled(bool* Out)
 
 
 // Function paperdoll_bp.paperdoll_bp_C.GetWeaponMaterials
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, ZeroConstructor)
 
 void Apaperdoll_bp_C::GetWeaponMaterials(TArray<class UMaterialInstanceDynamic*>* MaterialInstances)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetWeaponMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponMaterials", FnName));
 
 	Params::paperdoll_bp_C_GetWeaponMaterials Parms{};
 
@@ -2852,16 +2556,14 @@ void Apaperdoll_bp_C::GetWeaponMaterials(TArray<class UMaterialInstanceDynamic*>
 
 
 // Function paperdoll_bp.paperdoll_bp_C.GetBodyMaterials
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, ZeroConstructor)
 
 void Apaperdoll_bp_C::GetBodyMaterials(TArray<class UMaterialInstanceDynamic*>* MaterialInstances)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetBodyMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBodyMaterials", FnName));
 
 	Params::paperdoll_bp_C_GetBodyMaterials Parms{};
 
@@ -2879,10 +2581,8 @@ void Apaperdoll_bp_C::GetBodyMaterials(TArray<class UMaterialInstanceDynamic*>* 
 
 void Apaperdoll_bp_C::ResetMaxFallTimer(bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ResetMaxFallTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetMaxFallTimer", FnName));
 
 	Params::paperdoll_bp_C_ResetMaxFallTimer Parms{};
 
@@ -2900,10 +2600,8 @@ void Apaperdoll_bp_C::ResetMaxFallTimer(bool* Out)
 
 void Apaperdoll_bp_C::GetIsSprinting(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsSprinting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsSprinting", FnName));
 
 	Params::paperdoll_bp_C_GetIsSprinting Parms{};
 
@@ -2921,10 +2619,8 @@ void Apaperdoll_bp_C::GetIsSprinting(bool* Return)
 
 void Apaperdoll_bp_C::GetNumPlayersReviving(int32* NumPlayers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetNumPlayersReviving");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumPlayersReviving", FnName));
 
 	Params::paperdoll_bp_C_GetNumPlayersReviving Parms{};
 
@@ -2942,10 +2638,8 @@ void Apaperdoll_bp_C::GetNumPlayersReviving(int32* NumPlayers)
 
 void Apaperdoll_bp_C::IsHelmVisible(bool* Visible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsHelmVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsHelmVisible", FnName));
 
 	Params::paperdoll_bp_C_IsHelmVisible Parms{};
 
@@ -2963,10 +2657,8 @@ void Apaperdoll_bp_C::IsHelmVisible(bool* Visible)
 
 void Apaperdoll_bp_C::GetFacialHairSlotComponent(class USkeletalMeshComponent** Facial_Hair_Slot)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetFacialHairSlotComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFacialHairSlotComponent", FnName));
 
 	Params::paperdoll_bp_C_GetFacialHairSlotComponent Parms{};
 
@@ -2984,10 +2676,8 @@ void Apaperdoll_bp_C::GetFacialHairSlotComponent(class USkeletalMeshComponent** 
 
 void Apaperdoll_bp_C::GetWeaponAbilityDamageRowOverride(class FName* WeaponAbilityDamageRowOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetWeaponAbilityDamageRowOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponAbilityDamageRowOverride", FnName));
 
 	Params::paperdoll_bp_C_GetWeaponAbilityDamageRowOverride Parms{};
 
@@ -3005,10 +2695,8 @@ void Apaperdoll_bp_C::GetWeaponAbilityDamageRowOverride(class FName* WeaponAbili
 
 void Apaperdoll_bp_C::IsInLobby(bool* IsInLobby_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsInLobby");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInLobby", FnName));
 
 	Params::paperdoll_bp_C_IsInLobby Parms{};
 
@@ -3026,10 +2714,8 @@ void Apaperdoll_bp_C::IsInLobby(bool* IsInLobby_0)
 
 void Apaperdoll_bp_C::IsInCity(bool* IsInCity_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsInCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInCity", FnName));
 
 	Params::paperdoll_bp_C_IsInCity Parms{};
 
@@ -3047,10 +2733,8 @@ void Apaperdoll_bp_C::IsInCity(bool* IsInCity_0)
 
 void Apaperdoll_bp_C::GetLastDamagedMonsterPart(class UMonsterPartComponent** MonsterPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetLastDamagedMonsterPart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLastDamagedMonsterPart", FnName));
 
 	Params::paperdoll_bp_C_GetLastDamagedMonsterPart Parms{};
 
@@ -3068,10 +2752,8 @@ void Apaperdoll_bp_C::GetLastDamagedMonsterPart(class UMonsterPartComponent** Mo
 
 void Apaperdoll_bp_C::GetLastDamagedActor(class AActor** LastDamagedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetLastDamagedActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLastDamagedActor", FnName));
 
 	Params::paperdoll_bp_C_GetLastDamagedActor Parms{};
 
@@ -3089,10 +2771,8 @@ void Apaperdoll_bp_C::GetLastDamagedActor(class AActor** LastDamagedActor)
 
 void Apaperdoll_bp_C::GetHelmHidingSetting(class FString* Helm_Hiding)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetHelmHidingSetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHelmHidingSetting", FnName));
 
 	Params::paperdoll_bp_C_GetHelmHidingSetting Parms{};
 
@@ -3110,10 +2790,8 @@ void Apaperdoll_bp_C::GetHelmHidingSetting(class FString* Helm_Hiding)
 
 void Apaperdoll_bp_C::GetSprintInputValue(bool* Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetSprintInputValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSprintInputValue", FnName));
 
 	Params::paperdoll_bp_C_GetSprintInputValue Parms{};
 
@@ -3132,10 +2810,8 @@ void Apaperdoll_bp_C::GetSprintInputValue(bool* Value)
 
 void Apaperdoll_bp_C::PlayerStateMeetsRequirements(const struct Fplayer_requirements_str& PlayerRequirements, bool* PassesRequirements)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "PlayerStateMeetsRequirements");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerStateMeetsRequirements", FnName));
 
 	Params::paperdoll_bp_C_PlayerStateMeetsRequirements Parms{};
 
@@ -3155,10 +2831,8 @@ void Apaperdoll_bp_C::PlayerStateMeetsRequirements(const struct Fplayer_requirem
 
 void Apaperdoll_bp_C::GetPonytailComponent(class USkeletalMeshComponent** ponytail)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetPonytailComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPonytailComponent", FnName));
 
 	Params::paperdoll_bp_C_GetPonytailComponent Parms{};
 
@@ -3176,10 +2850,8 @@ void Apaperdoll_bp_C::GetPonytailComponent(class USkeletalMeshComponent** ponyta
 
 void Apaperdoll_bp_C::IsBannerEnabled(bool* IsEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsBannerEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsBannerEnabled", FnName));
 
 	Params::paperdoll_bp_C_IsBannerEnabled Parms{};
 
@@ -3197,10 +2869,8 @@ void Apaperdoll_bp_C::IsBannerEnabled(bool* IsEnabled)
 
 void Apaperdoll_bp_C::GetLoadout(class AArchonLoadout** LOADOUT)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetLoadout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLoadout", FnName));
 
 	Params::paperdoll_bp_C_GetLoadout Parms{};
 
@@ -3219,10 +2889,8 @@ void Apaperdoll_bp_C::GetLoadout(class AArchonLoadout** LOADOUT)
 
 void Apaperdoll_bp_C::SetCinematicState(ECinematicPlayerState CinematicState, ECinematicPlayerState* CinematicStte)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCinematicState", FnName));
 
 	Params::paperdoll_bp_C_SetCinematicState Parms{};
 
@@ -3242,10 +2910,8 @@ void Apaperdoll_bp_C::SetCinematicState(ECinematicPlayerState CinematicState, EC
 
 void Apaperdoll_bp_C::GetCinematicState(ECinematicPlayerState* State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCinematicState", FnName));
 
 	Params::paperdoll_bp_C_GetCinematicState Parms{};
 
@@ -3263,10 +2929,8 @@ void Apaperdoll_bp_C::GetCinematicState(ECinematicPlayerState* State)
 
 void Apaperdoll_bp_C::GetCombatComponent(class UArchonCombatComponent** CombatComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetCombatComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCombatComponent", FnName));
 
 	Params::paperdoll_bp_C_GetCombatComponent Parms{};
 
@@ -3284,10 +2948,8 @@ void Apaperdoll_bp_C::GetCombatComponent(class UArchonCombatComponent** CombatCo
 
 void Apaperdoll_bp_C::IsInteracting(bool* Interacting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsInteracting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInteracting", FnName));
 
 	Params::paperdoll_bp_C_IsInteracting Parms{};
 
@@ -3299,16 +2961,14 @@ void Apaperdoll_bp_C::IsInteracting(bool* Interacting)
 
 
 // Function paperdoll_bp.paperdoll_bp_C.GetDynamicMaterials
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*DynamicMaterials                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*DynamicMaterials                                       (Parm, OutParm, ZeroConstructor)
 
 void Apaperdoll_bp_C::GetDynamicMaterials(TArray<class UMaterialInstanceDynamic*>* DynamicMaterials)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetDynamicMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDynamicMaterials", FnName));
 
 	Params::paperdoll_bp_C_GetDynamicMaterials Parms{};
 
@@ -3326,10 +2986,8 @@ void Apaperdoll_bp_C::GetDynamicMaterials(TArray<class UMaterialInstanceDynamic*
 
 void Apaperdoll_bp_C::GetBleedoutLevel(int32* Level)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetBleedoutLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedoutLevel", FnName));
 
 	Params::paperdoll_bp_C_GetBleedoutLevel Parms{};
 
@@ -3347,10 +3005,8 @@ void Apaperdoll_bp_C::GetBleedoutLevel(int32* Level)
 
 void Apaperdoll_bp_C::GetAbilitySystemComponent(class UAbilitySystemComponent** AbilitySystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetAbilitySystemComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAbilitySystemComponent", FnName));
 
 	Params::paperdoll_bp_C_GetAbilitySystemComponent Parms{};
 
@@ -3369,10 +3025,8 @@ void Apaperdoll_bp_C::GetAbilitySystemComponent(class UAbilitySystemComponent** 
 
 void Apaperdoll_bp_C::SetCollisionWithDestructible(bool Enabled, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetCollisionWithDestructible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCollisionWithDestructible", FnName));
 
 	Params::paperdoll_bp_C_SetCollisionWithDestructible Parms{};
 
@@ -3392,10 +3046,8 @@ void Apaperdoll_bp_C::SetCollisionWithDestructible(bool Enabled, bool* Return)
 
 void Apaperdoll_bp_C::GetHeadSlotComponent_(class USkeletalMeshComponent** Head_Slot_Component)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetHeadSlotComponent ");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHeadSlotComponent ", FnName));
 
 	Params::paperdoll_bp_C_GetHeadSlotComponent_ Parms{};
 
@@ -3413,10 +3065,8 @@ void Apaperdoll_bp_C::GetHeadSlotComponent_(class USkeletalMeshComponent** Head_
 
 void Apaperdoll_bp_C::GetLantern(class AArchonLantern** Lantern_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetLantern");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLantern", FnName));
 
 	Params::paperdoll_bp_C_GetLantern Parms{};
 
@@ -3434,10 +3084,8 @@ void Apaperdoll_bp_C::GetLantern(class AArchonLantern** Lantern_0)
 
 void Apaperdoll_bp_C::GetHairSlotComponent(class USkeletalMeshComponent** HairSlotComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetHairSlotComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHairSlotComponent", FnName));
 
 	Params::paperdoll_bp_C_GetHairSlotComponent Parms{};
 
@@ -3455,10 +3103,8 @@ void Apaperdoll_bp_C::GetHairSlotComponent(class USkeletalMeshComponent** HairSl
 
 void Apaperdoll_bp_C::GetBodyType(ECharacterBodyType* BodyType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetBodyType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBodyType", FnName));
 
 	Params::paperdoll_bp_C_GetBodyType Parms{};
 
@@ -3470,16 +3116,14 @@ void Apaperdoll_bp_C::GetBodyType(ECharacterBodyType* BodyType_0)
 
 
 // Function paperdoll_bp.paperdoll_bp_C.GetWeaponMesh
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class USkeletalMeshComponent*>*  Mesh                                                   (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class USkeletalMeshComponent*>*  Mesh                                                   (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Apaperdoll_bp_C::GetWeaponMesh(TArray<class USkeletalMeshComponent*>* Mesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetWeaponMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponMesh", FnName));
 
 	Params::paperdoll_bp_C_GetWeaponMesh Parms{};
 
@@ -3497,10 +3141,8 @@ void Apaperdoll_bp_C::GetWeaponMesh(TArray<class USkeletalMeshComponent*>* Mesh)
 
 void Apaperdoll_bp_C::GetSkeletalMeshComponent(class USkeletalMeshComponent** SkeletalMeshComp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetSkeletalMeshComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSkeletalMeshComponent", FnName));
 
 	Params::paperdoll_bp_C_GetSkeletalMeshComponent Parms{};
 
@@ -3518,10 +3160,8 @@ void Apaperdoll_bp_C::GetSkeletalMeshComponent(class USkeletalMeshComponent** Sk
 
 void Apaperdoll_bp_C::GetFollowCamera(class UCameraComponent** FollowCamera)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetFollowCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFollowCamera", FnName));
 
 	Params::paperdoll_bp_C_GetFollowCamera Parms{};
 
@@ -3539,10 +3179,8 @@ void Apaperdoll_bp_C::GetFollowCamera(class UCameraComponent** FollowCamera)
 
 void Apaperdoll_bp_C::GetIsDying(bool* IsDying)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsDying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsDying", FnName));
 
 	Params::paperdoll_bp_C_GetIsDying Parms{};
 
@@ -3560,10 +3198,8 @@ void Apaperdoll_bp_C::GetIsDying(bool* IsDying)
 
 void Apaperdoll_bp_C::GetBleedOutState(bool* BleedoutState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetBleedOutState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedOutState", FnName));
 
 	Params::paperdoll_bp_C_GetBleedOutState Parms{};
 
@@ -3581,10 +3217,8 @@ void Apaperdoll_bp_C::GetBleedOutState(bool* BleedoutState)
 
 void Apaperdoll_bp_C::GetReviveHealthThreshold(float* ReviveHealthThreshold)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetReviveHealthThreshold");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetReviveHealthThreshold", FnName));
 
 	Params::paperdoll_bp_C_GetReviveHealthThreshold Parms{};
 
@@ -3602,10 +3236,8 @@ void Apaperdoll_bp_C::GetReviveHealthThreshold(float* ReviveHealthThreshold)
 
 void Apaperdoll_bp_C::GetCurrentHealth(float* CurrentHealth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetCurrentHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentHealth", FnName));
 
 	Params::paperdoll_bp_C_GetCurrentHealth Parms{};
 
@@ -3623,10 +3255,8 @@ void Apaperdoll_bp_C::GetCurrentHealth(float* CurrentHealth)
 
 void Apaperdoll_bp_C::GetNamePlate(class UWidgetComponent** Nameplate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetNamePlate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNamePlate", FnName));
 
 	Params::paperdoll_bp_C_GetNamePlate Parms{};
 
@@ -3644,10 +3274,8 @@ void Apaperdoll_bp_C::GetNamePlate(class UWidgetComponent** Nameplate)
 
 void Apaperdoll_bp_C::GetBleedOutTimer(struct FTimerHandle* BleedOutTImer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetBleedOutTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedOutTimer", FnName));
 
 	Params::paperdoll_bp_C_GetBleedOutTimer Parms{};
 
@@ -3661,14 +3289,12 @@ void Apaperdoll_bp_C::GetBleedOutTimer(struct FTimerHandle* BleedOutTImer)
 // Function paperdoll_bp.paperdoll_bp_C.GatherStringDataInterface
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FAppearanceStringData>*   AssetData                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FAppearanceStringData>*   AssetData                                              (Parm, OutParm, ZeroConstructor)
 
 void Apaperdoll_bp_C::GatherStringDataInterface(TArray<struct FAppearanceStringData>* AssetData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GatherStringDataInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GatherStringDataInterface", FnName));
 
 	Params::paperdoll_bp_C_GatherStringDataInterface Parms{};
 
@@ -3686,10 +3312,8 @@ void Apaperdoll_bp_C::GatherStringDataInterface(TArray<struct FAppearanceStringD
 
 void Apaperdoll_bp_C::GetClientUsedMouse(bool* ClientUsedMouse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetClientUsedMouse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClientUsedMouse", FnName));
 
 	Params::paperdoll_bp_C_GetClientUsedMouse Parms{};
 
@@ -3707,10 +3331,8 @@ void Apaperdoll_bp_C::GetClientUsedMouse(bool* ClientUsedMouse)
 
 void Apaperdoll_bp_C::GetClientUsedGamePad(bool* ClientUsedGamePad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetClientUsedGamePad");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClientUsedGamePad", FnName));
 
 	Params::paperdoll_bp_C_GetClientUsedGamePad Parms{};
 
@@ -3729,10 +3351,8 @@ void Apaperdoll_bp_C::GetClientUsedGamePad(bool* ClientUsedGamePad)
 
 void Apaperdoll_bp_C::GetPlayerStats(float* Current_Health, float* Current_Stamina)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetPlayerStats");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerStats", FnName));
 
 	Params::paperdoll_bp_C_GetPlayerStats Parms{};
 
@@ -3753,10 +3373,8 @@ void Apaperdoll_bp_C::GetPlayerStats(float* Current_Health, float* Current_Stami
 
 void Apaperdoll_bp_C::GetIsSheathed(bool* Weapon_Sheathed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsSheathed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsSheathed", FnName));
 
 	Params::paperdoll_bp_C_GetIsSheathed Parms{};
 
@@ -3774,10 +3392,8 @@ void Apaperdoll_bp_C::GetIsSheathed(bool* Weapon_Sheathed)
 
 void Apaperdoll_bp_C::GetIsInStaminaThresholdRecoveryPeriod(bool* Is_in_stamina_threshold_recovery_period_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsInStaminaThresholdRecoveryPeriod");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInStaminaThresholdRecoveryPeriod", FnName));
 
 	Params::paperdoll_bp_C_GetIsInStaminaThresholdRecoveryPeriod Parms{};
 
@@ -3795,10 +3411,8 @@ void Apaperdoll_bp_C::GetIsInStaminaThresholdRecoveryPeriod(bool* Is_in_stamina_
 
 void Apaperdoll_bp_C::GetIsInSlowChargeState(bool* Is_slow_charging_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsInSlowChargeState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInSlowChargeState", FnName));
 
 	Params::paperdoll_bp_C_GetIsInSlowChargeState Parms{};
 
@@ -3816,10 +3430,8 @@ void Apaperdoll_bp_C::GetIsInSlowChargeState(bool* Is_slow_charging_)
 
 void Apaperdoll_bp_C::GetIsFalling(bool* Is_Falling_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsFalling");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsFalling", FnName));
 
 	Params::paperdoll_bp_C_GetIsFalling Parms{};
 
@@ -3837,10 +3449,8 @@ void Apaperdoll_bp_C::GetIsFalling(bool* Is_Falling_)
 
 void Apaperdoll_bp_C::OnGameModeStartEvent(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "OnGameModeStartEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameModeStartEvent", FnName));
 
 	Params::paperdoll_bp_C_OnGameModeStartEvent Parms{};
 
@@ -3861,10 +3471,8 @@ void Apaperdoll_bp_C::OnGameModeStartEvent(bool* Success)
 
 void Apaperdoll_bp_C::ConsumeStamina(float StaminaCost, EConsumeStaminaReason Reason, bool RestrictedByStaminaAmount_, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ConsumeStamina");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConsumeStamina", FnName));
 
 	Params::paperdoll_bp_C_ConsumeStamina Parms{};
 
@@ -3886,10 +3494,8 @@ void Apaperdoll_bp_C::ConsumeStamina(float StaminaCost, EConsumeStaminaReason Re
 
 void Apaperdoll_bp_C::GetIsJumping(bool* Is_Jumping_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsJumping", FnName));
 
 	Params::paperdoll_bp_C_GetIsJumping Parms{};
 
@@ -3907,10 +3513,8 @@ void Apaperdoll_bp_C::GetIsJumping(bool* Is_Jumping_)
 
 void Apaperdoll_bp_C::GetIsValidSprintAttempt(bool* Valid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetIsValidSprintAttempt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsValidSprintAttempt", FnName));
 
 	Params::paperdoll_bp_C_GetIsValidSprintAttempt Parms{};
 
@@ -3928,10 +3532,8 @@ void Apaperdoll_bp_C::GetIsValidSprintAttempt(bool* Valid)
 
 void Apaperdoll_bp_C::GetPlayerStates(struct Fplayer_states_struct* States)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetPlayerStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerStates", FnName));
 
 	Params::paperdoll_bp_C_GetPlayerStates Parms{};
 
@@ -3943,16 +3545,14 @@ void Apaperdoll_bp_C::GetPlayerStates(struct Fplayer_states_struct* States)
 
 
 // Function paperdoll_bp.paperdoll_bp_C.GetPlayerSkinMaterials
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*PlayerSkinMaterials                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*PlayerSkinMaterials                                    (Parm, OutParm, ZeroConstructor)
 
 void Apaperdoll_bp_C::GetPlayerSkinMaterials(TArray<class UMaterialInstanceDynamic*>* PlayerSkinMaterials)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetPlayerSkinMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerSkinMaterials", FnName));
 
 	Params::paperdoll_bp_C_GetPlayerSkinMaterials Parms{};
 
@@ -3970,10 +3570,8 @@ void Apaperdoll_bp_C::GetPlayerSkinMaterials(TArray<class UMaterialInstanceDynam
 
 void Apaperdoll_bp_C::GetPelvisCorrection(bool* Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetPelvisCorrection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPelvisCorrection", FnName));
 
 	Params::paperdoll_bp_C_GetPelvisCorrection Parms{};
 
@@ -3992,10 +3590,8 @@ void Apaperdoll_bp_C::GetPelvisCorrection(bool* Enabled)
 
 void Apaperdoll_bp_C::SetCollisionWithAMonster(bool Enabled, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "SetCollisionWithAMonster");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCollisionWithAMonster", FnName));
 
 	Params::paperdoll_bp_C_SetCollisionWithAMonster Parms{};
 
@@ -4015,10 +3611,8 @@ void Apaperdoll_bp_C::SetCollisionWithAMonster(bool Enabled, bool* Return)
 
 void Apaperdoll_bp_C::GetBPLastMovementInputVector(struct FVector* LastMovementInputVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetBPLastMovementInputVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBPLastMovementInputVector", FnName));
 
 	Params::paperdoll_bp_C_GetBPLastMovementInputVector Parms{};
 
@@ -4036,10 +3630,8 @@ void Apaperdoll_bp_C::GetBPLastMovementInputVector(struct FVector* LastMovementI
 
 void Apaperdoll_bp_C::ShouldPlayMonsterHitSounds(bool* ShouldPlayMonsterHitSounds_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "ShouldPlayMonsterHitSounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldPlayMonsterHitSounds", FnName));
 
 	Params::paperdoll_bp_C_ShouldPlayMonsterHitSounds Parms{};
 
@@ -4058,10 +3650,8 @@ void Apaperdoll_bp_C::ShouldPlayMonsterHitSounds(bool* ShouldPlayMonsterHitSound
 
 void Apaperdoll_bp_C::AllowBeamToPierce(struct FHitResult& Hit, bool* Pierce_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "AllowBeamToPierce");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllowBeamToPierce", FnName));
 
 	Params::paperdoll_bp_C_AllowBeamToPierce Parms{};
 
@@ -4083,10 +3673,8 @@ void Apaperdoll_bp_C::AllowBeamToPierce(struct FHitResult& Hit, bool* Pierce_)
 
 void Apaperdoll_bp_C::GetMeterGainScale(float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetMeterGainScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeterGainScale", FnName));
 
 	Params::paperdoll_bp_C_GetMeterGainScale Parms{};
 
@@ -4105,10 +3693,8 @@ void Apaperdoll_bp_C::GetMeterGainScale(float* Scale)
 
 void Apaperdoll_bp_C::CanHitCBPushPullTarget(class UPrimitiveComponent* ComponentHit, bool* Hits_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "CanHitCBPushPullTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanHitCBPushPullTarget", FnName));
 
 	Params::paperdoll_bp_C_CanHitCBPushPullTarget Parms{};
 
@@ -4128,10 +3714,8 @@ void Apaperdoll_bp_C::CanHitCBPushPullTarget(class UPrimitiveComponent* Componen
 
 void Apaperdoll_bp_C::GetDefaultElementalAttackType(EArchonElementType* DefaultElementalAttackType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetDefaultElementalAttackType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultElementalAttackType", FnName));
 
 	Params::paperdoll_bp_C_GetDefaultElementalAttackType Parms{};
 
@@ -4149,10 +3733,8 @@ void Apaperdoll_bp_C::GetDefaultElementalAttackType(EArchonElementType* DefaultE
 
 void Apaperdoll_bp_C::GetLookAtAlpha(float* LookAtAlpha)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetLookAtAlpha");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLookAtAlpha", FnName));
 
 	Params::paperdoll_bp_C_GetLookAtAlpha Parms{};
 
@@ -4170,10 +3752,8 @@ void Apaperdoll_bp_C::GetLookAtAlpha(float* LookAtAlpha)
 
 void Apaperdoll_bp_C::GetLookAtVector(struct FVector* LookAtVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetLookAtVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLookAtVector", FnName));
 
 	Params::paperdoll_bp_C_GetLookAtVector Parms{};
 
@@ -4187,14 +3767,12 @@ void Apaperdoll_bp_C::GetLookAtVector(struct FVector* LookAtVector)
 // Function paperdoll_bp.paperdoll_bp_C.GetLockOnSockets
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    SocketNames                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    SocketNames                                            (Parm, OutParm, ZeroConstructor)
 
 void Apaperdoll_bp_C::GetLockOnSockets(TArray<class FName>* SocketNames)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetLockOnSockets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLockOnSockets", FnName));
 
 	Params::paperdoll_bp_C_GetLockOnSockets Parms{};
 
@@ -4214,10 +3792,8 @@ void Apaperdoll_bp_C::GetLockOnSockets(TArray<class FName>* SocketNames)
 
 void Apaperdoll_bp_C::GetPlayerSupportInfo(bool* IsSupported, struct FHitResult* PlayerSupportHitInfo, float* DistanceToGround) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetPlayerSupportInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerSupportInfo", FnName));
 
 	Params::paperdoll_bp_C_GetPlayerSupportInfo Parms{};
 
@@ -4241,10 +3817,8 @@ void Apaperdoll_bp_C::GetPlayerSupportInfo(bool* IsSupported, struct FHitResult*
 
 void Apaperdoll_bp_C::IsPlantingBanner(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsPlantingBanner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsPlantingBanner", FnName));
 
 	Params::paperdoll_bp_C_IsPlantingBanner Parms{};
 
@@ -4262,10 +3836,8 @@ void Apaperdoll_bp_C::IsPlantingBanner(bool* Return) const
 
 void Apaperdoll_bp_C::IsEmoting(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsEmoting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsEmoting", FnName));
 
 	Params::paperdoll_bp_C_IsEmoting Parms{};
 
@@ -4283,10 +3855,8 @@ void Apaperdoll_bp_C::IsEmoting(bool* Return) const
 
 void Apaperdoll_bp_C::IsInputEnabled_(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IsInputEnabled?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInputEnabled?", FnName));
 
 	Params::paperdoll_bp_C_IsInputEnabled_ Parms{};
 
@@ -4304,10 +3874,8 @@ void Apaperdoll_bp_C::IsInputEnabled_(bool* Return) const
 
 void Apaperdoll_bp_C::GetGenderIdentity(ECharacterGender* GenderId) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetGenderIdentity", FnName));
 
 	Params::paperdoll_bp_C_GetGenderIdentity Parms{};
 
@@ -4325,10 +3893,8 @@ void Apaperdoll_bp_C::GetGenderIdentity(ECharacterGender* GenderId) const
 
 void Apaperdoll_bp_C::GetCurrentAimDirection(struct FVector* CurrentAimDirection) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetCurrentAimDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentAimDirection", FnName));
 
 	Params::paperdoll_bp_C_GetCurrentAimDirection Parms{};
 
@@ -4346,10 +3912,8 @@ void Apaperdoll_bp_C::GetCurrentAimDirection(struct FVector* CurrentAimDirection
 
 void Apaperdoll_bp_C::CanVentTraversal(bool* CanTraverse) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "CanVentTraversal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanVentTraversal", FnName));
 
 	Params::paperdoll_bp_C_CanVentTraversal Parms{};
 
@@ -4367,10 +3931,8 @@ void Apaperdoll_bp_C::CanVentTraversal(bool* CanTraverse) const
 
 void Apaperdoll_bp_C::GetMountingComponent(class UArchonMountingComponent** Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetMountingComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMountingComponent", FnName));
 
 	Params::paperdoll_bp_C_GetMountingComponent Parms{};
 
@@ -4388,10 +3950,8 @@ void Apaperdoll_bp_C::GetMountingComponent(class UArchonMountingComponent** Retu
 
 void Apaperdoll_bp_C::GetRawMovementInput(struct FVector* RawInput) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetRawMovementInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRawMovementInput", FnName));
 
 	Params::paperdoll_bp_C_GetRawMovementInput Parms{};
 
@@ -4409,10 +3969,8 @@ void Apaperdoll_bp_C::GetRawMovementInput(struct FVector* RawInput) const
 
 void Apaperdoll_bp_C::IgnoreEQSCharacterCapsuleAdjust(bool* IgnoreEQSCharacterCapsuleAdjust_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "IgnoreEQSCharacterCapsuleAdjust");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IgnoreEQSCharacterCapsuleAdjust", FnName));
 
 	Params::paperdoll_bp_C_IgnoreEQSCharacterCapsuleAdjust Parms{};
 
@@ -4430,10 +3988,8 @@ void Apaperdoll_bp_C::IgnoreEQSCharacterCapsuleAdjust(bool* IgnoreEQSCharacterCa
 
 void Apaperdoll_bp_C::GetFallbackProjectileSpawnOffset(struct FVector* Offset) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetFallbackProjectileSpawnOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFallbackProjectileSpawnOffset", FnName));
 
 	Params::paperdoll_bp_C_GetFallbackProjectileSpawnOffset Parms{};
 
@@ -4451,10 +4007,8 @@ void Apaperdoll_bp_C::GetFallbackProjectileSpawnOffset(struct FVector* Offset) c
 
 void Apaperdoll_bp_C::GetMesh(class USkeletalMeshComponent** SkeletalMesh) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_bp_C", "GetMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMesh", FnName));
 
 	Params::paperdoll_bp_C_GetMesh Parms{};
 

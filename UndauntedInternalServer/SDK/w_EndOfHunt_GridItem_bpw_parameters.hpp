@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "SlateCore_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "SlateCore_structs.hpp"
 #include "Engine_structs.hpp"
 
 
@@ -43,7 +43,7 @@ public:
 	uint8                                         Pad_C9[0x7];                                       // 0x00C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                K2Node_CustomEvent_Loaded;                         // 0x00D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x00D8(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0118(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0118(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0128(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_129[0x7];                                      // 0x0129(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0130(0x0018)()
@@ -52,6 +52,16 @@ public:
 	struct FSlateColor                            K2Node_MakeStruct_SlateColor_1;                    // 0x0170(0x0028)()
 };
 DUMPER7_ASSERTS_w_EndOfHunt_GridItem_bpw_C_ExecuteUbergraph_w_EndOfHunt_GridItem_bpw;
+
+// Function w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C.GetText_0
+// 0x0030 (0x0030 - 0x0000)
+struct w_EndOfHunt_GridItem_bpw_C_GetText_0 final
+{
+public:
+	class FText                                   ReturnValue;                                       // 0x0000(0x0018)(Parm, OutParm, ReturnParm)
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0018(0x0018)()
+};
+DUMPER7_ASSERTS_w_EndOfHunt_GridItem_bpw_C_GetText_0;
 
 // Function w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C.Load Reward
 // 0x0040 (0x0040 - 0x0000)
@@ -72,16 +82,6 @@ public:
 	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_w_EndOfHunt_GridItem_bpw_C_OnLoaded_5F62F44841A79E8E95CFDEBC7641C056;
-
-// Function w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C.GetText_0
-// 0x0030 (0x0030 - 0x0000)
-struct w_EndOfHunt_GridItem_bpw_C_GetText_0 final
-{
-public:
-	class FText                                   ReturnValue;                                       // 0x0000(0x0018)(Parm, OutParm, ReturnParm)
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0018(0x0018)()
-};
-DUMPER7_ASSERTS_w_EndOfHunt_GridItem_bpw_C_GetText_0;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

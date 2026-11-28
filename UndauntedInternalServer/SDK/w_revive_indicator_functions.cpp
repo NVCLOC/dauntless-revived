@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_revive_indicator_C::ExecuteUbergraph_w_revive_indicator(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "ExecuteUbergraph_w_revive_indicator");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_revive_indicator_C", "ExecuteUbergraph_w_revive_indicator", FuncInfo);
 
 	Params::w_revive_indicator_C_ExecuteUbergraph_w_revive_indicator Parms{};
 
@@ -45,10 +43,8 @@ void Uw_revive_indicator_C::ExecuteUbergraph_w_revive_indicator(int32 EntryPoint
 
 void Uw_revive_indicator_C::SetDisabled(bool NewIsDisabled, const class FText& DisabledReason, class UTexture2D* DisabledIcon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "SetDisabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDisabled", FnName));
 
 	Params::w_revive_indicator_C_SetDisabled Parms{};
 
@@ -67,10 +63,8 @@ void Uw_revive_indicator_C::SetDisabled(bool NewIsDisabled, const class FText& D
 
 void Uw_revive_indicator_C::SetShowDisabledIconWhenEnabled(class UTexture2D* DisabledIcon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "SetShowDisabledIconWhenEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetShowDisabledIconWhenEnabled", FnName));
 
 	Params::w_revive_indicator_C_SetShowDisabledIconWhenEnabled Parms{};
 
@@ -88,10 +82,8 @@ void Uw_revive_indicator_C::SetShowDisabledIconWhenEnabled(class UTexture2D* Dis
 
 void Uw_revive_indicator_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_revive_indicator_C_Tick Parms{};
 
@@ -109,10 +101,8 @@ void Uw_revive_indicator_C::Tick(const struct FGeometry& MyGeometry, float InDel
 
 void Uw_revive_indicator_C::SetReviveState(bool Hidden)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "SetReviveState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetReviveState", FnName));
 
 	Params::w_revive_indicator_C_SetReviveState Parms{};
 
@@ -129,10 +119,8 @@ void Uw_revive_indicator_C::SetReviveState(bool Hidden)
 
 void Uw_revive_indicator_C::Input_Swap(bool Is_Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_revive_indicator_C_Input_Swap Parms{};
 
@@ -149,10 +137,8 @@ void Uw_revive_indicator_C::Input_Swap(bool Is_Using_Gamepad)
 
 void Uw_revive_indicator_C::Hide_Fill_Progress(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Hide Fill Progress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Fill Progress", FnName));
 
 	Params::w_revive_indicator_C_Hide_Fill_Progress Parms{};
 
@@ -167,10 +153,8 @@ void Uw_revive_indicator_C::Hide_Fill_Progress(class APawn* UsingPawn)
 
 void Uw_revive_indicator_C::Update_Revive_Progress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Update Revive Progress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Revive Progress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -184,10 +168,8 @@ void Uw_revive_indicator_C::Update_Revive_Progress()
 
 void Uw_revive_indicator_C::Show_Fill_Progress(class APawn* UsingPawn, float Duration_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Show Fill Progress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Fill Progress", FnName));
 
 	Params::w_revive_indicator_C_Show_Fill_Progress Parms{};
 
@@ -205,10 +187,8 @@ void Uw_revive_indicator_C::Show_Fill_Progress(class APawn* UsingPawn, float Dur
 
 void Uw_revive_indicator_C::CancelFill(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "CancelFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelFill", FnName));
 
 	Params::w_revive_indicator_C_CancelFill Parms{};
 
@@ -226,10 +206,8 @@ void Uw_revive_indicator_C::CancelFill(class APawn* UsingPawn)
 
 void Uw_revive_indicator_C::StartFill(class APawn* UsingPawn, float Duration_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "StartFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartFill", FnName));
 
 	Params::w_revive_indicator_C_StartFill Parms{};
 
@@ -247,10 +225,8 @@ void Uw_revive_indicator_C::StartFill(class APawn* UsingPawn, float Duration_0)
 
 void Uw_revive_indicator_C::Player_Is_Down(class APawn* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Player Is Down");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Player Is Down", FnName));
 
 	Params::w_revive_indicator_C_Player_Is_Down Parms{};
 
@@ -265,10 +241,8 @@ void Uw_revive_indicator_C::Player_Is_Down(class APawn* Player)
 
 void Uw_revive_indicator_C::UnhighlightInteraction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "UnhighlightInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnhighlightInteraction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -279,10 +253,8 @@ void Uw_revive_indicator_C::UnhighlightInteraction()
 
 void Uw_revive_indicator_C::HighlightInteraction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "HighlightInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HighlightInteraction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -293,10 +265,8 @@ void Uw_revive_indicator_C::HighlightInteraction()
 
 void Uw_revive_indicator_C::Destruct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Destruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -307,10 +277,8 @@ void Uw_revive_indicator_C::Destruct()
 
 void Uw_revive_indicator_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -323,10 +291,8 @@ void Uw_revive_indicator_C::Construct()
 
 void Uw_revive_indicator_C::Update_Is_Being_Revived(bool IsBeingRevived_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Update Is Being Revived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Is Being Revived", FnName));
 
 	Params::w_revive_indicator_C_Update_Is_Being_Revived Parms{};
 
@@ -343,10 +309,8 @@ void Uw_revive_indicator_C::Update_Is_Being_Revived(bool IsBeingRevived_0)
 
 void Uw_revive_indicator_C::Update_Revives_Disabled(bool IsDisabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Update Revives Disabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Revives Disabled", FnName));
 
 	Params::w_revive_indicator_C_Update_Revives_Disabled Parms{};
 
@@ -363,10 +327,8 @@ void Uw_revive_indicator_C::Update_Revives_Disabled(bool IsDisabled)
 
 void Uw_revive_indicator_C::Update_Offscreen_Visibility(bool IsOffscreen_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Update Offscreen Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Offscreen Visibility", FnName));
 
 	Params::w_revive_indicator_C_Update_Offscreen_Visibility Parms{};
 
@@ -383,10 +345,8 @@ void Uw_revive_indicator_C::Update_Offscreen_Visibility(bool IsOffscreen_0)
 
 void Uw_revive_indicator_C::Set_Tracked_Player(class APawn* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Set Tracked Player");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Tracked Player", FnName));
 
 	Params::w_revive_indicator_C_Set_Tracked_Player Parms{};
 
@@ -403,10 +363,8 @@ void Uw_revive_indicator_C::Set_Tracked_Player(class APawn* Player)
 
 void Uw_revive_indicator_C::Set_Player_Name(const class FText& Param_Name_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "Set Player Name");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Player Name", FnName));
 
 	Params::w_revive_indicator_C_Set_Player_Name Parms{};
 
@@ -421,10 +379,8 @@ void Uw_revive_indicator_C::Set_Player_Name(const class FText& Param_Name_0)
 
 void Uw_revive_indicator_C::SetKeyBinding()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_C", "SetKeyBinding");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetKeyBinding", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

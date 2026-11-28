@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubehemoth_telemetry_component_C::ExecuteUbergraph_behemoth_telemetry_component(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_telemetry_component_C", "ExecuteUbergraph_behemoth_telemetry_component");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "behemoth_telemetry_component_C", "ExecuteUbergraph_behemoth_telemetry_component", FuncInfo);
 
 	Params::behemoth_telemetry_component_C_ExecuteUbergraph_behemoth_telemetry_component Parms{};
 
@@ -47,10 +45,8 @@ void Ubehemoth_telemetry_component_C::ExecuteUbergraph_behemoth_telemetry_compon
 
 void Ubehemoth_telemetry_component_C::ElementalProcAdded(class AActor* Behemoth, EArchonElementType ElementType, class AArchonBuff* Debuff, int32 Stage, class AActor* Instigator)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_telemetry_component_C", "ElementalProcAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ElementalProcAdded", FnName));
 
 	Params::behemoth_telemetry_component_C_ElementalProcAdded Parms{};
 
@@ -71,10 +67,8 @@ void Ubehemoth_telemetry_component_C::ElementalProcAdded(class AActor* Behemoth,
 
 void Ubehemoth_telemetry_component_C::GetHuntID(class FString* HuntID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_telemetry_component_C", "GetHuntID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHuntID", FnName));
 
 	Params::behemoth_telemetry_component_C_GetHuntID Parms{};
 

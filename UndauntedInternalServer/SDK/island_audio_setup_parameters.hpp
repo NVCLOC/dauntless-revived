@@ -71,15 +71,6 @@ public:
 };
 DUMPER7_ASSERTS_island_audio_setup_C_SetState;
 
-// Function island_audio_setup.island_audio_setup_C.OnAirshipUpdated
-// 0x0008 (0x0008 - 0x0000)
-struct island_audio_setup_C_OnAirshipUpdated final
-{
-public:
-	const class AArchonGameState*                 GameState;                                         // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_island_audio_setup_C_OnAirshipUpdated;
-
 // Function island_audio_setup.island_audio_setup_C.Initialize
 // 0x0008 (0x0008 - 0x0000)
 struct island_audio_setup_C_Initialize final
@@ -88,6 +79,15 @@ public:
 	class AArchonGameState*                       GameState;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_island_audio_setup_C_Initialize;
+
+// Function island_audio_setup.island_audio_setup_C.OnAirshipUpdated
+// 0x0008 (0x0008 - 0x0000)
+struct island_audio_setup_C_OnAirshipUpdated final
+{
+public:
+	const class AArchonGameState*                 GameState;                                         // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_island_audio_setup_C_OnAirshipUpdated;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

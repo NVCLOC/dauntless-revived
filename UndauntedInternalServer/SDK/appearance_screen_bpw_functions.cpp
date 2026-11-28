@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function appearance_screen_bpw.appearance_screen_bpw_C.ExecuteUbergraph_appearance_screen_bpw
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uappearance_screen_bpw_C::ExecuteUbergraph_appearance_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("appearance_screen_bpw_C", "ExecuteUbergraph_appearance_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "appearance_screen_bpw_C", "ExecuteUbergraph_appearance_screen_bpw", FuncInfo);
 
 	Params::appearance_screen_bpw_C_ExecuteUbergraph_appearance_screen_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uappearance_screen_bpw_C::ExecuteUbergraph_appearance_screen_bpw(int32 Entr
 
 void Uappearance_screen_bpw_C::PlayMusic(EAkResult Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("appearance_screen_bpw_C", "PlayMusic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayMusic", FnName));
 
 	Params::appearance_screen_bpw_C_PlayMusic Parms{};
 
@@ -59,14 +55,12 @@ void Uappearance_screen_bpw_C::PlayMusic(EAkResult Result)
 // Function appearance_screen_bpw.appearance_screen_bpw_C.OnButtonLegendUpdate
 // (Event, Protected, HasOutParams, BlueprintEvent)
 // Parameters:
-// const TArray<struct FButtonLegendHint>& ButtonHints                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FButtonLegendHint>& ButtonHints                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uappearance_screen_bpw_C::OnButtonLegendUpdate(const TArray<struct FButtonLegendHint>& ButtonHints)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("appearance_screen_bpw_C", "OnButtonLegendUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnButtonLegendUpdate", FnName));
 
 	Params::appearance_screen_bpw_C_OnButtonLegendUpdate Parms{};
 
@@ -76,29 +70,25 @@ void Uappearance_screen_bpw_C::OnButtonLegendUpdate(const TArray<struct FButtonL
 }
 
 
-// Function appearance_screen_bpw.appearance_screen_bpw_C.OnCloseConfirmation
-// (Event, Protected, BlueprintEvent)
-
-void Uappearance_screen_bpw_C::OnCloseConfirmation()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("appearance_screen_bpw_C", "OnCloseConfirmation");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function appearance_screen_bpw.appearance_screen_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uappearance_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("appearance_screen_bpw_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function appearance_screen_bpw.appearance_screen_bpw_C.OnCloseConfirmation
+// (Event, Protected, BlueprintEvent)
+
+void Uappearance_screen_bpw_C::OnCloseConfirmation()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCloseConfirmation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void Uappearance_screen_bpw_C::Construct()
 
 void Uappearance_screen_bpw_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("appearance_screen_bpw_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

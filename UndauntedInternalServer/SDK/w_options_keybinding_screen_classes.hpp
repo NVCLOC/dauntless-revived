@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "UMG_structs.hpp"
 #include "AkAudio_structs.hpp"
 
@@ -19,18 +19,18 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_options_keybinding_screen.w_options_keybinding_screen_C
-// 0x0050 (0x0510 - 0x04C0)
+// 0x0050 (0x0508 - 0x04B8)
 class Uw_options_keybinding_screen_C final : public UOptionsBindKeyScreen
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x04C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class Uw_button_legend_C*                     ButtonLegend;                                      // 0x04C8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UTextBlock*                             RebindText;                                        // 0x04D0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	bool                                          IsUsingGamepad;                                    // 0x04D8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	bool                                          IsActionMapping;                                   // 0x04D9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_4DA[0x6];                                      // 0x04DA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   Button;                                            // 0x04E0(0x0018)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance)
-	class FText                                   Key;                                               // 0x04F8(0x0018)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x04B8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class Uw_button_legend_C*                     ButtonLegend;                                      // 0x04C0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             RebindText;                                        // 0x04C8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	bool                                          IsUsingGamepad;                                    // 0x04D0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	bool                                          IsActionMapping;                                   // 0x04D1(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_4D2[0x6];                                      // 0x04D2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   Button;                                            // 0x04D8(0x0018)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance)
+	class FText                                   Key;                                               // 0x04F0(0x0018)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance)
 
 public:
 	void ExecuteUbergraph_w_options_keybinding_screen(int32 EntryPoint);

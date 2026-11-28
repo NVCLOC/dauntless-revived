@@ -23,16 +23,38 @@ SDK_NAMESPACE_START
 
 void Uw_generic_popup_button_choice_bpw_C::ExecuteUbergraph_w_generic_popup_button_choice_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_generic_popup_button_choice_bpw_C", "ExecuteUbergraph_w_generic_popup_button_choice_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_generic_popup_button_choice_bpw_C", "ExecuteUbergraph_w_generic_popup_button_choice_bpw", FuncInfo);
 
 	Params::w_generic_popup_button_choice_bpw_C_ExecuteUbergraph_w_generic_popup_button_choice_bpw Parms{};
 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_generic_popup_button_choice_bpw.w_generic_popup_button_choice_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_generic_popup_button_choice_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_generic_popup_button_choice_bpw.w_generic_popup_button_choice_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_generic_popup_button_choice_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -43,44 +65,14 @@ void Uw_generic_popup_button_choice_bpw_C::ExecuteUbergraph_w_generic_popup_butt
 
 void Uw_generic_popup_button_choice_bpw_C::OnButtonKeyUpdated(const struct FKey& InKey)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_generic_popup_button_choice_bpw_C", "OnButtonKeyUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnButtonKeyUpdated", FnName));
 
 	Params::w_generic_popup_button_choice_bpw_C_OnButtonKeyUpdated Parms{};
 
 	Parms.InKey = std::move(InKey);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_generic_popup_button_choice_bpw.w_generic_popup_button_choice_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_generic_popup_button_choice_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_generic_popup_button_choice_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_generic_popup_button_choice_bpw.w_generic_popup_button_choice_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_generic_popup_button_choice_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_generic_popup_button_choice_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

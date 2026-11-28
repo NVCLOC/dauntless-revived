@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_identity_nameplate_bpw.w_identity_nameplate_bpw_C
-// 0x0000 (0x0328 - 0x0328)
+// 0x0000 (0x0320 - 0x0320)
 class Uw_identity_nameplate_bpw_C final : public UIdentityNameplateWidget
 {
 public:

@@ -22,7 +22,7 @@ SDK_NAMESPACE_START
 class Ugeneric_action_lookup_table_C final : public Uenum_lookup_table_C
 {
 public:
-	TArray<struct Fgeneric_action_set_entry>      GenericActionData;                                 // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fgeneric_action_set_entry>      GenericActionData;                                 // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void GetGenericActionData(Ebehemoth_generic_action_type ActionType, struct Fgeneric_action_set_entry* ActionData, bool* FoundData);

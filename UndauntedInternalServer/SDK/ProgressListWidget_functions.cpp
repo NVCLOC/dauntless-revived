@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UProgressListWidget_C::ExecuteUbergraph_ProgressListWidget(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ProgressListWidget_C", "ExecuteUbergraph_ProgressListWidget");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ProgressListWidget_C", "ExecuteUbergraph_ProgressListWidget", FuncInfo);
 
 	Params::ProgressListWidget_C_ExecuteUbergraph_ProgressListWidget Parms{};
 
@@ -41,10 +39,8 @@ void UProgressListWidget_C::ExecuteUbergraph_ProgressListWidget(int32 EntryPoint
 
 void UProgressListWidget_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ProgressListWidget_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void UProgressListWidget_C::Construct()
 
 float UProgressListWidget_C::GetPercent_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ProgressListWidget_C", "GetPercent_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPercent_0", FnName));
 
 	Params::ProgressListWidget_C_GetPercent_0 Parms{};
 

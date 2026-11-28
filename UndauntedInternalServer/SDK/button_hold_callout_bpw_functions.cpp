@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubutton_hold_callout_bpw_C::ExecuteUbergraph_button_hold_callout_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "ExecuteUbergraph_button_hold_callout_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "button_hold_callout_bpw_C", "ExecuteUbergraph_button_hold_callout_bpw", FuncInfo);
 
 	Params::button_hold_callout_bpw_C_ExecuteUbergraph_button_hold_callout_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ubutton_hold_callout_bpw_C::ExecuteUbergraph_button_hold_callout_bpw(int32 
 
 void Ubutton_hold_callout_bpw_C::Stop_Interaction_Feedback()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "Stop Interaction Feedback");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stop Interaction Feedback", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ubutton_hold_callout_bpw_C::Stop_Interaction_Feedback()
 
 void Ubutton_hold_callout_bpw_C::Create_Material()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "Create Material");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Create Material", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Ubutton_hold_callout_bpw_C::Create_Material()
 
 void Ubutton_hold_callout_bpw_C::HighlightInteraction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "HighlightInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HighlightInteraction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Ubutton_hold_callout_bpw_C::HighlightInteraction()
 
 void Ubutton_hold_callout_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::button_hold_callout_bpw_C_PreConstruct Parms{};
 
@@ -103,10 +93,8 @@ void Ubutton_hold_callout_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Ubutton_hold_callout_bpw_C::UnhighlightInteraction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "UnhighlightInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnhighlightInteraction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Ubutton_hold_callout_bpw_C::UnhighlightInteraction()
 
 void Ubutton_hold_callout_bpw_C::Hide_Fill_Progress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "Hide Fill Progress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Fill Progress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -134,10 +120,8 @@ void Ubutton_hold_callout_bpw_C::Hide_Fill_Progress()
 
 void Ubutton_hold_callout_bpw_C::Start_Fill_Progress(const struct FKey& InputKey_0, float Duration_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "Start Fill Progress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Start Fill Progress", FnName));
 
 	Params::button_hold_callout_bpw_C_Start_Fill_Progress Parms{};
 
@@ -156,10 +140,8 @@ void Ubutton_hold_callout_bpw_C::Start_Fill_Progress(const struct FKey& InputKey
 
 void Ubutton_hold_callout_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::button_hold_callout_bpw_C_Tick Parms{};
 
@@ -175,10 +157,8 @@ void Ubutton_hold_callout_bpw_C::Tick(const struct FGeometry& MyGeometry, float 
 
 void Ubutton_hold_callout_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,10 +171,8 @@ void Ubutton_hold_callout_bpw_C::Construct()
 
 void Ubutton_hold_callout_bpw_C::SetShowDisabledIconWhenEnabled(class UTexture2D* DisabledIcon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "SetShowDisabledIconWhenEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetShowDisabledIconWhenEnabled", FnName));
 
 	Params::button_hold_callout_bpw_C_SetShowDisabledIconWhenEnabled Parms{};
 
@@ -213,10 +191,8 @@ void Ubutton_hold_callout_bpw_C::SetShowDisabledIconWhenEnabled(class UTexture2D
 
 void Ubutton_hold_callout_bpw_C::SetDisabled(bool NewIsDisabled, const class FText& DisabledReason, class UTexture2D* DisabledIcon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "SetDisabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDisabled", FnName));
 
 	Params::button_hold_callout_bpw_C_SetDisabled Parms{};
 
@@ -235,10 +211,8 @@ void Ubutton_hold_callout_bpw_C::SetDisabled(bool NewIsDisabled, const class FTe
 
 void Ubutton_hold_callout_bpw_C::CancelFill(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "CancelFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelFill", FnName));
 
 	Params::button_hold_callout_bpw_C_CancelFill Parms{};
 
@@ -256,10 +230,8 @@ void Ubutton_hold_callout_bpw_C::CancelFill(class APawn* UsingPawn)
 
 void Ubutton_hold_callout_bpw_C::StartFill(class APawn* UsingPawn, float Duration_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("button_hold_callout_bpw_C", "StartFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartFill", FnName));
 
 	Params::button_hold_callout_bpw_C_StartFill Parms{};
 

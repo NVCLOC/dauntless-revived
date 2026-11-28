@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udamage_guid_manager_bpc_C::AuthCreateNewDamageGUID(class FName Identifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("damage_guid_manager_bpc_C", "AuthCreateNewDamageGUID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthCreateNewDamageGUID", FnName));
 
 	Params::damage_guid_manager_bpc_C_AuthCreateNewDamageGUID Parms{};
 
@@ -44,10 +42,8 @@ void Udamage_guid_manager_bpc_C::AuthCreateNewDamageGUID(class FName Identifier)
 
 void Udamage_guid_manager_bpc_C::GetIndexForName(class FName Name_0, int32* Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("damage_guid_manager_bpc_C", "GetIndexForName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIndexForName", FnName));
 
 	Params::damage_guid_manager_bpc_C_GetIndexForName Parms{};
 
@@ -69,10 +65,8 @@ void Udamage_guid_manager_bpc_C::GetIndexForName(class FName Name_0, int32* Inde
 
 void Udamage_guid_manager_bpc_C::AuthGetGUIDByName(class FName Name_0, bool* FoundGUID, struct FGuid* Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("damage_guid_manager_bpc_C", "AuthGetGUIDByName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthGetGUIDByName", FnName));
 
 	Params::damage_guid_manager_bpc_C_AuthGetGUIDByName Parms{};
 
@@ -95,10 +89,8 @@ void Udamage_guid_manager_bpc_C::AuthGetGUIDByName(class FName Name_0, bool* Fou
 
 void Udamage_guid_manager_bpc_C::AuthRemoveGUIDByName(class FName Name_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("damage_guid_manager_bpc_C", "AuthRemoveGUIDByName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthRemoveGUIDByName", FnName));
 
 	Params::damage_guid_manager_bpc_C_AuthRemoveGUIDByName Parms{};
 

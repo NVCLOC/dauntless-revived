@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "behemoth_metadata_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -45,7 +45,7 @@ public:
 	class Uisland_content_location_manager_bpc_C* CallFunc_GetComponentByClass_ReturnValue_1;        // 0x00A0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uisland_director_bpc_C*                 CallFunc_GetComponentByClass_ReturnValue_2;        // 0x00A8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FGameplayTagQuery                      CallFunc_MakeGameplayTagQuery_ReturnValue;         // 0x00B0(0x0048)()
-	TArray<class AActor*>                         CallFunc_GetContentLocationsMatchingQuery_ReturnValue; // 0x00F8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         CallFunc_GetContentLocationsMatchingQuery_ReturnValue; // 0x00F8(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0108(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Temp_bool_Variable_1;                              // 0x010C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x010D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -158,7 +158,7 @@ public:
 	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x061A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_61B[0x5];                                      // 0x061B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
 	class UIslandContentLocationComponent*        CallFunc_GetComponentByClass_ReturnValue_4;        // 0x0620(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UPhxBaseGameContent*>            CallFunc_GetAttachedGameModeContents_ReturnValue;  // 0x0628(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UPhxBaseGameContent*>            CallFunc_GetAttachedGameModeContents_ReturnValue;  // 0x0628(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_NotEqual_NameName_ReturnValue;            // 0x0638(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_639[0x3];                                      // 0x0639(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x063C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -243,9 +243,9 @@ public:
 	bool                                          FoundContent;                                      // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct Fbehemoth_metadata                     ChosenContent;                                     // 0x0008(0x0200)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct Fbehemoth_metadata>             L_AvailableSpawnedBehemoths;                       // 0x0208(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Fbehemoth_metadata>             L_AvailableNotSpawnedBehemoths;                    // 0x0218(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class FName>                           L_ActiveBehemoths;                                 // 0x0228(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbehemoth_metadata>             L_AvailableSpawnedBehemoths;                       // 0x0208(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct Fbehemoth_metadata>             L_AvailableNotSpawnedBehemoths;                    // 0x0218(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class FName>                           L_ActiveBehemoths;                                 // 0x0228(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0238(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x023C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0240(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -258,10 +258,10 @@ public:
 	uint8                                         Pad_255[0x3];                                      // 0x0255(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_RandomInteger_ReturnValue_1;              // 0x0258(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_25C[0x4];                                      // 0x025C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetActiveBehemoths_ActiveBehemothNames;   // 0x0260(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class FName>                           K2Node_MakeArray_Array;                            // 0x0270(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fbehemoth_metadata>             CallFunc_GetBehemothMetadataMatchingQuery_FilteredBehemoths; // 0x0280(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fbehemoth_metadata>             CallFunc_FilterBehemothMetadataArray_FilteredBehemothMetadata; // 0x0290(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetActiveBehemoths_ActiveBehemothNames;   // 0x0260(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class FName>                           K2Node_MakeArray_Array;                            // 0x0270(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct Fbehemoth_metadata>             CallFunc_GetBehemothMetadataMatchingQuery_FilteredBehemoths; // 0x0280(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct Fbehemoth_metadata>             CallFunc_FilterBehemothMetadataArray_FilteredBehemothMetadata; // 0x0290(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x02A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2A4[0x4];                                      // 0x02A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct Fbehemoth_metadata                     CallFunc_Array_Get_Item;                           // 0x02A8(0x0200)(HasGetValueTypeHash)
@@ -280,8 +280,8 @@ DUMPER7_ASSERTS_exploration_game_mode_bpc_C_PickNextBehemoth;
 struct exploration_game_mode_bpc_C_GetActiveBehemoths final
 {
 public:
-	TArray<class FName>                           ActiveBehemothNames;                               // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class FName>                           L_Behemoths;                                       // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FName>                           ActiveBehemothNames;                               // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class FName>                           L_Behemoths;                                       // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

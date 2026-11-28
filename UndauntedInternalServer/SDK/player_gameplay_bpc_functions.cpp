@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function player_gameplay_bpc.player_gameplay_bpc_C.ExecuteUbergraph_player_gameplay_bpc
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uplayer_gameplay_bpc_C::ExecuteUbergraph_player_gameplay_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gameplay_bpc_C", "ExecuteUbergraph_player_gameplay_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_gameplay_bpc_C", "ExecuteUbergraph_player_gameplay_bpc", FuncInfo);
 
 	Params::player_gameplay_bpc_C_ExecuteUbergraph_player_gameplay_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uplayer_gameplay_bpc_C::ExecuteUbergraph_player_gameplay_bpc(int32 EntryPoi
 
 void Uplayer_gameplay_bpc_C::AuthRegisterGameplayGUID(const struct FGuid& Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gameplay_bpc_C", "AuthRegisterGameplayGUID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthRegisterGameplayGUID", FnName));
 
 	Params::player_gameplay_bpc_C_AuthRegisterGameplayGUID Parms{};
 
@@ -61,10 +57,8 @@ void Uplayer_gameplay_bpc_C::AuthRegisterGameplayGUID(const struct FGuid& Guid)
 
 void Uplayer_gameplay_bpc_C::AuthStopGameplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gameplay_bpc_C", "AuthStopGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStopGameplay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -73,15 +67,13 @@ void Uplayer_gameplay_bpc_C::AuthStopGameplay()
 // Function player_gameplay_bpc.player_gameplay_bpc_C.AuthStartGameplay
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Ftimed_gameplay_event>&TimedGameplayEvents                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// const TArray<struct Fbeam_request>&     Beams                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Ftimed_gameplay_event>&TimedGameplayEvents                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// const TArray<struct Fbeam_request>&     Beams                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uplayer_gameplay_bpc_C::AuthStartGameplay(const TArray<struct Ftimed_gameplay_event>& TimedGameplayEvents, const TArray<struct Fbeam_request>& Beams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gameplay_bpc_C", "AuthStartGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStartGameplay", FnName));
 
 	Params::player_gameplay_bpc_C_AuthStartGameplay Parms{};
 

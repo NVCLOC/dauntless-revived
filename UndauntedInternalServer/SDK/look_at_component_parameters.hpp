@@ -62,7 +62,7 @@ public:
 	float                                         CallFunc_FMax_ReturnValue_1;                       // 0x00CC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetLookAtAlpha_OutLookAtAlpha;            // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_D4[0x4];                                       // 0x00D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class FString, float>                    CallFunc_GetLookAtAlpha_OutLookAtPerBoneAlpha;     // 0x00D8(0x0050)()
+	TMap<class FString, float>                    CallFunc_GetLookAtAlpha_OutLookAtPerBoneAlpha;     // 0x00D8(0x0050)(ZeroConstructor)
 	class FString                                 CallFunc_Conv_FloatToString_ReturnValue;           // 0x0128(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0138(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          K2Node_SwitchEnum_CmpSuccess_1;                    // 0x0148(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -101,7 +101,7 @@ public:
 	struct FVector                                CallFunc_BreakTransform_Scale_1;                   // 0x029C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_GetLookAtAlpha_OutLookAtAlpha_1;          // 0x02A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2AC[0x4];                                      // 0x02AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class FString, float>                    CallFunc_GetLookAtAlpha_OutLookAtPerBoneAlpha_1;   // 0x02B0(0x0050)()
+	TMap<class FString, float>                    CallFunc_GetLookAtAlpha_OutLookAtPerBoneAlpha_1;   // 0x02B0(0x0050)(ZeroConstructor)
 	float                                         CallFunc_Subtract_FloatFloat_ReturnValue_2;        // 0x0300(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_4;        // 0x0304(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FLinearColor                           K2Node_MakeStruct_LinearColor;                     // 0x0308(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -148,7 +148,7 @@ DUMPER7_ASSERTS_look_at_component_C_GetLookAtTargetDeprecated;
 struct look_at_component_C_OverridePerBoneAlpha final
 {
 public:
-	TMap<class FString, float>                    CurrentLookAtPerBoneAlpha_0;                       // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm)
+	TMap<class FString, float>                    CurrentLookAtPerBoneAlpha_0;                       // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_look_at_component_C_OverridePerBoneAlpha;
 

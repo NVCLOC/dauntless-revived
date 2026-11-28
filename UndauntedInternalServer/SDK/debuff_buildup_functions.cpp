@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Adebuff_buildup_C::ExecuteUbergraph_debuff_buildup(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "ExecuteUbergraph_debuff_buildup");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "debuff_buildup_C", "ExecuteUbergraph_debuff_buildup", FuncInfo);
 
 	Params::debuff_buildup_C_ExecuteUbergraph_debuff_buildup Parms{};
 
@@ -41,10 +39,8 @@ void Adebuff_buildup_C::ExecuteUbergraph_debuff_buildup(int32 EntryPoint)
 
 void Adebuff_buildup_C::ClientBuildupExpired()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "ClientBuildupExpired");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientBuildupExpired", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Adebuff_buildup_C::ClientBuildupExpired()
 
 void Adebuff_buildup_C::ClientFinishedBuildingUp()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "ClientFinishedBuildingUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientFinishedBuildingUp", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Adebuff_buildup_C::ClientFinishedBuildingUp()
 
 void Adebuff_buildup_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "MulticastOnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Adebuff_buildup_C::MulticastOnAdded()
 
 void Adebuff_buildup_C::OnRefreshed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "OnRefreshed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRefreshed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Adebuff_buildup_C::OnRefreshed()
 
 void Adebuff_buildup_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::debuff_buildup_C_ReceiveTick Parms{};
 
@@ -119,10 +107,8 @@ void Adebuff_buildup_C::ReceiveTick(float DeltaSeconds)
 
 void Adebuff_buildup_C::AddBuildup(float Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "AddBuildup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddBuildup", FnName));
 
 	Params::debuff_buildup_C_AddBuildup Parms{};
 
@@ -137,10 +123,8 @@ void Adebuff_buildup_C::AddBuildup(float Amount)
 
 void Adebuff_buildup_C::FinishBuildup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "FinishBuildup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FinishBuildup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -151,10 +135,8 @@ void Adebuff_buildup_C::FinishBuildup()
 
 void Adebuff_buildup_C::ApplyDebuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "ApplyDebuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyDebuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -165,10 +147,8 @@ void Adebuff_buildup_C::ApplyDebuff()
 
 void Adebuff_buildup_C::DebuffWasRemoved()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "DebuffWasRemoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebuffWasRemoved", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -181,10 +161,8 @@ void Adebuff_buildup_C::DebuffWasRemoved()
 
 void Adebuff_buildup_C::ShouldAddedBuildupPopUI(bool* ShouldIt)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "ShouldAddedBuildupPopUI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldAddedBuildupPopUI", FnName));
 
 	Params::debuff_buildup_C_ShouldAddedBuildupPopUI Parms{};
 
@@ -200,10 +178,8 @@ void Adebuff_buildup_C::ShouldAddedBuildupPopUI(bool* ShouldIt)
 
 void Adebuff_buildup_C::OnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "OnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -216,10 +192,8 @@ void Adebuff_buildup_C::OnAdded()
 
 void Adebuff_buildup_C::GetBuildupPct(float* Pct) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "GetBuildupPct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBuildupPct", FnName));
 
 	Params::debuff_buildup_C_GetBuildupPct Parms{};
 
@@ -237,10 +211,8 @@ void Adebuff_buildup_C::GetBuildupPct(float* Pct) const
 
 void Adebuff_buildup_C::IsBuildingUp(bool* BuildingUp_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_buildup_C", "IsBuildingUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsBuildingUp", FnName));
 
 	Params::debuff_buildup_C_IsBuildingUp Parms{};
 

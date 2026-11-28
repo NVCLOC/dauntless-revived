@@ -10,18 +10,18 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "behemoth_action_eval_type_structs.hpp"
-#include "tag_float_struct_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "behemoth_targetting_data_structs.hpp"
-#include "behemoth_states_enum_structs.hpp"
-#include "Struct_ActionHitArea_structs.hpp"
 #include "alternate_attack_struct_structs.hpp"
-#include "behemoth_requirement_struct_structs.hpp"
+#include "Struct_ActionHitArea_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "behemoth_requirement_struct_structs.hpp"
+#include "behemoth_states_enum_structs.hpp"
+#include "behemoth_action_eval_type_structs.hpp"
+#include "behemoth_targetting_data_structs.hpp"
 #include "Struct_ActionSet_structs.hpp"
+#include "tag_float_struct_structs.hpp"
 #include "behemoth_requirement_result_structs.hpp"
 #include "intensity_level_structs.hpp"
 
@@ -44,22 +44,22 @@ public:
 	float                                         BaseValue;                                         // 0x0250(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	bool                                          OnCooldown;                                        // 0x0254(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_255[0x3];                                      // 0x0255(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         CurrentHitActors;                                  // 0x0258(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FStruct_ActionHitArea>          HitAreaBoxes;                                      // 0x0268(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class AActor*>                         CurrentHitActors;                                  // 0x0258(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
+	TArray<struct FStruct_ActionHitArea>          HitAreaBoxes;                                      // 0x0268(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class ABP_ActionHelper_C*                     HelperActor;                                       // 0x0278(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         YawDelta;                                          // 0x0280(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CreateHelper;                                      // 0x0284(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          ShowHitAreaTest;                                   // 0x0285(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Transient, IsPlainOldData, NoDestructor)
 	bool                                          ShowActionScoring;                                 // 0x0286(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Transient, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_287[0x1];                                      // 0x0287(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FVector>                        AttackVectors1;                                    // 0x0288(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FVector>                        AttackVectors2;                                    // 0x0298(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class FName>                           SocketsToTrack;                                    // 0x02A8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FVector>                        AttackVectors1;                                    // 0x0288(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FVector>                        AttackVectors2;                                    // 0x0298(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class FName>                           SocketsToTrack;                                    // 0x02A8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          DebugDrawNavMeshHit;                               // 0x02B8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Transient, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          CurrentUsesNavLink;                                // 0x02B9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          AllowNavLinks;                                     // 0x02BA(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_2BB[0x5];                                      // 0x02BB(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UClass*>                         SharedCooldownActions;                             // 0x02C0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class UClass*>                         SharedCooldownActions;                             // 0x02C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct FStruct_ActionHitArea                  OptimalHitArea;                                    // 0x02D0(0x001C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                OptimalLocationToStandAt;                          // 0x02EC(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         StamDrainAmount;                                   // 0x02F8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -69,26 +69,26 @@ public:
 	struct FTimerHandle                           CooldownTimer;                                     // 0x0300(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 	float                                         ActionScore;                                       // 0x0308(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_30C[0x4];                                      // 0x030C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UPrimitiveComponent*>            HitAreaComponents;                                 // 0x0310(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<struct FVector>                        AttackVectors1_Simple;                             // 0x0320(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FVector>                        AttackVectors2_Simple;                             // 0x0330(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UPrimitiveComponent*>            HitAreaComponents;                                 // 0x0310(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
+	TArray<struct FVector>                        AttackVectors1_Simple;                             // 0x0320(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FVector>                        AttackVectors2_Simple;                             // 0x0330(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         UsesLeft;                                          // 0x0340(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         UsageCount_Base;                                   // 0x0344(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CharactersInHitAreas;                              // 0x0348(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class AArchonCharacter*>               CharactersInHitAreas;                              // 0x0348(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	Ebehemoth_action_eval_type                    TargettingType;                                    // 0x0358(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_359[0x7];                                      // 0x0359(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fbehemoth_targetting_data>      TargettingData;                                    // 0x0360(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbehemoth_targetting_data>      TargettingData;                                    // 0x0360(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          ShowNumHits;                                       // 0x0370(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          ScaleHitAreaToBehemothSize;                        // 0x0371(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_372[0x2];                                      // 0x0372(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         DebugScale;                                        // 0x0374(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Falternate_attack_struct>       AlternateAttacks;                                  // 0x0378(0x0010)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
+	TArray<struct Falternate_attack_struct>       AlternateAttacks;                                  // 0x0378(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ExposeOnSpawn)
 	class AArchonBehemoth*                        OwningArchonBehemoth;                              // 0x0388(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
 	bool                                          RequiresNavTrace;                                  // 0x0390(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_391[0x3];                                      // 0x0391(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         DistanceTargetCanBeOffNavMesh;                     // 0x0394(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<Ebehemoth_states_enum>                 RequireStates;                                     // 0x0398(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<Ebehemoth_states_enum>                 ExcludedStates;                                    // 0x03A8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	float                                         DistanceTargetCanBeOffNavmesh;                     // 0x0394(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<Ebehemoth_states_enum>                 RequireStates;                                     // 0x0398(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<Ebehemoth_states_enum>                 ExcludedStates;                                    // 0x03A8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct Fbehemoth_requirement_struct           BehemothRequirements;                              // 0x03B8(0x0140)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	float                                         AttackWeighting;                                   // 0x04F8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4FC[0x4];                                      // 0x04FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -99,21 +99,21 @@ public:
 	struct FGuid                                  DangerZoneGUID;                                    // 0x0548(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ShouldActionCreateDangerZoneForAIGroup_;           // 0x0558(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_559[0x7];                                      // 0x0559(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FVector>                        Test;                                              // 0x0560(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FVector>                        SimplfiedAttackVectors1;                           // 0x0570(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FVector>                        SimplifiedAttackVectors2;                          // 0x0580(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FVector>                        Test;                                              // 0x0560(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FVector>                        SimplfiedAttackVectors1;                           // 0x0570(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FVector>                        SimplifiedAttackVectors2;                          // 0x0580(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	float                                         CooldownDeltaInMultiBehemothFights;                // 0x0590(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_594[0x4];                                      // 0x0594(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	TSoftObjectPtr<class UBehaviorTree>           SubtreeForActionToLoad;                            // 0x0598(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	bool                                          ActionLoaded;                                      // 0x05C0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_5C1[0x7];                                      // 0x05C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UBehaviorTree*                          SubtreeForAction;                                  // 0x05C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fbehemoth_targetting_data>      EffectAreaOfAttack;                                // 0x05D0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbehemoth_targetting_data>      EffectAreaOfAttack;                                // 0x05D0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FVector                                EffectAreaOfAttack_TargetPlayerIdealOffset;        // 0x05E0(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         PredictTargetPositionsTimeMin;                     // 0x05EC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         PredictTargetPositionsTimeMax;                     // 0x05F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                ActionTargetPosition;                              // 0x05F4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Ftag_float_struct>              CooldownsToAddForTaggedActions;                    // 0x0600(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Ftag_float_struct>              CooldownsToAddForTaggedActions;                    // 0x0600(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	float                                         RuntimeWeightingPercent;                           // 0x0610(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_614[0x4];                                      // 0x0614(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FStruct_ActionSet                      InitialActionData;                                 // 0x0618(0x00D8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uquit_survey_screen_bpw_C::ExecuteUbergraph_quit_survey_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "ExecuteUbergraph_quit_survey_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "quit_survey_screen_bpw_C", "ExecuteUbergraph_quit_survey_screen_bpw", FuncInfo);
 
 	Params::quit_survey_screen_bpw_C_ExecuteUbergraph_quit_survey_screen_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uquit_survey_screen_bpw_C::ExecuteUbergraph_quit_survey_screen_bpw(int32 En
 
 void Uquit_survey_screen_bpw_C::Survey_Presented()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "Survey Presented");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Survey Presented", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uquit_survey_screen_bpw_C::Survey_Presented()
 
 void Uquit_survey_screen_bpw_C::BndEvt__Feedback_TextBox_K2Node_ComponentBoundEvent_3_OnMultiLineEditableTextBoxChangedEvent__DelegateSignature(const class FText& Text)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "BndEvt__Feedback_TextBox_K2Node_ComponentBoundEvent_3_OnMultiLineEditableTextBoxChangedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Feedback_TextBox_K2Node_ComponentBoundEvent_3_OnMultiLineEditableTextBoxChangedEvent__DelegateSignature", FnName));
 
 	Params::quit_survey_screen_bpw_C_BndEvt__Feedback_TextBox_K2Node_ComponentBoundEvent_3_OnMultiLineEditableTextBoxChangedEvent__DelegateSignature Parms{};
 
@@ -75,10 +69,8 @@ void Uquit_survey_screen_bpw_C::BndEvt__Feedback_TextBox_K2Node_ComponentBoundEv
 
 void Uquit_survey_screen_bpw_C::Send_Survey()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "Send Survey");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Send Survey", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uquit_survey_screen_bpw_C::Send_Survey()
 
 void Uquit_survey_screen_bpw_C::BndEvt__Close_Button_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "BndEvt__Close_Button_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Close_Button_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uquit_survey_screen_bpw_C::BndEvt__Close_Button_K2Node_ComponentBoundEvent_
 
 void Uquit_survey_screen_bpw_C::CloseScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "CloseScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Uquit_survey_screen_bpw_C::CloseScreen()
 
 void Uquit_survey_screen_bpw_C::BndEvt__Submit_Button_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "BndEvt__Submit_Button_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Submit_Button_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -133,10 +119,8 @@ void Uquit_survey_screen_bpw_C::BndEvt__Submit_Button_K2Node_ComponentBoundEvent
 
 void Uquit_survey_screen_bpw_C::OptionButtonClicked(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "OptionButtonClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OptionButtonClicked", FnName));
 
 	Params::quit_survey_screen_bpw_C_OptionButtonClicked Parms{};
 
@@ -153,10 +137,8 @@ void Uquit_survey_screen_bpw_C::OptionButtonClicked(class UArchonUserButton* But
 
 void Uquit_survey_screen_bpw_C::BndEvt__Option_Other_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "BndEvt__Option_Other_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Option_Other_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::quit_survey_screen_bpw_C_BndEvt__Option_Other_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -171,10 +153,8 @@ void Uquit_survey_screen_bpw_C::BndEvt__Option_Other_K2Node_ComponentBoundEvent_
 
 void Uquit_survey_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -187,10 +167,8 @@ void Uquit_survey_screen_bpw_C::Construct()
 
 void Uquit_survey_screen_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::quit_survey_screen_bpw_C_PreConstruct Parms{};
 
@@ -207,10 +185,8 @@ void Uquit_survey_screen_bpw_C::PreConstruct(bool IsDesignTime)
 
 class UWidget* Uquit_survey_screen_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::quit_survey_screen_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -227,10 +203,8 @@ class UWidget* Uquit_survey_screen_bpw_C::GetDefaultFocusedWidget()
 
 void Uquit_survey_screen_bpw_C::GetPlayerPositionJSON(struct FJsonBPObjectField* JSON_Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "GetPlayerPositionJSON");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerPositionJSON", FnName));
 
 	Params::quit_survey_screen_bpw_C_GetPlayerPositionJSON Parms{};
 
@@ -248,10 +222,8 @@ void Uquit_survey_screen_bpw_C::GetPlayerPositionJSON(struct FJsonBPObjectField*
 
 struct FJsonBPObjectField Uquit_survey_screen_bpw_C::CreateShuffledOptionsJSON()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("quit_survey_screen_bpw_C", "CreateShuffledOptionsJSON");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateShuffledOptionsJSON", FnName));
 
 	Params::quit_survey_screen_bpw_C_CreateShuffledOptionsJSON Parms{};
 

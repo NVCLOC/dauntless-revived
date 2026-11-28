@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UMyGameInstance_C::ExecuteUbergraph_MyGameInstance(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "ExecuteUbergraph_MyGameInstance");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "MyGameInstance_C", "ExecuteUbergraph_MyGameInstance", FuncInfo);
 
 	Params::MyGameInstance_C_ExecuteUbergraph_MyGameInstance Parms{};
 
@@ -41,10 +39,8 @@ void UMyGameInstance_C::ExecuteUbergraph_MyGameInstance(int32 EntryPoint)
 
 void UMyGameInstance_C::ShowQuitSurveyScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "ShowQuitSurveyScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowQuitSurveyScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void UMyGameInstance_C::ShowQuitSurveyScreen()
 
 void UMyGameInstance_C::Show_MainMenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "Show MainMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show MainMenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void UMyGameInstance_C::Show_MainMenu()
 
 void UMyGameInstance_C::ShowLoadingScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "ShowLoadingScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowLoadingScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void UMyGameInstance_C::ShowLoadingScreen()
 
 void UMyGameInstance_C::DestroyActiveSession()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "DestroyActiveSession");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyActiveSession", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void UMyGameInstance_C::DestroyActiveSession()
 
 void UMyGameInstance_C::GotoMainMenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "GotoMainMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GotoMainMenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void UMyGameInstance_C::GotoMainMenu()
 
 void UMyGameInstance_C::HandleTravelError(ETravelFailure FailureType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "HandleTravelError");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleTravelError", FnName));
 
 	Params::MyGameInstance_C_HandleTravelError Parms{};
 
@@ -134,10 +120,8 @@ void UMyGameInstance_C::HandleTravelError(ETravelFailure FailureType)
 
 void UMyGameInstance_C::HandleNetworkError(ENetworkFailure FailureType, bool bIsServer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "HandleNetworkError");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleNetworkError", FnName));
 
 	Params::MyGameInstance_C_HandleNetworkError Parms{};
 
@@ -153,10 +137,8 @@ void UMyGameInstance_C::HandleNetworkError(ENetworkFailure FailureType, bool bIs
 
 void UMyGameInstance_C::OnSuccess_87273E2B480CEE79C9C9859A60AD6AD7()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "OnSuccess_87273E2B480CEE79C9C9859A60AD6AD7");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_87273E2B480CEE79C9C9859A60AD6AD7", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +149,8 @@ void UMyGameInstance_C::OnSuccess_87273E2B480CEE79C9C9859A60AD6AD7()
 
 void UMyGameInstance_C::OnFailure_87273E2B480CEE79C9C9859A60AD6AD7()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "OnFailure_87273E2B480CEE79C9C9859A60AD6AD7");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_87273E2B480CEE79C9C9859A60AD6AD7", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -181,10 +161,8 @@ void UMyGameInstance_C::OnFailure_87273E2B480CEE79C9C9859A60AD6AD7()
 
 void UMyGameInstance_C::StartPlayingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "StartPlayingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartPlayingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -199,10 +177,8 @@ void UMyGameInstance_C::StartPlayingState()
 
 bool UMyGameInstance_C::LookupCellCatalogRow(const class FName& RowName, struct FCellCatalogTableData* OutRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MyGameInstance_C", "LookupCellCatalogRow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LookupCellCatalogRow", FnName));
 
 	Params::MyGameInstance_C_LookupCellCatalogRow Parms{};
 

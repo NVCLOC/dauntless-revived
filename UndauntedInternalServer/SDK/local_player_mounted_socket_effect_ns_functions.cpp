@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 bool Ulocal_player_mounted_socket_effect_ns_C::ShouldSpawnParticle(class USkeletalMeshComponent* MeshComp) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("local_player_mounted_socket_effect_ns_C", "ShouldSpawnParticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldSpawnParticle", FnName));
 
 	Params::local_player_mounted_socket_effect_ns_C_ShouldSpawnParticle Parms{};
 
@@ -47,10 +45,8 @@ bool Ulocal_player_mounted_socket_effect_ns_C::ShouldSpawnParticle(class USkelet
 
 void Ulocal_player_mounted_socket_effect_ns_C::Internal_ShouldShowDismountWarning(class USkeletalMeshComponent* Skeletal_MeshComponent, bool* NewParam) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("local_player_mounted_socket_effect_ns_C", "Internal_ShouldShowDismountWarning");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_ShouldShowDismountWarning", FnName));
 
 	Params::local_player_mounted_socket_effect_ns_C_Internal_ShouldShowDismountWarning Parms{};
 
@@ -73,10 +69,8 @@ void Ulocal_player_mounted_socket_effect_ns_C::Internal_ShouldShowDismountWarnin
 
 bool Ulocal_player_mounted_socket_effect_ns_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("local_player_mounted_socket_effect_ns_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::local_player_mounted_socket_effect_ns_C_Received_NotifyBegin Parms{};
 
@@ -99,10 +93,8 @@ bool Ulocal_player_mounted_socket_effect_ns_C::Received_NotifyBegin(class USkele
 
 bool Ulocal_player_mounted_socket_effect_ns_C::Received_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("local_player_mounted_socket_effect_ns_C", "Received_NotifyEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyEnd", FnName));
 
 	Params::local_player_mounted_socket_effect_ns_C_Received_NotifyEnd Parms{};
 
@@ -123,10 +115,8 @@ bool Ulocal_player_mounted_socket_effect_ns_C::Received_NotifyEnd(class USkeleta
 
 void Ulocal_player_mounted_socket_effect_ns_C::Internal_PostAkAudioEvent(class USkeletalMeshComponent* SkeletalMeshComponent, class UAkAudioEventBase* Event) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("local_player_mounted_socket_effect_ns_C", "Internal_PostAkAudioEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_PostAkAudioEvent", FnName));
 
 	Params::local_player_mounted_socket_effect_ns_C_Internal_PostAkAudioEvent Parms{};
 
@@ -144,10 +134,8 @@ void Ulocal_player_mounted_socket_effect_ns_C::Internal_PostAkAudioEvent(class U
 
 class FString Ulocal_player_mounted_socket_effect_ns_C::GetNotifyName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("local_player_mounted_socket_effect_ns_C", "GetNotifyName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNotifyName", FnName));
 
 	Params::local_player_mounted_socket_effect_ns_C_GetNotifyName Parms{};
 

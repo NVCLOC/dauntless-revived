@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void Iprogression_interface_C::SetRankInTrack(class FName Track, int32 Rank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("progression_interface_C", "SetRankInTrack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetRankInTrack", FnName));
 
 	Params::progression_interface_C_SetRankInTrack Parms{};
 
@@ -45,10 +43,8 @@ void Iprogression_interface_C::SetRankInTrack(class FName Track, int32 Rank)
 
 void Iprogression_interface_C::RequestPendingRewards(class UCanvasPanel* DisplayPanel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("progression_interface_C", "RequestPendingRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RequestPendingRewards", FnName));
 
 	Params::progression_interface_C_RequestPendingRewards Parms{};
 
@@ -61,15 +57,13 @@ void Iprogression_interface_C::RequestPendingRewards(class UCanvasPanel* Display
 // Function progression_interface.progression_interface_C.GetObjectivesProgressedDuringHunt
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FQuestObjectiveChangedEvent>*HuntQuestsProgressed                                   (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FChallengeObjectiveModifiedEvent>*HuntChallengesProgressed                               (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FQuestObjectiveChangedEvent>*HuntQuestsProgressed                                   (Parm, OutParm, ZeroConstructor)
+// TArray<struct FChallengeObjectiveModifiedEvent>*HuntChallengesProgressed                               (Parm, OutParm, ZeroConstructor)
 
 void Iprogression_interface_C::GetObjectivesProgressedDuringHunt(TArray<struct FQuestObjectiveChangedEvent>* HuntQuestsProgressed, TArray<struct FChallengeObjectiveModifiedEvent>* HuntChallengesProgressed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("progression_interface_C", "GetObjectivesProgressedDuringHunt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetObjectivesProgressedDuringHunt", FnName));
 
 	Params::progression_interface_C_GetObjectivesProgressedDuringHunt Parms{};
 
@@ -91,10 +85,8 @@ void Iprogression_interface_C::GetObjectivesProgressedDuringHunt(TArray<struct F
 
 void Iprogression_interface_C::GetRankInTrack(class FName Track, int32* Rank) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("progression_interface_C", "GetRankInTrack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetRankInTrack", FnName));
 
 	Params::progression_interface_C_GetRankInTrack Parms{};
 

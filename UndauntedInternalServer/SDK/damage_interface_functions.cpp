@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Idamage_interface_C::GetDamageRow(class FName DamageKey, struct FDamageTableData* DamageRow, float* DamageScale, bool* RowFound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("damage_interface_C", "GetDamageRow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDamageRow", FnName));
 
 	Params::damage_interface_C_GetDamageRow Parms{};
 

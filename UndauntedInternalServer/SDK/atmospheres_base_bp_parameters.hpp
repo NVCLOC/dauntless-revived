@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "weather_type_enum_structs.hpp"
-#include "AtmosphereLayer_structs.hpp"
-#include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
-#include "AtmosphereScalarParameters_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "AtmosphereRing_structs.hpp"
 #include "AtmosphereLinearColorParameters_structs.hpp"
+#include "AtmosphereScalarParameters_structs.hpp"
+#include "weather_type_enum_structs.hpp"
+#include "AtmosphereRing_structs.hpp"
+#include "Archon_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "Engine_structs.hpp"
+#include "AtmosphereLayer_structs.hpp"
 #include "AtmosphereCard_structs.hpp"
 #include "InputCore_structs.hpp"
 
@@ -49,7 +49,7 @@ public:
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x00F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_FC[0x4];                                       // 0x00FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class Aatmospheres_base_bp_C*>         CallFunc_GetAllActorsOfClass_OutActors;            // 0x0100(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class Aatmospheres_base_bp_C*>         CallFunc_GetAllActorsOfClass_OutActors;            // 0x0100(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_111[0x3];                                      // 0x0111(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         K2Node_Event_SetWindRotation;                      // 0x0114(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -106,8 +106,8 @@ DUMPER7_ASSERTS_atmospheres_base_bp_C_InpActEvt_CycleAtmosphere_K2Node_InputActi
 struct atmospheres_base_bp_C_UserConstructionScript final
 {
 public:
-	TArray<class ASceneCaptureCube*>              NewLocalVar_0;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
-	TArray<class ASceneCaptureCube*>              CallFunc_GetAllActorsOfClass_OutActors;            // 0x0010(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class ASceneCaptureCube*>              NewLocalVar_0;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
+	TArray<class ASceneCaptureCube*>              CallFunc_GetAllActorsOfClass_OutActors;            // 0x0010(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_21[0x7];                                       // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ASceneCaptureCube*                      CallFunc_Array_Get_Item;                           // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -168,7 +168,7 @@ DUMPER7_ASSERTS_atmospheres_base_bp_C_PositionAtmosphereCards;
 struct atmospheres_base_bp_C_SetScalarParameters final
 {
 public:
-	TArray<struct FAtmosphereScalarParameters>    LParameters;                                       // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FAtmosphereScalarParameters>    LParameters;                                       // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FAtmosphereScalarParameters            CallFunc_Array_Get_Item;                           // 0x0014(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -321,7 +321,7 @@ public:
 	class FName                                   CallFunc_MakeLiteralName_ReturnValue_70;           // 0x05A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FAtmosphereScalarParameters            K2Node_MakeStruct_AtmosphereScalarParameters_69;   // 0x05B0(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FAtmosphereScalarParameters            K2Node_MakeStruct_AtmosphereScalarParameters_70;   // 0x05BC(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FAtmosphereScalarParameters>    K2Node_MakeArray_Array;                            // 0x05C8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAtmosphereScalarParameters>    K2Node_MakeArray_Array;                            // 0x05C8(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_atmospheres_base_bp_C_SetScalarParameters;
 
@@ -330,7 +330,7 @@ DUMPER7_ASSERTS_atmospheres_base_bp_C_SetScalarParameters;
 struct atmospheres_base_bp_C_UpdateSkyLight final
 {
 public:
-	TArray<class Aatmosphere_spawner_bp_C*>       CallFunc_GetAllActorsOfClass_OutActors;            // 0x0000(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class Aatmosphere_spawner_bp_C*>       CallFunc_GetAllActorsOfClass_OutActors;            // 0x0000(0x0010)(ZeroConstructor, ReferenceParm)
 	class Aatmosphere_spawner_bp_C*               CallFunc_Array_Get_Item;                           // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Array_IsValidIndex_ReturnValue;           // 0x0018(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_19[0x3];                                       // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -376,7 +376,7 @@ DUMPER7_ASSERTS_atmospheres_base_bp_C_HandleCloudCardsToggle;
 struct atmospheres_base_bp_C_Set_Vector_Parameters final
 {
 public:
-	TArray<struct FAtmosphereLinearColorParameters> LParameters;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FAtmosphereLinearColorParameters> LParameters;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FAtmosphereLinearColorParameters       CallFunc_Array_Get_Item;                           // 0x0014(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -435,7 +435,7 @@ public:
 	class FName                                   CallFunc_MakeLiteralName_ReturnValue_24;           // 0x033C(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FAtmosphereLinearColorParameters       K2Node_MakeStruct_AtmosphereLinearColorParameters_24; // 0x0344(0x0018)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_35C[0x4];                                      // 0x035C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAtmosphereLinearColorParameters> K2Node_MakeArray_Array;                          // 0x0360(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAtmosphereLinearColorParameters> K2Node_MakeArray_Array;                          // 0x0360(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_atmospheres_base_bp_C_Set_Vector_Parameters;
 
@@ -624,7 +624,7 @@ public:
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         CallFunc_GetAllActorsWithInterface_OutActors;      // 0x0010(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         CallFunc_GetAllActorsWithInterface_OutActors;      // 0x0010(0x0010)(ZeroConstructor, ReferenceParm)
 	class AActor*                                 CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])

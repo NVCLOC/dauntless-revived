@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 bool ABPGS_ArchonEscalation_GameState_C::HasFinishedLoading() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_ArchonEscalation_GameState_C", "HasFinishedLoading");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasFinishedLoading", FnName));
 
 	Params::BPGS_ArchonEscalation_GameState_C_HasFinishedLoading Parms{};
 

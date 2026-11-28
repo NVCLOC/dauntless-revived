@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
+#include "Engine_structs.hpp"
+#include "AtmosphereLayer_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "AtmosphereLayer_structs.hpp"
-#include "Engine_structs.hpp"
 #include "AtmosphereRing_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "weather_type_enum_structs.hpp"
 #include "AtmosphereCard_structs.hpp"
+#include "weather_type_enum_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -114,12 +114,12 @@ public:
 	float                                         cloud_highlight_intensity;                         // 0x049C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         cloud_rimlight_falloff;                            // 0x04A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	uint8                                         Pad_4A4[0x4];                                      // 0x04A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAtmosphereRing>                CloudRings;                                        // 0x04A8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<class UParticleSystemComponent*>       InstancedRings;                                    // 0x04B8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<struct FAtmosphereLayer>               CloudLayers;                                       // 0x04C8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<class UParticleSystemComponent*>       InstancedLayers;                                   // 0x04D8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<struct FAtmosphereCard>                CloudCards;                                        // 0x04E8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UStaticMeshComponent*>           InstancedCards;                                    // 0x04F8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, AdvancedDisplay, HasGetValueTypeHash)
+	TArray<struct FAtmosphereRing>                CloudRings;                                        // 0x04A8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<class UParticleSystemComponent*>       InstancedRings;                                    // 0x04B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
+	TArray<struct FAtmosphereLayer>               CloudLayers;                                       // 0x04C8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<class UParticleSystemComponent*>       InstancedLayers;                                   // 0x04D8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
+	TArray<struct FAtmosphereCard>                CloudCards;                                        // 0x04E8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UStaticMeshComponent*>           InstancedCards;                                    // 0x04F8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference, AdvancedDisplay)
 	float                                         distant_cloud_color_blend;                         // 0x0508(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Height_Fog_End_Distance;                           // 0x050C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         wind_rotation;                                     // 0x0510(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -197,7 +197,7 @@ public:
 	float                                         cloth_ao;                                          // 0x06BC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	float                                         foliage_ao;                                        // 0x06C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
 	float                                         world_ao;                                          // 0x06C4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
-	TArray<class AActor*>                         CachedAtmospheres;                                 // 0x06C8(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class AActor*>                         CachedAtmospheres;                                 // 0x06C8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	bool                                          Lightning;                                         // 0x06D8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_6D9[0x3];                                      // 0x06D9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FLinearColor                           lightning_colour;                                  // 0x06DC(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

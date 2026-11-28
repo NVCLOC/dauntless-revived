@@ -16,12 +16,12 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass breakparts_guide_bpw.breakparts_guide_bpw_C
-// 0x0010 (0x0360 - 0x0350)
+// 0x0010 (0x0358 - 0x0348)
 class Ubreakparts_guide_bpw_C final : public UBreakPartsGuideWidget
 {
 public:
-	class Uw_lobby_breakpart_item_C*              w_lobby_breakpart_item;                            // 0x0350(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Uw_lobby_breakpart_item_C*              w_lobby_breakpart_item_C_0;                        // 0x0358(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uw_lobby_breakpart_item_C*              w_lobby_breakpart_item;                            // 0x0348(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uw_lobby_breakpart_item_C*              w_lobby_breakpart_item_C_0;                        // 0x0350(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

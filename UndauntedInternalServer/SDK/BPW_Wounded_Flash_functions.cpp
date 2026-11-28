@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UBPW_Wounded_Flash_C::ExecuteUbergraph_BPW_Wounded_Flash(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_Wounded_Flash_C", "ExecuteUbergraph_BPW_Wounded_Flash");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPW_Wounded_Flash_C", "ExecuteUbergraph_BPW_Wounded_Flash", FuncInfo);
 
 	Params::BPW_Wounded_Flash_C_ExecuteUbergraph_BPW_Wounded_Flash Parms{};
 
@@ -41,10 +39,8 @@ void UBPW_Wounded_Flash_C::ExecuteUbergraph_BPW_Wounded_Flash(int32 EntryPoint)
 
 void UBPW_Wounded_Flash_C::BleedAnim()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_Wounded_Flash_C", "BleedAnim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BleedAnim", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void UBPW_Wounded_Flash_C::BleedAnim()
 
 void UBPW_Wounded_Flash_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_Wounded_Flash_C", "OnAnimationFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationFinished", FnName));
 
 	Params::BPW_Wounded_Flash_C_OnAnimationFinished Parms{};
 

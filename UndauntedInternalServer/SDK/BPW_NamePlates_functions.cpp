@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UBPW_NamePlates_C::ExecuteUbergraph_BPW_NamePlates(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_NamePlates_C", "ExecuteUbergraph_BPW_NamePlates");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPW_NamePlates_C", "ExecuteUbergraph_BPW_NamePlates", FuncInfo);
 
 	Params::BPW_NamePlates_C_ExecuteUbergraph_BPW_NamePlates Parms{};
 
@@ -43,10 +41,8 @@ void UBPW_NamePlates_C::ExecuteUbergraph_BPW_NamePlates(int32 EntryPoint)
 
 void UBPW_NamePlates_C::EnableHighlight(bool bIsHighlighted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_NamePlates_C", "EnableHighlight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableHighlight", FnName));
 
 	Params::BPW_NamePlates_C_EnableHighlight Parms{};
 
@@ -63,10 +59,8 @@ void UBPW_NamePlates_C::EnableHighlight(bool bIsHighlighted)
 
 void UBPW_NamePlates_C::InitPlayerClientNameplate(class AArchonCharacter* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_NamePlates_C", "InitPlayerClientNameplate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitPlayerClientNameplate", FnName));
 
 	Params::BPW_NamePlates_C_InitPlayerClientNameplate Parms{};
 
@@ -83,10 +77,8 @@ void UBPW_NamePlates_C::InitPlayerClientNameplate(class AArchonCharacter* Player
 
 void UBPW_NamePlates_C::CancelFill(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_NamePlates_C", "CancelFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelFill", FnName));
 
 	Params::BPW_NamePlates_C_CancelFill Parms{};
 
@@ -104,10 +96,8 @@ void UBPW_NamePlates_C::CancelFill(class APawn* UsingPawn)
 
 void UBPW_NamePlates_C::StartFill(class APawn* UsingPawn, float Duration_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_NamePlates_C", "StartFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartFill", FnName));
 
 	Params::BPW_NamePlates_C_StartFill Parms{};
 
@@ -123,10 +113,8 @@ void UBPW_NamePlates_C::StartFill(class APawn* UsingPawn, float Duration_0)
 
 void UBPW_NamePlates_C::SetAtmosphere()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_NamePlates_C", "SetAtmosphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAtmosphere", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +127,8 @@ void UBPW_NamePlates_C::SetAtmosphere()
 
 bool UBPW_NamePlates_C::GetSocialFeatureEnabled()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_NamePlates_C", "GetSocialFeatureEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSocialFeatureEnabled", FnName));
 
 	Params::BPW_NamePlates_C_GetSocialFeatureEnabled Parms{};
 
@@ -153,16 +139,14 @@ bool UBPW_NamePlates_C::GetSocialFeatureEnabled()
 
 
 // Function BPW_NamePlates.BPW_NamePlates_C.GetActorsToIgnore
-// (Event, Protected, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Protected, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>                   ReturnValue                                            (Parm, OutParm, ReturnParm, HasGetValueTypeHash)
+// TArray<class AActor*>                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm)
 
 TArray<class AActor*> UBPW_NamePlates_C::GetActorsToIgnore()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_NamePlates_C", "GetActorsToIgnore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetActorsToIgnore", FnName));
 
 	Params::BPW_NamePlates_C_GetActorsToIgnore Parms{};
 

@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
+#include "EPlayerDismountCreatureType_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "Engine_structs.hpp"
 #include "EPlayerMountedCreatureAnimState_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "EPlayerDismountCreatureType_structs.hpp"
-#include "AkAudio_structs.hpp"
 #include "PhoenixAnimationCore_structs.hpp"
+#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -98,7 +98,7 @@ public:
 	void SpawnSpeedlineEffects();
 	void DestroySpeedlineEffects();
 	void TickSpeedlineEffects();
-	void GetDesiredCameraSettings(float DefaultCameraDistance, float DefaultCameraFOV, const struct FVector& DefaultCameraOffset, const struct FVector& DefaultCameraTargetOffset, float DefaultCameraLagSpeed, float* CameraDistance, float* CameraFoV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed);
+	void GetDesiredCameraSettings(float DefaultCameraDistance, float DefaultCameraFOV, const struct FVector& DefaultCameraOffset, const struct FVector& DefaultCameraTargetOffset, float DefaultCameraLagSpeed, float* CameraDistance, float* CameraFOV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed);
 	void RotateCameraToMaintainRelativeOffset(float DeltaTime);
 
 	void HasDesiredCameraSettings(bool* bReturnValue) const;

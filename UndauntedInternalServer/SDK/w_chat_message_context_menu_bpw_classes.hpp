@@ -19,19 +19,19 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_chat_message_context_menu_bpw.w_chat_message_context_menu_bpw_C
-// 0x0088 (0x03F0 - 0x0368)
+// 0x0088 (0x03E8 - 0x0360)
 class Uw_chat_message_context_menu_bpw_C final : public UChatMessageContextMenu
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0368(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class UBorder*                                MenuBorder;                                        // 0x0370(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Uw_ChatMessage_bpw_C*                   MessageWidget;                                     // 0x0378(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
-	class Uw_chat_bpw_C*                          ChatWindow;                                        // 0x0380(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
-	struct FChatUserInfo                          ContextUser;                                       // 0x0388(0x0038)(Edit, BlueprintVisible, DisableEditOnInstance)
-	bool                                          IsSelf;                                            // 0x03C0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3C1[0x3];                                      // 0x03C1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         ItemHeight;                                        // 0x03C4(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
-	struct FSlateColor                            ClickableItemTextColor;                            // 0x03C8(0x0028)(Edit, BlueprintVisible, BlueprintReadOnly, ExposeOnSpawn)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0360(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class UBorder*                                MenuBorder;                                        // 0x0368(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uw_ChatMessage_bpw_C*                   MessageWidget;                                     // 0x0370(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
+	class Uw_chat_bpw_C*                          ChatWindow;                                        // 0x0378(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
+	struct FChatUserInfo                          ContextUser;                                       // 0x0380(0x0038)(Edit, BlueprintVisible, DisableEditOnInstance)
+	bool                                          IsSelf;                                            // 0x03B8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3B9[0x3];                                      // 0x03B9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         ItemHeight;                                        // 0x03BC(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
+	struct FSlateColor                            ClickableItemTextColor;                            // 0x03C0(0x0028)(Edit, BlueprintVisible, BlueprintReadOnly, ExposeOnSpawn)
 
 public:
 	void ExecuteUbergraph_w_chat_message_context_menu_bpw(int32 EntryPoint);

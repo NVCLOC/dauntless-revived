@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool Udp_store_empowered_value_n_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_store_empowered_value_n_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::dp_store_empowered_value_n_C_Received_Notify Parms{};
 

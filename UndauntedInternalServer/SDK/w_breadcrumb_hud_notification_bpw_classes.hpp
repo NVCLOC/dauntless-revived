@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_breadcrumb_hud_notification_bpw.w_breadcrumb_hud_notification_bpw_C
-// 0x0000 (0x0400 - 0x0400)
+// 0x0000 (0x03F8 - 0x03F8)
 class Uw_breadcrumb_hud_notification_bpw_C final : public UBreadcrumbHUDNotificationWidget
 {
 public:

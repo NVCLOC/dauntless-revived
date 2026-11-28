@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 bool UNotify_WeaponDamageState_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Notify_WeaponDamageState_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::Notify_WeaponDamageState_C_Received_NotifyBegin Parms{};
 

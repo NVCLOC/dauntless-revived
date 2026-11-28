@@ -25,7 +25,7 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	float                                         LCineStartTime;                                    // 0x00B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_BC[0x4];                                       // 0x00BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class Aisland_player_arrival_marker_bp_C*> LIslandArrivalMarkers;                         // 0x00C0(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class Aisland_player_arrival_marker_bp_C*> LIslandArrivalMarkers;                         // 0x00C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	TSoftObjectPtr<class ULevelSequence>          IslandApproachLevelSequence;                       // 0x00D0(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	uint8                                         Pad_F8[0x8];                                       // 0x00F8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             LArrivalCineLocation;                              // 0x0100(0x0030)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor)
@@ -41,8 +41,8 @@ public:
 
 public:
 	void ExecuteUbergraph_bpgm_arrival_cinematic_bpc(int32 EntryPoint);
-	void PlayArrivalCinematic();
 	void OnServerCineStop();
+	void PlayArrivalCinematic();
 	void SpawnCinematicTrigger();
 
 public:

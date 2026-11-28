@@ -30,15 +30,6 @@ public:
 };
 DUMPER7_ASSERTS_lockoncam_input_bpc_C_ExecuteUbergraph_lockoncam_input_bpc;
 
-// Function lockoncam_input_bpc.lockoncam_input_bpc_C.HandleToggleSheathePressed
-// 0x0018 (0x0018 - 0x0000)
-struct lockoncam_input_bpc_C_HandleToggleSheathePressed final
-{
-public:
-	struct FKey                                   Key;                                               // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_lockoncam_input_bpc_C_HandleToggleSheathePressed;
-
 // Function lockoncam_input_bpc.lockoncam_input_bpc_C.HandleResetCameraPressed
 // 0x0018 (0x0018 - 0x0000)
 struct lockoncam_input_bpc_C_HandleResetCameraPressed final
@@ -47,6 +38,15 @@ public:
 	struct FKey                                   Key;                                               // 0x0000(0x0018)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_lockoncam_input_bpc_C_HandleResetCameraPressed;
+
+// Function lockoncam_input_bpc.lockoncam_input_bpc_C.HandleToggleSheathePressed
+// 0x0018 (0x0018 - 0x0000)
+struct lockoncam_input_bpc_C_HandleToggleSheathePressed final
+{
+public:
+	struct FKey                                   Key;                                               // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_lockoncam_input_bpc_C_HandleToggleSheathePressed;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubpw_hud_status_effect_bar_C::ExecuteUbergraph_bpw_hud_status_effect_bar(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_status_effect_bar_C", "ExecuteUbergraph_bpw_hud_status_effect_bar");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bpw_hud_status_effect_bar_C", "ExecuteUbergraph_bpw_hud_status_effect_bar", FuncInfo);
 
 	Params::bpw_hud_status_effect_bar_C_ExecuteUbergraph_bpw_hud_status_effect_bar Parms{};
 
@@ -43,10 +41,8 @@ void Ubpw_hud_status_effect_bar_C::ExecuteUbergraph_bpw_hud_status_effect_bar(in
 
 void Ubpw_hud_status_effect_bar_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_status_effect_bar_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::bpw_hud_status_effect_bar_C_PreConstruct Parms{};
 

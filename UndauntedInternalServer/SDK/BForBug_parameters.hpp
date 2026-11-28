@@ -21,7 +21,7 @@ SDK_PARAM_NAMESPACE_START
 struct BForBugStatics_GatherAllBugData final
 {
 public:
-	TArray<struct FBugData>                       ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FBugData>                       ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_BForBugStatics_GatherAllBugData;
 
@@ -50,30 +50,6 @@ public:
 	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_BForBugStatics_GetBugSummaryInfo;
-
-// Function BForBug.BugDataInterface.GetBugAttachmentTextBlueprint
-// 0x0028 (0x0028 - 0x0000)
-struct BugDataInterface_GetBugAttachmentTextBlueprint final
-{
-public:
-	class FString                                 OutAttachmentName;                                 // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 OutAttachmentBody;                                 // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_21[0x7];                                       // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_BugDataInterface_GetBugAttachmentTextBlueprint;
-
-// Function BForBug.BugDataInterface.GetBugSummaryInfoBlueprint
-// 0x0028 (0x0028 - 0x0000)
-struct BugDataInterface_GetBugSummaryInfoBlueprint final
-{
-public:
-	class FString                                 OutPrefix;                                         // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 OutData;                                           // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          ReturnValue;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_21[0x7];                                       // 0x0021(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_BugDataInterface_GetBugSummaryInfoBlueprint;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

@@ -30,7 +30,7 @@ DUMPER7_ASSERTS_skyfish_destination_driven_interface_C_SetNewDestination;
 struct skyfish_destination_driven_interface_C_SetNewDestinations final
 {
 public:
-	TArray<struct FVector2D>                      Destinations;                                      // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FVector2D>                      Destinations;                                      // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_skyfish_destination_driven_interface_C_SetNewDestinations;
 

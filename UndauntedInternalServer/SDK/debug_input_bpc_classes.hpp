@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -28,12 +28,12 @@ public:
 
 public:
 	void ExecuteUbergraph_debug_input_bpc(int32 EntryPoint);
-	void HandleResetCameraReleased(struct FKey& Key);
-	void HandleInteractReleased(struct FKey& Key);
-	void HandleSprintReleased(struct FKey& Key);
-	void HandleResetCameraPress(struct FKey& Key);
 	void HandleInteractPress(struct FKey& Key);
+	void HandleInteractReleased(struct FKey& Key);
+	void HandleResetCameraPress(struct FKey& Key);
+	void HandleResetCameraReleased(struct FKey& Key);
 	void HandleSprintPress(const struct FKey& Key);
+	void HandleSprintReleased(struct FKey& Key);
 
 public:
 	static class UClass* StaticClass()

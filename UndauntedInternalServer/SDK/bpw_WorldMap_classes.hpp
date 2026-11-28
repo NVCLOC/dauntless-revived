@@ -17,11 +17,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass bpw_WorldMap.bpw_WorldMap_C
-// 0x0008 (0x02E0 - 0x02D8)
+// 0x0008 (0x02D8 - 0x02D0)
 class Ubpw_WorldMap_C final : public UUserWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_bpw_WorldMap(int32 EntryPoint);

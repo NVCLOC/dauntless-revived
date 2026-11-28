@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_interaction_owner.BPI_interaction_owner_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_interaction_owner_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_interaction_owner_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void ExecutePayload(class APawn* SuccessfulInteractor);
 	void SetInteractionAvailabilty(bool Active_, bool* Active);

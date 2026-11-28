@@ -18,9 +18,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass weapon_bpi.weapon_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Iweapon_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iweapon_bpi_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void SpecialAttackReady(bool* QReady);
 	void GetUsesAutoAttachment(bool* UsesAutoAttachment);

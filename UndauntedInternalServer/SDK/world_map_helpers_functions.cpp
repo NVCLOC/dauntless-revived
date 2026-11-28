@@ -23,18 +23,16 @@ SDK_NAMESPACE_START
 // bool                                    GetNormalHunts                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // bool                                    GetHeroicHunts                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>*                    HuntIDs_Patrol                                         (Parm, OutParm, HasGetValueTypeHash)
-// TArray<class FName>*                    HuntIDs_Expedition                                     (Parm, OutParm, HasGetValueTypeHash)
-// TArray<class FName>*                    HuntIDs_Pursuit                                        (Parm, OutParm, HasGetValueTypeHash)
-// TArray<class FName>*                    HuntIDs_Quest                                          (Parm, OutParm, HasGetValueTypeHash)
-// TArray<class FName>*                    HuntIDs_Daily                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    HuntIDs_Patrol                                         (Parm, OutParm, ZeroConstructor)
+// TArray<class FName>*                    HuntIDs_Expedition                                     (Parm, OutParm, ZeroConstructor)
+// TArray<class FName>*                    HuntIDs_Pursuit                                        (Parm, OutParm, ZeroConstructor)
+// TArray<class FName>*                    HuntIDs_Quest                                          (Parm, OutParm, ZeroConstructor)
+// TArray<class FName>*                    HuntIDs_Daily                                          (Parm, OutParm, ZeroConstructor)
 
 void Uworld_map_helpers_C::GetUnlockedHuntIdBuckets(class APlayerController* PlayerController, bool GetNormalHunts, bool GetHeroicHunts, class UObject* __WorldContext, TArray<class FName>* HuntIDs_Patrol, TArray<class FName>* HuntIDs_Expedition, TArray<class FName>* HuntIDs_Pursuit, TArray<class FName>* HuntIDs_Quest, TArray<class FName>* HuntIDs_Daily)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("world_map_helpers_C", "GetUnlockedHuntIdBuckets");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "world_map_helpers_C", "GetUnlockedHuntIdBuckets", FuncInfo);
 
 	Params::world_map_helpers_C_GetUnlockedHuntIdBuckets Parms{};
 
@@ -72,10 +70,8 @@ void Uworld_map_helpers_C::GetUnlockedHuntIdBuckets(class APlayerController* Pla
 
 void Uworld_map_helpers_C::CanQueueForHunt(class APlayerController* PlayerController, class UObject* __WorldContext, bool* AlllowedToQueue, class FText* ReasonText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("world_map_helpers_C", "CanQueueForHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "world_map_helpers_C", "CanQueueForHunt", FuncInfo);
 
 	Params::world_map_helpers_C_CanQueueForHunt Parms{};
 
@@ -103,10 +99,8 @@ void Uworld_map_helpers_C::CanQueueForHunt(class APlayerController* PlayerContro
 
 void Uworld_map_helpers_C::GetBehemothFromQuest(class UQuest* Quest, class APlayerController* PlayerController, class UObject* __WorldContext, class FName* Behemoth, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("world_map_helpers_C", "GetBehemothFromQuest");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "world_map_helpers_C", "GetBehemothFromQuest", FuncInfo);
 
 	Params::world_map_helpers_C_GetBehemothFromQuest Parms{};
 
@@ -133,10 +127,8 @@ void Uworld_map_helpers_C::GetBehemothFromQuest(class UQuest* Quest, class APlay
 
 void Uworld_map_helpers_C::HuntActivityTypeFromTags(const struct FGameplayTagContainer& Tags, class UObject* __WorldContext, HuntActivityType::EHuntActivityType* HuntActivityType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("world_map_helpers_C", "HuntActivityTypeFromTags");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "world_map_helpers_C", "HuntActivityTypeFromTags", FuncInfo);
 
 	Params::world_map_helpers_C_HuntActivityTypeFromTags Parms{};
 
@@ -159,10 +151,8 @@ void Uworld_map_helpers_C::HuntActivityTypeFromTags(const struct FGameplayTagCon
 
 void Uworld_map_helpers_C::FindPursuitPlayerHuntIDByQuestHuntID(class FName QuestHuntID, class UObject* __WorldContext, class FName* PursuitHuntID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("world_map_helpers_C", "FindPursuitPlayerHuntIDByQuestHuntID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "world_map_helpers_C", "FindPursuitPlayerHuntIDByQuestHuntID", FuncInfo);
 
 	Params::world_map_helpers_C_FindPursuitPlayerHuntIDByQuestHuntID Parms{};
 
@@ -189,10 +179,8 @@ void Uworld_map_helpers_C::FindPursuitPlayerHuntIDByQuestHuntID(class FName Ques
 
 void Uworld_map_helpers_C::PopulateRewardsUI(class APlayerController* PlayerController, const struct FPlayerHuntTableData& HuntData, class UPanelWidget* RewardsParent, class UPanelWidget* FirstTimeRewardsParent, bool ShowFirstTimeRewards, const struct FSlateColor& DesiredForegroundColor, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("world_map_helpers_C", "PopulateRewardsUI");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "world_map_helpers_C", "PopulateRewardsUI", FuncInfo);
 
 	Params::world_map_helpers_C_PopulateRewardsUI Parms{};
 
@@ -219,10 +207,8 @@ void Uworld_map_helpers_C::PopulateRewardsUI(class APlayerController* PlayerCont
 
 void Uworld_map_helpers_C::PopulateBehemothsUI(class APlayerController* PlayerController, class FName PlayerHuntId, class UPanelWidget* BehemothsParentPanel, bool UseBrownTones, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("world_map_helpers_C", "PopulateBehemothsUI");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "world_map_helpers_C", "PopulateBehemothsUI", FuncInfo);
 
 	Params::world_map_helpers_C_PopulateBehemothsUI Parms{};
 
@@ -241,17 +227,15 @@ void Uworld_map_helpers_C::PopulateBehemothsUI(class APlayerController* PlayerCo
 // Parameters:
 // class APlayerController*                PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UPanelWidget*                     RewardsParent                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FProgressTrackEvent>&     SuccessProgress                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FProgressTrackEvent>&     SuccessProgress                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class FName                             SuccessReward                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FSlateColor&               DesiredForegroundColor                                 (BlueprintVisible, BlueprintReadOnly, Parm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uworld_map_helpers_C::PopulateRewardsSectionUI(class APlayerController* PlayerController, class UPanelWidget* RewardsParent, TArray<struct FProgressTrackEvent>& SuccessProgress, class FName SuccessReward, const struct FSlateColor& DesiredForegroundColor, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("world_map_helpers_C", "PopulateRewardsSectionUI");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "world_map_helpers_C", "PopulateRewardsSectionUI", FuncInfo);
 
 	Params::world_map_helpers_C_PopulateRewardsSectionUI Parms{};
 
@@ -278,10 +262,8 @@ void Uworld_map_helpers_C::PopulateRewardsSectionUI(class APlayerController* Pla
 
 void Uworld_map_helpers_C::IsFirstTimeRewardAvailable(class APlayerController* PlayerController, class FName PlayerHuntId, class UObject* __WorldContext, bool* IsComplete)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("world_map_helpers_C", "IsFirstTimeRewardAvailable");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "world_map_helpers_C", "IsFirstTimeRewardAvailable", FuncInfo);
 
 	Params::world_map_helpers_C_IsFirstTimeRewardAvailable Parms{};
 
@@ -305,10 +287,8 @@ void Uworld_map_helpers_C::IsFirstTimeRewardAvailable(class APlayerController* P
 
 bool Uworld_map_helpers_C::HasAvailableQuestHunt(class APlayerController* PlayerController, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("world_map_helpers_C", "HasAvailableQuestHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "world_map_helpers_C", "HasAvailableQuestHunt", FuncInfo);
 
 	Params::world_map_helpers_C_HasAvailableQuestHunt Parms{};
 

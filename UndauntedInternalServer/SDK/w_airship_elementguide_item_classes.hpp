@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_airship_elementguide_item.w_airship_elementguide_item_C
-// 0x0000 (0x0340 - 0x0340)
+// 0x0000 (0x0338 - 0x0338)
 class Uw_airship_elementguide_item_C final : public UElementGuideItemWidget
 {
 public:

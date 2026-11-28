@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uconditional_partymembermarker_C::ExecuteUbergraph_conditional_partymembermarker(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("conditional_partymembermarker_C", "ExecuteUbergraph_conditional_partymembermarker");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "conditional_partymembermarker_C", "ExecuteUbergraph_conditional_partymembermarker", FuncInfo);
 
 	Params::conditional_partymembermarker_C_ExecuteUbergraph_conditional_partymembermarker Parms{};
 
@@ -43,10 +41,8 @@ void Uconditional_partymembermarker_C::ExecuteUbergraph_conditional_partymemberm
 
 void Uconditional_partymembermarker_C::Evaluate_Marker_Conditions(class AArchonPlayerController* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("conditional_partymembermarker_C", "Evaluate Marker Conditions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate Marker Conditions", FnName));
 
 	Params::conditional_partymembermarker_C_Evaluate_Marker_Conditions Parms{};
 
@@ -63,10 +59,8 @@ void Uconditional_partymembermarker_C::Evaluate_Marker_Conditions(class AArchonP
 
 void Uconditional_partymembermarker_C::GetConditionalMarker(class UClass** Marker_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("conditional_partymembermarker_C", "GetConditionalMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetConditionalMarker", FnName));
 
 	Params::conditional_partymembermarker_C_GetConditionalMarker Parms{};
 

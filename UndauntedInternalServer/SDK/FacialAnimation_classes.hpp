@@ -16,14 +16,13 @@
 SDK_NAMESPACE_START
 
 // Class FacialAnimation.AudioCurveSourceComponent
-// 0x0040 (0x0810 - 0x07D0)
-class UAudioCurveSourceComponent final : public UAudioComponent
+// 0x0040 (0x0760 - 0x0720)
+class UAudioCurveSourceComponent final : public UAudioComponent, public ICurveSourceInterface
 {
 public:
-	uint8                                         Pad_7D0[0x8];                                      // 0x07D0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   CurveSourceBindingName;                            // 0x07D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	float                                         CurveSyncOffset;                                   // 0x07E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_7E4[0x2C];                                     // 0x07E4(0x002C)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	class FName                                   CurveSourceBindingName;                            // 0x0728(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	float                                         CurveSyncOffset;                                   // 0x0730(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_734[0x2C];                                     // 0x0734(0x002C)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -38,6 +37,11 @@ public:
 	{
 		return GetDefaultObjImpl<UAudioCurveSourceComponent>();
 	}
+
+public:
+	class FName GetBindingName() const;
+	void GetCurves(TArray<struct FNamedCurveValue>* OutValues) const;
+	float GetCurveValue(class FName CurveName) const;
 };
 DUMPER7_ASSERTS_UAudioCurveSourceComponent;
 

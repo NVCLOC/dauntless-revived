@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass game_entity_interface.game_entity_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Igame_entity_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Igame_entity_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetLookAtVector(struct FVector* LookAtVector);
 	void GetLookAtAlpha(float* LookAtAlpha);

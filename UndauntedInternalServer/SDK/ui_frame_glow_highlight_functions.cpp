@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uui_frame_glow_highlight_C::ExecuteUbergraph_ui_frame_glow_highlight(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ui_frame_glow_highlight_C", "ExecuteUbergraph_ui_frame_glow_highlight");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ui_frame_glow_highlight_C", "ExecuteUbergraph_ui_frame_glow_highlight", FuncInfo);
 
 	Params::ui_frame_glow_highlight_C_ExecuteUbergraph_ui_frame_glow_highlight Parms{};
 
@@ -41,10 +39,8 @@ void Uui_frame_glow_highlight_C::ExecuteUbergraph_ui_frame_glow_highlight(int32 
 
 void Uui_frame_glow_highlight_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ui_frame_glow_highlight_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

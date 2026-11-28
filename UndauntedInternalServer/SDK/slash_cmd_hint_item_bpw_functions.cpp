@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 struct FEventReply Uslash_cmd_hint_item_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("slash_cmd_hint_item_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::slash_cmd_hint_item_bpw_C_OnKeyDown Parms{};
 

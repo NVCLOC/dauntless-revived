@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "behemoth_requirement_result_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "debris_vfx_struct_structs.hpp"
 #include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "debris_vfx_intensity_emitter_struct_structs.hpp"
-#include "AkAudio_structs.hpp"
+#include "behemoth_requirement_result_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -30,8 +30,8 @@ public:
 	class UAnimSequenceBase*                      Animation;                                         // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ReturnValue;                                       // 0x0010(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TSet<class FName>                             LAllPossibleBones;                                 // 0x0018(0x0050)(Edit, BlueprintVisible)
-	TArray<class UMonsterPartComponent*>          LMonsterParts;                                     // 0x0068(0x0010)(Edit, BlueprintVisible, ContainsInstancedReference, HasGetValueTypeHash)
+	TSet<class FName>                             LAllPossibleBones;                                 // 0x0018(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UMonsterPartComponent*>          LMonsterParts;                                     // 0x0068(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ContainsInstancedReference)
 	class AActor*                                 LOwner;                                            // 0x0078(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                DecalSize;                                         // 0x0080(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_8C[0x4];                                       // 0x008C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -42,7 +42,7 @@ public:
 	struct FRotator                               Actor_Rotation;                                    // 0x00A0(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_AC[0x4];                                       // 0x00AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UParticleSystem*                        Particle_System_To_Use;                            // 0x00B0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fdebris_vfx_intensity_emitter_struct> Emitter_Info;                                // 0x00B8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fdebris_vfx_intensity_emitter_struct> Emitter_Info;                                // 0x00B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FRotator                               Partical_Sytem_Rotation;                           // 0x00C8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_D4[0x4];                                       // 0x00D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UParticleSystemComponent*               Partical_System;                                   // 0x00D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -111,7 +111,7 @@ public:
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable; // 0x022C(0x0010)(ConstParm, ZeroConstructor, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue_4;                    // 0x023C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_23D[0x3];                                      // 0x023D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0240(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0240(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable_1; // 0x0250(0x0010)(ConstParm, ZeroConstructor, NoDestructor)
 	struct FHitResult                             CallFunc_K2_AddLocalTransform_SweepHitResult;      // 0x0260(0x0098)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	float                                         CallFunc_BreakRotator_Roll_2;                      // 0x02F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -191,7 +191,7 @@ public:
 	uint8                                         Pad_19[0x3];                                       // 0x0019(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   SurfaceName;                                       // 0x001C(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0028(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0028(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Conv_ByteToInt_ReturnValue;               // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x003C(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])

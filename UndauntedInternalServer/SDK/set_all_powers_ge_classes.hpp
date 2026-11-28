@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass set_all_powers_ge.set_all_powers_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Uset_all_powers_ge_C final : public UGameplayEffect
 {
 public:

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Upickup_notification_queue_bpw_C::ExecuteUbergraph_pickup_notification_queue_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "ExecuteUbergraph_pickup_notification_queue_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "pickup_notification_queue_bpw_C", "ExecuteUbergraph_pickup_notification_queue_bpw", FuncInfo);
 
 	Params::pickup_notification_queue_bpw_C_ExecuteUbergraph_pickup_notification_queue_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Upickup_notification_queue_bpw_C::ExecuteUbergraph_pickup_notification_queu
 
 void Upickup_notification_queue_bpw_C::OnNotificationItemTimeout(class Upickup_notification_item_bpw_C* NotificationItem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "OnNotificationItemTimeout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNotificationItemTimeout", FnName));
 
 	Params::pickup_notification_queue_bpw_C_OnNotificationItemTimeout Parms{};
 
@@ -63,10 +59,8 @@ void Upickup_notification_queue_bpw_C::OnNotificationItemTimeout(class Upickup_n
 
 void Upickup_notification_queue_bpw_C::AddCustomNotification(const struct Fpickup_notification_item_number_struct& PickupData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "AddCustomNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddCustomNotification", FnName));
 
 	Params::pickup_notification_queue_bpw_C_AddCustomNotification Parms{};
 
@@ -83,10 +77,8 @@ void Upickup_notification_queue_bpw_C::AddCustomNotification(const struct Fpicku
 
 void Upickup_notification_queue_bpw_C::On_Progress_Granted(const struct FProgressGrant& Grant)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "On Progress Granted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Progress Granted", FnName));
 
 	Params::pickup_notification_queue_bpw_C_On_Progress_Granted Parms{};
 
@@ -104,10 +96,8 @@ void Upickup_notification_queue_bpw_C::On_Progress_Granted(const struct FProgres
 
 void Upickup_notification_queue_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::pickup_notification_queue_bpw_C_Tick Parms{};
 
@@ -128,10 +118,8 @@ void Upickup_notification_queue_bpw_C::Tick(const struct FGeometry& MyGeometry, 
 
 void Upickup_notification_queue_bpw_C::Add_Acquisition_For_Notification(const class FString& Item_ID, int32 Amount, Eloot_condition_type LootCondition, bool OverrideShouldShowChecks)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "Add Acquisition For Notification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Add Acquisition For Notification", FnName));
 
 	Params::pickup_notification_queue_bpw_C_Add_Acquisition_For_Notification Parms{};
 
@@ -149,27 +137,23 @@ void Upickup_notification_queue_bpw_C::Add_Acquisition_For_Notification(const cl
 
 void Upickup_notification_queue_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function pickup_notification_queue_bpw.pickup_notification_queue_bpw_C.Find Empty Notification Slot
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // bool*                                   Slot_Found                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // int32*                                  Empty_Slot_ID                                          (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Upickup_notification_queue_bpw_C::Find_Empty_Notification_Slot(bool* Slot_Found, int32* Empty_Slot_ID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "Find Empty Notification Slot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Find Empty Notification Slot", FnName));
 
 	Params::pickup_notification_queue_bpw_C_Find_Empty_Notification_Slot Parms{};
 
@@ -195,10 +179,8 @@ void Upickup_notification_queue_bpw_C::Find_Empty_Notification_Slot(bool* Slot_F
 
 void Upickup_notification_queue_bpw_C::Add_New_Notification(const class FString& Item_ID, int32 Amount, Eloot_condition_type ConditionType, bool UseCustomUIString, const class FString& CustomUIString, bool OverrideShouldShowChecks)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "Add New Notification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Add New Notification", FnName));
 
 	Params::pickup_notification_queue_bpw_C_Add_New_Notification Parms{};
 
@@ -223,10 +205,8 @@ void Upickup_notification_queue_bpw_C::Add_New_Notification(const class FString&
 
 void Upickup_notification_queue_bpw_C::GetProgressNotificationDetails(const class FString& ProgressTrack, bool* bIsPassProgress, class FText* Name_0, Eloot_condition_type* Condition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "GetProgressNotificationDetails");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetProgressNotificationDetails", FnName));
 
 	Params::pickup_notification_queue_bpw_C_GetProgressNotificationDetails Parms{};
 
@@ -254,10 +234,8 @@ void Upickup_notification_queue_bpw_C::GetProgressNotificationDetails(const clas
 
 void Upickup_notification_queue_bpw_C::IsHuntPassProgress(const class FString& ItemId, Eloot_condition_type ConditionType, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "IsHuntPassProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsHuntPassProgress", FnName));
 
 	Params::pickup_notification_queue_bpw_C_IsHuntPassProgress Parms{};
 
@@ -278,10 +256,8 @@ void Upickup_notification_queue_bpw_C::IsHuntPassProgress(const class FString& I
 
 void Upickup_notification_queue_bpw_C::QueueNewNotification(const struct Fpickup_notification_item_number_struct& PickupData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_queue_bpw_C", "QueueNewNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QueueNewNotification", FnName));
 
 	Params::pickup_notification_queue_bpw_C_QueueNewNotification Parms{};
 

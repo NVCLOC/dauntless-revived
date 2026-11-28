@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "projectile_base_bp_classes.hpp"
+#include "CoreUObject_structs.hpp"
+#include "Archon_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
 #include "AkAudio_structs.hpp"
 

@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 class Uvfx_particle_array_bpo_C final : public UObject
 {
 public:
-	TArray<class UParticleSystemComponent*>       Particles;                                         // 0x0028(0x0010)(Edit, BlueprintVisible, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UParticleSystemComponent*>       particles;                                         // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ContainsInstancedReference)
 
 public:
 	static class UClass* StaticClass()

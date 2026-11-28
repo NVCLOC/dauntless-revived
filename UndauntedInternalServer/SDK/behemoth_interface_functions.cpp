@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Ibehemoth_interface_C::BehemothDamageLookup(class FName DamageKey, struct FDamageTableData* DamageData, bool* RowFound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "BehemothDamageLookup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BehemothDamageLookup", FnName));
 
 	Params::behemoth_interface_C_BehemothDamageLookup Parms{};
 
@@ -51,10 +49,8 @@ void Ibehemoth_interface_C::BehemothDamageLookup(class FName DamageKey, struct F
 
 void Ibehemoth_interface_C::HideBehemoth(bool DisableCollisionOnParts)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "HideBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"HideBehemoth", FnName));
 
 	Params::behemoth_interface_C_HideBehemoth Parms{};
 
@@ -69,10 +65,8 @@ void Ibehemoth_interface_C::HideBehemoth(bool DisableCollisionOnParts)
 
 void Ibehemoth_interface_C::ShowBehemoth()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "ShowBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ShowBehemoth", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -87,10 +81,8 @@ void Ibehemoth_interface_C::ShowBehemoth()
 
 void Ibehemoth_interface_C::TrySetState_interface(Ebehemoth_states_enum State, Ebehemoth_state_event StateChangeType, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "TrySetState_interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TrySetState_interface", FnName));
 
 	Params::behemoth_interface_C_TrySetState_interface Parms{};
 
@@ -114,10 +106,8 @@ void Ibehemoth_interface_C::TrySetState_interface(Ebehemoth_states_enum State, E
 
 void Ibehemoth_interface_C::PlayBehemothMontage_interface(class UAnimMontage* BehemothMontage, float MontagePlayRate, class FName StartSection, float* Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "PlayBehemothMontage_interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PlayBehemothMontage_interface", FnName));
 
 	Params::behemoth_interface_C_PlayBehemothMontage_interface Parms{};
 
@@ -141,10 +131,8 @@ void Ibehemoth_interface_C::PlayBehemothMontage_interface(class UAnimMontage* Be
 
 void Ibehemoth_interface_C::BehemothStateMeetsRequirements(const struct Fbehemoth_requirement_struct& BehemothRequirements, bool* PassesRequirements, Ebehemoth_requirement_result* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "BehemothStateMeetsRequirements");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BehemothStateMeetsRequirements", FnName));
 
 	Params::behemoth_interface_C_BehemothStateMeetsRequirements Parms{};
 
@@ -168,10 +156,8 @@ void Ibehemoth_interface_C::BehemothStateMeetsRequirements(const struct Fbehemot
 
 void Ibehemoth_interface_C::DoBehemothGenericCheck(class FName CheckFunctionName, bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "DoBehemothGenericCheck");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DoBehemothGenericCheck", FnName));
 
 	Params::behemoth_interface_C_DoBehemothGenericCheck Parms{};
 
@@ -188,16 +174,14 @@ void Ibehemoth_interface_C::DoBehemothGenericCheck(class FName CheckFunctionName
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class APlayerController*                PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FGiveItemInfo>*           LootObtainedAtEndOfGame                                (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FGiveItemInfo>*           LootObtainedEarlierInHunt                              (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FProgressTrackEvent>*     ProgressionFromKill                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FGiveItemInfo>*           LootObtainedAtEndOfGame                                (Parm, OutParm, ZeroConstructor)
+// TArray<struct FGiveItemInfo>*           LootObtainedEarlierInHunt                              (Parm, OutParm, ZeroConstructor)
+// TArray<struct FProgressTrackEvent>*     ProgressionFromKill                                    (Parm, OutParm, ZeroConstructor)
 
 void Ibehemoth_interface_C::RollLootIDsForPlayerController(class APlayerController* PlayerController, TArray<struct FGiveItemInfo>* LootObtainedAtEndOfGame, TArray<struct FGiveItemInfo>* LootObtainedEarlierInHunt, TArray<struct FProgressTrackEvent>* ProgressionFromKill)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "RollLootIDsForPlayerController");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RollLootIDsForPlayerController", FnName));
 
 	Params::behemoth_interface_C_RollLootIDsForPlayerController Parms{};
 
@@ -223,10 +207,8 @@ void Ibehemoth_interface_C::RollLootIDsForPlayerController(class APlayerControll
 
 void Ibehemoth_interface_C::SetPatrolPoint(class AActor* PatrolPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetPatrolPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetPatrolPoint", FnName));
 
 	Params::behemoth_interface_C_SetPatrolPoint Parms{};
 
@@ -245,10 +227,8 @@ void Ibehemoth_interface_C::SetPatrolPoint(class AActor* PatrolPoint)
 
 void Ibehemoth_interface_C::PreSpawnInitialize(const struct Fbehemoth_spawn_params& SpawnParams, int32 BehemothNumber, int32 BehemothLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "PreSpawnInitialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PreSpawnInitialize", FnName));
 
 	Params::behemoth_interface_C_PreSpawnInitialize Parms{};
 
@@ -265,10 +245,8 @@ void Ibehemoth_interface_C::PreSpawnInitialize(const struct Fbehemoth_spawn_para
 
 void Ibehemoth_interface_C::PostSpawnInitialize()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "PostSpawnInitialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PostSpawnInitialize", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -277,14 +255,12 @@ void Ibehemoth_interface_C::PostSpawnInitialize()
 // Function behemoth_interface.behemoth_interface_C.GetDynamicMaterialCollection
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*DynamicMaterialCollection                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*DynamicMaterialCollection                              (Parm, OutParm, ZeroConstructor)
 
 void Ibehemoth_interface_C::GetDynamicMaterialCollection(TArray<class UMaterialInstanceDynamic*>* DynamicMaterialCollection)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetDynamicMaterialCollection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDynamicMaterialCollection", FnName));
 
 	Params::behemoth_interface_C_GetDynamicMaterialCollection Parms{};
 
@@ -302,10 +278,8 @@ void Ibehemoth_interface_C::GetDynamicMaterialCollection(TArray<class UMaterialI
 
 void Ibehemoth_interface_C::AddBuffToAttacks(class UClass* BuffToAdd)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "AddBuffToAttacks");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddBuffToAttacks", FnName));
 
 	Params::behemoth_interface_C_AddBuffToAttacks Parms{};
 
@@ -322,10 +296,8 @@ void Ibehemoth_interface_C::AddBuffToAttacks(class UClass* BuffToAdd)
 
 void Ibehemoth_interface_C::RemoveBuffFromAttacks(class UClass* BuffToRemove)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "RemoveBuffFromAttacks");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RemoveBuffFromAttacks", FnName));
 
 	Params::behemoth_interface_C_RemoveBuffFromAttacks Parms{};
 
@@ -346,10 +318,8 @@ void Ibehemoth_interface_C::RemoveBuffFromAttacks(class UClass* BuffToRemove)
 
 void Ibehemoth_interface_C::GetStaggerProneInfo(class FName DamagedPartName, bool* IsStaggerProneForThisPart, float* CurrentStaggerProneDamageThreshold, Edamage_types* RequiredDamageType, Estagger_type* StaggerType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetStaggerProneInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetStaggerProneInfo", FnName));
 
 	Params::behemoth_interface_C_GetStaggerProneInfo Parms{};
 
@@ -378,10 +348,8 @@ void Ibehemoth_interface_C::GetStaggerProneInfo(class FName DamagedPartName, boo
 
 void Ibehemoth_interface_C::SetStaggerProneDamageThreshold(float NewDamageThreshold)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetStaggerProneDamageThreshold");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetStaggerProneDamageThreshold", FnName));
 
 	Params::behemoth_interface_C_SetStaggerProneDamageThreshold Parms{};
 
@@ -404,10 +372,8 @@ void Ibehemoth_interface_C::SetStaggerProneDamageThreshold(float NewDamageThresh
 
 void Ibehemoth_interface_C::StaggerBehemoth_interface(Ebehemoth_stagger_type StaggerCategory, Estagger_type StaggerTypeNew, bool WasPartBroken, bool WasPartSevered, class UMonsterPartComponent* PartThatCausedStagger, class AActor* StaggerCauser, const struct FGameplayTagContainer& StaggerAttackDamageEventTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "StaggerBehemoth_interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StaggerBehemoth_interface", FnName));
 
 	Params::behemoth_interface_C_StaggerBehemoth_interface Parms{};
 
@@ -431,10 +397,8 @@ void Ibehemoth_interface_C::StaggerBehemoth_interface(Ebehemoth_stagger_type Sta
 
 void Ibehemoth_interface_C::GetBehemothNameData(class FName* ArchetypeName, class FName* ClassificationName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetBehemothNameData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBehemothNameData", FnName));
 
 	Params::behemoth_interface_C_GetBehemothNameData Parms{};
 
@@ -456,10 +420,8 @@ void Ibehemoth_interface_C::GetBehemothNameData(class FName* ArchetypeName, clas
 
 void Ibehemoth_interface_C::FindAction(class UClass* ActionClass, class AActor** FoundAction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "FindAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FindAction", FnName));
 
 	Params::behemoth_interface_C_FindAction Parms{};
 
@@ -479,10 +441,8 @@ void Ibehemoth_interface_C::FindAction(class UClass* ActionClass, class AActor**
 
 void Ibehemoth_interface_C::GetBehemothIntroCinematicData(struct Fbehemoth_intro_cinematic_data* CinematicData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetBehemothIntroCinematicData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBehemothIntroCinematicData", FnName));
 
 	Params::behemoth_interface_C_GetBehemothIntroCinematicData Parms{};
 
@@ -496,14 +456,12 @@ void Ibehemoth_interface_C::GetBehemothIntroCinematicData(struct Fbehemoth_intro
 // Function behemoth_interface.behemoth_interface_C.GetActionArray
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>*                  ActionArray                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  ActionArray                                            (Parm, OutParm, ZeroConstructor)
 
 void Ibehemoth_interface_C::GetActionArray(TArray<class AActor*>* ActionArray)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetActionArray");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetActionArray", FnName));
 
 	Params::behemoth_interface_C_GetActionArray Parms{};
 
@@ -522,10 +480,8 @@ void Ibehemoth_interface_C::GetActionArray(TArray<class AActor*>* ActionArray)
 
 void Ibehemoth_interface_C::GetMonsterPartByName(class FName PartName, class UActorComponent** MonsterPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetMonsterPartByName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMonsterPartByName", FnName));
 
 	Params::behemoth_interface_C_GetMonsterPartByName Parms{};
 
@@ -545,10 +501,8 @@ void Ibehemoth_interface_C::GetMonsterPartByName(class FName PartName, class UAc
 
 void Ibehemoth_interface_C::GetCurrentPatrolPoint(class AActor** CurrentPatrolPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetCurrentPatrolPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentPatrolPoint", FnName));
 
 	Params::behemoth_interface_C_GetCurrentPatrolPoint Parms{};
 
@@ -567,10 +521,8 @@ void Ibehemoth_interface_C::GetCurrentPatrolPoint(class AActor** CurrentPatrolPo
 
 void Ibehemoth_interface_C::FindMontageInGenericActionSet(Ebehemoth_generic_action_type ActionType, class UAnimMontage** Montage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "FindMontageInGenericActionSet");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FindMontageInGenericActionSet", FnName));
 
 	Params::behemoth_interface_C_FindMontageInGenericActionSet Parms{};
 
@@ -593,10 +545,8 @@ void Ibehemoth_interface_C::FindMontageInGenericActionSet(Ebehemoth_generic_acti
 
 void Ibehemoth_interface_C::GetFleeValues(float* CurrentFleeHealthThreshold, float* TimeUntilFlee, float* TotalFleePrepTime, bool* CurrentlyFleeing)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetFleeValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetFleeValues", FnName));
 
 	Params::behemoth_interface_C_GetFleeValues Parms{};
 
@@ -621,10 +571,8 @@ void Ibehemoth_interface_C::GetFleeValues(float* CurrentFleeHealthThreshold, flo
 
 void Ibehemoth_interface_C::ClearCurrentStagger()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "ClearCurrentStagger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ClearCurrentStagger", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -637,10 +585,8 @@ void Ibehemoth_interface_C::ClearCurrentStagger()
 
 void Ibehemoth_interface_C::GetGenericActionLookupTable(class Ugeneric_action_lookup_table_C** GenericActionLookupTable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetGenericActionLookupTable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetGenericActionLookupTable", FnName));
 
 	Params::behemoth_interface_C_GetGenericActionLookupTable Parms{};
 
@@ -658,10 +604,8 @@ void Ibehemoth_interface_C::GetGenericActionLookupTable(class Ugeneric_action_lo
 
 void Ibehemoth_interface_C::GetStaggerLookupTable(class Ustagger_lookup_table_C** StaggerLookupTable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetStaggerLookupTable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetStaggerLookupTable", FnName));
 
 	Params::behemoth_interface_C_GetStaggerLookupTable Parms{};
 
@@ -679,10 +623,8 @@ void Ibehemoth_interface_C::GetStaggerLookupTable(class Ustagger_lookup_table_C*
 
 void Ibehemoth_interface_C::SetBehemothLocoState(Ebehemoth_loco_type LocoState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetBehemothLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetBehemothLocoState", FnName));
 
 	Params::behemoth_interface_C_SetBehemothLocoState Parms{};
 
@@ -699,10 +641,8 @@ void Ibehemoth_interface_C::SetBehemothLocoState(Ebehemoth_loco_type LocoState)
 
 void Ibehemoth_interface_C::OverrideDefaultTurnWarpTarget(const struct FVector& TurnWarpTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "OverrideDefaultTurnWarpTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OverrideDefaultTurnWarpTarget", FnName));
 
 	Params::behemoth_interface_C_OverrideDefaultTurnWarpTarget Parms{};
 
@@ -717,10 +657,8 @@ void Ibehemoth_interface_C::OverrideDefaultTurnWarpTarget(const struct FVector& 
 
 void Ibehemoth_interface_C::ClearDefaultTurnWarpTargetOverride()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "ClearDefaultTurnWarpTargetOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ClearDefaultTurnWarpTargetOverride", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -733,10 +671,8 @@ void Ibehemoth_interface_C::ClearDefaultTurnWarpTargetOverride()
 
 void Ibehemoth_interface_C::CallBehemothSpecificFunctionInterface(class FName FunctionName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "CallBehemothSpecificFunctionInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CallBehemothSpecificFunctionInterface", FnName));
 
 	Params::behemoth_interface_C_CallBehemothSpecificFunctionInterface Parms{};
 
@@ -758,10 +694,8 @@ void Ibehemoth_interface_C::CallBehemothSpecificFunctionInterface(class FName Fu
 
 void Ibehemoth_interface_C::ActivateMonsterTrail(class UParticleSystem* ParticleSystem, float LifeTime, class FName In_First_Socket_Name, class FName In_Second_Socket_Name, const class Ubehemoth_trails_ns_C* Calling_Notify, const struct FLinearColor& Trail_Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "ActivateMonsterTrail");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ActivateMonsterTrail", FnName));
 
 	Params::behemoth_interface_C_ActivateMonsterTrail Parms{};
 
@@ -783,10 +717,8 @@ void Ibehemoth_interface_C::ActivateMonsterTrail(class UParticleSystem* Particle
 
 void Ibehemoth_interface_C::DeactivateMonsterTrail(const class Ubehemoth_trails_ns_C* CallingNotify)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "DeactivateMonsterTrail");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DeactivateMonsterTrail", FnName));
 
 	Params::behemoth_interface_C_DeactivateMonsterTrail Parms{};
 
@@ -801,10 +733,8 @@ void Ibehemoth_interface_C::DeactivateMonsterTrail(const class Ubehemoth_trails_
 
 void Ibehemoth_interface_C::UpdateBehemothMusicState_Interface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "UpdateBehemothMusicState_Interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateBehemothMusicState_Interface", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -817,10 +747,8 @@ void Ibehemoth_interface_C::UpdateBehemothMusicState_Interface()
 
 void Ibehemoth_interface_C::GetIsDead(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetIsDead");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsDead", FnName));
 
 	Params::behemoth_interface_C_GetIsDead Parms{};
 
@@ -838,10 +766,8 @@ void Ibehemoth_interface_C::GetIsDead(bool* Return)
 
 void Ibehemoth_interface_C::ModActionRate(float PercentOfCurrentActionRate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "ModActionRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ModActionRate", FnName));
 
 	Params::behemoth_interface_C_ModActionRate Parms{};
 
@@ -858,10 +784,8 @@ void Ibehemoth_interface_C::ModActionRate(float PercentOfCurrentActionRate)
 
 void Ibehemoth_interface_C::GetActionRate(float* ActionRate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetActionRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetActionRate", FnName));
 
 	Params::behemoth_interface_C_GetActionRate Parms{};
 
@@ -876,14 +800,12 @@ void Ibehemoth_interface_C::GetActionRate(float* ActionRate)
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Ebehemoth_part_type                     PartType                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fpart_resist_multiplier>* ResistMultipliers                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fpart_resist_multiplier>* ResistMultipliers                                      (Parm, OutParm, ZeroConstructor)
 
 void Ibehemoth_interface_C::GetPartResistMultipliersForType(Ebehemoth_part_type PartType, TArray<struct Fpart_resist_multiplier>* ResistMultipliers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetPartResistMultipliersForType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPartResistMultipliersForType", FnName));
 
 	Params::behemoth_interface_C_GetPartResistMultipliersForType Parms{};
 
@@ -904,10 +826,8 @@ void Ibehemoth_interface_C::GetPartResistMultipliersForType(Ebehemoth_part_type 
 
 void Ibehemoth_interface_C::AddPartResistMultiplier(const struct Fpart_resist_multiplier& NewPartResistMultiplier, struct FGuid* UniqueId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "AddPartResistMultiplier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddPartResistMultiplier", FnName));
 
 	Params::behemoth_interface_C_AddPartResistMultiplier Parms{};
 
@@ -927,10 +847,8 @@ void Ibehemoth_interface_C::AddPartResistMultiplier(const struct Fpart_resist_mu
 
 void Ibehemoth_interface_C::RemovePartResistMultiplierByID(const struct FGuid& UniqueId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "RemovePartResistMultiplierByID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RemovePartResistMultiplierByID", FnName));
 
 	Params::behemoth_interface_C_RemovePartResistMultiplierByID Parms{};
 
@@ -950,10 +868,8 @@ void Ibehemoth_interface_C::RemovePartResistMultiplierByID(const struct FGuid& U
 
 void Ibehemoth_interface_C::SetBehemothMusicState(Ebehemoth_states_enum MusicState, bool ClearState, bool DisableUpdateMusicStateEvaluation, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetBehemothMusicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetBehemothMusicState", FnName));
 
 	Params::behemoth_interface_C_SetBehemothMusicState Parms{};
 
@@ -975,10 +891,8 @@ void Ibehemoth_interface_C::SetBehemothMusicState(Ebehemoth_states_enum MusicSta
 
 void Ibehemoth_interface_C::CanPartsBeBroken(bool* PartsCanBeBroken)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "CanPartsBeBroken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CanPartsBeBroken", FnName));
 
 	Params::behemoth_interface_C_CanPartsBeBroken Parms{};
 
@@ -997,10 +911,8 @@ void Ibehemoth_interface_C::CanPartsBeBroken(bool* PartsCanBeBroken)
 
 void Ibehemoth_interface_C::GetMonsterpartByBoneName(class FName BoneName, class UMonsterPartComponent** MonsterPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetMonsterpartByBoneName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMonsterpartByBoneName", FnName));
 
 	Params::behemoth_interface_C_GetMonsterpartByBoneName Parms{};
 
@@ -1018,10 +930,8 @@ void Ibehemoth_interface_C::GetMonsterpartByBoneName(class FName BoneName, class
 
 void Ibehemoth_interface_C::SupressRegularOnHitBuffsThisAttack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SupressRegularOnHitBuffsThisAttack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SupressRegularOnHitBuffsThisAttack", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1034,10 +944,8 @@ void Ibehemoth_interface_C::SupressRegularOnHitBuffsThisAttack()
 
 void Ibehemoth_interface_C::CarefullyDestroyOwnedComponent(class UActorComponent* BehemothOwnedComponentRef)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "CarefullyDestroyOwnedComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CarefullyDestroyOwnedComponent", FnName));
 
 	Params::behemoth_interface_C_CarefullyDestroyOwnedComponent Parms{};
 
@@ -1050,14 +958,12 @@ void Ibehemoth_interface_C::CarefullyDestroyOwnedComponent(class UActorComponent
 // Function behemoth_interface.behemoth_interface_C.GetTuningPresets
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fbehemoth_tuning_data>*   TuningPresets                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fbehemoth_tuning_data>*   TuningPresets                                          (Parm, OutParm, ZeroConstructor)
 
 void Ibehemoth_interface_C::GetTuningPresets(TArray<struct Fbehemoth_tuning_data>* TuningPresets)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetTuningPresets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetTuningPresets", FnName));
 
 	Params::behemoth_interface_C_GetTuningPresets Parms{};
 
@@ -1075,10 +981,8 @@ void Ibehemoth_interface_C::GetTuningPresets(TArray<struct Fbehemoth_tuning_data
 
 void Ibehemoth_interface_C::ShowBehemothDelayed(float Delay)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "ShowBehemothDelayed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ShowBehemothDelayed", FnName));
 
 	Params::behemoth_interface_C_ShowBehemothDelayed Parms{};
 
@@ -1095,10 +999,8 @@ void Ibehemoth_interface_C::ShowBehemothDelayed(float Delay)
 
 void Ibehemoth_interface_C::SetCinematicMode(bool Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetCinematicMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCinematicMode", FnName));
 
 	Params::behemoth_interface_C_SetCinematicMode Parms{};
 
@@ -1116,10 +1018,8 @@ void Ibehemoth_interface_C::SetCinematicMode(bool Enabled)
 
 void Ibehemoth_interface_C::AuthSetBehemothCollision_Interface(bool CollisionEnabled, bool IncludeParts)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "AuthSetBehemothCollision_Interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthSetBehemothCollision_Interface", FnName));
 
 	Params::behemoth_interface_C_AuthSetBehemothCollision_Interface Parms{};
 
@@ -1137,10 +1037,8 @@ void Ibehemoth_interface_C::AuthSetBehemothCollision_Interface(bool CollisionEna
 
 void Ibehemoth_interface_C::GetMetadataTableName(class FName* MetadataTableName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetMetadataTableName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMetadataTableName", FnName));
 
 	Params::behemoth_interface_C_GetMetadataTableName Parms{};
 
@@ -1158,10 +1056,8 @@ void Ibehemoth_interface_C::GetMetadataTableName(class FName* MetadataTableName)
 
 void Ibehemoth_interface_C::SetTriggersEndOfMission(bool NewValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetTriggersEndOfMission");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetTriggersEndOfMission", FnName));
 
 	Params::behemoth_interface_C_SetTriggersEndOfMission Parms{};
 
@@ -1176,10 +1072,8 @@ void Ibehemoth_interface_C::SetTriggersEndOfMission(bool NewValue)
 
 void Ibehemoth_interface_C::LocalDissolveBehemoth()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "LocalDissolveBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"LocalDissolveBehemoth", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1190,10 +1084,8 @@ void Ibehemoth_interface_C::LocalDissolveBehemoth()
 
 void Ibehemoth_interface_C::AuthDissolveBehemoth()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "AuthDissolveBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthDissolveBehemoth", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1206,10 +1098,8 @@ void Ibehemoth_interface_C::AuthDissolveBehemoth()
 
 void Ibehemoth_interface_C::GetSpawnParams(struct Fbehemoth_spawn_params* SpawnParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetSpawnParams");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSpawnParams", FnName));
 
 	Params::behemoth_interface_C_GetSpawnParams Parms{};
 
@@ -1229,10 +1119,8 @@ void Ibehemoth_interface_C::GetSpawnParams(struct Fbehemoth_spawn_params* SpawnP
 
 void Ibehemoth_interface_C::OverrideBehemothLootAndTagClassification(class FName MetaDataClassificationOverride, class FName LootClassificationOverride, const struct FGameplayTag& GameplayClassificationTagOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "OverrideBehemothLootAndTagClassification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OverrideBehemothLootAndTagClassification", FnName));
 
 	Params::behemoth_interface_C_OverrideBehemothLootAndTagClassification Parms{};
 
@@ -1252,10 +1140,8 @@ void Ibehemoth_interface_C::OverrideBehemothLootAndTagClassification(class FName
 
 void Ibehemoth_interface_C::GetBehemothLootName(class FName* ArchetypeName, class FName* ClassificationName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetBehemothLootName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBehemothLootName", FnName));
 
 	Params::behemoth_interface_C_GetBehemothLootName Parms{};
 
@@ -1277,10 +1163,8 @@ void Ibehemoth_interface_C::GetBehemothLootName(class FName* ArchetypeName, clas
 
 void Ibehemoth_interface_C::AddTuningPreset_interface(const struct Fbehemoth_tuning_data& TuningPreset, bool RefreshValues)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "AddTuningPreset_interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddTuningPreset_interface", FnName));
 
 	Params::behemoth_interface_C_AddTuningPreset_interface Parms{};
 
@@ -1299,10 +1183,8 @@ void Ibehemoth_interface_C::AddTuningPreset_interface(const struct Fbehemoth_tun
 
 void Ibehemoth_interface_C::SetTranslateWarpOverrides(class FName Name_0, ETranslateWarpOverrideType Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetTranslateWarpOverrides");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetTranslateWarpOverrides", FnName));
 
 	Params::behemoth_interface_C_SetTranslateWarpOverrides Parms{};
 
@@ -1321,10 +1203,8 @@ void Ibehemoth_interface_C::SetTranslateWarpOverrides(class FName Name_0, ETrans
 
 void Ibehemoth_interface_C::SetTurnWarpOverrides(class FName Name_0, ETurnWarpOverrideType Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetTurnWarpOverrides");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetTurnWarpOverrides", FnName));
 
 	Params::behemoth_interface_C_SetTurnWarpOverrides Parms{};
 
@@ -1339,14 +1219,12 @@ void Ibehemoth_interface_C::SetTurnWarpOverrides(class FName Name_0, ETurnWarpOv
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FGameplayTagQuery&         TagQuery                                               (BlueprintVisible, BlueprintReadOnly, Parm)
-// TArray<class AActor*>*                  ActionsMatchingQuery                                   (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  ActionsMatchingQuery                                   (Parm, OutParm, ZeroConstructor)
 
 void Ibehemoth_interface_C::GetActionsMatchingQuery(const struct FGameplayTagQuery& TagQuery, TArray<class AActor*>* ActionsMatchingQuery)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetActionsMatchingQuery");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetActionsMatchingQuery", FnName));
 
 	Params::behemoth_interface_C_GetActionsMatchingQuery Parms{};
 
@@ -1362,14 +1240,12 @@ void Ibehemoth_interface_C::GetActionsMatchingQuery(const struct FGameplayTagQue
 // Function behemoth_interface.behemoth_interface_C.RestorePhysicsBodies
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<class FName>&              PhysicsBodyNames                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class FName>&              PhysicsBodyNames                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Ibehemoth_interface_C::RestorePhysicsBodies(const TArray<class FName>& PhysicsBodyNames)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "RestorePhysicsBodies");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RestorePhysicsBodies", FnName));
 
 	Params::behemoth_interface_C_RestorePhysicsBodies Parms{};
 
@@ -1382,14 +1258,12 @@ void Ibehemoth_interface_C::RestorePhysicsBodies(const TArray<class FName>& Phys
 // Function behemoth_interface.behemoth_interface_C.RemovePhysicsBodies
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>&                    PhysicsBodyName                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class FName>&                    PhysicsBodyName                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Ibehemoth_interface_C::RemovePhysicsBodies(TArray<class FName>& PhysicsBodyName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "RemovePhysicsBodies");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RemovePhysicsBodies", FnName));
 
 	Params::behemoth_interface_C_RemovePhysicsBodies Parms{};
 
@@ -1410,10 +1284,8 @@ void Ibehemoth_interface_C::RemovePhysicsBodies(TArray<class FName>& PhysicsBody
 
 void Ibehemoth_interface_C::GetMontageRateModifiers(float* CurrentMontagePlayRate, float* RageStateMontageRateModifier, float* TiredStateMontageRateModifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetMontageRateModifiers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMontageRateModifiers", FnName));
 
 	Params::behemoth_interface_C_GetMontageRateModifiers Parms{};
 
@@ -1437,10 +1309,8 @@ void Ibehemoth_interface_C::GetMontageRateModifiers(float* CurrentMontagePlayRat
 
 void Ibehemoth_interface_C::GetIsInTiredState(bool* IsInTiredState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetIsInTiredState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsInTiredState", FnName));
 
 	Params::behemoth_interface_C_GetIsInTiredState Parms{};
 
@@ -1458,10 +1328,8 @@ void Ibehemoth_interface_C::GetIsInTiredState(bool* IsInTiredState)
 
 void Ibehemoth_interface_C::SetCurvingWithNotify(bool NewValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetCurvingWithNotify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCurvingWithNotify", FnName));
 
 	Params::behemoth_interface_C_SetCurvingWithNotify Parms{};
 
@@ -1477,15 +1345,13 @@ void Ibehemoth_interface_C::SetCurvingWithNotify(bool NewValue)
 // Estagger_type                           Stagger_Type_Override                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Stagger_Prone_Damage_Threshold                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Edamage_types                           Stagger_Prone_Required_Damage_Type                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TArray<class FName>&              Stagger_Prone_Accepted_Part_Names                      (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class FName>&              Stagger_Prone_Accepted_Part_Names                      (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // const bool                              Stagger_Prone                                          (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Ibehemoth_interface_C::SetStaggerProne(Estagger_type Stagger_Type_Override, float Stagger_Prone_Damage_Threshold, Edamage_types Stagger_Prone_Required_Damage_Type, const TArray<class FName>& Stagger_Prone_Accepted_Part_Names, const bool Stagger_Prone)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetStaggerProne");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetStaggerProne", FnName));
 
 	Params::behemoth_interface_C_SetStaggerProne Parms{};
 
@@ -1507,10 +1373,8 @@ void Ibehemoth_interface_C::SetStaggerProne(Estagger_type Stagger_Type_Override,
 
 void Ibehemoth_interface_C::SetStaggerProof(bool IsStaggerProof_, bool* Successful)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "SetStaggerProof");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetStaggerProof", FnName));
 
 	Params::behemoth_interface_C_SetStaggerProof Parms{};
 
@@ -1526,15 +1390,13 @@ void Ibehemoth_interface_C::SetStaggerProof(bool IsStaggerProof_, bool* Successf
 // Function behemoth_interface.behemoth_interface_C.AddTuningPresets_Interface
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fbehemoth_tuning_data>&Tuning_Presets                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fbehemoth_tuning_data>&Tuning_Presets                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    Refresh                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Ibehemoth_interface_C::AddTuningPresets_Interface(const TArray<struct Fbehemoth_tuning_data>& Tuning_Presets, bool Refresh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "AddTuningPresets_Interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddTuningPresets_Interface", FnName));
 
 	Params::behemoth_interface_C_AddTuningPresets_Interface Parms{};
 
@@ -1554,10 +1416,8 @@ void Ibehemoth_interface_C::AddTuningPresets_Interface(const TArray<struct Fbehe
 
 void Ibehemoth_interface_C::AddPaintedTargetWidget(bool ManualAttachment, const struct FTransform& RelativeTransform, class UWidgetComponent** Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "AddPaintedTargetWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddPaintedTargetWidget", FnName));
 
 	Params::behemoth_interface_C_AddPaintedTargetWidget Parms{};
 
@@ -1579,10 +1439,8 @@ void Ibehemoth_interface_C::AddPaintedTargetWidget(bool ManualAttachment, const 
 
 void Ibehemoth_interface_C::RemovePaintedTargetWidget(class UWidgetComponent* WidgetComponent, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "RemovePaintedTargetWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RemovePaintedTargetWidget", FnName));
 
 	Params::behemoth_interface_C_RemovePaintedTargetWidget Parms{};
 
@@ -1602,10 +1460,8 @@ void Ibehemoth_interface_C::RemovePaintedTargetWidget(class UWidgetComponent* Wi
 
 void Ibehemoth_interface_C::UpdateActionWeightsBasedOnChosenAction(class AActor* ChosenAction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "UpdateActionWeightsBasedOnChosenAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateActionWeightsBasedOnChosenAction", FnName));
 
 	Params::behemoth_interface_C_UpdateActionWeightsBasedOnChosenAction Parms{};
 
@@ -1626,10 +1482,8 @@ void Ibehemoth_interface_C::UpdateActionWeightsBasedOnChosenAction(class AActor*
 
 void Ibehemoth_interface_C::EvaluateActionsByTagQuery(const struct FGameplayTagQuery& TagQuery, bool SkipCooldownAndActionConditions, bool DebugScores, float* BestActionScore, class AActor** BestAction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "EvaluateActionsByTagQuery");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EvaluateActionsByTagQuery", FnName));
 
 	Params::behemoth_interface_C_EvaluateActionsByTagQuery Parms{};
 
@@ -1654,10 +1508,8 @@ void Ibehemoth_interface_C::EvaluateActionsByTagQuery(const struct FGameplayTagQ
 
 void Ibehemoth_interface_C::CanPartsBeExposed(bool* PartsCanBeExposed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "CanPartsBeExposed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CanPartsBeExposed", FnName));
 
 	Params::behemoth_interface_C_CanPartsBeExposed Parms{};
 
@@ -1675,10 +1527,8 @@ void Ibehemoth_interface_C::CanPartsBeExposed(bool* PartsCanBeExposed)
 
 void Ibehemoth_interface_C::GetBehemothLevel(int32* BehemothLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetBehemothLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBehemothLevel", FnName));
 
 	Params::behemoth_interface_C_GetBehemothLevel Parms{};
 
@@ -1696,10 +1546,8 @@ void Ibehemoth_interface_C::GetBehemothLevel(int32* BehemothLevel)
 
 void Ibehemoth_interface_C::GetBehemothScale_interface(struct FVector* Scale) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetBehemothScale_interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBehemothScale_interface", FnName));
 
 	Params::behemoth_interface_C_GetBehemothScale_interface Parms{};
 
@@ -1717,10 +1565,8 @@ void Ibehemoth_interface_C::GetBehemothScale_interface(struct FVector* Scale) co
 
 void Ibehemoth_interface_C::TriggersEndOfMission(bool* TriggersEndOfMission_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "TriggersEndOfMission");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TriggersEndOfMission", FnName));
 
 	Params::behemoth_interface_C_TriggersEndOfMission Parms{};
 
@@ -1738,10 +1584,8 @@ void Ibehemoth_interface_C::TriggersEndOfMission(bool* TriggersEndOfMission_0) c
 
 void Ibehemoth_interface_C::GetIsInRageState(bool* IsInRageState) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetIsInRageState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsInRageState", FnName));
 
 	Params::behemoth_interface_C_GetIsInRageState Parms{};
 
@@ -1760,10 +1604,8 @@ void Ibehemoth_interface_C::GetIsInRageState(bool* IsInRageState) const
 
 void Ibehemoth_interface_C::BehemothInState(Ebehemoth_states_enum State, bool* IsInState) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "BehemothInState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BehemothInState", FnName));
 
 	Params::behemoth_interface_C_BehemothInState Parms{};
 
@@ -1783,10 +1625,8 @@ void Ibehemoth_interface_C::BehemothInState(Ebehemoth_states_enum State, bool* I
 
 void Ibehemoth_interface_C::GetCurrentTarget_interface(class AActor** CurrentTarget) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetCurrentTarget_interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentTarget_interface", FnName));
 
 	Params::behemoth_interface_C_GetCurrentTarget_interface Parms{};
 
@@ -1804,10 +1644,8 @@ void Ibehemoth_interface_C::GetCurrentTarget_interface(class AActor** CurrentTar
 
 void Ibehemoth_interface_C::ShouldShowCurrentActionHelper(bool* ShouldShowCurrentActionHelper_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "ShouldShowCurrentActionHelper");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ShouldShowCurrentActionHelper", FnName));
 
 	Params::behemoth_interface_C_ShouldShowCurrentActionHelper Parms{};
 
@@ -1825,10 +1663,8 @@ void Ibehemoth_interface_C::ShouldShowCurrentActionHelper(bool* ShouldShowCurren
 
 void Ibehemoth_interface_C::GetAccuracy(float* Accuracy) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetAccuracy");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetAccuracy", FnName));
 
 	Params::behemoth_interface_C_GetAccuracy Parms{};
 
@@ -1848,10 +1684,8 @@ void Ibehemoth_interface_C::GetAccuracy(float* Accuracy) const
 
 void Ibehemoth_interface_C::GetRageValues(float* CurrentRage, float* MaxRage, bool* IsInRage) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetRageValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetRageValues", FnName));
 
 	Params::behemoth_interface_C_GetRageValues Parms{};
 
@@ -1875,10 +1709,8 @@ void Ibehemoth_interface_C::GetRageValues(float* CurrentRage, float* MaxRage, bo
 
 void Ibehemoth_interface_C::GetCurrentStaggerInstance(struct Fstagger_instance* StaggerInstance) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetCurrentStaggerInstance");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentStaggerInstance", FnName));
 
 	Params::behemoth_interface_C_GetCurrentStaggerInstance Parms{};
 
@@ -1896,10 +1728,8 @@ void Ibehemoth_interface_C::GetCurrentStaggerInstance(struct Fstagger_instance* 
 
 void Ibehemoth_interface_C::GetBehemothLocoLookupTable(class Ubehemoth_loco_lookup_table_C** LocoTable) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetBehemothLocoLookupTable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBehemothLocoLookupTable", FnName));
 
 	Params::behemoth_interface_C_GetBehemothLocoLookupTable Parms{};
 
@@ -1917,10 +1747,8 @@ void Ibehemoth_interface_C::GetBehemothLocoLookupTable(class Ubehemoth_loco_look
 
 void Ibehemoth_interface_C::GetCurrentLocoType(Ebehemoth_loco_type* CurrentLocoState) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetCurrentLocoType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentLocoType", FnName));
 
 	Params::behemoth_interface_C_GetCurrentLocoType Parms{};
 
@@ -1938,10 +1766,8 @@ void Ibehemoth_interface_C::GetCurrentLocoType(Ebehemoth_loco_type* CurrentLocoS
 
 void Ibehemoth_interface_C::UsingNewStaggerSystem(bool* UsingNewStaggerSystem_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "UsingNewStaggerSystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UsingNewStaggerSystem", FnName));
 
 	Params::behemoth_interface_C_UsingNewStaggerSystem Parms{};
 
@@ -1959,10 +1785,8 @@ void Ibehemoth_interface_C::UsingNewStaggerSystem(bool* UsingNewStaggerSystem_0)
 
 void Ibehemoth_interface_C::GetHealthScaleFactor(float* HealthScaleFactor) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetHealthScaleFactor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetHealthScaleFactor", FnName));
 
 	Params::behemoth_interface_C_GetHealthScaleFactor Parms{};
 
@@ -1980,10 +1804,8 @@ void Ibehemoth_interface_C::GetHealthScaleFactor(float* HealthScaleFactor) const
 
 void Ibehemoth_interface_C::GetFirstDamageTakenTimestamp(float* FirstDamageTakenTimestamp) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetFirstDamageTakenTimestamp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetFirstDamageTakenTimestamp", FnName));
 
 	Params::behemoth_interface_C_GetFirstDamageTakenTimestamp Parms{};
 
@@ -2003,10 +1825,8 @@ void Ibehemoth_interface_C::GetFirstDamageTakenTimestamp(float* FirstDamageTaken
 
 void Ibehemoth_interface_C::GetBaseHealth(float* BaseHealth, float* AdditiveScaleFromPresets, float* AdditiveScaleFromPlayers) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("behemoth_interface_C", "GetBaseHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBaseHealth", FnName));
 
 	Params::behemoth_interface_C_GetBaseHealth Parms{};
 

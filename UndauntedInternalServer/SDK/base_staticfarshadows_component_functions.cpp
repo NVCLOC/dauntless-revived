@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubase_staticfarshadows_component_C::ExecuteUbergraph_base_staticfarshadows_component(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_staticfarshadows_component_C", "ExecuteUbergraph_base_staticfarshadows_component");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "base_staticfarshadows_component_C", "ExecuteUbergraph_base_staticfarshadows_component", FuncInfo);
 
 	Params::base_staticfarshadows_component_C_ExecuteUbergraph_base_staticfarshadows_component Parms{};
 
@@ -43,10 +41,8 @@ void Ubase_staticfarshadows_component_C::ExecuteUbergraph_base_staticfarshadows_
 
 void Ubase_staticfarshadows_component_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_staticfarshadows_component_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::base_staticfarshadows_component_C_ReceiveTick Parms{};
 

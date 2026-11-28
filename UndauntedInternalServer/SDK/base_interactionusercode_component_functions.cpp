@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 bool Ubase_interactionusercode_component_C::BlueprintCanStartInteraction(class UArchonInteractionComponent* interactionTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactionusercode_component_C", "BlueprintCanStartInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintCanStartInteraction", FnName));
 
 	Params::base_interactionusercode_component_C_BlueprintCanStartInteraction Parms{};
 
@@ -46,10 +44,8 @@ bool Ubase_interactionusercode_component_C::BlueprintCanStartInteraction(class U
 
 bool Ubase_interactionusercode_component_C::BlueprintCutSceneIsPlaying()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactionusercode_component_C", "BlueprintCutSceneIsPlaying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintCutSceneIsPlaying", FnName));
 
 	Params::base_interactionusercode_component_C_BlueprintCutSceneIsPlaying Parms{};
 

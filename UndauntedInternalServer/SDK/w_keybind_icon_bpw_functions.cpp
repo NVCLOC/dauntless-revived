@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_keybind_icon_bpw_C::ExecuteUbergraph_w_keybind_icon_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_keybind_icon_bpw_C", "ExecuteUbergraph_w_keybind_icon_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_keybind_icon_bpw_C", "ExecuteUbergraph_w_keybind_icon_bpw", FuncInfo);
 
 	Params::w_keybind_icon_bpw_C_ExecuteUbergraph_w_keybind_icon_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_keybind_icon_bpw_C::ExecuteUbergraph_w_keybind_icon_bpw(int32 EntryPoint
 
 void Uw_keybind_icon_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_keybind_icon_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_keybind_icon_bpw_C::Construct()
 
 void Uw_keybind_icon_bpw_C::InputSwap(bool IsUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_keybind_icon_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_keybind_icon_bpw_C_InputSwap Parms{};
 
@@ -75,10 +69,8 @@ void Uw_keybind_icon_bpw_C::InputSwap(bool IsUsingGamepad)
 
 void Uw_keybind_icon_bpw_C::RefreshKeybindingHint()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_keybind_icon_bpw_C", "RefreshKeybindingHint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshKeybindingHint", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uw_keybind_icon_bpw_C::RefreshKeybindingHint()
 
 void Uw_keybind_icon_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_keybind_icon_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_keybind_icon_bpw_C_PreConstruct Parms{};
 
@@ -112,10 +102,8 @@ void Uw_keybind_icon_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_keybind_icon_bpw_C::UpdateKey(const struct FKey& Key_0, Eui_combo_inputtype InputType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_keybind_icon_bpw_C", "UpdateKey");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateKey", FnName));
 
 	Params::w_keybind_icon_bpw_C_UpdateKey Parms{};
 
@@ -133,10 +121,8 @@ void Uw_keybind_icon_bpw_C::UpdateKey(const struct FKey& Key_0, Eui_combo_inputt
 
 void Uw_keybind_icon_bpw_C::SetActionKeybinding(class FName InName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_keybind_icon_bpw_C", "SetActionKeybinding");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetActionKeybinding", FnName));
 
 	Params::w_keybind_icon_bpw_C_SetActionKeybinding Parms{};
 

@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 bool Uarchon_translate_warp_window_notify_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_translate_warp_window_notify_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::archon_translate_warp_window_notify_C_Received_NotifyBegin Parms{};
 
@@ -52,10 +50,8 @@ bool Uarchon_translate_warp_window_notify_C::Received_NotifyBegin(class USkeleta
 
 bool Uarchon_translate_warp_window_notify_C::Received_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_translate_warp_window_notify_C", "Received_NotifyEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyEnd", FnName));
 
 	Params::archon_translate_warp_window_notify_C_Received_NotifyEnd Parms{};
 
@@ -76,10 +72,8 @@ bool Uarchon_translate_warp_window_notify_C::Received_NotifyEnd(class USkeletalM
 
 float Uarchon_translate_warp_window_notify_C::GetMaxSpeed(class AActor* Owner) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_translate_warp_window_notify_C", "GetMaxSpeed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaxSpeed", FnName));
 
 	Params::archon_translate_warp_window_notify_C_GetMaxSpeed Parms{};
 

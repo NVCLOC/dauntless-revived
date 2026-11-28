@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "PhoenixAnimationCore_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "PhoenixAnimationCore_classes.hpp"
 
 
 SDK_NAMESPACE_START

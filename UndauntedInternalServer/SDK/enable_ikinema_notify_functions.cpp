@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool Uenable_ikinema_notify_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("enable_ikinema_notify_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::enable_ikinema_notify_C_Received_Notify Parms{};
 

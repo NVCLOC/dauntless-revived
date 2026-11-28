@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aresupply_area_bp_C::ExecuteUbergraph_resupply_area_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "ExecuteUbergraph_resupply_area_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "resupply_area_bp_C", "ExecuteUbergraph_resupply_area_bp", FuncInfo);
 
 	Params::resupply_area_bp_C_ExecuteUbergraph_resupply_area_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aresupply_area_bp_C::ExecuteUbergraph_resupply_area_bp(int32 EntryPoint)
 
 void Aresupply_area_bp_C::MulticastStartHeal()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "MulticastStartHeal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastStartHeal", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Aresupply_area_bp_C::MulticastStartHeal()
 
 void Aresupply_area_bp_C::HealTick()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "HealTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HealTick", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Aresupply_area_bp_C::HealTick()
 
 void Aresupply_area_bp_C::StartHealing()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "StartHealing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartHealing", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Aresupply_area_bp_C::StartHealing()
 
 void Aresupply_area_bp_C::MulticastShrink()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "MulticastShrink");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastShrink", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Aresupply_area_bp_C::MulticastShrink()
 
 void Aresupply_area_bp_C::MulticastTelegraphExpirySoon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "MulticastTelegraphExpirySoon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastTelegraphExpirySoon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Aresupply_area_bp_C::MulticastTelegraphExpirySoon()
 
 void Aresupply_area_bp_C::AuthTelegraphExpirySoon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "AuthTelegraphExpirySoon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthTelegraphExpirySoon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -128,10 +114,8 @@ void Aresupply_area_bp_C::AuthTelegraphExpirySoon()
 
 void Aresupply_area_bp_C::MultiRepPhys(const struct FTransform& Transform, const struct FVector& Velocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "MultiRepPhys");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiRepPhys", FnName));
 
 	Params::resupply_area_bp_C_MultiRepPhys Parms{};
 
@@ -147,10 +131,8 @@ void Aresupply_area_bp_C::MultiRepPhys(const struct FTransform& Transform, const
 
 void Aresupply_area_bp_C::RepPhys()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "RepPhys");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RepPhys", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -163,10 +145,8 @@ void Aresupply_area_bp_C::RepPhys()
 
 void Aresupply_area_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::resupply_area_bp_C_ReceiveTick Parms{};
 
@@ -181,10 +161,8 @@ void Aresupply_area_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Aresupply_area_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +179,8 @@ void Aresupply_area_bp_C::ReceiveBeginPlay()
 
 void Aresupply_area_bp_C::BndEvt__StaticMesh_K2Node_ComponentBoundEvent_1_ComponentHitSignature__DelegateSignature(class UPrimitiveComponent* HitComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, const struct FVector& NormalImpulse, const struct FHitResult& Hit)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "BndEvt__StaticMesh_K2Node_ComponentBoundEvent_1_ComponentHitSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__StaticMesh_K2Node_ComponentBoundEvent_1_ComponentHitSignature__DelegateSignature", FnName));
 
 	Params::resupply_area_bp_C_BndEvt__StaticMesh_K2Node_ComponentBoundEvent_1_ComponentHitSignature__DelegateSignature Parms{};
 
@@ -225,10 +201,8 @@ void Aresupply_area_bp_C::BndEvt__StaticMesh_K2Node_ComponentBoundEvent_1_Compon
 
 void Aresupply_area_bp_C::MulticastUsed(class AActor* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "MulticastUsed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastUsed", FnName));
 
 	Params::resupply_area_bp_C_MulticastUsed Parms{};
 
@@ -245,10 +219,8 @@ void Aresupply_area_bp_C::MulticastUsed(class AActor* User)
 
 void Aresupply_area_bp_C::BndEvt__base_interactioncode_component_K2Node_ComponentBoundEvent_0_OnUserCompletedInteraction__DelegateSignature(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "BndEvt__base_interactioncode_component_K2Node_ComponentBoundEvent_0_OnUserCompletedInteraction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__base_interactioncode_component_K2Node_ComponentBoundEvent_0_OnUserCompletedInteraction__DelegateSignature", FnName));
 
 	Params::resupply_area_bp_C_BndEvt__base_interactioncode_component_K2Node_ComponentBoundEvent_0_OnUserCompletedInteraction__DelegateSignature Parms{};
 
@@ -263,10 +235,8 @@ void Aresupply_area_bp_C::BndEvt__base_interactioncode_component_K2Node_Componen
 
 void Aresupply_area_bp_C::Timeline_1__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "Timeline_1__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -277,10 +247,8 @@ void Aresupply_area_bp_C::Timeline_1__UpdateFunc()
 
 void Aresupply_area_bp_C::Timeline_1__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "Timeline_1__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -291,10 +259,8 @@ void Aresupply_area_bp_C::Timeline_1__FinishedFunc()
 
 void Aresupply_area_bp_C::Timeline_0__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -305,10 +271,8 @@ void Aresupply_area_bp_C::Timeline_0__UpdateFunc()
 
 void Aresupply_area_bp_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "Timeline_0__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -324,10 +288,8 @@ void Aresupply_area_bp_C::Timeline_0__FinishedFunc()
 
 void Aresupply_area_bp_C::Spawn_Decal(class UMaterialInterface* DecalMat, const struct FLinearColor& DecalCol, float Duration, float Range)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "Spawn Decal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Spawn Decal", FnName));
 
 	Params::resupply_area_bp_C_Spawn_Decal Parms{};
 
@@ -347,10 +309,8 @@ void Aresupply_area_bp_C::Spawn_Decal(class UMaterialInterface* DecalMat, const 
 
 class UMarkerComponent* Aresupply_area_bp_C::GetMarkerComponent() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("resupply_area_bp_C", "GetMarkerComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerComponent", FnName));
 
 	Params::resupply_area_bp_C_GetMarkerComponent Parms{};
 

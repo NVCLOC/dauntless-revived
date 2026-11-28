@@ -17,12 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPGS_ArchonArena_GameState.BPGS_ArchonArena_GameState_C
-// 0x0010 (0x04B8 - 0x04A8)
+// 0x0010 (0x04A8 - 0x0498)
 class ABPGS_ArchonArena_GameState_C final : public ABPGS_Archon_GameState_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_BPGS_ArchonArena_GameState_C;       // 0x04A8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class Uarena_gamestate_bpc_C*                 arena_gamestate_bpc;                               // 0x04B0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame_BPGS_ArchonArena_GameState_C;       // 0x0498(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class Uarena_gamestate_bpc_C*                 arena_gamestate_bpc;                               // 0x04A0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_BPGS_ArchonArena_GameState(int32 EntryPoint);

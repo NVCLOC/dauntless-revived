@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function paperdoll_scene_bpc.paperdoll_scene_bpc_C.ExecuteUbergraph_paperdoll_scene_bpc
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Upaperdoll_scene_bpc_C::ExecuteUbergraph_paperdoll_scene_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_scene_bpc_C", "ExecuteUbergraph_paperdoll_scene_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "paperdoll_scene_bpc_C", "ExecuteUbergraph_paperdoll_scene_bpc", FuncInfo);
 
 	Params::paperdoll_scene_bpc_C_ExecuteUbergraph_paperdoll_scene_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Upaperdoll_scene_bpc_C::ExecuteUbergraph_paperdoll_scene_bpc(int32 EntryPoi
 
 void Upaperdoll_scene_bpc_C::OnHide(bool bShowAtmospehere)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_scene_bpc_C", "OnHide");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHide", FnName));
 
 	Params::paperdoll_scene_bpc_C_OnHide Parms{};
 
@@ -63,10 +59,8 @@ void Upaperdoll_scene_bpc_C::OnHide(bool bShowAtmospehere)
 
 void Upaperdoll_scene_bpc_C::OnShow(bool bHideAtmosphere)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_scene_bpc_C", "OnShow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShow", FnName));
 
 	Params::paperdoll_scene_bpc_C_OnShow Parms{};
 
@@ -81,10 +75,8 @@ void Upaperdoll_scene_bpc_C::OnShow(bool bHideAtmosphere)
 
 void Upaperdoll_scene_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_scene_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void Upaperdoll_scene_bpc_C::ReceiveBeginPlay()
 
 void Upaperdoll_scene_bpc_C::SetAtmosphere(bool ShowPaperdoll)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_scene_bpc_C", "SetAtmosphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAtmosphere", FnName));
 
 	Params::paperdoll_scene_bpc_C_SetAtmosphere Parms{};
 

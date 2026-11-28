@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iskyfish_destination_setting_interface_C::GetNewDestination(struct FVector2D* OutNewDestination)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("skyfish_destination_setting_interface_C", "GetNewDestination");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetNewDestination", FnName));
 
 	Params::skyfish_destination_setting_interface_C_GetNewDestination Parms{};
 
@@ -44,10 +42,8 @@ void Iskyfish_destination_setting_interface_C::GetNewDestination(struct FVector2
 
 void Iskyfish_destination_setting_interface_C::GetStartPoint(struct FVector2D* OutStartPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("skyfish_destination_setting_interface_C", "GetStartPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetStartPoint", FnName));
 
 	Params::skyfish_destination_setting_interface_C_GetStartPoint Parms{};
 

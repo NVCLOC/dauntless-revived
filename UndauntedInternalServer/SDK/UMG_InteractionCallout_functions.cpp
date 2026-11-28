@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UUMG_InteractionCallout_C::ExecuteUbergraph_UMG_InteractionCallout(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "ExecuteUbergraph_UMG_InteractionCallout");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "UMG_InteractionCallout_C", "ExecuteUbergraph_UMG_InteractionCallout", FuncInfo);
 
 	Params::UMG_InteractionCallout_C_ExecuteUbergraph_UMG_InteractionCallout Parms{};
 
@@ -43,10 +41,8 @@ void UUMG_InteractionCallout_C::ExecuteUbergraph_UMG_InteractionCallout(int32 En
 
 void UUMG_InteractionCallout_C::SetShowDisabledIconWhenEnabled(class UTexture2D* DisabledIcon_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "SetShowDisabledIconWhenEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetShowDisabledIconWhenEnabled", FnName));
 
 	Params::UMG_InteractionCallout_C_SetShowDisabledIconWhenEnabled Parms{};
 
@@ -61,10 +57,8 @@ void UUMG_InteractionCallout_C::SetShowDisabledIconWhenEnabled(class UTexture2D*
 
 void UUMG_InteractionCallout_C::PlayHideFillProgressAudioEffect()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "PlayHideFillProgressAudioEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayHideFillProgressAudioEffect", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void UUMG_InteractionCallout_C::PlayHideFillProgressAudioEffect()
 
 void UUMG_InteractionCallout_C::PlayShowFillProgressAudioEffect()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "PlayShowFillProgressAudioEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayShowFillProgressAudioEffect", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,10 +85,8 @@ void UUMG_InteractionCallout_C::PlayShowFillProgressAudioEffect()
 
 void UUMG_InteractionCallout_C::SetDisabled(bool NewIsDisabled, const class FText& DisabledReason_0, class UTexture2D* DisabledIcon_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "SetDisabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDisabled", FnName));
 
 	Params::UMG_InteractionCallout_C_SetDisabled Parms{};
 
@@ -116,10 +106,8 @@ void UUMG_InteractionCallout_C::SetDisabled(bool NewIsDisabled, const class FTex
 
 void UUMG_InteractionCallout_C::StartFill(class APawn* UsingPawn, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "StartFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartFill", FnName));
 
 	Params::UMG_InteractionCallout_C_StartFill Parms{};
 
@@ -137,10 +125,8 @@ void UUMG_InteractionCallout_C::StartFill(class APawn* UsingPawn, float Duration
 
 void UUMG_InteractionCallout_C::CancelFill(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "CancelFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelFill", FnName));
 
 	Params::UMG_InteractionCallout_C_CancelFill Parms{};
 
@@ -155,10 +141,8 @@ void UUMG_InteractionCallout_C::CancelFill(class APawn* UsingPawn)
 
 void UUMG_InteractionCallout_C::UnhighlightInteraction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "UnhighlightInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnhighlightInteraction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -169,10 +153,8 @@ void UUMG_InteractionCallout_C::UnhighlightInteraction()
 
 void UUMG_InteractionCallout_C::HighlightInteraction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "HighlightInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HighlightInteraction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -183,10 +165,8 @@ void UUMG_InteractionCallout_C::HighlightInteraction()
 
 void UUMG_InteractionCallout_C::ShowNoRezState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "ShowNoRezState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowNoRezState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -199,10 +179,8 @@ void UUMG_InteractionCallout_C::ShowNoRezState()
 
 void UUMG_InteractionCallout_C::SetNoRezMessage(const class FText& Message)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("UMG_InteractionCallout_C", "SetNoRezMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNoRezMessage", FnName));
 
 	Params::UMG_InteractionCallout_C_SetNoRezMessage Parms{};
 

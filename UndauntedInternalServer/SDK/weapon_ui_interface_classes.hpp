@@ -10,16 +10,19 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_classes.hpp"
 #include "ui_combo_attacktype_structs.hpp"
+#include "CoreUObject_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass weapon_ui_interface.weapon_ui_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iweapon_ui_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iweapon_ui_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetXCooldown(float* Current, float* MaxValue);
 	void GetYCooldown(float* Current, float* MaxValue);

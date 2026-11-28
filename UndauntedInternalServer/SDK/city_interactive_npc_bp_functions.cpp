@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Acity_interactive_npc_bp_C::ExecuteUbergraph_city_interactive_npc_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "ExecuteUbergraph_city_interactive_npc_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "city_interactive_npc_bp_C", "ExecuteUbergraph_city_interactive_npc_bp", FuncInfo);
 
 	Params::city_interactive_npc_bp_C_ExecuteUbergraph_city_interactive_npc_bp Parms{};
 
@@ -41,10 +39,8 @@ void Acity_interactive_npc_bp_C::ExecuteUbergraph_city_interactive_npc_bp(int32 
 
 void Acity_interactive_npc_bp_C::Set_Face_Customization()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "Set Face Customization");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Face Customization", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Acity_interactive_npc_bp_C::Set_Face_Customization()
 
 void Acity_interactive_npc_bp_C::ToggleHideCustomFunction(bool Hide)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "ToggleHideCustomFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleHideCustomFunction", FnName));
 
 	Params::city_interactive_npc_bp_C_ToggleHideCustomFunction Parms{};
 
@@ -77,10 +71,8 @@ void Acity_interactive_npc_bp_C::ToggleHideCustomFunction(bool Hide)
 
 void Acity_interactive_npc_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "OnUserCompletedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCompletedInteraction", FnName));
 
 	Params::city_interactive_npc_bp_C_OnUserCompletedInteraction Parms{};
 
@@ -97,10 +89,8 @@ void Acity_interactive_npc_bp_C::OnUserCompletedInteraction(class UArchonInterac
 
 void Acity_interactive_npc_bp_C::SetSkinColourOnArmour(const struct FLinearColor& SkinValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "SetSkinColourOnArmour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSkinColourOnArmour", FnName));
 
 	Params::city_interactive_npc_bp_C_SetSkinColourOnArmour Parms{};
 
@@ -115,10 +105,8 @@ void Acity_interactive_npc_bp_C::SetSkinColourOnArmour(const struct FLinearColor
 
 void Acity_interactive_npc_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +119,8 @@ void Acity_interactive_npc_bp_C::ReceiveBeginPlay()
 
 void Acity_interactive_npc_bp_C::OnLoaded_1A706F8D4B17CBEF8DCBDCA94DACE115(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "OnLoaded_1A706F8D4B17CBEF8DCBDCA94DACE115");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_1A706F8D4B17CBEF8DCBDCA94DACE115", FnName));
 
 	Params::city_interactive_npc_bp_C_OnLoaded_1A706F8D4B17CBEF8DCBDCA94DACE115 Parms{};
 
@@ -151,10 +137,8 @@ void Acity_interactive_npc_bp_C::OnLoaded_1A706F8D4B17CBEF8DCBDCA94DACE115(class
 
 void Acity_interactive_npc_bp_C::OnLoaded_5A3E4719466C0F800A370099C04A252B(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "OnLoaded_5A3E4719466C0F800A370099C04A252B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_5A3E4719466C0F800A370099C04A252B", FnName));
 
 	Params::city_interactive_npc_bp_C_OnLoaded_5A3E4719466C0F800A370099C04A252B Parms{};
 
@@ -171,10 +155,8 @@ void Acity_interactive_npc_bp_C::OnLoaded_5A3E4719466C0F800A370099C04A252B(class
 
 void Acity_interactive_npc_bp_C::OnLoaded_0C63AA644FBDB2CBB45694B1DD8507AE(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "OnLoaded_0C63AA644FBDB2CBB45694B1DD8507AE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_0C63AA644FBDB2CBB45694B1DD8507AE", FnName));
 
 	Params::city_interactive_npc_bp_C_OnLoaded_0C63AA644FBDB2CBB45694B1DD8507AE Parms{};
 
@@ -191,10 +173,8 @@ void Acity_interactive_npc_bp_C::OnLoaded_0C63AA644FBDB2CBB45694B1DD8507AE(class
 
 void Acity_interactive_npc_bp_C::OnLoaded_A72AE9BA4638B6AB2ED4549DF8FD549B(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "OnLoaded_A72AE9BA4638B6AB2ED4549DF8FD549B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A72AE9BA4638B6AB2ED4549DF8FD549B", FnName));
 
 	Params::city_interactive_npc_bp_C_OnLoaded_A72AE9BA4638B6AB2ED4549DF8FD549B Parms{};
 
@@ -211,10 +191,8 @@ void Acity_interactive_npc_bp_C::OnLoaded_A72AE9BA4638B6AB2ED4549DF8FD549B(class
 
 void Acity_interactive_npc_bp_C::OnLoaded_36923FE14989C508C95A979E57DF8450(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "OnLoaded_36923FE14989C508C95A979E57DF8450");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_36923FE14989C508C95A979E57DF8450", FnName));
 
 	Params::city_interactive_npc_bp_C_OnLoaded_36923FE14989C508C95A979E57DF8450 Parms{};
 
@@ -231,10 +209,8 @@ void Acity_interactive_npc_bp_C::OnLoaded_36923FE14989C508C95A979E57DF8450(class
 
 void Acity_interactive_npc_bp_C::OnLoaded_338B341548E4EFB371B643836CD5FF90(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "OnLoaded_338B341548E4EFB371B643836CD5FF90");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_338B341548E4EFB371B643836CD5FF90", FnName));
 
 	Params::city_interactive_npc_bp_C_OnLoaded_338B341548E4EFB371B643836CD5FF90 Parms{};
 
@@ -249,10 +225,8 @@ void Acity_interactive_npc_bp_C::OnLoaded_338B341548E4EFB371B643836CD5FF90(class
 
 void Acity_interactive_npc_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -265,10 +239,8 @@ void Acity_interactive_npc_bp_C::UserConstructionScript()
 
 void Acity_interactive_npc_bp_C::RaiseInteractWith(class APawn* Interactor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "RaiseInteractWith");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RaiseInteractWith", FnName));
 
 	Params::city_interactive_npc_bp_C_RaiseInteractWith Parms{};
 
@@ -292,10 +264,8 @@ void Acity_interactive_npc_bp_C::RaiseInteractWith(class APawn* Interactor)
 
 void Acity_interactive_npc_bp_C::SetupArmorComp(class USkeletalMeshComponent* Comp, int32 PrimaryColor, int32 SecondayColor, int32 TertiaryColor, class USkeletalMesh* Mesh, EArmourDyeSurfaceType PrimarySurface, EArmourDyeSurfaceType SecondarySurface, EArmourDyeSurfaceType TertiarySurface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "SetupArmorComp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupArmorComp", FnName));
 
 	Params::city_interactive_npc_bp_C_SetupArmorComp Parms{};
 
@@ -317,10 +287,8 @@ void Acity_interactive_npc_bp_C::SetupArmorComp(class USkeletalMeshComponent* Co
 
 void Acity_interactive_npc_bp_C::AssignVOTransforms()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "AssignVOTransforms");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AssignVOTransforms", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -331,10 +299,8 @@ void Acity_interactive_npc_bp_C::AssignVOTransforms()
 
 void Acity_interactive_npc_bp_C::SetCustomHeadMorph()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "SetCustomHeadMorph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCustomHeadMorph", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -343,7 +309,7 @@ void Acity_interactive_npc_bp_C::SetCustomHeadMorph()
 // Function city_interactive_npc_bp.city_interactive_npc_bp_C.HideSkinUnderArmor
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UTexture2D*                       CutMask                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // EArmorType                              ArmourType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Aarmour_part_base_bp_C*           ArmourPart                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -352,10 +318,8 @@ void Acity_interactive_npc_bp_C::SetCustomHeadMorph()
 
 void Acity_interactive_npc_bp_C::HideSkinUnderArmor(TArray<class UMaterialInstanceDynamic*>& SkinDynamicMats, class UTexture2D* CutMask, EArmorType ArmourType, class Aarmour_part_base_bp_C* ArmourPart, class USkeletalMesh* SkinMesh, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("city_interactive_npc_bp_C", "HideSkinUnderArmor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideSkinUnderArmor", FnName));
 
 	Params::city_interactive_npc_bp_C_HideSkinUnderArmor Parms{};
 

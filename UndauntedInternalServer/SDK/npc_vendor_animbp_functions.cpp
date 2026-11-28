@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Unpc_vendor_animbp_C::ExecuteUbergraph_npc_vendor_animbp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "ExecuteUbergraph_npc_vendor_animbp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "npc_vendor_animbp_C", "ExecuteUbergraph_npc_vendor_animbp", FuncInfo);
 
 	Params::npc_vendor_animbp_C_ExecuteUbergraph_npc_vendor_animbp Parms{};
 
@@ -41,10 +39,8 @@ void Unpc_vendor_animbp_C::ExecuteUbergraph_npc_vendor_animbp(int32 EntryPoint)
 
 void Unpc_vendor_animbp_C::BlueprintInitializeAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "BlueprintInitializeAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintInitializeAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Unpc_vendor_animbp_C::BlueprintInitializeAnimation()
 
 void Unpc_vendor_animbp_C::SetReadyToTransition(bool ReadyToTransition_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "SetReadyToTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetReadyToTransition", FnName));
 
 	Params::npc_vendor_animbp_C_SetReadyToTransition Parms{};
 
@@ -75,10 +69,8 @@ void Unpc_vendor_animbp_C::SetReadyToTransition(bool ReadyToTransition_)
 
 void Unpc_vendor_animbp_C::AnimNotify_ClearReadyToTransition()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "AnimNotify_ClearReadyToTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_ClearReadyToTransition", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Unpc_vendor_animbp_C::AnimNotify_ClearReadyToTransition()
 
 void Unpc_vendor_animbp_C::AnimNotify_ClearIsEntering()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "AnimNotify_ClearIsEntering");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_ClearIsEntering", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Unpc_vendor_animbp_C::AnimNotify_ClearIsEntering()
 
 void Unpc_vendor_animbp_C::SetIsInteracting(bool IsInteracting_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "SetIsInteracting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsInteracting", FnName));
 
 	Params::npc_vendor_animbp_C_SetIsInteracting Parms{};
 
@@ -125,10 +113,8 @@ void Unpc_vendor_animbp_C::SetIsInteracting(bool IsInteracting_)
 
 void Unpc_vendor_animbp_C::SetIsEntering(bool IsEntering)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "SetIsEntering");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsEntering", FnName));
 
 	Params::npc_vendor_animbp_C_SetIsEntering Parms{};
 
@@ -143,10 +129,8 @@ void Unpc_vendor_animbp_C::SetIsEntering(bool IsEntering)
 
 void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_C1B3E69048EDDC2D7FF3B8B9AEA14E5A()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_C1B3E69048EDDC2D7FF3B8B9AEA14E5A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_C1B3E69048EDDC2D7FF3B8B9AEA14E5A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,72 +143,14 @@ void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendo
 
 void Unpc_vendor_animbp_C::BlueprintUpdateAnimation(float DeltaTimeX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "BlueprintUpdateAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintUpdateAnimation", FnName));
 
 	Params::npc_vendor_animbp_C_BlueprintUpdateAnimation Parms{};
 
 	Parms.DeltaTimeX = DeltaTimeX;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function npc_vendor_animbp.npc_vendor_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_6CB77A9442C5C2D95125C5B4C5E3E880
-// (BlueprintEvent)
-
-void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_6CB77A9442C5C2D95125C5B4C5E3E880()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_6CB77A9442C5C2D95125C5B4C5E3E880");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function npc_vendor_animbp.npc_vendor_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_62D3834E42A2F58D3A26FDB52502B479
-// (BlueprintEvent)
-
-void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_62D3834E42A2F58D3A26FDB52502B479()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_62D3834E42A2F58D3A26FDB52502B479");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function npc_vendor_animbp.npc_vendor_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_D59197E043E58FFE61FF2F9BB170FFC0
-// (BlueprintEvent)
-
-void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_D59197E043E58FFE61FF2F9BB170FFC0()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_D59197E043E58FFE61FF2F9BB170FFC0");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function npc_vendor_animbp.npc_vendor_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_LayeredBoneBlend_30DFAE6F4D0529BD5210A6A4830F7B5F
-// (BlueprintEvent)
-
-void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_LayeredBoneBlend_30DFAE6F4D0529BD5210A6A4830F7B5F()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_LayeredBoneBlend_30DFAE6F4D0529BD5210A6A4830F7B5F");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -235,10 +161,8 @@ void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendo
 
 void Unpc_vendor_animbp_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_vendor_animbp_C", "AnimGraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
 
 	Params::npc_vendor_animbp_C_AnimGraph Parms{};
 
@@ -246,6 +170,54 @@ void Unpc_vendor_animbp_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 
 	if (AnimGraph_0 != nullptr)
 		*AnimGraph_0 = std::move(Parms.AnimGraph_0);
+}
+
+
+// Function npc_vendor_animbp.npc_vendor_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_LayeredBoneBlend_30DFAE6F4D0529BD5210A6A4830F7B5F
+// (BlueprintEvent)
+
+void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_LayeredBoneBlend_30DFAE6F4D0529BD5210A6A4830F7B5F()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_LayeredBoneBlend_30DFAE6F4D0529BD5210A6A4830F7B5F", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function npc_vendor_animbp.npc_vendor_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_62D3834E42A2F58D3A26FDB52502B479
+// (BlueprintEvent)
+
+void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_62D3834E42A2F58D3A26FDB52502B479()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_62D3834E42A2F58D3A26FDB52502B479", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function npc_vendor_animbp.npc_vendor_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_6CB77A9442C5C2D95125C5B4C5E3E880
+// (BlueprintEvent)
+
+void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_6CB77A9442C5C2D95125C5B4C5E3E880()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_6CB77A9442C5C2D95125C5B4C5E3E880", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function npc_vendor_animbp.npc_vendor_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_D59197E043E58FFE61FF2F9BB170FFC0
+// (BlueprintEvent)
+
+void Unpc_vendor_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_D59197E043E58FFE61FF2F9BB170FFC0()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_npc_vendor_animbp_AnimGraphNode_ModifyBone_D59197E043E58FFE61FF2F9BB170FFC0", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

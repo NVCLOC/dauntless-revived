@@ -27,8 +27,8 @@ public:
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Ftimed_gameplay_event>          K2Node_CustomEvent_TimedGameplayEvents;            // 0x0010(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fbeam_request>                  K2Node_CustomEvent_Beams;                          // 0x0020(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Ftimed_gameplay_event>          K2Node_CustomEvent_TimedGameplayEvents;            // 0x0010(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
+	TArray<struct Fbeam_request>                  K2Node_CustomEvent_Beams;                          // 0x0020(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Loop_Counter_Variable_1;                  // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -67,8 +67,8 @@ DUMPER7_ASSERTS_player_gameplay_bpc_C_AuthRegisterGameplayGUID;
 struct player_gameplay_bpc_C_AuthStartGameplay final
 {
 public:
-	TArray<struct Ftimed_gameplay_event>          TimedGameplayEvents;                               // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fbeam_request>                  Beams;                                             // 0x0010(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Ftimed_gameplay_event>          TimedGameplayEvents;                               // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<struct Fbeam_request>                  Beams;                                             // 0x0010(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_player_gameplay_bpc_C_AuthStartGameplay;
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_SwappableButton_C::ExecuteUbergraph_w_SwappableButton(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "ExecuteUbergraph_w_SwappableButton");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_SwappableButton_C", "ExecuteUbergraph_w_SwappableButton", FuncInfo);
 
 	Params::w_SwappableButton_C_ExecuteUbergraph_w_SwappableButton Parms{};
 
@@ -43,10 +41,8 @@ void Uw_SwappableButton_C::ExecuteUbergraph_w_SwappableButton(int32 EntryPoint)
 
 void Uw_SwappableButton_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_SwappableButton_C_PreConstruct Parms{};
 
@@ -63,10 +59,8 @@ void Uw_SwappableButton_C::PreConstruct(bool IsDesignTime)
 
 void Uw_SwappableButton_C::Refresh_Button_Label_Color(bool Is_Hovered)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Refresh Button Label Color");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Button Label Color", FnName));
 
 	Params::w_SwappableButton_C_Refresh_Button_Label_Color Parms{};
 
@@ -81,10 +75,8 @@ void Uw_SwappableButton_C::Refresh_Button_Label_Color(bool Is_Hovered)
 
 void Uw_SwappableButton_C::BndEvt__ClickableButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "BndEvt__ClickableButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ClickableButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Uw_SwappableButton_C::BndEvt__ClickableButton_K2Node_ComponentBoundEvent_1_
 
 void Uw_SwappableButton_C::BndEvt__ClickableButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "BndEvt__ClickableButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ClickableButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -112,10 +102,8 @@ void Uw_SwappableButton_C::BndEvt__ClickableButton_K2Node_ComponentBoundEvent_0_
 
 void Uw_SwappableButton_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_SwappableButton_C_Tick Parms{};
 
@@ -131,10 +119,8 @@ void Uw_SwappableButton_C::Tick(const struct FGeometry& MyGeometry, float InDelt
 
 void Uw_SwappableButton_C::Hide_Hover()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Hide Hover");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Hover", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +131,8 @@ void Uw_SwappableButton_C::Hide_Hover()
 
 void Uw_SwappableButton_C::Show_Hover()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Show Hover");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Hover", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -161,10 +145,8 @@ void Uw_SwappableButton_C::Show_Hover()
 
 void Uw_SwappableButton_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_SwappableButton_C_Input_Swap Parms{};
 
@@ -179,10 +161,8 @@ void Uw_SwappableButton_C::Input_Swap(bool Using_Gamepad)
 
 void Uw_SwappableButton_C::BndEvt__ClickableButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "BndEvt__ClickableButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ClickableButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -193,10 +173,8 @@ void Uw_SwappableButton_C::BndEvt__ClickableButton_K2Node_ComponentBoundEvent_0_
 
 void Uw_SwappableButton_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -207,10 +185,8 @@ void Uw_SwappableButton_C::Refresh()
 
 void Uw_SwappableButton_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -225,10 +201,8 @@ void Uw_SwappableButton_C::Construct()
 
 struct FEventReply Uw_SwappableButton_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_SwappableButton_C_OnKeyDown Parms{};
 
@@ -248,10 +222,8 @@ struct FEventReply Uw_SwappableButton_C::OnKeyDown(const struct FGeometry& MyGeo
 
 void Uw_SwappableButton_C::Set_Button_Label(const class FText& Label_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Set Button Label");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Button Label", FnName));
 
 	Params::w_SwappableButton_C_Set_Button_Label Parms{};
 
@@ -268,10 +240,8 @@ void Uw_SwappableButton_C::Set_Button_Label(const class FText& Label_0)
 
 void Uw_SwappableButton_C::Get_Horizontal_Alignment_from_Anchors(EHorizontalAlignment* Alignment)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Get Horizontal Alignment from Anchors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Horizontal Alignment from Anchors", FnName));
 
 	Params::w_SwappableButton_C_Get_Horizontal_Alignment_from_Anchors Parms{};
 
@@ -289,10 +259,8 @@ void Uw_SwappableButton_C::Get_Horizontal_Alignment_from_Anchors(EHorizontalAlig
 
 void Uw_SwappableButton_C::Refresh_Anchors(class UWidget* Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Refresh Anchors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Anchors", FnName));
 
 	Params::w_SwappableButton_C_Refresh_Anchors Parms{};
 
@@ -309,10 +277,8 @@ void Uw_SwappableButton_C::Refresh_Anchors(class UWidget* Widget)
 
 void Uw_SwappableButton_C::Get_Slot_Position_from_Anchors(struct FVector2D* Position)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Get Slot Position from Anchors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Slot Position from Anchors", FnName));
 
 	Params::w_SwappableButton_C_Get_Slot_Position_from_Anchors Parms{};
 
@@ -323,6 +289,18 @@ void Uw_SwappableButton_C::Get_Slot_Position_from_Anchors(struct FVector2D* Posi
 }
 
 
+// Function w_SwappableButton.w_SwappableButton_C.Refresh Clickable Button Style
+// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void Uw_SwappableButton_C::Refresh_Clickable_Button_Style()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Clickable Button Style", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function w_SwappableButton.w_SwappableButton_C.Refresh Position
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -330,30 +308,14 @@ void Uw_SwappableButton_C::Get_Slot_Position_from_Anchors(struct FVector2D* Posi
 
 void Uw_SwappableButton_C::Refresh_Position(class UWidget* Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Refresh Position");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Position", FnName));
 
 	Params::w_SwappableButton_C_Refresh_Position Parms{};
 
 	Parms.Widget = Widget;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_SwappableButton.w_SwappableButton_C.Refresh Clickable Button Style
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void Uw_SwappableButton_C::Refresh_Clickable_Button_Style()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_SwappableButton_C", "Refresh Clickable Button Style");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

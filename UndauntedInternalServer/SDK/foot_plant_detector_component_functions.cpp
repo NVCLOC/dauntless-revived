@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ufoot_plant_detector_component_C::ExecuteUbergraph_foot_plant_detector_component(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("foot_plant_detector_component_C", "ExecuteUbergraph_foot_plant_detector_component");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "foot_plant_detector_component_C", "ExecuteUbergraph_foot_plant_detector_component", FuncInfo);
 
 	Params::foot_plant_detector_component_C_ExecuteUbergraph_foot_plant_detector_component Parms{};
 
@@ -41,10 +39,8 @@ void Ufoot_plant_detector_component_C::ExecuteUbergraph_foot_plant_detector_comp
 
 void Ufoot_plant_detector_component_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("foot_plant_detector_component_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Ufoot_plant_detector_component_C::ReceiveBeginPlay()
 
 void Ufoot_plant_detector_component_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("foot_plant_detector_component_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::foot_plant_detector_component_C_ReceiveTick Parms{};
 
@@ -82,10 +76,8 @@ void Ufoot_plant_detector_component_C::ReceiveTick(float DeltaSeconds)
 
 void Ufoot_plant_detector_component_C::LGetFootPlantState(class AActor* Target, float HeightThreshold, float SpeedThreshold, bool* Planted, float* FootHeight, float* FootSpeed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("foot_plant_detector_component_C", "LGetFootPlantState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LGetFootPlantState", FnName));
 
 	Params::foot_plant_detector_component_C_LGetFootPlantState Parms{};
 
@@ -113,10 +105,8 @@ void Ufoot_plant_detector_component_C::LGetFootPlantState(class AActor* Target, 
 
 void Ufoot_plant_detector_component_C::GetFootPlantState(EFootPlantState* FootPlantState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("foot_plant_detector_component_C", "GetFootPlantState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFootPlantState", FnName));
 
 	Params::foot_plant_detector_component_C_GetFootPlantState Parms{};
 

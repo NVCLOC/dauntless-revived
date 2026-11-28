@@ -11,14 +11,14 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
+#include "dp_weapon_attach_states_enum_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
+#include "PhoenixGameplayCore_structs.hpp"
 #include "LocalizationFramework_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "PhoenixGameplayCore_structs.hpp"
 #include "CinematicPlayerState_structs.hpp"
 #include "jump_type_enum_structs.hpp"
-#include "dp_weapon_attach_states_enum_structs.hpp"
 #include "AkAudio_structs.hpp"
 
 
@@ -58,14 +58,14 @@ public:
 	ETimelineDirection                            Presentation_Camera_Transition__Direction_CFF44B9E4A36EA48780CC3BFD735CC75; // 0x0A58(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_A59[0x7];                                      // 0x0A59(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UTimelineComponent*                     Presentation_Camera_Transition;                    // 0x0A60(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       DynamicPlayerMaterials;                            // 0x0A68(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       DynamicHelmMaterials;                              // 0x0A78(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       DynamicChestMaterials;                             // 0x0A88(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       DynamicArmsMaterials;                              // 0x0A98(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       DynamicLegsMaterials;                              // 0x0AA8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       DynamicPlayerMaterials;                            // 0x0A68(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<class UMaterialInstanceDynamic*>       DynamicHelmMaterials;                              // 0x0A78(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<class UMaterialInstanceDynamic*>       DynamicChestMaterials;                             // 0x0A88(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<class UMaterialInstanceDynamic*>       DynamicArmsMaterials;                              // 0x0A98(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<class UMaterialInstanceDynamic*>       DynamicLegsMaterials;                              // 0x0AA8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TSoftObjectPtr<class USkeletalMesh>           HairAsset;                                         // 0x0AB8(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	TSoftObjectPtr<class USkeletalMesh>           BeardAsset;                                        // 0x0AE0(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TMap<EArmorType, struct FPhxGameplayPropertyOverrideHandle> EquippingVisibilityBlocker;          // 0x0B08(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<EArmorType, struct FPhxGameplayPropertyOverrideHandle> EquippingVisibilityBlocker;          // 0x0B08(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          screen_context;                                    // 0x0B58(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_B59[0x3];                                      // 0x0B59(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                InitalMeshLocation;                                // 0x0B5C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -76,7 +76,7 @@ public:
 	bool                                          bEditOffset;                                       // 0x0B98(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_B99[0x3];                                      // 0x0B99(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                VPlacement;                                        // 0x0B9C(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<EEquipmentVendorType, float>             CraftingFOV;                                       // 0x0BA8(0x0050)(Edit, BlueprintVisible)
+	TMap<EEquipmentVendorType, float>             CraftingFOV;                                       // 0x0BA8(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         CraftingFOVDefault;                                // 0x0BF8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CraftingWeaponPartsTranslation;                    // 0x0BFC(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FRotator                               CraftingWeaponPartsRotation;                       // 0x0C08(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -84,8 +84,8 @@ public:
 	uint8                                         Pad_C15[0x3];                                      // 0x0C15(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTimerHandle                           DelayedItemHandle;                                 // 0x0C18(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 	class FString                                 DelayedItemId;                                     // 0x0C20(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<class FString>                         DelayedEntitlement;                                // 0x0C30(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FTimerHandle>                   EntitlementTimerHandles;                           // 0x0C40(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class FString>                         DelayedEntitlement;                                // 0x0C30(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FTimerHandle>                   EntitlementTimerHandles;                           // 0x0C40(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          bHasHiddenHair;                                    // 0x0C50(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          bIsCharacterCreationLevel;                         // 0x0C51(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_C52[0x2];                                      // 0x0C52(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
@@ -150,10 +150,10 @@ public:
 	void ResetInputTurnRate();
 	void ScaleInputTurnRate(float Scale);
 	void ResyncMovementMode(EMovementMode NewMovement, uint8 NewCustomMovementMode, const struct FTransform& NewTransform);
-	void SetPelvisCorrection(bool enable);
+	void SetPelvisCorrection(bool Enable);
 	void ServerBleedHitVFXInterface();
 	void EndCameraTransitionOut();
-	void EnableWeatherParticles(bool enable);
+	void EnableWeatherParticles(bool Enable);
 	void SetStrafeSpeedMod(float SpeedMod);
 	void ClampCamera(bool Clamp);
 	void StartCameraTransitionBlendOut(class UCurveFloat* TargetCurve, float CameraTime);
@@ -170,7 +170,7 @@ public:
 	void RotateCameratoTargetInterface(const struct FRotator& TargetRotation);
 	void HidePlayerMarker();
 	void ShowPlayerMarker();
-	void SetEmoteTurnWarpEnabled(bool enable);
+	void SetEmoteTurnWarpEnabled(bool Enable);
 	void ApplyShouldCheatDeathFromAboutToDie();
 	void ClearWeaponAbilityDamageRowOverride();
 	void SetWeaponAbilityDamageRowOverride(class FName WeaponAbilityDamageRowOverride);
@@ -184,7 +184,7 @@ public:
 	void UpdateHasLoadedInt();
 	void StopAiming();
 	void StartAiming();
-	void SetMaxDesiredLocoState(bool enable, EArchonLocomotionState MaxDesiredLocoState);
+	void SetMaxDesiredLocoState(bool Enable, EArchonLocomotionState MaxDesiredLocoState);
 	void EnableIKinema(bool EnableIKinema_0);
 	void EnterBleedout(float DurationPerBleedoutLevel);
 	void Set_Dodge_And_Jump_Enable_State(bool Enabled_);
@@ -192,7 +192,7 @@ public:
 	void UpdateTranslateWarpTargetPosition(const struct FVector& Position);
 	void SetEarlyOutOfMontage(bool EarlyOutOfMontage);
 	void UpdateHighlightComponents();
-	void DoEmote(int32 EmoteId);
+	void DoEmote(int32 emoteID);
 	void SetBodyType(ECharacterBodyType BodyType_0);
 	void UnregisterInteraction(class AActor* Actor);
 	void RegisterInteraction(class AActor* Actor);

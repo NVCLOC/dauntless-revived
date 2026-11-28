@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Urejoin_session_unavailable_popup_bpw_C::ExecuteUbergraph_rejoin_session_unavailable_popup_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rejoin_session_unavailable_popup_bpw_C", "ExecuteUbergraph_rejoin_session_unavailable_popup_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "rejoin_session_unavailable_popup_bpw_C", "ExecuteUbergraph_rejoin_session_unavailable_popup_bpw", FuncInfo);
 
 	Params::rejoin_session_unavailable_popup_bpw_C_ExecuteUbergraph_rejoin_session_unavailable_popup_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Urejoin_session_unavailable_popup_bpw_C::ExecuteUbergraph_rejoin_session_un
 
 void Urejoin_session_unavailable_popup_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rejoin_session_unavailable_popup_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

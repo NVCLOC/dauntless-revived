@@ -19,14 +19,12 @@ SDK_NAMESPACE_START
 // Function w_lobby_modifier_list_bpw.w_lobby_modifier_list_bpw_C.SetModifiers
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>&                    Modifiers                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class FName>&                    Modifiers                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_lobby_modifier_list_bpw_C::SetModifiers(TArray<class FName>& Modifiers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_lobby_modifier_list_bpw_C", "SetModifiers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetModifiers", FnName));
 
 	Params::w_lobby_modifier_list_bpw_C_SetModifiers Parms{};
 
@@ -39,14 +37,12 @@ void Uw_lobby_modifier_list_bpw_C::SetModifiers(TArray<class FName>& Modifiers)
 
 
 // Function w_lobby_modifier_list_bpw.w_lobby_modifier_list_bpw_C.RefreshLayout
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uw_lobby_modifier_list_bpw_C::RefreshLayout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_lobby_modifier_list_bpw_C", "RefreshLayout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshLayout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

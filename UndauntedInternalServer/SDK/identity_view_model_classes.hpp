@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass identity_view_model.identity_view_model_C
-// 0x0000 (0x1A18 - 0x1A18)
+// 0x0000 (0x16A0 - 0x16A0)
 class Uidentity_view_model_C final : public UIdentityViewModel
 {
 public:

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_combo_entry_bpw_C::ExecuteUbergraph_w_combo_entry_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_entry_bpw_C", "ExecuteUbergraph_w_combo_entry_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_combo_entry_bpw_C", "ExecuteUbergraph_w_combo_entry_bpw", FuncInfo);
 
 	Params::w_combo_entry_bpw_C_ExecuteUbergraph_w_combo_entry_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_combo_entry_bpw_C::ExecuteUbergraph_w_combo_entry_bpw(int32 EntryPoint)
 
 void Uw_combo_entry_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_entry_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_combo_entry_bpw_C_PreConstruct Parms{};
 
@@ -61,10 +57,8 @@ void Uw_combo_entry_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_combo_entry_bpw_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_entry_bpw_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uw_combo_entry_bpw_C::Refresh()
 
 void Uw_combo_entry_bpw_C::InputSwap(bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_entry_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_combo_entry_bpw_C_InputSwap Parms{};
 
@@ -98,10 +90,8 @@ void Uw_combo_entry_bpw_C::InputSwap(bool UsingGamepad)
 
 void Uw_combo_entry_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_entry_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_combo_entry_bpw_C_Tick Parms{};
 
@@ -117,10 +107,8 @@ void Uw_combo_entry_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDelt
 
 void Uw_combo_entry_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_entry_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -134,10 +122,8 @@ void Uw_combo_entry_bpw_C::Construct()
 
 void Uw_combo_entry_bpw_C::SetInputTypeMaterial(class UMaterialInterface* Material, bool Animate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_entry_bpw_C", "SetInputTypeMaterial");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInputTypeMaterial", FnName));
 
 	Params::w_combo_entry_bpw_C_SetInputTypeMaterial Parms{};
 

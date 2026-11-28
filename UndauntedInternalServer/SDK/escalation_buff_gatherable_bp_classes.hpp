@@ -47,9 +47,9 @@ public:
 	class USkeletalMeshComponent*                 user_mesh;                                         // 0x0438(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         HomingFXCount;                                     // 0x0440(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         NumOfHomingFXToSpawn;                              // 0x0444(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UParticleSystemComponent*>       CrystalChargeFX;                                   // 0x0448(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UParticleSystemComponent*>       CrystalChargeFX;                                   // 0x0448(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
 	class UParticleSystemComponent*               CrystalChargeIdleFX;                               // 0x0458(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UAkComponent*>                   CrystalChargeAudio;                                // 0x0460(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UAkComponent*>                   CrystalChargeAudio;                                // 0x0460(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
 	class AArchonPlayerController*                PlayerController;                                  // 0x0470(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TMulticastInlineDelegate<void(class AArchonPlayerController* PlayerController_0)> OnInteractionCompleted; // 0x0478(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	int32                                         NumberOfBehemoths;                                 // 0x0488(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -58,7 +58,7 @@ public:
 	class UParticleSystem*                        BehemothEssenceProjectileTemplate;                 // 0x0498(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UParticleSystem*                        CrystalAbsorbEssenceTemplate;                      // 0x04A0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UParticleSystem*                        CrystalActivatedIdleTemplate;                      // 0x04A8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UParticleSystem*>                CrystalChargeHomingTemplates;                      // 0x04B0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UParticleSystem*>                CrystalChargeHomingTemplates;                      // 0x04B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class UParticleSystem*                        LanternBuffBeamTemplate;                           // 0x04C0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UParticleSystem*                        CrystalGrantBuffTemplate;                          // 0x04C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CrystalDisabledByEndOfHunt;                        // 0x04D0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
@@ -74,13 +74,13 @@ public:
 	void DeactivateLanternFX();
 	void OnUserCanceledInteraction(class UArchonInteractionUserComponent* User);
 	void OnUserStartedInteraction(class UArchonInteractionUserComponent* User);
-	void OnUserCompletedInteraction(class UArchonInteractionUserComponent* User);
-	void ReceiveBeginPlay();
 	void AuthEnableInteractable();
 	class USplineComponent* CreateSplineInstance(class USplineComponent* SplineTemplate);
 	void CreateSplineInstances(TArray<class USplineComponent*>& Array, TArray<class USplineComponent*>* Splines_0);
 	void AuthDisableCrystalAtEndOfHunt();
 	void GetAttachPointTransform(struct FTransform* AttachPointTransform);
+	void OnUserCompletedInteraction(class UArchonInteractionUserComponent* User);
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

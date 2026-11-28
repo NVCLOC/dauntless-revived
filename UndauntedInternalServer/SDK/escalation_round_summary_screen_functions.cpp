@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uescalation_round_summary_screen_C::ExecuteUbergraph_escalation_round_summary_screen(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_round_summary_screen_C", "ExecuteUbergraph_escalation_round_summary_screen");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_round_summary_screen_C", "ExecuteUbergraph_escalation_round_summary_screen", FuncInfo);
 
 	Params::escalation_round_summary_screen_C_ExecuteUbergraph_escalation_round_summary_screen Parms{};
 
@@ -43,10 +41,8 @@ void Uescalation_round_summary_screen_C::ExecuteUbergraph_escalation_round_summa
 
 void Uescalation_round_summary_screen_C::UpdateTeamScore(float InTeamScore)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_round_summary_screen_C", "UpdateTeamScore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTeamScore", FnName));
 
 	Params::escalation_round_summary_screen_C_UpdateTeamScore Parms{};
 
@@ -63,10 +59,8 @@ void Uescalation_round_summary_screen_C::UpdateTeamScore(float InTeamScore)
 
 void Uescalation_round_summary_screen_C::OnLoaded_8D544EAC42E2A3D0A161D68C206A67BC(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_round_summary_screen_C", "OnLoaded_8D544EAC42E2A3D0A161D68C206A67BC");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_8D544EAC42E2A3D0A161D68C206A67BC", FnName));
 
 	Params::escalation_round_summary_screen_C_OnLoaded_8D544EAC42E2A3D0A161D68C206A67BC Parms{};
 

@@ -29,7 +29,7 @@ public:
 	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0020(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x0030(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class FString>                         CallFunc_Map_Keys_Keys;                            // 0x0040(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         CallFunc_Map_Keys_Keys;                            // 0x0040(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Array_Get_Item;                           // 0x0050(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0060(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_64[0x4];                                       // 0x0064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -92,8 +92,8 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueFloat_ReturnValue_1;       // 0x02F0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateShuffledOptionsJSON_ReturnValue;    // 0x0300(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_4;      // 0x0320(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0340(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x0350(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0340(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x0350(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0360(0x0010)()
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue_1;           // 0x0370(0x0010)()
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0380(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -171,7 +171,7 @@ struct quit_survey_screen_bpw_C_CreateShuffledOptionsJSON final
 {
 public:
 	struct FJsonBPObjectField                     ReturnValue;                                       // 0x0000(0x0020)(Parm, OutParm, ReturnParm)
-	TArray<struct FJsonBPValue>                   JSONElements;                                      // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FJsonBPValue>                   JSONElements;                                      // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

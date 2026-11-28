@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Utrials_reward_item_bpw_C::ExecuteUbergraph_trials_reward_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trials_reward_item_bpw_C", "ExecuteUbergraph_trials_reward_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "trials_reward_item_bpw_C", "ExecuteUbergraph_trials_reward_item_bpw", FuncInfo);
 
 	Params::trials_reward_item_bpw_C_ExecuteUbergraph_trials_reward_item_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Utrials_reward_item_bpw_C::ExecuteUbergraph_trials_reward_item_bpw(int32 En
 
 void Utrials_reward_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trials_reward_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Utrials_reward_item_bpw_C::Construct()
 
 void Utrials_reward_item_bpw_C::OnUpdatedViewModel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trials_reward_item_bpw_C", "OnUpdatedViewModel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedViewModel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Utrials_reward_item_bpw_C::OnUpdatedViewModel()
 
 void Utrials_reward_item_bpw_C::SetupRankStars()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trials_reward_item_bpw_C", "SetupRankStars");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupRankStars", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Utrials_reward_item_bpw_C::SetupRankStars()
 
 void Utrials_reward_item_bpw_C::SetRewardColumnAlignment()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trials_reward_item_bpw_C", "SetRewardColumnAlignment");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRewardColumnAlignment", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

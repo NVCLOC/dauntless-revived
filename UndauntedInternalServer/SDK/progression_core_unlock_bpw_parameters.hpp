@@ -12,14 +12,14 @@
 
 #include "SlateCore_structs.hpp"
 #include "progression_bonus_table_row_structs.hpp"
-#include "AkAudio_structs.hpp"
 #include "Slate_structs.hpp"
 #include "progression_award_structs.hpp"
+#include "progression_bonus_structs.hpp"
 #include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
 #include "progression_event_structs.hpp"
 #include "progression_core_table_row_structs.hpp"
-#include "progression_bonus_structs.hpp"
+#include "Engine_structs.hpp"
+#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -66,7 +66,7 @@ public:
 	class Aplayer_controller_bp_C*                K2Node_DynamicCast_AsPlayer_Controller_Bp;         // 0x0110(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0118(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_119[0x7];                                      // 0x0119(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         K2Node_CustomEvent_PatronBoostPlayers;             // 0x0120(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         K2Node_CustomEvent_PatronBoostPlayers;             // 0x0120(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Array_Get_Item_2;                         // 0x0130(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0140(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_144[0x4];                                      // 0x0144(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -91,7 +91,7 @@ public:
 	int32                                         CallFunc_FTrunc_ReturnValue_1;                     // 0x0260(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_264[0x4];                                      // 0x0264(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_3;            // 0x0268(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x02A8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x02A8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x02B8(0x0018)()
 	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_2;            // 0x02D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_3;            // 0x02D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -104,7 +104,7 @@ public:
 	uint8                                         Pad_309[0x7];                                      // 0x0309(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x0310(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_4;            // 0x0328(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0368(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0368(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_GetPlayerName_ReturnValue_1;              // 0x0378(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0388(0x0018)()
 	bool                                          CallFunc_EqualEqual_StrStr_ReturnValue;            // 0x03A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -116,7 +116,7 @@ public:
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable; // 0x03C8(0x0010)(ConstParm, ZeroConstructor, NoDestructor)
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x03D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_5;            // 0x03E0(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x0420(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x0420(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_2;                     // 0x0430(0x0018)()
 	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x0448(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x0449(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -132,7 +132,7 @@ public:
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue_1;    // 0x04A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4A1[0x7];                                      // 0x04A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_6;            // 0x04A8(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_3;                          // 0x04E8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_3;                          // 0x04E8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue_3;                     // 0x04F8(0x0018)()
 };
 DUMPER7_ASSERTS_progression_core_unlock_bpw_C_ExecuteUbergraph_progression_core_unlock_bpw;
@@ -142,7 +142,7 @@ DUMPER7_ASSERTS_progression_core_unlock_bpw_C_ExecuteUbergraph_progression_core_
 struct progression_core_unlock_bpw_C_ReceivedPatronBoostPlayers final
 {
 public:
-	TArray<class FString>                         PatronBoostPlayers;                                // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         PatronBoostPlayers;                                // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_progression_core_unlock_bpw_C_ReceivedPatronBoostPlayers;
 
@@ -179,7 +179,7 @@ DUMPER7_ASSERTS_progression_core_unlock_bpw_C_Tick;
 struct progression_core_unlock_bpw_C_Setup_Events final
 {
 public:
-	struct Fprogression_award                     Grant_0;                                           // 0x0000(0x0038)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	struct Fprogression_award                     Grant_0;                                           // 0x0000(0x0038)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	float                                         Duration;                                          // 0x0038(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Total_Duration;                                    // 0x003C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

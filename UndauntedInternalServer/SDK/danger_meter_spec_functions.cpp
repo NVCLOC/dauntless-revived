@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udanger_meter_spec_C::AuthInitialize(Edanger_meter_behaviour_enum MaxDangerBehaviour_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("danger_meter_spec_C", "AuthInitialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthInitialize", FnName));
 
 	Params::danger_meter_spec_C_AuthInitialize Parms{};
 

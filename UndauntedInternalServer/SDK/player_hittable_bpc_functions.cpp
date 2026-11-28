@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_hittable_bpc_C::ExecuteUbergraph_player_hittable_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_hittable_bpc_C", "ExecuteUbergraph_player_hittable_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_hittable_bpc_C", "ExecuteUbergraph_player_hittable_bpc", FuncInfo);
 
 	Params::player_hittable_bpc_C_ExecuteUbergraph_player_hittable_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uplayer_hittable_bpc_C::ExecuteUbergraph_player_hittable_bpc(int32 EntryPoi
 
 void Uplayer_hittable_bpc_C::OnHitRefused_Client(bool bHitWouldHaveSucceededOnServer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_hittable_bpc_C", "OnHitRefused_Client");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHitRefused_Client", FnName));
 
 	Params::player_hittable_bpc_C_OnHitRefused_Client Parms{};
 
@@ -65,10 +61,8 @@ void Uplayer_hittable_bpc_C::OnHitRefused_Client(bool bHitWouldHaveSucceededOnSe
 
 void Uplayer_hittable_bpc_C::OnHitAccepted_Client(class AActor* Damager, const struct FArchonCombatHitParams& Params_0, bool bHitWouldHaveSucceededOnServer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_hittable_bpc_C", "OnHitAccepted_Client");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHitAccepted_Client", FnName));
 
 	Params::player_hittable_bpc_C_OnHitAccepted_Client Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uconstant_nibbler_skyfish_ai_bpc_C::ExecuteUbergraph_constant_nibbler_skyfish_ai_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("constant_nibbler_skyfish_ai_bpc_C", "ExecuteUbergraph_constant_nibbler_skyfish_ai_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "constant_nibbler_skyfish_ai_bpc_C", "ExecuteUbergraph_constant_nibbler_skyfish_ai_bpc", FuncInfo);
 
 	Params::constant_nibbler_skyfish_ai_bpc_C_ExecuteUbergraph_constant_nibbler_skyfish_ai_bpc Parms{};
 
@@ -41,24 +39,8 @@ void Uconstant_nibbler_skyfish_ai_bpc_C::ExecuteUbergraph_constant_nibbler_skyfi
 
 void Uconstant_nibbler_skyfish_ai_bpc_C::AILoaded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("constant_nibbler_skyfish_ai_bpc_C", "AILoaded");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function constant_nibbler_skyfish_ai_bpc.constant_nibbler_skyfish_ai_bpc_C.PopulateDebugLog
-// (Event, Public, BlueprintEvent)
-
-void Uconstant_nibbler_skyfish_ai_bpc_C::PopulateDebugLog()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("constant_nibbler_skyfish_ai_bpc_C", "PopulateDebugLog");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AILoaded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +51,20 @@ void Uconstant_nibbler_skyfish_ai_bpc_C::PopulateDebugLog()
 
 void Uconstant_nibbler_skyfish_ai_bpc_C::OnNibbleTimerFinished()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNibbleTimerFinished", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("constant_nibbler_skyfish_ai_bpc_C", "OnNibbleTimerFinished");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function constant_nibbler_skyfish_ai_bpc.constant_nibbler_skyfish_ai_bpc_C.PopulateDebugLog
+// (Event, Public, BlueprintEvent)
+
+void Uconstant_nibbler_skyfish_ai_bpc_C::PopulateDebugLog()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateDebugLog", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uconstant_nibbler_skyfish_ai_bpc_C::OnNibbleTimerFinished()
 
 void Uconstant_nibbler_skyfish_ai_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("constant_nibbler_skyfish_ai_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

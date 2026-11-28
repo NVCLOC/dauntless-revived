@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass MoveList_DetailItem_bpw.MoveList_DetailItem_bpw_C
-// 0x0000 (0x0398 - 0x0398)
+// 0x0000 (0x0390 - 0x0390)
 class UMoveList_DetailItem_bpw_C final : public UMoveListDetailItem
 {
 public:

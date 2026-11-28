@@ -23,7 +23,7 @@ struct w_escalation_behemoth_summary_C_ExecuteUbergraph_w_escalation_behemoth_su
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_Event_BehemothIds;                          // 0x0008(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_Event_BehemothIds;                          // 0x0008(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_SwitchInteger_CmpSuccess;                   // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1D[0x3];                                       // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -42,7 +42,7 @@ DUMPER7_ASSERTS_w_escalation_behemoth_summary_C_ExecuteUbergraph_w_escalation_be
 struct w_escalation_behemoth_summary_C_UpdateBehemoths final
 {
 public:
-	TArray<class FName>                           BehemothIds;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           BehemothIds;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_w_escalation_behemoth_summary_C_UpdateBehemoths;
 

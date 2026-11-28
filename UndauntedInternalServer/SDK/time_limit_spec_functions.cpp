@@ -20,10 +20,8 @@ SDK_NAMESPACE_START
 
 void Utime_limit_spec_C::OnRep_TimeLimit()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("time_limit_spec_C", "OnRep_TimeLimit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_TimeLimit", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

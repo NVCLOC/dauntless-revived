@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abanner_base_bp_C::ExecuteUbergraph_banner_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "ExecuteUbergraph_banner_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "banner_base_bp_C", "ExecuteUbergraph_banner_base_bp", FuncInfo);
 
 	Params::banner_base_bp_C_ExecuteUbergraph_banner_base_bp Parms{};
 
@@ -43,10 +41,8 @@ void Abanner_base_bp_C::ExecuteUbergraph_banner_base_bp(int32 EntryPoint)
 
 void Abanner_base_bp_C::AudioBankLoaded(EAkResult Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "AudioBankLoaded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AudioBankLoaded", FnName));
 
 	Params::banner_base_bp_C_AudioBankLoaded Parms{};
 
@@ -61,10 +57,8 @@ void Abanner_base_bp_C::AudioBankLoaded(EAkResult Result)
 
 void Abanner_base_bp_C::InternalPreDestroy()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "InternalPreDestroy");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalPreDestroy", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Abanner_base_bp_C::InternalPreDestroy()
 
 void Abanner_base_bp_C::DestroyWithoutFoldUp()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "DestroyWithoutFoldUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyWithoutFoldUp", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Abanner_base_bp_C::DestroyWithoutFoldUp()
 
 void Abanner_base_bp_C::HideBanner(const bool bShouldHide)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "HideBanner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideBanner", FnName));
 
 	Params::banner_base_bp_C_HideBanner Parms{};
 
@@ -111,10 +101,8 @@ void Abanner_base_bp_C::HideBanner(const bool bShouldHide)
 
 void Abanner_base_bp_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::banner_base_bp_C_ReceiveEndPlay Parms{};
 
@@ -131,10 +119,8 @@ void Abanner_base_bp_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void Abanner_base_bp_C::OnGenericEvent(const struct FGameplayTag& EventTag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnGenericEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGenericEvent", FnName));
 
 	Params::banner_base_bp_C_OnGenericEvent Parms{};
 
@@ -151,10 +137,8 @@ void Abanner_base_bp_C::OnGenericEvent(const struct FGameplayTag& EventTag)
 
 void Abanner_base_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::banner_base_bp_C_ReceiveTick Parms{};
 
@@ -169,10 +153,8 @@ void Abanner_base_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Abanner_base_bp_C::TimerDone_HideBanner()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "TimerDone_HideBanner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TimerDone_HideBanner", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -187,10 +169,8 @@ void Abanner_base_bp_C::TimerDone_HideBanner()
 
 void Abanner_base_bp_C::UI_Vanity___Preview_Banner_Planting(class USkeletalMeshComponent* Pawn, const struct FTransform& NewTransform, TSoftObjectPtr<class UAnimSequenceBase> UI_Animation_Sequence_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "UI Vanity - Preview Banner Planting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UI Vanity - Preview Banner Planting", FnName));
 
 	Params::banner_base_bp_C_UI_Vanity___Preview_Banner_Planting Parms{};
 
@@ -207,10 +187,8 @@ void Abanner_base_bp_C::UI_Vanity___Preview_Banner_Planting(class USkeletalMeshC
 
 void Abanner_base_bp_C::FoldUpAndDestroy()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "FoldUpAndDestroy");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FoldUpAndDestroy", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -223,10 +201,8 @@ void Abanner_base_bp_C::FoldUpAndDestroy()
 
 void Abanner_base_bp_C::SetBannerDuration(float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "SetBannerDuration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBannerDuration", FnName));
 
 	Params::banner_base_bp_C_SetBannerDuration Parms{};
 
@@ -241,10 +217,8 @@ void Abanner_base_bp_C::SetBannerDuration(float Duration)
 
 void Abanner_base_bp_C::UnhideBanner()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "UnhideBanner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnhideBanner", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -255,10 +229,8 @@ void Abanner_base_bp_C::UnhideBanner()
 
 void Abanner_base_bp_C::LocalPlayBannerAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "LocalPlayBannerAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LocalPlayBannerAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -269,10 +241,8 @@ void Abanner_base_bp_C::LocalPlayBannerAnimation()
 
 void Abanner_base_bp_C::OnBannerAnimInterrupted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnBannerAnimInterrupted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBannerAnimInterrupted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -283,10 +253,8 @@ void Abanner_base_bp_C::OnBannerAnimInterrupted()
 
 void Abanner_base_bp_C::UI_Update_CustomizationData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "UI Update CustomizationData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UI Update CustomizationData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -297,10 +265,8 @@ void Abanner_base_bp_C::UI_Update_CustomizationData()
 
 void Abanner_base_bp_C::PlayBannerAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "PlayBannerAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayBannerAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -311,10 +277,8 @@ void Abanner_base_bp_C::PlayBannerAnimation()
 
 void Abanner_base_bp_C::UI_Loadbanner()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "UI Loadbanner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UI Loadbanner", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -325,10 +289,8 @@ void Abanner_base_bp_C::UI_Loadbanner()
 
 void Abanner_base_bp_C::OnBannerPlanted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnBannerPlanted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBannerPlanted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -342,10 +304,8 @@ void Abanner_base_bp_C::OnBannerPlanted()
 
 void Abanner_base_bp_C::OnInstigatorDestroyed(class AActor* Actor, EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnInstigatorDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInstigatorDestroyed", FnName));
 
 	Params::banner_base_bp_C_OnInstigatorDestroyed Parms{};
 
@@ -361,10 +321,8 @@ void Abanner_base_bp_C::OnInstigatorDestroyed(class AActor* Actor, EEndPlayReaso
 
 void Abanner_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -375,10 +333,8 @@ void Abanner_base_bp_C::ReceiveBeginPlay()
 
 void Abanner_base_bp_C::BP_ApplyCustomizationData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "BP_ApplyCustomizationData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_ApplyCustomizationData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -391,10 +347,8 @@ void Abanner_base_bp_C::BP_ApplyCustomizationData()
 
 void Abanner_base_bp_C::OnLoaded_7BC5536543D4D7C774D4E0AEFA5D8B5A(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnLoaded_7BC5536543D4D7C774D4E0AEFA5D8B5A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_7BC5536543D4D7C774D4E0AEFA5D8B5A", FnName));
 
 	Params::banner_base_bp_C_OnLoaded_7BC5536543D4D7C774D4E0AEFA5D8B5A Parms{};
 
@@ -411,10 +365,8 @@ void Abanner_base_bp_C::OnLoaded_7BC5536543D4D7C774D4E0AEFA5D8B5A(class UObject*
 
 void Abanner_base_bp_C::OnLoaded_105190D24B50B16E1ADEB6A6C8D94C1D(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnLoaded_105190D24B50B16E1ADEB6A6C8D94C1D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_105190D24B50B16E1ADEB6A6C8D94C1D", FnName));
 
 	Params::banner_base_bp_C_OnLoaded_105190D24B50B16E1ADEB6A6C8D94C1D Parms{};
 
@@ -431,10 +383,8 @@ void Abanner_base_bp_C::OnLoaded_105190D24B50B16E1ADEB6A6C8D94C1D(class UObject*
 
 void Abanner_base_bp_C::OnLoaded_91F4ABA5419E72D004F694B6C5977BF6(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnLoaded_91F4ABA5419E72D004F694B6C5977BF6");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_91F4ABA5419E72D004F694B6C5977BF6", FnName));
 
 	Params::banner_base_bp_C_OnLoaded_91F4ABA5419E72D004F694B6C5977BF6 Parms{};
 
@@ -451,10 +401,8 @@ void Abanner_base_bp_C::OnLoaded_91F4ABA5419E72D004F694B6C5977BF6(class UObject*
 
 void Abanner_base_bp_C::OnLoaded_CB99B64941F8BD7D006CC58FE77F3AFF(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnLoaded_CB99B64941F8BD7D006CC58FE77F3AFF");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_CB99B64941F8BD7D006CC58FE77F3AFF", FnName));
 
 	Params::banner_base_bp_C_OnLoaded_CB99B64941F8BD7D006CC58FE77F3AFF Parms{};
 
@@ -471,10 +419,8 @@ void Abanner_base_bp_C::OnLoaded_CB99B64941F8BD7D006CC58FE77F3AFF(class UObject*
 
 void Abanner_base_bp_C::OnLoaded_C6569AAB48660443DD0F7E87B757EF78(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnLoaded_C6569AAB48660443DD0F7E87B757EF78");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_C6569AAB48660443DD0F7E87B757EF78", FnName));
 
 	Params::banner_base_bp_C_OnLoaded_C6569AAB48660443DD0F7E87B757EF78 Parms{};
 
@@ -491,10 +437,8 @@ void Abanner_base_bp_C::OnLoaded_C6569AAB48660443DD0F7E87B757EF78(class UObject*
 
 void Abanner_base_bp_C::OnLoaded_BE583DFC43FC12306B59FB89FC930A67(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnLoaded_BE583DFC43FC12306B59FB89FC930A67");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_BE583DFC43FC12306B59FB89FC930A67", FnName));
 
 	Params::banner_base_bp_C_OnLoaded_BE583DFC43FC12306B59FB89FC930A67 Parms{};
 
@@ -511,10 +455,8 @@ void Abanner_base_bp_C::OnLoaded_BE583DFC43FC12306B59FB89FC930A67(class UObject*
 
 void Abanner_base_bp_C::OnLoaded_25E45A82424414A9B9017BB8DBA44F67(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnLoaded_25E45A82424414A9B9017BB8DBA44F67");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_25E45A82424414A9B9017BB8DBA44F67", FnName));
 
 	Params::banner_base_bp_C_OnLoaded_25E45A82424414A9B9017BB8DBA44F67 Parms{};
 
@@ -531,10 +473,8 @@ void Abanner_base_bp_C::OnLoaded_25E45A82424414A9B9017BB8DBA44F67(class UObject*
 
 void Abanner_base_bp_C::OnLoaded_42C77F274B0A84BF6CED82B94B039E8B(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "OnLoaded_42C77F274B0A84BF6CED82B94B039E8B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_42C77F274B0A84BF6CED82B94B039E8B", FnName));
 
 	Params::banner_base_bp_C_OnLoaded_42C77F274B0A84BF6CED82B94B039E8B Parms{};
 
@@ -549,10 +489,8 @@ void Abanner_base_bp_C::OnLoaded_42C77F274B0A84BF6CED82B94B039E8B(class UObject*
 
 void Abanner_base_bp_C::Timeline_2__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Timeline_2__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_2__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -563,10 +501,8 @@ void Abanner_base_bp_C::Timeline_2__UpdateFunc()
 
 void Abanner_base_bp_C::Timeline_2__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Timeline_2__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_2__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -577,10 +513,8 @@ void Abanner_base_bp_C::Timeline_2__FinishedFunc()
 
 void Abanner_base_bp_C::FrostFall_Banner_ClothBlend__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "FrostFall_Banner_ClothBlend__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FrostFall_Banner_ClothBlend__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -591,10 +525,8 @@ void Abanner_base_bp_C::FrostFall_Banner_ClothBlend__UpdateFunc()
 
 void Abanner_base_bp_C::FrostFall_Banner_ClothBlend__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "FrostFall_Banner_ClothBlend__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FrostFall_Banner_ClothBlend__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -605,10 +537,8 @@ void Abanner_base_bp_C::FrostFall_Banner_ClothBlend__FinishedFunc()
 
 void Abanner_base_bp_C::Timeline_1__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Timeline_1__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -619,10 +549,8 @@ void Abanner_base_bp_C::Timeline_1__UpdateFunc()
 
 void Abanner_base_bp_C::Timeline_1__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Timeline_1__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -633,10 +561,8 @@ void Abanner_base_bp_C::Timeline_1__FinishedFunc()
 
 void Abanner_base_bp_C::Timeline_0__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -647,10 +573,8 @@ void Abanner_base_bp_C::Timeline_0__UpdateFunc()
 
 void Abanner_base_bp_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Timeline_0__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -661,10 +585,8 @@ void Abanner_base_bp_C::Timeline_0__FinishedFunc()
 
 void Abanner_base_bp_C::Founder_Banner_ClothBlend__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Founder_Banner_ClothBlend__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Founder_Banner_ClothBlend__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -675,10 +597,8 @@ void Abanner_base_bp_C::Founder_Banner_ClothBlend__UpdateFunc()
 
 void Abanner_base_bp_C::Founder_Banner_ClothBlend__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Founder_Banner_ClothBlend__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Founder_Banner_ClothBlend__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -689,10 +609,8 @@ void Abanner_base_bp_C::Founder_Banner_ClothBlend__FinishedFunc()
 
 void Abanner_base_bp_C::Banner_ClothBlend__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Banner_ClothBlend__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Banner_ClothBlend__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -703,10 +621,8 @@ void Abanner_base_bp_C::Banner_ClothBlend__UpdateFunc()
 
 void Abanner_base_bp_C::Banner_ClothBlend__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Banner_ClothBlend__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Banner_ClothBlend__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -717,10 +633,8 @@ void Abanner_base_bp_C::Banner_ClothBlend__FinishedFunc()
 
 void Abanner_base_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -734,10 +648,8 @@ void Abanner_base_bp_C::UserConstructionScript()
 
 void Abanner_base_bp_C::Set_Border_SurfaceType(class UMaterialInstanceDynamic* Mat_Instance, EArmourDyeSurfaceType DyeSelection)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Set Border SurfaceType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Border SurfaceType", FnName));
 
 	Params::banner_base_bp_C_Set_Border_SurfaceType Parms{};
 
@@ -756,10 +668,8 @@ void Abanner_base_bp_C::Set_Border_SurfaceType(class UMaterialInstanceDynamic* M
 
 void Abanner_base_bp_C::Set_Fabric_SurfaceType(class UMaterialInstanceDynamic* Mat_Instance, EArmourDyeSurfaceType DyeSelection)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Set Fabric SurfaceType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Fabric SurfaceType", FnName));
 
 	Params::banner_base_bp_C_Set_Fabric_SurfaceType Parms{};
 
@@ -778,10 +688,8 @@ void Abanner_base_bp_C::Set_Fabric_SurfaceType(class UMaterialInstanceDynamic* M
 
 void Abanner_base_bp_C::Set_Sigil_SurfaceType(class UMaterialInstanceDynamic* Mat_Instance, EArmourDyeSurfaceType DyeSelection)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "Set Sigil SurfaceType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Sigil SurfaceType", FnName));
 
 	Params::banner_base_bp_C_Set_Sigil_SurfaceType Parms{};
 
@@ -809,10 +717,8 @@ void Abanner_base_bp_C::Set_Sigil_SurfaceType(class UMaterialInstanceDynamic* Ma
 
 void Abanner_base_bp_C::BannerPlantVFX(const class FString& animationName, class UClass* SpawnActorClass, class FName SpawnActorSocket, class UParticleSystem* BurstParticleSystem, class UParticleSystem* PersistentParticleSystem, class UAkAudioEventBase* BurstAudio, class UAkAudioEventBase* PersistentAudio, class UAkAudioEventBase* StopPersistentAudio, bool DebrisAndCameraShake, int32 DebrisIntensity, class UMaterialInterface* CustomBannerMaterialInstance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("banner_base_bp_C", "BannerPlantVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BannerPlantVFX", FnName));
 
 	Params::banner_base_bp_C_BannerPlantVFX Parms{};
 

@@ -23,34 +23,12 @@ SDK_NAMESPACE_START
 
 void Uw_chat_user_list_item_bpw_C::ExecuteUbergraph_w_chat_user_list_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_user_list_item_bpw_C", "ExecuteUbergraph_w_chat_user_list_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_chat_user_list_item_bpw_C", "ExecuteUbergraph_w_chat_user_list_item_bpw", FuncInfo);
 
 	Params::w_chat_user_list_item_bpw_C_ExecuteUbergraph_w_chat_user_list_item_bpw Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_chat_user_list_item_bpw.w_chat_user_list_item_bpw_C.OnItemClicked
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class Uw_chat_clickable_list_item_bpw_C*ClickableListItem_0                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uw_chat_user_list_item_bpw_C::OnItemClicked(class Uw_chat_clickable_list_item_bpw_C* ClickableListItem_0)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_user_list_item_bpw_C", "OnItemClicked");
-
-	Params::w_chat_user_list_item_bpw_C_OnItemClicked Parms{};
-
-	Parms.ClickableListItem_0 = ClickableListItem_0;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -61,10 +39,8 @@ void Uw_chat_user_list_item_bpw_C::OnItemClicked(class Uw_chat_clickable_list_it
 
 void Uw_chat_user_list_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_user_list_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -79,10 +55,8 @@ void Uw_chat_user_list_item_bpw_C::Construct()
 
 struct FEventReply Uw_chat_user_list_item_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_user_list_item_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_chat_user_list_item_bpw_C_OnFocusReceived Parms{};
 
@@ -92,6 +66,24 @@ struct FEventReply Uw_chat_user_list_item_bpw_C::OnFocusReceived(const struct FG
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function w_chat_user_list_item_bpw.w_chat_user_list_item_bpw_C.OnItemClicked
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class Uw_chat_clickable_list_item_bpw_C*ClickableListItem_0                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uw_chat_user_list_item_bpw_C::OnItemClicked(class Uw_chat_clickable_list_item_bpw_C* ClickableListItem_0)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemClicked", FnName));
+
+	Params::w_chat_user_list_item_bpw_C_OnItemClicked Parms{};
+
+	Parms.ClickableListItem_0 = ClickableListItem_0;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

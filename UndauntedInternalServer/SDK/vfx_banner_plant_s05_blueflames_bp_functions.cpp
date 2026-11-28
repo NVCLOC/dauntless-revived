@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Avfx_banner_plant_s05_blueflames_bp_C::ExecuteUbergraph_vfx_banner_plant_s05_blueflames_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s05_blueflames_bp_C", "ExecuteUbergraph_vfx_banner_plant_s05_blueflames_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "vfx_banner_plant_s05_blueflames_bp_C", "ExecuteUbergraph_vfx_banner_plant_s05_blueflames_bp", FuncInfo);
 
 	Params::vfx_banner_plant_s05_blueflames_bp_C_ExecuteUbergraph_vfx_banner_plant_s05_blueflames_bp Parms{};
 
@@ -41,80 +39,8 @@ void Avfx_banner_plant_s05_blueflames_bp_C::ExecuteUbergraph_vfx_banner_plant_s0
 
 void Avfx_banner_plant_s05_blueflames_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s05_blueflames_bp_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s05_blueflames_bp.vfx_banner_plant_s05_blueflames_bp_C.Timeline_5__UpdateFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_5__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s05_blueflames_bp_C", "Timeline_5__UpdateFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s05_blueflames_bp.vfx_banner_plant_s05_blueflames_bp_C.Timeline_5__FinishedFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_5__FinishedFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s05_blueflames_bp_C", "Timeline_5__FinishedFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s05_blueflames_bp.vfx_banner_plant_s05_blueflames_bp_C.Timeline_4__UpdateFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_4__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s05_blueflames_bp_C", "Timeline_4__UpdateFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s05_blueflames_bp.vfx_banner_plant_s05_blueflames_bp_C.Timeline_4__FinishedFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_4__FinishedFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s05_blueflames_bp_C", "Timeline_4__FinishedFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s05_blueflames_bp.vfx_banner_plant_s05_blueflames_bp_C.Timeline_3__UpdateFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_3__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s05_blueflames_bp_C", "Timeline_3__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +51,68 @@ void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_3__UpdateFunc()
 
 void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_3__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_3__FinishedFunc", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s05_blueflames_bp_C", "Timeline_3__FinishedFunc");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s05_blueflames_bp.vfx_banner_plant_s05_blueflames_bp_C.Timeline_3__UpdateFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_3__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_3__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s05_blueflames_bp.vfx_banner_plant_s05_blueflames_bp_C.Timeline_4__FinishedFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_4__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_4__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s05_blueflames_bp.vfx_banner_plant_s05_blueflames_bp_C.Timeline_4__UpdateFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_4__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_4__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s05_blueflames_bp.vfx_banner_plant_s05_blueflames_bp_C.Timeline_5__FinishedFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_5__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_5__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s05_blueflames_bp.vfx_banner_plant_s05_blueflames_bp_C.Timeline_5__UpdateFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s05_blueflames_bp_C::Timeline_5__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_5__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

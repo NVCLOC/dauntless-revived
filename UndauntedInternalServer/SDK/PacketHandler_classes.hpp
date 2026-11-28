@@ -40,7 +40,7 @@ DUMPER7_ASSERTS_UHandlerComponentFactory;
 class UPacketHandlerProfileConfig final : public UObject
 {
 public:
-	TArray<class FString>                         Components;                                        // 0x0028(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class FString>                         Components;                                        // 0x0028(0x0010)(ZeroConstructor, Config, NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()

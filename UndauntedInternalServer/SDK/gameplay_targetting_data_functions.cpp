@@ -19,14 +19,12 @@ SDK_NAMESPACE_START
 // Function gameplay_targetting_data.gameplay_targetting_data_C.GetActors
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// TArray<class AActor*>*                  ActorData                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  ActorData                                              (Parm, OutParm, ZeroConstructor)
 
 void Ugameplay_targetting_data_C::GetActors(TArray<class AActor*>* ActorData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gameplay_targetting_data_C", "GetActors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetActors", FnName));
 
 	Params::gameplay_targetting_data_C_GetActors Parms{};
 
@@ -40,14 +38,12 @@ void Ugameplay_targetting_data_C::GetActors(TArray<class AActor*>* ActorData)
 // Function gameplay_targetting_data.gameplay_targetting_data_C.GetLocations
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// TArray<struct FVector>*                 Locations                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FVector>*                 Locations                                              (Parm, OutParm, ZeroConstructor)
 
 void Ugameplay_targetting_data_C::GetLocations(TArray<struct FVector>* Locations)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gameplay_targetting_data_C", "GetLocations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLocations", FnName));
 
 	Params::gameplay_targetting_data_C_GetLocations Parms{};
 
@@ -61,14 +57,12 @@ void Ugameplay_targetting_data_C::GetLocations(TArray<struct FVector>* Locations
 // Function gameplay_targetting_data.gameplay_targetting_data_C.SetupActorData
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>&                  Actors                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  Actors                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Ugameplay_targetting_data_C::SetupActorData(TArray<class AActor*>& Actors)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gameplay_targetting_data_C", "SetupActorData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupActorData", FnName));
 
 	Params::gameplay_targetting_data_C_SetupActorData Parms{};
 
@@ -83,14 +77,12 @@ void Ugameplay_targetting_data_C::SetupActorData(TArray<class AActor*>& Actors)
 // Function gameplay_targetting_data.gameplay_targetting_data_C.SetupPositionData
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FVector>&                 Positions                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FVector>&                 Positions                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Ugameplay_targetting_data_C::SetupPositionData(TArray<struct FVector>& Positions)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gameplay_targetting_data_C", "SetupPositionData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupPositionData", FnName));
 
 	Params::gameplay_targetting_data_C_SetupPositionData Parms{};
 
@@ -103,16 +95,14 @@ void Ugameplay_targetting_data_C::SetupPositionData(TArray<struct FVector>& Posi
 
 
 // Function gameplay_targetting_data.gameplay_targetting_data_C.SetupFromEQSInstance
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UEnvQueryInstanceBlueprintWrapper*EQSQueryInstance                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ugameplay_targetting_data_C::SetupFromEQSInstance(class UEnvQueryInstanceBlueprintWrapper* EQSQueryInstance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gameplay_targetting_data_C", "SetupFromEQSInstance");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupFromEQSInstance", FnName));
 
 	Params::gameplay_targetting_data_C_SetupFromEQSInstance Parms{};
 

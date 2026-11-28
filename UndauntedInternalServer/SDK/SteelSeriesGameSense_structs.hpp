@@ -113,6 +113,55 @@ public:
 };
 DUMPER7_ASSERTS_FSSGS_ColorRange;
 
+// ScriptStruct SteelSeriesGameSense.SSGS_PredefinedTactilePattern
+// 0x0010 (0x0010 - 0x0000)
+struct FSSGS_PredefinedTactilePattern final
+{
+public:
+	class FString                                 Name;                                              // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSSGS_PredefinedTactilePattern;
+
+// ScriptStruct SteelSeriesGameSense.SSGS_TactileEffectPredefined
+// 0x0018 (0x0020 - 0x0008)
+struct FSSGS_TactileEffectPredefined final : public FSSGS_JsonConvertable
+{
+public:
+	struct FSSGS_PredefinedTactilePattern         Type;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	int32                                         delay_ms;                                          // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FSSGS_TactileEffectPredefined;
+
+// ScriptStruct SteelSeriesGameSense.SSGS_LineDataAccessor
+// 0x0018 (0x0020 - 0x0008)
+struct FSSGS_LineDataAccessor final : public FSSGS_JsonConvertable
+{
+public:
+	uint8                                         Pad_8[0x18];                                       // 0x0008(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FSSGS_LineDataAccessor;
+
+// ScriptStruct SteelSeriesGameSense.SSGS_ScreenDeviceZone
+// 0x0028 (0x0028 - 0x0000)
+struct alignas(0x08) FSSGS_ScreenDeviceZone final
+{
+public:
+	uint8                                         Pad_0[0x28];                                       // 0x0000(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FSSGS_ScreenDeviceZone;
+
+// ScriptStruct SteelSeriesGameSense.SSGS_HandlerScreen
+// 0x0040 (0x0048 - 0x0008)
+struct FSSGS_HandlerScreen final : public FSSGS_JsonConvertable
+{
+public:
+	struct FSSGS_ScreenDeviceZone                 deviceZone;                                        // 0x0008(0x0028)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
+	class FString                                 Mode;                                              // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class USSGS_ScreenDataSpecification*          Data;                                              // 0x0040(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSSGS_HandlerScreen;
+
 // ScriptStruct SteelSeriesGameSense.SSGS_ColorRangeGradient
 // 0x0010 (0x0010 - 0x0000)
 struct FSSGS_ColorRangeGradient final
@@ -137,14 +186,21 @@ public:
 };
 DUMPER7_ASSERTS_FSSGS_ColorRangeStatic;
 
-// ScriptStruct SteelSeriesGameSense.SSGS_ScreenDeviceZone
-// 0x0028 (0x0028 - 0x0000)
-struct alignas(0x08) FSSGS_ScreenDeviceZone final
+// ScriptStruct SteelSeriesGameSense.SSGS_EventBinding
+// 0x0038 (0x0040 - 0x0008)
+struct FSSGS_EventBinding final : public FSSGS_JsonConvertable
 {
 public:
-	uint8                                         Pad_0[0x28];                                       // 0x0000(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	class FString                                 Game;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 EventName;                                         // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         MinValue;                                          // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         MaxValue;                                          // 0x002C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ESSGS_EventIconId                             iconId;                                            // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          valueOptional;                                     // 0x0031(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_32[0x6];                                       // 0x0032(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class USSGS_HandlerCollection*                handlers;                                          // 0x0038(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
-DUMPER7_ASSERTS_FSSGS_ScreenDeviceZone;
+DUMPER7_ASSERTS_FSSGS_EventBinding;
 
 // ScriptStruct SteelSeriesGameSense.SSGS_TactileDeviceZone
 // 0x0020 (0x0020 - 0x0000)
@@ -199,11 +255,21 @@ DUMPER7_ASSERTS_FSSGS_FrameModifiers;
 struct FSSGS_FrameDataImage final : public FSSGS_JsonConvertable
 {
 public:
-	TArray<uint8>                                 ImageData;                                         // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<uint8>                                 ImageData;                                         // 0x0008(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	struct FSSGS_FrameModifiers                   frameModifiers;                                    // 0x0018(0x0018)(NativeAccessSpecifierPublic)
 	uint8                                         Pad_30[0x28];                                      // 0x0030(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FSSGS_FrameDataImage;
+
+// ScriptStruct SteelSeriesGameSense.SSGS_Event
+// 0x0020 (0x0028 - 0x0008)
+struct FSSGS_Event final : public FSSGS_JsonConvertable
+{
+public:
+	class FString                                 Game;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 EventName;                                         // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSSGS_Event;
 
 // ScriptStruct SteelSeriesGameSense.SSGS_LineData
 // 0x0060 (0x0068 - 0x0008)
@@ -219,7 +285,7 @@ DUMPER7_ASSERTS_FSSGS_LineData;
 struct FSSGS_FrameDataMultiLine final : public FSSGS_JsonConvertable
 {
 public:
-	TArray<struct FSSGS_LineData>                 lines;                                             // 0x0008(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_LineData>                 lines;                                             // 0x0008(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	struct FSSGS_FrameModifiers                   frameModifiers;                                    // 0x0018(0x0018)(NativeAccessSpecifierPublic)
 	ESSGS_EventIconId                             icon_id;                                           // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
@@ -233,9 +299,24 @@ struct FSSGS_FrameDataRange final : public FSSGS_JsonConvertable
 public:
 	int32                                         Low;                                               // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         High;                                              // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FSSGS_FrameData>                datas;                                             // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_FrameData>                datas;                                             // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FSSGS_FrameDataRange;
+
+// ScriptStruct SteelSeriesGameSense.SSGS_EventInfo
+// 0x0030 (0x0038 - 0x0008)
+struct FSSGS_EventInfo final : public FSSGS_JsonConvertable
+{
+public:
+	class FString                                 Game;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 EventName;                                         // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         MinValue;                                          // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	int32                                         MaxValue;                                          // 0x002C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	ESSGS_EventIconId                             iconId;                                            // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          valueOptional;                                     // 0x0031(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_32[0x6];                                       // 0x0032(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FSSGS_EventInfo;
 
 // ScriptStruct SteelSeriesGameSense.SSGS_FrameDataSingleLine
 // 0x0088 (0x0090 - 0x0008)
@@ -263,9 +344,20 @@ DUMPER7_ASSERTS_FSSGS_KeyValuePair;
 struct FSSGS_PropertyContainer final
 {
 public:
-	TArray<struct FSSGS_KeyValuePair>             properties;                                        // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_KeyValuePair>             properties;                                        // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FSSGS_PropertyContainer;
+
+// ScriptStruct SteelSeriesGameSense.SSGS_GameInfo
+// 0x0030 (0x0038 - 0x0008)
+struct FSSGS_GameInfo final : public FSSGS_JsonConvertable
+{
+public:
+	class FString                                 Game;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 gameDisplayName;                                   // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 developer;                                         // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FSSGS_GameInfo;
 
 // ScriptStruct SteelSeriesGameSense.SSGS_Frequency
 // 0x000C (0x000C - 0x0000)
@@ -303,17 +395,6 @@ public:
 };
 DUMPER7_ASSERTS_FSSGS_HandlerColor;
 
-// ScriptStruct SteelSeriesGameSense.SSGS_HandlerScreen
-// 0x0040 (0x0048 - 0x0008)
-struct FSSGS_HandlerScreen final : public FSSGS_JsonConvertable
-{
-public:
-	struct FSSGS_ScreenDeviceZone                 deviceZone;                                        // 0x0008(0x0028)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
-	class FString                                 Mode;                                              // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class USSGS_ScreenDataSpecification*          Data;                                              // 0x0040(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSSGS_HandlerScreen;
-
 // ScriptStruct SteelSeriesGameSense.SSGS_HandlerTactile
 // 0x0040 (0x0048 - 0x0008)
 struct FSSGS_HandlerTactile final : public FSSGS_JsonConvertable
@@ -341,15 +422,6 @@ public:
 };
 DUMPER7_ASSERTS_FSSGS_LineDataText;
 
-// ScriptStruct SteelSeriesGameSense.SSGS_LineDataAccessor
-// 0x0018 (0x0020 - 0x0008)
-struct FSSGS_LineDataAccessor final : public FSSGS_JsonConvertable
-{
-public:
-	uint8                                         Pad_8[0x18];                                       // 0x0008(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FSSGS_LineDataAccessor;
-
 // ScriptStruct SteelSeriesGameSense.ServerProps
 // 0x0010 (0x0010 - 0x0000)
 struct FServerProps final
@@ -376,7 +448,7 @@ struct FSSGS_MultiEventUpdate final : public FSSGS_JsonConvertable
 {
 public:
 	class FString                                 Game;                                              // 0x0008(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FSSGS_EventUpdate>              _events;                                           // 0x0018(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_EventUpdate>              _events;                                           // 0x0018(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FSSGS_MultiEventUpdate;
 
@@ -388,67 +460,6 @@ public:
 	class FString                                 Game;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FSSGS_Game;
-
-// ScriptStruct SteelSeriesGameSense.SSGS_Event
-// 0x0020 (0x0028 - 0x0008)
-struct FSSGS_Event final : public FSSGS_JsonConvertable
-{
-public:
-	class FString                                 Game;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 EventName;                                         // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSSGS_Event;
-
-// ScriptStruct SteelSeriesGameSense.SSGS_EventBinding
-// 0x0038 (0x0040 - 0x0008)
-struct FSSGS_EventBinding final : public FSSGS_JsonConvertable
-{
-public:
-	class FString                                 Game;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 EventName;                                         // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         MinValue;                                          // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         MaxValue;                                          // 0x002C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ESSGS_EventIconId                             iconId;                                            // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          valueOptional;                                     // 0x0031(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_32[0x6];                                       // 0x0032(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class USSGS_HandlerCollection*                handlers;                                          // 0x0038(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSSGS_EventBinding;
-
-// ScriptStruct SteelSeriesGameSense.SSGS_EventInfo
-// 0x0030 (0x0038 - 0x0008)
-struct FSSGS_EventInfo final : public FSSGS_JsonConvertable
-{
-public:
-	class FString                                 Game;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 EventName;                                         // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         MinValue;                                          // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         MaxValue;                                          // 0x002C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	ESSGS_EventIconId                             iconId;                                            // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          valueOptional;                                     // 0x0031(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_32[0x6];                                       // 0x0032(0x0006)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FSSGS_EventInfo;
-
-// ScriptStruct SteelSeriesGameSense.SSGS_GameInfo
-// 0x0030 (0x0038 - 0x0008)
-struct FSSGS_GameInfo final : public FSSGS_JsonConvertable
-{
-public:
-	class FString                                 Game;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 gameDisplayName;                                   // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 developer;                                         // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSSGS_GameInfo;
-
-// ScriptStruct SteelSeriesGameSense.SSGS_PredefinedTactilePattern
-// 0x0010 (0x0010 - 0x0000)
-struct FSSGS_PredefinedTactilePattern final
-{
-public:
-	class FString                                 Name;                                              // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FSSGS_PredefinedTactilePattern;
 
 // ScriptStruct SteelSeriesGameSense.SSGS_RepeatLimit
 // 0x000C (0x000C - 0x0000)
@@ -466,8 +477,8 @@ DUMPER7_ASSERTS_FSSGS_RepeatLimit;
 struct FSSGS_RateRange final
 {
 public:
-	TArray<struct FSSGS_Frequency>                frequency;                                         // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FSSGS_RepeatLimit>              repeat_limit;                                      // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_Frequency>                frequency;                                         // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_RepeatLimit>              repeat_limit;                                      // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FSSGS_RateRange;
 
@@ -492,17 +503,6 @@ public:
 };
 DUMPER7_ASSERTS_FSSGS_TactileEffectCustom;
 
-// ScriptStruct SteelSeriesGameSense.SSGS_TactileEffectPredefined
-// 0x0018 (0x0020 - 0x0008)
-struct FSSGS_TactileEffectPredefined final : public FSSGS_JsonConvertable
-{
-public:
-	struct FSSGS_PredefinedTactilePattern         Type;                                              // 0x0008(0x0010)(Edit, BlueprintVisible, NativeAccessSpecifierPublic)
-	int32                                         delay_ms;                                          // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FSSGS_TactileEffectPredefined;
-
 // ScriptStruct SteelSeriesGameSense.SSGS_TactilePatternStatic
 // 0x0030 (0x0038 - 0x0008)
 struct FSSGS_TactilePatternStatic final : public FSSGS_JsonConvertable
@@ -519,7 +519,7 @@ struct FSSGS_TactilePatternRange final : public FSSGS_JsonConvertable
 public:
 	int32                                         Low;                                               // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	int32                                         High;                                              // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FSSGS_TactilePatternStatic>     pattern;                                           // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_TactilePatternStatic>     pattern;                                           // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FSSGS_TactilePatternRange;
 

@@ -10,20 +10,20 @@
 
 #include "Basic.hpp"
 
+#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass time_limit_gc.time_limit_gc_C
-// 0x0010 (0x01B0 - 0x01A0)
+// 0x0010 (0x01A0 - 0x0190)
 class Utime_limit_gc_C final : public UPhxBaseGameContent
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x01A0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FTimerHandle                           TimeLimitTimer;                                    // 0x01A8(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0190(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FTimerHandle                           TimeLimitTimer;                                    // 0x0198(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_time_limit_gc(int32 EntryPoint);

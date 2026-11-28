@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UBPW_FloatingButton_C::ExecuteUbergraph_BPW_FloatingButton(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "ExecuteUbergraph_BPW_FloatingButton");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPW_FloatingButton_C", "ExecuteUbergraph_BPW_FloatingButton", FuncInfo);
 
 	Params::BPW_FloatingButton_C_ExecuteUbergraph_BPW_FloatingButton Parms{};
 
@@ -41,10 +39,8 @@ void UBPW_FloatingButton_C::ExecuteUbergraph_BPW_FloatingButton(int32 EntryPoint
 
 void UBPW_FloatingButton_C::BndEvt__FocusButton_0_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "BndEvt__FocusButton_0_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_0_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void UBPW_FloatingButton_C::BndEvt__FocusButton_0_K2Node_ComponentBoundEvent_1_O
 
 void UBPW_FloatingButton_C::BndEvt__FocusButton_0_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "BndEvt__FocusButton_0_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_0_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void UBPW_FloatingButton_C::BndEvt__FocusButton_0_K2Node_ComponentBoundEvent_0_O
 
 void UBPW_FloatingButton_C::OnFocusLost(const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "OnFocusLost");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusLost", FnName));
 
 	Params::BPW_FloatingButton_C_OnFocusLost Parms{};
 
@@ -89,10 +81,8 @@ void UBPW_FloatingButton_C::OnFocusLost(const struct FFocusEvent& InFocusEvent)
 
 void UBPW_FloatingButton_C::BndEvt__Floating_Button_K2Node_ComponentBoundEvent_38_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "BndEvt__Floating Button_K2Node_ComponentBoundEvent_38_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Floating Button_K2Node_ComponentBoundEvent_38_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void UBPW_FloatingButton_C::BndEvt__Floating_Button_K2Node_ComponentBoundEvent_3
 
 void UBPW_FloatingButton_C::BndEvt__Floating_Button_K2Node_ComponentBoundEvent_20_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "BndEvt__Floating Button_K2Node_ComponentBoundEvent_20_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Floating Button_K2Node_ComponentBoundEvent_20_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void UBPW_FloatingButton_C::BndEvt__Floating_Button_K2Node_ComponentBoundEvent_2
 
 void UBPW_FloatingButton_C::OnSynchronizeProperties()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "OnSynchronizeProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSynchronizeProperties", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +117,8 @@ void UBPW_FloatingButton_C::OnSynchronizeProperties()
 
 void UBPW_FloatingButton_C::BndEvt__Floating_Button_K2Node_ComponentBoundEvent_613_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "BndEvt__Floating Button_K2Node_ComponentBoundEvent_613_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Floating Button_K2Node_ComponentBoundEvent_613_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -148,10 +132,8 @@ void UBPW_FloatingButton_C::BndEvt__Floating_Button_K2Node_ComponentBoundEvent_6
 
 void UBPW_FloatingButton_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::BPW_FloatingButton_C_Tick Parms{};
 
@@ -167,10 +149,8 @@ void UBPW_FloatingButton_C::Tick(const struct FGeometry& MyGeometry, float InDel
 
 void UBPW_FloatingButton_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -185,10 +165,8 @@ void UBPW_FloatingButton_C::Construct()
 
 struct FEventReply UBPW_FloatingButton_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_FloatingButton_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::BPW_FloatingButton_C_OnFocusReceived Parms{};
 

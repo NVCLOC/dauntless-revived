@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umastery_rewards_list_item_C::ExecuteUbergraph_mastery_rewards_list_item(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_rewards_list_item_C", "ExecuteUbergraph_mastery_rewards_list_item");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mastery_rewards_list_item_C", "ExecuteUbergraph_mastery_rewards_list_item", FuncInfo);
 
 	Params::mastery_rewards_list_item_C_ExecuteUbergraph_mastery_rewards_list_item Parms{};
 
@@ -36,37 +34,15 @@ void Umastery_rewards_list_item_C::ExecuteUbergraph_mastery_rewards_list_item(in
 }
 
 
-// Function mastery_rewards_list_item.mastery_rewards_list_item_C.OnUpdatedViewModel
-// (Event, Protected, BlueprintEvent)
+// Function mastery_rewards_list_item.mastery_rewards_list_item_C.FocusReceived
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void Umastery_rewards_list_item_C::OnUpdatedViewModel()
+void Umastery_rewards_list_item_C::FocusReceived()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_rewards_list_item_C", "OnUpdatedViewModel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FocusReceived", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function mastery_rewards_list_item.mastery_rewards_list_item_C.OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Umastery_rewards_list_item_C::OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_rewards_list_item_C", "OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0");
-
-	Params::mastery_rewards_list_item_C_OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0 Parms{};
-
-	Parms.Loaded = Loaded;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -79,10 +55,8 @@ void Umastery_rewards_list_item_C::OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0(cla
 
 struct FEventReply Umastery_rewards_list_item_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_rewards_list_item_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::mastery_rewards_list_item_C_OnFocusReceived Parms{};
 
@@ -95,15 +69,31 @@ struct FEventReply Umastery_rewards_list_item_C::OnFocusReceived(const struct FG
 }
 
 
-// Function mastery_rewards_list_item.mastery_rewards_list_item_C.FocusReceived
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function mastery_rewards_list_item.mastery_rewards_list_item_C.OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Umastery_rewards_list_item_C::FocusReceived()
+void Umastery_rewards_list_item_C::OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_rewards_list_item_C", "FocusReceived");
+	Params::mastery_rewards_list_item_C_OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0 Parms{};
+
+	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function mastery_rewards_list_item.mastery_rewards_list_item_C.OnUpdatedViewModel
+// (Event, Protected, BlueprintEvent)
+
+void Umastery_rewards_list_item_C::OnUpdatedViewModel()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedViewModel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

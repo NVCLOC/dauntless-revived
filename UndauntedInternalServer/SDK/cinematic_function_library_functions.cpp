@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucinematic_function_library_C::Start_Island_Gameplay_for_Local_Player(class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cinematic_function_library_C", "Start Island Gameplay for Local Player");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cinematic_function_library_C", "Start Island Gameplay for Local Player", FuncInfo);
 
 	Params::cinematic_function_library_C_Start_Island_Gameplay_for_Local_Player Parms{};
 
@@ -44,10 +42,8 @@ void Ucinematic_function_library_C::Start_Island_Gameplay_for_Local_Player(class
 
 void Ucinematic_function_library_C::AlignCamera(const struct FTransform& Transform, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("cinematic_function_library_C", "AlignCamera");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "cinematic_function_library_C", "AlignCamera", FuncInfo);
 
 	Params::cinematic_function_library_C_AlignCamera Parms{};
 

@@ -23,34 +23,12 @@ SDK_NAMESPACE_START
 
 void Uw_reward_xp_C::ExecuteUbergraph_w_reward_xp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_xp_C", "ExecuteUbergraph_w_reward_xp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_reward_xp_C", "ExecuteUbergraph_w_reward_xp", FuncInfo);
 
 	Params::w_reward_xp_C_ExecuteUbergraph_w_reward_xp Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_reward_xp.w_reward_xp_C.LoadIcon
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// TSoftObjectPtr<class UTexture2D>        IconSoftReference                                      (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-
-void Uw_reward_xp_C::LoadIcon(TSoftObjectPtr<class UTexture2D> IconSoftReference)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_xp_C", "LoadIcon");
-
-	Params::w_reward_xp_C_LoadIcon Parms{};
-
-	Parms.IconSoftReference = IconSoftReference;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -61,12 +39,28 @@ void Uw_reward_xp_C::LoadIcon(TSoftObjectPtr<class UTexture2D> IconSoftReference
 
 void Uw_reward_xp_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_xp_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_reward_xp.w_reward_xp_C.LoadIcon
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// TSoftObjectPtr<class UTexture2D>        IconSoftReference                                      (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+
+void Uw_reward_xp_C::LoadIcon(TSoftObjectPtr<class UTexture2D> IconSoftReference)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadIcon", FnName));
+
+	Params::w_reward_xp_C_LoadIcon Parms{};
+
+	Parms.IconSoftReference = IconSoftReference;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -77,10 +71,8 @@ void Uw_reward_xp_C::Construct()
 
 void Uw_reward_xp_C::OnLoaded_A3B838C04A8A82A17CF22084B70E800D(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_xp_C", "OnLoaded_A3B838C04A8A82A17CF22084B70E800D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A3B838C04A8A82A17CF22084B70E800D", FnName));
 
 	Params::w_reward_xp_C_OnLoaded_A3B838C04A8A82A17CF22084B70E800D Parms{};
 

@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass bpw_hud_status_effect_item.bpw_hud_status_effect_item_C
-// 0x0008 (0x03A0 - 0x0398)
+// 0x0008 (0x0398 - 0x0390)
 class Ubpw_hud_status_effect_item_C final : public UHUDStatusEffectItem
 {
 public:
-	class UImage*                                 Background;                                        // 0x0398(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UImage*                                 Background;                                        // 0x0390(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

@@ -28,7 +28,7 @@ DUMPER7_ASSERTS_ImgMediaSource_SetSequencePath;
 struct ImgMediaSource_GetProxies final
 {
 public:
-	TArray<class FString>                         OutProxies;                                        // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class FString>                         OutProxies;                                        // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_ImgMediaSource_GetProxies;
 

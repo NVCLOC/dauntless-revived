@@ -12,17 +12,17 @@
 
 #include "LocalizationFramework_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "armour_hiding_properties_structs.hpp"
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "Engine_structs.hpp"
 #include "armour_hiding_enum_structs.hpp"
+#include "armour_hiding_properties_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function material_function_library.material_function_library_C.GetArmourPropertiesFromSkeletalMesh
-// 0x12B8 (0x12B8 - 0x0000)
+// 0x1278 (0x1278 - 0x0000)
 struct material_function_library_C_GetArmourPropertiesFromSkeletalMesh final
 {
 public:
@@ -47,25 +47,25 @@ public:
 	uint8                                         Pad_91[0x3];                                       // 0x0091(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0094(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_9C[0x4];                                       // 0x009C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabArmorCatalogTableData          CallFunc_GetDataTableRowFromName_OutRow;           // 0x00A0(0x08C8)()
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0968(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_969[0x7];                                      // 0x0969(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabArmorCatalogTableData          CallFunc_GetDataTableRowFromName_OutRow_1;         // 0x0970(0x08C8)()
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue_1;    // 0x1238(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1239[0x7];                                     // 0x1239(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x1240(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Contains_ReturnValue;                     // 0x1250(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1251[0x7];                                     // 0x1251(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TSoftObjectPtr<class UTexture2D>              CallFunc_Map_Find_Value;                           // 0x1258(0x0028)(HasGetValueTypeHash)
-	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x1280(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1281[0x7];                                     // 0x1281(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TSoftObjectPtr<class UTexture2D>              CallFunc_Map_Find_Value_1;                         // 0x1288(0x0028)(HasGetValueTypeHash)
-	bool                                          CallFunc_Map_Find_ReturnValue_1;                   // 0x12B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FPlayFabArmorCatalogTableData          CallFunc_GetDataTableRowFromName_OutRow;           // 0x00A0(0x08A8)()
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0948(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_949[0x7];                                      // 0x0949(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FPlayFabArmorCatalogTableData          CallFunc_GetDataTableRowFromName_OutRow_1;         // 0x0950(0x08A8)()
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue_1;    // 0x11F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_11F9[0x7];                                     // 0x11F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x1200(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Contains_ReturnValue;                     // 0x1210(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1211[0x7];                                     // 0x1211(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TSoftObjectPtr<class UTexture2D>              CallFunc_Map_Find_Value;                           // 0x1218(0x0028)(HasGetValueTypeHash)
+	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x1240(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1241[0x7];                                     // 0x1241(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TSoftObjectPtr<class UTexture2D>              CallFunc_Map_Find_Value_1;                         // 0x1248(0x0028)(HasGetValueTypeHash)
+	bool                                          CallFunc_Map_Find_ReturnValue_1;                   // 0x1270(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_material_function_library_C_GetArmourPropertiesFromSkeletalMesh;
 
 // Function material_function_library.material_function_library_C.SetHelmVisibility
-// 0x0AE0 (0x0AE0 - 0x0000)
+// 0x0AC0 (0x0AC0 - 0x0000)
 struct material_function_library_C_SetHelmVisibility final
 {
 public:
@@ -82,8 +82,8 @@ public:
 	bool                                          LHideFacialHair;                                   // 0x004A(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          LHideHair;                                         // 0x004B(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UTexture2D*>                     hair_hiding_cutmasks;                              // 0x0050(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UTexture2D*>                     K2Node_MakeArray_Array;                            // 0x0060(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UTexture2D*>                     hair_hiding_cutmasks;                              // 0x0050(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UTexture2D*>                     K2Node_MakeArray_Array;                            // 0x0060(0x0010)(ZeroConstructor, ReferenceParm)
 	TSoftObjectPtr<class UTexture2D>              CallFunc_GetArmourPropertiesFromSkeletalMesh_CutMaskAssetID; // 0x0070(0x0028)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetArmourPropertiesFromSkeletalMesh_HideBrows; // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_GetArmourPropertiesFromSkeletalMesh_HideEyes; // 0x0099(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -134,18 +134,18 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess_6;                     // 0x01D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1D9[0x7];                                      // 0x01D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 K2Node_Select_Default;                             // 0x01E0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       CallFunc_GetDynamicMaterials_DynamicMaterials;     // 0x01F0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       CallFunc_GetDynamicMaterials_DynamicMaterials;     // 0x01F0(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_NotEqual_StrStr_ReturnValue;              // 0x0200(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_201[0x3];                                      // 0x0201(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0204(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_20C[0x4];                                      // 0x020C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabArmorCatalogTableData          CallFunc_GetArmourCatalogRow_ArmourCatalogRowData; // 0x0210(0x08C8)()
-	bool                                          CallFunc_GetArmourCatalogRow_Success;              // 0x0AD8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FPlayFabArmorCatalogTableData          CallFunc_GetArmourCatalogRow_ArmourCatalogRowData; // 0x0210(0x08A8)()
+	bool                                          CallFunc_GetArmourCatalogRow_Success;              // 0x0AB8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_material_function_library_C_SetHelmVisibility;
 
 // Function material_function_library.material_function_library_C.GetHelmCutmask
-// 0x09B8 (0x09B8 - 0x0000)
+// 0x0998 (0x0998 - 0x0000)
 struct material_function_library_C_GetHelmCutmask final
 {
 public:
@@ -165,11 +165,11 @@ public:
 	uint8                                         Pad_99[0x7];                                       // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 K2Node_Select_Default;                             // 0x00A0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x00B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPlayFabArmorCatalogTableData          CallFunc_GetArmourCatalogRow_ArmourCatalogRowData; // 0x00B8(0x08C8)()
-	bool                                          CallFunc_GetArmourCatalogRow_Success;              // 0x0980(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_981[0x7];                                      // 0x0981(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TSoftObjectPtr<class UTexture2D>              CallFunc_Map_Find_Value;                           // 0x0988(0x0028)(HasGetValueTypeHash)
-	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x09B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FPlayFabArmorCatalogTableData          CallFunc_GetArmourCatalogRow_ArmourCatalogRowData; // 0x00B8(0x08A8)()
+	bool                                          CallFunc_GetArmourCatalogRow_Success;              // 0x0960(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_961[0x7];                                      // 0x0961(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TSoftObjectPtr<class UTexture2D>              CallFunc_Map_Find_Value;                           // 0x0968(0x0028)(HasGetValueTypeHash)
+	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0990(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_material_function_library_C_GetHelmCutmask;
 
@@ -275,7 +275,7 @@ DUMPER7_ASSERTS_material_function_library_C_MorphableBeard;
 struct material_function_library_C_HideSkinUnderArmourBase final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       SkinDynamicMats;                                   // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       SkinDynamicMats;                                   // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UTexture2D*                             CutMask;                                           // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EArmorType                                    ArmourType;                                        // 0x0018(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -314,30 +314,30 @@ public:
 	bool                                          Body;                                              // 0x0012(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_13[0x5];                                       // 0x0013(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class USkeletalMeshComponent*>         MeshComponents;                                    // 0x0020(0x0010)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class UMaterialInterface*>             Materials;                                         // 0x0030(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class AActor*>                         LActors;                                           // 0x0040(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
-	TArray<class USkeletalMeshComponent*>         LMeshes;                                           // 0x0050(0x0010)(Edit, BlueprintVisible, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class UMaterialInterface*>             LMaterials;                                        // 0x0060(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class USkeletalMeshComponent*>         CallFunc_K2_GetComponentsByClass_ReturnValue;      // 0x0070(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class AActor*>                         CallFunc_GetAttachedActors_OutActors;              // 0x0080(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class USkeletalMeshComponent*>         MeshComponents;                                    // 0x0020(0x0010)(Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
+	TArray<class UMaterialInterface*>             Materials;                                         // 0x0030(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class AActor*>                         LActors;                                           // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
+	TArray<class USkeletalMeshComponent*>         LMeshes;                                           // 0x0050(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ContainsInstancedReference)
+	TArray<class UMaterialInterface*>             LMaterials;                                        // 0x0060(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class USkeletalMeshComponent*>         CallFunc_K2_GetComponentsByClass_ReturnValue;      // 0x0070(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	TArray<class AActor*>                         CallFunc_GetAttachedActors_OutActors;              // 0x0080(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0090(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_94[0x4];                                       // 0x0094(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         CallFunc_FilterArray_FilteredArray;                // 0x0098(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         CallFunc_FilterArray_FilteredArray;                // 0x0098(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_AC[0x4];                                       // 0x00AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         CallFunc_FilterArray_FilteredArray_1;              // 0x00B0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AActor*>                         CallFunc_FilterArray_FilteredArray_2;              // 0x00C0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         CallFunc_FilterArray_FilteredArray_1;              // 0x00B0(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AActor*>                         CallFunc_FilterArray_FilteredArray_2;              // 0x00C0(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable_1;                   // 0x00D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 CallFunc_Array_Get_Item;                           // 0x00D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_E4[0x4];                                       // 0x00E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class USkeletalMeshComponent*>         CallFunc_K2_GetComponentsByClass_ReturnValue_1;    // 0x00E8(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class USkeletalMeshComponent*>         CallFunc_K2_GetComponentsByClass_ReturnValue_1;    // 0x00E8(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	int32                                         Temp_int_Array_Index_Variable_2;                   // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_FC[0x4];                                       // 0x00FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item_1;                         // 0x0100(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x0108(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x0108(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0118(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x011C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0120(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -358,8 +358,8 @@ DUMPER7_ASSERTS_material_function_library_C_ReplaceAndReturnAllMeshMaterials;
 struct material_function_library_C_ApplyMaterialsToMeshesInOrder final
 {
 public:
-	TArray<class USkeletalMeshComponent*>         Meshes;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class UMaterialInterface*>             Materials;                                         // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class USkeletalMeshComponent*>         Meshes;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	TArray<class UMaterialInterface*>             Materials;                                         // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         LIndex;                                            // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -370,7 +370,7 @@ public:
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x003C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item;                           // 0x0040(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInterface*                     CallFunc_Array_Get_Item_1;                         // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x0050(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x0050(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0060(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0064(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable_1;                   // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -390,22 +390,22 @@ public:
 	class AArchonArmor*                           chest_piece;                                       // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonArmor*                           legs_piece;                                        // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonArmor*                           arms_piece;                                        // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       DynamicHelmMaterials;                              // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       DynamicChestMaterials;                             // 0x0030(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       DynamicLegMaterials;                               // 0x0040(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       DynamicHelmMaterials;                              // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<class UMaterialInstanceDynamic*>       DynamicChestMaterials;                             // 0x0030(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<class UMaterialInstanceDynamic*>       DynamicLegMaterials;                               // 0x0040(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0050(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          L_active;                                          // 0x0058(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	Earmour_hiding_enum                           right_hide_enum;                                   // 0x0059(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	Earmour_hiding_enum                           left_hide_enum;                                    // 0x005A(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5B[0x5];                                       // 0x005B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<Earmour_hiding_enum, float>              hide_map;                                          // 0x0060(0x0050)(Edit, BlueprintVisible)
-	TArray<class Aarmour_part_base_bp_C*>         parts_array;                                       // 0x00B0(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
-	TMap<Earmour_hiding_enum, float>              K2Node_MakeVariable_MakeVariableOutput;            // 0x00C0(0x0050)()
+	TMap<Earmour_hiding_enum, float>              hide_map;                                          // 0x0060(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class Aarmour_part_base_bp_C*>         parts_array;                                       // 0x00B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
+	TMap<Earmour_hiding_enum, float>              K2Node_MakeVariable_MakeVariableOutput;            // 0x00C0(0x0050)(ZeroConstructor)
 };
 DUMPER7_ASSERTS_material_function_library_C_SetArmourHiding;
 
 // Function material_function_library.material_function_library_C.GetArmourProperties
-// 0x0570 (0x0570 - 0x0000)
+// 0x0560 (0x0560 - 0x0000)
 struct material_function_library_C_GetArmourProperties final
 {
 public:
@@ -422,14 +422,14 @@ public:
 	class FString                                 CallFunc_GetItemId_ReturnValue;                    // 0x01E8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x01F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_GetTransmogID_ReturnValue;                // 0x0200(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0208(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0540(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_NameName_ReturnValue;          // 0x0541(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_542[0x6];                                      // 0x0542(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class UClass*                                 CallFunc_GetClassFromStringClassReference_ReturnValue; // 0x0548(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0550(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class UClass*                                 K2Node_ClassDynamicCast_AsArmour_Part_Base_Bp_1;   // 0x0560(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ClassDynamicCast_bSuccess_1;                // 0x0568(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0208(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0530(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_NameName_ReturnValue;          // 0x0531(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_532[0x6];                                      // 0x0532(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class UClass*                                 CallFunc_GetClassFromStringClassReference_ReturnValue; // 0x0538(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0540(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class UClass*                                 K2Node_ClassDynamicCast_AsArmour_Part_Base_Bp_1;   // 0x0550(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ClassDynamicCast_bSuccess_1;                // 0x0558(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_material_function_library_C_GetArmourProperties;
 
@@ -438,8 +438,8 @@ DUMPER7_ASSERTS_material_function_library_C_GetArmourProperties;
 struct material_function_library_C_ApplyArmourHidingToDynamicMaterials final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       Dynamic_Materials;                                 // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TMap<Earmour_hiding_enum, float>              Hide_Map;                                          // 0x0010(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm)
+	TArray<class UMaterialInstanceDynamic*>       Dynamic_Materials;                                 // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TMap<Earmour_hiding_enum, float>              Hide_Map;                                          // 0x0010(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 	Earmour_hiding_enum                           Left_Hide_Enum;                                    // 0x0060(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	Earmour_hiding_enum                           Right_Hide_Enum;                                   // 0x0061(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Both_Active;                                       // 0x0062(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -465,14 +465,14 @@ struct material_function_library_C_RebuildReplaceMaterial final
 public:
 	class USkeletalMesh*                          TemplateMesh;                                      // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class USkeletalMeshComponent*                 TargetMeshComponent;                               // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       DynamicMaterialArray;                              // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       DynamicMaterialArray;                              // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	bool                                          CopyOldParameters;                                 // 0x0020(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_21[0x7];                                       // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0028(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          HasMaterialOverride;                               // 0x0030(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           FacepaintNames;                                    // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TMap<class FName, class UMaterialInterface*>  LOldInstances;                                     // 0x0048(0x0050)(Edit, BlueprintVisible)
+	TArray<class FName>                           FacepaintNames;                                    // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TMap<class FName, class UMaterialInterface*>  LOldInstances;                                     // 0x0048(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	class UMaterialInstanceDynamic*               LNewDynamicMaterialInstance;                       // 0x0098(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x00A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x00A4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -488,8 +488,8 @@ public:
 	int32                                         Temp_int_Array_Index_Variable_3;                   // 0x00CC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable_4;                  // 0x00D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_4;                 // 0x00D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           CallFunc_GetMaterialSlotNames_ReturnValue;         // 0x00D8(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x00E8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetMaterialSlotNames_ReturnValue;         // 0x00D8(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x00E8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x00F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInterface*                     CallFunc_Array_Get_Item_1;                         // 0x0100(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0108(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -499,7 +499,7 @@ public:
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0119(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Array_RemoveItem_ReturnValue;             // 0x011A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_11B[0x5];                                      // 0x011B(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           K2Node_MakeArray_Array;                            // 0x0120(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_MakeArray_Array;                            // 0x0120(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Array_Index_Variable_4;                   // 0x0130(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_134[0x4];                                      // 0x0134(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSkeletalMaterial                      CallFunc_Array_Get_Item_2;                         // 0x0138(0x0028)(NoDestructor)
@@ -527,7 +527,7 @@ public:
 	int32                                         CallFunc_Array_Length_ReturnValue_4;               // 0x021C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_4;                // 0x0220(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_221[0x7];                                      // 0x0221(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue_1;               // 0x0228(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue_1;               // 0x0228(0x0010)(ZeroConstructor, ReferenceParm)
 	class UMaterialInterface*                     CallFunc_Array_Get_Item_6;                         // 0x0238(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0240(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_244[0x4];                                      // 0x0244(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -549,7 +549,7 @@ public:
 	class UMaterialInstanceDynamic*               OutMaterial;                                       // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          FoundMaterial;                                     // 0x0028(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_29[0x7];                                       // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetMaterialSlotNames_ReturnValue;         // 0x0030(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetMaterialSlotNames_ReturnValue;         // 0x0030(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -575,7 +575,7 @@ struct material_function_library_C_ConstructDynamicMaterial final
 {
 public:
 	class UMeshComponent*                         Mesh;                                              // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       DynamicMaterialInstances;                          // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       DynamicMaterialInstances;                          // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInterface*                     MaterialParent;                                    // 0x0020(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UStaticMeshComponent*                   K2Node_DynamicCast_AsStatic_Mesh_Component;        // 0x0028(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -587,7 +587,7 @@ public:
 	class USkeletalMeshComponent*                 K2Node_DynamicCast_AsSkeletal_Mesh_Component;      // 0x0048(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UMaterialInterface*>             CallFunc_GetMaterials_ReturnValue;                 // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x006C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -603,7 +603,7 @@ public:
 DUMPER7_ASSERTS_material_function_library_C_ConstructDynamicMaterial;
 
 // Function material_function_library.material_function_library_C.GetArmourClassFromItemID
-// 0x0380 (0x0380 - 0x0000)
+// 0x0370 (0x0370 - 0x0000)
 struct material_function_library_C_GetArmourClassFromItemID final
 {
 public:
@@ -613,8 +613,8 @@ public:
 	bool                                          FoundInCatalog;                                    // 0x0030(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0040(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0378(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0040(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0368(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_material_function_library_C_GetArmourClassFromItemID;
 
@@ -653,7 +653,7 @@ public:
 	class FString                                 CallFunc_Split_RightS_3;                           // 0x0100(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Split_ReturnValue_3;                      // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_111[0x7];                                      // 0x0111(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         CallFunc_ParseIntoArray_ReturnValue;               // 0x0118(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         CallFunc_ParseIntoArray_ReturnValue;               // 0x0118(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0128(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0138(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_13C[0x4];                                      // 0x013C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucontent_area_tracker_bpc_C::ExecuteUbergraph_content_area_tracker_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("content_area_tracker_bpc_C", "ExecuteUbergraph_content_area_tracker_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "content_area_tracker_bpc_C", "ExecuteUbergraph_content_area_tracker_bpc", FuncInfo);
 
 	Params::content_area_tracker_bpc_C_ExecuteUbergraph_content_area_tracker_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Ucontent_area_tracker_bpc_C::ExecuteUbergraph_content_area_tracker_bpc(int3
 
 void Ucontent_area_tracker_bpc_C::UpdateClosestArea()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("content_area_tracker_bpc_C", "UpdateClosestArea");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateClosestArea", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ucontent_area_tracker_bpc_C::UpdateClosestArea()
 
 void Ucontent_area_tracker_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("content_area_tracker_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Ucontent_area_tracker_bpc_C::ReceiveBeginPlay()
 
 void Ucontent_area_tracker_bpc_C::AuthTryChangeArea(class AActor* NewArea)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("content_area_tracker_bpc_C", "AuthTryChangeArea");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthTryChangeArea", FnName));
 
 	Params::content_area_tracker_bpc_C_AuthTryChangeArea Parms{};
 
@@ -92,10 +84,8 @@ void Ucontent_area_tracker_bpc_C::AuthTryChangeArea(class AActor* NewArea)
 
 void Ucontent_area_tracker_bpc_C::Get_State_for_Area(class AActor* AreaActor, EPlayerAreaState* AreaState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("content_area_tracker_bpc_C", "Get State for Area");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get State for Area", FnName));
 
 	Params::content_area_tracker_bpc_C_Get_State_for_Area Parms{};
 
@@ -117,10 +107,8 @@ void Ucontent_area_tracker_bpc_C::Get_State_for_Area(class AActor* AreaActor, EP
 
 void Ucontent_area_tracker_bpc_C::GetInRadiusStates(class AActor* Area, bool* InInnerRadius_0, bool* InOuterRadius_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("content_area_tracker_bpc_C", "GetInRadiusStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInRadiusStates", FnName));
 
 	Params::content_area_tracker_bpc_C_GetInRadiusStates Parms{};
 
@@ -143,10 +131,8 @@ void Ucontent_area_tracker_bpc_C::GetInRadiusStates(class AActor* Area, bool* In
 
 void Ucontent_area_tracker_bpc_C::AuthTrySetAreaState(EPlayerAreaState NewAreaState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("content_area_tracker_bpc_C", "AuthTrySetAreaState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthTrySetAreaState", FnName));
 
 	Params::content_area_tracker_bpc_C_AuthTrySetAreaState Parms{};
 
@@ -161,10 +147,8 @@ void Ucontent_area_tracker_bpc_C::AuthTrySetAreaState(EPlayerAreaState NewAreaSt
 
 void Ucontent_area_tracker_bpc_C::OnRep_AreaState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("content_area_tracker_bpc_C", "OnRep_AreaState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_AreaState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -175,10 +159,8 @@ void Ucontent_area_tracker_bpc_C::OnRep_AreaState()
 
 void Ucontent_area_tracker_bpc_C::OnRep_CurrentArea()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("content_area_tracker_bpc_C", "OnRep_CurrentArea");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CurrentArea", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass persistent_spawned_interface.persistent_spawned_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Ipersistent_spawned_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Ipersistent_spawned_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void AuthInitializeSpawnedActor(const struct FGuid& DamageGUID);
 

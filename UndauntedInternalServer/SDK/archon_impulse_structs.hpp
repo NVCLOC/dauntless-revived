@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "attach_socket_location_type_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "vfx_with_socket_struct_structs.hpp"
-#include "attach_socket_location_type_structs.hpp"
 
 
 SDK_NAMESPACE_START

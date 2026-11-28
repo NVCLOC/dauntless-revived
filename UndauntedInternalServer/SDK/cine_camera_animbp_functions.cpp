@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucine_camera_animbp_C::ExecuteUbergraph_cine_camera_animbp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cine_camera_animbp_C", "ExecuteUbergraph_cine_camera_animbp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "cine_camera_animbp_C", "ExecuteUbergraph_cine_camera_animbp", FuncInfo);
 
 	Params::cine_camera_animbp_C_ExecuteUbergraph_cine_camera_animbp Parms{};
 
@@ -43,30 +41,14 @@ void Ucine_camera_animbp_C::ExecuteUbergraph_cine_camera_animbp(int32 EntryPoint
 
 void Ucine_camera_animbp_C::BlueprintUpdateAnimation(float DeltaTimeX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cine_camera_animbp_C", "BlueprintUpdateAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintUpdateAnimation", FnName));
 
 	Params::cine_camera_animbp_C_BlueprintUpdateAnimation Parms{};
 
 	Parms.DeltaTimeX = DeltaTimeX;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function cine_camera_animbp.cine_camera_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_cine_camera_animbp_AnimGraphNode_ModifyBone_13F333D24F8D0EBC179AB2AE88C2728B
-// (BlueprintEvent)
-
-void Ucine_camera_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_cine_camera_animbp_AnimGraphNode_ModifyBone_13F333D24F8D0EBC179AB2AE88C2728B()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cine_camera_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_cine_camera_animbp_AnimGraphNode_ModifyBone_13F333D24F8D0EBC179AB2AE88C2728B");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -77,10 +59,8 @@ void Ucine_camera_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_cine_cam
 
 void Ucine_camera_animbp_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cine_camera_animbp_C", "AnimGraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
 
 	Params::cine_camera_animbp_C_AnimGraph Parms{};
 
@@ -88,6 +68,18 @@ void Ucine_camera_animbp_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 
 	if (AnimGraph_0 != nullptr)
 		*AnimGraph_0 = std::move(Parms.AnimGraph_0);
+}
+
+
+// Function cine_camera_animbp.cine_camera_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_cine_camera_animbp_AnimGraphNode_ModifyBone_13F333D24F8D0EBC179AB2AE88C2728B
+// (BlueprintEvent)
+
+void Ucine_camera_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_cine_camera_animbp_AnimGraphNode_ModifyBone_13F333D24F8D0EBC179AB2AE88C2728B()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_cine_camera_animbp_AnimGraphNode_ModifyBone_13F333D24F8D0EBC179AB2AE88C2728B", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

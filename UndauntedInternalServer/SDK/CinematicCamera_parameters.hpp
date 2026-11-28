@@ -39,7 +39,7 @@ DUMPER7_ASSERTS_CineCameraActor_GetCineCameraComponent;
 struct CineCameraComponent_GetLensPresetsCopy final
 {
 public:
-	TArray<struct FNamedLensPreset>               ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FNamedLensPreset>               ReturnValue;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_CineCameraComponent_GetLensPresetsCopy;
 

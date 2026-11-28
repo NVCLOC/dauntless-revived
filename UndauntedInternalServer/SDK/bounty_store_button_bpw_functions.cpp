@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubounty_store_button_bpw_C::ExecuteUbergraph_bounty_store_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_store_button_bpw_C", "ExecuteUbergraph_bounty_store_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bounty_store_button_bpw_C", "ExecuteUbergraph_bounty_store_button_bpw", FuncInfo);
 
 	Params::bounty_store_button_bpw_C_ExecuteUbergraph_bounty_store_button_bpw Parms{};
 
@@ -36,57 +34,25 @@ void Ubounty_store_button_bpw_C::ExecuteUbergraph_bounty_store_button_bpw(int32 
 }
 
 
-// Function bounty_store_button_bpw.bounty_store_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Ubounty_store_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_store_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function bounty_store_button_bpw.bounty_store_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
 void Ubounty_store_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_store_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function bounty_store_button_bpw.bounty_store_button_bpw_C.BndEvt__FocusButton_58_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
+// Function bounty_store_button_bpw.bounty_store_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Ubounty_store_button_bpw_C::BndEvt__FocusButton_58_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
+void Ubounty_store_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_store_button_bpw_C", "BndEvt__FocusButton_58_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function bounty_store_button_bpw.bounty_store_button_bpw_C.CallButtonClicked
-// (BlueprintCallable, BlueprintEvent)
-
-void Ubounty_store_button_bpw_C::CallButtonClicked()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_store_button_bpw_C", "CallButtonClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +63,32 @@ void Ubounty_store_button_bpw_C::CallButtonClicked()
 
 void Ubounty_store_button_bpw_C::BndEvt__FocusButton_58_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_58_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_store_button_bpw_C", "BndEvt__FocusButton_58_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function bounty_store_button_bpw.bounty_store_button_bpw_C.BndEvt__FocusButton_58_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Ubounty_store_button_bpw_C::BndEvt__FocusButton_58_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__FocusButton_58_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function bounty_store_button_bpw.bounty_store_button_bpw_C.CallButtonClicked
+// (BlueprintCallable, BlueprintEvent)
+
+void Ubounty_store_button_bpw_C::CallButtonClicked()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CallButtonClicked", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Ubounty_store_button_bpw_C::BndEvt__FocusButton_58_K2Node_ComponentBoundEve
 
 void Ubounty_store_button_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_store_button_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +113,8 @@ void Ubounty_store_button_bpw_C::Construct()
 
 class UWidget* Ubounty_store_button_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_store_button_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::bounty_store_button_bpw_C_GetDefaultFocusedWidget Parms{};
 

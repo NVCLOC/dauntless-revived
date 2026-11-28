@@ -94,9 +94,11 @@ class USocialManager : public UObject
 {
 public:
 	uint8                                         Pad_28[0x20];                                      // 0x0028(0x0020)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class USocialToolkit*>                 SocialToolkits;                                    // 0x0048(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class USocialToolkit*>                 SocialToolkits;                                    // 0x0048(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	class USocialDebugTools*                      SocialDebugTools;                                  // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_60[0x140];                                     // 0x0060(0x0140)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_60[0x2];                                       // 0x0060(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	bool                                          bLeavePartyOnDisconnect;                           // 0x0062(0x0001)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_63[0x13D];                                     // 0x0063(0x013D)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -125,7 +127,7 @@ public:
 	uint8                                         Pad_68[0x10];                                      // 0x0068(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FUniqueNetIdRepl                       OwningLocalUserId;                                 // 0x0078(0x0028)(HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	struct FUniqueNetIdRepl                       CurrentLeaderId;                                   // 0x00A0(0x0028)(HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TMap<struct FUniqueNetIdRepl, class UPartyMember*> PartyMembersById;                             // 0x00C8(0x0050)(NativeAccessSpecifierPrivate)
+	TMap<struct FUniqueNetIdRepl, class UPartyMember*> PartyMembersById;                             // 0x00C8(0x0050)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	bool                                          bEnableAutomaticPartyRejoin;                       // 0x0118(0x0001)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	uint8                                         Pad_119[0x77];                                     // 0x0119(0x0077)(Fixing Size After Last Property [ Dumper-7 ])
 	class APartyBeaconClient*                     ReservationBeaconClient;                           // 0x0190(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
@@ -175,17 +177,17 @@ public:
 DUMPER7_ASSERTS_UPartyMember;
 
 // Class Party.SocialToolkit
-// 0x01C8 (0x01F0 - 0x0028)
+// 0x01A0 (0x01C8 - 0x0028)
 class USocialToolkit : public UObject
 {
 public:
 	uint8                                         Pad_28[0x38];                                      // 0x0028(0x0038)(Fixing Size After Last Property [ Dumper-7 ])
 	class USocialUser*                            LocalUser;                                         // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TArray<class USocialUser*>                    AllUsers;                                          // 0x0068(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class USocialUser*>                    AllUsers;                                          // 0x0068(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	uint8                                         Pad_78[0x50];                                      // 0x0078(0x0050)(Fixing Size After Last Property [ Dumper-7 ])
 	class ULocalPlayer*                           LocalPlayerOwner;                                  // 0x00C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	class USocialChatManager*                     SocialChatManager;                                 // 0x00D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_D8[0x118];                                     // 0x00D8(0x0118)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_D8[0xF0];                                      // 0x00D8(0x00F0)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
@@ -209,12 +211,12 @@ class USocialChatManager final : public UObject
 {
 public:
 	uint8                                         Pad_28[0x50];                                      // 0x0028(0x0050)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<TWeakObjectPtr<class USocialUser>, class USocialPrivateMessageChannel*> DirectChannelsByTargetUser; // 0x0078(0x0050)(NativeAccessSpecifierPrivate)
-	TMap<class FString, class USocialChatRoom*>   ChatRoomsById;                                     // 0x00C8(0x0050)(NativeAccessSpecifierPrivate)
-	TMap<class FString, class USocialReadOnlyChatChannel*> ReadOnlyChannelsByDisplayName;            // 0x0118(0x0050)(NativeAccessSpecifierPrivate)
+	TMap<TWeakObjectPtr<class USocialUser>, class USocialPrivateMessageChannel*> DirectChannelsByTargetUser; // 0x0078(0x0050)(ZeroConstructor, NativeAccessSpecifierPrivate)
+	TMap<class FString, class USocialChatRoom*>   ChatRoomsById;                                     // 0x00C8(0x0050)(ZeroConstructor, NativeAccessSpecifierPrivate)
+	TMap<class FString, class USocialReadOnlyChatChannel*> ReadOnlyChannelsByDisplayName;            // 0x0118(0x0050)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	bool                                          bEnableChatSlashCommands;                          // 0x0168(0x0001)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	uint8                                         Pad_169[0x7];                                      // 0x0169(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<struct FUniqueNetIdRepl, class USocialGroupChannel*> GroupChannels;                         // 0x0170(0x0050)(NativeAccessSpecifierPrivate)
+	TMap<struct FUniqueNetIdRepl, class USocialGroupChannel*> GroupChannels;                         // 0x0170(0x0050)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	uint8                                         Pad_1C0[0x60];                                     // 0x01C0(0x0060)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
@@ -264,7 +266,7 @@ public:
 	class USocialUser*                            SocialUser;                                        // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	struct FUniqueNetIdRepl                       GroupId;                                           // 0x0030(0x0028)(HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	class FText                                   DisplayName;                                       // 0x0058(0x0018)(NativeAccessSpecifierPrivate)
-	TArray<class USocialUser*>                    Members;                                           // 0x0070(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class USocialUser*>                    Members;                                           // 0x0070(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	uint8                                         Pad_80[0x10];                                      // 0x0080(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
@@ -347,20 +349,17 @@ public:
 DUMPER7_ASSERTS_USocialReadOnlyChatChannel;
 
 // Class Party.SocialSettings
-// 0x0028 (0x0050 - 0x0028)
+// 0x0020 (0x0048 - 0x0028)
 class USocialSettings final : public UObject
 {
 public:
-	TArray<class FName>                           OssNamesWithEnvironmentIdPrefix;                   // 0x0028(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class FName>                           OssNamesWithEnvironmentIdPrefix;                   // 0x0028(0x0010)(ZeroConstructor, Config, NativeAccessSpecifierPrivate)
 	int32                                         DefaultMaxPartySize;                               // 0x0038(0x0004)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bPreferPlatformInvites;                            // 0x003C(0x0001)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bMustSendPrimaryInvites;                           // 0x003D(0x0001)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bLeavePartyOnDisconnect;                           // 0x003E(0x0001)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_3F[0x1];                                       // 0x003F(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_3E[0x2];                                       // 0x003E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         UserListAutoUpdateRate;                            // 0x0040(0x0004)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	int32                                         MinNicknameLength;                                 // 0x0044(0x0004)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	int32                                         MaxNicknameLength;                                 // 0x0048(0x0004)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()

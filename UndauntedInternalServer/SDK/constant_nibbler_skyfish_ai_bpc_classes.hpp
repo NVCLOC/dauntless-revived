@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -27,8 +27,8 @@ public:
 public:
 	void ExecuteUbergraph_constant_nibbler_skyfish_ai_bpc(int32 EntryPoint);
 	void AILoaded();
-	void PopulateDebugLog();
 	void OnNibbleTimerFinished();
+	void PopulateDebugLog();
 	void ReceiveBeginPlay();
 
 public:

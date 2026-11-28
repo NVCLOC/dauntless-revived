@@ -25,8 +25,8 @@ public:
 
 public:
 	void ExecuteUbergraph_lantern_equipped_ab(int32 EntryPoint);
-	void OnPostMitDealtAnyDamage(const struct FPostMitigationDamageSummary& PostMitDamageSummary, const struct FGameplayTagContainer& DamageTags, class AActor* DamagedActor, const struct FGameplayEffectContextHandle& Context);
 	void K2_ActivateAbility();
+	void OnPostMitDealtAnyDamage(const struct FPostMitigationDamageSummary& PostMitDamageSummary, const struct FGameplayTagContainer& DamageTags, class AActor* DamagedActor, const struct FGameplayEffectContextHandle& Context);
 
 public:
 	static class UClass* StaticClass()

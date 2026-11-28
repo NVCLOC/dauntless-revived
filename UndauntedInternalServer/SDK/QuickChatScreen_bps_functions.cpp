@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UQuickChatScreen_bps_C::ExecuteUbergraph_QuickChatScreen_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickChatScreen_bps_C", "ExecuteUbergraph_QuickChatScreen_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "QuickChatScreen_bps_C", "ExecuteUbergraph_QuickChatScreen_bps", FuncInfo);
 
 	Params::QuickChatScreen_bps_C_ExecuteUbergraph_QuickChatScreen_bps Parms{};
 
@@ -36,43 +34,13 @@ void UQuickChatScreen_bps_C::ExecuteUbergraph_QuickChatScreen_bps(int32 EntryPoi
 }
 
 
-// Function QuickChatScreen_bps.QuickChatScreen_bps_C.OnModeChanged
-// (Event, Protected, BlueprintEvent)
-
-void UQuickChatScreen_bps_C::OnModeChanged()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickChatScreen_bps_C", "OnModeChanged");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function QuickChatScreen_bps.QuickChatScreen_bps_C.OnScreenHideBeginEvent
-// (Event, Protected, BlueprintEvent)
-
-void UQuickChatScreen_bps_C::OnScreenHideBeginEvent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickChatScreen_bps_C", "OnScreenHideBeginEvent");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function QuickChatScreen_bps.QuickChatScreen_bps_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void UQuickChatScreen_bps_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickChatScreen_bps_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,16 +53,38 @@ void UQuickChatScreen_bps_C::Construct()
 
 class UWidget* UQuickChatScreen_bps_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickChatScreen_bps_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::QuickChatScreen_bps_C_GetDefaultFocusedWidget Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function QuickChatScreen_bps.QuickChatScreen_bps_C.OnModeChanged
+// (Event, Protected, BlueprintEvent)
+
+void UQuickChatScreen_bps_C::OnModeChanged()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnModeChanged", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function QuickChatScreen_bps.QuickChatScreen_bps_C.OnScreenHideBeginEvent
+// (Event, Protected, BlueprintEvent)
+
+void UQuickChatScreen_bps_C::OnScreenHideBeginEvent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

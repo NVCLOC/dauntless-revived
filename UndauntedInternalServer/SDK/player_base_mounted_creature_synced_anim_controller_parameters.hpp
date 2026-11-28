@@ -11,13 +11,13 @@
 #include "Basic.hpp"
 
 #include "CoreUObject_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
-#include "GameplayAbilities_structs.hpp"
-#include "PhoenixAnimationCore_structs.hpp"
+#include "Archon_structs.hpp"
 #include "AkAudio_structs.hpp"
-#include "SlateCore_structs.hpp"
+#include "PhoenixAnimationCore_structs.hpp"
 #include "EPlayerDismountCreatureType_structs.hpp"
+#include "SlateCore_structs.hpp"
+#include "GameplayAbilities_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -250,7 +250,7 @@ struct player_base_mounted_creature_synced_anim_controller_C_Internal_DismountRe
 public:
 	struct FArchonMountingLaunchData              MountingLaunchData;                                // 0x0000(0x0038)(Edit, BlueprintVisible, ContainsInstancedReference)
 	class UArchonMountingComponent*               PlayerMountingComponent;                           // 0x0038(0x0008)(Edit, BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UArchonMountingType*>            K2Node_MakeArray_Array;                            // 0x0040(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UArchonMountingType*>            K2Node_MakeArray_Array;                            // 0x0040(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FArchonMountableTarget                 CallFunc_GetMountedTarget_ReturnValue;             // 0x0058(0x0018)(ConstParm, NoDestructor, ContainsInstancedReference)
@@ -566,7 +566,7 @@ public:
 	struct FVector                                DefaultCameraTargetOffset;                         // 0x0014(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         DefaultCameraLagSpeed;                             // 0x0020(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CameraDistance;                                    // 0x0024(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CameraFoV;                                         // 0x0028(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CameraFOV;                                         // 0x0028(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CameraOffset;                                      // 0x002C(0x000C)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CameraTargetOffset;                                // 0x0038(0x000C)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CameraLagSpeed;                                    // 0x0044(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

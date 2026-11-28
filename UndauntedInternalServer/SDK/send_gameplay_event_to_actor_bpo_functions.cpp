@@ -23,34 +23,12 @@ SDK_NAMESPACE_START
 
 void Usend_gameplay_event_to_actor_bpo_C::ExecuteUbergraph_send_gameplay_event_to_actor_bpo(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("send_gameplay_event_to_actor_bpo_C", "ExecuteUbergraph_send_gameplay_event_to_actor_bpo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "send_gameplay_event_to_actor_bpo_C", "ExecuteUbergraph_send_gameplay_event_to_actor_bpo", FuncInfo);
 
 	Params::send_gameplay_event_to_actor_bpo_C_ExecuteUbergraph_send_gameplay_event_to_actor_bpo Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function send_gameplay_event_to_actor_bpo.send_gameplay_event_to_actor_bpo_C.OnTick
-// (Event, Public, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FArchonGameplayOperationTickArgs&Args                                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
-
-void Usend_gameplay_event_to_actor_bpo_C::OnTick(const struct FArchonGameplayOperationTickArgs& Args)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("send_gameplay_event_to_actor_bpo_C", "OnTick");
-
-	Params::send_gameplay_event_to_actor_bpo_C_OnTick Parms{};
-
-	Parms.Args = std::move(Args);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -63,12 +41,28 @@ void Usend_gameplay_event_to_actor_bpo_C::OnTick(const struct FArchonGameplayOpe
 
 void Usend_gameplay_event_to_actor_bpo_C::OnStart(const struct FArchonGameplayOperationArgs& Args)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("send_gameplay_event_to_actor_bpo_C", "OnStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStart", FnName));
 
 	Params::send_gameplay_event_to_actor_bpo_C_OnStart Parms{};
+
+	Parms.Args = std::move(Args);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function send_gameplay_event_to_actor_bpo.send_gameplay_event_to_actor_bpo_C.OnTick
+// (Event, Public, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FArchonGameplayOperationTickArgs&Args                                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+
+void Usend_gameplay_event_to_actor_bpo_C::OnTick(const struct FArchonGameplayOperationTickArgs& Args)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTick", FnName));
+
+	Params::send_gameplay_event_to_actor_bpo_C_OnTick Parms{};
 
 	Parms.Args = std::move(Args);
 

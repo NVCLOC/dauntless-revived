@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udynamic_cinematic_component_bp_C::ExecuteUbergraph_dynamic_cinematic_component_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "ExecuteUbergraph_dynamic_cinematic_component_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "dynamic_cinematic_component_bp_C", "ExecuteUbergraph_dynamic_cinematic_component_bp", FuncInfo);
 
 	Params::dynamic_cinematic_component_bp_C_ExecuteUbergraph_dynamic_cinematic_component_bp Parms{};
 
@@ -41,10 +39,8 @@ void Udynamic_cinematic_component_bp_C::ExecuteUbergraph_dynamic_cinematic_compo
 
 void Udynamic_cinematic_component_bp_C::EventBankLoadCompleteCallback()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "EventBankLoadCompleteCallback");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventBankLoadCompleteCallback", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Udynamic_cinematic_component_bp_C::EventBankLoadCompleteCallback()
 
 void Udynamic_cinematic_component_bp_C::LoadBankCallback(EAkResult Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "LoadBankCallback");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadBankCallback", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_LoadBankCallback Parms{};
 
@@ -75,10 +69,8 @@ void Udynamic_cinematic_component_bp_C::LoadBankCallback(EAkResult Result)
 
 void Udynamic_cinematic_component_bp_C::LoadBanks()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "LoadBanks");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadBanks", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Udynamic_cinematic_component_bp_C::LoadBanks()
 
 void Udynamic_cinematic_component_bp_C::FadeToBlackComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "FadeToBlackComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FadeToBlackComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Udynamic_cinematic_component_bp_C::FadeToBlackComplete()
 
 void Udynamic_cinematic_component_bp_C::CacheCameraTransform()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "CacheCameraTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CacheCameraTransform", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Udynamic_cinematic_component_bp_C::CacheCameraTransform()
 
 void Udynamic_cinematic_component_bp_C::AuthPositionActorsAtEnd()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "AuthPositionActorsAtEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthPositionActorsAtEnd", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +117,8 @@ void Udynamic_cinematic_component_bp_C::AuthPositionActorsAtEnd()
 
 void Udynamic_cinematic_component_bp_C::ToggleShowSequenceTime()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "ToggleShowSequenceTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleShowSequenceTime", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -147,10 +131,8 @@ void Udynamic_cinematic_component_bp_C::ToggleShowSequenceTime()
 
 void Udynamic_cinematic_component_bp_C::OnCameraCut(class UCameraComponent* CameraComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnCameraCut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCameraCut", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_OnCameraCut Parms{};
 
@@ -163,15 +145,13 @@ void Udynamic_cinematic_component_bp_C::OnCameraCut(class UCameraComponent* Came
 // Function dynamic_cinematic_component_bp.dynamic_cinematic_component_bp_C.BindNewReplacementActors
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<class UClass*>&            NewProxyActors                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// const TArray<class AActor*>&            NewReplacementActors                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class UClass*>&            NewProxyActors                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// const TArray<class AActor*>&            NewReplacementActors                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Udynamic_cinematic_component_bp_C::BindNewReplacementActors(const TArray<class UClass*>& NewProxyActors, const TArray<class AActor*>& NewReplacementActors)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "BindNewReplacementActors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BindNewReplacementActors", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_BindNewReplacementActors Parms{};
 
@@ -190,10 +170,8 @@ void Udynamic_cinematic_component_bp_C::BindNewReplacementActors(const TArray<cl
 
 void Udynamic_cinematic_component_bp_C::BlendCameraOut(float BlendTime, class AActor* NewViewTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "BlendCameraOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlendCameraOut", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_BlendCameraOut Parms{};
 
@@ -209,10 +187,8 @@ void Udynamic_cinematic_component_bp_C::BlendCameraOut(float BlendTime, class AA
 
 void Udynamic_cinematic_component_bp_C::AllClientsComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "AllClientsComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllClientsComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -223,10 +199,8 @@ void Udynamic_cinematic_component_bp_C::AllClientsComplete()
 
 void Udynamic_cinematic_component_bp_C::SkipCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "SkipCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkipCinematic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -237,10 +211,8 @@ void Udynamic_cinematic_component_bp_C::SkipCinematic()
 
 void Udynamic_cinematic_component_bp_C::AllClientsCompleteServerOnly()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "AllClientsCompleteServerOnly");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllClientsCompleteServerOnly", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -251,10 +223,8 @@ void Udynamic_cinematic_component_bp_C::AllClientsCompleteServerOnly()
 
 void Udynamic_cinematic_component_bp_C::AllClientsCompleteOwnerOnly()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "AllClientsCompleteOwnerOnly");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllClientsCompleteOwnerOnly", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -265,10 +235,8 @@ void Udynamic_cinematic_component_bp_C::AllClientsCompleteOwnerOnly()
 
 void Udynamic_cinematic_component_bp_C::PreloadOnClient()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "PreloadOnClient");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreloadOnClient", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -279,10 +247,8 @@ void Udynamic_cinematic_component_bp_C::PreloadOnClient()
 
 void Udynamic_cinematic_component_bp_C::PostSequenceUpdate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "PostSequenceUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostSequenceUpdate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -295,10 +261,8 @@ void Udynamic_cinematic_component_bp_C::PostSequenceUpdate()
 
 void Udynamic_cinematic_component_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_ReceiveTick Parms{};
 
@@ -313,10 +277,8 @@ void Udynamic_cinematic_component_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Udynamic_cinematic_component_bp_C::AllClientsCompleteMulticast()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "AllClientsCompleteMulticast");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllClientsCompleteMulticast", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -327,10 +289,8 @@ void Udynamic_cinematic_component_bp_C::AllClientsCompleteMulticast()
 
 void Udynamic_cinematic_component_bp_C::EstimatedClientComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "EstimatedClientComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EstimatedClientComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -343,10 +303,8 @@ void Udynamic_cinematic_component_bp_C::EstimatedClientComplete()
 
 void Udynamic_cinematic_component_bp_C::SetClientCinematicState(ECinematicPlayerState CinematicState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "SetClientCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetClientCinematicState", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_SetClientCinematicState Parms{};
 
@@ -361,10 +319,8 @@ void Udynamic_cinematic_component_bp_C::SetClientCinematicState(ECinematicPlayer
 
 void Udynamic_cinematic_component_bp_C::FailsafeTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "FailsafeTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FailsafeTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -375,10 +331,8 @@ void Udynamic_cinematic_component_bp_C::FailsafeTimer()
 
 void Udynamic_cinematic_component_bp_C::OnSequenceEnd()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnSequenceEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSequenceEnd", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -389,10 +343,8 @@ void Udynamic_cinematic_component_bp_C::OnSequenceEnd()
 
 void Udynamic_cinematic_component_bp_C::Reset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "Reset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Reset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -403,10 +355,8 @@ void Udynamic_cinematic_component_bp_C::Reset()
 
 void Udynamic_cinematic_component_bp_C::PlayOnClient()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "PlayOnClient");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayOnClient", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -415,16 +365,14 @@ void Udynamic_cinematic_component_bp_C::PlayOnClient()
 // Function dynamic_cinematic_component_bp.dynamic_cinematic_component_bp_C.Play
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<class AActor*>&            ObserverActors_0                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// const TArray<class AActor*>&            ReplacementActors_0                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct FReplacementActorPostCineTransform>&PostCineReplacementActorTransforms_0                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class AActor*>&            ObserverActors_0                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// const TArray<class AActor*>&            ReplacementActors_0                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct FReplacementActorPostCineTransform>&PostCineReplacementActorTransforms_0                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Udynamic_cinematic_component_bp_C::Play(const TArray<class AActor*>& ObserverActors_0, const TArray<class AActor*>& ReplacementActors_0, TArray<struct FReplacementActorPostCineTransform>& PostCineReplacementActorTransforms_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "Play");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_Play Parms{};
 
@@ -445,10 +393,8 @@ void Udynamic_cinematic_component_bp_C::Play(const TArray<class AActor*>& Observ
 
 void Udynamic_cinematic_component_bp_C::PreloadOnServer(const struct Fdynamic_cinematic_component_preload_parameters& Parameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "PreloadOnServer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreloadOnServer", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_PreloadOnServer Parms{};
 
@@ -463,10 +409,8 @@ void Udynamic_cinematic_component_bp_C::PreloadOnServer(const struct Fdynamic_ci
 
 void Udynamic_cinematic_component_bp_C::SetCinematicMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "SetCinematicMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCinematicMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -479,10 +423,8 @@ void Udynamic_cinematic_component_bp_C::SetCinematicMaterials()
 
 void Udynamic_cinematic_component_bp_C::OnLoaded_EB517BEB4B2279E0CE318281E6E6C81A(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnLoaded_EB517BEB4B2279E0CE318281E6E6C81A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_EB517BEB4B2279E0CE318281E6E6C81A", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_OnLoaded_EB517BEB4B2279E0CE318281E6E6C81A Parms{};
 
@@ -499,10 +441,8 @@ void Udynamic_cinematic_component_bp_C::OnLoaded_EB517BEB4B2279E0CE318281E6E6C81
 
 void Udynamic_cinematic_component_bp_C::OnLoaded_DF9F826043B6CD0EBED950801301E3A5(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnLoaded_DF9F826043B6CD0EBED950801301E3A5");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_DF9F826043B6CD0EBED950801301E3A5", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_OnLoaded_DF9F826043B6CD0EBED950801301E3A5 Parms{};
 
@@ -519,10 +459,8 @@ void Udynamic_cinematic_component_bp_C::OnLoaded_DF9F826043B6CD0EBED950801301E3A
 
 void Udynamic_cinematic_component_bp_C::OnLoaded_4F47E7904D6F6E6C2AA1C5864FF6BE0C(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnLoaded_4F47E7904D6F6E6C2AA1C5864FF6BE0C");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_4F47E7904D6F6E6C2AA1C5864FF6BE0C", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_OnLoaded_4F47E7904D6F6E6C2AA1C5864FF6BE0C Parms{};
 
@@ -539,10 +477,8 @@ void Udynamic_cinematic_component_bp_C::OnLoaded_4F47E7904D6F6E6C2AA1C5864FF6BE0
 
 void Udynamic_cinematic_component_bp_C::OnLoaded_6016B1104CD3A5F0EAABEF976B3BF735(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnLoaded_6016B1104CD3A5F0EAABEF976B3BF735");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_6016B1104CD3A5F0EAABEF976B3BF735", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_OnLoaded_6016B1104CD3A5F0EAABEF976B3BF735 Parms{};
 
@@ -559,10 +495,8 @@ void Udynamic_cinematic_component_bp_C::OnLoaded_6016B1104CD3A5F0EAABEF976B3BF73
 
 void Udynamic_cinematic_component_bp_C::OnLoaded_2B8F0C1D48ADD10A9F747DAC0FE50811(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnLoaded_2B8F0C1D48ADD10A9F747DAC0FE50811");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_2B8F0C1D48ADD10A9F747DAC0FE50811", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_OnLoaded_2B8F0C1D48ADD10A9F747DAC0FE50811 Parms{};
 
@@ -573,7 +507,7 @@ void Udynamic_cinematic_component_bp_C::OnLoaded_2B8F0C1D48ADD10A9F747DAC0FE5081
 
 
 // Function dynamic_cinematic_component_bp.dynamic_cinematic_component_bp_C.ReplaceActorAnimSequence
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class ULevelSequencePlayer*             LevelSequencePlayer                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           SequenceActor                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -581,10 +515,8 @@ void Udynamic_cinematic_component_bp_C::OnLoaded_2B8F0C1D48ADD10A9F747DAC0FE5081
 
 void Udynamic_cinematic_component_bp_C::ReplaceActorAnimSequence(class ULevelSequencePlayer* LevelSequencePlayer, class AActor* SequenceActor, class UAnimSequenceBase* NewAnimSequence)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "ReplaceActorAnimSequence");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplaceActorAnimSequence", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_ReplaceActorAnimSequence Parms{};
 
@@ -597,17 +529,15 @@ void Udynamic_cinematic_component_bp_C::ReplaceActorAnimSequence(class ULevelSeq
 
 
 // Function dynamic_cinematic_component_bp.dynamic_cinematic_component_bp_C.SetActorAndMeshHidden
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    Hidden                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Udynamic_cinematic_component_bp_C::SetActorAndMeshHidden(class AActor* Actor, bool Hidden)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "SetActorAndMeshHidden");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetActorAndMeshHidden", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_SetActorAndMeshHidden Parms{};
 
@@ -623,10 +553,8 @@ void Udynamic_cinematic_component_bp_C::SetActorAndMeshHidden(class AActor* Acto
 
 void Udynamic_cinematic_component_bp_C::OnRep_ServerPlaybackState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnRep_ServerPlaybackState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_ServerPlaybackState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -637,10 +565,8 @@ void Udynamic_cinematic_component_bp_C::OnRep_ServerPlaybackState()
 
 void Udynamic_cinematic_component_bp_C::OnRep_Clients()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnRep_Clients");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_Clients", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -657,10 +583,8 @@ void Udynamic_cinematic_component_bp_C::OnRep_Clients()
 
 void Udynamic_cinematic_component_bp_C::ShouldFadeFromBlack(class AActor* Camera_0, class AActor* TargetActor, float AngleThreshold, float DistanceThreshold, bool* ShouldFade)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "ShouldFadeFromBlack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldFadeFromBlack", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_ShouldFadeFromBlack Parms{};
 
@@ -687,10 +611,8 @@ void Udynamic_cinematic_component_bp_C::ShouldFadeFromBlack(class AActor* Camera
 
 void Udynamic_cinematic_component_bp_C::FollowGround(class AActor* Actor, const struct FVector& GroundFollowOffset, float DeltaSeconds, float Smoothing, struct FVector* OutGroundFollowOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "FollowGround");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FollowGround", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_FollowGround Parms{};
 
@@ -711,10 +633,8 @@ void Udynamic_cinematic_component_bp_C::FollowGround(class AActor* Actor, const 
 
 void Udynamic_cinematic_component_bp_C::OnRep_ReplacementActors()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnRep_ReplacementActors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_ReplacementActors", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -724,16 +644,14 @@ void Udynamic_cinematic_component_bp_C::OnRep_ReplacementActors()
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           Camera_0                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>&                  Actors                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  Actors                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AActor**                          BestActor                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32*                                  BestIndex                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Udynamic_cinematic_component_bp_C::FindActorOfInterest(class AActor* Camera_0, TArray<class AActor*>& Actors, class AActor** BestActor, int32* BestIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "FindActorOfInterest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindActorOfInterest", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_FindActorOfInterest Parms{};
 
@@ -757,10 +675,8 @@ void Udynamic_cinematic_component_bp_C::FindActorOfInterest(class AActor* Camera
 
 void Udynamic_cinematic_component_bp_C::AdjustCamera()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "AdjustCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustCamera", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -771,10 +687,8 @@ void Udynamic_cinematic_component_bp_C::AdjustCamera()
 
 void Udynamic_cinematic_component_bp_C::OnRep_PreloadParameters()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "OnRep_PreloadParameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_PreloadParameters", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -785,10 +699,8 @@ void Udynamic_cinematic_component_bp_C::OnRep_PreloadParameters()
 
 void Udynamic_cinematic_component_bp_C::CalculateClientViewability()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "CalculateClientViewability");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateClientViewability", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -801,10 +713,8 @@ void Udynamic_cinematic_component_bp_C::CalculateClientViewability()
 
 void Udynamic_cinematic_component_bp_C::GetClientPlaybackState(ECinematicPlayerState* State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "GetClientPlaybackState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClientPlaybackState", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_GetClientPlaybackState Parms{};
 
@@ -820,10 +730,8 @@ void Udynamic_cinematic_component_bp_C::GetClientPlaybackState(ECinematicPlayerS
 
 void Udynamic_cinematic_component_bp_C::ActivateCinematicOverlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "ActivateCinematicOverlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateCinematicOverlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -834,10 +742,8 @@ void Udynamic_cinematic_component_bp_C::ActivateCinematicOverlay()
 
 void Udynamic_cinematic_component_bp_C::DeactivateCinematicOverlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "DeactivateCinematicOverlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateCinematicOverlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -851,10 +757,8 @@ void Udynamic_cinematic_component_bp_C::DeactivateCinematicOverlay()
 
 void Udynamic_cinematic_component_bp_C::DebugPrint(const class FString& String, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "DebugPrint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugPrint", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_DebugPrint Parms{};
 
@@ -872,10 +776,8 @@ void Udynamic_cinematic_component_bp_C::DebugPrint(const class FString& String, 
 
 void Udynamic_cinematic_component_bp_C::ShowTeamDisplay(bool bShow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "ShowTeamDisplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowTeamDisplay", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_ShowTeamDisplay Parms{};
 
@@ -890,10 +792,8 @@ void Udynamic_cinematic_component_bp_C::ShowTeamDisplay(bool bShow)
 
 void Udynamic_cinematic_component_bp_C::HandleReplayCineComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "HandleReplayCineComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleReplayCineComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -906,10 +806,8 @@ void Udynamic_cinematic_component_bp_C::HandleReplayCineComplete()
 
 bool Udynamic_cinematic_component_bp_C::HasComponentFinishedLoading() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "HasComponentFinishedLoading");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasComponentFinishedLoading", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_HasComponentFinishedLoading Parms{};
 
@@ -926,10 +824,8 @@ bool Udynamic_cinematic_component_bp_C::HasComponentFinishedLoading() const
 
 struct FTransform Udynamic_cinematic_component_bp_C::BP_GetTransformOrigin() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dynamic_cinematic_component_bp_C", "BP_GetTransformOrigin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_GetTransformOrigin", FnName));
 
 	Params::dynamic_cinematic_component_bp_C_BP_GetTransformOrigin Parms{};
 

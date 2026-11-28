@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_video_C::ExecuteUbergraph_w_options_video(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_video_C", "ExecuteUbergraph_w_options_video");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_video_C", "ExecuteUbergraph_w_options_video", FuncInfo);
 
 	Params::w_options_video_C_ExecuteUbergraph_w_options_video Parms{};
 
@@ -43,10 +41,8 @@ void Uw_options_video_C::ExecuteUbergraph_w_options_video(int32 EntryPoint)
 
 void Uw_options_video_C::OnDisplayVideoChanged(int32 Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_video_C", "OnDisplayVideoChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDisplayVideoChanged", FnName));
 
 	Params::w_options_video_C_OnDisplayVideoChanged Parms{};
 
@@ -63,10 +59,8 @@ void Uw_options_video_C::OnDisplayVideoChanged(int32 Value)
 
 void Uw_options_video_C::OnDisplayResolutionChanged(int32 Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_video_C", "OnDisplayResolutionChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDisplayResolutionChanged", FnName));
 
 	Params::w_options_video_C_OnDisplayResolutionChanged Parms{};
 
@@ -83,10 +77,8 @@ void Uw_options_video_C::OnDisplayResolutionChanged(int32 Value)
 
 void Uw_options_video_C::OnCategorySwitched(class UWidget* FocusedCategoryWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_video_C", "OnCategorySwitched");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCategorySwitched", FnName));
 
 	Params::w_options_video_C_OnCategorySwitched Parms{};
 
@@ -103,10 +95,8 @@ void Uw_options_video_C::OnCategorySwitched(class UWidget* FocusedCategoryWidget
 
 void Uw_options_video_C::OnDisplayVSyncChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_video_C", "OnDisplayVSyncChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDisplayVSyncChanged", FnName));
 
 	Params::w_options_video_C_OnDisplayVSyncChanged Parms{};
 
@@ -121,10 +111,8 @@ void Uw_options_video_C::OnDisplayVSyncChanged(bool Value)
 
 void Uw_options_video_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_video_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

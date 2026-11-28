@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void IBPI_can_use_quick_slot_C::CanUseQuickSlotItem(bool CanUseInBleedout, bool* CanUse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_can_use_quick_slot_C", "CanUseQuickSlotItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CanUseQuickSlotItem", FnName));
 
 	Params::BPI_can_use_quick_slot_C_CanUseQuickSlotItem Parms{};
 

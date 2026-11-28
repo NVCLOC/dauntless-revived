@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
 #include "game_mode_tunables_structs.hpp"
+#include "behemoth_spawn_params_structs.hpp"
+#include "behemoth_spawn_data_structs.hpp"
 #include "EndOfMatch_GameType_structs.hpp"
 #include "Archon_structs.hpp"
-#include "behemoth_spawn_data_structs.hpp"
-#include "behemoth_spawn_params_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -93,7 +93,7 @@ DUMPER7_ASSERTS_BPI_CombatGameMode_C_RegisterPlayerRevived;
 struct BPI_CombatGameMode_C_BehemothRequested final
 {
 public:
-	struct Fbehemoth_spawn_data                   BehemothSpawnData;                                 // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	struct Fbehemoth_spawn_data                   BehemothSpawnData;                                 // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	struct Fbehemoth_spawn_params                 BehemothSpawnParams;                               // 0x0020(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BPI_CombatGameMode_C_BehemothRequested;
@@ -103,7 +103,7 @@ DUMPER7_ASSERTS_BPI_CombatGameMode_C_BehemothRequested;
 struct BPI_CombatGameMode_C_GetSpawnedBehemoths final
 {
 public:
-	TArray<class AArchonBehemoth*>                Behemoths;                                         // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class AArchonBehemoth*>                Behemoths;                                         // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_BPI_CombatGameMode_C_GetSpawnedBehemoths;
 

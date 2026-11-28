@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "ReplacementActorPostCineTransform_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "dynamic_cinematic_component_preload_parameters_structs.hpp"
-#include "ReplacementActorPostCineTransform_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -25,12 +25,12 @@ struct behemoth_intro_cinematic_trigger_bp_C_ExecuteUbergraph_behemoth_intro_cin
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UAkAudioBank*>                   K2Node_MakeArray_Array;                            // 0x0008(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UAkAudioBank*>                   K2Node_MakeArray_Array;                            // 0x0008(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         CallFunc_GetOverlappingActors_OverlappingActors;   // 0x0020(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<TSoftClassPtr<class UClass>>           K2Node_MakeArray_Array_1;                          // 0x0030(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<TSoftObjectPtr<class ULevelSequence>>  K2Node_MakeArray_Array_2;                          // 0x0040(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         CallFunc_GetOverlappingActors_OverlappingActors;   // 0x0020(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<TSoftClassPtr<class UClass>>           K2Node_MakeArray_Array_1;                          // 0x0030(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<TSoftObjectPtr<class ULevelSequence>>  K2Node_MakeArray_Array_2;                          // 0x0040(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Array_RemoveItem_ReturnValue;             // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AAIController*                          CallFunc_GetAIController_ReturnValue;              // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -44,10 +44,10 @@ public:
 	struct FRotator                               CallFunc_MakeRotator_ReturnValue;                  // 0x00A4(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	struct FTransform                             CallFunc_MakeTransform_ReturnValue;                // 0x00B0(0x0030)(IsPlainOldData, NoDestructor)
 	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate;              // 0x00E0(0x0010)(ZeroConstructor, NoDestructor)
-	TArray<struct FTransform>                     K2Node_MakeArray_Array_3;                          // 0x00F0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FTransform>                     K2Node_MakeArray_Array_3;                          // 0x00F0(0x0010)(ZeroConstructor, ReferenceParm)
 	float                                         K2Node_Event_DeltaSeconds;                         // 0x0100(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_104[0x4];                                      // 0x0104(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FTransform>                     K2Node_MakeArray_Array_4;                          // 0x0108(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FTransform>                     K2Node_MakeArray_Array_4;                          // 0x0108(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Add_ReturnValue_2;                  // 0x0118(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_11C[0x4];                                      // 0x011C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UClass*                                 Temp_class_Variable;                               // 0x0120(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -70,12 +70,12 @@ public:
 	bool                                          CallFunc_HasAuthority_ReturnValue;                 // 0x0192(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          Temp_bool_IsClosed_Variable;                       // 0x0193(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_194[0x4];                                      // 0x0194(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0198(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x01A8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0198(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x01A8(0x0010)(ZeroConstructor, ReferenceParm)
 	TDelegate<void(TSubclassOf<class UObject> Loaded)> K2Node_CreateDelegate_OutputDelegate_1;       // 0x01B8(0x0010)(ZeroConstructor, NoDestructor)
-	TArray<class ALevelSequenceActor*>            K2Node_MakeArray_Array_5;                          // 0x01C8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class ALevelSequenceActor*>            K2Node_MakeArray_Array_5;                          // 0x01C8(0x0010)(ZeroConstructor, ReferenceParm)
 	struct Fdynamic_cinematic_component_preload_parameters K2Node_MakeStruct_dynamic_cinematic_component_preload_parameters; // 0x01D8(0x00B0)(HasGetValueTypeHash)
-	TArray<struct FReplacementActorPostCineTransform> K2Node_MakeArray_Array_6;                      // 0x0288(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FReplacementActorPostCineTransform> K2Node_MakeArray_Array_6;                      // 0x0288(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_behemoth_intro_cinematic_trigger_bp_C_ExecuteUbergraph_behemoth_intro_cinematic_trigger_bp;
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhunt_quest_monitor_bpc_C::ExecuteUbergraph_hunt_quest_monitor_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_quest_monitor_bpc_C", "ExecuteUbergraph_hunt_quest_monitor_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "hunt_quest_monitor_bpc_C", "ExecuteUbergraph_hunt_quest_monitor_bpc", FuncInfo);
 
 	Params::hunt_quest_monitor_bpc_C_ExecuteUbergraph_hunt_quest_monitor_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uhunt_quest_monitor_bpc_C::ExecuteUbergraph_hunt_quest_monitor_bpc(int32 En
 
 void Uhunt_quest_monitor_bpc_C::StartTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_quest_monitor_bpc_C", "StartTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uhunt_quest_monitor_bpc_C::StartTimer()
 
 void Uhunt_quest_monitor_bpc_C::UnpauseQuestMonitorComponent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_quest_monitor_bpc_C", "UnpauseQuestMonitorComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnpauseQuestMonitorComponent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uhunt_quest_monitor_bpc_C::UnpauseQuestMonitorComponent()
 
 void Uhunt_quest_monitor_bpc_C::PauseQuestMonitorComponent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_quest_monitor_bpc_C", "PauseQuestMonitorComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PauseQuestMonitorComponent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uhunt_quest_monitor_bpc_C::PauseQuestMonitorComponent()
 
 void Uhunt_quest_monitor_bpc_C::UpdateQuests()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_quest_monitor_bpc_C", "UpdateQuests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateQuests", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Uhunt_quest_monitor_bpc_C::UpdateQuests()
 
 void Uhunt_quest_monitor_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_quest_monitor_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::hunt_quest_monitor_bpc_C_ReceiveTick Parms{};
 
@@ -117,24 +105,20 @@ void Uhunt_quest_monitor_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uhunt_quest_monitor_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_quest_monitor_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function hunt_quest_monitor_bpc.hunt_quest_monitor_bpc_C.DisplayDebugInfo
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uhunt_quest_monitor_bpc_C::DisplayDebugInfo()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_quest_monitor_bpc_C", "DisplayDebugInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisplayDebugInfo", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -147,10 +131,8 @@ void Uhunt_quest_monitor_bpc_C::DisplayDebugInfo()
 
 void Uhunt_quest_monitor_bpc_C::GetSpeaker(class UArchonSpeaker** Speaker)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_quest_monitor_bpc_C", "GetSpeaker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSpeaker", FnName));
 
 	Params::hunt_quest_monitor_bpc_C_GetSpeaker Parms{};
 
@@ -168,10 +150,8 @@ void Uhunt_quest_monitor_bpc_C::GetSpeaker(class UArchonSpeaker** Speaker)
 
 void Uhunt_quest_monitor_bpc_C::MuteQuestMonitorComponent(bool* OutEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_quest_monitor_bpc_C", "MuteQuestMonitorComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MuteQuestMonitorComponent", FnName));
 
 	Params::hunt_quest_monitor_bpc_C_MuteQuestMonitorComponent Parms{};
 

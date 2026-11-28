@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_classes.hpp"
 #include "ReplicationGraph_structs.hpp"
+#include "Engine_classes.hpp"
 #include "CoreUObject_classes.hpp"
 
 
@@ -25,11 +25,11 @@ class alignas(0x10) UReplicationGraph : public UReplicationDriver
 public:
 	TSubclassOf<class UNetReplicationGraphConnection> ReplicationConnectionManagerClass;             // 0x0028(0x0008)(ZeroConstructor, Config, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UNetDriver*                             NetDriver;                                         // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UNetReplicationGraphConnection*> Connections;                                       // 0x0038(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UNetReplicationGraphConnection*> PendingConnections;                                // 0x0048(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UNetReplicationGraphConnection*> Connections;                                       // 0x0038(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<class UNetReplicationGraphConnection*> PendingConnections;                                // 0x0048(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	uint8                                         Pad_58[0x40];                                      // 0x0058(0x0040)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UReplicationGraphNode*>          GlobalGraphNodes;                                  // 0x0098(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TArray<class UReplicationGraphNode*>          PrepareForReplicationNodes;                        // 0x00A8(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<class UReplicationGraphNode*>          GlobalGraphNodes;                                  // 0x0098(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<class UReplicationGraphNode*>          PrepareForReplicationNodes;                        // 0x00A8(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	uint8                                         Pad_B8[0x3E0];                                     // 0x00B8(0x03E0)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
@@ -49,12 +49,39 @@ public:
 #pragma pack(pop)
 DUMPER7_ASSERTS_UReplicationGraph;
 
+// Class ReplicationGraph.BasicReplicationGraph
+// 0x0030 (0x04D0 - 0x04A0)
+class UBasicReplicationGraph final : public UReplicationGraph
+{
+public:
+	class UReplicationGraphNode_GridSpatialization2D* GridNode;                                      // 0x0498(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class UReplicationGraphNode_ActorList*        AlwaysRelevantNode;                                // 0x04A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FConnectionAlwaysRelevantNodePair> AlwaysRelevantForConnectionList;                // 0x04A8(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<class AActor*>                         ActorsWithoutNetConnection;                        // 0x04B8(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_4C8[0x8];                                      // 0x04C8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("BasicReplicationGraph")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"BasicReplicationGraph")
+	}
+	static class UBasicReplicationGraph* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UBasicReplicationGraph>();
+	}
+};
+DUMPER7_ASSERTS_UBasicReplicationGraph;
+
 // Class ReplicationGraph.ReplicationGraphNode
 // 0x0028 (0x0050 - 0x0028)
 class UReplicationGraphNode : public UObject
 {
 public:
-	TArray<class UReplicationGraphNode*>          AllChildNodes;                                     // 0x0028(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<class UReplicationGraphNode*>          AllChildNodes;                                     // 0x0028(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	uint8                                         Pad_38[0x18];                                      // 0x0038(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
@@ -72,6 +99,30 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UReplicationGraphNode;
+
+// Class ReplicationGraph.ReplicationGraphNode_AlwaysRelevant
+// 0x0018 (0x0068 - 0x0050)
+class UReplicationGraphNode_AlwaysRelevant final : public UReplicationGraphNode
+{
+public:
+	class UReplicationGraphNode*                  ChildNode;                                         // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_58[0x10];                                      // 0x0058(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("ReplicationGraphNode_AlwaysRelevant")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"ReplicationGraphNode_AlwaysRelevant")
+	}
+	static class UReplicationGraphNode_AlwaysRelevant* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UReplicationGraphNode_AlwaysRelevant>();
+	}
+};
+DUMPER7_ASSERTS_UReplicationGraphNode_AlwaysRelevant;
 
 // Class ReplicationGraph.ReplicationGraphNode_ActorList
 // 0x00A8 (0x00F8 - 0x0050)
@@ -96,55 +147,28 @@ public:
 };
 DUMPER7_ASSERTS_UReplicationGraphNode_ActorList;
 
-// Class ReplicationGraph.ReplicationGraphNode_DormancyNode
-// 0x0050 (0x0148 - 0x00F8)
-class UReplicationGraphNode_DormancyNode final : public UReplicationGraphNode_ActorList
+// Class ReplicationGraph.ReplicationGraphNode_DynamicSpatialFrequency
+// 0x0030 (0x0128 - 0x00F8)
+class UReplicationGraphNode_DynamicSpatialFrequency final : public UReplicationGraphNode_ActorList
 {
 public:
-	uint8                                         Pad_F8[0x50];                                      // 0x00F8(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_F8[0x30];                                      // 0x00F8(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
 	{
-		STATIC_CLASS_IMPL("ReplicationGraphNode_DormancyNode")
+		STATIC_CLASS_IMPL("ReplicationGraphNode_DynamicSpatialFrequency")
 	}
 	static const class FName& StaticName()
 	{
-		STATIC_NAME_IMPL(L"ReplicationGraphNode_DormancyNode")
+		STATIC_NAME_IMPL(L"ReplicationGraphNode_DynamicSpatialFrequency")
 	}
-	static class UReplicationGraphNode_DormancyNode* GetDefaultObj()
+	static class UReplicationGraphNode_DynamicSpatialFrequency* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UReplicationGraphNode_DormancyNode>();
+		return GetDefaultObjImpl<UReplicationGraphNode_DynamicSpatialFrequency>();
 	}
 };
-DUMPER7_ASSERTS_UReplicationGraphNode_DormancyNode;
-
-// Class ReplicationGraph.BasicReplicationGraph
-// 0x0030 (0x04D0 - 0x04A0)
-class UBasicReplicationGraph final : public UReplicationGraph
-{
-public:
-	class UReplicationGraphNode_GridSpatialization2D* GridNode;                                      // 0x0498(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UReplicationGraphNode_ActorList*        AlwaysRelevantNode;                                // 0x04A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FConnectionAlwaysRelevantNodePair> AlwaysRelevantForConnectionList;                // 0x04A8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class AActor*>                         ActorsWithoutNetConnection;                        // 0x04B8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_4C8[0x8];                                      // 0x04C8(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("BasicReplicationGraph")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"BasicReplicationGraph")
-	}
-	static class UBasicReplicationGraph* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UBasicReplicationGraph>();
-	}
-};
-DUMPER7_ASSERTS_UBasicReplicationGraph;
+DUMPER7_ASSERTS_UReplicationGraphNode_DynamicSpatialFrequency;
 
 // Class ReplicationGraph.ReplicationGraphNode_ActorListFrequencyBuckets
 // 0x00E8 (0x0138 - 0x0050)
@@ -169,29 +193,6 @@ public:
 };
 DUMPER7_ASSERTS_UReplicationGraphNode_ActorListFrequencyBuckets;
 
-// Class ReplicationGraph.ReplicationGraphNode_DynamicSpatialFrequency
-// 0x0030 (0x0128 - 0x00F8)
-class UReplicationGraphNode_DynamicSpatialFrequency final : public UReplicationGraphNode_ActorList
-{
-public:
-	uint8                                         Pad_F8[0x30];                                      // 0x00F8(0x0030)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("ReplicationGraphNode_DynamicSpatialFrequency")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"ReplicationGraphNode_DynamicSpatialFrequency")
-	}
-	static class UReplicationGraphNode_DynamicSpatialFrequency* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UReplicationGraphNode_DynamicSpatialFrequency>();
-	}
-};
-DUMPER7_ASSERTS_UReplicationGraphNode_DynamicSpatialFrequency;
-
 // Class ReplicationGraph.ReplicationGraphNode_ConnectionDormancyNode
 // 0x0098 (0x0190 - 0x00F8)
 class UReplicationGraphNode_ConnectionDormancyNode final : public UReplicationGraphNode_ActorList
@@ -214,6 +215,29 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UReplicationGraphNode_ConnectionDormancyNode;
+
+// Class ReplicationGraph.ReplicationGraphNode_DormancyNode
+// 0x0050 (0x0148 - 0x00F8)
+class UReplicationGraphNode_DormancyNode final : public UReplicationGraphNode_ActorList
+{
+public:
+	uint8                                         Pad_F8[0x50];                                      // 0x00F8(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("ReplicationGraphNode_DormancyNode")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"ReplicationGraphNode_DormancyNode")
+	}
+	static class UReplicationGraphNode_DormancyNode* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UReplicationGraphNode_DormancyNode>();
+	}
+};
+DUMPER7_ASSERTS_UReplicationGraphNode_DormancyNode;
 
 // Class ReplicationGraph.ReplicationGraphNode_GridCell
 // 0x0058 (0x0150 - 0x00F8)
@@ -263,37 +287,13 @@ public:
 };
 DUMPER7_ASSERTS_UReplicationGraphNode_GridSpatialization2D;
 
-// Class ReplicationGraph.ReplicationGraphNode_AlwaysRelevant
-// 0x0018 (0x0068 - 0x0050)
-class UReplicationGraphNode_AlwaysRelevant final : public UReplicationGraphNode
-{
-public:
-	class UReplicationGraphNode*                  ChildNode;                                         // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_58[0x10];                                      // 0x0058(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("ReplicationGraphNode_AlwaysRelevant")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"ReplicationGraphNode_AlwaysRelevant")
-	}
-	static class UReplicationGraphNode_AlwaysRelevant* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UReplicationGraphNode_AlwaysRelevant>();
-	}
-};
-DUMPER7_ASSERTS_UReplicationGraphNode_AlwaysRelevant;
-
 // Class ReplicationGraph.ReplicationGraphNode_AlwaysRelevant_ForConnection
 // 0x0038 (0x0130 - 0x00F8)
 class UReplicationGraphNode_AlwaysRelevant_ForConnection final : public UReplicationGraphNode_ActorList
 {
 public:
 	uint8                                         Pad_F8[0x18];                                      // 0x00F8(0x0018)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FAlwaysRelevantActorInfo>       PastRelevantActors;                                // 0x0110(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FAlwaysRelevantActorInfo>       PastRelevantActors;                                // 0x0110(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	class AActor*                                 LastViewer;                                        // 0x0120(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class AActor*                                 LastViewTarget;                                    // 0x0128(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
@@ -318,7 +318,7 @@ DUMPER7_ASSERTS_UReplicationGraphNode_AlwaysRelevant_ForConnection;
 class UReplicationGraphNode_TearOff_ForConnection final : public UReplicationGraphNode
 {
 public:
-	TArray<struct FTearOffActorInfo>              TearOffActors;                                     // 0x0050(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FTearOffActorInfo>              TearOffActors;                                     // 0x0050(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	uint8                                         Pad_60[0x18];                                      // 0x0060(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
@@ -338,7 +338,7 @@ public:
 DUMPER7_ASSERTS_UReplicationGraphNode_TearOff_ForConnection;
 
 // Class ReplicationGraph.NetReplicationGraphConnection
-// 0x0218 (0x0240 - 0x0028)
+// 0x0208 (0x0230 - 0x0028)
 class UNetReplicationGraphConnection final : public UReplicationConnectionDriver
 {
 public:
@@ -346,11 +346,11 @@ public:
 	uint8                                         Pad_30[0x140];                                     // 0x0030(0x0140)(Fixing Size After Last Property [ Dumper-7 ])
 	class AReplicationGraphDebugActor*            DebugActor;                                        // 0x0170(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_178[0x18];                                     // 0x0178(0x0018)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FLastLocationGatherInfo>        LastGatherLocations;                               // 0x0190(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FLastLocationGatherInfo>        LastGatherLocations;                               // 0x0190(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	uint8                                         Pad_1A0[0x8];                                      // 0x01A0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UReplicationGraphNode*>          ConnectionGraphNodes;                              // 0x01A8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class UReplicationGraphNode*>          ConnectionGraphNodes;                              // 0x01A8(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	class UReplicationGraphNode_TearOff_ForConnection* TearOffNode;                                  // 0x01B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_1C0[0x80];                                     // 0x01C0(0x0080)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_1C0[0x70];                                     // 0x01C0(0x0070)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()

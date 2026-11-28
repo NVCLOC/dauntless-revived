@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_huntingpass_level_item_C::ExecuteUbergraph_w_huntingpass_level_item(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "ExecuteUbergraph_w_huntingpass_level_item");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_huntingpass_level_item_C", "ExecuteUbergraph_w_huntingpass_level_item", FuncInfo);
 
 	Params::w_huntingpass_level_item_C_ExecuteUbergraph_w_huntingpass_level_item Parms{};
 
@@ -41,10 +39,8 @@ void Uw_huntingpass_level_item_C::ExecuteUbergraph_w_huntingpass_level_item(int3
 
 void Uw_huntingpass_level_item_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_huntingpass_level_item_C::Construct()
 
 void Uw_huntingpass_level_item_C::Force_Unhover()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "Force Unhover");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Force Unhover", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_huntingpass_level_item_C::Force_Unhover()
 
 void Uw_huntingpass_level_item_C::OnUpdateSelectedState(bool bIsSelected)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "OnUpdateSelectedState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateSelectedState", FnName));
 
 	Params::w_huntingpass_level_item_C_OnUpdateSelectedState Parms{};
 
@@ -91,10 +83,8 @@ void Uw_huntingpass_level_item_C::OnUpdateSelectedState(bool bIsSelected)
 
 void Uw_huntingpass_level_item_C::BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_12_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_12_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_12_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::w_huntingpass_level_item_C_BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_12_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -111,10 +101,8 @@ void Uw_huntingpass_level_item_C::BndEvt__EliteFocusButton_K2Node_ComponentBound
 
 void Uw_huntingpass_level_item_C::BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_11_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_11_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_11_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::w_huntingpass_level_item_C_BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_11_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -131,10 +119,8 @@ void Uw_huntingpass_level_item_C::BndEvt__EliteFocusButton_K2Node_ComponentBound
 
 void Uw_huntingpass_level_item_C::BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_10_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_10_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_10_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::w_huntingpass_level_item_C_BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_10_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -151,10 +137,8 @@ void Uw_huntingpass_level_item_C::BndEvt__EliteFocusButton_K2Node_ComponentBound
 
 void Uw_huntingpass_level_item_C::BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_9_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_9_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_9_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::w_huntingpass_level_item_C_BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_9_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -171,10 +155,8 @@ void Uw_huntingpass_level_item_C::BndEvt__EliteFocusButton_K2Node_ComponentBound
 
 void Uw_huntingpass_level_item_C::BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_8_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_8_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_8_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::w_huntingpass_level_item_C_BndEvt__EliteFocusButton_K2Node_ComponentBoundEvent_8_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -191,10 +173,8 @@ void Uw_huntingpass_level_item_C::BndEvt__EliteFocusButton_K2Node_ComponentBound
 
 void Uw_huntingpass_level_item_C::BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_7_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_7_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_7_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::w_huntingpass_level_item_C_BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_7_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -211,10 +191,8 @@ void Uw_huntingpass_level_item_C::BndEvt__BasicFocusButton_K2Node_ComponentBound
 
 void Uw_huntingpass_level_item_C::BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_6_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_6_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_6_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::w_huntingpass_level_item_C_BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_6_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -231,10 +209,8 @@ void Uw_huntingpass_level_item_C::BndEvt__BasicFocusButton_K2Node_ComponentBound
 
 void Uw_huntingpass_level_item_C::BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_2_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_2_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_2_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::w_huntingpass_level_item_C_BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_2_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -251,10 +227,8 @@ void Uw_huntingpass_level_item_C::BndEvt__BasicFocusButton_K2Node_ComponentBound
 
 void Uw_huntingpass_level_item_C::BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_1_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_1_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_1_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::w_huntingpass_level_item_C_BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_1_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -271,10 +245,8 @@ void Uw_huntingpass_level_item_C::BndEvt__BasicFocusButton_K2Node_ComponentBound
 
 void Uw_huntingpass_level_item_C::BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::w_huntingpass_level_item_C_BndEvt__BasicFocusButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -291,10 +263,8 @@ void Uw_huntingpass_level_item_C::BndEvt__BasicFocusButton_K2Node_ComponentBound
 
 void Uw_huntingpass_level_item_C::OnLoaded_4A0CC85D4CBB5D7322DE4EA9F80443EA(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "OnLoaded_4A0CC85D4CBB5D7322DE4EA9F80443EA");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_4A0CC85D4CBB5D7322DE4EA9F80443EA", FnName));
 
 	Params::w_huntingpass_level_item_C_OnLoaded_4A0CC85D4CBB5D7322DE4EA9F80443EA Parms{};
 
@@ -311,10 +281,8 @@ void Uw_huntingpass_level_item_C::OnLoaded_4A0CC85D4CBB5D7322DE4EA9F80443EA(clas
 
 void Uw_huntingpass_level_item_C::OnLoaded_984310FB496C8B9CF34F88807909456F(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "OnLoaded_984310FB496C8B9CF34F88807909456F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_984310FB496C8B9CF34F88807909456F", FnName));
 
 	Params::w_huntingpass_level_item_C_OnLoaded_984310FB496C8B9CF34F88807909456F Parms{};
 
@@ -331,10 +299,8 @@ void Uw_huntingpass_level_item_C::OnLoaded_984310FB496C8B9CF34F88807909456F(clas
 
 void Uw_huntingpass_level_item_C::OnLoaded_139CCC9A4CA3AD8FF3DCAC935DA462FD(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "OnLoaded_139CCC9A4CA3AD8FF3DCAC935DA462FD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_139CCC9A4CA3AD8FF3DCAC935DA462FD", FnName));
 
 	Params::w_huntingpass_level_item_C_OnLoaded_139CCC9A4CA3AD8FF3DCAC935DA462FD Parms{};
 
@@ -349,10 +315,8 @@ void Uw_huntingpass_level_item_C::OnLoaded_139CCC9A4CA3AD8FF3DCAC935DA462FD(clas
 
 void Uw_huntingpass_level_item_C::EliteButtonHovered()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "EliteButtonHovered");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EliteButtonHovered", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -363,24 +327,8 @@ void Uw_huntingpass_level_item_C::EliteButtonHovered()
 
 void Uw_huntingpass_level_item_C::BasicButtonHovered()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BasicButtonHovered");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_huntingpass_level_item.w_huntingpass_level_item_C.EliteButtonUnhovered
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void Uw_huntingpass_level_item_C::EliteButtonUnhovered()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "EliteButtonUnhovered");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BasicButtonHovered", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -391,10 +339,20 @@ void Uw_huntingpass_level_item_C::EliteButtonUnhovered()
 
 void Uw_huntingpass_level_item_C::BasicButtonUnhovered()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BasicButtonUnhovered", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "BasicButtonUnhovered");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_huntingpass_level_item.w_huntingpass_level_item_C.EliteButtonUnhovered
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void Uw_huntingpass_level_item_C::EliteButtonUnhovered()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EliteButtonUnhovered", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -407,10 +365,8 @@ void Uw_huntingpass_level_item_C::BasicButtonUnhovered()
 
 class UWidget* Uw_huntingpass_level_item_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_level_item_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_huntingpass_level_item_C_GetDefaultFocusedWidget Parms{};
 

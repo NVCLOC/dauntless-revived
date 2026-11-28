@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass escalation_endhunt_stinger_viewmodel.escalation_endhunt_stinger_viewmodel_C
-// 0x0000 (0x01A0 - 0x01A0)
+// 0x0000 (0x0178 - 0x0178)
 class Uescalation_endhunt_stinger_viewmodel_C final : public UEscalationProgressionWidgetViewModel
 {
 public:

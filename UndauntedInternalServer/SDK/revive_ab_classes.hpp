@@ -26,11 +26,11 @@ public:
 public:
 	void ExecuteUbergraph_revive_ab(int32 EntryPoint);
 	void K2_ActivateAbilityFromEvent(const struct FGameplayEventData& EventData);
-	void OnFinish_969C43114E8C915EEEFFD984680F13EA();
-	void OnCompleted_C226FCD64D92176DC81B569C6C08C69B();
 	void OnBlendOut_C226FCD64D92176DC81B569C6C08C69B();
-	void OnInterrupted_C226FCD64D92176DC81B569C6C08C69B();
 	void OnCancelled_C226FCD64D92176DC81B569C6C08C69B();
+	void OnCompleted_C226FCD64D92176DC81B569C6C08C69B();
+	void OnFinish_969C43114E8C915EEEFFD984680F13EA();
+	void OnInterrupted_C226FCD64D92176DC81B569C6C08C69B();
 
 public:
 	static class UClass* StaticClass()

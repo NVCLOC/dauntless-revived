@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_combo_bpw_C::ExecuteUbergraph_w_combo_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_bpw_C", "ExecuteUbergraph_w_combo_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_combo_bpw_C", "ExecuteUbergraph_w_combo_bpw", FuncInfo);
 
 	Params::w_combo_bpw_C_ExecuteUbergraph_w_combo_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_combo_bpw_C::ExecuteUbergraph_w_combo_bpw(int32 EntryPoint)
 
 void Uw_combo_bpw_C::Player_Input_Swap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_bpw_C", "Player Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Player Input Swap", FnName));
 
 	Params::w_combo_bpw_C_Player_Input_Swap Parms{};
 
@@ -63,10 +59,8 @@ void Uw_combo_bpw_C::Player_Input_Swap(const bool UsingGamepad)
 
 void Uw_combo_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_combo_bpw_C_PreConstruct Parms{};
 
@@ -81,10 +75,8 @@ void Uw_combo_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_combo_bpw_C::Setup_Keys()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_bpw_C", "Setup Keys");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Keys", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Uw_combo_bpw_C::Setup_Keys()
 
 void Uw_combo_bpw_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_bpw_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void Uw_combo_bpw_C::Refresh()
 
 void Uw_combo_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void Uw_combo_bpw_C::Construct()
 
 void Uw_combo_bpw_C::SetupCombo(struct Fui_combo& ui_combo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_bpw_C", "SetupCombo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupCombo", FnName));
 
 	Params::w_combo_bpw_C_SetupCombo Parms{};
 
@@ -147,10 +133,8 @@ void Uw_combo_bpw_C::SetupCombo(struct Fui_combo& ui_combo)
 
 void Uw_combo_bpw_C::SetupCombo_2(struct Fui_combo& ui_combo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_bpw_C", "SetupCombo_2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupCombo_2", FnName));
 
 	Params::w_combo_bpw_C_SetupCombo_2 Parms{};
 
@@ -171,10 +155,8 @@ void Uw_combo_bpw_C::SetupCombo_2(struct Fui_combo& ui_combo)
 
 void Uw_combo_bpw_C::ReplaceToken(class FName Token, class FString* Substitution, bool* TokenReplaced) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_bpw_C", "ReplaceToken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplaceToken", FnName));
 
 	Params::w_combo_bpw_C_ReplaceToken Parms{};
 
@@ -202,10 +184,8 @@ void Uw_combo_bpw_C::ReplaceToken(class FName Token, class FString* Substitution
 
 bool Uw_combo_bpw_C::GetTokenSubstitution(class UObject* WorldContextObject, class FName Token, bool IsWithinSubstitution, class FString* SubstitutionText, bool* RetainBrackets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_bpw_C", "GetTokenSubstitution");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTokenSubstitution", FnName));
 
 	Params::w_combo_bpw_C_GetTokenSubstitution Parms{};
 

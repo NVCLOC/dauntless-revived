@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void URadialMenu_Item_bpw_C::ExecuteUbergraph_RadialMenu_Item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("RadialMenu_Item_bpw_C", "ExecuteUbergraph_RadialMenu_Item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "RadialMenu_Item_bpw_C", "ExecuteUbergraph_RadialMenu_Item_bpw", FuncInfo);
 
 	Params::RadialMenu_Item_bpw_C_ExecuteUbergraph_RadialMenu_Item_bpw Parms{};
 
@@ -41,10 +39,8 @@ void URadialMenu_Item_bpw_C::ExecuteUbergraph_RadialMenu_Item_bpw(int32 EntryPoi
 
 void URadialMenu_Item_bpw_C::HandleAction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("RadialMenu_Item_bpw_C", "HandleAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleAction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void URadialMenu_Item_bpw_C::HandleAction()
 
 void URadialMenu_Item_bpw_C::Selected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("RadialMenu_Item_bpw_C", "Selected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Selected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void URadialMenu_Item_bpw_C::Selected()
 
 void URadialMenu_Item_bpw_C::UnSelected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("RadialMenu_Item_bpw_C", "UnSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnSelected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

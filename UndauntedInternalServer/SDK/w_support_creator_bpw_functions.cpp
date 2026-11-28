@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_support_creator_bpw_C::ExecuteUbergraph_w_support_creator_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_support_creator_bpw_C", "ExecuteUbergraph_w_support_creator_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_support_creator_bpw_C", "ExecuteUbergraph_w_support_creator_bpw", FuncInfo);
 
 	Params::w_support_creator_bpw_C_ExecuteUbergraph_w_support_creator_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_support_creator_bpw_C::ExecuteUbergraph_w_support_creator_bpw(int32 Entr
 
 void Uw_support_creator_bpw_C::OnCloseScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_support_creator_bpw_C", "OnCloseScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCloseScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_support_creator_bpw_C::OnCloseScreen()
 
 void Uw_support_creator_bpw_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_support_creator_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_support_creator_bpw_C_InputSwap Parms{};
 
@@ -75,10 +69,8 @@ void Uw_support_creator_bpw_C::InputSwap(const bool UsingGamepad)
 
 void Uw_support_creator_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_support_creator_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uw_support_creator_bpw_C::Construct()
 
 class UWidget* Uw_support_creator_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_support_creator_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_support_creator_bpw_C_GetDefaultFocusedWidget Parms{};
 

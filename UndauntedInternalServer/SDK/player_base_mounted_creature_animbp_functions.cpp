@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_base_mounted_creature_animbp_C::ExecuteUbergraph_player_base_mounted_creature_animbp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "ExecuteUbergraph_player_base_mounted_creature_animbp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_base_mounted_creature_animbp_C", "ExecuteUbergraph_player_base_mounted_creature_animbp", FuncInfo);
 
 	Params::player_base_mounted_creature_animbp_C_ExecuteUbergraph_player_base_mounted_creature_animbp Parms{};
 
@@ -41,10 +39,8 @@ void Uplayer_base_mounted_creature_animbp_C::ExecuteUbergraph_player_base_mounte
 
 void Uplayer_base_mounted_creature_animbp_C::AnimNotify_OnEnteredFireState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "AnimNotify_OnEnteredFireState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnEnteredFireState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uplayer_base_mounted_creature_animbp_C::AnimNotify_OnEnteredFireState()
 
 void Uplayer_base_mounted_creature_animbp_C::AnimNotify_DecisionStop()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "AnimNotify_DecisionStop");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_DecisionStop", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uplayer_base_mounted_creature_animbp_C::AnimNotify_DecisionStop()
 
 void Uplayer_base_mounted_creature_animbp_C::AnimNotify_OnEnteredLandingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "AnimNotify_OnEnteredLandingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnEnteredLandingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uplayer_base_mounted_creature_animbp_C::AnimNotify_OnEnteredLandingState()
 
 void Uplayer_base_mounted_creature_animbp_C::BlueprintInitializeAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "BlueprintInitializeAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintInitializeAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Uplayer_base_mounted_creature_animbp_C::BlueprintInitializeAnimation()
 
 void Uplayer_base_mounted_creature_animbp_C::AnimNotify_OnEnteredPullState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "AnimNotify_OnEnteredPullState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnEnteredPullState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void Uplayer_base_mounted_creature_animbp_C::AnimNotify_OnEnteredPullState()
 
 void Uplayer_base_mounted_creature_animbp_C::BlueprintUpdateAnimation(float DeltaTimeX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "BlueprintUpdateAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintUpdateAnimation", FnName));
 
 	Params::player_base_mounted_creature_animbp_C_BlueprintUpdateAnimation Parms{};
 
@@ -131,10 +117,8 @@ void Uplayer_base_mounted_creature_animbp_C::BlueprintUpdateAnimation(float Delt
 
 void Uplayer_base_mounted_creature_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_base_mounted_creature_animbp_AnimGraphNode_TransitionResult_8BE9D2C34EB755BE68302990B5D03508()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_base_mounted_creature_animbp_AnimGraphNode_TransitionResult_8BE9D2C34EB755BE68302990B5D03508");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_base_mounted_creature_animbp_AnimGraphNode_TransitionResult_8BE9D2C34EB755BE68302990B5D03508", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +129,8 @@ void Uplayer_base_mounted_creature_animbp_C::EvaluateGraphExposedInputs_ExecuteU
 
 void Uplayer_base_mounted_creature_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_base_mounted_creature_animbp_AnimGraphNode_ModifyBone_3335558746DEEAA3B99FE9A904540A8A()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_base_mounted_creature_animbp_AnimGraphNode_ModifyBone_3335558746DEEAA3B99FE9A904540A8A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_base_mounted_creature_animbp_AnimGraphNode_ModifyBone_3335558746DEEAA3B99FE9A904540A8A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +141,8 @@ void Uplayer_base_mounted_creature_animbp_C::EvaluateGraphExposedInputs_ExecuteU
 
 void Uplayer_base_mounted_creature_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_base_mounted_creature_animbp_AnimGraphNode_PhxFootPlacement_DF566CE2497479C54E1C9CB3F0C9156F()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_base_mounted_creature_animbp_AnimGraphNode_PhxFootPlacement_DF566CE2497479C54E1C9CB3F0C9156F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_base_mounted_creature_animbp_AnimGraphNode_PhxFootPlacement_DF566CE2497479C54E1C9CB3F0C9156F", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -175,10 +155,8 @@ void Uplayer_base_mounted_creature_animbp_C::EvaluateGraphExposedInputs_ExecuteU
 
 void Uplayer_base_mounted_creature_animbp_C::Internal_BlueprintUpdateAnimation(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "Internal_BlueprintUpdateAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_BlueprintUpdateAnimation", FnName));
 
 	Params::player_base_mounted_creature_animbp_C_Internal_BlueprintUpdateAnimation Parms{};
 
@@ -193,10 +171,8 @@ void Uplayer_base_mounted_creature_animbp_C::Internal_BlueprintUpdateAnimation(f
 
 void Uplayer_base_mounted_creature_animbp_C::Internal_OnEnteredPullState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "Internal_OnEnteredPullState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnEnteredPullState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -207,10 +183,8 @@ void Uplayer_base_mounted_creature_animbp_C::Internal_OnEnteredPullState()
 
 void Uplayer_base_mounted_creature_animbp_C::Internal_BlueprintInitializeAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "Internal_BlueprintInitializeAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_BlueprintInitializeAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -221,10 +195,8 @@ void Uplayer_base_mounted_creature_animbp_C::Internal_BlueprintInitializeAnimati
 
 void Uplayer_base_mounted_creature_animbp_C::Internal_OnEnteredLandingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "Internal_OnEnteredLandingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnEnteredLandingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -235,10 +207,8 @@ void Uplayer_base_mounted_creature_animbp_C::Internal_OnEnteredLandingState()
 
 void Uplayer_base_mounted_creature_animbp_C::Internal_OnEnteredFireState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "Internal_OnEnteredFireState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnEnteredFireState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -251,10 +221,8 @@ void Uplayer_base_mounted_creature_animbp_C::Internal_OnEnteredFireState()
 
 void Uplayer_base_mounted_creature_animbp_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "AnimGraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
 
 	Params::player_base_mounted_creature_animbp_C_AnimGraph Parms{};
 
@@ -272,10 +240,8 @@ void Uplayer_base_mounted_creature_animbp_C::AnimGraph(struct FPoseLink* AnimGra
 
 bool Uplayer_base_mounted_creature_animbp_C::HasCustomAlignmentWindow() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_animbp_C", "HasCustomAlignmentWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasCustomAlignmentWindow", FnName));
 
 	Params::player_base_mounted_creature_animbp_C_HasCustomAlignmentWindow Parms{};
 

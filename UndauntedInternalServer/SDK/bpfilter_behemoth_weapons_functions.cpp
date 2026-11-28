@@ -17,17 +17,15 @@
 SDK_NAMESPACE_START
 
 // Function bpfilter_behemoth_weapons.bpfilter_behemoth_weapons_C.PassesFilter
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // const struct FHitResult&                Result                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, ContainsInstancedReference)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
 bool Ubpfilter_behemoth_weapons_C::PassesFilter(const struct FHitResult& Result) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpfilter_behemoth_weapons_C", "PassesFilter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PassesFilter", FnName));
 
 	Params::bpfilter_behemoth_weapons_C_PassesFilter Parms{};
 
@@ -49,10 +47,8 @@ bool Ubpfilter_behemoth_weapons_C::PassesFilter(const struct FHitResult& Result)
 
 void Ubpfilter_behemoth_weapons_C::MatchesType(const struct Ffilter_data_struct& ObjectToFilter, EObjectTypeQuery HitCollisionType, class AActor* HitActor, bool* OutputValue) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpfilter_behemoth_weapons_C", "MatchesType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MatchesType", FnName));
 
 	Params::bpfilter_behemoth_weapons_C_MatchesType Parms{};
 

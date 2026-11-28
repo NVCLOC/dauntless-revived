@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uescalation_summary_entry_bpw_C::ExecuteUbergraph_escalation_summary_entry_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_summary_entry_bpw_C", "ExecuteUbergraph_escalation_summary_entry_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_summary_entry_bpw_C", "ExecuteUbergraph_escalation_summary_entry_bpw", FuncInfo);
 
 	Params::escalation_summary_entry_bpw_C_ExecuteUbergraph_escalation_summary_entry_bpw Parms{};
 
@@ -39,14 +37,12 @@ void Uescalation_summary_entry_bpw_C::ExecuteUbergraph_escalation_summary_entry_
 // Function escalation_summary_entry_bpw.escalation_summary_entry_bpw_C.UpdateBehemoths
 // (Event, Protected, HasOutParams, BlueprintEvent)
 // Parameters:
-// const TArray<class FName>&              BehemothIds                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class FName>&              BehemothIds                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uescalation_summary_entry_bpw_C::UpdateBehemoths(const TArray<class FName>& BehemothIds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_summary_entry_bpw_C", "UpdateBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBehemoths", FnName));
 
 	Params::escalation_summary_entry_bpw_C_UpdateBehemoths Parms{};
 
@@ -64,10 +60,8 @@ void Uescalation_summary_entry_bpw_C::UpdateBehemoths(const TArray<class FName>&
 
 void Uescalation_summary_entry_bpw_C::PopulateBehemothWidget(class Uw_huntboard_behemoth_icon_C* NewParam, class FName Behemoth_ID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_summary_entry_bpw_C", "PopulateBehemothWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateBehemothWidget", FnName));
 
 	Params::escalation_summary_entry_bpw_C_PopulateBehemothWidget Parms{};
 
@@ -85,10 +79,8 @@ void Uescalation_summary_entry_bpw_C::PopulateBehemothWidget(class Uw_huntboard_
 
 void Uescalation_summary_entry_bpw_C::UpdateTeamScore(float InTeamScore)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_summary_entry_bpw_C", "UpdateTeamScore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTeamScore", FnName));
 
 	Params::escalation_summary_entry_bpw_C_UpdateTeamScore Parms{};
 
@@ -105,10 +97,8 @@ void Uescalation_summary_entry_bpw_C::UpdateTeamScore(float InTeamScore)
 
 void Uescalation_summary_entry_bpw_C::OnLoaded_3C9CD54A416D67947B8063BCC0365AD1(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_summary_entry_bpw_C", "OnLoaded_3C9CD54A416D67947B8063BCC0365AD1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_3C9CD54A416D67947B8063BCC0365AD1", FnName));
 
 	Params::escalation_summary_entry_bpw_C_OnLoaded_3C9CD54A416D67947B8063BCC0365AD1 Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucinematic_skip_callout_bpw_C::ExecuteUbergraph_cinematic_skip_callout_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_skip_callout_bpw_C", "ExecuteUbergraph_cinematic_skip_callout_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "cinematic_skip_callout_bpw_C", "ExecuteUbergraph_cinematic_skip_callout_bpw", FuncInfo);
 
 	Params::cinematic_skip_callout_bpw_C_ExecuteUbergraph_cinematic_skip_callout_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ucinematic_skip_callout_bpw_C::ExecuteUbergraph_cinematic_skip_callout_bpw(
 
 void Ucinematic_skip_callout_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_skip_callout_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Ucinematic_skip_callout_bpw_C::Construct()
 
 void Ucinematic_skip_callout_bpw_C::StartSkipFillProgress(const struct FKey& Key, float skip_hold_time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_skip_callout_bpw_C", "StartSkipFillProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartSkipFillProgress", FnName));
 
 	Params::cinematic_skip_callout_bpw_C_StartSkipFillProgress Parms{};
 
@@ -77,10 +71,8 @@ void Ucinematic_skip_callout_bpw_C::StartSkipFillProgress(const struct FKey& Key
 
 void Ucinematic_skip_callout_bpw_C::HideSkipFillProgress()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_skip_callout_bpw_C", "HideSkipFillProgress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideSkipFillProgress", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Ucinematic_skip_callout_bpw_C::HideSkipFillProgress()
 
 void Ucinematic_skip_callout_bpw_C::RefreshButtonHint()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_skip_callout_bpw_C", "RefreshButtonHint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshButtonHint", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

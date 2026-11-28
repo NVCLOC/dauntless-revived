@@ -23,44 +23,14 @@ SDK_NAMESPACE_START
 
 void ABp_RetreatJumpHelper_C::ExecuteUbergraph_Bp_RetreatJumpHelper(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Bp_RetreatJumpHelper_C", "ExecuteUbergraph_Bp_RetreatJumpHelper");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "Bp_RetreatJumpHelper_C", "ExecuteUbergraph_Bp_RetreatJumpHelper", FuncInfo);
 
 	Params::Bp_RetreatJumpHelper_C_ExecuteUbergraph_Bp_RetreatJumpHelper Parms{};
 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function Bp_RetreatJumpHelper.Bp_RetreatJumpHelper_C.ShowLinks
-// (BlueprintCallable, BlueprintEvent)
-
-void ABp_RetreatJumpHelper_C::ShowLinks()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Bp_RetreatJumpHelper_C", "ShowLinks");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function Bp_RetreatJumpHelper.Bp_RetreatJumpHelper_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void ABp_RetreatJumpHelper_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Bp_RetreatJumpHelper_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -71,10 +41,8 @@ void ABp_RetreatJumpHelper_C::ReceiveBeginPlay()
 
 void ABp_RetreatJumpHelper_C::GetPatrolPoint(class ABP_PatrolCenterPoint_C** PatrolPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Bp_RetreatJumpHelper_C", "GetPatrolPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPatrolPoint", FnName));
 
 	Params::Bp_RetreatJumpHelper_C_GetPatrolPoint Parms{};
 
@@ -82,6 +50,30 @@ void ABp_RetreatJumpHelper_C::GetPatrolPoint(class ABP_PatrolCenterPoint_C** Pat
 
 	if (PatrolPoint != nullptr)
 		*PatrolPoint = Parms.PatrolPoint;
+}
+
+
+// Function Bp_RetreatJumpHelper.Bp_RetreatJumpHelper_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void ABp_RetreatJumpHelper_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function Bp_RetreatJumpHelper.Bp_RetreatJumpHelper_C.ShowLinks
+// (BlueprintCallable, BlueprintEvent)
+
+void ABp_RetreatJumpHelper_C::ShowLinks()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowLinks", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

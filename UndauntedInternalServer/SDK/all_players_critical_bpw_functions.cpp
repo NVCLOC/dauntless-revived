@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uall_players_critical_bpw_C::ExecuteUbergraph_all_players_critical_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("all_players_critical_bpw_C", "ExecuteUbergraph_all_players_critical_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "all_players_critical_bpw_C", "ExecuteUbergraph_all_players_critical_bpw", FuncInfo);
 
 	Params::all_players_critical_bpw_C_ExecuteUbergraph_all_players_critical_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uall_players_critical_bpw_C::ExecuteUbergraph_all_players_critical_bpw(int3
 
 void Uall_players_critical_bpw_C::OnSynchronizeProperties()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("all_players_critical_bpw_C", "OnSynchronizeProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSynchronizeProperties", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uall_players_critical_bpw_C::OnSynchronizeProperties()
 
 void Uall_players_critical_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("all_players_critical_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uall_players_critical_bpw_C::Construct()
 
 void Uall_players_critical_bpw_C::OnInputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("all_players_critical_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::all_players_critical_bpw_C_OnInputSwap Parms{};
 
@@ -93,10 +85,8 @@ void Uall_players_critical_bpw_C::OnInputSwap(const bool UsingGamepad)
 
 struct FEventReply Uall_players_critical_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("all_players_critical_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::all_players_critical_bpw_C_OnKeyDown Parms{};
 
@@ -114,10 +104,8 @@ struct FEventReply Uall_players_critical_bpw_C::OnKeyDown(const struct FGeometry
 
 void Uall_players_critical_bpw_C::SetPlatformSpecificNotificationText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("all_players_critical_bpw_C", "SetPlatformSpecificNotificationText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPlatformSpecificNotificationText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -130,10 +118,8 @@ void Uall_players_critical_bpw_C::SetPlatformSpecificNotificationText()
 
 void Uall_players_critical_bpw_C::ReplaceTokensInNotificationText(class FText* Processed_Text)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("all_players_critical_bpw_C", "ReplaceTokensInNotificationText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplaceTokensInNotificationText", FnName));
 
 	Params::all_players_critical_bpw_C_ReplaceTokensInNotificationText Parms{};
 
@@ -149,10 +135,8 @@ void Uall_players_critical_bpw_C::ReplaceTokensInNotificationText(class FText* P
 
 void Uall_players_critical_bpw_C::SetNotificationVisibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("all_players_critical_bpw_C", "SetNotificationVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNotificationVisibility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +151,8 @@ void Uall_players_critical_bpw_C::SetNotificationVisibility()
 
 void Uall_players_critical_bpw_C::ReplaceTokens(class FName Token, class FString* Substitution, bool* TokenReplaced) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("all_players_critical_bpw_C", "ReplaceTokens");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplaceTokens", FnName));
 
 	Params::all_players_critical_bpw_C_ReplaceTokens Parms{};
 
@@ -198,10 +180,8 @@ void Uall_players_critical_bpw_C::ReplaceTokens(class FName Token, class FString
 
 bool Uall_players_critical_bpw_C::GetTokenSubstitution(class UObject* WorldContextObject, class FName Token, bool IsWithinSubstitution, class FString* SubstitutionText, bool* RetainBrackets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("all_players_critical_bpw_C", "GetTokenSubstitution");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTokenSubstitution", FnName));
 
 	Params::all_players_critical_bpw_C_GetTokenSubstitution Parms{};
 

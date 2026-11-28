@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_identity_banner_panel_bpw.w_identity_banner_panel_bpw_C
-// 0x0000 (0x05B0 - 0x05B0)
+// 0x0000 (0x05A8 - 0x05A8)
 class Uw_identity_banner_panel_bpw_C final : public UIdentityBannerPanel
 {
 public:

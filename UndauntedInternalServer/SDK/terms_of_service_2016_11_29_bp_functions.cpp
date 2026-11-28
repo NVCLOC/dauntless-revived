@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uterms_of_service_2016_11_29_bp_C::GetTermsOfService(class FText* TermsOfService)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("terms_of_service_2016_11_29_bp_C", "GetTermsOfService");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTermsOfService", FnName));
 
 	Params::terms_of_service_2016_11_29_bp_C_GetTermsOfService Parms{};
 
@@ -44,10 +42,8 @@ void Uterms_of_service_2016_11_29_bp_C::GetTermsOfService(class FText* TermsOfSe
 
 void Uterms_of_service_2016_11_29_bp_C::GetPS4TermsOfService(class FText* Terms)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("terms_of_service_2016_11_29_bp_C", "GetPS4TermsOfService");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPS4TermsOfService", FnName));
 
 	Params::terms_of_service_2016_11_29_bp_C_GetPS4TermsOfService Parms{};
 
@@ -67,10 +63,8 @@ void Uterms_of_service_2016_11_29_bp_C::GetPS4TermsOfService(class FText* Terms)
 
 void Uterms_of_service_2016_11_29_bp_C::GetPS4TermsOfServiceForLanguage(const class FString& LanguageCode, class FText* PS4Terms, bool* NotFound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("terms_of_service_2016_11_29_bp_C", "GetPS4TermsOfServiceForLanguage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPS4TermsOfServiceForLanguage", FnName));
 
 	Params::terms_of_service_2016_11_29_bp_C_GetPS4TermsOfServiceForLanguage Parms{};
 
@@ -93,10 +87,8 @@ void Uterms_of_service_2016_11_29_bp_C::GetPS4TermsOfServiceForLanguage(const cl
 
 void Uterms_of_service_2016_11_29_bp_C::GetVersionDate(struct FDateTime* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("terms_of_service_2016_11_29_bp_C", "GetVersionDate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVersionDate", FnName));
 
 	Params::terms_of_service_2016_11_29_bp_C_GetVersionDate Parms{};
 

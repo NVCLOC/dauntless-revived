@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_npc_interact_choice_bpw_C::ExecuteUbergraph_w_npc_interact_choice_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "ExecuteUbergraph_w_npc_interact_choice_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_npc_interact_choice_bpw_C", "ExecuteUbergraph_w_npc_interact_choice_bpw", FuncInfo);
 
 	Params::w_npc_interact_choice_bpw_C_ExecuteUbergraph_w_npc_interact_choice_bpw Parms{};
 
@@ -44,10 +42,8 @@ void Uw_npc_interact_choice_bpw_C::ExecuteUbergraph_w_npc_interact_choice_bpw(in
 
 void Uw_npc_interact_choice_bpw_C::Handle_Button_Action_Screen(const TSoftClassPtr<class UClass>& ScreenClass, EScreenAccessButtonSubType SubType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "Handle Button Action Screen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Handle Button Action Screen", FnName));
 
 	Params::w_npc_interact_choice_bpw_C_Handle_Button_Action_Screen Parms{};
 
@@ -67,10 +63,8 @@ void Uw_npc_interact_choice_bpw_C::Handle_Button_Action_Screen(const TSoftClassP
 
 void Uw_npc_interact_choice_bpw_C::On_Button_Selected(class UQuest* Quest, TSoftClassPtr<class UClass> ScreenClass, EScreenAccessButtonSubType SubType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "On Button Selected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Button Selected", FnName));
 
 	Params::w_npc_interact_choice_bpw_C_On_Button_Selected Parms{};
 
@@ -89,10 +83,8 @@ void Uw_npc_interact_choice_bpw_C::On_Button_Selected(class UQuest* Quest, TSoft
 
 void Uw_npc_interact_choice_bpw_C::Quest_Button_Added(class Uw_button_npc_interact_bpw_C* ButtonWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "Quest Button Added");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Quest Button Added", FnName));
 
 	Params::w_npc_interact_choice_bpw_C_Quest_Button_Added Parms{};
 
@@ -107,10 +99,8 @@ void Uw_npc_interact_choice_bpw_C::Quest_Button_Added(class Uw_button_npc_intera
 
 void Uw_npc_interact_choice_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -121,10 +111,8 @@ void Uw_npc_interact_choice_bpw_C::Construct()
 
 void Uw_npc_interact_choice_bpw_C::RefreshQuestButtons()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "RefreshQuestButtons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshQuestButtons", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -137,10 +125,8 @@ void Uw_npc_interact_choice_bpw_C::RefreshQuestButtons()
 
 void Uw_npc_interact_choice_bpw_C::OnLoaded_9D55160A46EBAC0090C1A0BB5A491903(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "OnLoaded_9D55160A46EBAC0090C1A0BB5A491903");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_9D55160A46EBAC0090C1A0BB5A491903", FnName));
 
 	Params::w_npc_interact_choice_bpw_C_OnLoaded_9D55160A46EBAC0090C1A0BB5A491903 Parms{};
 
@@ -159,10 +145,8 @@ void Uw_npc_interact_choice_bpw_C::OnLoaded_9D55160A46EBAC0090C1A0BB5A491903(cla
 
 void Uw_npc_interact_choice_bpw_C::AddQuestButton(class UQuest* Quest, const struct FScreenAccessButton& ScreenButton, class Avendor_interactive_bp_C* Vendor_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "AddQuestButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddQuestButton", FnName));
 
 	Params::w_npc_interact_choice_bpw_C_AddQuestButton Parms{};
 
@@ -181,10 +165,8 @@ void Uw_npc_interact_choice_bpw_C::AddQuestButton(class UQuest* Quest, const str
 
 class UWidget* Uw_npc_interact_choice_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_npc_interact_choice_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -197,14 +179,12 @@ class UWidget* Uw_npc_interact_choice_bpw_C::GetDefaultFocusedWidget()
 // Function w_npc_interact_choice_bpw.w_npc_interact_choice_bpw_C.TryHandleAudioEvent
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_npc_interact_choice_bpw_C::TryHandleAudioEvent(TArray<class UQuestEventData*>& QuestEvents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "TryHandleAudioEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryHandleAudioEvent", FnName));
 
 	Params::w_npc_interact_choice_bpw_C_TryHandleAudioEvent Parms{};
 
@@ -219,15 +199,13 @@ void Uw_npc_interact_choice_bpw_C::TryHandleAudioEvent(TArray<class UQuestEventD
 // Function w_npc_interact_choice_bpw.w_npc_interact_choice_bpw_C.TryGetDialogEvent
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UQuestEventData*>&         QuestEvents                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class Uquest_event_dialogue2_bp_C**     ChosenEvent                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uw_npc_interact_choice_bpw_C::TryGetDialogEvent(TArray<class UQuestEventData*>& QuestEvents, class Uquest_event_dialogue2_bp_C** ChosenEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "TryGetDialogEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryGetDialogEvent", FnName));
 
 	Params::w_npc_interact_choice_bpw_C_TryGetDialogEvent Parms{};
 
@@ -251,10 +229,8 @@ void Uw_npc_interact_choice_bpw_C::TryGetDialogEvent(TArray<class UQuestEventDat
 
 struct FEventReply Uw_npc_interact_choice_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_npc_interact_choice_bpw_C_OnKeyDown Parms{};
 
@@ -276,10 +252,8 @@ struct FEventReply Uw_npc_interact_choice_bpw_C::OnKeyDown(const struct FGeometr
 
 void Uw_npc_interact_choice_bpw_C::HandleButtonAction(class UQuest* Quest, TSoftClassPtr<class UClass> ScreenClass, EScreenAccessButtonSubType SubType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_choice_bpw_C", "HandleButtonAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleButtonAction", FnName));
 
 	Params::w_npc_interact_choice_bpw_C_HandleButtonAction Parms{};
 

@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 struct Fah_legs_settings_struct final
 {
 public:
-	TArray<struct Fah_body_types_struct>          LegsHidingandShrinkingSettings_150_B47D8A5F41265A3501F28FA204FEC749; // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fah_body_types_struct>          LegsHidingandShrinkingSettings_150_B47D8A5F41265A3501F28FA204FEC749; // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fah_legs_settings_struct;
 

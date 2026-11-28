@@ -25,8 +25,8 @@ public:
 	class FString                                 ObjectiveID_2_3B5A903448866074F9C438A4BA5756AC;    // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
 	int32                                         Progress_5_709BBF034B2C3E16BA7294AA94265E96;       // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FPlayerObjective>               playerObjectives_9_5086672F40CFFD72FB23D98F50E73513; // 0x0028(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FProgressTrackEvent>            ProgresstrackEvents_12_B543EB8344EC249BE21E0489F54C8161; // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FPlayerObjective>               playerObjectives_9_5086672F40CFFD72FB23D98F50E73513; // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FProgressTrackEvent>            ProgresstrackEvents_12_B543EB8344EC249BE21E0489F54C8161; // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_FUpdatedMasteryStruct;
 

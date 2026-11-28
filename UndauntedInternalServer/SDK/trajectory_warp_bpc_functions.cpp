@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Utrajectory_warp_bpc_C::ExecuteUbergraph_trajectory_warp_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "ExecuteUbergraph_trajectory_warp_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "trajectory_warp_bpc_C", "ExecuteUbergraph_trajectory_warp_bpc", FuncInfo);
 
 	Params::trajectory_warp_bpc_C_ExecuteUbergraph_trajectory_warp_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Utrajectory_warp_bpc_C::ExecuteUbergraph_trajectory_warp_bpc(int32 EntryPoi
 
 void Utrajectory_warp_bpc_C::Internal_ServerBroadcastStartBallisticTrajectoryWarp(const struct Fballistic_trajectory_request& WarpRequest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "Internal_ServerBroadcastStartBallisticTrajectoryWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_ServerBroadcastStartBallisticTrajectoryWarp", FnName));
 
 	Params::trajectory_warp_bpc_C_Internal_ServerBroadcastStartBallisticTrajectoryWarp Parms{};
 
@@ -63,10 +59,8 @@ void Utrajectory_warp_bpc_C::Internal_ServerBroadcastStartBallisticTrajectoryWar
 
 void Utrajectory_warp_bpc_C::ClientInitialted_StartBallisticTrajectoryWarp(const struct Fballistic_trajectory_request& WarpRequest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "ClientInitialted_StartBallisticTrajectoryWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientInitialted_StartBallisticTrajectoryWarp", FnName));
 
 	Params::trajectory_warp_bpc_C_ClientInitialted_StartBallisticTrajectoryWarp Parms{};
 
@@ -84,10 +78,8 @@ void Utrajectory_warp_bpc_C::ClientInitialted_StartBallisticTrajectoryWarp(const
 
 void Utrajectory_warp_bpc_C::Multi_StartBallisticTrajectoryWarp(const bool IgnoreLocalClient, const struct Fballistic_trajectory_request& WarpRequest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "Multi_StartBallisticTrajectoryWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_StartBallisticTrajectoryWarp", FnName));
 
 	Params::trajectory_warp_bpc_C_Multi_StartBallisticTrajectoryWarp Parms{};
 
@@ -105,10 +97,8 @@ void Utrajectory_warp_bpc_C::Multi_StartBallisticTrajectoryWarp(const bool Ignor
 
 void Utrajectory_warp_bpc_C::Auth_StartBallisticTrajectoryWarp(const struct Fballistic_trajectory_request& WarpRequest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "Auth_StartBallisticTrajectoryWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Auth_StartBallisticTrajectoryWarp", FnName));
 
 	Params::trajectory_warp_bpc_C_Auth_StartBallisticTrajectoryWarp Parms{};
 
@@ -125,10 +115,8 @@ void Utrajectory_warp_bpc_C::Auth_StartBallisticTrajectoryWarp(const struct Fbal
 
 void Utrajectory_warp_bpc_C::OnPerformedMovementInterruptingAction(const struct FGameplayTagContainer& ActionSourceTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "OnPerformedMovementInterruptingAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPerformedMovementInterruptingAction", FnName));
 
 	Params::trajectory_warp_bpc_C_OnPerformedMovementInterruptingAction Parms{};
 
@@ -143,10 +131,8 @@ void Utrajectory_warp_bpc_C::OnPerformedMovementInterruptingAction(const struct 
 
 void Utrajectory_warp_bpc_C::MultiStopWarp()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "MultiStopWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiStopWarp", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -161,10 +147,8 @@ void Utrajectory_warp_bpc_C::MultiStopWarp()
 
 void Utrajectory_warp_bpc_C::OnHitReacting(class AActor* Instigator, const struct FGameplayTagContainer& InstigatorTags, float Magnitude)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "OnHitReacting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHitReacting", FnName));
 
 	Params::trajectory_warp_bpc_C_OnHitReacting Parms{};
 
@@ -181,10 +165,8 @@ void Utrajectory_warp_bpc_C::OnHitReacting(class AActor* Instigator, const struc
 
 void Utrajectory_warp_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -197,10 +179,8 @@ void Utrajectory_warp_bpc_C::ReceiveBeginPlay()
 
 void Utrajectory_warp_bpc_C::ServerDebug(const struct FVector& Pos)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "ServerDebug");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerDebug", FnName));
 
 	Params::trajectory_warp_bpc_C_ServerDebug Parms{};
 
@@ -218,10 +198,8 @@ void Utrajectory_warp_bpc_C::ServerDebug(const struct FVector& Pos)
 
 void Utrajectory_warp_bpc_C::Internal_ServerBroadcastTrajectoryWarpToRemotes(const struct Flinear_trajectory_request& LinearTrajectoryRequest, const struct FVector& StartLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "Internal_ServerBroadcastTrajectoryWarpToRemotes");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_ServerBroadcastTrajectoryWarpToRemotes", FnName));
 
 	Params::trajectory_warp_bpc_C_Internal_ServerBroadcastTrajectoryWarpToRemotes Parms{};
 
@@ -240,10 +218,8 @@ void Utrajectory_warp_bpc_C::Internal_ServerBroadcastTrajectoryWarpToRemotes(con
 
 void Utrajectory_warp_bpc_C::StartClientInitiatedLinearTrajectoryWarp(const struct Flinear_trajectory_request& LinearTrajectoryRequest, const struct FVector& StartLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "StartClientInitiatedLinearTrajectoryWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartClientInitiatedLinearTrajectoryWarp", FnName));
 
 	Params::trajectory_warp_bpc_C_StartClientInitiatedLinearTrajectoryWarp Parms{};
 
@@ -261,10 +237,8 @@ void Utrajectory_warp_bpc_C::StartClientInitiatedLinearTrajectoryWarp(const stru
 
 void Utrajectory_warp_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::trajectory_warp_bpc_C_ReceiveTick Parms{};
 
@@ -283,10 +257,8 @@ void Utrajectory_warp_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Utrajectory_warp_bpc_C::MulticastStartLinearTrajectoryWarpFromCurve(struct Flinear_trajectory_request& LinearTrajectoryRequest, const bool IgnoreLocalClient, const struct FVector& StartLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "MulticastStartLinearTrajectoryWarpFromCurve");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastStartLinearTrajectoryWarpFromCurve", FnName));
 
 	Params::trajectory_warp_bpc_C_MulticastStartLinearTrajectoryWarpFromCurve Parms{};
 
@@ -308,10 +280,8 @@ void Utrajectory_warp_bpc_C::MulticastStartLinearTrajectoryWarpFromCurve(struct 
 
 void Utrajectory_warp_bpc_C::AuthStartLinearTrajectoryWarpFromCurve(struct Flinear_trajectory_request& LinearTrajectoryRequest, const struct FVector& StartLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "AuthStartLinearTrajectoryWarpFromCurve");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStartLinearTrajectoryWarpFromCurve", FnName));
 
 	Params::trajectory_warp_bpc_C_AuthStartLinearTrajectoryWarpFromCurve Parms{};
 
@@ -331,10 +301,8 @@ void Utrajectory_warp_bpc_C::AuthStartLinearTrajectoryWarpFromCurve(struct Fline
 
 void Utrajectory_warp_bpc_C::BroadcastStartJump(struct Fjump_trajectory_request& JumpRequest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "BroadcastStartJump");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BroadcastStartJump", FnName));
 
 	Params::trajectory_warp_bpc_C_BroadcastStartJump Parms{};
 
@@ -353,10 +321,8 @@ void Utrajectory_warp_bpc_C::BroadcastStartJump(struct Fjump_trajectory_request&
 
 void Utrajectory_warp_bpc_C::AuthStartJump(const struct Fjump_trajectory_request& JumpRequest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "AuthStartJump");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStartJump", FnName));
 
 	Params::trajectory_warp_bpc_C_AuthStartJump Parms{};
 
@@ -374,10 +340,8 @@ void Utrajectory_warp_bpc_C::AuthStartJump(const struct Fjump_trajectory_request
 
 void Utrajectory_warp_bpc_C::StartJump(struct Fjump_trajectory_request& JumpRequest, bool* Succeeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "StartJump");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartJump", FnName));
 
 	Params::trajectory_warp_bpc_C_StartJump Parms{};
 
@@ -393,7 +357,7 @@ void Utrajectory_warp_bpc_C::StartJump(struct Fjump_trajectory_request& JumpRequ
 
 
 // Function trajectory_warp_bpc.trajectory_warp_bpc_C.PrepareForTrajectoryWarp
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float                                   TrajectoryTraceAheadTime                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   VelocityToSetAfterTrajectory                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -402,10 +366,8 @@ void Utrajectory_warp_bpc_C::StartJump(struct Fjump_trajectory_request& JumpRequ
 
 void Utrajectory_warp_bpc_C::PrepareForTrajectoryWarp(float TrajectoryTraceAheadTime, const struct FVector& VelocityToSetAfterTrajectory, Etrajectory_trace_hit_strategy WhatToDoWhenReadyToTransition, const struct FGameplayTag& TrajectoryTag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "PrepareForTrajectoryWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrepareForTrajectoryWarp", FnName));
 
 	Params::trajectory_warp_bpc_C_PrepareForTrajectoryWarp Parms{};
 
@@ -423,10 +385,8 @@ void Utrajectory_warp_bpc_C::PrepareForTrajectoryWarp(float TrajectoryTraceAhead
 
 void Utrajectory_warp_bpc_C::StopTrajectoryWarp()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "StopTrajectoryWarp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopTrajectoryWarp", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -442,10 +402,8 @@ void Utrajectory_warp_bpc_C::StopTrajectoryWarp()
 
 void Utrajectory_warp_bpc_C::EnterTrajectoryWarpMode(ETrajectoryWarpFollowType TrajectoryFollowType, bool DrawDebug, float TimeToExtendTrajectoryWithGravity, bool* Succeeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "EnterTrajectoryWarpMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnterTrajectoryWarpMode", FnName));
 
 	Params::trajectory_warp_bpc_C_EnterTrajectoryWarpMode Parms{};
 
@@ -469,10 +427,8 @@ void Utrajectory_warp_bpc_C::EnterTrajectoryWarpMode(ETrajectoryWarpFollowType T
 
 void Utrajectory_warp_bpc_C::StartLinearCurveTrajectory(struct Flinear_trajectory_request& LinearTrajectoryRequest, const struct FVector& StartLocation, bool* Succeeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "StartLinearCurveTrajectory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartLinearCurveTrajectory", FnName));
 
 	Params::trajectory_warp_bpc_C_StartLinearCurveTrajectory Parms{};
 
@@ -495,10 +451,8 @@ void Utrajectory_warp_bpc_C::StartLinearCurveTrajectory(struct Flinear_trajector
 
 void Utrajectory_warp_bpc_C::SetTrajectoryState(Etrajectory_status TrajectoryState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "SetTrajectoryState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTrajectoryState", FnName));
 
 	Params::trajectory_warp_bpc_C_SetTrajectoryState Parms{};
 
@@ -515,10 +469,8 @@ void Utrajectory_warp_bpc_C::SetTrajectoryState(Etrajectory_status TrajectorySta
 
 void Utrajectory_warp_bpc_C::IsTrajectoryActive(bool* TrajectoryIsActive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "IsTrajectoryActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsTrajectoryActive", FnName));
 
 	Params::trajectory_warp_bpc_C_IsTrajectoryActive Parms{};
 
@@ -537,10 +489,8 @@ void Utrajectory_warp_bpc_C::IsTrajectoryActive(bool* TrajectoryIsActive)
 
 void Utrajectory_warp_bpc_C::StartBallisticTrajectory(struct Fballistic_trajectory_request& WarpRequest, bool* Succeeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "StartBallisticTrajectory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartBallisticTrajectory", FnName));
 
 	Params::trajectory_warp_bpc_C_StartBallisticTrajectory Parms{};
 
@@ -562,10 +512,8 @@ void Utrajectory_warp_bpc_C::StartBallisticTrajectory(struct Fballistic_trajecto
 
 void Utrajectory_warp_bpc_C::GetCurrentTrajectory(class UTrajectory** CurrentTrajectory_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trajectory_warp_bpc_C", "GetCurrentTrajectory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentTrajectory", FnName));
 
 	Params::trajectory_warp_bpc_C_GetCurrentTrajectory Parms{};
 

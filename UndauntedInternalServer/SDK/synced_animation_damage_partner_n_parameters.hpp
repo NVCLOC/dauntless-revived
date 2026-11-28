@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "CoreUObject_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_structs.hpp"
 #include "PhoenixAnimationCore_structs.hpp"
 
 
@@ -179,8 +179,8 @@ public:
 	bool                                          CallFunc_Greater_FloatFloat_ReturnValue;           // 0x0268(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue;      // 0x0269(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_26A[0x6];                                      // 0x026A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0270(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<class AActor*>                         Temp_object_Variable_1;                            // 0x0280(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0270(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
+	TArray<class AActor*>                         Temp_object_Variable_1;                            // 0x0280(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FHitResult                             CallFunc_FilterSphereTraceSingleForObjects_OutHit; // 0x0290(0x0098)(IsPlainOldData, NoDestructor, ContainsInstancedReference)
 	bool                                          CallFunc_FilterSphereTraceSingleForObjects_ReturnValue; // 0x0328(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_329[0x3];                                      // 0x0329(0x0003)(Fixing Size After Last Property [ Dumper-7 ])

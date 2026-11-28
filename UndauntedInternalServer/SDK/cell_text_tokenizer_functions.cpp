@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Ucell_text_tokenizer_C::FormatFloatValue(float Value, int32 MaxFractionalDigits, class FText* Formatted) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_text_tokenizer_C", "FormatFloatValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FormatFloatValue", FnName));
 
 	Params::cell_text_tokenizer_C_FormatFloatValue Parms{};
 
@@ -54,10 +52,8 @@ void Ucell_text_tokenizer_C::FormatFloatValue(float Value, int32 MaxFractionalDi
 
 bool Ucell_text_tokenizer_C::GetTokenSubstitution(class UObject* WorldContextObject, class FName Token, bool IsWithinSubstitution, class FString* SubstitutionText, bool* RetainBrackets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cell_text_tokenizer_C", "GetTokenSubstitution");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTokenSubstitution", FnName));
 
 	Params::cell_text_tokenizer_C_GetTokenSubstitution Parms{};
 

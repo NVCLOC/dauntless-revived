@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aprojectile_simple_bp_C::ExecuteUbergraph_projectile_simple_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("projectile_simple_bp_C", "ExecuteUbergraph_projectile_simple_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "projectile_simple_bp_C", "ExecuteUbergraph_projectile_simple_bp", FuncInfo);
 
 	Params::projectile_simple_bp_C_ExecuteUbergraph_projectile_simple_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aprojectile_simple_bp_C::ExecuteUbergraph_projectile_simple_bp(int32 EntryP
 
 void Aprojectile_simple_bp_C::AuthSweepHitEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("projectile_simple_bp_C", "AuthSweepHitEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSweepHitEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Aprojectile_simple_bp_C::AuthSweepHitEvent()
 
 void Aprojectile_simple_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("projectile_simple_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

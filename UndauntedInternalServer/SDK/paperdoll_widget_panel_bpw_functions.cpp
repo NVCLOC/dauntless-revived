@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Upaperdoll_widget_panel_bpw_C::ExecuteUbergraph_paperdoll_widget_panel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_widget_panel_bpw_C", "ExecuteUbergraph_paperdoll_widget_panel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "paperdoll_widget_panel_bpw_C", "ExecuteUbergraph_paperdoll_widget_panel_bpw", FuncInfo);
 
 	Params::paperdoll_widget_panel_bpw_C_ExecuteUbergraph_paperdoll_widget_panel_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Upaperdoll_widget_panel_bpw_C::ExecuteUbergraph_paperdoll_widget_panel_bpw(
 
 void Upaperdoll_widget_panel_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_widget_panel_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

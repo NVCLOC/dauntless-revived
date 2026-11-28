@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uskyfisher_bpc_C::ExecuteUbergraph_skyfisher_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ExecuteUbergraph_skyfisher_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfisher_bpc_C", "ExecuteUbergraph_skyfisher_bpc", FuncInfo);
 
 	Params::skyfisher_bpc_C_ExecuteUbergraph_skyfisher_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uskyfisher_bpc_C::ExecuteUbergraph_skyfisher_bpc(int32 EntryPoint)
 
 void Uskyfisher_bpc_C::Music_Skyfishing_Stop()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "Music_Skyfishing_Stop");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Music_Skyfishing_Stop", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uskyfisher_bpc_C::Music_Skyfishing_Stop()
 
 void Uskyfisher_bpc_C::OnRep_InternalState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "OnRep_InternalState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_InternalState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uskyfisher_bpc_C::OnRep_InternalState()
 
 void Uskyfisher_bpc_C::ClientCaughtSkyfish()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ClientCaughtSkyfish");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientCaughtSkyfish", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uskyfisher_bpc_C::ClientCaughtSkyfish()
 
 void Uskyfisher_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Uskyfisher_bpc_C::ReceiveBeginPlay()
 
 void Uskyfisher_bpc_C::ServerIMissedAPing(class Askyfish_bp_C* InSkyfish)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerIMissedAPing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerIMissedAPing", FnName));
 
 	Params::skyfisher_bpc_C_ServerIMissedAPing Parms{};
 
@@ -120,10 +108,8 @@ void Uskyfisher_bpc_C::ServerIMissedAPing(class Askyfish_bp_C* InSkyfish)
 
 void Uskyfisher_bpc_C::ServerKiteAndBaitSelected(const struct Fkite_struct& InKiteStruct, const struct Fbait_struct& InBaitStruct)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerKiteAndBaitSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerKiteAndBaitSelected", FnName));
 
 	Params::skyfisher_bpc_C_ServerKiteAndBaitSelected Parms{};
 
@@ -139,10 +125,8 @@ void Uskyfisher_bpc_C::ServerKiteAndBaitSelected(const struct Fkite_struct& InKi
 
 void Uskyfisher_bpc_C::ServerUIHasInitialized()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerUIHasInitialized");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerUIHasInitialized", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -155,10 +139,8 @@ void Uskyfisher_bpc_C::ServerUIHasInitialized()
 
 void Uskyfisher_bpc_C::MulticastSkyfishEscaped(class Askyfish_bp_C* InEscapedSkyfish)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "MulticastSkyfishEscaped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastSkyfishEscaped", FnName));
 
 	Params::skyfisher_bpc_C_MulticastSkyfishEscaped Parms{};
 
@@ -173,10 +155,8 @@ void Uskyfisher_bpc_C::MulticastSkyfishEscaped(class Askyfish_bp_C* InEscapedSky
 
 void Uskyfisher_bpc_C::ServerICaughtTheSkyfish()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerICaughtTheSkyfish");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerICaughtTheSkyfish", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -187,10 +167,8 @@ void Uskyfisher_bpc_C::ServerICaughtTheSkyfish()
 
 void Uskyfisher_bpc_C::ServerIMissedAReel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerIMissedAReel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerIMissedAReel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +179,8 @@ void Uskyfisher_bpc_C::ServerIMissedAReel()
 
 void Uskyfisher_bpc_C::ServerIMissedANibble()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerIMissedANibble");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerIMissedANibble", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,10 +191,8 @@ void Uskyfisher_bpc_C::ServerIMissedANibble()
 
 void Uskyfisher_bpc_C::ServerIGotANibble()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerIGotANibble");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerIGotANibble", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -231,10 +205,8 @@ void Uskyfisher_bpc_C::ServerIGotANibble()
 
 void Uskyfisher_bpc_C::ServerRequestSelectFish(class Askyfish_bp_C* InSkyfish)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerRequestSelectFish");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerRequestSelectFish", FnName));
 
 	Params::skyfisher_bpc_C_ServerRequestSelectFish Parms{};
 
@@ -251,10 +223,8 @@ void Uskyfisher_bpc_C::ServerRequestSelectFish(class Askyfish_bp_C* InSkyfish)
 
 void Uskyfisher_bpc_C::ClientSetTickEnabled(bool InEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ClientSetTickEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientSetTickEnabled", FnName));
 
 	Params::skyfisher_bpc_C_ClientSetTickEnabled Parms{};
 
@@ -271,10 +241,8 @@ void Uskyfisher_bpc_C::ClientSetTickEnabled(bool InEnabled)
 
 void Uskyfisher_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::skyfisher_bpc_C_ReceiveTick Parms{};
 
@@ -289,10 +257,8 @@ void Uskyfisher_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uskyfisher_bpc_C::AuthQueueSkyfish()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthQueueSkyfish");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthQueueSkyfish", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -306,10 +272,8 @@ void Uskyfisher_bpc_C::AuthQueueSkyfish()
 
 void Uskyfisher_bpc_C::ServerSetSkyfishingPlaneBounds(const struct FPlaneBounds& InSkyfishesPlaneBounds, const struct FPlaneBounds& InKitePlaneBounds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerSetSkyfishingPlaneBounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSetSkyfishingPlaneBounds", FnName));
 
 	Params::skyfisher_bpc_C_ServerSetSkyfishingPlaneBounds Parms{};
 
@@ -325,10 +289,8 @@ void Uskyfisher_bpc_C::ServerSetSkyfishingPlaneBounds(const struct FPlaneBounds&
 
 void Uskyfisher_bpc_C::ClientCalcSkyfishingPlaneBounds()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ClientCalcSkyfishingPlaneBounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientCalcSkyfishingPlaneBounds", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -341,10 +303,8 @@ void Uskyfisher_bpc_C::ClientCalcSkyfishingPlaneBounds()
 
 void Uskyfisher_bpc_C::ServerSelectBait(const struct Fbait_struct& InBaitStruct)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerSelectBait");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSelectBait", FnName));
 
 	Params::skyfisher_bpc_C_ServerSelectBait Parms{};
 
@@ -361,10 +321,8 @@ void Uskyfisher_bpc_C::ServerSelectBait(const struct Fbait_struct& InBaitStruct)
 
 void Uskyfisher_bpc_C::RequestSelectBait(const struct Fbait_struct& InBaitStruct)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "RequestSelectBait");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestSelectBait", FnName));
 
 	Params::skyfisher_bpc_C_RequestSelectBait Parms{};
 
@@ -381,10 +339,8 @@ void Uskyfisher_bpc_C::RequestSelectBait(const struct Fbait_struct& InBaitStruct
 
 void Uskyfisher_bpc_C::ServerSelectKite(const struct Fkite_struct& InKiteStruct)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerSelectKite");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSelectKite", FnName));
 
 	Params::skyfisher_bpc_C_ServerSelectKite Parms{};
 
@@ -401,10 +357,8 @@ void Uskyfisher_bpc_C::ServerSelectKite(const struct Fkite_struct& InKiteStruct)
 
 void Uskyfisher_bpc_C::RequestSelectKite(const struct Fkite_struct& InKiteStruct)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "RequestSelectKite");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestSelectKite", FnName));
 
 	Params::skyfisher_bpc_C_RequestSelectKite Parms{};
 
@@ -419,10 +373,8 @@ void Uskyfisher_bpc_C::RequestSelectKite(const struct Fkite_struct& InKiteStruct
 
 void Uskyfisher_bpc_C::OwnerStopSkyfishing()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "OwnerStopSkyfishing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OwnerStopSkyfishing", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -433,10 +385,8 @@ void Uskyfisher_bpc_C::OwnerStopSkyfishing()
 
 void Uskyfisher_bpc_C::ServerStopSkyfishing()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ServerStopSkyfishing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerStopSkyfishing", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -447,10 +397,8 @@ void Uskyfisher_bpc_C::ServerStopSkyfishing()
 
 void Uskyfisher_bpc_C::OnKiteReachedTarget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "OnKiteReachedTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKiteReachedTarget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -461,10 +409,8 @@ void Uskyfisher_bpc_C::OnKiteReachedTarget()
 
 void Uskyfisher_bpc_C::RequestStopSkyfishing()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "RequestStopSkyfishing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestStopSkyfishing", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -477,10 +423,8 @@ void Uskyfisher_bpc_C::RequestStopSkyfishing()
 
 void Uskyfisher_bpc_C::AuthStartSkyfishing(class Askyfishing_pier_bp_C* InSkyfishingPier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthStartSkyfishing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStartSkyfishing", FnName));
 
 	Params::skyfisher_bpc_C_AuthStartSkyfishing Parms{};
 
@@ -497,10 +441,8 @@ void Uskyfisher_bpc_C::AuthStartSkyfishing(class Askyfishing_pier_bp_C* InSkyfis
 
 void Uskyfisher_bpc_C::LocalInputReleased(class FName InInputName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "LocalInputReleased");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LocalInputReleased", FnName));
 
 	Params::skyfisher_bpc_C_LocalInputReleased Parms{};
 
@@ -517,10 +459,8 @@ void Uskyfisher_bpc_C::LocalInputReleased(class FName InInputName)
 
 void Uskyfisher_bpc_C::LocalInputPressed(class FName InInputName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "LocalInputPressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LocalInputPressed", FnName));
 
 	Params::skyfisher_bpc_C_LocalInputPressed Parms{};
 
@@ -538,10 +478,8 @@ void Uskyfisher_bpc_C::LocalInputPressed(class FName InInputName)
 
 void Uskyfisher_bpc_C::HandleKeyboardControls(const class FName& InKey, float InMagnitude)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "HandleKeyboardControls");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleKeyboardControls", FnName));
 
 	Params::skyfisher_bpc_C_HandleKeyboardControls Parms{};
 
@@ -557,10 +495,8 @@ void Uskyfisher_bpc_C::HandleKeyboardControls(const class FName& InKey, float In
 
 void Uskyfisher_bpc_C::HandleAdvanceGame()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "HandleAdvanceGame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleAdvanceGame", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -571,10 +507,8 @@ void Uskyfisher_bpc_C::HandleAdvanceGame()
 
 void Uskyfisher_bpc_C::HandleExitGame()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "HandleExitGame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleExitGame", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -585,10 +519,8 @@ void Uskyfisher_bpc_C::HandleExitGame()
 
 void Uskyfisher_bpc_C::HandleInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "HandleInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -601,10 +533,8 @@ void Uskyfisher_bpc_C::HandleInput()
 
 void Uskyfisher_bpc_C::TickStateMachine(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "TickStateMachine");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickStateMachine", FnName));
 
 	Params::skyfisher_bpc_C_TickStateMachine Parms{};
 
@@ -619,10 +549,8 @@ void Uskyfisher_bpc_C::TickStateMachine(float DeltaTime)
 
 void Uskyfisher_bpc_C::SetupStateMachine()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "SetupStateMachine");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupStateMachine", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -633,10 +561,8 @@ void Uskyfisher_bpc_C::SetupStateMachine()
 
 void Uskyfisher_bpc_C::OnSkyfishModelClassLoaded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "OnSkyfishModelClassLoaded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSkyfishModelClassLoaded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -647,10 +573,8 @@ void Uskyfisher_bpc_C::OnSkyfishModelClassLoaded()
 
 void Uskyfisher_bpc_C::CreateTargetSkyfishModel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "CreateTargetSkyfishModel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateTargetSkyfishModel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -661,10 +585,8 @@ void Uskyfisher_bpc_C::CreateTargetSkyfishModel()
 
 void Uskyfisher_bpc_C::DestroyTargetSkyfish()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "DestroyTargetSkyfish");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyTargetSkyfish", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -675,10 +597,8 @@ void Uskyfisher_bpc_C::DestroyTargetSkyfish()
 
 void Uskyfisher_bpc_C::FlyKiteToCloud()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "FlyKiteToCloud");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FlyKiteToCloud", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -689,10 +609,8 @@ void Uskyfisher_bpc_C::FlyKiteToCloud()
 
 void Uskyfisher_bpc_C::FlyKiteBackToPlayer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "FlyKiteBackToPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FlyKiteBackToPlayer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -705,10 +623,8 @@ void Uskyfisher_bpc_C::FlyKiteBackToPlayer()
 
 void Uskyfisher_bpc_C::AuthSelectKite(const struct Fkite_struct& InKiteStruct)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthSelectKite");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSelectKite", FnName));
 
 	Params::skyfisher_bpc_C_AuthSelectKite Parms{};
 
@@ -725,10 +641,8 @@ void Uskyfisher_bpc_C::AuthSelectKite(const struct Fkite_struct& InKiteStruct)
 
 void Uskyfisher_bpc_C::AuthSelectBait(const struct Fbait_struct& InBaitStruct)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthSelectBait");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSelectBait", FnName));
 
 	Params::skyfisher_bpc_C_AuthSelectBait Parms{};
 
@@ -743,10 +657,8 @@ void Uskyfisher_bpc_C::AuthSelectBait(const struct Fbait_struct& InBaitStruct)
 
 void Uskyfisher_bpc_C::AuthCancelSkyfishing()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthCancelSkyfishing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthCancelSkyfishing", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -757,10 +669,8 @@ void Uskyfisher_bpc_C::AuthCancelSkyfishing()
 
 void Uskyfisher_bpc_C::AuthKiteReachedTarget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthKiteReachedTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthKiteReachedTarget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -771,10 +681,8 @@ void Uskyfisher_bpc_C::AuthKiteReachedTarget()
 
 void Uskyfisher_bpc_C::AuthStopSkyfishing()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthStopSkyfishing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStopSkyfishing", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -785,10 +693,8 @@ void Uskyfisher_bpc_C::AuthStopSkyfishing()
 
 void Uskyfisher_bpc_C::AuthCreateKitePlane()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthCreateKitePlane");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthCreateKitePlane", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -802,10 +708,8 @@ void Uskyfisher_bpc_C::AuthCreateKitePlane()
 
 void Uskyfisher_bpc_C::Get2DPointFromVector(const struct FVector& InVector, struct FVector2D* OutPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "Get2DPointFromVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get2DPointFromVector", FnName));
 
 	Params::skyfisher_bpc_C_Get2DPointFromVector Parms{};
 
@@ -827,10 +731,8 @@ void Uskyfisher_bpc_C::Get2DPointFromVector(const struct FVector& InVector, stru
 
 void Uskyfisher_bpc_C::GetVectorFrom2DPoint(const struct FVector2D& InPoint, float InDistanceFromNearPlane, struct FVector* OutVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "GetVectorFrom2DPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVectorFrom2DPoint", FnName));
 
 	Params::skyfisher_bpc_C_GetVectorFrom2DPoint Parms{};
 
@@ -856,10 +758,8 @@ void Uskyfisher_bpc_C::GetVectorFrom2DPoint(const struct FVector2D& InPoint, flo
 
 void Uskyfisher_bpc_C::ClientGetPlaneBounds(float InDistanceFromNearPlane, float InMargin, struct FVector* OutUpperLeft, struct FVector* OutUpperRight, struct FVector* OutLowerLeft, struct FVector* OutLowerRight)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "ClientGetPlaneBounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientGetPlaneBounds", FnName));
 
 	Params::skyfisher_bpc_C_ClientGetPlaneBounds Parms{};
 
@@ -887,10 +787,8 @@ void Uskyfisher_bpc_C::ClientGetPlaneBounds(float InDistanceFromNearPlane, float
 
 void Uskyfisher_bpc_C::LocalCalcSkyfishingPlaneBounds()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "LocalCalcSkyfishingPlaneBounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LocalCalcSkyfishingPlaneBounds", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -904,10 +802,8 @@ void Uskyfisher_bpc_C::LocalCalcSkyfishingPlaneBounds()
 
 void Uskyfisher_bpc_C::AuthSetSkyfishingPlaneBounds(const struct FPlaneBounds& InSkyfishesPlaneBounds, const struct FPlaneBounds& InKitePlaneBounds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthSetSkyfishingPlaneBounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetSkyfishingPlaneBounds", FnName));
 
 	Params::skyfisher_bpc_C_AuthSetSkyfishingPlaneBounds Parms{};
 
@@ -926,10 +822,8 @@ void Uskyfisher_bpc_C::AuthSetSkyfishingPlaneBounds(const struct FPlaneBounds& I
 
 void Uskyfisher_bpc_C::LocalHandleInput(class FName InInputName, float InMagnitude)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "LocalHandleInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LocalHandleInput", FnName));
 
 	Params::skyfisher_bpc_C_LocalHandleInput Parms{};
 
@@ -948,10 +842,8 @@ void Uskyfisher_bpc_C::LocalHandleInput(class FName InInputName, float InMagnitu
 
 void Uskyfisher_bpc_C::GetFishVector(const struct FVector2D& InPoint, struct FVector* OutLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "GetFishVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFishVector", FnName));
 
 	Params::skyfisher_bpc_C_GetFishVector Parms{};
 
@@ -971,10 +863,8 @@ void Uskyfisher_bpc_C::GetFishVector(const struct FVector2D& InPoint, struct FVe
 
 void Uskyfisher_bpc_C::AuthSpawnSkyfish(bool IgnoreCloudCapacity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthSpawnSkyfish");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSpawnSkyfish", FnName));
 
 	Params::skyfisher_bpc_C_AuthSpawnSkyfish Parms{};
 
@@ -991,10 +881,8 @@ void Uskyfisher_bpc_C::AuthSpawnSkyfish(bool IgnoreCloudCapacity)
 
 void Uskyfisher_bpc_C::AuthSelectFish(class Askyfish_bp_C* InSkyfish)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthSelectFish");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSelectFish", FnName));
 
 	Params::skyfisher_bpc_C_AuthSelectFish Parms{};
 
@@ -1012,10 +900,8 @@ void Uskyfisher_bpc_C::AuthSelectFish(class Askyfish_bp_C* InSkyfish)
 
 void Uskyfisher_bpc_C::AuthCheckKiteAndBaitSelected(const struct Fkite_struct& InKiteStruct, const struct Fbait_struct& InBaitStruct)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthCheckKiteAndBaitSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthCheckKiteAndBaitSelected", FnName));
 
 	Params::skyfisher_bpc_C_AuthCheckKiteAndBaitSelected Parms{};
 
@@ -1033,10 +919,8 @@ void Uskyfisher_bpc_C::AuthCheckKiteAndBaitSelected(const struct Fkite_struct& I
 
 void Uskyfisher_bpc_C::AuthKillSkyfish(class Askyfish_bp_C* InSkyfish)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "AuthKillSkyfish");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthKillSkyfish", FnName));
 
 	Params::skyfisher_bpc_C_AuthKillSkyfish Parms{};
 
@@ -1054,10 +938,8 @@ void Uskyfisher_bpc_C::AuthKillSkyfish(class Askyfish_bp_C* InSkyfish)
 
 void Uskyfisher_bpc_C::CreateState(class UClass* ActivityNode, class UArchonActivityStateNode** OutputState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "CreateState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateState", FnName));
 
 	Params::skyfisher_bpc_C_CreateState Parms{};
 
@@ -1077,10 +959,8 @@ void Uskyfisher_bpc_C::CreateState(class UClass* ActivityNode, class UArchonActi
 
 void Uskyfisher_bpc_C::SetNextState(class UArchonActivityStateNode* NextState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_bpc_C", "SetNextState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNextState", FnName));
 
 	Params::skyfisher_bpc_C_SetNextState Parms{};
 

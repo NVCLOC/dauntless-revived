@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_CraftingItem_tooltip_bpw_C::ExecuteUbergraph_w_CraftingItem_tooltip_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_CraftingItem_tooltip_bpw_C", "ExecuteUbergraph_w_CraftingItem_tooltip_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_CraftingItem_tooltip_bpw_C", "ExecuteUbergraph_w_CraftingItem_tooltip_bpw", FuncInfo);
 
 	Params::w_CraftingItem_tooltip_bpw_C_ExecuteUbergraph_w_CraftingItem_tooltip_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_CraftingItem_tooltip_bpw_C::ExecuteUbergraph_w_CraftingItem_tooltip_bpw(
 
 void Uw_CraftingItem_tooltip_bpw_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_CraftingItem_tooltip_bpw_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_CraftingItem_tooltip_bpw_C::Refresh()
 
 void Uw_CraftingItem_tooltip_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_CraftingItem_tooltip_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_CraftingItem_tooltip_bpw_C::Construct()
 
 struct FSlateBrush Uw_CraftingItem_tooltip_bpw_C::GetBorderBackground()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_CraftingItem_tooltip_bpw_C", "GetBorderBackground");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBorderBackground", FnName));
 
 	Params::w_CraftingItem_tooltip_bpw_C_GetBorderBackground Parms{};
 

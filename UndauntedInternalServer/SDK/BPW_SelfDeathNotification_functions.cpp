@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 class FText UBPW_SelfDeathNotification_C::Get_ValueRemaining_Text()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_SelfDeathNotification_C", "Get_ValueRemaining_Text");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_ValueRemaining_Text", FnName));
 
 	Params::BPW_SelfDeathNotification_C_Get_ValueRemaining_Text Parms{};
 

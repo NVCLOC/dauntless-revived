@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "power_to_float_struct_structs.hpp"
-#include "behemoth_type_enum_structs.hpp"
+#include "tag_float_struct_structs.hpp"
 #include "behemoth_bodypart_type_structs.hpp"
 #include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
-#include "tag_float_struct_structs.hpp"
+#include "behemoth_type_enum_structs.hpp"
 #include "behemoth_states_enum_structs.hpp"
 #include "condition_requirement_type_structs.hpp"
+#include "power_to_float_struct_structs.hpp"
+#include "Engine_structs.hpp"
 #include "GameplayTags_structs.hpp"
 
 
@@ -28,14 +28,14 @@ SDK_NAMESPACE_START
 struct Fconditional_break_data final
 {
 public:
-	TArray<Ebehemoth_bodypart_type>               RequirePartTypes_3_71933D5C43DB919B7ECA5EBFFBED2093; // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<Ebehemoth_states_enum>                 RequireAnyOfTheseBehemothStates_21_E1D2E219491BDBB06DD2E68F20E2DF03; // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<Ebehemoth_bodypart_type>               RequirePartTypes_3_71933D5C43DB919B7ECA5EBFFBED2093; // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<Ebehemoth_states_enum>                 RequireAnyOfTheseBehemothStates_21_E1D2E219491BDBB06DD2E68F20E2DF03; // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         TimeFromStartOfFightThisPartCanBeObtained_15_FB0A98224DC86F5F4607A48B49BD9949; // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         RandomChance_17_125F9D3D445100AAC6B2F4BA80FDC579;  // 0x0024(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Ftag_float_struct>              AddToRandomChanceIfHuntTagsMatch_45_30BF33974961B385CA009AA7740B12DF; // 0x0028(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Ftag_float_struct>              AddToRandomChanceIfHuntTagsMatch_45_30BF33974961B385CA009AA7740B12DF; // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	Ebehemoth_type_enum                           RequireBehemothType_20_13FB1CD34509B94734E78297BD0C08C1; // 0x0038(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_39[0x7];                                       // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FQuestRequirement>              PlayerQuestRequirements_28_3C9F1F214422D5A103B914945B5B2009; // 0x0040(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FQuestRequirement>              PlayerQuestRequirements_28_3C9F1F214422D5A103B914945B5B2009; // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	Econdition_requirement_type                   QuestRequirementType_44_29EB22D74DCF9AB9640878A744878CD2; // 0x0050(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FDataTableRowHandle                    Reward_41_30C6B35941F2A5D18BC18CAF587894E3;        // 0x0058(0x0010)(Edit, BlueprintVisible, NoDestructor)
@@ -46,8 +46,8 @@ public:
 	struct FGameplayTagContainer                  RequireBehemothMetaTags_55_D0BBEE9345A6397273FA37A7EC8ECFF6; // 0x0078(0x0020)(Edit, BlueprintVisible)
 	Econdition_requirement_type                   RequireMetaTagsType_60_6792C4134B56BC79FE598BBEC3E9F65F; // 0x0098(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_99[0x7];                                       // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FDataTableRowHandle>            RequireItems_70_6AE0E30D4ED1826E1B6D7CA1AF6FD27D;  // 0x00A0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FDataTableRowHandle>            ExcludeItems_72_F654E800445AA317E0B946AA983DEE13;  // 0x00B0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FDataTableRowHandle>            RequireItems_70_6AE0E30D4ED1826E1B6D7CA1AF6FD27D;  // 0x00A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FDataTableRowHandle>            ExcludeItems_72_F654E800445AA317E0B946AA983DEE13;  // 0x00B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         DropLimitPerBehemoth_78_2CE191134838EB2B205ED196753C27BC; // 0x00C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         MinThreatLevel_82_A20CF1D044C74977C4B78EA565FA622F; // 0x00C4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };

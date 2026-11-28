@@ -19,15 +19,13 @@ SDK_NAMESPACE_START
 // Function ai_group_rule_obj.ai_group_rule_obj_C.EvaluateRule
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const struct Fai_agent_group&           AgentGroup                                             (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+// const struct Fai_agent_group&           AgentGroup                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // class Uai_coordination_manager_bpc_C*   AiManager                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_group_rule_obj_C::EvaluateRule(const struct Fai_agent_group& AgentGroup, class Uai_coordination_manager_bpc_C* AiManager)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_group_rule_obj_C", "EvaluateRule");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateRule", FnName));
 
 	Params::ai_group_rule_obj_C_EvaluateRule Parms{};
 

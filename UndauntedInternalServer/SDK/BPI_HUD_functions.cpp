@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IBPI_HUD_C::Show_HUD(bool Game_Input)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Show HUD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Show HUD", FnName));
 
 	Params::BPI_HUD_C_Show_HUD Parms{};
 
@@ -41,10 +39,8 @@ void IBPI_HUD_C::Show_HUD(bool Game_Input)
 
 void IBPI_HUD_C::Hide_HUD()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Hide HUD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Hide HUD", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void IBPI_HUD_C::Hide_HUD()
 
 void IBPI_HUD_C::Restore_Game_Input()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Restore Game Input");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Restore Game Input", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void IBPI_HUD_C::Restore_Game_Input()
 
 void IBPI_HUD_C::Show_Store(const class FString& Path, const class FString& Source, bool ReturntoGameplay_OnClose, const class FString& SourceItem, const class FString& PlatAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Show Store");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Show Store", FnName));
 
 	Params::BPI_HUD_C_Show_Store Parms{};
 
@@ -97,10 +89,8 @@ void IBPI_HUD_C::Show_Store(const class FString& Path, const class FString& Sour
 
 void IBPI_HUD_C::Player_HUD_Ready()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Player HUD Ready");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Player HUD Ready", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void IBPI_HUD_C::Player_HUD_Ready()
 
 void IBPI_HUD_C::Show_Mission_Timer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Show Mission Timer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Show Mission Timer", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void IBPI_HUD_C::Show_Mission_Timer()
 
 void IBPI_HUD_C::Hide_Mission_Timer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Hide Mission Timer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Hide Mission Timer", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void IBPI_HUD_C::Hide_Mission_Timer()
 
 void IBPI_HUD_C::HideStore()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "HideStore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"HideStore", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -153,10 +137,8 @@ void IBPI_HUD_C::HideStore()
 
 void IBPI_HUD_C::UpdateBoosts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "UpdateBoosts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateBoosts", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -167,10 +149,8 @@ void IBPI_HUD_C::UpdateBoosts()
 
 void IBPI_HUD_C::Progression_Award_Finished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Progression Award Finished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Progression Award Finished", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -179,15 +159,13 @@ void IBPI_HUD_C::Progression_Award_Finished()
 // Function BPI_HUD.BPI_HUD_C.Progression Awarded
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fprogression_award>&Grants                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fprogression_award>&Grants                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UCanvasPanel*                     ContainerWidget                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void IBPI_HUD_C::Progression_Awarded(const TArray<struct Fprogression_award>& Grants, class UCanvasPanel* ContainerWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Progression Awarded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Progression Awarded", FnName));
 
 	Params::BPI_HUD_C_Progression_Awarded Parms{};
 
@@ -206,10 +184,8 @@ void IBPI_HUD_C::Progression_Awarded(const TArray<struct Fprogression_award>& Gr
 
 void IBPI_HUD_C::Try_Chat_Input(bool FromGameplay, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Try Chat Input");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Try Chat Input", FnName));
 
 	Params::BPI_HUD_C_Try_Chat_Input Parms{};
 
@@ -229,10 +205,8 @@ void IBPI_HUD_C::Try_Chat_Input(bool FromGameplay, bool* Success)
 
 void IBPI_HUD_C::GetPaperdollScene(class UActorComponent** PaperDollScene)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "GetPaperdollScene");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPaperdollScene", FnName));
 
 	Params::BPI_HUD_C_GetPaperdollScene Parms{};
 
@@ -248,10 +222,8 @@ void IBPI_HUD_C::GetPaperdollScene(class UActorComponent** PaperDollScene)
 
 void IBPI_HUD_C::UpdatePlayerHUDDetails()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "UpdatePlayerHUDDetails");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdatePlayerHUDDetails", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -264,10 +236,8 @@ void IBPI_HUD_C::UpdatePlayerHUDDetails()
 
 void IBPI_HUD_C::QuickSlotUseFailed(ELoadoutQuickItemSlot QuickslotIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "QuickSlotUseFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"QuickSlotUseFailed", FnName));
 
 	Params::BPI_HUD_C_QuickSlotUseFailed Parms{};
 
@@ -284,10 +254,8 @@ void IBPI_HUD_C::QuickSlotUseFailed(ELoadoutQuickItemSlot QuickslotIndex)
 
 void IBPI_HUD_C::AddGamemodeNotification(const struct Fgamemode_notify_data& GamemodeNotifyData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "AddGamemodeNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddGamemodeNotification", FnName));
 
 	Params::BPI_HUD_C_AddGamemodeNotification Parms{};
 
@@ -304,10 +272,8 @@ void IBPI_HUD_C::AddGamemodeNotification(const struct Fgamemode_notify_data& Gam
 
 void IBPI_HUD_C::AddCustomItemNotification(const struct Fpickup_notification_item_number_struct& ItemData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "AddCustomItemNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddCustomItemNotification", FnName));
 
 	Params::BPI_HUD_C_AddCustomItemNotification Parms{};
 
@@ -324,10 +290,8 @@ void IBPI_HUD_C::AddCustomItemNotification(const struct Fpickup_notification_ite
 
 void IBPI_HUD_C::AddTutorialPopup(class UWidget* Tutorial)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "AddTutorialPopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddTutorialPopup", FnName));
 
 	Params::BPI_HUD_C_AddTutorialPopup Parms{};
 
@@ -342,10 +306,8 @@ void IBPI_HUD_C::AddTutorialPopup(class UWidget* Tutorial)
 
 void IBPI_HUD_C::QuestTrackerNext()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "QuestTrackerNext");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"QuestTrackerNext", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -356,10 +318,8 @@ void IBPI_HUD_C::QuestTrackerNext()
 
 void IBPI_HUD_C::QuestTrackerPrevious()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "QuestTrackerPrevious");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"QuestTrackerPrevious", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -372,10 +332,8 @@ void IBPI_HUD_C::QuestTrackerPrevious()
 
 void IBPI_HUD_C::GetHUDVisibility(ESlateVisibility* Visibility)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "GetHUDVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetHUDVisibility", FnName));
 
 	Params::BPI_HUD_C_GetHUDVisibility Parms{};
 
@@ -391,10 +349,8 @@ void IBPI_HUD_C::GetHUDVisibility(ESlateVisibility* Visibility)
 
 void IBPI_HUD_C::Trigger_MOTD()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Trigger MOTD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Trigger MOTD", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -407,10 +363,8 @@ void IBPI_HUD_C::Trigger_MOTD()
 
 void IBPI_HUD_C::Close_Chat_Window(bool bOnlyIfNotFocusable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_HUD_C", "Close Chat Window");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Close Chat Window", FnName));
 
 	Params::BPI_HUD_C_Close_Chat_Window Parms{};
 

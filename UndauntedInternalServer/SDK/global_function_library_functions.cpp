@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Uglobal_function_library_C::Get_Global_Event_Dispatcher(class UObject* World_Context_Object, class UObject* __WorldContext, class Uglobal_event_dispatcher_C** Global_Event_Dispatcher)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("global_function_library_C", "Get Global Event Dispatcher");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "global_function_library_C", "Get Global Event Dispatcher", FuncInfo);
 
 	Params::global_function_library_C_Get_Global_Event_Dispatcher Parms{};
 
@@ -51,10 +49,8 @@ void Uglobal_function_library_C::Get_Global_Event_Dispatcher(class UObject* Worl
 
 void Uglobal_function_library_C::Get_Global_Loading_Dispatcher(class UObject* WorldContextObject, class UObject* __WorldContext, class Uglobal_loading_dispatcher_C** Return_Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("global_function_library_C", "Get Global Loading Dispatcher");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "global_function_library_C", "Get Global Loading Dispatcher", FuncInfo);
 
 	Params::global_function_library_C_Get_Global_Loading_Dispatcher Parms{};
 
@@ -71,16 +67,14 @@ void Uglobal_function_library_C::Get_Global_Loading_Dispatcher(class UObject* Wo
 // Function global_function_library.global_function_library_C.PickWeightedIndex
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fweight_amount_pair>&     WeightedAmounts                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fweight_amount_pair>&     WeightedAmounts                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32*                                  ChosenIndex                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uglobal_function_library_C::PickWeightedIndex(TArray<struct Fweight_amount_pair>& WeightedAmounts, class UObject* __WorldContext, int32* ChosenIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("global_function_library_C", "PickWeightedIndex");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "global_function_library_C", "PickWeightedIndex", FuncInfo);
 
 	Params::global_function_library_C_PickWeightedIndex Parms{};
 
@@ -97,7 +91,7 @@ void Uglobal_function_library_C::PickWeightedIndex(TArray<struct Fweight_amount_
 
 
 // Function global_function_library.global_function_library_C.Get Nearest Actor Of Class
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           Source                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UClass*                           SearchClass                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -108,10 +102,8 @@ void Uglobal_function_library_C::PickWeightedIndex(TArray<struct Fweight_amount_
 
 void Uglobal_function_library_C::Get_Nearest_Actor_Of_Class(class AActor* Source, class UClass* SearchClass, class UObject* __WorldContext, class AActor** NearestTarget, float* Distance, bool* Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("global_function_library_C", "Get Nearest Actor Of Class");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "global_function_library_C", "Get Nearest Actor Of Class", FuncInfo);
 
 	Params::global_function_library_C_Get_Nearest_Actor_Of_Class Parms{};
 
@@ -140,10 +132,8 @@ void Uglobal_function_library_C::Get_Nearest_Actor_Of_Class(class AActor* Source
 
 void Uglobal_function_library_C::GetGlobalModifierActor(class UObject* __WorldContext, class APawn** GlobalModifierActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("global_function_library_C", "GetGlobalModifierActor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "global_function_library_C", "GetGlobalModifierActor", FuncInfo);
 
 	Params::global_function_library_C_GetGlobalModifierActor Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Agatherable_item_seasonal_base_bp_C::ExecuteUbergraph_gatherable_item_seasonal_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "ExecuteUbergraph_gatherable_item_seasonal_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "gatherable_item_seasonal_base_bp_C", "ExecuteUbergraph_gatherable_item_seasonal_base_bp", FuncInfo);
 
 	Params::gatherable_item_seasonal_base_bp_C_ExecuteUbergraph_gatherable_item_seasonal_base_bp Parms{};
 
@@ -43,10 +41,8 @@ void Agatherable_item_seasonal_base_bp_C::ExecuteUbergraph_gatherable_item_seaso
 
 void Agatherable_item_seasonal_base_bp_C::GiveGatherableRewards(class AArchonPlayerController* PlayerController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "GiveGatherableRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GiveGatherableRewards", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_GiveGatherableRewards Parms{};
 
@@ -63,10 +59,8 @@ void Agatherable_item_seasonal_base_bp_C::GiveGatherableRewards(class AArchonPla
 
 void Agatherable_item_seasonal_base_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnUserCompletedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCompletedInteraction", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnUserCompletedInteraction Parms{};
 
@@ -81,10 +75,8 @@ void Agatherable_item_seasonal_base_bp_C::OnUserCompletedInteraction(class UArch
 
 void Agatherable_item_seasonal_base_bp_C::LoadAndApplySeasonAssets()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "LoadAndApplySeasonAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadAndApplySeasonAssets", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Agatherable_item_seasonal_base_bp_C::LoadAndApplySeasonAssets()
 
 void Agatherable_item_seasonal_base_bp_C::UpdateGatherableVisibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "UpdateGatherableVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateGatherableVisibility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void Agatherable_item_seasonal_base_bp_C::UpdateGatherableVisibility()
 
 void Agatherable_item_seasonal_base_bp_C::OnMeshSwap()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnMeshSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMeshSwap", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Agatherable_item_seasonal_base_bp_C::OnMeshSwap()
 
 void Agatherable_item_seasonal_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void Agatherable_item_seasonal_base_bp_C::ReceiveBeginPlay()
 
 void Agatherable_item_seasonal_base_bp_C::OnLoaded_F78F643A4EED1B6630FCBB9973C3C1F9(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnLoaded_F78F643A4EED1B6630FCBB9973C3C1F9");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_F78F643A4EED1B6630FCBB9973C3C1F9", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnLoaded_F78F643A4EED1B6630FCBB9973C3C1F9 Parms{};
 
@@ -159,10 +143,8 @@ void Agatherable_item_seasonal_base_bp_C::OnLoaded_F78F643A4EED1B6630FCBB9973C3C
 
 void Agatherable_item_seasonal_base_bp_C::OnLoaded_4566E972485EE4C27564DC9931D351DE(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnLoaded_4566E972485EE4C27564DC9931D351DE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_4566E972485EE4C27564DC9931D351DE", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnLoaded_4566E972485EE4C27564DC9931D351DE Parms{};
 
@@ -179,10 +161,8 @@ void Agatherable_item_seasonal_base_bp_C::OnLoaded_4566E972485EE4C27564DC9931D35
 
 void Agatherable_item_seasonal_base_bp_C::OnLoaded_1563F5C84E5B34A211440C9F9926C903(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnLoaded_1563F5C84E5B34A211440C9F9926C903");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_1563F5C84E5B34A211440C9F9926C903", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnLoaded_1563F5C84E5B34A211440C9F9926C903 Parms{};
 
@@ -199,10 +179,8 @@ void Agatherable_item_seasonal_base_bp_C::OnLoaded_1563F5C84E5B34A211440C9F9926C
 
 void Agatherable_item_seasonal_base_bp_C::OnLoaded_EF2D440F4209FDE350EB34BEE39A98BE(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnLoaded_EF2D440F4209FDE350EB34BEE39A98BE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_EF2D440F4209FDE350EB34BEE39A98BE", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnLoaded_EF2D440F4209FDE350EB34BEE39A98BE Parms{};
 
@@ -219,10 +197,8 @@ void Agatherable_item_seasonal_base_bp_C::OnLoaded_EF2D440F4209FDE350EB34BEE39A9
 
 void Agatherable_item_seasonal_base_bp_C::OnLoaded_ECD0D09743BF7286E325B2B014B8DEC5(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnLoaded_ECD0D09743BF7286E325B2B014B8DEC5");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_ECD0D09743BF7286E325B2B014B8DEC5", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnLoaded_ECD0D09743BF7286E325B2B014B8DEC5 Parms{};
 
@@ -239,10 +215,8 @@ void Agatherable_item_seasonal_base_bp_C::OnLoaded_ECD0D09743BF7286E325B2B014B8D
 
 void Agatherable_item_seasonal_base_bp_C::OnLoaded_2446B09A4674AF025A5E1BB678C9092F(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnLoaded_2446B09A4674AF025A5E1BB678C9092F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_2446B09A4674AF025A5E1BB678C9092F", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnLoaded_2446B09A4674AF025A5E1BB678C9092F Parms{};
 
@@ -259,10 +233,8 @@ void Agatherable_item_seasonal_base_bp_C::OnLoaded_2446B09A4674AF025A5E1BB678C90
 
 void Agatherable_item_seasonal_base_bp_C::OnLoaded_66B8B5B047B5FA1486141FB80670ED8E(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnLoaded_66B8B5B047B5FA1486141FB80670ED8E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_66B8B5B047B5FA1486141FB80670ED8E", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnLoaded_66B8B5B047B5FA1486141FB80670ED8E Parms{};
 
@@ -279,10 +251,8 @@ void Agatherable_item_seasonal_base_bp_C::OnLoaded_66B8B5B047B5FA1486141FB80670E
 
 void Agatherable_item_seasonal_base_bp_C::OnLoaded_312386E04D3F9D1F0E77EC9D4ABC3C0D(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnLoaded_312386E04D3F9D1F0E77EC9D4ABC3C0D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_312386E04D3F9D1F0E77EC9D4ABC3C0D", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnLoaded_312386E04D3F9D1F0E77EC9D4ABC3C0D Parms{};
 
@@ -299,10 +269,8 @@ void Agatherable_item_seasonal_base_bp_C::OnLoaded_312386E04D3F9D1F0E77EC9D4ABC3
 
 void Agatherable_item_seasonal_base_bp_C::OnLoaded_0E4F43A34E474D267C19BF9B1245350E(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnLoaded_0E4F43A34E474D267C19BF9B1245350E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_0E4F43A34E474D267C19BF9B1245350E", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnLoaded_0E4F43A34E474D267C19BF9B1245350E Parms{};
 
@@ -319,10 +287,8 @@ void Agatherable_item_seasonal_base_bp_C::OnLoaded_0E4F43A34E474D267C19BF9B12453
 
 void Agatherable_item_seasonal_base_bp_C::OnLoaded_DE3BFE3440300541038CFAA6193E715D(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnLoaded_DE3BFE3440300541038CFAA6193E715D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_DE3BFE3440300541038CFAA6193E715D", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_OnLoaded_DE3BFE3440300541038CFAA6193E715D Parms{};
 
@@ -337,10 +303,8 @@ void Agatherable_item_seasonal_base_bp_C::OnLoaded_DE3BFE3440300541038CFAA6193E7
 
 void Agatherable_item_seasonal_base_bp_C::Timeline_0__DeactivateParticle__EventFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "Timeline_0__DeactivateParticle__EventFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__DeactivateParticle__EventFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -351,10 +315,8 @@ void Agatherable_item_seasonal_base_bp_C::Timeline_0__DeactivateParticle__EventF
 
 void Agatherable_item_seasonal_base_bp_C::Timeline_0__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -365,10 +327,8 @@ void Agatherable_item_seasonal_base_bp_C::Timeline_0__UpdateFunc()
 
 void Agatherable_item_seasonal_base_bp_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "Timeline_0__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -379,10 +339,8 @@ void Agatherable_item_seasonal_base_bp_C::Timeline_0__FinishedFunc()
 
 void Agatherable_item_seasonal_base_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -396,10 +354,8 @@ void Agatherable_item_seasonal_base_bp_C::UserConstructionScript()
 
 void Agatherable_item_seasonal_base_bp_C::CanUserStartInteraction_(class UArchonInteractionUserComponent* User, bool* CanUse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "CanUserStartInteraction ");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanUserStartInteraction ", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_CanUserStartInteraction_ Parms{};
 
@@ -420,10 +376,8 @@ void Agatherable_item_seasonal_base_bp_C::CanUserStartInteraction_(class UArchon
 
 bool Agatherable_item_seasonal_base_bp_C::SetGatherableVisible(bool IsVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "SetGatherableVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGatherableVisible", FnName));
 
 	Params::gatherable_item_seasonal_base_bp_C_SetGatherableVisible Parms{};
 
@@ -440,10 +394,8 @@ bool Agatherable_item_seasonal_base_bp_C::SetGatherableVisible(bool IsVisible)
 
 void Agatherable_item_seasonal_base_bp_C::OnRep_ReplicatedSeasonId()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_seasonal_base_bp_C", "OnRep_ReplicatedSeasonId");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_ReplicatedSeasonId", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass mainmenu_nested_menu_bpw.mainmenu_nested_menu_bpw_C
-// 0x0000 (0x03E8 - 0x03E8)
+// 0x0000 (0x03E0 - 0x03E0)
 class Umainmenu_nested_menu_bpw_C final : public UNestedMenuWidget
 {
 public:

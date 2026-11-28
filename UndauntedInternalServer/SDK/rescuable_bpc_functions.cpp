@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Urescuable_bpc_C::ExecuteUbergraph_rescuable_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescuable_bpc_C", "ExecuteUbergraph_rescuable_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "rescuable_bpc_C", "ExecuteUbergraph_rescuable_bpc", FuncInfo);
 
 	Params::rescuable_bpc_C_ExecuteUbergraph_rescuable_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Urescuable_bpc_C::ExecuteUbergraph_rescuable_bpc(int32 EntryPoint)
 
 void Urescuable_bpc_C::DelayedTrySetupBuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescuable_bpc_C", "DelayedTrySetupBuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DelayedTrySetupBuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Urescuable_bpc_C::DelayedTrySetupBuff()
 
 void Urescuable_bpc_C::AuthSetupRescueBuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescuable_bpc_C", "AuthSetupRescueBuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetupRescueBuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Urescuable_bpc_C::AuthSetupRescueBuff()
 
 void Urescuable_bpc_C::LocalPlayerTryRescue(bool* LocalClientSucceeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescuable_bpc_C", "LocalPlayerTryRescue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LocalPlayerTryRescue", FnName));
 
 	Params::rescuable_bpc_C_LocalPlayerTryRescue Parms{};
 
@@ -92,10 +84,8 @@ void Urescuable_bpc_C::LocalPlayerTryRescue(bool* LocalClientSucceeded)
 
 void Urescuable_bpc_C::IsSelfReviveReady(bool* SelfReviveReady)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescuable_bpc_C", "IsSelfReviveReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsSelfReviveReady", FnName));
 
 	Params::rescuable_bpc_C_IsSelfReviveReady Parms{};
 
@@ -113,10 +103,8 @@ void Urescuable_bpc_C::IsSelfReviveReady(bool* SelfReviveReady)
 
 void Urescuable_bpc_C::GetPawnOwner(class APawn** PawnOwner) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescuable_bpc_C", "GetPawnOwner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPawnOwner", FnName));
 
 	Params::rescuable_bpc_C_GetPawnOwner Parms{};
 

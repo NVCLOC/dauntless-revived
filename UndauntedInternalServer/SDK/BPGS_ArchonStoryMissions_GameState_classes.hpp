@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPGS_ArchonStoryMissions_GameState.BPGS_ArchonStoryMissions_GameState_C
-// 0x0000 (0x04E8 - 0x04E8)
+// 0x0000 (0x04D8 - 0x04D8)
 class ABPGS_ArchonStoryMissions_GameState_C final : public ABPGS_ArchonExploration_GameState_C
 {
 public:

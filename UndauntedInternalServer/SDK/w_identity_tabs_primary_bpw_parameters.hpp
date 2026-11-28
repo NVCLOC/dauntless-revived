@@ -40,15 +40,14 @@ public:
 };
 DUMPER7_ASSERTS_w_identity_tabs_primary_bpw_C_ExecuteUbergraph_w_identity_tabs_primary_bpw;
 
-// Function w_identity_tabs_primary_bpw.w_identity_tabs_primary_bpw_C.UpdateButtonHints
-// 0x0050 (0x0050 - 0x0000)
-struct w_identity_tabs_primary_bpw_C_UpdateButtonHints final
+// Function w_identity_tabs_primary_bpw.w_identity_tabs_primary_bpw_C.OnLoaded_A058EA6248D678A919D5DF9156175CC4
+// 0x0008 (0x0008 - 0x0000)
+struct w_identity_tabs_primary_bpw_C_OnLoaded_A058EA6248D678A919D5DF9156175CC4 final
 {
 public:
-	TSoftObjectPtr<class UTexture2D>              PreviousButton;                                    // 0x0000(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-	TSoftObjectPtr<class UTexture2D>              NextButton;                                        // 0x0028(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_w_identity_tabs_primary_bpw_C_UpdateButtonHints;
+DUMPER7_ASSERTS_w_identity_tabs_primary_bpw_C_OnLoaded_A058EA6248D678A919D5DF9156175CC4;
 
 // Function w_identity_tabs_primary_bpw.w_identity_tabs_primary_bpw_C.OnLoaded_A058EA6248D678A919D5DF91BDA68EC4
 // 0x0008 (0x0008 - 0x0000)
@@ -59,14 +58,15 @@ public:
 };
 DUMPER7_ASSERTS_w_identity_tabs_primary_bpw_C_OnLoaded_A058EA6248D678A919D5DF91BDA68EC4;
 
-// Function w_identity_tabs_primary_bpw.w_identity_tabs_primary_bpw_C.OnLoaded_A058EA6248D678A919D5DF9156175CC4
-// 0x0008 (0x0008 - 0x0000)
-struct w_identity_tabs_primary_bpw_C_OnLoaded_A058EA6248D678A919D5DF9156175CC4 final
+// Function w_identity_tabs_primary_bpw.w_identity_tabs_primary_bpw_C.UpdateButtonHints
+// 0x0050 (0x0050 - 0x0000)
+struct w_identity_tabs_primary_bpw_C_UpdateButtonHints final
 {
 public:
-	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TSoftObjectPtr<class UTexture2D>              PreviousButton;                                    // 0x0000(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+	TSoftObjectPtr<class UTexture2D>              NextButton;                                        // 0x0028(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_w_identity_tabs_primary_bpw_C_OnLoaded_A058EA6248D678A919D5DF9156175CC4;
+DUMPER7_ASSERTS_w_identity_tabs_primary_bpw_C_UpdateButtonHints;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

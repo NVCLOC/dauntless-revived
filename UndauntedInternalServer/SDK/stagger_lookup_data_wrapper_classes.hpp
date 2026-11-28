@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 class Ustagger_lookup_data_wrapper_C final : public Ubase_lookup_data_wrapper_C
 {
 public:
-	struct Fstagger_lookup_table_entry            StaggerData;                                       // 0x0028(0x0020)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	struct Fstagger_lookup_table_entry            StaggerData;                                       // 0x0028(0x0020)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

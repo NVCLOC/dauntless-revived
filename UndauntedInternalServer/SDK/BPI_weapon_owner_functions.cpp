@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IBPI_weapon_owner_C::GetOwnedWeapon(class AArchonWeapon** Weapon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_weapon_owner_C", "GetOwnedWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetOwnedWeapon", FnName));
 
 	Params::BPI_weapon_owner_C_GetOwnedWeapon Parms{};
 
@@ -45,10 +43,8 @@ void IBPI_weapon_owner_C::GetOwnedWeapon(class AArchonWeapon** Weapon)
 
 void IBPI_weapon_owner_C::GetDPAttachState(Edp_weapon_attach_states_enum* AttachState, Edp_weapon_attach_states_enum* OverrideAttachState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_weapon_owner_C", "GetDPAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDPAttachState", FnName));
 
 	Params::BPI_weapon_owner_C_GetDPAttachState Parms{};
 
@@ -71,10 +67,8 @@ void IBPI_weapon_owner_C::GetDPAttachState(Edp_weapon_attach_states_enum* Attach
 
 void IBPI_weapon_owner_C::SetDPAttachState(Edp_weapon_attach_states_enum AttachState, Edp_weapon_attach_states_enum OverrideAttachState, bool OverrideOnly)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_weapon_owner_C", "SetDPAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetDPAttachState", FnName));
 
 	Params::BPI_weapon_owner_C_SetDPAttachState Parms{};
 

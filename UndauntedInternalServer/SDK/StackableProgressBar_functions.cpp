@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UStackableProgressBar_C::ExecuteUbergraph_StackableProgressBar(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("StackableProgressBar_C", "ExecuteUbergraph_StackableProgressBar");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "StackableProgressBar_C", "ExecuteUbergraph_StackableProgressBar", FuncInfo);
 
 	Params::StackableProgressBar_C_ExecuteUbergraph_StackableProgressBar Parms{};
 
@@ -41,10 +39,8 @@ void UStackableProgressBar_C::ExecuteUbergraph_StackableProgressBar(int32 EntryP
 
 void UStackableProgressBar_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("StackableProgressBar_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void UStackableProgressBar_C::Construct()
 
 void UStackableProgressBar_C::UpdateBar(float UpdatedFill)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("StackableProgressBar_C", "UpdateBar");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBar", FnName));
 
 	Params::StackableProgressBar_C_UpdateBar Parms{};
 

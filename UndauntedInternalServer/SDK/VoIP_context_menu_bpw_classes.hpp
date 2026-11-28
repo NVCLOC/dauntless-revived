@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass VoIP_context_menu_bpw.voip_context_menu_bpw_C
-// 0x0008 (0x04C0 - 0x04B8)
+// 0x0008 (0x04B8 - 0x04B0)
 class Uvoip_context_menu_bpw_C final : public UVoIPContextMenuWidget
 {
 public:
-	class UImage*                                 ImageColorIndicator;                               // 0x04B8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UImage*                                 ImageColorIndicator;                               // 0x04B0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_glider_camera_bpc_C::ExecuteUbergraph_player_glider_camera_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glider_camera_bpc_C", "ExecuteUbergraph_player_glider_camera_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_glider_camera_bpc_C", "ExecuteUbergraph_player_glider_camera_bpc", FuncInfo);
 
 	Params::player_glider_camera_bpc_C_ExecuteUbergraph_player_glider_camera_bpc Parms{};
 
@@ -44,10 +42,8 @@ void Uplayer_glider_camera_bpc_C::ExecuteUbergraph_player_glider_camera_bpc(int3
 
 void Uplayer_glider_camera_bpc_C::OnGlidingStateChanged(EArchonGlidingState CurrentGlidingState, EArchonGlidingState PreviousGlidingState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glider_camera_bpc_C", "OnGlidingStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGlidingStateChanged", FnName));
 
 	Params::player_glider_camera_bpc_C_OnGlidingStateChanged Parms{};
 
@@ -63,10 +59,8 @@ void Uplayer_glider_camera_bpc_C::OnGlidingStateChanged(EArchonGlidingState Curr
 
 void Uplayer_glider_camera_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glider_camera_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -79,10 +73,8 @@ void Uplayer_glider_camera_bpc_C::ReceiveBeginPlay()
 
 void Uplayer_glider_camera_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glider_camera_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::player_glider_camera_bpc_C_ReceiveTick Parms{};
 
@@ -100,10 +92,8 @@ void Uplayer_glider_camera_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uplayer_glider_camera_bpc_C::ClampCamera(float PitchAngle, float YawAngle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glider_camera_bpc_C", "ClampCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClampCamera", FnName));
 
 	Params::player_glider_camera_bpc_C_ClampCamera Parms{};
 
@@ -126,10 +116,8 @@ void Uplayer_glider_camera_bpc_C::ClampCamera(float PitchAngle, float YawAngle)
 
 void Uplayer_glider_camera_bpc_C::GetCameraVariables(float* Distance, struct FVector* TargetOffset, float* FOV, struct FVector* Offset, float* TimeConstant, float* LagSpeed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glider_camera_bpc_C", "GetCameraVariables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCameraVariables", FnName));
 
 	Params::player_glider_camera_bpc_C_GetCameraVariables Parms{};
 
@@ -160,10 +148,8 @@ void Uplayer_glider_camera_bpc_C::GetCameraVariables(float* Distance, struct FVe
 
 void Uplayer_glider_camera_bpc_C::InitializeVariables()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_glider_camera_bpc_C", "InitializeVariables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeVariables", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

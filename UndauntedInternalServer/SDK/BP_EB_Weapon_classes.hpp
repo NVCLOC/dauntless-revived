@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Struct_ElementToAKEvent_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
+#include "Archon_structs.hpp"
 #include "EBAttackType_structs.hpp"
+#include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "BP_BaseArchonWeapon_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "Struct_ElementToAKEvent_structs.hpp"
+#include "BP_BaseArchonWeapon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -52,9 +52,9 @@ public:
 	float                                         Super_Weapon_Scale_Factor;                         // 0x105C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Base_Weapon_Scale_Factor;                          // 0x1060(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1064[0x4];                                     // 0x1064(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FStruct_ElementToAKEvent>       PersistentSound;                                   // 0x1068(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToAKEvent>       PersistentSound;                                   // 0x1068(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct FWeaponPowerTableData                  WeaponPowerTableData;                              // 0x1078(0x01C8)(Edit, BlueprintVisible, DisableEditOnInstance)
-	TArray<struct FStruct_ElementToAKEvent>       StartSound;                                        // 0x1240(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToAKEvent>       StartSound;                                        // 0x1240(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TMulticastInlineDelegate<void()>              OnRepeatingElement;                                // 0x1250(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	float                                         RepeatingElementsStaminaCost;                      // 0x1260(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          SwordchargeReady;                                  // 0x1264(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
@@ -72,7 +72,7 @@ public:
 	TMulticastInlineDelegate<void(int32 NumCharges)> SwordchargeChange;                              // 0x1290(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	float                                         PreviousFillPercent;                               // 0x12A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_12A4[0x4];                                     // 0x12A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<EArchonElementType, class UParticleSystem*> ElementToSuperParticle;                         // 0x12A8(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<EArchonElementType, class UParticleSystem*> ElementToSuperParticle;                         // 0x12A8(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          AoEEmpowered;                                      // 0x12F8(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          ProjectileEmpowered;                               // 0x12F9(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_12FA[0x6];                                     // 0x12FA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
@@ -98,7 +98,7 @@ public:
 	void BP_HandleEquipForGameplay();
 	void InitializeHUDWidget(class UUserWidget* Widget);
 	void FullMeterAudio_Multi();
-	void EnableSuperModeEffects(bool enable);
+	void EnableSuperModeEffects(bool Enable);
 	void TutorialChargeSpecial();
 	void BndEvt__weapon_meter_bpc_K2Node_ComponentBoundEvent_0_MeterMaxed__DelegateSignature();
 	void OnComboStarted();

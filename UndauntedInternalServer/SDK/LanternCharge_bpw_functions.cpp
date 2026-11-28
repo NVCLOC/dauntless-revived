@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ULanternCharge_bpw_C::ExecuteUbergraph_LanternCharge_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LanternCharge_bpw_C", "ExecuteUbergraph_LanternCharge_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "LanternCharge_bpw_C", "ExecuteUbergraph_LanternCharge_bpw", FuncInfo);
 
 	Params::LanternCharge_bpw_C_ExecuteUbergraph_LanternCharge_bpw Parms{};
 
@@ -41,10 +39,8 @@ void ULanternCharge_bpw_C::ExecuteUbergraph_LanternCharge_bpw(int32 EntryPoint)
 
 void ULanternCharge_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LanternCharge_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void ULanternCharge_bpw_C::Construct()
 
 float ULanternCharge_bpw_C::GetPrimaryLanternCharge()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LanternCharge_bpw_C", "GetPrimaryLanternCharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPrimaryLanternCharge", FnName));
 
 	Params::LanternCharge_bpw_C_GetPrimaryLanternCharge Parms{};
 
@@ -77,10 +71,8 @@ float ULanternCharge_bpw_C::GetPrimaryLanternCharge()
 
 float ULanternCharge_bpw_C::GetSecondaryLanternCharge()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LanternCharge_bpw_C", "GetSecondaryLanternCharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSecondaryLanternCharge", FnName));
 
 	Params::LanternCharge_bpw_C_GetSecondaryLanternCharge Parms{};
 
@@ -97,10 +89,8 @@ float ULanternCharge_bpw_C::GetSecondaryLanternCharge()
 
 int32 ULanternCharge_bpw_C::GetSecondaryLanternCount()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LanternCharge_bpw_C", "GetSecondaryLanternCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSecondaryLanternCount", FnName));
 
 	Params::LanternCharge_bpw_C_GetSecondaryLanternCount Parms{};
 
@@ -115,10 +105,8 @@ int32 ULanternCharge_bpw_C::GetSecondaryLanternCount()
 
 void ULanternCharge_bpw_C::OnNewLanternEquipped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LanternCharge_bpw_C", "OnNewLanternEquipped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNewLanternEquipped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

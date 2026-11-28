@@ -5,7 +5,7 @@
 #include <cwctype>
 #include <cstring>
 #include <map>
-#include "NoPlatinumPrice.h"
+// #include "NoPlatinumPrice.h" // 1.4.3 QoL stub
 #include "StoreCategoryFix.h"
 #include "RamsStoreProtocol.h"
 #include "SDK.hpp"
@@ -76,10 +76,10 @@ inline void PatchGridIcon(SDK::UObject* Object) {
     if(Class=="w_store_item_bpw_C") {
         auto* Model=static_cast<SDK::UStoreItemWidget*>(Object)->StoreItemViewModel;
         if(!Model || Model->StoreCurrency!=SDK::EArchonStoreCurrency::Event01) return;
-        Image=NoPlatinumPrice::Widget<SDK::UImage>(Object,"price_icon");
+        Image=nullptr; // 1.4.3 QoL stub
     } else if(Class=="w_purchase_button_C") {
         if(static_cast<SDK::UPurchaseButton*>(Object)->StoreCurrency!=SDK::EArchonStoreCurrency::Event01) return;
-        Image=NoPlatinumPrice::Widget<SDK::UImage>(Object,"platinum_icon");
+        Image=nullptr; // 1.4.3 QoL stub
     }
     if(!Image) return;
     static thread_local std::map<int32_t,ULONGLONG> Updated;
@@ -122,3 +122,4 @@ inline void Install(uintptr_t Base) {
     Enabled=true;
 }
 }
+

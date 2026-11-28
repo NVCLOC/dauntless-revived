@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iplayer_controller_interface_C::GetUsedGamePad(bool* UsedGamePad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "GetUsedGamePad");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetUsedGamePad", FnName));
 
 	Params::player_controller_interface_C_GetUsedGamePad Parms{};
 
@@ -44,10 +42,8 @@ void Iplayer_controller_interface_C::GetUsedGamePad(bool* UsedGamePad)
 
 void Iplayer_controller_interface_C::GetUsedMouse(bool* UsedMouse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "GetUsedMouse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetUsedMouse", FnName));
 
 	Params::player_controller_interface_C_GetUsedMouse Parms{};
 
@@ -65,10 +61,8 @@ void Iplayer_controller_interface_C::GetUsedMouse(bool* UsedMouse)
 
 void Iplayer_controller_interface_C::GetPlayerInterface(TScriptInterface<class Iplayer_interface_C>* Player_Interface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "GetPlayerInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPlayerInterface", FnName));
 
 	Params::player_controller_interface_C_GetPlayerInterface Parms{};
 
@@ -86,10 +80,8 @@ void Iplayer_controller_interface_C::GetPlayerInterface(TScriptInterface<class I
 
 void Iplayer_controller_interface_C::ResetWeaponUI(bool IsOnPaperdoll)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "ResetWeaponUI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ResetWeaponUI", FnName));
 
 	Params::player_controller_interface_C_ResetWeaponUI Parms{};
 
@@ -110,18 +102,16 @@ void Iplayer_controller_interface_C::ResetWeaponUI(bool IsOnPaperdoll)
 // EndOfMatch_GameType                     EndofMatchMode                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AArchonBehemoth*                  Behemoth_01                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AArchonBehemoth*                  Behemoth_02                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct Fbadge_wrapper_thx_unreal& BadgeInfoWrapper                                       (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+// const struct Fbadge_wrapper_thx_unreal& BadgeInfoWrapper                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // const struct Fplayer_highlight_info&    MoTHData                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   TeamScore                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const struct Fplayer_score_wrapper&     PlayerScores                                           (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-// const TArray<struct FArchonLoot>&       Loot                                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const struct Fplayer_score_wrapper&     PlayerScores                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+// const TArray<struct FArchonLoot>&       Loot                                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Iplayer_controller_interface_C::EndMission(bool Success, float Duration, int32 EoM_Timer, float Danger, float BehemothPower, EndOfMatch_GameType EndofMatchMode, class AArchonBehemoth* Behemoth_01, class AArchonBehemoth* Behemoth_02, const struct Fbadge_wrapper_thx_unreal& BadgeInfoWrapper, const struct Fplayer_highlight_info& MoTHData, float TeamScore, const struct Fplayer_score_wrapper& PlayerScores, const TArray<struct FArchonLoot>& Loot)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "EndMission");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EndMission", FnName));
 
 	Params::player_controller_interface_C_EndMission Parms{};
 
@@ -148,10 +138,8 @@ void Iplayer_controller_interface_C::EndMission(bool Success, float Duration, in
 
 void Iplayer_controller_interface_C::DisplayAllSlayersDown()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "DisplayAllSlayersDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DisplayAllSlayersDown", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -165,10 +153,8 @@ void Iplayer_controller_interface_C::DisplayAllSlayersDown()
 
 void Iplayer_controller_interface_C::DisplayMaxDanger(bool TurnOn_, bool MatchEnded_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "DisplayMaxDanger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DisplayMaxDanger", FnName));
 
 	Params::player_controller_interface_C_DisplayMaxDanger Parms{};
 
@@ -184,10 +170,8 @@ void Iplayer_controller_interface_C::DisplayMaxDanger(bool TurnOn_, bool MatchEn
 
 void Iplayer_controller_interface_C::PlayPlayerIDTones()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "PlayPlayerIDTones");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PlayPlayerIDTones", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -200,10 +184,8 @@ void Iplayer_controller_interface_C::PlayPlayerIDTones()
 
 void Iplayer_controller_interface_C::SetCinematicState(ECinematicPlayerState CinematicState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "SetCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCinematicState", FnName));
 
 	Params::player_controller_interface_C_SetCinematicState Parms{};
 
@@ -220,10 +202,8 @@ void Iplayer_controller_interface_C::SetCinematicState(ECinematicPlayerState Cin
 
 void Iplayer_controller_interface_C::SetCinematicInterface(TScriptInterface<class ICinematicPlayerInterface_C> CinematicPlayerInterface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "SetCinematicInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCinematicInterface", FnName));
 
 	Params::player_controller_interface_C_SetCinematicInterface Parms{};
 
@@ -240,10 +220,8 @@ void Iplayer_controller_interface_C::SetCinematicInterface(TScriptInterface<clas
 
 void Iplayer_controller_interface_C::AuthForceControlRotation(const struct FRotator& NewRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "AuthForceControlRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthForceControlRotation", FnName));
 
 	Params::player_controller_interface_C_AuthForceControlRotation Parms{};
 
@@ -260,10 +238,8 @@ void Iplayer_controller_interface_C::AuthForceControlRotation(const struct FRota
 
 void Iplayer_controller_interface_C::ShowMissionTimer(float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "ShowMissionTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ShowMissionTimer", FnName));
 
 	Params::player_controller_interface_C_ShowMissionTimer Parms{};
 
@@ -278,10 +254,8 @@ void Iplayer_controller_interface_C::ShowMissionTimer(float Duration)
 
 void Iplayer_controller_interface_C::HideMissionTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "HideMissionTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"HideMissionTimer", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -292,10 +266,8 @@ void Iplayer_controller_interface_C::HideMissionTimer()
 
 void Iplayer_controller_interface_C::HideAllSlayersDown()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "HideAllSlayersDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"HideAllSlayersDown", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -308,10 +280,8 @@ void Iplayer_controller_interface_C::HideAllSlayersDown()
 
 void Iplayer_controller_interface_C::BehemothSlain_NoEndHunt(class AArchonBehemoth* Behemoth_02)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "BehemothSlain_NoEndHunt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BehemothSlain_NoEndHunt", FnName));
 
 	Params::player_controller_interface_C_BehemothSlain_NoEndHunt Parms{};
 
@@ -329,10 +299,8 @@ void Iplayer_controller_interface_C::BehemothSlain_NoEndHunt(class AArchonBehemo
 
 void Iplayer_controller_interface_C::Hunt_CurrentMissionInfo(const class FString& Island, const class FString& HuntID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "Hunt_CurrentMissionInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Hunt_CurrentMissionInfo", FnName));
 
 	Params::player_controller_interface_C_Hunt_CurrentMissionInfo Parms{};
 
@@ -350,10 +318,8 @@ void Iplayer_controller_interface_C::Hunt_CurrentMissionInfo(const class FString
 
 void Iplayer_controller_interface_C::Server_RequestUpdateLanternStats(const class FString& InstanceID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "Server_RequestUpdateLanternStats");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Server_RequestUpdateLanternStats", FnName));
 
 	Params::player_controller_interface_C_Server_RequestUpdateLanternStats Parms{};
 
@@ -373,10 +339,8 @@ void Iplayer_controller_interface_C::Server_RequestUpdateLanternStats(const clas
 
 void Iplayer_controller_interface_C::AuthHandleConditionalLoot(const class FString& ItemId, const class FString& Source, int32 Amount, Eloot_condition_type ConditionType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "AuthHandleConditionalLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthHandleConditionalLoot", FnName));
 
 	Params::player_controller_interface_C_AuthHandleConditionalLoot Parms{};
 
@@ -396,10 +360,8 @@ void Iplayer_controller_interface_C::AuthHandleConditionalLoot(const class FStri
 
 void Iplayer_controller_interface_C::SupressBreakpartLootNotifications(bool ShouldSupress)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "SupressBreakpartLootNotifications");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SupressBreakpartLootNotifications", FnName));
 
 	Params::player_controller_interface_C_SupressBreakpartLootNotifications Parms{};
 
@@ -414,10 +376,8 @@ void Iplayer_controller_interface_C::SupressBreakpartLootNotifications(bool Shou
 
 void Iplayer_controller_interface_C::SkipCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "SkipCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SkipCinematic", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -430,10 +390,8 @@ void Iplayer_controller_interface_C::SkipCinematic()
 
 void Iplayer_controller_interface_C::SetMOTHTrigger(class AActor* Trigger)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "SetMOTHTrigger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetMOTHTrigger", FnName));
 
 	Params::player_controller_interface_C_SetMOTHTrigger Parms{};
 
@@ -450,10 +408,8 @@ void Iplayer_controller_interface_C::SetMOTHTrigger(class AActor* Trigger)
 
 void Iplayer_controller_interface_C::IsMissionTimerVisible(bool* IsMissionTimerVisible_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "IsMissionTimerVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsMissionTimerVisible", FnName));
 
 	Params::player_controller_interface_C_IsMissionTimerVisible Parms{};
 
@@ -471,10 +427,8 @@ void Iplayer_controller_interface_C::IsMissionTimerVisible(bool* IsMissionTimerV
 
 void Iplayer_controller_interface_C::SuppressLootNotifications(bool ShouldSuppress)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "SuppressLootNotifications");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SuppressLootNotifications", FnName));
 
 	Params::player_controller_interface_C_SuppressLootNotifications Parms{};
 
@@ -491,10 +445,8 @@ void Iplayer_controller_interface_C::SuppressLootNotifications(bool ShouldSuppre
 
 void Iplayer_controller_interface_C::GetInputComponent(class UInputComponent** InputComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "GetInputComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetInputComponent", FnName));
 
 	Params::player_controller_interface_C_GetInputComponent Parms{};
 
@@ -512,10 +464,8 @@ void Iplayer_controller_interface_C::GetInputComponent(class UInputComponent** I
 
 class Uplayer_eventdispatcher_bpc_C* Iplayer_controller_interface_C::GetPlayerEventDispatcher()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "GetPlayerEventDispatcher");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPlayerEventDispatcher", FnName));
 
 	Params::player_controller_interface_C_GetPlayerEventDispatcher Parms{};
 
@@ -532,10 +482,8 @@ class Uplayer_eventdispatcher_bpc_C* Iplayer_controller_interface_C::GetPlayerEv
 
 void Iplayer_controller_interface_C::IsTutorial(bool* TutorialActive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "IsTutorial");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsTutorial", FnName));
 
 	Params::player_controller_interface_C_IsTutorial Parms{};
 
@@ -553,10 +501,8 @@ void Iplayer_controller_interface_C::IsTutorial(bool* TutorialActive)
 
 void Iplayer_controller_interface_C::GetSupressBreakpartLootNotifications(bool* Supress)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "GetSupressBreakpartLootNotifications");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSupressBreakpartLootNotifications", FnName));
 
 	Params::player_controller_interface_C_GetSupressBreakpartLootNotifications Parms{};
 
@@ -578,10 +524,8 @@ void Iplayer_controller_interface_C::GetSupressBreakpartLootNotifications(bool* 
 
 void Iplayer_controller_interface_C::AuthTryShowManualLootNotification(const class FString& ItemId, int32 Amount, Eloot_condition_type ConditionType, EItemRarityLevelType MinAllowedRarity, bool OverrideShouldShowChecks)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "AuthTryShowManualLootNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthTryShowManualLootNotification", FnName));
 
 	Params::player_controller_interface_C_AuthTryShowManualLootNotification Parms{};
 
@@ -602,10 +546,8 @@ void Iplayer_controller_interface_C::AuthTryShowManualLootNotification(const cla
 
 void Iplayer_controller_interface_C::AuthShowBehemothSlainChatMessage(class AArchonBehemoth* Behemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_controller_interface_C", "AuthShowBehemothSlainChatMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthShowBehemothSlainChatMessage", FnName));
 
 	Params::player_controller_interface_C_AuthShowBehemothSlainChatMessage Parms{};
 

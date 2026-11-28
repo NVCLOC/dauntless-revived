@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 struct FEventReply Usocial_panel_header_item_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_header_item_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::social_panel_header_item_bpw_C_OnFocusReceived Parms{};
 

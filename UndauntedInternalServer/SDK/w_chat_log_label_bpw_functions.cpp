@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_chat_log_label_bpw_C::ExecuteUbergraph_w_chat_log_label_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_log_label_bpw_C", "ExecuteUbergraph_w_chat_log_label_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_chat_log_label_bpw_C", "ExecuteUbergraph_w_chat_log_label_bpw", FuncInfo);
 
 	Params::w_chat_log_label_bpw_C_ExecuteUbergraph_w_chat_log_label_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_chat_log_label_bpw_C::ExecuteUbergraph_w_chat_log_label_bpw(int32 EntryP
 
 void Uw_chat_log_label_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_log_label_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_chat_log_label_bpw_C_PreConstruct Parms{};
 

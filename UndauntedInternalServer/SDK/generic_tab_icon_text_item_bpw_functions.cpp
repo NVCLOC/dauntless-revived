@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ugeneric_tab_icon_text_item_bpw_C::ExecuteUbergraph_generic_tab_icon_text_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("generic_tab_icon_text_item_bpw_C", "ExecuteUbergraph_generic_tab_icon_text_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "generic_tab_icon_text_item_bpw_C", "ExecuteUbergraph_generic_tab_icon_text_item_bpw", FuncInfo);
 
 	Params::generic_tab_icon_text_item_bpw_C_ExecuteUbergraph_generic_tab_icon_text_item_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ugeneric_tab_icon_text_item_bpw_C::ExecuteUbergraph_generic_tab_icon_text_i
 
 void Ugeneric_tab_icon_text_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("generic_tab_icon_text_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_mastery_category_item_C::ExecuteUbergraph_w_mastery_category_item(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "ExecuteUbergraph_w_mastery_category_item");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_mastery_category_item_C", "ExecuteUbergraph_w_mastery_category_item", FuncInfo);
 
 	Params::w_mastery_category_item_C_ExecuteUbergraph_w_mastery_category_item Parms{};
 
@@ -43,10 +41,8 @@ void Uw_mastery_category_item_C::ExecuteUbergraph_w_mastery_category_item(int32 
 
 void Uw_mastery_category_item_C::OnUpdateSelectedState(bool bIsSelected)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "OnUpdateSelectedState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateSelectedState", FnName));
 
 	Params::w_mastery_category_item_C_OnUpdateSelectedState Parms{};
 
@@ -61,10 +57,8 @@ void Uw_mastery_category_item_C::OnUpdateSelectedState(bool bIsSelected)
 
 void Uw_mastery_category_item_C::OnRemoveHighlightState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "OnRemoveHighlightState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRemoveHighlightState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uw_mastery_category_item_C::OnRemoveHighlightState()
 
 void Uw_mastery_category_item_C::OnUpdateHighlightState(bool bIsHighlight)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "OnUpdateHighlightState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateHighlightState", FnName));
 
 	Params::w_mastery_category_item_C_OnUpdateHighlightState Parms{};
 
@@ -90,69 +82,13 @@ void Uw_mastery_category_item_C::OnUpdateHighlightState(bool bIsHighlight)
 }
 
 
-// Function w_mastery_category_item.w_mastery_category_item_C.OnRemovedFromFocusPath
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-// Parameters:
-// const struct FFocusEvent&               InFocusEvent                                           (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void Uw_mastery_category_item_C::OnRemovedFromFocusPath(const struct FFocusEvent& InFocusEvent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "OnRemovedFromFocusPath");
-
-	Params::w_mastery_category_item_C_OnRemovedFromFocusPath Parms{};
-
-	Parms.InFocusEvent = std::move(InFocusEvent);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_mastery_category_item.w_mastery_category_item_C.OnAddedToFocusPath
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-// Parameters:
-// const struct FFocusEvent&               InFocusEvent                                           (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
-
-void Uw_mastery_category_item_C::OnAddedToFocusPath(const struct FFocusEvent& InFocusEvent)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "OnAddedToFocusPath");
-
-	Params::w_mastery_category_item_C_OnAddedToFocusPath Parms{};
-
-	Parms.InFocusEvent = std::move(InFocusEvent);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_mastery_category_item.w_mastery_category_item_C.BndEvt__ItemButton_K2Node_ComponentBoundEvent_4_OnButtonReleasedEvent__DelegateSignature
+// Function w_mastery_category_item.w_mastery_category_item_C.BndEvt__ItemButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_mastery_category_item_C::BndEvt__ItemButton_K2Node_ComponentBoundEvent_4_OnButtonReleasedEvent__DelegateSignature()
+void Uw_mastery_category_item_C::BndEvt__ItemButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "BndEvt__ItemButton_K2Node_ComponentBoundEvent_4_OnButtonReleasedEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_mastery_category_item.w_mastery_category_item_C.BndEvt__ItemButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_mastery_category_item_C::BndEvt__ItemButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "BndEvt__ItemButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ItemButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -163,24 +99,32 @@ void Uw_mastery_category_item_C::BndEvt__ItemButton_K2Node_ComponentBoundEvent_3
 
 void Uw_mastery_category_item_C::BndEvt__ItemButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "BndEvt__ItemButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ItemButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_mastery_category_item.w_mastery_category_item_C.BndEvt__ItemButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
+// Function w_mastery_category_item.w_mastery_category_item_C.BndEvt__ItemButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_mastery_category_item_C::BndEvt__ItemButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
+void Uw_mastery_category_item_C::BndEvt__ItemButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ItemButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "BndEvt__ItemButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_mastery_category_item.w_mastery_category_item_C.BndEvt__ItemButton_K2Node_ComponentBoundEvent_4_OnButtonReleasedEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_mastery_category_item_C::BndEvt__ItemButton_K2Node_ComponentBoundEvent_4_OnButtonReleasedEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ItemButton_K2Node_ComponentBoundEvent_4_OnButtonReleasedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,30 +135,26 @@ void Uw_mastery_category_item_C::BndEvt__ItemButton_K2Node_ComponentBoundEvent_0
 
 void Uw_mastery_category_item_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_mastery_category_item.w_mastery_category_item_C.OnLoaded_E6E32A434DFBDFA82EE453876D7411BC
-// (BlueprintCallable, BlueprintEvent)
+// Function w_mastery_category_item.w_mastery_category_item_C.OnAddedToFocusPath
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
 // Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// const struct FFocusEvent&               InFocusEvent                                           (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 
-void Uw_mastery_category_item_C::OnLoaded_E6E32A434DFBDFA82EE453876D7411BC(class UObject* Loaded)
+void Uw_mastery_category_item_C::OnAddedToFocusPath(const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAddedToFocusPath", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "OnLoaded_E6E32A434DFBDFA82EE453876D7411BC");
+	Params::w_mastery_category_item_C_OnAddedToFocusPath Parms{};
 
-	Params::w_mastery_category_item_C_OnLoaded_E6E32A434DFBDFA82EE453876D7411BC Parms{};
-
-	Parms.Loaded = Loaded;
+	Parms.InFocusEvent = std::move(InFocusEvent);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -227,14 +167,48 @@ void Uw_mastery_category_item_C::OnLoaded_E6E32A434DFBDFA82EE453876D7411BC(class
 
 void Uw_mastery_category_item_C::OnLoaded_DC9D89774B4F611A523053BCB4C105CE(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_category_item_C", "OnLoaded_DC9D89774B4F611A523053BCB4C105CE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_DC9D89774B4F611A523053BCB4C105CE", FnName));
 
 	Params::w_mastery_category_item_C_OnLoaded_DC9D89774B4F611A523053BCB4C105CE Parms{};
 
 	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_mastery_category_item.w_mastery_category_item_C.OnLoaded_E6E32A434DFBDFA82EE453876D7411BC
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uw_mastery_category_item_C::OnLoaded_E6E32A434DFBDFA82EE453876D7411BC(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_E6E32A434DFBDFA82EE453876D7411BC", FnName));
+
+	Params::w_mastery_category_item_C_OnLoaded_E6E32A434DFBDFA82EE453876D7411BC Parms{};
+
+	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_mastery_category_item.w_mastery_category_item_C.OnRemovedFromFocusPath
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+// Parameters:
+// const struct FFocusEvent&               InFocusEvent                                           (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
+
+void Uw_mastery_category_item_C::OnRemovedFromFocusPath(const struct FFocusEvent& InFocusEvent)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRemovedFromFocusPath", FnName));
+
+	Params::w_mastery_category_item_C_OnRemovedFromFocusPath Parms{};
+
+	Parms.InFocusEvent = std::move(InFocusEvent);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

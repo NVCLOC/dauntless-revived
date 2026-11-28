@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UHuntPassLevelUp_bpw_C::ExecuteUbergraph_HuntPassLevelUp_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HuntPassLevelUp_bpw_C", "ExecuteUbergraph_HuntPassLevelUp_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "HuntPassLevelUp_bpw_C", "ExecuteUbergraph_HuntPassLevelUp_bpw", FuncInfo);
 
 	Params::HuntPassLevelUp_bpw_C_ExecuteUbergraph_HuntPassLevelUp_bpw Parms{};
 
@@ -43,10 +41,8 @@ void UHuntPassLevelUp_bpw_C::ExecuteUbergraph_HuntPassLevelUp_bpw(int32 EntryPoi
 
 void UHuntPassLevelUp_bpw_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HuntPassLevelUp_bpw_C", "OnAnimationFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationFinished", FnName));
 
 	Params::HuntPassLevelUp_bpw_C_OnAnimationFinished Parms{};
 
@@ -61,10 +57,8 @@ void UHuntPassLevelUp_bpw_C::OnAnimationFinished(const class UWidgetAnimation* A
 
 void UHuntPassLevelUp_bpw_C::TriggerDisplayPopup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HuntPassLevelUp_bpw_C", "TriggerDisplayPopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerDisplayPopup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

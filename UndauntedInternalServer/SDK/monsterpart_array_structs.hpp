@@ -18,7 +18,7 @@ SDK_NAMESPACE_START
 struct Fmonsterpart_array final
 {
 public:
-	TArray<class UMonsterPartComponent*>          MonsterParts_5_B81F1CFD411566624EAD219787C72120;   // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UMonsterPartComponent*>          MonsterParts_5_B81F1CFD411566624EAD219787C72120;   // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fmonsterpart_array;
 

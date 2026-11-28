@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uconditional_marker_C::ExecuteUbergraph_conditional_marker(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("conditional_marker_C", "ExecuteUbergraph_conditional_marker");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "conditional_marker_C", "ExecuteUbergraph_conditional_marker", FuncInfo);
 
 	Params::conditional_marker_C_ExecuteUbergraph_conditional_marker Parms{};
 
@@ -43,10 +41,8 @@ void Uconditional_marker_C::ExecuteUbergraph_conditional_marker(int32 EntryPoint
 
 void Uconditional_marker_C::Evaluate_Marker_Conditions(class AArchonPlayerController* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("conditional_marker_C", "Evaluate Marker Conditions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate Marker Conditions", FnName));
 
 	Params::conditional_marker_C_Evaluate_Marker_Conditions Parms{};
 
@@ -63,10 +59,8 @@ void Uconditional_marker_C::Evaluate_Marker_Conditions(class AArchonPlayerContro
 
 void Uconditional_marker_C::GetConditionalMarker(class UClass** Marker)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("conditional_marker_C", "GetConditionalMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetConditionalMarker", FnName));
 
 	Params::conditional_marker_C_GetConditionalMarker Parms{};
 
@@ -84,10 +78,8 @@ void Uconditional_marker_C::GetConditionalMarker(class UClass** Marker)
 
 bool Uconditional_marker_C::HasHighPriority()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("conditional_marker_C", "HasHighPriority");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasHighPriority", FnName));
 
 	Params::conditional_marker_C_HasHighPriority Parms{};
 

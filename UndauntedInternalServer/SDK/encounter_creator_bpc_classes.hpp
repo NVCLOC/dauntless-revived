@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
 #include "GameplayTags_structs.hpp"
 
 
@@ -24,16 +24,16 @@ class Uencounter_creator_bpc_C final : public UEncounterCreatorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02A0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<struct FBehemothSpecification>         CurrentBehemothPool;                               // 0x02A8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FModifierSpecification>         CurrentModifierPool;                               // 0x02B8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FBehemothSpecification>         CurrentBehemothPool;                               // 0x02A8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FModifierSpecification>         CurrentModifierPool;                               // 0x02B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          DebugEnabled;                                      // 0x02C8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_2C9[0x3];                                      // 0x02C9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         DebugTargetThreatLevel;                            // 0x02CC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FEncounterCreationParams               DebugParams;                                       // 0x02D0(0x00A8)(Edit, BlueprintVisible)
 	struct FEncounterDefinition                   DebugDefinition;                                   // 0x0378(0x0088)(Edit, BlueprintVisible)
-	TArray<struct FGeneratedEncounter>            L_Encounters;                                      // 0x0400(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FEncounterDifficultyOption>     L_Behemoths;                                       // 0x0410(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FEncounterDifficultyOption>     L_Modifiers;                                       // 0x0420(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FGeneratedEncounter>            L_Encounters;                                      // 0x0400(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FEncounterDifficultyOption>     L_Behemoths;                                       // 0x0410(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FEncounterDifficultyOption>     L_Modifiers;                                       // 0x0420(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	int32                                         BehemothThreatLevelMax;                            // 0x0430(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_434[0x4];                                      // 0x0434(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGameplayTagContainer                  L_AllTagsThatCanPass;                              // 0x0438(0x0020)(Edit, BlueprintVisible, DisableEditOnInstance)

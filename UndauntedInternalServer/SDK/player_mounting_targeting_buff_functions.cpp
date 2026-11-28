@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function player_mounting_targeting_buff.player_mounting_targeting_buff_C.CalculateSplinePoints
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FVector>*                 SplinePoints                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FVector>*                 SplinePoints                                           (Parm, OutParm, ZeroConstructor)
 
 void Aplayer_mounting_targeting_buff_C::CalculateSplinePoints(TArray<struct FVector>* SplinePoints)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_targeting_buff_C", "CalculateSplinePoints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateSplinePoints", FnName));
 
 	Params::player_mounting_targeting_buff_C_CalculateSplinePoints Parms{};
 

@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 bool Udp_attach_to_hips_bpns_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_attach_to_hips_bpns_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::dp_attach_to_hips_bpns_C_Received_NotifyBegin Parms{};
 
@@ -52,10 +50,8 @@ bool Udp_attach_to_hips_bpns_C::Received_NotifyBegin(class USkeletalMeshComponen
 
 bool Udp_attach_to_hips_bpns_C::Received_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_attach_to_hips_bpns_C", "Received_NotifyEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyEnd", FnName));
 
 	Params::dp_attach_to_hips_bpns_C_Received_NotifyEnd Parms{};
 
@@ -78,10 +74,8 @@ bool Udp_attach_to_hips_bpns_C::Received_NotifyEnd(class USkeletalMeshComponent*
 
 bool Udp_attach_to_hips_bpns_C::Received_NotifyTick(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float FrameDeltaTime) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_attach_to_hips_bpns_C", "Received_NotifyTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyTick", FnName));
 
 	Params::dp_attach_to_hips_bpns_C_Received_NotifyTick Parms{};
 

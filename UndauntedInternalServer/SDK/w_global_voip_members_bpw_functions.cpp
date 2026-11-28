@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_global_voip_members_bpw_C::ExecuteUbergraph_w_global_voip_members_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_global_voip_members_bpw_C", "ExecuteUbergraph_w_global_voip_members_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_global_voip_members_bpw_C", "ExecuteUbergraph_w_global_voip_members_bpw", FuncInfo);
 
 	Params::w_global_voip_members_bpw_C_ExecuteUbergraph_w_global_voip_members_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_global_voip_members_bpw_C::ExecuteUbergraph_w_global_voip_members_bpw(in
 
 void Uw_global_voip_members_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_global_voip_members_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -53,14 +49,12 @@ void Uw_global_voip_members_bpw_C::Construct()
 // Function w_global_voip_members_bpw.w_global_voip_members_bpw_C.OnVoiceParticipantsUpdated
 // (Event, Public, HasOutParams, BlueprintEvent)
 // Parameters:
-// const TArray<struct FArchonPartyMember>&VoipChatMembers                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FArchonPartyMember>&VoipChatMembers                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_global_voip_members_bpw_C::OnVoiceParticipantsUpdated(const TArray<struct FArchonPartyMember>& VoipChatMembers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_global_voip_members_bpw_C", "OnVoiceParticipantsUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnVoiceParticipantsUpdated", FnName));
 
 	Params::w_global_voip_members_bpw_C_OnVoiceParticipantsUpdated Parms{};
 

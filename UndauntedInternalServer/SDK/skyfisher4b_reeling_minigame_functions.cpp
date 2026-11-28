@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uskyfisher4b_reeling_minigame_C::ExecuteUbergraph_skyfisher4b_reeling_minigame(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "ExecuteUbergraph_skyfisher4b_reeling_minigame");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfisher4b_reeling_minigame_C", "ExecuteUbergraph_skyfisher4b_reeling_minigame", FuncInfo);
 
 	Params::skyfisher4b_reeling_minigame_C_ExecuteUbergraph_skyfisher4b_reeling_minigame Parms{};
 
@@ -41,10 +39,8 @@ void Uskyfisher4b_reeling_minigame_C::ExecuteUbergraph_skyfisher4b_reeling_minig
 
 void Uskyfisher4b_reeling_minigame_C::OnSkyfishModelSetup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "OnSkyfishModelSetup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSkyfishModelSetup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uskyfisher4b_reeling_minigame_C::OnSkyfishModelSetup()
 
 void Uskyfisher4b_reeling_minigame_C::OnSkyfishReachedKite()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "OnSkyfishReachedKite");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSkyfishReachedKite", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uskyfisher4b_reeling_minigame_C::OnSkyfishReachedKite()
 
 void Uskyfisher4b_reeling_minigame_C::OnReelingMiss()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "OnReelingMiss");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReelingMiss", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Uskyfisher4b_reeling_minigame_C::OnReelingMiss()
 
 void Uskyfisher4b_reeling_minigame_C::OnReelingHit(float DeltaStam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "OnReelingHit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReelingHit", FnName));
 
 	Params::skyfisher4b_reeling_minigame_C_OnReelingHit Parms{};
 
@@ -105,10 +95,8 @@ void Uskyfisher4b_reeling_minigame_C::OnReelingHit(float DeltaStam)
 
 void Uskyfisher4b_reeling_minigame_C::BP_OnUpdate(const struct FUpdateParams& UpdateParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "BP_OnUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnUpdate", FnName));
 
 	Params::skyfisher4b_reeling_minigame_C_BP_OnUpdate Parms{};
 
@@ -125,10 +113,8 @@ void Uskyfisher4b_reeling_minigame_C::BP_OnUpdate(const struct FUpdateParams& Up
 
 void Uskyfisher4b_reeling_minigame_C::OnSkyfishingStateChange(EArchonSkyfishingState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "OnSkyfishingStateChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSkyfishingStateChange", FnName));
 
 	Params::skyfisher4b_reeling_minigame_C_OnSkyfishingStateChange Parms{};
 
@@ -143,10 +129,8 @@ void Uskyfisher4b_reeling_minigame_C::OnSkyfishingStateChange(EArchonSkyfishingS
 
 void Uskyfisher4b_reeling_minigame_C::OnSkyfishCaught()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "OnSkyfishCaught");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSkyfishCaught", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +143,8 @@ void Uskyfisher4b_reeling_minigame_C::OnSkyfishCaught()
 
 void Uskyfisher4b_reeling_minigame_C::BP_OnExit(const struct FOnExitParams& ExitParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "BP_OnExit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnExit", FnName));
 
 	Params::skyfisher4b_reeling_minigame_C_BP_OnExit Parms{};
 
@@ -179,10 +161,8 @@ void Uskyfisher4b_reeling_minigame_C::BP_OnExit(const struct FOnExitParams& Exit
 
 void Uskyfisher4b_reeling_minigame_C::BP_OnEnter(const struct FOnEnterParams& EnterParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "BP_OnEnter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEnter", FnName));
 
 	Params::skyfisher4b_reeling_minigame_C_BP_OnEnter Parms{};
 
@@ -200,10 +180,8 @@ void Uskyfisher4b_reeling_minigame_C::BP_OnEnter(const struct FOnEnterParams& En
 
 class UArchonActivityStateNode* Uskyfisher4b_reeling_minigame_C::BP_EvaluateTransitionToDestStates(const struct FOnTransitionParams& TransitionParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher4b_reeling_minigame_C", "BP_EvaluateTransitionToDestStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_EvaluateTransitionToDestStates", FnName));
 
 	Params::skyfisher4b_reeling_minigame_C_BP_EvaluateTransitionToDestStates Parms{};
 

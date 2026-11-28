@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_identity_flare_panel_bpw.w_identity_flare_panel_bpw_C
-// 0x0000 (0x05D8 - 0x05D8)
+// 0x0000 (0x05B0 - 0x05B0)
 class Uw_identity_flare_panel_bpw_C final : public UIdentityFlarePanel
 {
 public:

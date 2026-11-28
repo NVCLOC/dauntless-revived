@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uisland_director_bpc_C::ExecuteUbergraph_island_director_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "ExecuteUbergraph_island_director_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "island_director_bpc_C", "ExecuteUbergraph_island_director_bpc", FuncInfo);
 
 	Params::island_director_bpc_C_ExecuteUbergraph_island_director_bpc Parms{};
 
@@ -41,20 +39,16 @@ void Uisland_director_bpc_C::ExecuteUbergraph_island_director_bpc(int32 EntryPoi
 // Parameters:
 // class FName                             Public_Event_Name                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FGameplayTag&              Stage_Tag                                              (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor, HasGetValueTypeHash)
-// class FName                             RootContentName                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uisland_director_bpc_C::OnPublicEventStageFinished(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag, class FName RootContentName)
+void Uisland_director_bpc_C::OnPublicEventStageFinished(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "OnPublicEventStageFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPublicEventStageFinished", FnName));
 
 	Params::island_director_bpc_C_OnPublicEventStageFinished Parms{};
 
 	Parms.Public_Event_Name = Public_Event_Name;
 	Parms.Stage_Tag = std::move(Stage_Tag);
-	Parms.RootContentName = RootContentName;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -65,20 +59,16 @@ void Uisland_director_bpc_C::OnPublicEventStageFinished(class FName Public_Event
 // Parameters:
 // class FName                             Public_Event_Name                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FGameplayTag&              Stage_Tag                                              (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor, HasGetValueTypeHash)
-// class FName                             RootContentName                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uisland_director_bpc_C::OnPublicEventStageProgressed(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag, class FName RootContentName)
+void Uisland_director_bpc_C::OnPublicEventStageProgressed(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "OnPublicEventStageProgressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPublicEventStageProgressed", FnName));
 
 	Params::island_director_bpc_C_OnPublicEventStageProgressed Parms{};
 
 	Parms.Public_Event_Name = Public_Event_Name;
 	Parms.Stage_Tag = std::move(Stage_Tag);
-	Parms.RootContentName = RootContentName;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -90,21 +80,17 @@ void Uisland_director_bpc_C::OnPublicEventStageProgressed(class FName Public_Eve
 // class FName                             Public_Event_Name                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FGameplayTag&              Stage_Tag                                              (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor, HasGetValueTypeHash)
 // int32                                   Objectives_Count                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class FName                             RootContentName                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uisland_director_bpc_C::OnPublicEventStageStarted(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag, int32 Objectives_Count, class FName RootContentName)
+void Uisland_director_bpc_C::OnPublicEventStageStarted(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag, int32 Objectives_Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "OnPublicEventStageStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPublicEventStageStarted", FnName));
 
 	Params::island_director_bpc_C_OnPublicEventStageStarted Parms{};
 
 	Parms.Public_Event_Name = Public_Event_Name;
 	Parms.Stage_Tag = std::move(Stage_Tag);
 	Parms.Objectives_Count = Objectives_Count;
-	Parms.RootContentName = RootContentName;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -114,19 +100,15 @@ void Uisland_director_bpc_C::OnPublicEventStageStarted(class FName Public_Event_
 // (Net, NetReliable, NetMulticast, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class FName                             Public_Event_Name                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class FName                             RootContentName                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uisland_director_bpc_C::OnPublicEventFinished(class FName Public_Event_Name, class FName RootContentName)
+void Uisland_director_bpc_C::OnPublicEventFinished(class FName Public_Event_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "OnPublicEventFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPublicEventFinished", FnName));
 
 	Params::island_director_bpc_C_OnPublicEventFinished Parms{};
 
 	Parms.Public_Event_Name = Public_Event_Name;
-	Parms.RootContentName = RootContentName;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -136,19 +118,15 @@ void Uisland_director_bpc_C::OnPublicEventFinished(class FName Public_Event_Name
 // (Net, NetReliable, NetMulticast, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class FName                             Public_Event_Name                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class FName                             RootContentName                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uisland_director_bpc_C::OnPublicEventStarted(class FName Public_Event_Name, class FName RootContentName)
+void Uisland_director_bpc_C::OnPublicEventStarted(class FName Public_Event_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "OnPublicEventStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPublicEventStarted", FnName));
 
 	Params::island_director_bpc_C_OnPublicEventStarted Parms{};
 
 	Parms.Public_Event_Name = Public_Event_Name;
-	Parms.RootContentName = RootContentName;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -161,10 +139,8 @@ void Uisland_director_bpc_C::OnPublicEventStarted(class FName Public_Event_Name,
 
 void Uisland_director_bpc_C::OnGameContentFinished_Event(class UPhxBaseGameContent* GameContent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "OnGameContentFinished_Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameContentFinished_Event", FnName));
 
 	Params::island_director_bpc_C_OnGameContentFinished_Event Parms{};
 
@@ -181,10 +157,8 @@ void Uisland_director_bpc_C::OnGameContentFinished_Event(class UPhxBaseGameConte
 
 void Uisland_director_bpc_C::OnGameContentStarted_Event(class UPhxBaseGameContent* GameContent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "OnGameContentStarted_Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameContentStarted_Event", FnName));
 
 	Params::island_director_bpc_C_OnGameContentStarted_Event Parms{};
 
@@ -199,10 +173,8 @@ void Uisland_director_bpc_C::OnGameContentStarted_Event(class UPhxBaseGameConten
 
 void Uisland_director_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -213,10 +185,8 @@ void Uisland_director_bpc_C::ReceiveBeginPlay()
 
 void Uisland_director_bpc_C::DebugGameContent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "DebugGameContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugGameContent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -229,10 +199,8 @@ void Uisland_director_bpc_C::DebugGameContent()
 
 void Uisland_director_bpc_C::SetDebugDisplay(bool DebugDisplayEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_director_bpc_C", "SetDebugDisplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDebugDisplay", FnName));
 
 	Params::island_director_bpc_C_SetDebugDisplay Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Urandom_wander_skyfish_ai_bpc_C::GetNewDestination(struct FVector2D* OutNewDestination)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("random_wander_skyfish_ai_bpc_C", "GetNewDestination");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNewDestination", FnName));
 
 	Params::random_wander_skyfish_ai_bpc_C_GetNewDestination Parms{};
 
@@ -44,10 +42,8 @@ void Urandom_wander_skyfish_ai_bpc_C::GetNewDestination(struct FVector2D* OutNew
 
 void Urandom_wander_skyfish_ai_bpc_C::GetStartPoint(struct FVector2D* OutStartPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("random_wander_skyfish_ai_bpc_C", "GetStartPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetStartPoint", FnName));
 
 	Params::random_wander_skyfish_ai_bpc_C_GetStartPoint Parms{};
 

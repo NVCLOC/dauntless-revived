@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhunt_modifier_bpc_C::ExecuteUbergraph_hunt_modifier_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_modifier_bpc_C", "ExecuteUbergraph_hunt_modifier_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "hunt_modifier_bpc_C", "ExecuteUbergraph_hunt_modifier_bpc", FuncInfo);
 
 	Params::hunt_modifier_bpc_C_ExecuteUbergraph_hunt_modifier_bpc Parms{};
 

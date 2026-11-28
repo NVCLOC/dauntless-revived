@@ -143,10 +143,8 @@ bool UObject::IsDefaultObject() const
 
 void UObject::ExecuteUbergraph(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Object", "ExecuteUbergraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExecuteUbergraph", FnName));
 
 	Params::Object_ExecuteUbergraph Parms{};
 
@@ -164,8 +162,13 @@ bool UStruct::IsSubclassOf(const UStruct* Base) const
 	if (!Base)
 		return false;
 
-	const int32 NumParentStructBasesInChainMinusOne = Base->BaseChain.NumStructBasesInChainMinusOne;
-	return NumParentStructBasesInChainMinusOne <= BaseChain.NumStructBasesInChainMinusOne && BaseChain.StructBaseChainArray[NumParentStructBasesInChainMinusOne] == &Base->BaseChain;
+	for (const UStruct* Struct = this; Struct; Struct = Struct->SuperStruct)
+	{
+		if (Struct == Base)
+			return true;
+	}
+
+	return false;
 }
 
 
@@ -190,6 +193,45 @@ bool UStruct::IsSubclassOf(const FName& BaseClassName) const
 // Predefined Function
 // Gets a UFunction from this UClasses' 'Children' list
 
+class UFunction* UClass::GetFunction(const FName& ClassName, const FName& FuncName) const
+{
+	for (const UStruct* Clss = this; Clss; Clss = Clss->SuperStruct)
+	{
+		if (Clss->Name != ClassName)
+			continue;
+
+		for (UField* Field = Clss->Children; Field; Field = Field->Next)
+		{
+			if (Field->HasTypeFlag(EClassCastFlags::Function) && Field->Name == FuncName)
+				return static_cast<class UFunction*>(Field);
+		}
+	}
+
+	return nullptr;
+}
+
+
+// Predefined Function
+// Gets the first UFunction from the UClass inheritance hierarchy
+
+class UFunction* UClass::GetFunction(const FName& FuncName) const
+{
+	for (const UStruct* Clss = this; Clss; Clss = Clss->SuperStruct)
+	{
+		for (UField* Field = Clss->Children; Field; Field = Field->Next)
+		{
+			if (Field->HasTypeFlag(EClassCastFlags::Function) && Field->Name == FuncName)
+				return static_cast<class UFunction*>(Field);
+		}
+	}
+
+	return nullptr;
+}
+
+
+// Predefined Function
+// Gets a UFunction from this UClasses' 'Children' list
+
 class UFunction* UClass::GetFunction(const char* ClassName, const char* FuncName) const
 {
 	for(const UStruct* Clss = this; Clss; Clss = Clss->SuperStruct)
@@ -199,12 +241,8 @@ class UFunction* UClass::GetFunction(const char* ClassName, const char* FuncName
 			
 		for (UField* Field = Clss->Children; Field; Field = Field->Next)
 		{
-			if (Field->HasTypeFlag(EClassCastFlags::Function)) {
-
-				if (Field->GetName() == FuncName) {
-					return static_cast<class UFunction*>(Field);
-				}
-			}
+			if(Field->HasTypeFlag(EClassCastFlags::Function) && Field->GetName() == FuncName)
+				return static_cast<class UFunction*>(Field);
 		}
 	}
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_healable_bpc_C::ExecuteUbergraph_player_healable_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_healable_bpc_C", "ExecuteUbergraph_player_healable_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_healable_bpc_C", "ExecuteUbergraph_player_healable_bpc", FuncInfo);
 
 	Params::player_healable_bpc_C_ExecuteUbergraph_player_healable_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uplayer_healable_bpc_C::ExecuteUbergraph_player_healable_bpc(int32 EntryPoi
 
 void Uplayer_healable_bpc_C::BP_OnHealed_Server()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_healable_bpc_C", "BP_OnHealed_Server");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHealed_Server", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uplayer_healable_bpc_C::BP_OnHealed_Server()
 
 void Uplayer_healable_bpc_C::BP_PlayHealingVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_healable_bpc_C", "BP_PlayHealingVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_PlayHealingVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

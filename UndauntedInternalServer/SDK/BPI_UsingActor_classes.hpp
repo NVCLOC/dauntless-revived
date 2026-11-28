@@ -10,16 +10,19 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_classes.hpp"
 #include "EUsableObjectResourceCostTypes_structs.hpp"
+#include "CoreUObject_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_UsingActor.BPI_UsingActor_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_UsingActor_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_UsingActor_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void OnCompleteUse(bool Successful_, class UAnimMontage* InteractionMontage);
 	void OnStartUse(class UAnimMontage* Using_Montage);

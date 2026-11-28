@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass skyfish_velocity_source_interface.skyfish_velocity_source_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Iskyfish_velocity_source_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iskyfish_velocity_source_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetCurrentVelocity(struct FVector2D* OutCurrentVelocity);
 	void GetSourceName(class FString* OutText);

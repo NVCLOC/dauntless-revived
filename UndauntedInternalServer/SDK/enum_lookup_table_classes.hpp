@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 class Uenum_lookup_table_C : public UObject
 {
 public:
-	TArray<struct Fobject_lookup_table_struct>    INTERNAL_DataTable;                                // 0x0028(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fobject_lookup_table_struct>    INTERNAL_DataTable;                                // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void GetDataForEnum(uint8 Enum, class Ubase_lookup_data_wrapper_C** Data);

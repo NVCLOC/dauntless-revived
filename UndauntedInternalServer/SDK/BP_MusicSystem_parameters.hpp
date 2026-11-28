@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "behemoth_states_enum_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "behemoth_states_enum_structs.hpp"
 #include "Engine_structs.hpp"
 
 
@@ -37,7 +37,7 @@ public:
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x00B0(0x0040)(HasGetValueTypeHash)
 	class FText                                   CallFunc_Conv_NameToText_ReturnValue_1;            // 0x00F0(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_2;            // 0x0108(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0148(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0148(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsDedicatedServer_ReturnValue_1;          // 0x0158(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_159[0x7];                                      // 0x0159(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0160(0x0018)()
@@ -145,7 +145,7 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_41[0x7];                                       // 0x0041(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TScriptInterface<class Ibpi_gamestate_C>      CallFunc_GetSpawnedBehemoths_self_CastInput;       // 0x0048(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	TArray<class AArchonBehemoth*>                CallFunc_GetSpawnedBehemoths_SpawnedBehemoths;     // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonBehemoth*>                CallFunc_GetSpawnedBehemoths_SpawnedBehemoths;     // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_6C[0x4];                                       // 0x006C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AArchonBehemoth*                        CallFunc_Array_Get_Item;                           // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

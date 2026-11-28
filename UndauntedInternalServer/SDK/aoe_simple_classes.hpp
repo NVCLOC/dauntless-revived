@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
-#include "aoe_base_bp_classes.hpp"
 #include "aoe_damage_distribution_structs.hpp"
+#include "aoe_base_bp_classes.hpp"
+#include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "archon_impulse_structs.hpp"
 
@@ -34,8 +34,8 @@ public:
 	Eaoe_damage_distribution                      AoeDamageDistribution;                             // 0x0465(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_466[0x2];                                      // 0x0466(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   OverrideDamageRow;                                 // 0x0468(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
-	TArray<class UClass*>                         OverrideBuffsToApplyOnHit;                         // 0x0470(0x0010)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
-	TArray<struct Farchon_impulse>                ImpulsesToSpawnOnExplode;                          // 0x0480(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UClass*>                         OverrideBuffsToApplyOnHit;                         // 0x0470(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ExposeOnSpawn)
+	TArray<struct Farchon_impulse>                ImpulsesToSpawnOnExplode;                          // 0x0480(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          SkipVFX;                                           // 0x0490(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
 	uint8                                         Pad_491[0x3];                                      // 0x0491(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                ParticleScaleMult;                                 // 0x0494(0x000C)(Edit, BlueprintVisible, Net, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
@@ -50,8 +50,8 @@ public:
 	void OnSpawnImpulse(class UParticleSystemComponent* ParticleSystem);
 	void OverrideEffects();
 	void CustomAOELogic();
-	void UserConstructionScript();
 	void OnRep_ManuallySetParticleScale();
+	void UserConstructionScript();
 
 public:
 	static class UClass* StaticClass()

@@ -33,7 +33,7 @@ public:
 	struct FKey                                   K2Node_CustomEvent_Key_1;                          // 0x0048(0x0018)(HasGetValueTypeHash)
 	class FText                                   K2Node_CustomEvent_Label;                          // 0x0060(0x0018)()
 	struct FKey                                   K2Node_CustomEvent_Key;                            // 0x0078(0x0018)(HasGetValueTypeHash)
-	TArray<struct FButtonLegendHint>              K2Node_CustomEvent_ButtonHints;                    // 0x0090(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FButtonLegendHint>              K2Node_CustomEvent_ButtonHints;                    // 0x0090(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_w_button_legend_C_ExecuteUbergraph_w_button_legend;
 
@@ -42,7 +42,7 @@ DUMPER7_ASSERTS_w_button_legend_C_ExecuteUbergraph_w_button_legend;
 struct w_button_legend_C_Update_Button_Hints final
 {
 public:
-	TArray<struct FButtonLegendHint>              ButtonHints;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FButtonLegendHint>              ButtonHints;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_w_button_legend_C_Update_Button_Hints;
 

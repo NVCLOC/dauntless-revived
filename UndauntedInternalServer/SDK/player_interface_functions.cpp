@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iplayer_interface_C::GetIsJumping(bool* Is_Jumping_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsJumping", FnName));
 
 	Params::player_interface_C_GetIsJumping Parms{};
 
@@ -44,10 +42,8 @@ void Iplayer_interface_C::GetIsJumping(bool* Is_Jumping_)
 
 void Iplayer_interface_C::RemoveDebugComponent(class UActorComponent* Comp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "RemoveDebugComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RemoveDebugComponent", FnName));
 
 	Params::player_interface_C_RemoveDebugComponent Parms{};
 
@@ -67,10 +63,8 @@ void Iplayer_interface_C::RemoveDebugComponent(class UActorComponent* Comp)
 
 void Iplayer_interface_C::ConsumeStamina(float StaminaCost, EConsumeStaminaReason Reason, bool RestrictedByStaminaAmount_, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ConsumeStamina");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ConsumeStamina", FnName));
 
 	Params::player_interface_C_ConsumeStamina Parms{};
 
@@ -92,10 +86,8 @@ void Iplayer_interface_C::ConsumeStamina(float StaminaCost, EConsumeStaminaReaso
 
 void Iplayer_interface_C::OnGameModeStartEvent(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "OnGameModeStartEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OnGameModeStartEvent", FnName));
 
 	Params::player_interface_C_OnGameModeStartEvent Parms{};
 
@@ -113,10 +105,8 @@ void Iplayer_interface_C::OnGameModeStartEvent(bool* Success)
 
 void Iplayer_interface_C::GetIsFalling(bool* Is_Falling_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsFalling");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsFalling", FnName));
 
 	Params::player_interface_C_GetIsFalling Parms{};
 
@@ -134,10 +124,8 @@ void Iplayer_interface_C::GetIsFalling(bool* Is_Falling_)
 
 void Iplayer_interface_C::GetIsInSlowChargeState(bool* Is_slow_charging_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsInSlowChargeState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsInSlowChargeState", FnName));
 
 	Params::player_interface_C_GetIsInSlowChargeState Parms{};
 
@@ -155,10 +143,8 @@ void Iplayer_interface_C::GetIsInSlowChargeState(bool* Is_slow_charging_)
 
 void Iplayer_interface_C::GetIsInStaminaThresholdRecoveryPeriod(bool* Is_in_stamina_threshold_recovery_period_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsInStaminaThresholdRecoveryPeriod");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsInStaminaThresholdRecoveryPeriod", FnName));
 
 	Params::player_interface_C_GetIsInStaminaThresholdRecoveryPeriod Parms{};
 
@@ -176,10 +162,8 @@ void Iplayer_interface_C::GetIsInStaminaThresholdRecoveryPeriod(bool* Is_in_stam
 
 void Iplayer_interface_C::GetIsSheathed(bool* Weapon_Sheathed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsSheathed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsSheathed", FnName));
 
 	Params::player_interface_C_GetIsSheathed Parms{};
 
@@ -198,10 +182,8 @@ void Iplayer_interface_C::GetIsSheathed(bool* Weapon_Sheathed)
 
 void Iplayer_interface_C::GetPlayerStats(float* Current_Health, float* Current_Stamina)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetPlayerStats");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPlayerStats", FnName));
 
 	Params::player_interface_C_GetPlayerStats Parms{};
 
@@ -222,10 +204,8 @@ void Iplayer_interface_C::GetPlayerStats(float* Current_Health, float* Current_S
 
 void Iplayer_interface_C::GetClientUsedGamePad(bool* ClientUsedGamePad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetClientUsedGamePad");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetClientUsedGamePad", FnName));
 
 	Params::player_interface_C_GetClientUsedGamePad Parms{};
 
@@ -243,10 +223,8 @@ void Iplayer_interface_C::GetClientUsedGamePad(bool* ClientUsedGamePad)
 
 void Iplayer_interface_C::GetClientUsedMouse(bool* ClientUsedMouse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetClientUsedMouse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetClientUsedMouse", FnName));
 
 	Params::player_interface_C_GetClientUsedMouse Parms{};
 
@@ -262,10 +240,8 @@ void Iplayer_interface_C::GetClientUsedMouse(bool* ClientUsedMouse)
 
 void Iplayer_interface_C::CallLegalStuck()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "CallLegalStuck");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CallLegalStuck", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -274,14 +250,12 @@ void Iplayer_interface_C::CallLegalStuck()
 // Function player_interface.player_interface_C.GatherStringDataInterface
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FAppearanceStringData>*   AssetData                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FAppearanceStringData>*   AssetData                                              (Parm, OutParm, ZeroConstructor)
 
 void Iplayer_interface_C::GatherStringDataInterface(TArray<struct FAppearanceStringData>* AssetData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GatherStringDataInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GatherStringDataInterface", FnName));
 
 	Params::player_interface_C_GatherStringDataInterface Parms{};
 
@@ -295,14 +269,12 @@ void Iplayer_interface_C::GatherStringDataInterface(TArray<struct FAppearanceStr
 // Function player_interface.player_interface_C.ApplyStringDataInterface
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FAppearanceStringData>&String_Data                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FAppearanceStringData>&String_Data                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Iplayer_interface_C::ApplyStringDataInterface(const TArray<struct FAppearanceStringData>& String_Data)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ApplyStringDataInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ApplyStringDataInterface", FnName));
 
 	Params::player_interface_C_ApplyStringDataInterface Parms{};
 
@@ -319,10 +291,8 @@ void Iplayer_interface_C::ApplyStringDataInterface(const TArray<struct FAppearan
 
 void Iplayer_interface_C::GetBleedOutTimer(struct FTimerHandle* BleedOutTImer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetBleedOutTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBleedOutTimer", FnName));
 
 	Params::player_interface_C_GetBleedOutTimer Parms{};
 
@@ -340,10 +310,8 @@ void Iplayer_interface_C::GetBleedOutTimer(struct FTimerHandle* BleedOutTImer)
 
 void Iplayer_interface_C::GetNamePlate(class UWidgetComponent** Nameplate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetNamePlate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetNamePlate", FnName));
 
 	Params::player_interface_C_GetNamePlate Parms{};
 
@@ -362,10 +330,8 @@ void Iplayer_interface_C::GetNamePlate(class UWidgetComponent** Nameplate)
 
 void Iplayer_interface_C::ReviveFromBleedOut(class APawn* RevivingPawn, const struct FGameplayTag& Revive_Tag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ReviveFromBleedOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ReviveFromBleedOut", FnName));
 
 	Params::player_interface_C_ReviveFromBleedOut Parms{};
 
@@ -383,10 +349,8 @@ void Iplayer_interface_C::ReviveFromBleedOut(class APawn* RevivingPawn, const st
 
 void Iplayer_interface_C::GetCurrentHealth(float* CurrentHealth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetCurrentHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentHealth", FnName));
 
 	Params::player_interface_C_GetCurrentHealth Parms{};
 
@@ -404,10 +368,8 @@ void Iplayer_interface_C::GetCurrentHealth(float* CurrentHealth)
 
 void Iplayer_interface_C::GetReviveHealthThreshold(float* ReviveHealthThreshold)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetReviveHealthThreshold");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetReviveHealthThreshold", FnName));
 
 	Params::player_interface_C_GetReviveHealthThreshold Parms{};
 
@@ -425,10 +387,8 @@ void Iplayer_interface_C::GetReviveHealthThreshold(float* ReviveHealthThreshold)
 
 void Iplayer_interface_C::GetBleedOutState(bool* BleedoutState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetBleedOutState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBleedOutState", FnName));
 
 	Params::player_interface_C_GetBleedOutState Parms{};
 
@@ -446,10 +406,8 @@ void Iplayer_interface_C::GetBleedOutState(bool* BleedoutState)
 
 void Iplayer_interface_C::GetIsDying(bool* IsDying)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsDying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsDying", FnName));
 
 	Params::player_interface_C_GetIsDying Parms{};
 
@@ -467,10 +425,8 @@ void Iplayer_interface_C::GetIsDying(bool* IsDying)
 
 void Iplayer_interface_C::GetFollowCamera(class UCameraComponent** FollowCamera)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetFollowCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetFollowCamera", FnName));
 
 	Params::player_interface_C_GetFollowCamera Parms{};
 
@@ -486,10 +442,8 @@ void Iplayer_interface_C::GetFollowCamera(class UCameraComponent** FollowCamera)
 
 void Iplayer_interface_C::SingleClientNameplateInit()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SingleClientNameplateInit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SingleClientNameplateInit", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -502,10 +456,8 @@ void Iplayer_interface_C::SingleClientNameplateInit()
 
 void Iplayer_interface_C::RegisterInteraction(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "RegisterInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RegisterInteraction", FnName));
 
 	Params::player_interface_C_RegisterInteraction Parms{};
 
@@ -522,10 +474,8 @@ void Iplayer_interface_C::RegisterInteraction(class AActor* Actor)
 
 void Iplayer_interface_C::UnregisterInteraction(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "UnregisterInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UnregisterInteraction", FnName));
 
 	Params::player_interface_C_UnregisterInteraction Parms{};
 
@@ -542,10 +492,8 @@ void Iplayer_interface_C::UnregisterInteraction(class AActor* Actor)
 
 void Iplayer_interface_C::GetSkeletalMeshComponent(class USkeletalMeshComponent** SkeletalMeshComp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetSkeletalMeshComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSkeletalMeshComponent", FnName));
 
 	Params::player_interface_C_GetSkeletalMeshComponent Parms{};
 
@@ -559,14 +507,12 @@ void Iplayer_interface_C::GetSkeletalMeshComponent(class USkeletalMeshComponent*
 // Function player_interface.player_interface_C.GetWeaponMesh
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class USkeletalMeshComponent*>*  Mesh                                                   (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class USkeletalMeshComponent*>*  Mesh                                                   (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Iplayer_interface_C::GetWeaponMesh(TArray<class USkeletalMeshComponent*>* Mesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetWeaponMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetWeaponMesh", FnName));
 
 	Params::player_interface_C_GetWeaponMesh Parms{};
 
@@ -584,10 +530,8 @@ void Iplayer_interface_C::GetWeaponMesh(TArray<class USkeletalMeshComponent*>* M
 
 void Iplayer_interface_C::GetBodyType(ECharacterBodyType* BodyType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetBodyType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBodyType", FnName));
 
 	Params::player_interface_C_GetBodyType Parms{};
 
@@ -605,10 +549,8 @@ void Iplayer_interface_C::GetBodyType(ECharacterBodyType* BodyType)
 
 void Iplayer_interface_C::SetBodyType(ECharacterBodyType BodyType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetBodyType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetBodyType", FnName));
 
 	Params::player_interface_C_SetBodyType Parms{};
 
@@ -625,10 +567,8 @@ void Iplayer_interface_C::SetBodyType(ECharacterBodyType BodyType)
 
 void Iplayer_interface_C::GetHairSlotComponent(class USkeletalMeshComponent** HairSlotComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetHairSlotComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetHairSlotComponent", FnName));
 
 	Params::player_interface_C_GetHairSlotComponent Parms{};
 
@@ -642,18 +582,16 @@ void Iplayer_interface_C::GetHairSlotComponent(class USkeletalMeshComponent** Ha
 // Function player_interface.player_interface_C.DoEmote
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// int32                                   EmoteId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// int32                                   emoteID                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Iplayer_interface_C::DoEmote(int32 EmoteId)
+void Iplayer_interface_C::DoEmote(int32 emoteID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "DoEmote");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DoEmote", FnName));
 
 	Params::player_interface_C_DoEmote Parms{};
 
-	Parms.EmoteId = EmoteId;
+	Parms.emoteID = emoteID;
 
 	AsUObject()->ProcessEvent(Func, &Parms);
 }
@@ -666,10 +604,8 @@ void Iplayer_interface_C::DoEmote(int32 EmoteId)
 
 void Iplayer_interface_C::GetLantern(class AArchonLantern** Lantern)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetLantern");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetLantern", FnName));
 
 	Params::player_interface_C_GetLantern Parms{};
 
@@ -685,10 +621,8 @@ void Iplayer_interface_C::GetLantern(class AArchonLantern** Lantern)
 
 void Iplayer_interface_C::UpdateHighlightComponents()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "UpdateHighlightComponents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateHighlightComponents", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -701,10 +635,8 @@ void Iplayer_interface_C::UpdateHighlightComponents()
 
 void Iplayer_interface_C::GetHeadSlotComponent_(class USkeletalMeshComponent** Head_Slot_Component)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetHeadSlotComponent ");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetHeadSlotComponent ", FnName));
 
 	Params::player_interface_C_GetHeadSlotComponent_ Parms{};
 
@@ -722,10 +654,8 @@ void Iplayer_interface_C::GetHeadSlotComponent_(class USkeletalMeshComponent** H
 
 void Iplayer_interface_C::SetEarlyOutOfMontage(bool EarlyOutOfMontage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetEarlyOutOfMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetEarlyOutOfMontage", FnName));
 
 	Params::player_interface_C_SetEarlyOutOfMontage Parms{};
 
@@ -742,10 +672,8 @@ void Iplayer_interface_C::SetEarlyOutOfMontage(bool EarlyOutOfMontage)
 
 void Iplayer_interface_C::UpdateTranslateWarpTargetPosition(const struct FVector& Position)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "UpdateTranslateWarpTargetPosition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateTranslateWarpTargetPosition", FnName));
 
 	Params::player_interface_C_UpdateTranslateWarpTargetPosition Parms{};
 
@@ -765,10 +693,8 @@ void Iplayer_interface_C::UpdateTranslateWarpTargetPosition(const struct FVector
 
 void Iplayer_interface_C::PlayNetworkedMontage(class UAnimMontage* Montage, float ScaleFactor, float PlayRate, class FName Section)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "PlayNetworkedMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PlayNetworkedMontage", FnName));
 
 	Params::player_interface_C_PlayNetworkedMontage Parms{};
 
@@ -789,10 +715,8 @@ void Iplayer_interface_C::PlayNetworkedMontage(class UAnimMontage* Montage, floa
 
 void Iplayer_interface_C::SetCollisionWithDestructible(bool Enabled, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetCollisionWithDestructible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCollisionWithDestructible", FnName));
 
 	Params::player_interface_C_SetCollisionWithDestructible Parms{};
 
@@ -812,10 +736,8 @@ void Iplayer_interface_C::SetCollisionWithDestructible(bool Enabled, bool* Retur
 
 void Iplayer_interface_C::Set_Dodge_And_Jump_Enable_State(bool Enabled_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "Set Dodge And Jump Enable State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Set Dodge And Jump Enable State", FnName));
 
 	Params::player_interface_C_Set_Dodge_And_Jump_Enable_State Parms{};
 
@@ -832,10 +754,8 @@ void Iplayer_interface_C::Set_Dodge_And_Jump_Enable_State(bool Enabled_)
 
 void Iplayer_interface_C::GetAbilitySystemComponent(class UAbilitySystemComponent** AbilitySystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetAbilitySystemComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetAbilitySystemComponent", FnName));
 
 	Params::player_interface_C_GetAbilitySystemComponent Parms{};
 
@@ -853,10 +773,8 @@ void Iplayer_interface_C::GetAbilitySystemComponent(class UAbilitySystemComponen
 
 void Iplayer_interface_C::GetBleedoutLevel(int32* Level)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetBleedoutLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBleedoutLevel", FnName));
 
 	Params::player_interface_C_GetBleedoutLevel Parms{};
 
@@ -874,10 +792,8 @@ void Iplayer_interface_C::GetBleedoutLevel(int32* Level)
 
 void Iplayer_interface_C::EnterBleedout(float DurationPerBleedoutLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "EnterBleedout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EnterBleedout", FnName));
 
 	Params::player_interface_C_EnterBleedout Parms{};
 
@@ -890,14 +806,12 @@ void Iplayer_interface_C::EnterBleedout(float DurationPerBleedoutLevel)
 // Function player_interface.player_interface_C.GetDynamicMaterials
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*DynamicMaterials                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*DynamicMaterials                                       (Parm, OutParm, ZeroConstructor)
 
 void Iplayer_interface_C::GetDynamicMaterials(TArray<class UMaterialInstanceDynamic*>* DynamicMaterials)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetDynamicMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDynamicMaterials", FnName));
 
 	Params::player_interface_C_GetDynamicMaterials Parms{};
 
@@ -915,10 +829,8 @@ void Iplayer_interface_C::GetDynamicMaterials(TArray<class UMaterialInstanceDyna
 
 void Iplayer_interface_C::IsInteracting(bool* Interacting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsInteracting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsInteracting", FnName));
 
 	Params::player_interface_C_IsInteracting Parms{};
 
@@ -936,10 +848,8 @@ void Iplayer_interface_C::IsInteracting(bool* Interacting)
 
 void Iplayer_interface_C::GetCombatComponent(class UArchonCombatComponent** CombatComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetCombatComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCombatComponent", FnName));
 
 	Params::player_interface_C_GetCombatComponent Parms{};
 
@@ -957,10 +867,8 @@ void Iplayer_interface_C::GetCombatComponent(class UArchonCombatComponent** Comb
 
 void Iplayer_interface_C::GetCinematicState(ECinematicPlayerState* State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCinematicState", FnName));
 
 	Params::player_interface_C_GetCinematicState Parms{};
 
@@ -979,10 +887,8 @@ void Iplayer_interface_C::GetCinematicState(ECinematicPlayerState* State)
 
 void Iplayer_interface_C::SetCinematicState(ECinematicPlayerState CinematicState, ECinematicPlayerState* CinematicStte)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCinematicState", FnName));
 
 	Params::player_interface_C_SetCinematicState Parms{};
 
@@ -1002,10 +908,8 @@ void Iplayer_interface_C::SetCinematicState(ECinematicPlayerState CinematicState
 
 void Iplayer_interface_C::EnableIKinema(bool EnableIKinema_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "EnableIKinema");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EnableIKinema", FnName));
 
 	Params::player_interface_C_EnableIKinema Parms{};
 
@@ -1018,19 +922,17 @@ void Iplayer_interface_C::EnableIKinema(bool EnableIKinema_0)
 // Function player_interface.player_interface_C.SetMaxDesiredLocoState
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // EArchonLocomotionState                  MaxDesiredLocoState                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Iplayer_interface_C::SetMaxDesiredLocoState(bool enable, EArchonLocomotionState MaxDesiredLocoState)
+void Iplayer_interface_C::SetMaxDesiredLocoState(bool Enable, EArchonLocomotionState MaxDesiredLocoState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetMaxDesiredLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetMaxDesiredLocoState", FnName));
 
 	Params::player_interface_C_SetMaxDesiredLocoState Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 	Parms.MaxDesiredLocoState = MaxDesiredLocoState;
 
 	AsUObject()->ProcessEvent(Func, &Parms);
@@ -1044,10 +946,8 @@ void Iplayer_interface_C::SetMaxDesiredLocoState(bool enable, EArchonLocomotionS
 
 void Iplayer_interface_C::GetLoadout(class AArchonLoadout** LOADOUT)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetLoadout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetLoadout", FnName));
 
 	Params::player_interface_C_GetLoadout Parms{};
 
@@ -1063,10 +963,8 @@ void Iplayer_interface_C::GetLoadout(class AArchonLoadout** LOADOUT)
 
 void Iplayer_interface_C::StartAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "StartAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StartAiming", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1077,10 +975,8 @@ void Iplayer_interface_C::StartAiming()
 
 void Iplayer_interface_C::StopAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "StopAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StopAiming", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1093,10 +989,8 @@ void Iplayer_interface_C::StopAiming()
 
 void Iplayer_interface_C::IsBannerEnabled(bool* IsEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsBannerEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsBannerEnabled", FnName));
 
 	Params::player_interface_C_IsBannerEnabled Parms{};
 
@@ -1114,10 +1008,8 @@ void Iplayer_interface_C::IsBannerEnabled(bool* IsEnabled)
 
 void Iplayer_interface_C::GetPonytailComponent(class USkeletalMeshComponent** ponytail)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetPonytailComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPonytailComponent", FnName));
 
 	Params::player_interface_C_GetPonytailComponent Parms{};
 
@@ -1133,10 +1025,8 @@ void Iplayer_interface_C::GetPonytailComponent(class USkeletalMeshComponent** po
 
 void Iplayer_interface_C::UpdateHasLoadedInt()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "UpdateHasLoadedInt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateHasLoadedInt", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1150,10 +1040,8 @@ void Iplayer_interface_C::UpdateHasLoadedInt()
 
 void Iplayer_interface_C::PlayerStateMeetsRequirements(const struct Fplayer_requirements_str& PlayerRequirements, bool* PassesRequirements)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "PlayerStateMeetsRequirements");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PlayerStateMeetsRequirements", FnName));
 
 	Params::player_interface_C_PlayerStateMeetsRequirements Parms{};
 
@@ -1173,10 +1061,8 @@ void Iplayer_interface_C::PlayerStateMeetsRequirements(const struct Fplayer_requ
 
 void Iplayer_interface_C::GetSprintInputValue(bool* Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetSprintInputValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSprintInputValue", FnName));
 
 	Params::player_interface_C_GetSprintInputValue Parms{};
 
@@ -1194,10 +1080,8 @@ void Iplayer_interface_C::GetSprintInputValue(bool* Value)
 
 void Iplayer_interface_C::TogglePlayerFade(bool Fade)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "TogglePlayerFade");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TogglePlayerFade", FnName));
 
 	Params::player_interface_C_TogglePlayerFade Parms{};
 
@@ -1214,10 +1098,8 @@ void Iplayer_interface_C::TogglePlayerFade(bool Fade)
 
 void Iplayer_interface_C::ToggleHideWeapon(bool Hide_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ToggleHideWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ToggleHideWeapon", FnName));
 
 	Params::player_interface_C_ToggleHideWeapon Parms{};
 
@@ -1234,10 +1116,8 @@ void Iplayer_interface_C::ToggleHideWeapon(bool Hide_)
 
 void Iplayer_interface_C::GetHelmHidingSetting(class FString* Helm_Hiding)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetHelmHidingSetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetHelmHidingSetting", FnName));
 
 	Params::player_interface_C_GetHelmHidingSetting Parms{};
 
@@ -1255,10 +1135,8 @@ void Iplayer_interface_C::GetHelmHidingSetting(class FString* Helm_Hiding)
 
 void Iplayer_interface_C::SetHelmHidingSetting(const class FString& helm_hide_setting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetHelmHidingSetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetHelmHidingSetting", FnName));
 
 	Params::player_interface_C_SetHelmHidingSetting Parms{};
 
@@ -1276,10 +1154,8 @@ void Iplayer_interface_C::SetHelmHidingSetting(const class FString& helm_hide_se
 
 void Iplayer_interface_C::SetMontagePauseWindow(float PlayRate, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetMontagePauseWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetMontagePauseWindow", FnName));
 
 	Params::player_interface_C_SetMontagePauseWindow Parms{};
 
@@ -1297,10 +1173,8 @@ void Iplayer_interface_C::SetMontagePauseWindow(float PlayRate, float Duration)
 
 void Iplayer_interface_C::GetLastDamagedActor(class AActor** LastDamagedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetLastDamagedActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetLastDamagedActor", FnName));
 
 	Params::player_interface_C_GetLastDamagedActor Parms{};
 
@@ -1316,10 +1190,8 @@ void Iplayer_interface_C::GetLastDamagedActor(class AActor** LastDamagedActor)
 
 void Iplayer_interface_C::AddEmpoweredWeaponEffectsStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "AddEmpoweredWeaponEffectsStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddEmpoweredWeaponEffectsStack", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1330,10 +1202,8 @@ void Iplayer_interface_C::AddEmpoweredWeaponEffectsStack()
 
 void Iplayer_interface_C::RemoveEmpoweredWeaponEffectsStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "RemoveEmpoweredWeaponEffectsStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RemoveEmpoweredWeaponEffectsStack", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1346,10 +1216,8 @@ void Iplayer_interface_C::RemoveEmpoweredWeaponEffectsStack()
 
 void Iplayer_interface_C::GetLastDamagedMonsterPart(class UMonsterPartComponent** MonsterPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetLastDamagedMonsterPart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetLastDamagedMonsterPart", FnName));
 
 	Params::player_interface_C_GetLastDamagedMonsterPart Parms{};
 
@@ -1365,10 +1233,8 @@ void Iplayer_interface_C::GetLastDamagedMonsterPart(class UMonsterPartComponent*
 
 void Iplayer_interface_C::DisableLocoTransitions()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "DisableLocoTransitions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DisableLocoTransitions", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1379,10 +1245,8 @@ void Iplayer_interface_C::DisableLocoTransitions()
 
 void Iplayer_interface_C::EnableLocoTransitions()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "EnableLocoTransitions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EnableLocoTransitions", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1395,10 +1259,8 @@ void Iplayer_interface_C::EnableLocoTransitions()
 
 void Iplayer_interface_C::IsInCity(bool* IsInCity_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsInCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsInCity", FnName));
 
 	Params::player_interface_C_IsInCity Parms{};
 
@@ -1416,10 +1278,8 @@ void Iplayer_interface_C::IsInCity(bool* IsInCity_0)
 
 void Iplayer_interface_C::IsInLobby(bool* IsInLobby_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsInLobby");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsInLobby", FnName));
 
 	Params::player_interface_C_IsInLobby Parms{};
 
@@ -1437,10 +1297,8 @@ void Iplayer_interface_C::IsInLobby(bool* IsInLobby_0)
 
 void Iplayer_interface_C::SetWeaponAbilityDamageRowOverride(class FName WeaponAbilityDamageRowOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetWeaponAbilityDamageRowOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetWeaponAbilityDamageRowOverride", FnName));
 
 	Params::player_interface_C_SetWeaponAbilityDamageRowOverride Parms{};
 
@@ -1455,10 +1313,8 @@ void Iplayer_interface_C::SetWeaponAbilityDamageRowOverride(class FName WeaponAb
 
 void Iplayer_interface_C::ClearWeaponAbilityDamageRowOverride()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ClearWeaponAbilityDamageRowOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ClearWeaponAbilityDamageRowOverride", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1471,10 +1327,8 @@ void Iplayer_interface_C::ClearWeaponAbilityDamageRowOverride()
 
 void Iplayer_interface_C::GetWeaponAbilityDamageRowOverride(class FName* WeaponAbilityDamageRowOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetWeaponAbilityDamageRowOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetWeaponAbilityDamageRowOverride", FnName));
 
 	Params::player_interface_C_GetWeaponAbilityDamageRowOverride Parms{};
 
@@ -1490,10 +1344,8 @@ void Iplayer_interface_C::GetWeaponAbilityDamageRowOverride(class FName* WeaponA
 
 void Iplayer_interface_C::ApplyShouldCheatDeathFromAboutToDie()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ApplyShouldCheatDeathFromAboutToDie");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ApplyShouldCheatDeathFromAboutToDie", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1506,10 +1358,8 @@ void Iplayer_interface_C::ApplyShouldCheatDeathFromAboutToDie()
 
 void Iplayer_interface_C::GetFacialHairSlotComponent(class USkeletalMeshComponent** Facial_Hair_Slot)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetFacialHairSlotComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetFacialHairSlotComponent", FnName));
 
 	Params::player_interface_C_GetFacialHairSlotComponent Parms{};
 
@@ -1523,18 +1373,16 @@ void Iplayer_interface_C::GetFacialHairSlotComponent(class USkeletalMeshComponen
 // Function player_interface.player_interface_C.SetEmoteTurnWarpEnabled
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Iplayer_interface_C::SetEmoteTurnWarpEnabled(bool enable)
+void Iplayer_interface_C::SetEmoteTurnWarpEnabled(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetEmoteTurnWarpEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetEmoteTurnWarpEnabled", FnName));
 
 	Params::player_interface_C_SetEmoteTurnWarpEnabled Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	AsUObject()->ProcessEvent(Func, &Parms);
 }
@@ -1547,10 +1395,8 @@ void Iplayer_interface_C::SetEmoteTurnWarpEnabled(bool enable)
 
 void Iplayer_interface_C::IsHelmVisible(bool* Visible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsHelmVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsHelmVisible", FnName));
 
 	Params::player_interface_C_IsHelmVisible Parms{};
 
@@ -1568,10 +1414,8 @@ void Iplayer_interface_C::IsHelmVisible(bool* Visible)
 
 void Iplayer_interface_C::GetNumPlayersReviving(int32* NumPlayers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetNumPlayersReviving");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetNumPlayersReviving", FnName));
 
 	Params::player_interface_C_GetNumPlayersReviving Parms{};
 
@@ -1589,10 +1433,8 @@ void Iplayer_interface_C::GetNumPlayersReviving(int32* NumPlayers)
 
 void Iplayer_interface_C::GetIsSprinting(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsSprinting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsSprinting", FnName));
 
 	Params::player_interface_C_GetIsSprinting Parms{};
 
@@ -1610,10 +1452,8 @@ void Iplayer_interface_C::GetIsSprinting(bool* Return)
 
 void Iplayer_interface_C::ResetMaxFallTimer(bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ResetMaxFallTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ResetMaxFallTimer", FnName));
 
 	Params::player_interface_C_ResetMaxFallTimer Parms{};
 
@@ -1629,10 +1469,8 @@ void Iplayer_interface_C::ResetMaxFallTimer(bool* Out)
 
 void Iplayer_interface_C::ShowPlayerMarker()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ShowPlayerMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ShowPlayerMarker", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1643,10 +1481,8 @@ void Iplayer_interface_C::ShowPlayerMarker()
 
 void Iplayer_interface_C::HidePlayerMarker()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "HidePlayerMarker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"HidePlayerMarker", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1655,14 +1491,12 @@ void Iplayer_interface_C::HidePlayerMarker()
 // Function player_interface.player_interface_C.GetBodyMaterials
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, ZeroConstructor)
 
 void Iplayer_interface_C::GetBodyMaterials(TArray<class UMaterialInstanceDynamic*>* MaterialInstances)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetBodyMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBodyMaterials", FnName));
 
 	Params::player_interface_C_GetBodyMaterials Parms{};
 
@@ -1676,14 +1510,12 @@ void Iplayer_interface_C::GetBodyMaterials(TArray<class UMaterialInstanceDynamic
 // Function player_interface.player_interface_C.GetWeaponMaterials
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, ZeroConstructor)
 
 void Iplayer_interface_C::GetWeaponMaterials(TArray<class UMaterialInstanceDynamic*>* MaterialInstances)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetWeaponMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetWeaponMaterials", FnName));
 
 	Params::player_interface_C_GetWeaponMaterials Parms{};
 
@@ -1701,10 +1533,8 @@ void Iplayer_interface_C::GetWeaponMaterials(TArray<class UMaterialInstanceDynam
 
 void Iplayer_interface_C::RotateCameratoTargetInterface(const struct FRotator& TargetRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "RotateCameratoTargetInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RotateCameratoTargetInterface", FnName));
 
 	Params::player_interface_C_RotateCameratoTargetInterface Parms{};
 
@@ -1721,10 +1551,8 @@ void Iplayer_interface_C::RotateCameratoTargetInterface(const struct FRotator& T
 
 void Iplayer_interface_C::TriggerEmoteInterface(int32 EmoteIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "TriggerEmoteInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TriggerEmoteInterface", FnName));
 
 	Params::player_interface_C_TriggerEmoteInterface Parms{};
 
@@ -1739,10 +1567,8 @@ void Iplayer_interface_C::TriggerEmoteInterface(int32 EmoteIndex)
 
 void Iplayer_interface_C::TriggerBannerPlantInterface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "TriggerBannerPlantInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TriggerBannerPlantInterface", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -1755,10 +1581,8 @@ void Iplayer_interface_C::TriggerBannerPlantInterface()
 
 void Iplayer_interface_C::SetAutoPlayerActiveInterface(bool AutoPlayerActive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetAutoPlayerActiveInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetAutoPlayerActiveInterface", FnName));
 
 	Params::player_interface_C_SetAutoPlayerActiveInterface Parms{};
 
@@ -1775,10 +1599,8 @@ void Iplayer_interface_C::SetAutoPlayerActiveInterface(bool AutoPlayerActive)
 
 void Iplayer_interface_C::SetGenderIdentity(ECharacterGender GenderId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetGenderIdentity", FnName));
 
 	Params::player_interface_C_SetGenderIdentity Parms{};
 
@@ -1795,10 +1617,8 @@ void Iplayer_interface_C::SetGenderIdentity(ECharacterGender GenderId)
 
 void Iplayer_interface_C::GetIsLocalPlayerAudioEnabled(bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsLocalPlayerAudioEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsLocalPlayerAudioEnabled", FnName));
 
 	Params::player_interface_C_GetIsLocalPlayerAudioEnabled Parms{};
 
@@ -1816,10 +1636,8 @@ void Iplayer_interface_C::GetIsLocalPlayerAudioEnabled(bool* Out)
 
 bool Iplayer_interface_C::CanPerformEmote()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "CanPerformEmote");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CanPerformEmote", FnName));
 
 	Params::player_interface_C_CanPerformEmote Parms{};
 
@@ -1836,10 +1654,8 @@ bool Iplayer_interface_C::CanPerformEmote()
 
 void Iplayer_interface_C::GetHairColour(struct FLinearColor* hair_colour)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetHairColour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetHairColour", FnName));
 
 	Params::player_interface_C_GetHairColour Parms{};
 
@@ -1857,10 +1673,8 @@ void Iplayer_interface_C::GetHairColour(struct FLinearColor* hair_colour)
 
 void Iplayer_interface_C::SetLanternGlowIntensity(float emissive_value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetLanternGlowIntensity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetLanternGlowIntensity", FnName));
 
 	Params::player_interface_C_SetLanternGlowIntensity Parms{};
 
@@ -1877,10 +1691,8 @@ void Iplayer_interface_C::SetLanternGlowIntensity(float emissive_value)
 
 void Iplayer_interface_C::SetLookAtEnabled(bool Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetLookAtEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetLookAtEnabled", FnName));
 
 	Params::player_interface_C_SetLookAtEnabled Parms{};
 
@@ -1897,10 +1709,8 @@ void Iplayer_interface_C::SetLookAtEnabled(bool Enabled)
 
 void Iplayer_interface_C::GetCurrentLocomotionState(EArchonLocomotionState* State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetCurrentLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentLocomotionState", FnName));
 
 	Params::player_interface_C_GetCurrentLocomotionState Parms{};
 
@@ -1918,10 +1728,8 @@ void Iplayer_interface_C::GetCurrentLocomotionState(EArchonLocomotionState* Stat
 
 void Iplayer_interface_C::GetIsAttackingInterface(bool* IsAttacking)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsAttackingInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsAttackingInterface", FnName));
 
 	Params::player_interface_C_GetIsAttackingInterface Parms{};
 
@@ -1939,10 +1747,8 @@ void Iplayer_interface_C::GetIsAttackingInterface(bool* IsAttacking)
 
 void Iplayer_interface_C::GetIsDodgingInterface(bool* IsDodging)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsDodgingInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsDodgingInterface", FnName));
 
 	Params::player_interface_C_GetIsDodgingInterface Parms{};
 
@@ -1960,10 +1766,8 @@ void Iplayer_interface_C::GetIsDodgingInterface(bool* IsDodging)
 
 void Iplayer_interface_C::SetAutoPlayerAutorunInterface(bool Autorun)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetAutoPlayerAutorunInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetAutoPlayerAutorunInterface", FnName));
 
 	Params::player_interface_C_SetAutoPlayerAutorunInterface Parms{};
 
@@ -1980,10 +1784,8 @@ void Iplayer_interface_C::SetAutoPlayerAutorunInterface(bool Autorun)
 
 void Iplayer_interface_C::GetIsInCave(bool* IsInCave)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsInCave");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsInCave", FnName));
 
 	Params::player_interface_C_GetIsInCave Parms{};
 
@@ -2001,10 +1803,8 @@ void Iplayer_interface_C::GetIsInCave(bool* IsInCave)
 
 void Iplayer_interface_C::SetIsInCave(bool IsInCave)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetIsInCave");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetIsInCave", FnName));
 
 	Params::player_interface_C_SetIsInCave Parms{};
 
@@ -2019,10 +1819,8 @@ void Iplayer_interface_C::SetIsInCave(bool IsInCave)
 
 void Iplayer_interface_C::RecoverFromFall()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "RecoverFromFall");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RecoverFromFall", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -2043,10 +1841,8 @@ void Iplayer_interface_C::RecoverFromFall()
 
 void Iplayer_interface_C::StartCameraTransition(class UCurveFloat* TargetCurve, const struct FVector& CameraOffsetNoLag, const struct FVector& CameraOffset, const struct FVector& CameraTargetOffset, float CameraArmLengthOffset, float CameraTime, float CameraFOVDelta, float CameraLagSpeed, bool ApplyAsDelta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "StartCameraTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StartCameraTransition", FnName));
 
 	Params::player_interface_C_StartCameraTransition Parms{};
 
@@ -2072,10 +1868,8 @@ void Iplayer_interface_C::StartCameraTransition(class UCurveFloat* TargetCurve, 
 
 void Iplayer_interface_C::StartCameraTransitionBlendOut(class UCurveFloat* TargetCurve, float CameraTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "StartCameraTransitionBlendOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StartCameraTransitionBlendOut", FnName));
 
 	Params::player_interface_C_StartCameraTransitionBlendOut Parms{};
 
@@ -2093,10 +1887,8 @@ void Iplayer_interface_C::StartCameraTransitionBlendOut(class UCurveFloat* Targe
 
 void Iplayer_interface_C::IsAPlayerCharacter(bool* IsAPlayerCharacter_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsAPlayerCharacter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsAPlayerCharacter", FnName));
 
 	Params::player_interface_C_IsAPlayerCharacter Parms{};
 
@@ -2114,10 +1906,8 @@ void Iplayer_interface_C::IsAPlayerCharacter(bool* IsAPlayerCharacter_0)
 
 void Iplayer_interface_C::IsVentJumping(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsVentJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsVentJumping", FnName));
 
 	Params::player_interface_C_IsVentJumping Parms{};
 
@@ -2135,10 +1925,8 @@ void Iplayer_interface_C::IsVentJumping(bool* Return)
 
 void Iplayer_interface_C::IsStrafing(bool* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsStrafing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsStrafing", FnName));
 
 	Params::player_interface_C_IsStrafing Parms{};
 
@@ -2156,10 +1944,8 @@ void Iplayer_interface_C::IsStrafing(bool* NewParam)
 
 void Iplayer_interface_C::IsInEdgeRecovery(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsInEdgeRecovery");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsInEdgeRecovery", FnName));
 
 	Params::player_interface_C_IsInEdgeRecovery Parms{};
 
@@ -2177,10 +1963,8 @@ void Iplayer_interface_C::IsInEdgeRecovery(bool* Return)
 
 void Iplayer_interface_C::GetJumpType(Ejump_type_enum* JumpType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetJumpType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetJumpType", FnName));
 
 	Params::player_interface_C_GetJumpType Parms{};
 
@@ -2198,10 +1982,8 @@ void Iplayer_interface_C::GetJumpType(Ejump_type_enum* JumpType)
 
 void Iplayer_interface_C::GetDesiredLocomotionState(EArchonLocomotionState* DesiredLocomotionState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetDesiredLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDesiredLocomotionState", FnName));
 
 	Params::player_interface_C_GetDesiredLocomotionState Parms{};
 
@@ -2219,10 +2001,8 @@ void Iplayer_interface_C::GetDesiredLocomotionState(EArchonLocomotionState* Desi
 
 void Iplayer_interface_C::CanMove(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "CanMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CanMove", FnName));
 
 	Params::player_interface_C_CanMove Parms{};
 
@@ -2240,10 +2020,8 @@ void Iplayer_interface_C::CanMove(bool* Return)
 
 void Iplayer_interface_C::IsIkinemaEnabled(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsIkinemaEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsIkinemaEnabled", FnName));
 
 	Params::player_interface_C_IsIkinemaEnabled Parms{};
 
@@ -2261,10 +2039,8 @@ void Iplayer_interface_C::IsIkinemaEnabled(bool* Return)
 
 void Iplayer_interface_C::ClampCamera(bool Clamp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ClampCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ClampCamera", FnName));
 
 	Params::player_interface_C_ClampCamera Parms{};
 
@@ -2281,10 +2057,8 @@ void Iplayer_interface_C::ClampCamera(bool Clamp)
 
 void Iplayer_interface_C::SetStrafeSpeedMod(float SpeedMod)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetStrafeSpeedMod");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetStrafeSpeedMod", FnName));
 
 	Params::player_interface_C_SetStrafeSpeedMod Parms{};
 
@@ -2297,18 +2071,16 @@ void Iplayer_interface_C::SetStrafeSpeedMod(float SpeedMod)
 // Function player_interface.player_interface_C.EnableWeatherParticles
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Iplayer_interface_C::EnableWeatherParticles(bool enable)
+void Iplayer_interface_C::EnableWeatherParticles(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "EnableWeatherParticles");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EnableWeatherParticles", FnName));
 
 	Params::player_interface_C_EnableWeatherParticles Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	AsUObject()->ProcessEvent(Func, &Parms);
 }
@@ -2319,10 +2091,8 @@ void Iplayer_interface_C::EnableWeatherParticles(bool enable)
 
 void Iplayer_interface_C::EndCameraTransitionOut()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "EndCameraTransitionOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EndCameraTransitionOut", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -2335,10 +2105,8 @@ void Iplayer_interface_C::EndCameraTransitionOut()
 
 void Iplayer_interface_C::GetIsValidSprintAttempt(bool* Valid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetIsValidSprintAttempt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIsValidSprintAttempt", FnName));
 
 	Params::player_interface_C_GetIsValidSprintAttempt Parms{};
 
@@ -2356,10 +2124,8 @@ void Iplayer_interface_C::GetIsValidSprintAttempt(bool* Valid)
 
 void Iplayer_interface_C::GetPlayerStates(struct Fplayer_states_struct* States)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetPlayerStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPlayerStates", FnName));
 
 	Params::player_interface_C_GetPlayerStates Parms{};
 
@@ -2375,10 +2141,8 @@ void Iplayer_interface_C::GetPlayerStates(struct Fplayer_states_struct* States)
 
 void Iplayer_interface_C::ServerBleedHitVFXInterface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ServerBleedHitVFXInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ServerBleedHitVFXInterface", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -2387,14 +2151,12 @@ void Iplayer_interface_C::ServerBleedHitVFXInterface()
 // Function player_interface.player_interface_C.GetPlayerSkinMaterials
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*PlayerSkinMaterials                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*PlayerSkinMaterials                                    (Parm, OutParm, ZeroConstructor)
 
 void Iplayer_interface_C::GetPlayerSkinMaterials(TArray<class UMaterialInstanceDynamic*>* PlayerSkinMaterials)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetPlayerSkinMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPlayerSkinMaterials", FnName));
 
 	Params::player_interface_C_GetPlayerSkinMaterials Parms{};
 
@@ -2408,18 +2170,16 @@ void Iplayer_interface_C::GetPlayerSkinMaterials(TArray<class UMaterialInstanceD
 // Function player_interface.player_interface_C.SetPelvisCorrection
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Iplayer_interface_C::SetPelvisCorrection(bool enable)
+void Iplayer_interface_C::SetPelvisCorrection(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetPelvisCorrection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetPelvisCorrection", FnName));
 
 	Params::player_interface_C_SetPelvisCorrection Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	AsUObject()->ProcessEvent(Func, &Parms);
 }
@@ -2432,10 +2192,8 @@ void Iplayer_interface_C::SetPelvisCorrection(bool enable)
 
 void Iplayer_interface_C::GetPelvisCorrection(bool* Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetPelvisCorrection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPelvisCorrection", FnName));
 
 	Params::player_interface_C_GetPelvisCorrection Parms{};
 
@@ -2455,10 +2213,8 @@ void Iplayer_interface_C::GetPelvisCorrection(bool* Enabled)
 
 void Iplayer_interface_C::ResyncMovementMode(EMovementMode NewMovement, uint8 NewCustomMovementMode, const struct FTransform& NewTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ResyncMovementMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ResyncMovementMode", FnName));
 
 	Params::player_interface_C_ResyncMovementMode Parms{};
 
@@ -2478,10 +2234,8 @@ void Iplayer_interface_C::ResyncMovementMode(EMovementMode NewMovement, uint8 Ne
 
 void Iplayer_interface_C::SetCollisionWithAMonster(bool Enabled, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetCollisionWithAMonster");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCollisionWithAMonster", FnName));
 
 	Params::player_interface_C_SetCollisionWithAMonster Parms{};
 
@@ -2501,10 +2255,8 @@ void Iplayer_interface_C::SetCollisionWithAMonster(bool Enabled, bool* Return)
 
 void Iplayer_interface_C::ScaleInputTurnRate(float Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ScaleInputTurnRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ScaleInputTurnRate", FnName));
 
 	Params::player_interface_C_ScaleInputTurnRate Parms{};
 
@@ -2519,10 +2271,8 @@ void Iplayer_interface_C::ScaleInputTurnRate(float Scale)
 
 void Iplayer_interface_C::ResetInputTurnRate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "ResetInputTurnRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ResetInputTurnRate", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -2535,10 +2285,8 @@ void Iplayer_interface_C::ResetInputTurnRate()
 
 void Iplayer_interface_C::GetBPLastMovementInputVector(struct FVector* LastMovementInputVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetBPLastMovementInputVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBPLastMovementInputVector", FnName));
 
 	Params::player_interface_C_GetBPLastMovementInputVector Parms{};
 
@@ -2554,10 +2302,8 @@ void Iplayer_interface_C::GetBPLastMovementInputVector(struct FVector* LastMovem
 
 void Iplayer_interface_C::StartCameraFadeIn()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "StartCameraFadeIn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StartCameraFadeIn", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -2570,10 +2316,8 @@ void Iplayer_interface_C::StartCameraFadeIn()
 
 void Iplayer_interface_C::SetSprintInput(bool NewValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetSprintInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetSprintInput", FnName));
 
 	Params::player_interface_C_SetSprintInput Parms{};
 
@@ -2591,10 +2335,8 @@ void Iplayer_interface_C::SetSprintInput(bool NewValue)
 
 void Iplayer_interface_C::SetJumping(Ejump_type_enum JumpType, bool IsJumping)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetJumping", FnName));
 
 	Params::player_interface_C_SetJumping Parms{};
 
@@ -2612,10 +2354,8 @@ void Iplayer_interface_C::SetJumping(Ejump_type_enum JumpType, bool IsJumping)
 
 void Iplayer_interface_C::SetIsJumping(bool IsJumping)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetIsJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetIsJumping", FnName));
 
 	Params::player_interface_C_SetIsJumping Parms{};
 
@@ -2633,10 +2373,8 @@ void Iplayer_interface_C::SetIsJumping(bool IsJumping)
 
 void Iplayer_interface_C::SetDepthStencil(bool ToggleCustomDepth, int32 SetStencilValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "SetDepthStencil");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetDepthStencil", FnName));
 
 	Params::player_interface_C_SetDepthStencil Parms{};
 
@@ -2654,10 +2392,8 @@ void Iplayer_interface_C::SetDepthStencil(bool ToggleCustomDepth, int32 SetStenc
 
 void Iplayer_interface_C::GetCurrentAimDirection(struct FVector* CurrentAimDirection) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetCurrentAimDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentAimDirection", FnName));
 
 	Params::player_interface_C_GetCurrentAimDirection Parms{};
 
@@ -2675,10 +2411,8 @@ void Iplayer_interface_C::GetCurrentAimDirection(struct FVector* CurrentAimDirec
 
 void Iplayer_interface_C::GetGenderIdentity(ECharacterGender* GenderId) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetGenderIdentity", FnName));
 
 	Params::player_interface_C_GetGenderIdentity Parms{};
 
@@ -2696,10 +2430,8 @@ void Iplayer_interface_C::GetGenderIdentity(ECharacterGender* GenderId) const
 
 void Iplayer_interface_C::IsInputEnabled_(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsInputEnabled?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsInputEnabled?", FnName));
 
 	Params::player_interface_C_IsInputEnabled_ Parms{};
 
@@ -2717,10 +2449,8 @@ void Iplayer_interface_C::IsInputEnabled_(bool* Return) const
 
 void Iplayer_interface_C::IsEmoting(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsEmoting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsEmoting", FnName));
 
 	Params::player_interface_C_IsEmoting Parms{};
 
@@ -2738,10 +2468,8 @@ void Iplayer_interface_C::IsEmoting(bool* Return) const
 
 void Iplayer_interface_C::IsPlantingBanner(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "IsPlantingBanner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsPlantingBanner", FnName));
 
 	Params::player_interface_C_IsPlantingBanner Parms{};
 
@@ -2761,10 +2489,8 @@ void Iplayer_interface_C::IsPlantingBanner(bool* Return) const
 
 void Iplayer_interface_C::GetPlayerSupportInfo(bool* IsSupported, struct FHitResult* PlayerSupportHitInfo, float* DistanceToGround) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetPlayerSupportInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPlayerSupportInfo", FnName));
 
 	Params::player_interface_C_GetPlayerSupportInfo Parms{};
 
@@ -2788,10 +2514,8 @@ void Iplayer_interface_C::GetPlayerSupportInfo(bool* IsSupported, struct FHitRes
 
 void Iplayer_interface_C::CanVentTraversal(bool* CanTraverse) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "CanVentTraversal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CanVentTraversal", FnName));
 
 	Params::player_interface_C_CanVentTraversal Parms{};
 
@@ -2809,10 +2533,8 @@ void Iplayer_interface_C::CanVentTraversal(bool* CanTraverse) const
 
 void Iplayer_interface_C::GetMountingComponent(class UArchonMountingComponent** Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetMountingComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMountingComponent", FnName));
 
 	Params::player_interface_C_GetMountingComponent Parms{};
 
@@ -2830,10 +2552,8 @@ void Iplayer_interface_C::GetMountingComponent(class UArchonMountingComponent** 
 
 void Iplayer_interface_C::GetRawMovementInput(struct FVector* RawInput) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_interface_C", "GetRawMovementInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetRawMovementInput", FnName));
 
 	Params::player_interface_C_GetRawMovementInput Parms{};
 

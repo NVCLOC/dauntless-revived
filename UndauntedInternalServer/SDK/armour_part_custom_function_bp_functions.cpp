@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uarmour_part_custom_function_bp_C::ExecuteUbergraph_armour_part_custom_function_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_custom_function_bp_C", "ExecuteUbergraph_armour_part_custom_function_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "armour_part_custom_function_bp_C", "ExecuteUbergraph_armour_part_custom_function_bp", FuncInfo);
 
 	Params::armour_part_custom_function_bp_C_ExecuteUbergraph_armour_part_custom_function_bp Parms{};
 
@@ -45,10 +43,8 @@ void Uarmour_part_custom_function_bp_C::ExecuteUbergraph_armour_part_custom_func
 
 void Uarmour_part_custom_function_bp_C::DyeChanged(int32 PrimaryDye, int32 SecondaryDye, int32 TertiaryDye)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_custom_function_bp_C", "DyeChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DyeChanged", FnName));
 
 	Params::armour_part_custom_function_bp_C_DyeChanged Parms{};
 
@@ -67,10 +63,8 @@ void Uarmour_part_custom_function_bp_C::DyeChanged(int32 PrimaryDye, int32 Secon
 
 void Uarmour_part_custom_function_bp_C::ToggleHide(bool Hide)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_custom_function_bp_C", "ToggleHide");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleHide", FnName));
 
 	Params::armour_part_custom_function_bp_C_ToggleHide Parms{};
 
@@ -80,29 +74,25 @@ void Uarmour_part_custom_function_bp_C::ToggleHide(bool Hide)
 }
 
 
-// Function armour_part_custom_function_bp.armour_part_custom_function_bp_C.OnUnEquip
-// (BlueprintCallable, BlueprintEvent)
-
-void Uarmour_part_custom_function_bp_C::OnUnEquip()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_custom_function_bp_C", "OnUnEquip");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function armour_part_custom_function_bp.armour_part_custom_function_bp_C.OnEquip
 // (BlueprintCallable, BlueprintEvent)
 
 void Uarmour_part_custom_function_bp_C::OnEquip()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEquip", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("armour_part_custom_function_bp_C", "OnEquip");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function armour_part_custom_function_bp.armour_part_custom_function_bp_C.OnUnEquip
+// (BlueprintCallable, BlueprintEvent)
+
+void Uarmour_part_custom_function_bp_C::OnUnEquip()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUnEquip", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

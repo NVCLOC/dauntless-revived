@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_identity_curiosities_panel.w_identity_curiosities_panel_C
-// 0x0000 (0x0628 - 0x0628)
+// 0x0000 (0x0600 - 0x0600)
 class Uw_identity_curiosities_panel_C final : public UIdentityQuickCuriositiesPanel
 {
 public:

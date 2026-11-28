@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ustatus_effect_frozen_ab_C::ExecuteUbergraph_status_effect_frozen_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "ExecuteUbergraph_status_effect_frozen_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "status_effect_frozen_ab_C", "ExecuteUbergraph_status_effect_frozen_ab", FuncInfo);
 
 	Params::status_effect_frozen_ab_C_ExecuteUbergraph_status_effect_frozen_ab Parms{};
 
@@ -43,10 +41,8 @@ void Ustatus_effect_frozen_ab_C::ExecuteUbergraph_status_effect_frozen_ab(int32 
 
 void Ustatus_effect_frozen_ab_C::FreezeBuffDestroyed(class AActor* DestroyedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "FreezeBuffDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FreezeBuffDestroyed", FnName));
 
 	Params::status_effect_frozen_ab_C_FreezeBuffDestroyed Parms{};
 
@@ -63,10 +59,8 @@ void Ustatus_effect_frozen_ab_C::FreezeBuffDestroyed(class AActor* DestroyedActo
 
 void Ustatus_effect_frozen_ab_C::K2_ActivateAbilityFromEvent(const struct FGameplayEventData& EventData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "K2_ActivateAbilityFromEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbilityFromEvent", FnName));
 
 	Params::status_effect_frozen_ab_C_K2_ActivateAbilityFromEvent Parms{};
 
@@ -81,10 +75,8 @@ void Ustatus_effect_frozen_ab_C::K2_ActivateAbilityFromEvent(const struct FGamep
 
 void Ustatus_effect_frozen_ab_C::OnIceBlockDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "OnIceBlockDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnIceBlockDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Ustatus_effect_frozen_ab_C::OnIceBlockDestroyed()
 
 void Ustatus_effect_frozen_ab_C::ServerOnIceBlockDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "ServerOnIceBlockDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerOnIceBlockDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Ustatus_effect_frozen_ab_C::ServerOnIceBlockDestroyed()
 
 void Ustatus_effect_frozen_ab_C::K2_OnEndAbility(bool bWasCancelled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "K2_OnEndAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEndAbility", FnName));
 
 	Params::status_effect_frozen_ab_C_K2_OnEndAbility Parms{};
 
@@ -131,10 +119,8 @@ void Ustatus_effect_frozen_ab_C::K2_OnEndAbility(bool bWasCancelled)
 
 void Ustatus_effect_frozen_ab_C::Success_885F3C144D1284316C847A8D5628354D(class AActor* SpawnedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "Success_885F3C144D1284316C847A8D5628354D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Success_885F3C144D1284316C847A8D5628354D", FnName));
 
 	Params::status_effect_frozen_ab_C_Success_885F3C144D1284316C847A8D5628354D Parms{};
 
@@ -151,10 +137,8 @@ void Ustatus_effect_frozen_ab_C::Success_885F3C144D1284316C847A8D5628354D(class 
 
 void Ustatus_effect_frozen_ab_C::DidNotSpawn_885F3C144D1284316C847A8D5628354D(class AActor* SpawnedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "DidNotSpawn_885F3C144D1284316C847A8D5628354D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DidNotSpawn_885F3C144D1284316C847A8D5628354D", FnName));
 
 	Params::status_effect_frozen_ab_C_DidNotSpawn_885F3C144D1284316C847A8D5628354D Parms{};
 
@@ -169,10 +153,8 @@ void Ustatus_effect_frozen_ab_C::DidNotSpawn_885F3C144D1284316C847A8D5628354D(cl
 
 void Ustatus_effect_frozen_ab_C::OnFinish_6F0682724B3933C242A5C384D1AB3BD0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "OnFinish_6F0682724B3933C242A5C384D1AB3BD0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_6F0682724B3933C242A5C384D1AB3BD0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -183,10 +165,8 @@ void Ustatus_effect_frozen_ab_C::OnFinish_6F0682724B3933C242A5C384D1AB3BD0()
 
 void Ustatus_effect_frozen_ab_C::OnCompleted_66B25C5F40C7908344367EBF62A9A9A2()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "OnCompleted_66B25C5F40C7908344367EBF62A9A9A2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCompleted_66B25C5F40C7908344367EBF62A9A9A2", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -197,10 +177,8 @@ void Ustatus_effect_frozen_ab_C::OnCompleted_66B25C5F40C7908344367EBF62A9A9A2()
 
 void Ustatus_effect_frozen_ab_C::OnBlendOut_66B25C5F40C7908344367EBF62A9A9A2()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "OnBlendOut_66B25C5F40C7908344367EBF62A9A9A2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBlendOut_66B25C5F40C7908344367EBF62A9A9A2", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -211,10 +189,8 @@ void Ustatus_effect_frozen_ab_C::OnBlendOut_66B25C5F40C7908344367EBF62A9A9A2()
 
 void Ustatus_effect_frozen_ab_C::OnInterrupted_66B25C5F40C7908344367EBF62A9A9A2()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "OnInterrupted_66B25C5F40C7908344367EBF62A9A9A2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInterrupted_66B25C5F40C7908344367EBF62A9A9A2", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -225,10 +201,8 @@ void Ustatus_effect_frozen_ab_C::OnInterrupted_66B25C5F40C7908344367EBF62A9A9A2(
 
 void Ustatus_effect_frozen_ab_C::OnCancelled_66B25C5F40C7908344367EBF62A9A9A2()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "OnCancelled_66B25C5F40C7908344367EBF62A9A9A2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCancelled_66B25C5F40C7908344367EBF62A9A9A2", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -241,10 +215,8 @@ void Ustatus_effect_frozen_ab_C::OnCancelled_66B25C5F40C7908344367EBF62A9A9A2()
 
 void Ustatus_effect_frozen_ab_C::Add_Widget_to_Screen(class UObject* Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_ab_C", "Add Widget to Screen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Add Widget to Screen", FnName));
 
 	Params::status_effect_frozen_ab_C_Add_Widget_to_Screen Parms{};
 

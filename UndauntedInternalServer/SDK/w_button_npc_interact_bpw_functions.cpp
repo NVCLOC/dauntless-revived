@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_button_npc_interact_bpw_C::ExecuteUbergraph_w_button_npc_interact_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_npc_interact_bpw_C", "ExecuteUbergraph_w_button_npc_interact_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_button_npc_interact_bpw_C", "ExecuteUbergraph_w_button_npc_interact_bpw", FuncInfo);
 
 	Params::w_button_npc_interact_bpw_C_ExecuteUbergraph_w_button_npc_interact_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_button_npc_interact_bpw_C::ExecuteUbergraph_w_button_npc_interact_bpw(in
 
 void Uw_button_npc_interact_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_npc_interact_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_button_npc_interact_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Uw_button_npc_interact_bpw_C::InputSwap(const bool UsingGamepad_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_npc_interact_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_button_npc_interact_bpw_C_InputSwap Parms{};
 
@@ -75,10 +69,8 @@ void Uw_button_npc_interact_bpw_C::InputSwap(const bool UsingGamepad_0)
 
 void Uw_button_npc_interact_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_npc_interact_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uw_button_npc_interact_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Uw_button_npc_interact_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_npc_interact_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uw_button_npc_interact_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Uw_button_npc_interact_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_514_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_npc_interact_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_514_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_514_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Uw_button_npc_interact_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEve
 
 void Uw_button_npc_interact_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_npc_interact_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -133,10 +119,8 @@ void Uw_button_npc_interact_bpw_C::Construct()
 
 void Uw_button_npc_interact_bpw_C::OnLoaded_337C18B74DCA99ECA2DA3296B23D1665(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_npc_interact_bpw_C", "OnLoaded_337C18B74DCA99ECA2DA3296B23D1665");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_337C18B74DCA99ECA2DA3296B23D1665", FnName));
 
 	Params::w_button_npc_interact_bpw_C_OnLoaded_337C18B74DCA99ECA2DA3296B23D1665 Parms{};
 
@@ -155,10 +139,8 @@ void Uw_button_npc_interact_bpw_C::OnLoaded_337C18B74DCA99ECA2DA3296B23D1665(cla
 
 struct FEventReply Uw_button_npc_interact_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_npc_interact_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_button_npc_interact_bpw_C_OnFocusReceived Parms{};
 
@@ -178,10 +160,8 @@ struct FEventReply Uw_button_npc_interact_bpw_C::OnFocusReceived(const struct FG
 
 void Uw_button_npc_interact_bpw_C::SetShouldCallAttention(bool CallAttention_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_npc_interact_bpw_C", "SetShouldCallAttention");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetShouldCallAttention", FnName));
 
 	Params::w_button_npc_interact_bpw_C_SetShouldCallAttention Parms{};
 

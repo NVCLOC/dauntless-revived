@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Urandall_bigmouth_synced_anim_controller_C::ExecuteUbergraph_randall_bigmouth_synced_anim_controller(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("randall_bigmouth_synced_anim_controller_C", "ExecuteUbergraph_randall_bigmouth_synced_anim_controller");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "randall_bigmouth_synced_anim_controller_C", "ExecuteUbergraph_randall_bigmouth_synced_anim_controller", FuncInfo);
 
 	Params::randall_bigmouth_synced_anim_controller_C_ExecuteUbergraph_randall_bigmouth_synced_anim_controller Parms{};
 
@@ -41,10 +39,8 @@ void Urandall_bigmouth_synced_anim_controller_C::ExecuteUbergraph_randall_bigmou
 
 void Urandall_bigmouth_synced_anim_controller_C::ReceiveOnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("randall_bigmouth_synced_anim_controller_C", "ReceiveOnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Urandall_bigmouth_synced_anim_controller_C::ReceiveOnFinished()
 
 void Urandall_bigmouth_synced_anim_controller_C::ReceiveOnTick(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("randall_bigmouth_synced_anim_controller_C", "ReceiveOnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnTick", FnName));
 
 	Params::randall_bigmouth_synced_anim_controller_C_ReceiveOnTick Parms{};
 
@@ -75,10 +69,8 @@ void Urandall_bigmouth_synced_anim_controller_C::ReceiveOnTick(float DeltaTime)
 
 void Urandall_bigmouth_synced_anim_controller_C::ReceiveOnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("randall_bigmouth_synced_anim_controller_C", "ReceiveOnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Urandall_bigmouth_synced_anim_controller_C::ReceiveOnStarted()
 
 struct FPhxAnimMontageSelection Urandall_bigmouth_synced_anim_controller_C::Authority_SelectMontage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("randall_bigmouth_synced_anim_controller_C", "Authority_SelectMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectMontage", FnName));
 
 	Params::randall_bigmouth_synced_anim_controller_C_Authority_SelectMontage Parms{};
 

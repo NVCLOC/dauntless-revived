@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABP_BehemothAction_C::ExecuteUbergraph_BP_BehemothAction(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "ExecuteUbergraph_BP_BehemothAction");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_BehemothAction_C", "ExecuteUbergraph_BP_BehemothAction", FuncInfo);
 
 	Params::BP_BehemothAction_C_ExecuteUbergraph_BP_BehemothAction Parms{};
 
@@ -41,10 +39,8 @@ void ABP_BehemothAction_C::ExecuteUbergraph_BP_BehemothAction(int32 EntryPoint)
 
 void ABP_BehemothAction_C::LoadActionAssets()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "LoadActionAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadActionAssets", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void ABP_BehemothAction_C::LoadActionAssets()
 
 void ABP_BehemothAction_C::ClearDebugDraw()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "ClearDebugDraw");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearDebugDraw", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void ABP_BehemothAction_C::ClearDebugDraw()
 
 void ABP_BehemothAction_C::ReceiveDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void ABP_BehemothAction_C::ReceiveDestroyed()
 
 void ABP_BehemothAction_C::DisplayVectors()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "DisplayVectors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisplayVectors", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void ABP_BehemothAction_C::DisplayVectors()
 
 void ABP_BehemothAction_C::SimplifyAttackVectors()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "SimplifyAttackVectors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SimplifyAttackVectors", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void ABP_BehemothAction_C::SimplifyAttackVectors()
 
 void ABP_BehemothAction_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +113,8 @@ void ABP_BehemothAction_C::ReceiveBeginPlay()
 
 void ABP_BehemothAction_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::BP_BehemothAction_C_ReceiveTick Parms{};
 
@@ -147,10 +131,8 @@ void ABP_BehemothAction_C::ReceiveTick(float DeltaSeconds)
 
 void ABP_BehemothAction_C::OnLoaded_1C6A0B0847EC0BA6BB8DF3B464465265(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "OnLoaded_1C6A0B0847EC0BA6BB8DF3B464465265");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_1C6A0B0847EC0BA6BB8DF3B464465265", FnName));
 
 	Params::BP_BehemothAction_C_OnLoaded_1C6A0B0847EC0BA6BB8DF3B464465265 Parms{};
 
@@ -165,10 +147,8 @@ void ABP_BehemothAction_C::OnLoaded_1C6A0B0847EC0BA6BB8DF3B464465265(class UObje
 
 void ABP_BehemothAction_C::EndCooldown()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "EndCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndCooldown", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -179,10 +159,8 @@ void ABP_BehemothAction_C::EndCooldown()
 
 void ABP_BehemothAction_C::StartCooldown()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "StartCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartCooldown", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -195,10 +173,8 @@ void ABP_BehemothAction_C::StartCooldown()
 
 void ABP_BehemothAction_C::INTERNAL_SetCooldown(float Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "INTERNAL_SetCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"INTERNAL_SetCooldown", FnName));
 
 	Params::BP_BehemothAction_C_INTERNAL_SetCooldown Parms{};
 
@@ -215,10 +191,8 @@ void ABP_BehemothAction_C::INTERNAL_SetCooldown(float Time)
 
 void ABP_BehemothAction_C::AddToCooldown(float TimeToAdd)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "AddToCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddToCooldown", FnName));
 
 	Params::BP_BehemothAction_C_AddToCooldown Parms{};
 
@@ -235,10 +209,8 @@ void ABP_BehemothAction_C::AddToCooldown(float TimeToAdd)
 
 void ABP_BehemothAction_C::ActionSpecifcTests(bool* TestsPassed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "ActionSpecifcTests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionSpecifcTests", FnName));
 
 	Params::BP_BehemothAction_C_ActionSpecifcTests Parms{};
 
@@ -254,10 +226,8 @@ void ABP_BehemothAction_C::ActionSpecifcTests(bool* TestsPassed)
 
 void ABP_BehemothAction_C::PostAttackLogic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "PostAttackLogic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostAttackLogic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -268,10 +238,8 @@ void ABP_BehemothAction_C::PostAttackLogic()
 
 void ABP_BehemothAction_C::PreAttackLogic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "PreAttackLogic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreAttackLogic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -285,10 +253,8 @@ void ABP_BehemothAction_C::PreAttackLogic()
 
 void ABP_BehemothAction_C::GetHitAreaPositionWS(const struct FStruct_ActionHitArea& HitArea, struct FVector* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "GetHitAreaPositionWS");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHitAreaPositionWS", FnName));
 
 	Params::BP_BehemothAction_C_GetHitAreaPositionWS Parms{};
 
@@ -306,26 +272,22 @@ void ABP_BehemothAction_C::GetHitAreaPositionWS(const struct FStruct_ActionHitAr
 
 void ABP_BehemothAction_C::SetBehemothNavlinkMovement()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "SetBehemothNavlinkMovement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBehemothNavlinkMovement", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BP_BehemothAction.BP_BehemothAction_C.TestAttackVectorCollision
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool*                                   ActionAllowed                                          (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void ABP_BehemothAction_C::TestAttackVectorCollision(bool* ActionAllowed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "TestAttackVectorCollision");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TestAttackVectorCollision", FnName));
 
 	Params::BP_BehemothAction_C_TestAttackVectorCollision Parms{};
 
@@ -337,18 +299,16 @@ void ABP_BehemothAction_C::TestAttackVectorCollision(bool* ActionAllowed)
 
 
 // Function BP_BehemothAction.BP_BehemothAction_C.SimplifyVectors
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FVector>&                 Vectors                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FVector>&                 Vectors                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float                                   Epsilon                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FVector>*                 SimplifiedVectors                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FVector>*                 SimplifiedVectors                                      (Parm, OutParm, ZeroConstructor)
 
 void ABP_BehemothAction_C::SimplifyVectors(TArray<struct FVector>& Vectors, float Epsilon, TArray<struct FVector>* SimplifiedVectors)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "SimplifyVectors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SimplifyVectors", FnName));
 
 	Params::BP_BehemothAction_C_SimplifyVectors Parms{};
 
@@ -374,10 +334,8 @@ void ABP_BehemothAction_C::SimplifyVectors(TArray<struct FVector>& Vectors, floa
 
 void ABP_BehemothAction_C::ClosestPointToLine(const struct FVector& LineStart, const struct FVector& LineEnd, const struct FVector& Point, float* Distance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "ClosestPointToLine");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClosestPointToLine", FnName));
 
 	Params::BP_BehemothAction_C_ClosestPointToLine Parms{};
 
@@ -400,10 +358,8 @@ void ABP_BehemothAction_C::ClosestPointToLine(const struct FVector& LineStart, c
 
 void ABP_BehemothAction_C::Evaluate(bool SkipCooldownAndActionConditions, float* Score)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "Evaluate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate", FnName));
 
 	Params::BP_BehemothAction_C_Evaluate Parms{};
 
@@ -417,17 +373,15 @@ void ABP_BehemothAction_C::Evaluate(bool SkipCooldownAndActionConditions, float*
 
 
 // Function BP_BehemothAction.BP_BehemothAction_C.GetScaledSimplifiedAttackVectors
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// TArray<struct FVector>*                 Vectors1                                               (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FVector>*                 Vectors2                                               (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FVector>*                 Vectors1                                               (Parm, OutParm, ZeroConstructor)
+// TArray<struct FVector>*                 Vectors2                                               (Parm, OutParm, ZeroConstructor)
 
 void ABP_BehemothAction_C::GetScaledSimplifiedAttackVectors(TArray<struct FVector>* Vectors1, TArray<struct FVector>* Vectors2)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "GetScaledSimplifiedAttackVectors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetScaledSimplifiedAttackVectors", FnName));
 
 	Params::BP_BehemothAction_C_GetScaledSimplifiedAttackVectors Parms{};
 
@@ -448,10 +402,8 @@ void ABP_BehemothAction_C::GetScaledSimplifiedAttackVectors(TArray<struct FVecto
 
 void ABP_BehemothAction_C::IsActionAvailable(bool* IsActionAvailable_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "IsActionAvailable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsActionAvailable", FnName));
 
 	Params::BP_BehemothAction_C_IsActionAvailable Parms{};
 
@@ -469,10 +421,8 @@ void ABP_BehemothAction_C::IsActionAvailable(bool* IsActionAvailable_0)
 
 void ABP_BehemothAction_C::AuthSetNewCooldown(float NewCooldown)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "AuthSetNewCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetNewCooldown", FnName));
 
 	Params::BP_BehemothAction_C_AuthSetNewCooldown Parms{};
 
@@ -489,10 +439,8 @@ void ABP_BehemothAction_C::AuthSetNewCooldown(float NewCooldown)
 
 void ABP_BehemothAction_C::ChooseMontageToPlay(class UAnimMontage** Montage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "ChooseMontageToPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChooseMontageToPlay", FnName));
 
 	Params::BP_BehemothAction_C_ChooseMontageToPlay Parms{};
 
@@ -510,10 +458,8 @@ void ABP_BehemothAction_C::ChooseMontageToPlay(class UAnimMontage** Montage)
 
 void ABP_BehemothAction_C::MultiplyAttackWeighting(float AttackWeightingMultiplier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "MultiplyAttackWeighting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiplyAttackWeighting", FnName));
 
 	Params::BP_BehemothAction_C_MultiplyAttackWeighting Parms{};
 
@@ -531,10 +477,8 @@ void ABP_BehemothAction_C::MultiplyAttackWeighting(float AttackWeightingMultipli
 
 void ABP_BehemothAction_C::DebugDrawSimple(float Duration, const struct FTransform& Transform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "DebugDrawSimple");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugDrawSimple", FnName));
 
 	Params::BP_BehemothAction_C_DebugDrawSimple Parms{};
 
@@ -552,10 +496,8 @@ void ABP_BehemothAction_C::DebugDrawSimple(float Duration, const struct FTransfo
 
 void ABP_BehemothAction_C::AuthModifyCurrentCooldowntime(float Delta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "AuthModifyCurrentCooldowntime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthModifyCurrentCooldowntime", FnName));
 
 	Params::BP_BehemothAction_C_AuthModifyCurrentCooldowntime Parms{};
 
@@ -566,7 +508,7 @@ void ABP_BehemothAction_C::AuthModifyCurrentCooldowntime(float Delta)
 
 
 // Function BP_BehemothAction.BP_BehemothAction_C.EvaluateActionAtTransform
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FTransform&                Transform                                              (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 // float*                                  Score                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -575,10 +517,8 @@ void ABP_BehemothAction_C::AuthModifyCurrentCooldowntime(float Delta)
 
 void ABP_BehemothAction_C::EvaluateActionAtTransform(const struct FTransform& Transform, float* Score, bool* ActionHitsTargets, struct FVector* ActionTargetLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "EvaluateActionAtTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateActionAtTransform", FnName));
 
 	Params::BP_BehemothAction_C_EvaluateActionAtTransform Parms{};
 
@@ -600,7 +540,7 @@ void ABP_BehemothAction_C::EvaluateActionAtTransform(const struct FTransform& Tr
 // Function BP_BehemothAction.BP_BehemothAction_C.GetIdealTargetForAction
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AArchonCharacter*>&        Targets                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AArchonCharacter*>&        Targets                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float                                   PredictionTime                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         Target                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  ScoreIfActionExecutedAtTargetPosition                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -608,10 +548,8 @@ void ABP_BehemothAction_C::EvaluateActionAtTransform(const struct FTransform& Tr
 
 void ABP_BehemothAction_C::GetIdealTargetForAction(TArray<class AArchonCharacter*>& Targets, float PredictionTime, struct FVector* Target, float* ScoreIfActionExecutedAtTargetPosition, bool* AnyPossibleTargetsFound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "GetIdealTargetForAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIdealTargetForAction", FnName));
 
 	Params::BP_BehemothAction_C_GetIdealTargetForAction Parms{};
 
@@ -636,15 +574,13 @@ void ABP_BehemothAction_C::GetIdealTargetForAction(TArray<class AArchonCharacter
 // Function BP_BehemothAction.BP_BehemothAction_C.ScoreTargetArray
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>&                  TargetArray                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  TargetArray                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float*                                  Score                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABP_BehemothAction_C::ScoreTargetArray(TArray<class AActor*>& TargetArray, float* Score)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "ScoreTargetArray");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScoreTargetArray", FnName));
 
 	Params::BP_BehemothAction_C_ScoreTargetArray Parms{};
 
@@ -660,9 +596,9 @@ void ABP_BehemothAction_C::ScoreTargetArray(TArray<class AActor*>& TargetArray, 
 
 
 // Function BP_BehemothAction.BP_BehemothAction_C.GetScoreForEffectArea
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>&                  TargetSet                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  TargetSet                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // const struct FTransform&                CandidateTransform                                     (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 // float                                   PredictionTime                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  Score                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -670,10 +606,8 @@ void ABP_BehemothAction_C::ScoreTargetArray(TArray<class AActor*>& TargetArray, 
 
 void ABP_BehemothAction_C::GetScoreForEffectArea(TArray<class AActor*>& TargetSet, const struct FTransform& CandidateTransform, float PredictionTime, float* Score, float* AvgDistanceToIdealLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "GetScoreForEffectArea");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetScoreForEffectArea", FnName));
 
 	Params::BP_BehemothAction_C_GetScoreForEffectArea Parms{};
 
@@ -698,16 +632,14 @@ void ABP_BehemothAction_C::GetScoreForEffectArea(TArray<class AActor*>& TargetSe
 // Parameters:
 // class AActor*                           Target                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   PredictionTime                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>&                  TargetSet                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  TargetSet                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // struct FTransform*                      BestTransform                                          (Parm, OutParm, IsPlainOldData, NoDestructor)
 // float*                                  Score                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABP_BehemothAction_C::GetBestPositionForEffectAreaForTarget(class AActor* Target, float PredictionTime, TArray<class AActor*>& TargetSet, struct FTransform* BestTransform, float* Score)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "GetBestPositionForEffectAreaForTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBestPositionForEffectAreaForTarget", FnName));
 
 	Params::BP_BehemothAction_C_GetBestPositionForEffectAreaForTarget Parms{};
 
@@ -730,17 +662,15 @@ void ABP_BehemothAction_C::GetBestPositionForEffectAreaForTarget(class AActor* T
 // Function BP_BehemothAction.BP_BehemothAction_C.GetAvgProximityToIdealArea
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>&                  TargetArray                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  TargetArray                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // const struct FTransform&                CandidateTransform                                     (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 // float                                   PredictionTime                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  AvgProximityToIdealLocation                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABP_BehemothAction_C::GetAvgProximityToIdealArea(TArray<class AActor*>& TargetArray, const struct FTransform& CandidateTransform, float PredictionTime, float* AvgProximityToIdealLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "GetAvgProximityToIdealArea");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAvgProximityToIdealArea", FnName));
 
 	Params::BP_BehemothAction_C_GetAvgProximityToIdealArea Parms{};
 
@@ -764,10 +694,8 @@ void ABP_BehemothAction_C::GetAvgProximityToIdealArea(TArray<class AActor*>& Tar
 
 void ABP_BehemothAction_C::GetScalingFactor(struct FVector* ScalingFactor) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BehemothAction_C", "GetScalingFactor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetScalingFactor", FnName));
 
 	Params::BP_BehemothAction_C_GetScalingFactor Parms{};
 

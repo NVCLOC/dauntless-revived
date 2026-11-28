@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "HuntActivityType_structs.hpp"
 #include "Archon_structs.hpp"
-#include "SlateCore_structs.hpp"
+#include "HuntActivityType_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "SlateCore_structs.hpp"
 #include "UMG_structs.hpp"
 
 

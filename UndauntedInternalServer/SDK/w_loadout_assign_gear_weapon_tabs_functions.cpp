@@ -23,14 +23,48 @@ SDK_NAMESPACE_START
 
 void Uw_loadout_assign_gear_weapon_tabs_C::ExecuteUbergraph_w_loadout_assign_gear_weapon_tabs(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_gear_weapon_tabs_C", "ExecuteUbergraph_w_loadout_assign_gear_weapon_tabs");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_loadout_assign_gear_weapon_tabs_C", "ExecuteUbergraph_w_loadout_assign_gear_weapon_tabs", FuncInfo);
 
 	Params::w_loadout_assign_gear_weapon_tabs_C_ExecuteUbergraph_w_loadout_assign_gear_weapon_tabs Parms{};
 
 	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_loadout_assign_gear_weapon_tabs.w_loadout_assign_gear_weapon_tabs_C.OnLoaded_A058EA6248D678A919D5DF91172B33B1
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uw_loadout_assign_gear_weapon_tabs_C::OnLoaded_A058EA6248D678A919D5DF91172B33B1(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF91172B33B1", FnName));
+
+	Params::w_loadout_assign_gear_weapon_tabs_C_OnLoaded_A058EA6248D678A919D5DF91172B33B1 Parms{};
+
+	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_loadout_assign_gear_weapon_tabs.w_loadout_assign_gear_weapon_tabs_C.OnLoaded_A058EA6248D678A919D5DF91A44D5CAE
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uw_loadout_assign_gear_weapon_tabs_C::OnLoaded_A058EA6248D678A919D5DF91A44D5CAE(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF91A44D5CAE", FnName));
+
+	Params::w_loadout_assign_gear_weapon_tabs_C_OnLoaded_A058EA6248D678A919D5DF91A44D5CAE Parms{};
+
+	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -44,55 +78,13 @@ void Uw_loadout_assign_gear_weapon_tabs_C::ExecuteUbergraph_w_loadout_assign_gea
 
 void Uw_loadout_assign_gear_weapon_tabs_C::UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_gear_weapon_tabs_C", "UpdateButtonHints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateButtonHints", FnName));
 
 	Params::w_loadout_assign_gear_weapon_tabs_C_UpdateButtonHints Parms{};
 
 	Parms.PreviousButton = PreviousButton;
 	Parms.NextButton = NextButton;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_loadout_assign_gear_weapon_tabs.w_loadout_assign_gear_weapon_tabs_C.OnLoaded_A058EA6248D678A919D5DF91A44D5CAE
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uw_loadout_assign_gear_weapon_tabs_C::OnLoaded_A058EA6248D678A919D5DF91A44D5CAE(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_gear_weapon_tabs_C", "OnLoaded_A058EA6248D678A919D5DF91A44D5CAE");
-
-	Params::w_loadout_assign_gear_weapon_tabs_C_OnLoaded_A058EA6248D678A919D5DF91A44D5CAE Parms{};
-
-	Parms.Loaded = Loaded;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_loadout_assign_gear_weapon_tabs.w_loadout_assign_gear_weapon_tabs_C.OnLoaded_A058EA6248D678A919D5DF91172B33B1
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uw_loadout_assign_gear_weapon_tabs_C::OnLoaded_A058EA6248D678A919D5DF91172B33B1(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_assign_gear_weapon_tabs_C", "OnLoaded_A058EA6248D678A919D5DF91172B33B1");
-
-	Params::w_loadout_assign_gear_weapon_tabs_C_OnLoaded_A058EA6248D678A919D5DF91172B33B1 Parms{};
-
-	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

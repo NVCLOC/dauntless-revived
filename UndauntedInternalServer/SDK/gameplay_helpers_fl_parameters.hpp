@@ -11,10 +11,10 @@
 #include "Basic.hpp"
 
 #include "GameplayTags_structs.hpp"
-#include "name_float_struct_structs.hpp"
 #include "Engine_structs.hpp"
-#include "effect_magitudes_struct_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
+#include "effect_magitudes_struct_structs.hpp"
+#include "name_float_struct_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -25,13 +25,13 @@ SDK_PARAM_NAMESPACE_START
 struct gameplay_helpers_fl_C_ApplyGameplayEffects final
 {
 public:
-	TArray<struct Feffect_magitudes_struct>       Effects;                                           // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Feffect_magitudes_struct>       Effects;                                           // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class AActor*                                 SourceActor;                                       // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 TargetActor;                                       // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FActiveGameplayEffectHandle>    AppliedSpecs;                                      // 0x0028(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FActiveGameplayEffectHandle>    L_AppliedSpecs;                                    // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FGameplayEffectSpecHandle>      INTERNAL_FakeEffectArray;                          // 0x0048(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FActiveGameplayEffectHandle>    AppliedSpecs;                                      // 0x0028(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FActiveGameplayEffectHandle>    L_AppliedSpecs;                                    // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FGameplayEffectSpecHandle>      INTERNAL_FakeEffectArray;                          // 0x0048(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x005C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_5D[0x3];                                       // 0x005D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -56,20 +56,20 @@ public:
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x00C4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x00C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable_1;                   // 0x00CC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Feffect_magitudes_struct               CallFunc_Array_Get_Item;                           // 0x00D0(0x0018)(HasGetValueTypeHash)
+	struct Feffect_magitudes_struct               CallFunc_Array_Get_Item;                           // 0x00D0(0x0018)(ZeroConstructor, HasGetValueTypeHash)
 	struct Fname_float_struct                     CallFunc_Array_Get_Item_1;                         // 0x00E8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x00F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_F9[0x7];                                       // 0x00F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGameplayEffectSpecHandle              CallFunc_MakeOutgoingSpec_ReturnValue;             // 0x0100(0x0010)()
-	TArray<struct FGameplayEffectSpecHandle>      K2Node_MakeArray_Array;                            // 0x0110(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayEffectSpecHandle>      K2Node_MakeArray_Array;                            // 0x0110(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FGameplayEffectSpecHandle              CallFunc_Array_Get_Item_2;                         // 0x0120(0x0010)()
 	struct FActiveGameplayEffectHandle            CallFunc_BP_ApplyGameplayEffectSpecToTarget_ReturnValue; // 0x0130(0x0008)(NoDestructor, HasGetValueTypeHash)
 	struct FGameplayEffectSpecHandle              CallFunc_Array_Get_Item_3;                         // 0x0138(0x0010)()
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0148(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_14C[0x4];                                      // 0x014C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGameplayEffectSpecHandle              CallFunc_AssignSetByCallerMagnitude_ReturnValue;   // 0x0150(0x0010)()
-	TArray<struct FGameplayEffectSpecHandle>      K2Node_MakeArray_Array_1;                          // 0x0160(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayEffectSpecHandle>      K2Node_MakeArray_Array_1;                          // 0x0160(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_gameplay_helpers_fl_C_ApplyGameplayEffects;
 

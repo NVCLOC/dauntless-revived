@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Askyfish_cloud_bp_C::ExecuteUbergraph_skyfish_cloud_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "ExecuteUbergraph_skyfish_cloud_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfish_cloud_bp_C", "ExecuteUbergraph_skyfish_cloud_bp", FuncInfo);
 
 	Params::skyfish_cloud_bp_C_ExecuteUbergraph_skyfish_cloud_bp Parms{};
 
@@ -43,10 +41,8 @@ void Askyfish_cloud_bp_C::ExecuteUbergraph_skyfish_cloud_bp(int32 EntryPoint)
 
 void Askyfish_cloud_bp_C::SetPostProcessBlurEffect(float BlurWeight)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "SetPostProcessBlurEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPostProcessBlurEffect", FnName));
 
 	Params::skyfish_cloud_bp_C_SetPostProcessBlurEffect Parms{};
 
@@ -63,10 +59,8 @@ void Askyfish_cloud_bp_C::SetPostProcessBlurEffect(float BlurWeight)
 
 void Askyfish_cloud_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::skyfish_cloud_bp_C_ReceiveTick Parms{};
 
@@ -83,10 +77,8 @@ void Askyfish_cloud_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Askyfish_cloud_bp_C::ChangeGustVelocity(const struct FVector2D& InNewVelocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "ChangeGustVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChangeGustVelocity", FnName));
 
 	Params::skyfish_cloud_bp_C_ChangeGustVelocity Parms{};
 
@@ -101,10 +93,8 @@ void Askyfish_cloud_bp_C::ChangeGustVelocity(const struct FVector2D& InNewVeloci
 
 void Askyfish_cloud_bp_C::AuthRemoveGust()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "AuthRemoveGust");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthRemoveGust", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -115,10 +105,8 @@ void Askyfish_cloud_bp_C::AuthRemoveGust()
 
 void Askyfish_cloud_bp_C::AuthApplyGust()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "AuthApplyGust");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthApplyGust", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -129,10 +117,8 @@ void Askyfish_cloud_bp_C::AuthApplyGust()
 
 void Askyfish_cloud_bp_C::AuthQueueGustVelocityChange()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "AuthQueueGustVelocityChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthQueueGustVelocityChange", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -143,10 +129,8 @@ void Askyfish_cloud_bp_C::AuthQueueGustVelocityChange()
 
 void Askyfish_cloud_bp_C::AuthQueueWindVelocityChange()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "AuthQueueWindVelocityChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthQueueWindVelocityChange", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -157,10 +141,8 @@ void Askyfish_cloud_bp_C::AuthQueueWindVelocityChange()
 
 void Askyfish_cloud_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -173,10 +155,8 @@ void Askyfish_cloud_bp_C::ReceiveBeginPlay()
 
 void Askyfish_cloud_bp_C::ChangeWindVelocity(const struct FVector2D& InNewVelocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "ChangeWindVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChangeWindVelocity", FnName));
 
 	Params::skyfish_cloud_bp_C_ChangeWindVelocity Parms{};
 
@@ -191,10 +171,8 @@ void Askyfish_cloud_bp_C::ChangeWindVelocity(const struct FVector2D& InNewVeloci
 
 void Askyfish_cloud_bp_C::ChangeGustVelocityTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "ChangeGustVelocityTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChangeGustVelocityTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -205,10 +183,8 @@ void Askyfish_cloud_bp_C::ChangeGustVelocityTimeline__UpdateFunc()
 
 void Askyfish_cloud_bp_C::ChangeGustVelocityTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "ChangeGustVelocityTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChangeGustVelocityTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -219,10 +195,8 @@ void Askyfish_cloud_bp_C::ChangeGustVelocityTimeline__FinishedFunc()
 
 void Askyfish_cloud_bp_C::ChangeWindVelocityTimeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "ChangeWindVelocityTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChangeWindVelocityTimeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -233,10 +207,8 @@ void Askyfish_cloud_bp_C::ChangeWindVelocityTimeline__UpdateFunc()
 
 void Askyfish_cloud_bp_C::ChangeWindVelocityTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "ChangeWindVelocityTimeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChangeWindVelocityTimeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -247,10 +219,8 @@ void Askyfish_cloud_bp_C::ChangeWindVelocityTimeline__FinishedFunc()
 
 void Askyfish_cloud_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -261,10 +231,8 @@ void Askyfish_cloud_bp_C::UserConstructionScript()
 
 void Askyfish_cloud_bp_C::OnRep_TargetWindVelocity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "OnRep_TargetWindVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_TargetWindVelocity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -277,10 +245,8 @@ void Askyfish_cloud_bp_C::OnRep_TargetWindVelocity()
 
 void Askyfish_cloud_bp_C::AddSkyfisher(class Uskyfisher_bpc_C* InSkyfisher)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "AddSkyfisher");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddSkyfisher", FnName));
 
 	Params::skyfish_cloud_bp_C_AddSkyfisher Parms{};
 
@@ -297,10 +263,8 @@ void Askyfish_cloud_bp_C::AddSkyfisher(class Uskyfisher_bpc_C* InSkyfisher)
 
 void Askyfish_cloud_bp_C::CanAddSkyfishForSkyfisher(class Uskyfisher_bpc_C* InSkyfisher)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "CanAddSkyfishForSkyfisher");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanAddSkyfishForSkyfisher", FnName));
 
 	Params::skyfish_cloud_bp_C_CanAddSkyfishForSkyfisher Parms{};
 
@@ -315,10 +279,8 @@ void Askyfish_cloud_bp_C::CanAddSkyfishForSkyfisher(class Uskyfisher_bpc_C* InSk
 
 void Askyfish_cloud_bp_C::OnRep_TargetGustVelocity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfish_cloud_bp_C", "OnRep_TargetGustVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_TargetGustVelocity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

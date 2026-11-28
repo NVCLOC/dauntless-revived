@@ -21,7 +21,7 @@ SDK_PARAM_NAMESPACE_START
 struct ai_group_rule_obj_C_EvaluateRule final
 {
 public:
-	struct Fai_agent_group                        AgentGroup;                                        // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	struct Fai_agent_group                        AgentGroup;                                        // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class Uai_coordination_manager_bpc_C*         AiManager;                                         // 0x0050(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_ai_group_rule_obj_C_EvaluateRule;

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_Toast_bpw_C::ExecuteUbergraph_w_Toast_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Toast_bpw_C", "ExecuteUbergraph_w_Toast_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_Toast_bpw_C", "ExecuteUbergraph_w_Toast_bpw", FuncInfo);
 
 	Params::w_Toast_bpw_C_ExecuteUbergraph_w_Toast_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_Toast_bpw_C::ExecuteUbergraph_w_Toast_bpw(int32 EntryPoint)
 
 void Uw_Toast_bpw_C::OnMessageAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Toast_bpw_C", "OnMessageAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMessageAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_Toast_bpw_C::OnMessageAdded()
 
 void Uw_Toast_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Toast_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_Toast_bpw_C::Construct()
 
 bool Uw_Toast_bpw_C::IsPlayingCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Toast_bpw_C", "IsPlayingCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsPlayingCinematic", FnName));
 
 	Params::w_Toast_bpw_C_IsPlayingCinematic Parms{};
 

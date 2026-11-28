@@ -25,7 +25,7 @@ public:
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0004(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0008(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           K2Node_Event_ModifierIds;                          // 0x0010(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_Event_ModifierIds;                          // 0x0010(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x0020(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FHuntModifierTableRow                  CallFunc_GetDataTableRowFromName_OutRow;           // 0x0028(0x0118)()
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0140(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -58,7 +58,7 @@ DUMPER7_ASSERTS_w_escalation_mod_display_C_PreConstruct;
 struct w_escalation_mod_display_C_UpdateMods final
 {
 public:
-	TArray<class FName>                           ModifierIds;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           ModifierIds;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_w_escalation_mod_display_C_UpdateMods;
 

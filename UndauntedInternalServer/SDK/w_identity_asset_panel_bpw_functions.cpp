@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_identity_asset_panel_bpw_C::ExecuteUbergraph_w_identity_asset_panel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_panel_bpw_C", "ExecuteUbergraph_w_identity_asset_panel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_identity_asset_panel_bpw_C", "ExecuteUbergraph_w_identity_asset_panel_bpw", FuncInfo);
 
 	Params::w_identity_asset_panel_bpw_C_ExecuteUbergraph_w_identity_asset_panel_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_identity_asset_panel_bpw_C::ExecuteUbergraph_w_identity_asset_panel_bpw(
 
 void Uw_identity_asset_panel_bpw_C::OnPurchaseItem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_panel_bpw_C", "OnPurchaseItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPurchaseItem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_identity_asset_panel_bpw_C::OnPurchaseItem()
 
 void Uw_identity_asset_panel_bpw_C::Store_Purchase_Completed(bool bSuccess)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_panel_bpw_C", "Store Purchase Completed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Store Purchase Completed", FnName));
 
 	Params::w_identity_asset_panel_bpw_C_Store_Purchase_Completed Parms{};
 
@@ -75,10 +69,8 @@ void Uw_identity_asset_panel_bpw_C::Store_Purchase_Completed(bool bSuccess)
 
 void Uw_identity_asset_panel_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_panel_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uw_identity_asset_panel_bpw_C::Construct()
 
 void Uw_identity_asset_panel_bpw_C::OnApplied()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_panel_bpw_C", "OnApplied");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnApplied", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uw_identity_asset_panel_bpw_C::OnApplied()
 
 void Uw_identity_asset_panel_bpw_C::OnApplyButtonVisible()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_panel_bpw_C", "OnApplyButtonVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnApplyButtonVisible", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Uw_identity_asset_panel_bpw_C::OnApplyButtonVisible()
 
 void Uw_identity_asset_panel_bpw_C::OnPurchaseButtonVisible()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_asset_panel_bpw_C", "OnPurchaseButtonVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPurchaseButtonVisible", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

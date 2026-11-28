@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abase_gameobject_bp_C::ExecuteUbergraph_base_gameobject_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "ExecuteUbergraph_base_gameobject_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "base_gameobject_bp_C", "ExecuteUbergraph_base_gameobject_bp", FuncInfo);
 
 	Params::base_gameobject_bp_C_ExecuteUbergraph_base_gameobject_bp Parms{};
 
@@ -41,10 +39,8 @@ void Abase_gameobject_bp_C::ExecuteUbergraph_base_gameobject_bp(int32 EntryPoint
 
 void Abase_gameobject_bp_C::SpawnedActor_Cleanup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "SpawnedActor_Cleanup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnedActor_Cleanup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -61,10 +57,8 @@ void Abase_gameobject_bp_C::SpawnedActor_Cleanup()
 
 void Abase_gameobject_bp_C::OnPostMitigationReceivedDamage(class AActor* DamageGiver, class AController* DamageInstigator, const struct FPostMitigationDamageSummary& DamageEventData, const struct FGameplayTagContainer& DamageTags, const struct FGameplayEffectContextHandle& Context)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "OnPostMitigationReceivedDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPostMitigationReceivedDamage", FnName));
 
 	Params::base_gameobject_bp_C_OnPostMitigationReceivedDamage Parms{};
 
@@ -89,10 +83,8 @@ void Abase_gameobject_bp_C::OnPostMitigationReceivedDamage(class AActor* DamageG
 
 void Abase_gameobject_bp_C::AddDamageText_Internal(float Damage, class AActor* DamageInstigator, bool HasImpactLocation, const struct FVector& ImpactLocation, const struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "AddDamageText_Internal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddDamageText_Internal", FnName));
 
 	Params::base_gameobject_bp_C_AddDamageText_Internal Parms{};
 
@@ -117,10 +109,8 @@ void Abase_gameobject_bp_C::AddDamageText_Internal(float Damage, class AActor* D
 
 void Abase_gameobject_bp_C::MulticastDamageText(float DamageAmount, class AActor* DamageInstigator, bool HasImpactLocation, const struct FVector& ImpactLocation, const struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "MulticastDamageText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastDamageText", FnName));
 
 	Params::base_gameobject_bp_C_MulticastDamageText Parms{};
 
@@ -139,10 +129,8 @@ void Abase_gameobject_bp_C::MulticastDamageText(float DamageAmount, class AActor
 
 void Abase_gameobject_bp_C::MulticastOnDeath()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "MulticastOnDeath");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnDeath", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +141,8 @@ void Abase_gameobject_bp_C::MulticastOnDeath()
 
 void Abase_gameobject_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +153,8 @@ void Abase_gameobject_bp_C::ReceiveBeginPlay()
 
 void Abase_gameobject_bp_C::AuthOnKilled()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "AuthOnKilled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthOnKilled", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -181,10 +165,8 @@ void Abase_gameobject_bp_C::AuthOnKilled()
 
 void Abase_gameobject_bp_C::AuthDie()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "AuthDie");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthDie", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -197,10 +179,8 @@ void Abase_gameobject_bp_C::AuthDie()
 
 void Abase_gameobject_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::base_gameobject_bp_C_ReceiveTick Parms{};
 
@@ -215,10 +195,8 @@ void Abase_gameobject_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Abase_gameobject_bp_C::ClearLockOnCameraTarget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "ClearLockOnCameraTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearLockOnCameraTarget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -231,10 +209,8 @@ void Abase_gameobject_bp_C::ClearLockOnCameraTarget()
 
 void Abase_gameobject_bp_C::SetCameraLockOnTargetSocket(class FName TargetSocket)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "SetCameraLockOnTargetSocket");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCameraLockOnTargetSocket", FnName));
 
 	Params::base_gameobject_bp_C_SetCameraLockOnTargetSocket Parms{};
 
@@ -251,10 +227,8 @@ void Abase_gameobject_bp_C::SetCameraLockOnTargetSocket(class FName TargetSocket
 
 void Abase_gameobject_bp_C::UnregisterIncomingDamageModifier(const TScriptInterface<class IArchonDamageModifierInterface>& Modifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "UnregisterIncomingDamageModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnregisterIncomingDamageModifier", FnName));
 
 	Params::base_gameobject_bp_C_UnregisterIncomingDamageModifier Parms{};
 
@@ -271,10 +245,8 @@ void Abase_gameobject_bp_C::UnregisterIncomingDamageModifier(const TScriptInterf
 
 void Abase_gameobject_bp_C::RegisterIncomingDamageModifier(const TScriptInterface<class IArchonDamageModifierInterface>& Modifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "RegisterIncomingDamageModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterIncomingDamageModifier", FnName));
 
 	Params::base_gameobject_bp_C_RegisterIncomingDamageModifier Parms{};
 
@@ -293,10 +265,8 @@ void Abase_gameobject_bp_C::RegisterIncomingDamageModifier(const TScriptInterfac
 
 void Abase_gameobject_bp_C::OnDamageReceivedBP(float DamageReceived, class AActor* DamageSource, const struct FArchonAbilityDamageInfo& DamageInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "OnDamageReceivedBP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDamageReceivedBP", FnName));
 
 	Params::base_gameobject_bp_C_OnDamageReceivedBP Parms{};
 
@@ -316,10 +286,8 @@ void Abase_gameobject_bp_C::OnDamageReceivedBP(float DamageReceived, class AActo
 
 void Abase_gameobject_bp_C::CanHitCBPushPullTarget(class UPrimitiveComponent* ComponentHit, bool* Hits_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "CanHitCBPushPullTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanHitCBPushPullTarget", FnName));
 
 	Params::base_gameobject_bp_C_CanHitCBPushPullTarget Parms{};
 
@@ -339,10 +307,8 @@ void Abase_gameobject_bp_C::CanHitCBPushPullTarget(class UPrimitiveComponent* Co
 
 void Abase_gameobject_bp_C::GetDefaultElementalAttackType(EArchonElementType* DefaultElementalAttackType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "GetDefaultElementalAttackType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultElementalAttackType", FnName));
 
 	Params::base_gameobject_bp_C_GetDefaultElementalAttackType Parms{};
 
@@ -360,10 +326,8 @@ void Abase_gameobject_bp_C::GetDefaultElementalAttackType(EArchonElementType* De
 
 void Abase_gameobject_bp_C::GetLookAtAlpha(float* LookAtAlpha)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "GetLookAtAlpha");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLookAtAlpha", FnName));
 
 	Params::base_gameobject_bp_C_GetLookAtAlpha Parms{};
 
@@ -381,10 +345,8 @@ void Abase_gameobject_bp_C::GetLookAtAlpha(float* LookAtAlpha)
 
 void Abase_gameobject_bp_C::GetLookAtVector(struct FVector* LookAtVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "GetLookAtVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLookAtVector", FnName));
 
 	Params::base_gameobject_bp_C_GetLookAtVector Parms{};
 
@@ -402,10 +364,8 @@ void Abase_gameobject_bp_C::GetLookAtVector(struct FVector* LookAtVector)
 
 void Abase_gameobject_bp_C::GetMeterGainScale(float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "GetMeterGainScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeterGainScale", FnName));
 
 	Params::base_gameobject_bp_C_GetMeterGainScale Parms{};
 
@@ -424,10 +384,8 @@ void Abase_gameobject_bp_C::GetMeterGainScale(float* Scale)
 
 void Abase_gameobject_bp_C::AllowBeamToPierce(struct FHitResult& Hit, bool* Pierce_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "AllowBeamToPierce");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllowBeamToPierce", FnName));
 
 	Params::base_gameobject_bp_C_AllowBeamToPierce Parms{};
 
@@ -449,10 +407,8 @@ void Abase_gameobject_bp_C::AllowBeamToPierce(struct FHitResult& Hit, bool* Pier
 
 void Abase_gameobject_bp_C::ShouldPlayMonsterHitSounds(bool* ShouldPlayMonsterHitSounds_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "ShouldPlayMonsterHitSounds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldPlayMonsterHitSounds", FnName));
 
 	Params::base_gameobject_bp_C_ShouldPlayMonsterHitSounds Parms{};
 
@@ -466,14 +422,12 @@ void Abase_gameobject_bp_C::ShouldPlayMonsterHitSounds(bool* ShouldPlayMonsterHi
 // Function base_gameobject_bp.base_gameobject_bp_C.GetLockOnSockets
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    SocketNames                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    SocketNames                                            (Parm, OutParm, ZeroConstructor)
 
 void Abase_gameobject_bp_C::GetLockOnSockets(TArray<class FName>* SocketNames)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "GetLockOnSockets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLockOnSockets", FnName));
 
 	Params::base_gameobject_bp_C_GetLockOnSockets Parms{};
 
@@ -498,10 +452,8 @@ void Abase_gameobject_bp_C::GetLockOnSockets(TArray<class FName>* SocketNames)
 
 struct FDamageEventData Abase_gameobject_bp_C::OnPremitigateDamageNonNative(class AActor* DamageGiver, const struct FDamageEventData& DamageEventData, const struct FGameplayTagContainer& DamageEventTags, bool bHasHitResult, const struct FHitResult& HitResult, bool* bOverrideDamageData, struct FGameplayTagContainer* OutDamageEventTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "OnPremitigateDamageNonNative");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPremitigateDamageNonNative", FnName));
 
 	Params::base_gameobject_bp_C_OnPremitigateDamageNonNative Parms{};
 
@@ -530,10 +482,8 @@ struct FDamageEventData Abase_gameobject_bp_C::OnPremitigateDamageNonNative(clas
 
 void Abase_gameobject_bp_C::GetFallbackProjectileSpawnOffset(struct FVector* Offset) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "GetFallbackProjectileSpawnOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFallbackProjectileSpawnOffset", FnName));
 
 	Params::base_gameobject_bp_C_GetFallbackProjectileSpawnOffset Parms{};
 
@@ -551,10 +501,8 @@ void Abase_gameobject_bp_C::GetFallbackProjectileSpawnOffset(struct FVector* Off
 
 void Abase_gameobject_bp_C::GetMesh(class USkeletalMeshComponent** SkeletalMesh) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "GetMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMesh", FnName));
 
 	Params::base_gameobject_bp_C_GetMesh Parms{};
 
@@ -572,10 +520,8 @@ void Abase_gameobject_bp_C::GetMesh(class USkeletalMeshComponent** SkeletalMesh)
 
 void Abase_gameobject_bp_C::IgnoreEQSCharacterCapsuleAdjust(bool* IgnoreEQSCharacterCapsuleAdjust_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "IgnoreEQSCharacterCapsuleAdjust");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IgnoreEQSCharacterCapsuleAdjust", FnName));
 
 	Params::base_gameobject_bp_C_IgnoreEQSCharacterCapsuleAdjust Parms{};
 
@@ -597,10 +543,8 @@ void Abase_gameobject_bp_C::IgnoreEQSCharacterCapsuleAdjust(bool* IgnoreEQSChara
 
 bool Abase_gameobject_bp_C::OnSweepHit(class AActor* DamageGiver, const struct FGameplayTagContainer& DamageEventTags, bool bHasHitResult, const struct FHitResult& HitResult) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameobject_bp_C", "OnSweepHit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSweepHit", FnName));
 
 	Params::base_gameobject_bp_C_OnSweepHit Parms{};
 

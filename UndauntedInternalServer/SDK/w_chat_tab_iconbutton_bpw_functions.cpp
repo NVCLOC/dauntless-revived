@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_chat_tab_iconbutton_bpw_C::ExecuteUbergraph_w_chat_tab_iconbutton_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_tab_iconbutton_bpw_C", "ExecuteUbergraph_w_chat_tab_iconbutton_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_chat_tab_iconbutton_bpw_C", "ExecuteUbergraph_w_chat_tab_iconbutton_bpw", FuncInfo);
 
 	Params::w_chat_tab_iconbutton_bpw_C_ExecuteUbergraph_w_chat_tab_iconbutton_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_chat_tab_iconbutton_bpw_C::ExecuteUbergraph_w_chat_tab_iconbutton_bpw(in
 
 void Uw_chat_tab_iconbutton_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_tab_iconbutton_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_chat_tab_iconbutton_bpw_C::Construct()
 
 void Uw_chat_tab_iconbutton_bpw_C::BndEvt__TabButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_tab_iconbutton_bpw_C", "BndEvt__TabButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__TabButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_chat_tab_iconbutton_bpw_C::BndEvt__TabButton_K2Node_ComponentBoundEvent_
 
 void Uw_chat_tab_iconbutton_bpw_C::BndEvt__TabButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_tab_iconbutton_bpw_C", "BndEvt__TabButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__TabButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_chat_tab_iconbutton_bpw_C::BndEvt__TabButton_K2Node_ComponentBoundEvent_
 
 void Uw_chat_tab_iconbutton_bpw_C::BndEvt__TabButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_tab_iconbutton_bpw_C", "BndEvt__TabButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__TabButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Uw_chat_tab_iconbutton_bpw_C::BndEvt__TabButton_K2Node_ComponentBoundEvent_
 
 void Uw_chat_tab_iconbutton_bpw_C::SetIconHighlighting(bool IsHighlighted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_tab_iconbutton_bpw_C", "SetIconHighlighting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIconHighlighting", FnName));
 
 	Params::w_chat_tab_iconbutton_bpw_C_SetIconHighlighting Parms{};
 

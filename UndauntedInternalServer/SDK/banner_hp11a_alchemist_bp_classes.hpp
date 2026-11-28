@@ -30,8 +30,8 @@ public:
 public:
 	void ExecuteUbergraph_banner_hp11a_alchemist_bp(int32 EntryPoint);
 	void DisableBannerVFX();
-	void ReceiveDestroyed();
 	void ReceiveBeginPlay();
+	void ReceiveDestroyed();
 
 public:
 	static class UClass* StaticClass()

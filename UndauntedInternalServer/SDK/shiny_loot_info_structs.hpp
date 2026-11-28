@@ -21,7 +21,7 @@ struct Fshiny_loot_info final
 {
 public:
 	class FName                                   LootCategory_13_96073A6046B749BB8D066593AEEE4226;  // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fplayer_loot_instance>          PlayerLootInstances_14_E416FD354D9265E6C57FF294B64CA610; // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fplayer_loot_instance>          PlayerLootInstances_14_E416FD354D9265E6C57FF294B64CA610; // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fshiny_loot_info;
 

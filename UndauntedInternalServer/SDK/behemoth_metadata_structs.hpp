@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "behemoth_resistset_type_structs.hpp"
+#include "Archon_structs.hpp"
 #include "GameplayTags_structs.hpp"
 
 
@@ -33,7 +33,7 @@ public:
 	int32                                         Exploration_ArchetypeFirstIntroducedAtPlayerLevel_86_11E4421C4F3DC1BBC5C529AB30A6CF00; // 0x0058(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         AdventurePatrols_FirstIntroducedAtPlayerLevel_92_FB7D920B4F74E738205B3F917C679F8A; // 0x005C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FDataTableRowHandle                    Exploration_GenericKillRewardType_89_0E709C85424431447BCBA7830642B9BF; // 0x0060(0x0010)(Edit, BlueprintVisible, NoDestructor)
-	TArray<struct FDataTableRowHandle>            BuiltInModifiersAdventureMode_82_D428A25E480769FCDC3B2789CDEAC03B; // 0x0070(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FDataTableRowHandle>            BuiltInModifiersAdventureMode_82_D428A25E480769FCDC3B2789CDEAC03B; // 0x0070(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	TSoftObjectPtr<class UTexture2D>              Icon_11_10FEDD8E44DE945AD367679C2B31C9B1;          // 0x0080(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	class UTexture2D*                             Icon_lobby_23_43465A1248DFC5A96AA3539E8DD6FFC4;    // 0x00A8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FBehemothInfoModel                     UIData_71_48CFF093412A7D7B49F9C0A427739B63;        // 0x00B0(0x00E8)(Edit, BlueprintVisible)
@@ -41,8 +41,8 @@ public:
 	float                                         BehemothComplexity_29_1F8210CD4FC34B9D61493CA1100FA808; // 0x019C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 PursuitUnlockQuest_32_EB44AA3548AB6A78E6BC9A80DE8017A1; // 0x01A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
 	struct FGameplayTagContainer                  MetaDataTags_39_438167184A613D97EF139F91DD9E8BCE;  // 0x01B0(0x0020)(Edit, BlueprintVisible)
-	TArray<class UDataTable*>                     ConditionalLootTables_43_0F1FB0F4400CBE7C106DAAA77CFBAA4A; // 0x01D0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class FString>                         HuntStartedItemRewards_49_AADE291242F6909BE155D9A12B378F8D; // 0x01E0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UDataTable*>                     ConditionalLootTables_43_0F1FB0F4400CBE7C106DAAA77CFBAA4A; // 0x01D0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class FString>                         HuntStartedItemRewards_49_AADE291242F6909BE155D9A12B378F8D; // 0x01E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          BehemothAvailableInRotation_52_A82A95DE4F4CC487C79175BAA9FA4D26; // 0x01F0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1F1[0x3];                                      // 0x01F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         WeightingForGenerators_62_43A698444FE45D1C17BE32884529C188; // 0x01F4(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

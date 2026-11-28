@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 struct Felemental_health_updated_data final
 {
 public:
-	TMap<EArchonElementType, struct Felemental_health_init_updated_data> StageData_39_AFE8350C40F4FF7405B8138071E0391B; // 0x0000(0x0050)(Edit, BlueprintVisible)
+	TMap<EArchonElementType, struct Felemental_health_init_updated_data> StageData_39_AFE8350C40F4FF7405B8138071E0391B; // 0x0000(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Felemental_health_updated_data;
 

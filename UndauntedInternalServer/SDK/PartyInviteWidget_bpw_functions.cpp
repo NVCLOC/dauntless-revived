@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UPartyInviteWidget_bpw_C::ExecuteUbergraph_PartyInviteWidget_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PartyInviteWidget_bpw_C", "ExecuteUbergraph_PartyInviteWidget_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "PartyInviteWidget_bpw_C", "ExecuteUbergraph_PartyInviteWidget_bpw", FuncInfo);
 
 	Params::PartyInviteWidget_bpw_C_ExecuteUbergraph_PartyInviteWidget_bpw Parms{};
 
@@ -41,10 +39,8 @@ void UPartyInviteWidget_bpw_C::ExecuteUbergraph_PartyInviteWidget_bpw(int32 Entr
 
 void UPartyInviteWidget_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PartyInviteWidget_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

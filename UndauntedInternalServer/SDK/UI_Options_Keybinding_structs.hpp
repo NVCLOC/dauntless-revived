@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "UI_KeybindingInputContext_structs.hpp"
 #include "Archon_structs.hpp"
 #include "UI_KeybindingGroups_structs.hpp"
-#include "UI_KeybindingInputContext_structs.hpp"
 #include "UI_Keybinding_InputTypes_structs.hpp"
 
 

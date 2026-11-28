@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_loadout_ResistanceIcon_bpw_C::ExecuteUbergraph_w_loadout_ResistanceIcon_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_ResistanceIcon_bpw_C", "ExecuteUbergraph_w_loadout_ResistanceIcon_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_loadout_ResistanceIcon_bpw_C", "ExecuteUbergraph_w_loadout_ResistanceIcon_bpw", FuncInfo);
 
 	Params::w_loadout_ResistanceIcon_bpw_C_ExecuteUbergraph_w_loadout_ResistanceIcon_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_loadout_ResistanceIcon_bpw_C::ExecuteUbergraph_w_loadout_ResistanceIcon_
 
 void Uw_loadout_ResistanceIcon_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_ResistanceIcon_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_loadout_ResistanceIcon_bpw_C::Construct()
 
 void Uw_loadout_ResistanceIcon_bpw_C::OnLoaded_0C5D848A4215E6529C71E1B30AA9EFE9(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_ResistanceIcon_bpw_C", "OnLoaded_0C5D848A4215E6529C71E1B30AA9EFE9");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_0C5D848A4215E6529C71E1B30AA9EFE9", FnName));
 
 	Params::w_loadout_ResistanceIcon_bpw_C_OnLoaded_0C5D848A4215E6529C71E1B30AA9EFE9 Parms{};
 
@@ -77,10 +71,8 @@ void Uw_loadout_ResistanceIcon_bpw_C::OnLoaded_0C5D848A4215E6529C71E1B30AA9EFE9(
 
 class FText Uw_loadout_ResistanceIcon_bpw_C::GetText_Value()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_ResistanceIcon_bpw_C", "GetText_Value");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetText_Value", FnName));
 
 	Params::w_loadout_ResistanceIcon_bpw_C_GetText_Value Parms{};
 
@@ -97,10 +89,8 @@ class FText Uw_loadout_ResistanceIcon_bpw_C::GetText_Value()
 
 struct FSlateBrush Uw_loadout_ResistanceIcon_bpw_C::Get_ico_backpiece_Brush_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_ResistanceIcon_bpw_C", "Get_ico_backpiece_Brush_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_ico_backpiece_Brush_0", FnName));
 
 	Params::w_loadout_ResistanceIcon_bpw_C_Get_ico_backpiece_Brush_0 Parms{};
 
@@ -117,10 +107,8 @@ struct FSlateBrush Uw_loadout_ResistanceIcon_bpw_C::Get_ico_backpiece_Brush_0()
 
 class UWidget* Uw_loadout_ResistanceIcon_bpw_C::Get_ico_backpiece_ToolTipWidget_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_ResistanceIcon_bpw_C", "Get_ico_backpiece_ToolTipWidget_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_ico_backpiece_ToolTipWidget_0", FnName));
 
 	Params::w_loadout_ResistanceIcon_bpw_C_Get_ico_backpiece_ToolTipWidget_0 Parms{};
 
@@ -137,10 +125,8 @@ class UWidget* Uw_loadout_ResistanceIcon_bpw_C::Get_ico_backpiece_ToolTipWidget_
 
 struct FSlateColor Uw_loadout_ResistanceIcon_bpw_C::Get_value_txt_ColorAndOpacity_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_ResistanceIcon_bpw_C", "Get_value_txt_ColorAndOpacity_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_value_txt_ColorAndOpacity_0", FnName));
 
 	Params::w_loadout_ResistanceIcon_bpw_C_Get_value_txt_ColorAndOpacity_0 Parms{};
 

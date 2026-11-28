@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_default_input_bpw_C::ExecuteUbergraph_w_default_input_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_default_input_bpw_C", "ExecuteUbergraph_w_default_input_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_default_input_bpw_C", "ExecuteUbergraph_w_default_input_bpw", FuncInfo);
 
 	Params::w_default_input_bpw_C_ExecuteUbergraph_w_default_input_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_default_input_bpw_C::ExecuteUbergraph_w_default_input_bpw(int32 EntryPoi
 
 void Uw_default_input_bpw_C::DelayedOpenChat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_default_input_bpw_C", "DelayedOpenChat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DelayedOpenChat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_default_input_bpw_C::DelayedOpenChat()
 
 void Uw_default_input_bpw_C::OpenChat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_default_input_bpw_C", "OpenChat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenChat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_default_input_bpw_C::OpenChat()
 
 void Uw_default_input_bpw_C::OpenMatchmakingStatus()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_default_input_bpw_C", "OpenMatchmakingStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenMatchmakingStatus", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -87,10 +79,8 @@ void Uw_default_input_bpw_C::OpenMatchmakingStatus()
 
 struct FEventReply Uw_default_input_bpw_C::OnMouseButtonDown(const struct FGeometry& MyGeometry, const struct FPointerEvent& MouseEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_default_input_bpw_C", "OnMouseButtonDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseButtonDown", FnName));
 
 	Params::w_default_input_bpw_C_OnMouseButtonDown Parms{};
 
@@ -112,10 +102,8 @@ struct FEventReply Uw_default_input_bpw_C::OnMouseButtonDown(const struct FGeome
 
 struct FEventReply Uw_default_input_bpw_C::OnKeyDownFallback(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_default_input_bpw_C", "OnKeyDownFallback");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDownFallback", FnName));
 
 	Params::w_default_input_bpw_C_OnKeyDownFallback Parms{};
 
@@ -137,10 +125,8 @@ struct FEventReply Uw_default_input_bpw_C::OnKeyDownFallback(const struct FGeome
 
 struct FEventReply Uw_default_input_bpw_C::OnKeyUpFallback(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_default_input_bpw_C", "OnKeyUpFallback");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyUpFallback", FnName));
 
 	Params::w_default_input_bpw_C_OnKeyUpFallback Parms{};
 

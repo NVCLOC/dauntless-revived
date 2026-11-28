@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_escalation_behemoth_summary_C::ExecuteUbergraph_w_escalation_behemoth_summary(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_behemoth_summary_C", "ExecuteUbergraph_w_escalation_behemoth_summary");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_escalation_behemoth_summary_C", "ExecuteUbergraph_w_escalation_behemoth_summary", FuncInfo);
 
 	Params::w_escalation_behemoth_summary_C_ExecuteUbergraph_w_escalation_behemoth_summary Parms{};
 
@@ -39,14 +37,12 @@ void Uw_escalation_behemoth_summary_C::ExecuteUbergraph_w_escalation_behemoth_su
 // Function w_escalation_behemoth_summary.w_escalation_behemoth_summary_C.UpdateBehemoths
 // (Event, Public, HasOutParams, BlueprintEvent)
 // Parameters:
-// const TArray<class FName>&              BehemothIds                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class FName>&              BehemothIds                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uw_escalation_behemoth_summary_C::UpdateBehemoths(const TArray<class FName>& BehemothIds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_behemoth_summary_C", "UpdateBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBehemoths", FnName));
 
 	Params::w_escalation_behemoth_summary_C_UpdateBehemoths Parms{};
 
@@ -64,10 +60,8 @@ void Uw_escalation_behemoth_summary_C::UpdateBehemoths(const TArray<class FName>
 
 void Uw_escalation_behemoth_summary_C::PopulateBehemothWidget(const class Uw_huntboard_behemoth_icon_C* Widget, class FName BehemothID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_behemoth_summary_C", "PopulateBehemothWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateBehemothWidget", FnName));
 
 	Params::w_escalation_behemoth_summary_C_PopulateBehemothWidget Parms{};
 

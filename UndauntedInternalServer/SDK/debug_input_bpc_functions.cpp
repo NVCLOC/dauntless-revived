@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udebug_input_bpc_C::ExecuteUbergraph_debug_input_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debug_input_bpc_C", "ExecuteUbergraph_debug_input_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "debug_input_bpc_C", "ExecuteUbergraph_debug_input_bpc", FuncInfo);
 
 	Params::debug_input_bpc_C_ExecuteUbergraph_debug_input_bpc Parms{};
 
@@ -36,19 +34,17 @@ void Udebug_input_bpc_C::ExecuteUbergraph_debug_input_bpc(int32 EntryPoint)
 }
 
 
-// Function debug_input_bpc.debug_input_bpc_C.HandleResetCameraReleased
+// Function debug_input_bpc.debug_input_bpc_C.HandleInteractPress
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // struct FKey&                            Key                                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
 
-void Udebug_input_bpc_C::HandleResetCameraReleased(struct FKey& Key)
+void Udebug_input_bpc_C::HandleInteractPress(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleInteractPress", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("debug_input_bpc_C", "HandleResetCameraReleased");
-
-	Params::debug_input_bpc_C_HandleResetCameraReleased Parms{};
+	Params::debug_input_bpc_C_HandleInteractPress Parms{};
 
 	Parms.Key = std::move(Key);
 
@@ -65,34 +61,10 @@ void Udebug_input_bpc_C::HandleResetCameraReleased(struct FKey& Key)
 
 void Udebug_input_bpc_C::HandleInteractReleased(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debug_input_bpc_C", "HandleInteractReleased");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleInteractReleased", FnName));
 
 	Params::debug_input_bpc_C_HandleInteractReleased Parms{};
-
-	Parms.Key = std::move(Key);
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Key = std::move(Parms.Key);
-}
-
-
-// Function debug_input_bpc.debug_input_bpc_C.HandleSprintReleased
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// struct FKey&                            Key                                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-
-void Udebug_input_bpc_C::HandleSprintReleased(struct FKey& Key)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debug_input_bpc_C", "HandleSprintReleased");
-
-	Params::debug_input_bpc_C_HandleSprintReleased Parms{};
 
 	Parms.Key = std::move(Key);
 
@@ -109,10 +81,8 @@ void Udebug_input_bpc_C::HandleSprintReleased(struct FKey& Key)
 
 void Udebug_input_bpc_C::HandleResetCameraPress(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debug_input_bpc_C", "HandleResetCameraPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleResetCameraPress", FnName));
 
 	Params::debug_input_bpc_C_HandleResetCameraPress Parms{};
 
@@ -124,19 +94,17 @@ void Udebug_input_bpc_C::HandleResetCameraPress(struct FKey& Key)
 }
 
 
-// Function debug_input_bpc.debug_input_bpc_C.HandleInteractPress
+// Function debug_input_bpc.debug_input_bpc_C.HandleResetCameraReleased
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // struct FKey&                            Key                                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
 
-void Udebug_input_bpc_C::HandleInteractPress(struct FKey& Key)
+void Udebug_input_bpc_C::HandleResetCameraReleased(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleResetCameraReleased", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("debug_input_bpc_C", "HandleInteractPress");
-
-	Params::debug_input_bpc_C_HandleInteractPress Parms{};
+	Params::debug_input_bpc_C_HandleResetCameraReleased Parms{};
 
 	Parms.Key = std::move(Key);
 
@@ -153,16 +121,34 @@ void Udebug_input_bpc_C::HandleInteractPress(struct FKey& Key)
 
 void Udebug_input_bpc_C::HandleSprintPress(const struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debug_input_bpc_C", "HandleSprintPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleSprintPress", FnName));
 
 	Params::debug_input_bpc_C_HandleSprintPress Parms{};
 
 	Parms.Key = std::move(Key);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function debug_input_bpc.debug_input_bpc_C.HandleSprintReleased
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// struct FKey&                            Key                                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+
+void Udebug_input_bpc_C::HandleSprintReleased(struct FKey& Key)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleSprintReleased", FnName));
+
+	Params::debug_input_bpc_C_HandleSprintReleased Parms{};
+
+	Parms.Key = std::move(Key);
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Key = std::move(Parms.Key);
 }
 
 

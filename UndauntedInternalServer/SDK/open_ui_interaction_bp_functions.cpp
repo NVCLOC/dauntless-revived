@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aopen_ui_interaction_bp_C::ExecuteUbergraph_open_ui_interaction_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("open_ui_interaction_bp_C", "ExecuteUbergraph_open_ui_interaction_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "open_ui_interaction_bp_C", "ExecuteUbergraph_open_ui_interaction_bp", FuncInfo);
 
 	Params::open_ui_interaction_bp_C_ExecuteUbergraph_open_ui_interaction_bp Parms{};
 
@@ -43,10 +41,8 @@ void Aopen_ui_interaction_bp_C::ExecuteUbergraph_open_ui_interaction_bp(int32 En
 
 void Aopen_ui_interaction_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("open_ui_interaction_bp_C", "OnUserCompletedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCompletedInteraction", FnName));
 
 	Params::open_ui_interaction_bp_C_OnUserCompletedInteraction Parms{};
 
@@ -61,10 +57,8 @@ void Aopen_ui_interaction_bp_C::OnUserCompletedInteraction(class UArchonInteract
 
 void Aopen_ui_interaction_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("open_ui_interaction_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

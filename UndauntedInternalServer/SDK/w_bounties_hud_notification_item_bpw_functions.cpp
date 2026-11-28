@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_bounties_hud_notification_item_bpw_C::ExecuteUbergraph_w_bounties_hud_notification_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_bounties_hud_notification_item_bpw_C", "ExecuteUbergraph_w_bounties_hud_notification_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_bounties_hud_notification_item_bpw_C", "ExecuteUbergraph_w_bounties_hud_notification_item_bpw", FuncInfo);
 
 	Params::w_bounties_hud_notification_item_bpw_C_ExecuteUbergraph_w_bounties_hud_notification_item_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_bounties_hud_notification_item_bpw_C::ExecuteUbergraph_w_bounties_hud_no
 
 void Uw_bounties_hud_notification_item_bpw_C::CheckForBountyQuest()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_bounties_hud_notification_item_bpw_C", "CheckForBountyQuest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckForBountyQuest", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Uw_bounties_hud_notification_item_bpw_C::CheckForBountyQuest()
 
 bool Uw_bounties_hud_notification_item_bpw_C::CheckQuestReached(class FName QuestID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_bounties_hud_notification_item_bpw_C", "CheckQuestReached");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckQuestReached", FnName));
 
 	Params::w_bounties_hud_notification_item_bpw_C_CheckQuestReached Parms{};
 

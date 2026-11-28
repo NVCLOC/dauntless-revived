@@ -23,52 +23,14 @@ SDK_NAMESPACE_START
 
 void Uw_appearance_category_tabs_bpw_C::ExecuteUbergraph_w_appearance_category_tabs_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_category_tabs_bpw_C", "ExecuteUbergraph_w_appearance_category_tabs_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_appearance_category_tabs_bpw_C", "ExecuteUbergraph_w_appearance_category_tabs_bpw", FuncInfo);
 
 	Params::w_appearance_category_tabs_bpw_C_ExecuteUbergraph_w_appearance_category_tabs_bpw Parms{};
 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_appearance_category_tabs_bpw.w_appearance_category_tabs_bpw_C.UpdateButtonHints
-// (Event, Protected, HasOutParams, BlueprintEvent)
-// Parameters:
-// const TSoftObjectPtr<class UTexture2D>& PreviousButton                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-// const TSoftObjectPtr<class UTexture2D>& NextButton                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-
-void Uw_appearance_category_tabs_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_category_tabs_bpw_C", "UpdateButtonHints");
-
-	Params::w_appearance_category_tabs_bpw_C_UpdateButtonHints Parms{};
-
-	Parms.PreviousButton = PreviousButton;
-	Parms.NextButton = NextButton;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_appearance_category_tabs_bpw.w_appearance_category_tabs_bpw_C.OnTabChanged
-// (Event, Protected, BlueprintEvent)
-
-void Uw_appearance_category_tabs_bpw_C::OnTabChanged()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_category_tabs_bpw_C", "OnTabChanged");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -79,10 +41,8 @@ void Uw_appearance_category_tabs_bpw_C::OnTabChanged()
 
 void Uw_appearance_category_tabs_bpw_C::OnLoaded_267A00A8405FB467C655939B23A204B3(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_category_tabs_bpw_C", "OnLoaded_267A00A8405FB467C655939B23A204B3");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B23A204B3", FnName));
 
 	Params::w_appearance_category_tabs_bpw_C_OnLoaded_267A00A8405FB467C655939B23A204B3 Parms{};
 
@@ -99,14 +59,44 @@ void Uw_appearance_category_tabs_bpw_C::OnLoaded_267A00A8405FB467C655939B23A204B
 
 void Uw_appearance_category_tabs_bpw_C::OnLoaded_267A00A8405FB467C655939B8A333B97(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_category_tabs_bpw_C", "OnLoaded_267A00A8405FB467C655939B8A333B97");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B8A333B97", FnName));
 
 	Params::w_appearance_category_tabs_bpw_C_OnLoaded_267A00A8405FB467C655939B8A333B97 Parms{};
 
 	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_appearance_category_tabs_bpw.w_appearance_category_tabs_bpw_C.OnTabChanged
+// (Event, Protected, BlueprintEvent)
+
+void Uw_appearance_category_tabs_bpw_C::OnTabChanged()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTabChanged", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_appearance_category_tabs_bpw.w_appearance_category_tabs_bpw_C.UpdateButtonHints
+// (Event, Protected, HasOutParams, BlueprintEvent)
+// Parameters:
+// const TSoftObjectPtr<class UTexture2D>& PreviousButton                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+// const TSoftObjectPtr<class UTexture2D>& NextButton                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+
+void Uw_appearance_category_tabs_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateButtonHints", FnName));
+
+	Params::w_appearance_category_tabs_bpw_C_UpdateButtonHints Parms{};
+
+	Parms.PreviousButton = PreviousButton;
+	Parms.NextButton = NextButton;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

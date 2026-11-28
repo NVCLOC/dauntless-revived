@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_page_item_bpw.w_page_item_bpw_C
-// 0x0000 (0x03A0 - 0x03A0)
+// 0x0000 (0x0398 - 0x0398)
 class Uw_page_item_bpw_C final : public UArchonPageItemWidget
 {
 public:

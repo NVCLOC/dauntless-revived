@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "archon_impulse_structs.hpp"
-#include "GameplayTags_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "GameplayTags_structs.hpp"
 #include "conditional_damage_row_structs.hpp"
-#include "projectile_movement_type_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
+#include "projectile_movement_type_structs.hpp"
+#include "archon_impulse_structs.hpp"
 #include "projectile_homing_type_structs.hpp"
 
 
@@ -476,7 +476,7 @@ public:
 	struct FVector                                L_HitDirection;                                    // 0x00E0(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_EC[0x4];                                       // 0x00EC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FDamageTableData                       L_DamageRow;                                       // 0x00F0(0x0068)(Edit, BlueprintVisible)
-	TArray<struct FGameplayTag>                   L_Tags;                                            // 0x0158(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   L_Tags;                                            // 0x0158(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         L_DamageScale;                                     // 0x0168(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_HasAuthority_ReturnValue;                 // 0x016C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_HasAuthority_ReturnValue_1;               // 0x016D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -520,7 +520,7 @@ public:
 	uint8                                         Pad_2BA[0x6];                                      // 0x02BA(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FArchonCombatHitParams                 K2Node_MakeStruct_ArchonCombatHitParams;           // 0x02C0(0x0140)(ContainsInstancedReference)
 	class APawn*                                  CallFunc_GetInstigator_ReturnValue_2;              // 0x0400(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FGameplayTag>                   CallFunc_GetDamageTags_Tags;                       // 0x0408(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   CallFunc_GetDamageTags_Tags;                       // 0x0408(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_NotEqual_NameName_ReturnValue;            // 0x0418(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_419[0x7];                                      // 0x0419(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FArchonExtendedDamageInfo              K2Node_MakeStruct_ArchonExtendedDamageInfo;        // 0x0420(0x0020)()
@@ -561,18 +561,18 @@ public:
 	bool                                          CallFunc_Less_FloatFloat_ReturnValue_5;            // 0x0032(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x0033(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_BooleanOR_ReturnValue_1;                  // 0x0034(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_2;                  // 0x0035(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_3;                  // 0x0036(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanOR_ReturnValue_4;                  // 0x0037(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_HasAuthority_ReturnValue;                 // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_HasAuthority_ReturnValue;                 // 0x0035(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_2;                  // 0x0036(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_3;                  // 0x0037(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanOR_ReturnValue_4;                  // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_39[0x3];                                       // 0x0039(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue;          // 0x003C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Subtract_VectorVector_ReturnValue;        // 0x0048(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_BreakVector_X;                            // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_BreakVector_Y;                            // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_BreakVector_Z;                            // 0x005C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue_1;        // 0x0060(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FVector2D                              CallFunc_MakeVector2D_ReturnValue;                 // 0x006C(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector2D                              CallFunc_MakeVector2D_ReturnValue;                 // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue_1;        // 0x0068(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_VSize2D_ReturnValue;                      // 0x0074(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_RescaleAndClamp_NewValue;                 // 0x0078(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_RescaleAndClamp_NewValue_1;               // 0x007C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -596,7 +596,7 @@ public:
 DUMPER7_ASSERTS_projectile_base_bp_C_AudioSetIsLocal;
 
 // Function projectile_base_bp.projectile_base_bp_C.CalculateDamageRow
-// 0x0470 (0x0470 - 0x0000)
+// 0x0458 (0x0458 - 0x0000)
 struct projectile_base_bp_C_CalculateDamageRow final
 {
 public:
@@ -646,33 +646,33 @@ public:
 	struct Fconditional_damage_row                CallFunc_Array_Get_Item;                           // 0x01E0(0x0058)(HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0238(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_239[0x7];                                      // 0x0239(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FGameplayAttribute                     CallFunc_Array_Get_Item_1;                         // 0x0240(0x0038)(HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0278(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GetFloatAttributeFromAbilitySystemComponent_bSuccessfullyFoundAttribute; // 0x027C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_27D[0x3];                                      // 0x027D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetFloatAttributeFromAbilitySystemComponent_ReturnValue; // 0x0280(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0284(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_285[0x3];                                      // 0x0285(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_2;        // 0x0288(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_28C[0x4];                                      // 0x028C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TScriptInterface<class IGameplayTagAssetInterface> CallFunc_HasAnyMatchingGameplayTags_self_CastInput; // 0x0290(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_HasAnyMatchingGameplayTags_ReturnValue;   // 0x02A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2A1[0x7];                                      // 0x02A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TScriptInterface<class IGameplayTagAssetInterface> CallFunc_HasAllMatchingGameplayTags_self_CastInput; // 0x02A8(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_HasAllMatchingGameplayTags_ReturnValue;   // 0x02B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x02B9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2BA[0x2];                                      // 0x02BA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_GetNumGameplayTagsInContainer_ReturnValue; // 0x02BC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FDamageTableData                       CallFunc_GetDamageRow_DamageRow_1;                 // 0x02C0(0x0068)()
-	float                                         CallFunc_GetDamageRow_DamageScale_1;               // 0x0328(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_GetDamageRow_RowFound_1;                  // 0x032C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x032D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_32E[0x2];                                      // 0x032E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_3;        // 0x0330(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_334[0x4];                                      // 0x0334(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FDamageTableData                       CallFunc_CombineDamageTableRows_CombinedDamageTableData; // 0x0338(0x0068)()
-	struct FDamageTableData                       CallFunc_ScaleDamageRow_ScaledDamageTableData;     // 0x03A0(0x0068)()
-	struct FDamageTableData                       CallFunc_CombineDamageTableRows_CombinedDamageTableData_1; // 0x0408(0x0068)()
+	struct FGameplayAttribute                     CallFunc_Array_Get_Item_1;                         // 0x0240(0x0020)(HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0260(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_GetFloatAttributeFromAbilitySystemComponent_bSuccessfullyFoundAttribute; // 0x0264(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_265[0x3];                                      // 0x0265(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetFloatAttributeFromAbilitySystemComponent_ReturnValue; // 0x0268(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x026C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_26D[0x3];                                      // 0x026D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_2;        // 0x0270(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_274[0x4];                                      // 0x0274(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TScriptInterface<class IGameplayTagAssetInterface> CallFunc_HasAnyMatchingGameplayTags_self_CastInput; // 0x0278(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_HasAnyMatchingGameplayTags_ReturnValue;   // 0x0288(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_289[0x7];                                      // 0x0289(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TScriptInterface<class IGameplayTagAssetInterface> CallFunc_HasAllMatchingGameplayTags_self_CastInput; // 0x0290(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_HasAllMatchingGameplayTags_ReturnValue;   // 0x02A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x02A1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2A2[0x2];                                      // 0x02A2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_GetNumGameplayTagsInContainer_ReturnValue; // 0x02A4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FDamageTableData                       CallFunc_GetDamageRow_DamageRow_1;                 // 0x02A8(0x0068)()
+	float                                         CallFunc_GetDamageRow_DamageScale_1;               // 0x0310(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_GetDamageRow_RowFound_1;                  // 0x0314(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_EqualEqual_IntInt_ReturnValue;            // 0x0315(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_316[0x2];                                      // 0x0316(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_Multiply_FloatFloat_ReturnValue_3;        // 0x0318(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_31C[0x4];                                      // 0x031C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FDamageTableData                       CallFunc_CombineDamageTableRows_CombinedDamageTableData; // 0x0320(0x0068)()
+	struct FDamageTableData                       CallFunc_ScaleDamageRow_ScaledDamageTableData;     // 0x0388(0x0068)()
+	struct FDamageTableData                       CallFunc_CombineDamageTableRows_CombinedDamageTableData_1; // 0x03F0(0x0068)()
 };
 DUMPER7_ASSERTS_projectile_base_bp_C_CalculateDamageRow;
 
@@ -682,8 +682,8 @@ struct projectile_base_bp_C_GetDamageTags final
 {
 public:
 	struct FDamageTableData                       DamageTableData;                                   // 0x0000(0x0068)(BlueprintVisible, BlueprintReadOnly, Parm)
-	TArray<struct FGameplayTag>                   Tags_0;                                            // 0x0068(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FGameplayTag>                   L_Tags;                                            // 0x0078(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   Tags_0;                                            // 0x0068(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FGameplayTag>                   L_Tags;                                            // 0x0078(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FGameplayTag                           Temp_struct_Variable;                              // 0x0088(0x0008)(ConstParm, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue;            // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_91[0x3];                                       // 0x0091(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -742,8 +742,8 @@ public:
 	struct FDamageTableData                       CallFunc_ScaleDamageRow_ScaledDamageTableData;     // 0x00B0(0x0068)()
 	TScriptInterface<class IGameplayTagAssetInterface> CallFunc_GetOwnedGameplayTags_self_CastInput; // 0x0118(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	struct FGameplayTagContainer                  CallFunc_GetOwnedGameplayTags_TagContainer;        // 0x0128(0x0020)()
-	TArray<struct FGameplayTag>                   CallFunc_GetDamageTags_Tags;                       // 0x0148(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x0158(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   CallFunc_GetDamageTags_Tags;                       // 0x0148(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x0158(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FGameplayTagContainer                  CallFunc_MakeGameplayTagContainerFromArray_ReturnValue; // 0x0168(0x0020)()
 	struct FGameplayTagContainer                  CallFunc_MakeGameplayTagContainerFromArray_ReturnValue_1; // 0x0188(0x0020)()
 	struct FArchonHitEventParams                  K2Node_MakeStruct_ArchonHitEventParams;            // 0x01A8(0x00D0)(ContainsInstancedReference)
@@ -878,7 +878,7 @@ DUMPER7_ASSERTS_projectile_base_bp_C_ShouldPlayMonsterHitSounds;
 struct projectile_base_bp_C_GetLockOnSockets final
 {
 public:
-	TArray<class FName>                           SocketNames;                                       // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class FName>                           SocketNames;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_projectile_base_bp_C_GetLockOnSockets;
 

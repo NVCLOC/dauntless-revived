@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uvfx_bpc_C::ExecuteUbergraph_vfx_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "ExecuteUbergraph_vfx_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "vfx_bpc_C", "ExecuteUbergraph_vfx_bpc", FuncInfo);
 
 	Params::vfx_bpc_C_ExecuteUbergraph_vfx_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uvfx_bpc_C::ExecuteUbergraph_vfx_bpc(int32 EntryPoint)
 
 void Uvfx_bpc_C::ActivateVFX(Evfx_states VFXName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "ActivateVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateVFX", FnName));
 
 	Params::vfx_bpc_C_ActivateVFX Parms{};
 
@@ -61,10 +57,8 @@ void Uvfx_bpc_C::ActivateVFX(Evfx_states VFXName)
 
 void Uvfx_bpc_C::Initialize()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "Initialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Initialize", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uvfx_bpc_C::Initialize()
 
 void Uvfx_bpc_C::RemoveVFX(Evfx_states VFXName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "RemoveVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveVFX", FnName));
 
 	Params::vfx_bpc_C_RemoveVFX Parms{};
 
@@ -98,10 +90,8 @@ void Uvfx_bpc_C::RemoveVFX(Evfx_states VFXName)
 
 void Uvfx_bpc_C::AddVFX(Evfx_states VFXName, EElementalTypes Element)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "AddVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddVFX", FnName));
 
 	Params::vfx_bpc_C_AddVFX Parms{};
 
@@ -119,10 +109,8 @@ void Uvfx_bpc_C::AddVFX(Evfx_states VFXName, EElementalTypes Element)
 
 void Uvfx_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::vfx_bpc_C_ReceiveTick Parms{};
 
@@ -137,10 +125,8 @@ void Uvfx_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uvfx_bpc_C::ShowDebugInfo()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "ShowDebugInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowDebugInfo", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +139,8 @@ void Uvfx_bpc_C::ShowDebugInfo()
 
 void Uvfx_bpc_C::SetupArchonCharacter(class AArchonCharacter* ArchonCharacter)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "SetupArchonCharacter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupArchonCharacter", FnName));
 
 	Params::vfx_bpc_C_SetupArchonCharacter Parms{};
 
@@ -173,10 +157,8 @@ void Uvfx_bpc_C::SetupArchonCharacter(class AArchonCharacter* ArchonCharacter)
 
 void Uvfx_bpc_C::SetupPaperDoll(class APaperDoll* PaperDoll)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "SetupPaperDoll");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupPaperDoll", FnName));
 
 	Params::vfx_bpc_C_SetupPaperDoll Parms{};
 
@@ -187,58 +169,50 @@ void Uvfx_bpc_C::SetupPaperDoll(class APaperDoll* PaperDoll)
 
 
 // Function vfx_bpc.vfx_bpc_C.StoreCharacterMaterials
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uvfx_bpc_C::StoreCharacterMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "StoreCharacterMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StoreCharacterMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function vfx_bpc.vfx_bpc_C.StoreArmourMaterials
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uvfx_bpc_C::StoreArmourMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "StoreArmourMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StoreArmourMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function vfx_bpc.vfx_bpc_C.CycleThroughDataRows
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uvfx_bpc_C::CycleThroughDataRows()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "CycleThroughDataRows");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CycleThroughDataRows", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function vfx_bpc.vfx_bpc_C.SetupWeapon
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonWeapon*                    Weapon_0                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uvfx_bpc_C::SetupWeapon(class AArchonWeapon* Weapon_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "SetupWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupWeapon", FnName));
 
 	Params::vfx_bpc_C_SetupWeapon Parms{};
 
@@ -249,14 +223,12 @@ void Uvfx_bpc_C::SetupWeapon(class AArchonWeapon* Weapon_0)
 
 
 // Function vfx_bpc.vfx_bpc_C.StoreWeaponMaterials
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uvfx_bpc_C::StoreWeaponMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "StoreWeaponMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StoreWeaponMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -267,10 +239,8 @@ void Uvfx_bpc_C::StoreWeaponMaterials()
 
 void Uvfx_bpc_C::OnActivate_EyeGlow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "OnActivate_EyeGlow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivate_EyeGlow", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -281,10 +251,8 @@ void Uvfx_bpc_C::OnActivate_EyeGlow()
 
 void Uvfx_bpc_C::OnActivate_EyeRage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "OnActivate_EyeRage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivate_EyeRage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -295,10 +263,8 @@ void Uvfx_bpc_C::OnActivate_EyeRage()
 
 void Uvfx_bpc_C::OnActivate_EyeRageHeroHelm()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "OnActivate_EyeRageHeroHelm");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivate_EyeRageHeroHelm", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -309,10 +275,8 @@ void Uvfx_bpc_C::OnActivate_EyeRageHeroHelm()
 
 void Uvfx_bpc_C::OnDeactivate_EyeGlow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "OnDeactivate_EyeGlow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDeactivate_EyeGlow", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -323,10 +287,8 @@ void Uvfx_bpc_C::OnDeactivate_EyeGlow()
 
 void Uvfx_bpc_C::OnDeactivate_EyeRage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "OnDeactivate_EyeRage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDeactivate_EyeRage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -337,10 +299,8 @@ void Uvfx_bpc_C::OnDeactivate_EyeRage()
 
 void Uvfx_bpc_C::OnDeactivate_EyeRageHeroHelm()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "OnDeactivate_EyeRageHeroHelm");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDeactivate_EyeRageHeroHelm", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -353,10 +313,8 @@ void Uvfx_bpc_C::OnDeactivate_EyeRageHeroHelm()
 
 void Uvfx_bpc_C::UpdateVFX(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "UpdateVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateVFX", FnName));
 
 	Params::vfx_bpc_C_UpdateVFX Parms{};
 
@@ -374,10 +332,8 @@ void Uvfx_bpc_C::UpdateVFX(float DeltaTime)
 
 void Uvfx_bpc_C::GetActiveVFXData(Evfx_states VFX, struct Fvfx_struct* Data)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "GetActiveVFXData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetActiveVFXData", FnName));
 
 	Params::vfx_bpc_C_GetActiveVFXData Parms{};
 
@@ -397,10 +353,8 @@ void Uvfx_bpc_C::GetActiveVFXData(Evfx_states VFX, struct Fvfx_struct* Data)
 
 void Uvfx_bpc_C::OnActivate_WeaponGlow(Evfx_states VFX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "OnActivate_WeaponGlow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivate_WeaponGlow", FnName));
 
 	Params::vfx_bpc_C_OnActivate_WeaponGlow Parms{};
 
@@ -411,7 +365,7 @@ void Uvfx_bpc_C::OnActivate_WeaponGlow(Evfx_states VFX)
 
 
 // Function vfx_bpc.vfx_bpc_C.SetVFXVectorData
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Evfx_states                             VFX                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName                             Name_0                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -419,10 +373,8 @@ void Uvfx_bpc_C::OnActivate_WeaponGlow(Evfx_states VFX)
 
 void Uvfx_bpc_C::SetVFXVectorData(Evfx_states VFX, class FName Name_0, const struct FVector& Vector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "SetVFXVectorData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetVFXVectorData", FnName));
 
 	Params::vfx_bpc_C_SetVFXVectorData Parms{};
 
@@ -439,10 +391,8 @@ void Uvfx_bpc_C::SetVFXVectorData(Evfx_states VFX, class FName Name_0, const str
 
 void Uvfx_bpc_C::RemoveExpiredVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "RemoveExpiredVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveExpiredVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -455,10 +405,8 @@ void Uvfx_bpc_C::RemoveExpiredVFX()
 
 void Uvfx_bpc_C::UpdateVFXTimeActive(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "UpdateVFXTimeActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateVFXTimeActive", FnName));
 
 	Params::vfx_bpc_C_UpdateVFXTimeActive Parms{};
 
@@ -473,28 +421,24 @@ void Uvfx_bpc_C::UpdateVFXTimeActive(float DeltaTime)
 
 void Uvfx_bpc_C::UpdateWeapon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "UpdateWeapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWeapon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function vfx_bpc.vfx_bpc_C.UpdateCharacter
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fmaterial_float_property_struct>&FloatProperties                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct Fmaterial_color_property_struct>&ColorProperties                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct Fmaterial_texture_property_struct>&TextureProperties                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fmaterial_float_property_struct>&FloatProperties                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct Fmaterial_color_property_struct>&ColorProperties                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct Fmaterial_texture_property_struct>&TextureProperties                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uvfx_bpc_C::UpdateCharacter(TArray<struct Fmaterial_float_property_struct>& FloatProperties, TArray<struct Fmaterial_color_property_struct>& ColorProperties, TArray<struct Fmaterial_texture_property_struct>& TextureProperties)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "UpdateCharacter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCharacter", FnName));
 
 	Params::vfx_bpc_C_UpdateCharacter Parms{};
 
@@ -517,10 +461,8 @@ void Uvfx_bpc_C::UpdateCharacter(TArray<struct Fmaterial_float_property_struct>&
 
 void Uvfx_bpc_C::OnActivate_ACPlayerBodyPip(Evfx_states VFX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "OnActivate_ACPlayerBodyPip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivate_ACPlayerBodyPip", FnName));
 
 	Params::vfx_bpc_C_OnActivate_ACPlayerBodyPip Parms{};
 
@@ -534,14 +476,12 @@ void Uvfx_bpc_C::OnActivate_ACPlayerBodyPip(Evfx_states VFX)
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Evfx_states                             VFX                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<Evfx_components>*                Components                                             (Parm, OutParm, HasGetValueTypeHash)
+// TArray<Evfx_components>*                Components                                             (Parm, OutParm, ZeroConstructor)
 
 void Uvfx_bpc_C::SetupComponentList(Evfx_states VFX, TArray<Evfx_components>* Components)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "SetupComponentList");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupComponentList", FnName));
 
 	Params::vfx_bpc_C_SetupComponentList Parms{};
 
@@ -558,14 +498,12 @@ void Uvfx_bpc_C::SetupComponentList(Evfx_states VFX, TArray<Evfx_components>* Co
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Evfx_states                             VFX                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<Evfx_components>&                Components                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<Evfx_components>&                Components                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uvfx_bpc_C::SetVFXComponentData(Evfx_states VFX, TArray<Evfx_components>& Components)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "SetVFXComponentData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetVFXComponentData", FnName));
 
 	Params::vfx_bpc_C_SetVFXComponentData Parms{};
 
@@ -583,52 +521,44 @@ void Uvfx_bpc_C::SetVFXComponentData(Evfx_states VFX, TArray<Evfx_components>& C
 
 void Uvfx_bpc_C::ResetOwner()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "ResetOwner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetOwner", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function vfx_bpc.vfx_bpc_C.RestoreCharacterMaterials
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uvfx_bpc_C::RestoreCharacterMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "RestoreCharacterMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RestoreCharacterMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function vfx_bpc.vfx_bpc_C.RestoreAmourMaterials
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uvfx_bpc_C::RestoreAmourMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "RestoreAmourMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RestoreAmourMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function vfx_bpc.vfx_bpc_C.RestoreWeaponMaterials
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uvfx_bpc_C::RestoreWeaponMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "RestoreWeaponMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RestoreWeaponMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -641,10 +571,8 @@ void Uvfx_bpc_C::RestoreWeaponMaterials()
 
 void Uvfx_bpc_C::DeactivateVFX_Func(Evfx_states VFX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "DeactivateVFX_Func");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateVFX_Func", FnName));
 
 	Params::vfx_bpc_C_DeactivateVFX_Func Parms{};
 
@@ -659,10 +587,8 @@ void Uvfx_bpc_C::DeactivateVFX_Func(Evfx_states VFX)
 
 void Uvfx_bpc_C::OnActivate_CelestialHelm02()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "OnActivate_CelestialHelm02");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivate_CelestialHelm02", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -673,10 +599,8 @@ void Uvfx_bpc_C::OnActivate_CelestialHelm02()
 
 void Uvfx_bpc_C::OnDeactivate_CelestialHelm()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_bpc_C", "OnDeactivate_CelestialHelm");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDeactivate_CelestialHelm", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplay_heavy_stagger_land_bpo_C::ExecuteUbergraph_play_heavy_stagger_land_bpo(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("play_heavy_stagger_land_bpo_C", "ExecuteUbergraph_play_heavy_stagger_land_bpo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "play_heavy_stagger_land_bpo_C", "ExecuteUbergraph_play_heavy_stagger_land_bpo", FuncInfo);
 
 	Params::play_heavy_stagger_land_bpo_C_ExecuteUbergraph_play_heavy_stagger_land_bpo Parms{};
 
@@ -43,10 +41,8 @@ void Uplay_heavy_stagger_land_bpo_C::ExecuteUbergraph_play_heavy_stagger_land_bp
 
 void Uplay_heavy_stagger_land_bpo_C::OnTick(const struct FArchonGameplayOperationTickArgs& Args)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("play_heavy_stagger_land_bpo_C", "OnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTick", FnName));
 
 	Params::play_heavy_stagger_land_bpo_C_OnTick Parms{};
 
@@ -63,10 +59,8 @@ void Uplay_heavy_stagger_land_bpo_C::OnTick(const struct FArchonGameplayOperatio
 
 void Uplay_heavy_stagger_land_bpo_C::GatherDebugInfo(class FString& DebugText) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("play_heavy_stagger_land_bpo_C", "GatherDebugInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GatherDebugInfo", FnName));
 
 	Params::play_heavy_stagger_land_bpo_C_GatherDebugInfo Parms{};
 

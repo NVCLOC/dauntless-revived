@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntpass_prestige_purchase_button_bpw_C::ExecuteUbergraph_huntpass_prestige_purchase_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_purchase_button_bpw_C", "ExecuteUbergraph_huntpass_prestige_purchase_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_prestige_purchase_button_bpw_C", "ExecuteUbergraph_huntpass_prestige_purchase_button_bpw", FuncInfo);
 
 	Params::huntpass_prestige_purchase_button_bpw_C_ExecuteUbergraph_huntpass_prestige_purchase_button_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uhuntpass_prestige_purchase_button_bpw_C::ExecuteUbergraph_huntpass_prestig
 
 void Uhuntpass_prestige_purchase_button_bpw_C::OnUpdateLoopAnimations(bool bIsButtonEnable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_purchase_button_bpw_C", "OnUpdateLoopAnimations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateLoopAnimations", FnName));
 
 	Params::huntpass_prestige_purchase_button_bpw_C_OnUpdateLoopAnimations Parms{};
 
@@ -61,10 +57,8 @@ void Uhuntpass_prestige_purchase_button_bpw_C::OnUpdateLoopAnimations(bool bIsBu
 
 void Uhuntpass_prestige_purchase_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_purchase_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uhuntpass_prestige_purchase_button_bpw_C::BndEvt__ActualButton_K2Node_Compo
 
 void Uhuntpass_prestige_purchase_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_purchase_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uhuntpass_prestige_purchase_button_bpw_C::BndEvt__ActualButton_K2Node_Compo
 
 void Uhuntpass_prestige_purchase_button_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_purchase_button_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::huntpass_prestige_purchase_button_bpw_C_PreConstruct Parms{};
 
@@ -104,29 +94,25 @@ void Uhuntpass_prestige_purchase_button_bpw_C::PreConstruct(bool IsDesignTime)
 }
 
 
-// Function huntpass_prestige_purchase_button_bpw.huntpass_prestige_purchase_button_bpw_C.LoadIcon
-// (BlueprintCallable, BlueprintEvent)
-
-void Uhuntpass_prestige_purchase_button_bpw_C::LoadIcon()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_purchase_button_bpw_C", "LoadIcon");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function huntpass_prestige_purchase_button_bpw.huntpass_prestige_purchase_button_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uhuntpass_prestige_purchase_button_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_purchase_button_bpw_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function huntpass_prestige_purchase_button_bpw.huntpass_prestige_purchase_button_bpw_C.LoadIcon
+// (BlueprintCallable, BlueprintEvent)
+
+void Uhuntpass_prestige_purchase_button_bpw_C::LoadIcon()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadIcon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -141,10 +127,8 @@ void Uhuntpass_prestige_purchase_button_bpw_C::Construct()
 
 struct FEventReply Uhuntpass_prestige_purchase_button_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_purchase_button_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::huntpass_prestige_purchase_button_bpw_C_OnFocusReceived Parms{};
 

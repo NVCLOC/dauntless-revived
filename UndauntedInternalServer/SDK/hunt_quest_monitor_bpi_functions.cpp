@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ihunt_quest_monitor_bpi_C::MuteQuestMonitorComponent(bool* OutEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("hunt_quest_monitor_bpi_C", "MuteQuestMonitorComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"MuteQuestMonitorComponent", FnName));
 
 	Params::hunt_quest_monitor_bpi_C_MuteQuestMonitorComponent Parms{};
 
@@ -42,10 +40,8 @@ void Ihunt_quest_monitor_bpi_C::MuteQuestMonitorComponent(bool* OutEnabled)
 
 void Ihunt_quest_monitor_bpi_C::PauseQuestMonitorComponent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("hunt_quest_monitor_bpi_C", "PauseQuestMonitorComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PauseQuestMonitorComponent", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -56,10 +52,8 @@ void Ihunt_quest_monitor_bpi_C::PauseQuestMonitorComponent()
 
 void Ihunt_quest_monitor_bpi_C::UnpauseQuestMonitorComponent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("hunt_quest_monitor_bpi_C", "UnpauseQuestMonitorComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UnpauseQuestMonitorComponent", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }

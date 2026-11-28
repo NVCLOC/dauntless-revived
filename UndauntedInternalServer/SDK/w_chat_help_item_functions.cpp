@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_chat_help_item_C::ExecuteUbergraph_w_chat_help_item(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_help_item_C", "ExecuteUbergraph_w_chat_help_item");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_chat_help_item_C", "ExecuteUbergraph_w_chat_help_item", FuncInfo);
 
 	Params::w_chat_help_item_C_ExecuteUbergraph_w_chat_help_item Parms{};
 
@@ -36,29 +34,25 @@ void Uw_chat_help_item_C::ExecuteUbergraph_w_chat_help_item(int32 EntryPoint)
 }
 
 
-// Function w_chat_help_item.w_chat_help_item_C.OnSynchronizeProperties
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void Uw_chat_help_item_C::OnSynchronizeProperties()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_help_item_C", "OnSynchronizeProperties");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_chat_help_item.w_chat_help_item_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uw_chat_help_item_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_help_item_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_chat_help_item.w_chat_help_item_C.OnSynchronizeProperties
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void Uw_chat_help_item_C::OnSynchronizeProperties()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSynchronizeProperties", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

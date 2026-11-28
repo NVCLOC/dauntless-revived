@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void AMap_LoginMenu_C::ExecuteUbergraph_Map_LoginMenu(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Map_LoginMenu_C", "ExecuteUbergraph_Map_LoginMenu");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "Map_LoginMenu_C", "ExecuteUbergraph_Map_LoginMenu", FuncInfo);
 
 	Params::Map_LoginMenu_C_ExecuteUbergraph_Map_LoginMenu Parms{};
 
@@ -43,10 +41,8 @@ void AMap_LoginMenu_C::ExecuteUbergraph_Map_LoginMenu(int32 EntryPoint)
 
 void AMap_LoginMenu_C::Bank_loaded(EAkResult Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Map_LoginMenu_C", "Bank loaded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Bank loaded", FnName));
 
 	Params::Map_LoginMenu_C_Bank_loaded Parms{};
 
@@ -61,10 +57,8 @@ void AMap_LoginMenu_C::Bank_loaded(EAkResult Result)
 
 void AMap_LoginMenu_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Map_LoginMenu_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

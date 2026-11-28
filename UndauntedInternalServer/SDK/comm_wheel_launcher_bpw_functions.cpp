@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucomm_wheel_launcher_bpw_C::ExecuteUbergraph_comm_wheel_launcher_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "ExecuteUbergraph_comm_wheel_launcher_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "comm_wheel_launcher_bpw_C", "ExecuteUbergraph_comm_wheel_launcher_bpw", FuncInfo);
 
 	Params::comm_wheel_launcher_bpw_C_ExecuteUbergraph_comm_wheel_launcher_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ucomm_wheel_launcher_bpw_C::ExecuteUbergraph_comm_wheel_launcher_bpw(int32 
 
 void Ucomm_wheel_launcher_bpw_C::Close_Launcher()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "Close Launcher");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close Launcher", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ucomm_wheel_launcher_bpw_C::Close_Launcher()
 
 void Ucomm_wheel_launcher_bpw_C::Open_Launcher()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "Open Launcher");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open Launcher", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Ucomm_wheel_launcher_bpw_C::Open_Launcher()
 
 void Ucomm_wheel_launcher_bpw_C::Close_Quick_Chat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "Close Quick Chat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close Quick Chat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Ucomm_wheel_launcher_bpw_C::Close_Quick_Chat()
 
 void Ucomm_wheel_launcher_bpw_C::Open_Quick_Chat(EQuickChatScreenMode Mode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "Open Quick Chat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open Quick Chat", FnName));
 
 	Params::comm_wheel_launcher_bpw_C_Open_Quick_Chat Parms{};
 
@@ -105,10 +95,8 @@ void Ucomm_wheel_launcher_bpw_C::Open_Quick_Chat(EQuickChatScreenMode Mode)
 
 void Ucomm_wheel_launcher_bpw_C::On_QuickChatScreen_Close(class UArchonScreen* ArchonScreen)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "On QuickChatScreen Close");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On QuickChatScreen Close", FnName));
 
 	Params::comm_wheel_launcher_bpw_C_On_QuickChatScreen_Close Parms{};
 
@@ -123,10 +111,8 @@ void Ucomm_wheel_launcher_bpw_C::On_QuickChatScreen_Close(class UArchonScreen* A
 
 void Ucomm_wheel_launcher_bpw_C::OnWheelClose()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "OnWheelClose");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWheelClose", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -137,10 +123,8 @@ void Ucomm_wheel_launcher_bpw_C::OnWheelClose()
 
 void Ucomm_wheel_launcher_bpw_C::Close_CommWheel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "Close CommWheel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close CommWheel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -151,10 +135,8 @@ void Ucomm_wheel_launcher_bpw_C::Close_CommWheel()
 
 void Ucomm_wheel_launcher_bpw_C::Open_CommWheel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "Open CommWheel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open CommWheel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -165,10 +147,8 @@ void Ucomm_wheel_launcher_bpw_C::Open_CommWheel()
 
 void Ucomm_wheel_launcher_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -179,10 +159,8 @@ void Ucomm_wheel_launcher_bpw_C::Construct()
 
 void Ucomm_wheel_launcher_bpw_C::Disable_Camera_Control()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "Disable Camera Control");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Disable Camera Control", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -193,10 +171,8 @@ void Ucomm_wheel_launcher_bpw_C::Disable_Camera_Control()
 
 void Ucomm_wheel_launcher_bpw_C::Enable_Camera_Control()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("comm_wheel_launcher_bpw_C", "Enable Camera Control");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Enable Camera Control", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

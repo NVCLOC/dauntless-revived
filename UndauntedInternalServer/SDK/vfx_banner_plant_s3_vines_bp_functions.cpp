@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Avfx_banner_plant_s3_vines_bp_C::ExecuteUbergraph_vfx_banner_plant_s3_vines_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s3_vines_bp_C", "ExecuteUbergraph_vfx_banner_plant_s3_vines_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "vfx_banner_plant_s3_vines_bp_C", "ExecuteUbergraph_vfx_banner_plant_s3_vines_bp", FuncInfo);
 
 	Params::vfx_banner_plant_s3_vines_bp_C_ExecuteUbergraph_vfx_banner_plant_s3_vines_bp Parms{};
 
@@ -41,10 +39,8 @@ void Avfx_banner_plant_s3_vines_bp_C::ExecuteUbergraph_vfx_banner_plant_s3_vines
 
 void Avfx_banner_plant_s3_vines_bp_C::DisableBannerVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s3_vines_bp_C", "DisableBannerVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableBannerVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,52 +51,8 @@ void Avfx_banner_plant_s3_vines_bp_C::DisableBannerVFX()
 
 void Avfx_banner_plant_s3_vines_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s3_vines_bp_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s3_vines_bp.vfx_banner_plant_s3_vines_bp_C.Timeline_2__UpdateFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s3_vines_bp_C::Timeline_2__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s3_vines_bp_C", "Timeline_2__UpdateFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s3_vines_bp.vfx_banner_plant_s3_vines_bp_C.Timeline_2__FinishedFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s3_vines_bp_C::Timeline_2__FinishedFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s3_vines_bp_C", "Timeline_2__FinishedFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_banner_plant_s3_vines_bp.vfx_banner_plant_s3_vines_bp_C.Timeline_1__UpdateFunc
-// (BlueprintEvent)
-
-void Avfx_banner_plant_s3_vines_bp_C::Timeline_1__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s3_vines_bp_C", "Timeline_1__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +63,44 @@ void Avfx_banner_plant_s3_vines_bp_C::Timeline_1__UpdateFunc()
 
 void Avfx_banner_plant_s3_vines_bp_C::Timeline_1__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__FinishedFunc", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_plant_s3_vines_bp_C", "Timeline_1__FinishedFunc");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s3_vines_bp.vfx_banner_plant_s3_vines_bp_C.Timeline_1__UpdateFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s3_vines_bp_C::Timeline_1__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s3_vines_bp.vfx_banner_plant_s3_vines_bp_C.Timeline_2__FinishedFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s3_vines_bp_C::Timeline_2__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_2__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_plant_s3_vines_bp.vfx_banner_plant_s3_vines_bp_C.Timeline_2__UpdateFunc
+// (BlueprintEvent)
+
+void Avfx_banner_plant_s3_vines_bp_C::Timeline_2__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_2__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

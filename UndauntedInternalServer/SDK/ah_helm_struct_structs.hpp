@@ -19,8 +19,8 @@ struct Fah_helm_struct final
 {
 public:
 	class FName                                   ChestCatalogRowName_127_E2919A0341B927D1F6D6E1A9447A4F83; // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<float, float>                            HelmShrinkDepth_145_BEB7A51247B0E653D2B4A7A15617A852; // 0x0008(0x0050)(Edit, BlueprintVisible)
-	TMap<float, float>                            HelmShrinkHeight_146_978705F94103226E47E773ABDC0C2EE7; // 0x0058(0x0050)(Edit, BlueprintVisible)
+	TMap<float, float>                            HelmShrinkDepth_145_BEB7A51247B0E653D2B4A7A15617A852; // 0x0008(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
+	TMap<float, float>                            HelmShrinkHeight_146_978705F94103226E47E773ABDC0C2EE7; // 0x0058(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fah_helm_struct;
 

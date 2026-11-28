@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "behemoth_bodypart_type_structs.hpp"
 #include "name_int_pair_structs.hpp"
+#include "behemoth_bodypart_type_structs.hpp"
 #include "Engine_classes.hpp"
 
 
@@ -22,10 +22,10 @@ SDK_NAMESPACE_START
 class Ubpgm_loot_override_bpc_C final : public UActorComponent
 {
 public:
-	TMap<Ebehemoth_bodypart_type, struct Fname_int_pair> BehemothBreakPartOverrides;                 // 0x00B0(0x0050)(Edit, BlueprintVisible)
+	TMap<Ebehemoth_bodypart_type, struct Fname_int_pair> BehemothBreakPartOverrides;                 // 0x00B0(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         GlobalOverrideChance;                              // 0x0100(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_104[0x4];                                      // 0x0104(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           OverrideExcludedBehemoths;                         // 0x0108(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class FName>                           OverrideExcludedBehemoths;                         // 0x0108(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void OverrideAllBreakPartLoot(class FName LootID, int32 Amount, float OverrideChance, TArray<class FName>& ExcludedBehemoths);

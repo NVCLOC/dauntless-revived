@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UCrossPlayConfirm_bps_C::ExecuteUbergraph_CrossPlayConfirm_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("CrossPlayConfirm_bps_C", "ExecuteUbergraph_CrossPlayConfirm_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "CrossPlayConfirm_bps_C", "ExecuteUbergraph_CrossPlayConfirm_bps", FuncInfo);
 
 	Params::CrossPlayConfirm_bps_C_ExecuteUbergraph_CrossPlayConfirm_bps Parms{};
 
@@ -36,29 +34,25 @@ void UCrossPlayConfirm_bps_C::ExecuteUbergraph_CrossPlayConfirm_bps(int32 EntryP
 }
 
 
-// Function CrossPlayConfirm_bps.CrossPlayConfirm_bps_C.BndEvt__button_xplay_deny_K2Node_ComponentBoundEvent_3_OnClicked__DelegateSignature
-// (BlueprintEvent)
-
-void UCrossPlayConfirm_bps_C::BndEvt__button_xplay_deny_K2Node_ComponentBoundEvent_3_OnClicked__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("CrossPlayConfirm_bps_C", "BndEvt__button_xplay_deny_K2Node_ComponentBoundEvent_3_OnClicked__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function CrossPlayConfirm_bps.CrossPlayConfirm_bps_C.BndEvt__button_xplay_confirm_K2Node_ComponentBoundEvent_2_OnClicked__DelegateSignature
 // (BlueprintEvent)
 
 void UCrossPlayConfirm_bps_C::BndEvt__button_xplay_confirm_K2Node_ComponentBoundEvent_2_OnClicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__button_xplay_confirm_K2Node_ComponentBoundEvent_2_OnClicked__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("CrossPlayConfirm_bps_C", "BndEvt__button_xplay_confirm_K2Node_ComponentBoundEvent_2_OnClicked__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function CrossPlayConfirm_bps.CrossPlayConfirm_bps_C.BndEvt__button_xplay_deny_K2Node_ComponentBoundEvent_3_OnClicked__DelegateSignature
+// (BlueprintEvent)
+
+void UCrossPlayConfirm_bps_C::BndEvt__button_xplay_deny_K2Node_ComponentBoundEvent_3_OnClicked__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__button_xplay_deny_K2Node_ComponentBoundEvent_3_OnClicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -73,10 +67,8 @@ void UCrossPlayConfirm_bps_C::BndEvt__button_xplay_confirm_K2Node_ComponentBound
 
 struct FEventReply UCrossPlayConfirm_bps_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("CrossPlayConfirm_bps_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::CrossPlayConfirm_bps_C_OnFocusReceived Parms{};
 

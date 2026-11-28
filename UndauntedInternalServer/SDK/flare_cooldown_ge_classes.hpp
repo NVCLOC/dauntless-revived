@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass flare_cooldown_ge.flare_cooldown_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Uflare_cooldown_ge_C final : public UGameplayEffect
 {
 public:

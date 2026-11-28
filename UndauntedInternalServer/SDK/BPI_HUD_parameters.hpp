@@ -12,8 +12,8 @@
 
 #include "UMG_structs.hpp"
 #include "pickup_notification_item_number_struct_structs.hpp"
-#include "Archon_structs.hpp"
 #include "gamemode_notify_data_structs.hpp"
+#include "Archon_structs.hpp"
 #include "progression_award_structs.hpp"
 
 
@@ -48,7 +48,7 @@ DUMPER7_ASSERTS_BPI_HUD_C_Show_Store;
 struct BPI_HUD_C_Progression_Awarded final
 {
 public:
-	TArray<struct Fprogression_award>             Grants;                                            // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fprogression_award>             Grants;                                            // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UCanvasPanel*                           ContainerWidget;                                   // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BPI_HUD_C_Progression_Awarded;

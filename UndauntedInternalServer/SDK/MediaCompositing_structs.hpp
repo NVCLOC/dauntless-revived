@@ -10,23 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
 #include "MovieScene_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 SDK_NAMESPACE_START
-
-// ScriptStruct MediaCompositing.MovieSceneMediaPlayerPropertySectionTemplate
-// 0x0010 (0x0058 - 0x0048)
-struct FMovieSceneMediaPlayerPropertySectionTemplate final : public FMovieScenePropertySectionTemplate
-{
-public:
-	class UMediaSource*                           MediaSource;                                       // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	struct FFrameNumber                           SectionStartFrame;                                 // 0x0050(0x0004)(NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	bool                                          bLoop;                                             // 0x0054(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_55[0x3];                                       // 0x0055(0x0003)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FMovieSceneMediaPlayerPropertySectionTemplate;
 
 // ScriptStruct MediaCompositing.MovieSceneMediaSectionParams
 // 0x0030 (0x0030 - 0x0000)

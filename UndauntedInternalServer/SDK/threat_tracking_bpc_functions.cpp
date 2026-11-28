@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uthreat_tracking_bpc_C::ExecuteUbergraph_threat_tracking_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "ExecuteUbergraph_threat_tracking_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "threat_tracking_bpc_C", "ExecuteUbergraph_threat_tracking_bpc", FuncInfo);
 
 	Params::threat_tracking_bpc_C_ExecuteUbergraph_threat_tracking_bpc Parms{};
 
@@ -45,10 +43,8 @@ void Uthreat_tracking_bpc_C::ExecuteUbergraph_threat_tracking_bpc(int32 EntryPoi
 
 void Uthreat_tracking_bpc_C::OnHitWithAnAttack_Event_0(float DamageDealt, const struct FGameplayTagContainer& DamageTags, class AActor* DamagedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "OnHitWithAnAttack_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHitWithAnAttack_Event_0", FnName));
 
 	Params::threat_tracking_bpc_C_OnHitWithAnAttack_Event_0 Parms{};
 
@@ -68,10 +64,8 @@ void Uthreat_tracking_bpc_C::OnHitWithAnAttack_Event_0(float DamageDealt, const 
 
 void Uthreat_tracking_bpc_C::TookDamage_Event_0(float DamageAmount, class AActor* DamageInstigator)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "TookDamage_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TookDamage_Event_0", FnName));
 
 	Params::threat_tracking_bpc_C_TookDamage_Event_0 Parms{};
 
@@ -87,10 +81,8 @@ void Uthreat_tracking_bpc_C::TookDamage_Event_0(float DamageAmount, class AActor
 
 void Uthreat_tracking_bpc_C::TryDecayThreat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "TryDecayThreat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryDecayThreat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -101,10 +93,8 @@ void Uthreat_tracking_bpc_C::TryDecayThreat()
 
 void Uthreat_tracking_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -115,10 +105,8 @@ void Uthreat_tracking_bpc_C::ReceiveBeginPlay()
 
 void Uthreat_tracking_bpc_C::DebugBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "DebugBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,15 +115,13 @@ void Uthreat_tracking_bpc_C::DebugBeginPlay()
 // Function threat_tracking_bpc.threat_tracking_bpc_C.MulticastThreat (Debug)
 // (Net, NetMulticast, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<class AActor*>&            TargetThreatMapKeys                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// const TArray<struct Fthreat_details>&   TargetThreatMapValues                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class AActor*>&            TargetThreatMapKeys                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// const TArray<struct Fthreat_details>&   TargetThreatMapValues                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uthreat_tracking_bpc_C::MulticastThreat__Debug_(const TArray<class AActor*>& TargetThreatMapKeys, const TArray<struct Fthreat_details>& TargetThreatMapValues)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "MulticastThreat (Debug)");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastThreat (Debug)", FnName));
 
 	Params::threat_tracking_bpc_C_MulticastThreat__Debug_ Parms{};
 
@@ -151,10 +137,8 @@ void Uthreat_tracking_bpc_C::MulticastThreat__Debug_(const TArray<class AActor*>
 
 void Uthreat_tracking_bpc_C::BroadcastThreat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "BroadcastThreat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BroadcastThreat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -169,10 +153,8 @@ void Uthreat_tracking_bpc_C::BroadcastThreat()
 
 void Uthreat_tracking_bpc_C::ThisActorTookDamage(float DamageAmount, class AActor* DamageInstigator, const struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "ThisActorTookDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ThisActorTookDamage", FnName));
 
 	Params::threat_tracking_bpc_C_ThisActorTookDamage Parms{};
 
@@ -192,10 +174,8 @@ void Uthreat_tracking_bpc_C::ThisActorTookDamage(float DamageAmount, class AActo
 
 void Uthreat_tracking_bpc_C::ThisActorDamagedATarget(const class AActor*& DamagedActor, float DamageAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "ThisActorDamagedATarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ThisActorDamagedATarget", FnName));
 
 	Params::threat_tracking_bpc_C_ThisActorDamagedATarget Parms{};
 
@@ -214,10 +194,8 @@ void Uthreat_tracking_bpc_C::ThisActorDamagedATarget(const class AActor*& Damage
 
 void Uthreat_tracking_bpc_C::GetWeightingForActor(class AActor* Actor, float* Weighting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "GetWeightingForActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeightingForActor", FnName));
 
 	Params::threat_tracking_bpc_C_GetWeightingForActor Parms{};
 
@@ -231,14 +209,12 @@ void Uthreat_tracking_bpc_C::GetWeightingForActor(class AActor* Actor, float* We
 
 
 // Function threat_tracking_bpc.threat_tracking_bpc_C.UpdateTotalThreat
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uthreat_tracking_bpc_C::UpdateTotalThreat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "UpdateTotalThreat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTotalThreat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -251,10 +227,8 @@ void Uthreat_tracking_bpc_C::UpdateTotalThreat()
 
 void Uthreat_tracking_bpc_C::GetOwnerMaxHealth(float* MaxHealth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "GetOwnerMaxHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetOwnerMaxHealth", FnName));
 
 	Params::threat_tracking_bpc_C_GetOwnerMaxHealth Parms{};
 
@@ -272,10 +246,8 @@ void Uthreat_tracking_bpc_C::GetOwnerMaxHealth(float* MaxHealth)
 
 void Uthreat_tracking_bpc_C::GetTotalThreatPercentOfMaxHealth(float* TotalThreatPercentOfMaxHealth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "GetTotalThreatPercentOfMaxHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTotalThreatPercentOfMaxHealth", FnName));
 
 	Params::threat_tracking_bpc_C_GetTotalThreatPercentOfMaxHealth Parms{};
 
@@ -293,10 +265,8 @@ void Uthreat_tracking_bpc_C::GetTotalThreatPercentOfMaxHealth(float* TotalThreat
 
 void Uthreat_tracking_bpc_C::GetIntensityLevel(Eintensity_level* CurrentIntensity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("threat_tracking_bpc_C", "GetIntensityLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIntensityLevel", FnName));
 
 	Params::threat_tracking_bpc_C_GetIntensityLevel Parms{};
 

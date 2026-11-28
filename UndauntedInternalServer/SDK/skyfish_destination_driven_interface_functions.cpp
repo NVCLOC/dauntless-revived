@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iskyfish_destination_driven_interface_C::SetNewDestination(const struct FVector2D& InNewDestination)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("skyfish_destination_driven_interface_C", "SetNewDestination");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetNewDestination", FnName));
 
 	Params::skyfish_destination_driven_interface_C_SetNewDestination Parms{};
 
@@ -39,14 +37,12 @@ void Iskyfish_destination_driven_interface_C::SetNewDestination(const struct FVe
 // Function skyfish_destination_driven_interface.skyfish_destination_driven_interface_C.SetNewDestinations
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FVector2D>&         Destinations                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FVector2D>&         Destinations                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Iskyfish_destination_driven_interface_C::SetNewDestinations(const TArray<struct FVector2D>& Destinations)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("skyfish_destination_driven_interface_C", "SetNewDestinations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetNewDestinations", FnName));
 
 	Params::skyfish_destination_driven_interface_C_SetNewDestinations Parms{};
 

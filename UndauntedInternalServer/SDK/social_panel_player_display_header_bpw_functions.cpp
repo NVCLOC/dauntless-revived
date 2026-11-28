@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Usocial_panel_player_display_header_bpw_C::ExecuteUbergraph_social_panel_player_display_header_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_player_display_header_bpw_C", "ExecuteUbergraph_social_panel_player_display_header_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "social_panel_player_display_header_bpw_C", "ExecuteUbergraph_social_panel_player_display_header_bpw", FuncInfo);
 
 	Params::social_panel_player_display_header_bpw_C_ExecuteUbergraph_social_panel_player_display_header_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Usocial_panel_player_display_header_bpw_C::ExecuteUbergraph_social_panel_pl
 
 void Usocial_panel_player_display_header_bpw_C::ActionButtonOnClicked()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_player_display_header_bpw_C", "ActionButtonOnClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActionButtonOnClicked", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Usocial_panel_player_display_header_bpw_C::ActionButtonOnClicked()
 
 void Usocial_panel_player_display_header_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_player_display_header_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

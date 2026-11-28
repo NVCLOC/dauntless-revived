@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_MenuButton_C::ExecuteUbergraph_w_MenuButton(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "ExecuteUbergraph_w_MenuButton");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_MenuButton_C", "ExecuteUbergraph_w_MenuButton", FuncInfo);
 
 	Params::w_MenuButton_C_ExecuteUbergraph_w_MenuButton Parms{};
 
@@ -41,10 +39,8 @@ void Uw_MenuButton_C::ExecuteUbergraph_w_MenuButton(int32 EntryPoint)
 
 void Uw_MenuButton_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Uw_MenuButton_C::Construct()
 
 void Uw_MenuButton_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_MenuButton_C_Tick Parms{};
 
@@ -77,10 +71,8 @@ void Uw_MenuButton_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime
 
 void Uw_MenuButton_C::OnSynchronizeProperties()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "OnSynchronizeProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSynchronizeProperties", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,10 +85,8 @@ void Uw_MenuButton_C::OnSynchronizeProperties()
 
 void Uw_MenuButton_C::OnMouseLeave(const struct FPointerEvent& MouseEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "OnMouseLeave");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseLeave", FnName));
 
 	Params::w_MenuButton_C_OnMouseLeave Parms{};
 
@@ -114,10 +104,8 @@ void Uw_MenuButton_C::OnMouseLeave(const struct FPointerEvent& MouseEvent)
 
 void Uw_MenuButton_C::OnMouseEnter(const struct FGeometry& MyGeometry, const struct FPointerEvent& MouseEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "OnMouseEnter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseEnter", FnName));
 
 	Params::w_MenuButton_C_OnMouseEnter Parms{};
 
@@ -135,10 +123,8 @@ void Uw_MenuButton_C::OnMouseEnter(const struct FGeometry& MyGeometry, const str
 
 void Uw_MenuButton_C::OnFocusLost(const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "OnFocusLost");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusLost", FnName));
 
 	Params::w_MenuButton_C_OnFocusLost Parms{};
 
@@ -153,10 +139,8 @@ void Uw_MenuButton_C::OnFocusLost(const struct FFocusEvent& InFocusEvent)
 
 void Uw_MenuButton_C::BndEvt__ButtonBacker_K2Node_ComponentBoundEvent_243_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "BndEvt__ButtonBacker_K2Node_ComponentBoundEvent_243_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ButtonBacker_K2Node_ComponentBoundEvent_243_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -170,10 +154,8 @@ void Uw_MenuButton_C::BndEvt__ButtonBacker_K2Node_ComponentBoundEvent_243_OnButt
 
 void Uw_MenuButton_C::Setup_Button_Parameters(const class FText& Label, int32 Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "Setup Button Parameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Button Parameters", FnName));
 
 	Params::w_MenuButton_C_Setup_Button_Parameters Parms{};
 
@@ -191,10 +173,8 @@ void Uw_MenuButton_C::Setup_Button_Parameters(const class FText& Label, int32 In
 
 void Uw_MenuButton_C::Setup_Button(class UButton* Button_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "Setup Button");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Button", FnName));
 
 	Params::w_MenuButton_C_Setup_Button Parms{};
 
@@ -211,10 +191,8 @@ void Uw_MenuButton_C::Setup_Button(class UButton* Button_0)
 
 void Uw_MenuButton_C::Show_Button_Focus(bool Is_Focused)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "Show Button Focus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Button Focus", FnName));
 
 	Params::w_MenuButton_C_Show_Button_Focus Parms{};
 
@@ -233,10 +211,8 @@ void Uw_MenuButton_C::Show_Button_Focus(bool Is_Focused)
 
 struct FEventReply Uw_MenuButton_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_MenuButton_C_OnFocusReceived Parms{};
 
@@ -258,10 +234,8 @@ struct FEventReply Uw_MenuButton_C::OnFocusReceived(const struct FGeometry& MyGe
 
 struct FEventReply Uw_MenuButton_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_MenuButton_C_OnKeyDown Parms{};
 
@@ -279,10 +253,8 @@ struct FEventReply Uw_MenuButton_C::OnKeyDown(const struct FGeometry& MyGeometry
 
 void Uw_MenuButton_C::Handle_Button()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_MenuButton_C", "Handle Button");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Handle Button", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

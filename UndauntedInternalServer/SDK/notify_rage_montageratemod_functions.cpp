@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 bool Unotify_rage_montageratemod_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("notify_rage_montageratemod_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::notify_rage_montageratemod_C_Received_NotifyBegin Parms{};
 
@@ -52,10 +50,8 @@ bool Unotify_rage_montageratemod_C::Received_NotifyBegin(class USkeletalMeshComp
 
 bool Unotify_rage_montageratemod_C::Received_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("notify_rage_montageratemod_C", "Received_NotifyEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyEnd", FnName));
 
 	Params::notify_rage_montageratemod_C_Received_NotifyEnd Parms{};
 

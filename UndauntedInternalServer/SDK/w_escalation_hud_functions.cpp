@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_escalation_hud_C::ExecuteUbergraph_w_escalation_hud(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_hud_C", "ExecuteUbergraph_w_escalation_hud");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_escalation_hud_C", "ExecuteUbergraph_w_escalation_hud", FuncInfo);
 
 	Params::w_escalation_hud_C_ExecuteUbergraph_w_escalation_hud Parms{};
 
@@ -41,10 +39,8 @@ void Uw_escalation_hud_C::ExecuteUbergraph_w_escalation_hud(int32 EntryPoint)
 
 void Uw_escalation_hud_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_hud_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

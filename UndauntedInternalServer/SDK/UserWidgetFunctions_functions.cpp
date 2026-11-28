@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void UUserWidgetFunctions_C::Setup_Input_Swap(class APlayerController* Player_Controller, TDelegate<void(const bool UsingGamepad)>& Swap_Event, class UObject* __WorldContext, bool* Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Setup Input Swap");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Setup Input Swap", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Setup_Input_Swap Parms{};
 
@@ -55,10 +53,8 @@ void UUserWidgetFunctions_C::Setup_Input_Swap(class APlayerController* Player_Co
 
 bool UUserWidgetFunctions_C::Is_Item_Armour(const class FString& ItemId, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Is Item Armour");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Is Item Armour", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Is_Item_Armour Parms{};
 
@@ -80,10 +76,8 @@ bool UUserWidgetFunctions_C::Is_Item_Armour(const class FString& ItemId, class U
 
 void UUserWidgetFunctions_C::Get_Armour_Type(const class FString& ItemId, class UObject* __WorldContext, EArmorType* Armour_Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Get Armour Type");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Get Armour Type", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Get_Armour_Type Parms{};
 
@@ -98,7 +92,7 @@ void UUserWidgetFunctions_C::Get_Armour_Type(const class FString& ItemId, class 
 
 
 // Function UserWidgetFunctions.UserWidgetFunctions_C.Get Vendor Item Type
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // const class FString&                    ItemId                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -106,10 +100,8 @@ void UUserWidgetFunctions_C::Get_Armour_Type(const class FString& ItemId, class 
 
 EquipmentVendor UUserWidgetFunctions_C::Get_Vendor_Item_Type(const class FString& ItemId, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Get Vendor Item Type");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Get Vendor Item Type", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Get_Vendor_Item_Type Parms{};
 
@@ -123,7 +115,7 @@ EquipmentVendor UUserWidgetFunctions_C::Get_Vendor_Item_Type(const class FString
 
 
 // Function UserWidgetFunctions.UserWidgetFunctions_C.Get Weapon Type
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // const class FString&                    ItemId                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -131,10 +123,8 @@ EquipmentVendor UUserWidgetFunctions_C::Get_Vendor_Item_Type(const class FString
 
 EWeaponType UUserWidgetFunctions_C::Get_Weapon_Type(const class FString& ItemId, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Get Weapon Type");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Get Weapon Type", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Get_Weapon_Type Parms{};
 
@@ -156,10 +146,8 @@ EWeaponType UUserWidgetFunctions_C::Get_Weapon_Type(const class FString& ItemId,
 
 bool UUserWidgetFunctions_C::Is_Item_Weapon(const class FString& ItemId, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Is Item Weapon");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Is Item Weapon", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Is_Item_Weapon Parms{};
 
@@ -181,10 +169,8 @@ bool UUserWidgetFunctions_C::Is_Item_Weapon(const class FString& ItemId, class U
 
 bool UUserWidgetFunctions_C::Is_Item_Recipe(const class FString& ItemId, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Is Item Recipe");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Is Item Recipe", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Is_Item_Recipe Parms{};
 
@@ -206,10 +192,8 @@ bool UUserWidgetFunctions_C::Is_Item_Recipe(const class FString& ItemId, class U
 
 bool UUserWidgetFunctions_C::Is_Item_Lantern(const class FString& ItemId, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Is Item Lantern");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Is Item Lantern", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Is_Item_Lantern Parms{};
 
@@ -231,10 +215,8 @@ bool UUserWidgetFunctions_C::Is_Item_Lantern(const class FString& ItemId, class 
 
 bool UUserWidgetFunctions_C::IsPartyMatchmaking(class APlayerController* PlayerController, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "IsPartyMatchmaking");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "IsPartyMatchmaking", FuncInfo);
 
 	Params::UserWidgetFunctions_C_IsPartyMatchmaking Parms{};
 
@@ -256,10 +238,8 @@ bool UUserWidgetFunctions_C::IsPartyMatchmaking(class APlayerController* PlayerC
 
 void UUserWidgetFunctions_C::Create_Popup_Message(class APlayerController* OwningPlayer, const class FText& Message, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Create Popup Message");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Create Popup Message", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Create_Popup_Message Parms{};
 
@@ -272,18 +252,16 @@ void UUserWidgetFunctions_C::Create_Popup_Message(class APlayerController* Ownin
 
 
 // Function UserWidgetFunctions.UserWidgetFunctions_C.SortLoadoutStats
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Floadout_stat_info>&      UnsortedHUDStatValues                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Floadout_stat_info>&      UnsortedHUDStatValues                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Floadout_stat_info>*      SortedHUDStatValues                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Floadout_stat_info>*      SortedHUDStatValues                                    (Parm, OutParm, ZeroConstructor)
 
 void UUserWidgetFunctions_C::SortLoadoutStats(TArray<struct Floadout_stat_info>& UnsortedHUDStatValues, class UObject* __WorldContext, TArray<struct Floadout_stat_info>* SortedHUDStatValues)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "SortLoadoutStats");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "SortLoadoutStats", FuncInfo);
 
 	Params::UserWidgetFunctions_C_SortLoadoutStats Parms{};
 
@@ -300,20 +278,18 @@ void UUserWidgetFunctions_C::SortLoadoutStats(TArray<struct Floadout_stat_info>&
 
 
 // Function UserWidgetFunctions.UserWidgetFunctions_C.ConvertElementFloatArrayToHUDStatArray
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Eplayer_stat_type                       StatType                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Felement_float_pair>&     ElementFloatData                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>&     ElementFloatData                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // Estat_value_type                        StatValueType                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Floadout_stat_info>*      HUDStatArray                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Floadout_stat_info>*      HUDStatArray                                           (Parm, OutParm, ZeroConstructor)
 
 void UUserWidgetFunctions_C::ConvertElementFloatArrayToHUDStatArray(Eplayer_stat_type StatType, TArray<struct Felement_float_pair>& ElementFloatData, Estat_value_type StatValueType, class UObject* __WorldContext, TArray<struct Floadout_stat_info>* HUDStatArray)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "ConvertElementFloatArrayToHUDStatArray");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "ConvertElementFloatArrayToHUDStatArray", FuncInfo);
 
 	Params::UserWidgetFunctions_C_ConvertElementFloatArrayToHUDStatArray Parms{};
 
@@ -332,18 +308,16 @@ void UUserWidgetFunctions_C::ConvertElementFloatArrayToHUDStatArray(Eplayer_stat
 
 
 // Function UserWidgetFunctions.UserWidgetFunctions_C.SortElementFloatPairs
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Felement_float_pair>&     ElementFloatPairs                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>&     ElementFloatPairs                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Felement_float_pair>*     SortedElementFloatPairs                                (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>*     SortedElementFloatPairs                                (Parm, OutParm, ZeroConstructor)
 
 void UUserWidgetFunctions_C::SortElementFloatPairs(TArray<struct Felement_float_pair>& ElementFloatPairs, class UObject* __WorldContext, TArray<struct Felement_float_pair>* SortedElementFloatPairs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "SortElementFloatPairs");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "SortElementFloatPairs", FuncInfo);
 
 	Params::UserWidgetFunctions_C_SortElementFloatPairs Parms{};
 
@@ -360,19 +334,17 @@ void UUserWidgetFunctions_C::SortElementFloatPairs(TArray<struct Felement_float_
 
 
 // Function UserWidgetFunctions.UserWidgetFunctions_C.CombineElementFloatPairs
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Felement_float_pair>&     FloatPairs1                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct Felement_float_pair>&     FloatPairs2                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>&     FloatPairs1                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct Felement_float_pair>&     FloatPairs2                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Felement_float_pair>*     CombinedArray                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>*     CombinedArray                                          (Parm, OutParm, ZeroConstructor)
 
 void UUserWidgetFunctions_C::CombineElementFloatPairs(TArray<struct Felement_float_pair>& FloatPairs1, TArray<struct Felement_float_pair>& FloatPairs2, class UObject* __WorldContext, TArray<struct Felement_float_pair>* CombinedArray)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "CombineElementFloatPairs");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "CombineElementFloatPairs", FuncInfo);
 
 	Params::UserWidgetFunctions_C_CombineElementFloatPairs Parms{};
 
@@ -391,19 +363,17 @@ void UUserWidgetFunctions_C::CombineElementFloatPairs(TArray<struct Felement_flo
 
 
 // Function UserWidgetFunctions.UserWidgetFunctions_C.GetElementFloatPairDeltas
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Felement_float_pair>&     Removing                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct Felement_float_pair>&     Adding                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>&     Removing                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct Felement_float_pair>&     Adding                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Felement_float_pair>*     Deltas                                                 (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>*     Deltas                                                 (Parm, OutParm, ZeroConstructor)
 
 void UUserWidgetFunctions_C::GetElementFloatPairDeltas(TArray<struct Felement_float_pair>& Removing, TArray<struct Felement_float_pair>& Adding, class UObject* __WorldContext, TArray<struct Felement_float_pair>* Deltas)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetElementFloatPairDeltas");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetElementFloatPairDeltas", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetElementFloatPairDeltas Parms{};
 
@@ -434,10 +404,8 @@ void UUserWidgetFunctions_C::GetElementFloatPairDeltas(TArray<struct Felement_fl
 
 void UUserWidgetFunctions_C::GetWeaponMatchupText(float GlobalPower, float PrimaryElementPower, EArchonElementType PrimaryElementType, class UObject* __WorldContext, class FText* VsStrong, class FText* VsWeak, class FText* VsAllOrNeutral)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetWeaponMatchupText");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetWeaponMatchupText", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetWeaponMatchupText Parms{};
 
@@ -468,10 +436,8 @@ void UUserWidgetFunctions_C::GetWeaponMatchupText(float GlobalPower, float Prima
 
 void UUserWidgetFunctions_C::GetCurrentScreenAspectRatio(class UObject* __WorldContext, float* ExactRatio, E_aspect_mode* AvgAspectRatio)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetCurrentScreenAspectRatio");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetCurrentScreenAspectRatio", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetCurrentScreenAspectRatio Parms{};
 
@@ -496,10 +462,8 @@ void UUserWidgetFunctions_C::GetCurrentScreenAspectRatio(class UObject* __WorldC
 
 class UArchonInventoryItem* UUserWidgetFunctions_C::GetItem_from_Inventory_with_InstanceId(const class FString& ItemInstanceID, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetItem_from_Inventory_with_InstanceId");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetItem_from_Inventory_with_InstanceId", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetItem_from_Inventory_with_InstanceId Parms{};
 
@@ -522,10 +486,8 @@ class UArchonInventoryItem* UUserWidgetFunctions_C::GetItem_from_Inventory_with_
 
 void UUserWidgetFunctions_C::Format_text_ItemType(EItemGroupType Type, const class FString& ItemId, class UObject* __WorldContext, class FText* Type_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Format_text_ItemType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Format_text_ItemType", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Format_text_ItemType Parms{};
 
@@ -550,10 +512,8 @@ void UUserWidgetFunctions_C::Format_text_ItemType(EItemGroupType Type, const cla
 
 class UConfirmPopup_bpw_C* UUserWidgetFunctions_C::Create_Confirmation_Popup(class APlayerController* OwningPlayer, const class FText& Message, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Create Confirmation Popup");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Create Confirmation Popup", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Create_Confirmation_Popup Parms{};
 
@@ -576,10 +536,8 @@ class UConfirmPopup_bpw_C* UUserWidgetFunctions_C::Create_Confirmation_Popup(cla
 
 void UUserWidgetFunctions_C::GetIconForEquipmentItem(class UEquipmentItem* EquipmentItem, class UObject* __WorldContext, TSoftObjectPtr<class UTexture2D>* Icon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetIconForEquipmentItem");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetIconForEquipmentItem", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetIconForEquipmentItem Parms{};
 
@@ -604,10 +562,8 @@ void UUserWidgetFunctions_C::GetIconForEquipmentItem(class UEquipmentItem* Equip
 
 void UUserWidgetFunctions_C::Create_Blocking_Popup_Message(class APlayerController* OwningPlayer, const class FText& Message, bool ShowDimmer, class UObject* __WorldContext, class Upopup_bpw_C** Popup)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Create Blocking Popup Message");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Create Blocking Popup Message", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Create_Blocking_Popup_Message Parms{};
 
@@ -634,10 +590,8 @@ void UUserWidgetFunctions_C::Create_Blocking_Popup_Message(class APlayerControll
 
 void UUserWidgetFunctions_C::GetIconFromItemID(const class FString& ItemId, class UObject* __WorldContext, TSoftObjectPtr<class UTexture2D>* Icon, EItemRarityLevelType* Rarity_Level, class FText* Display_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetIconFromItemID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetIconFromItemID", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetIconFromItemID Parms{};
 
@@ -666,10 +620,8 @@ void UUserWidgetFunctions_C::GetIconFromItemID(const class FString& ItemId, clas
 
 void UUserWidgetFunctions_C::Unbind_Input_Swap(class APlayerController* Player_Controller, TDelegate<void(const bool UsingGamepad)>& Swap_Event, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Unbind Input Swap");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Unbind Input Swap", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Unbind_Input_Swap Parms{};
 
@@ -691,10 +643,8 @@ void UUserWidgetFunctions_C::Unbind_Input_Swap(class APlayerController* Player_C
 
 void UUserWidgetFunctions_C::Get_Chat_Layer(class UObject* __WorldContext, int32* ZOrder)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Get Chat Layer");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Get Chat Layer", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Get_Chat_Layer Parms{};
 
@@ -717,10 +667,8 @@ void UUserWidgetFunctions_C::Get_Chat_Layer(class UObject* __WorldContext, int32
 
 void UUserWidgetFunctions_C::GetTimerTextFromTimespan(const struct FTimespan& Timespan, class UObject* __WorldContext, class FText* TimerText, bool* TimeRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetTimerTextFromTimespan");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetTimerTextFromTimespan", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetTimerTextFromTimespan Parms{};
 
@@ -745,10 +693,8 @@ void UUserWidgetFunctions_C::GetTimerTextFromTimespan(const struct FTimespan& Ti
 
 void UUserWidgetFunctions_C::Get_Cinematic_Blocker_Layer(class UObject* __WorldContext, int32* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Get Cinematic Blocker Layer");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Get Cinematic Blocker Layer", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Get_Cinematic_Blocker_Layer Parms{};
 
@@ -770,10 +716,8 @@ void UUserWidgetFunctions_C::Get_Cinematic_Blocker_Layer(class UObject* __WorldC
 
 void UUserWidgetFunctions_C::TintAllChildWidgets(class UPanelWidget* ParentWidget, const struct FLinearColor& TintColor, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "TintAllChildWidgets");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "TintAllChildWidgets", FuncInfo);
 
 	Params::UserWidgetFunctions_C_TintAllChildWidgets Parms{};
 
@@ -794,10 +738,8 @@ void UUserWidgetFunctions_C::TintAllChildWidgets(class UPanelWidget* ParentWidge
 
 void UUserWidgetFunctions_C::TintBrush(class UImage* Target, const struct FLinearColor& Specified_Color, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "TintBrush");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "TintBrush", FuncInfo);
 
 	Params::UserWidgetFunctions_C_TintBrush Parms{};
 
@@ -821,10 +763,8 @@ void UUserWidgetFunctions_C::TintBrush(class UImage* Target, const struct FLinea
 
 void UUserWidgetFunctions_C::GetTimerTextFromTimespanWithPrecision(const struct FTimespan& Timespan, int32 Precision, bool ShowSeconds, class UObject* __WorldContext, class FText* TimerText, bool* TimeRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetTimerTextFromTimespanWithPrecision");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetTimerTextFromTimespanWithPrecision", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetTimerTextFromTimespanWithPrecision Parms{};
 
@@ -852,10 +792,8 @@ void UUserWidgetFunctions_C::GetTimerTextFromTimespanWithPrecision(const struct 
 
 void UUserWidgetFunctions_C::SanitizeString(const class FString& String, class UObject* __WorldContext, class FString* SanitizedString)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "SanitizeString");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "SanitizeString", FuncInfo);
 
 	Params::UserWidgetFunctions_C_SanitizeString Parms{};
 
@@ -877,10 +815,8 @@ void UUserWidgetFunctions_C::SanitizeString(const class FString& String, class U
 
 void UUserWidgetFunctions_C::Get_Critical_Popup_Layer(class UObject* __WorldContext, int32* ZOrder)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Get Critical Popup Layer");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Get Critical Popup Layer", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Get_Critical_Popup_Layer Parms{};
 
@@ -903,10 +839,8 @@ void UUserWidgetFunctions_C::Get_Critical_Popup_Layer(class UObject* __WorldCont
 
 void UUserWidgetFunctions_C::SetComboBoxFocusColour(class UComboBoxString* ComboBox, const struct FSlateColor& UnfocusColour, const struct FSlateColor& FocusColour, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "SetComboBoxFocusColour");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "SetComboBoxFocusColour", FuncInfo);
 
 	Params::UserWidgetFunctions_C_SetComboBoxFocusColour Parms{};
 
@@ -928,10 +862,8 @@ void UUserWidgetFunctions_C::SetComboBoxFocusColour(class UComboBoxString* Combo
 
 void UUserWidgetFunctions_C::GetRarityText(EItemRarityLevelType Rarity, class UObject* __WorldContext, class FText* RarityText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetRarityText");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetRarityText", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetRarityText Parms{};
 
@@ -956,10 +888,8 @@ void UUserWidgetFunctions_C::GetRarityText(EItemRarityLevelType Rarity, class UO
 
 void UUserWidgetFunctions_C::GetTutorialIslandInfo(class UObject* __WorldContext, class FString* MapName, TSoftClassPtr<class UClass>* Behemoth, TSoftClassPtr<class UClass>* Atmosphere, ELoadScreenStyle* LoadingScreen)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetTutorialIslandInfo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetTutorialIslandInfo", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetTutorialIslandInfo Parms{};
 
@@ -991,10 +921,8 @@ void UUserWidgetFunctions_C::GetTutorialIslandInfo(class UObject* __WorldContext
 
 void UUserWidgetFunctions_C::IsHuntPassProgressItem(class FString& ItemId, class UWidget* Widget, class UObject* __WorldContext, bool* IsHuntPassProgressItem_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "IsHuntPassProgressItem");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "IsHuntPassProgressItem", FuncInfo);
 
 	Params::UserWidgetFunctions_C_IsHuntPassProgressItem Parms{};
 
@@ -1021,10 +949,8 @@ void UUserWidgetFunctions_C::IsHuntPassProgressItem(class FString& ItemId, class
 
 void UUserWidgetFunctions_C::GetHuntPassProgressItemIcon(class FString& ItemId, class UWidget* Widget, class UObject* __WorldContext, TSoftObjectPtr<class UTexture2D>* HuntPassProgressIcon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetHuntPassProgressItemIcon");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetHuntPassProgressItemIcon", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetHuntPassProgressItemIcon Parms{};
 
@@ -1051,10 +977,8 @@ void UUserWidgetFunctions_C::GetHuntPassProgressItemIcon(class FString& ItemId, 
 
 void UUserWidgetFunctions_C::Create_Acknowledge_Popup(class APlayerController* OwningPlayer, const class FText& Message, class UObject* __WorldContext, class Upopup_bpw_C** Popup)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Create Acknowledge Popup");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Create Acknowledge Popup", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Create_Acknowledge_Popup Parms{};
 
@@ -1077,10 +1001,8 @@ void UUserWidgetFunctions_C::Create_Acknowledge_Popup(class APlayerController* O
 
 void UUserWidgetFunctions_C::Get_Screen_Layer(class UObject* __WorldContext, int32* ZOrder)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Get Screen Layer");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Get Screen Layer", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Get_Screen_Layer Parms{};
 
@@ -1101,10 +1023,8 @@ void UUserWidgetFunctions_C::Get_Screen_Layer(class UObject* __WorldContext, int
 
 void UUserWidgetFunctions_C::Get_Popup_Layer(class UObject* __WorldContext, int32* ZOrder)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Get Popup Layer");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Get Popup Layer", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Get_Popup_Layer Parms{};
 
@@ -1126,10 +1046,8 @@ void UUserWidgetFunctions_C::Get_Popup_Layer(class UObject* __WorldContext, int3
 
 bool UUserWidgetFunctions_C::Is_Holding_Interact_Key(class APlayerController* Target, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Is Holding Interact Key");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Is Holding Interact Key", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Is_Holding_Interact_Key Parms{};
 
@@ -1152,10 +1070,8 @@ bool UUserWidgetFunctions_C::Is_Holding_Interact_Key(class APlayerController* Ta
 
 void UUserWidgetFunctions_C::GetRarityColour(EItemRarityLevelType Rarity, class UObject* __WorldContext, struct FLinearColor* Linear_Colour, struct FSlateColor* Slate_Colour__UI_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetRarityColour");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetRarityColour", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetRarityColour Parms{};
 
@@ -1181,10 +1097,8 @@ void UUserWidgetFunctions_C::GetRarityColour(EItemRarityLevelType Rarity, class 
 
 void UUserWidgetFunctions_C::GetIconForItem(struct FArchonCatalogItem& CatalogItem, class UObject* __WorldContext, TSoftObjectPtr<class UTexture2D>* Icon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetIconForItem");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetIconForItem", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetIconForItem Parms{};
 
@@ -1210,10 +1124,8 @@ void UUserWidgetFunctions_C::GetIconForItem(struct FArchonCatalogItem& CatalogIt
 
 void UUserWidgetFunctions_C::GetRarityTextColour(EItemRarityLevelType Rarity, class UObject* __WorldContext, struct FLinearColor* Linear_Colour, struct FSlateColor* Slate_Colour__UI_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "GetRarityTextColour");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "GetRarityTextColour", FuncInfo);
 
 	Params::UserWidgetFunctions_C_GetRarityTextColour Parms{};
 
@@ -1238,10 +1150,8 @@ void UUserWidgetFunctions_C::GetRarityTextColour(EItemRarityLevelType Rarity, cl
 
 bool UUserWidgetFunctions_C::Is_Using_Gamepad(class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Is Using Gamepad");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Is Using Gamepad", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Is_Using_Gamepad Parms{};
 
@@ -1263,10 +1173,8 @@ bool UUserWidgetFunctions_C::Is_Using_Gamepad(class UObject* __WorldContext)
 
 void UUserWidgetFunctions_C::Get_HUD_Stat_Type(Eplayer_stat_type Stat_Type, EArchonElementType Element_Type, class UObject* __WorldContext, ELoadoutStatTypes* Loadout_State_Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("UserWidgetFunctions_C", "Get HUD Stat Type");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "UserWidgetFunctions_C", "Get HUD Stat Type", FuncInfo);
 
 	Params::UserWidgetFunctions_C_Get_HUD_Stat_Type Parms{};
 

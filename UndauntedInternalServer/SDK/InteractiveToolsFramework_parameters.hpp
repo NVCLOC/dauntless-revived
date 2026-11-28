@@ -16,42 +16,6 @@
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
-// Function InteractiveToolsFramework.GizmoBaseComponent.UpdateHoverState
-// 0x0001 (0x0001 - 0x0000)
-struct GizmoBaseComponent_UpdateHoverState final
-{
-public:
-	bool                                          bHoveringIn;                                       // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_GizmoBaseComponent_UpdateHoverState;
-
-// Function InteractiveToolsFramework.GizmoBaseComponent.UpdateWorldLocalState
-// 0x0001 (0x0001 - 0x0000)
-struct GizmoBaseComponent_UpdateWorldLocalState final
-{
-public:
-	bool                                          bWorldIn;                                          // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_GizmoBaseComponent_UpdateWorldLocalState;
-
-// Function InteractiveToolsFramework.GizmoTransformSource.SetTransform
-// 0x0030 (0x0030 - 0x0000)
-struct GizmoTransformSource_SetTransform final
-{
-public:
-	struct FTransform                             NewTransform;                                      // 0x0000(0x0030)(ConstParm, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_GizmoTransformSource_SetTransform;
-
-// Function InteractiveToolsFramework.GizmoTransformSource.GetTransform
-// 0x0030 (0x0030 - 0x0000)
-struct GizmoTransformSource_GetTransform final
-{
-public:
-	struct FTransform                             ReturnValue;                                       // 0x0000(0x0030)(Parm, OutParm, ReturnParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_GizmoTransformSource_GetTransform;
-
 // Function InteractiveToolsFramework.GizmoAxisSource.GetDirection
 // 0x000C (0x000C - 0x0000)
 struct GizmoAxisSource_GetDirection final
@@ -88,6 +52,42 @@ public:
 	bool                                          ReturnValue;                                       // 0x0000(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_GizmoAxisSource_HasTangentVectors;
+
+// Function InteractiveToolsFramework.GizmoBaseComponent.UpdateHoverState
+// 0x0001 (0x0001 - 0x0000)
+struct GizmoBaseComponent_UpdateHoverState final
+{
+public:
+	bool                                          bHoveringIn;                                       // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_GizmoBaseComponent_UpdateHoverState;
+
+// Function InteractiveToolsFramework.GizmoBaseComponent.UpdateWorldLocalState
+// 0x0001 (0x0001 - 0x0000)
+struct GizmoBaseComponent_UpdateWorldLocalState final
+{
+public:
+	bool                                          bWorldIn;                                          // 0x0000(0x0001)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_GizmoBaseComponent_UpdateWorldLocalState;
+
+// Function InteractiveToolsFramework.GizmoTransformSource.SetTransform
+// 0x0030 (0x0030 - 0x0000)
+struct GizmoTransformSource_SetTransform final
+{
+public:
+	struct FTransform                             NewTransform;                                      // 0x0000(0x0030)(ConstParm, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_GizmoTransformSource_SetTransform;
+
+// Function InteractiveToolsFramework.GizmoTransformSource.GetTransform
+// 0x0030 (0x0030 - 0x0000)
+struct GizmoTransformSource_GetTransform final
+{
+public:
+	struct FTransform                             ReturnValue;                                       // 0x0000(0x0030)(Parm, OutParm, ReturnParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_GizmoTransformSource_GetTransform;
 
 // Function InteractiveToolsFramework.GizmoClickTarget.UpdateHoverState
 // 0x0001 (0x0001 - 0x0000)

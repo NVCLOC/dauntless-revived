@@ -19,14 +19,14 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_PartyHUD_Member2.w_PartyHUD_Member2_C
-// 0x0088 (0x0430 - 0x03A8)
+// 0x0088 (0x0428 - 0x03A0)
 class Uw_PartyHUD_Member2_C final : public UPartyWidgetItem
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03A8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class AArchonPartyClient*                     Party_Client;                                      // 0x03B0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FArchonPartyMember                     Party_Member;                                      // 0x03B8(0x0070)(Edit, BlueprintVisible, ExposeOnSpawn)
-	EArchonMemberChatStatus                       MemberVoipState;                                   // 0x0428(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03A0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class AArchonPartyClient*                     Party_Client;                                      // 0x03A8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FArchonPartyMember                     Party_Member;                                      // 0x03B0(0x0070)(Edit, BlueprintVisible, ExposeOnSpawn)
+	EArchonMemberChatStatus                       MemberVoipState;                                   // 0x0420(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_w_PartyHUD_Member2(int32 EntryPoint);

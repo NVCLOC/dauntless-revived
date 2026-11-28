@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UBPW_IndividualNameDisplay_C::ExecuteUbergraph_BPW_IndividualNameDisplay(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_IndividualNameDisplay_C", "ExecuteUbergraph_BPW_IndividualNameDisplay");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPW_IndividualNameDisplay_C", "ExecuteUbergraph_BPW_IndividualNameDisplay", FuncInfo);
 
 	Params::BPW_IndividualNameDisplay_C_ExecuteUbergraph_BPW_IndividualNameDisplay Parms{};
 
@@ -43,10 +41,8 @@ void UBPW_IndividualNameDisplay_C::ExecuteUbergraph_BPW_IndividualNameDisplay(in
 
 void UBPW_IndividualNameDisplay_C::OnShieldStateChanged(float NewShield)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_IndividualNameDisplay_C", "OnShieldStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShieldStateChanged", FnName));
 
 	Params::BPW_IndividualNameDisplay_C_OnShieldStateChanged Parms{};
 
@@ -63,10 +59,8 @@ void UBPW_IndividualNameDisplay_C::OnShieldStateChanged(float NewShield)
 
 void UBPW_IndividualNameDisplay_C::UpdateWeaponDisplayIcon(const class APawn* PlayerPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_IndividualNameDisplay_C", "UpdateWeaponDisplayIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWeaponDisplayIcon", FnName));
 
 	Params::BPW_IndividualNameDisplay_C_UpdateWeaponDisplayIcon Parms{};
 
@@ -83,10 +77,8 @@ void UBPW_IndividualNameDisplay_C::UpdateWeaponDisplayIcon(const class APawn* Pl
 
 void UBPW_IndividualNameDisplay_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_IndividualNameDisplay_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::BPW_IndividualNameDisplay_C_PreConstruct Parms{};
 
@@ -101,10 +93,8 @@ void UBPW_IndividualNameDisplay_C::PreConstruct(bool IsDesignTime)
 
 void UBPW_IndividualNameDisplay_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_IndividualNameDisplay_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +107,8 @@ void UBPW_IndividualNameDisplay_C::Construct()
 
 ESlateVisibility UBPW_IndividualNameDisplay_C::Get_Slot_Backer_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_IndividualNameDisplay_C", "Get Slot Backer Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Slot Backer Visibility", FnName));
 
 	Params::BPW_IndividualNameDisplay_C_Get_Slot_Backer_Visibility Parms{};
 
@@ -137,10 +125,8 @@ ESlateVisibility UBPW_IndividualNameDisplay_C::Get_Slot_Backer_Visibility()
 
 ESlateVisibility UBPW_IndividualNameDisplay_C::GetReadyIconVisibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_IndividualNameDisplay_C", "GetReadyIconVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetReadyIconVisibility", FnName));
 
 	Params::BPW_IndividualNameDisplay_C_GetReadyIconVisibility Parms{};
 
@@ -158,10 +144,8 @@ ESlateVisibility UBPW_IndividualNameDisplay_C::GetReadyIconVisibility()
 
 bool UBPW_IndividualNameDisplay_C::GetPlayerBleedOutState(const class AArchonAbilityCharacter* PlayerPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_IndividualNameDisplay_C", "GetPlayerBleedOutState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerBleedOutState", FnName));
 
 	Params::BPW_IndividualNameDisplay_C_GetPlayerBleedOutState Parms{};
 
@@ -181,10 +165,8 @@ bool UBPW_IndividualNameDisplay_C::GetPlayerBleedOutState(const class AArchonAbi
 
 struct FLinearColor UBPW_IndividualNameDisplay_C::GetDebugColor(const class AArchonPlayerState* PlayerState) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_IndividualNameDisplay_C", "GetDebugColor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDebugColor", FnName));
 
 	Params::BPW_IndividualNameDisplay_C_GetDebugColor Parms{};
 

@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function behemoth_frost_debuff.behemoth_frost_debuff_C.ExecuteUbergraph_behemoth_frost_debuff
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Abehemoth_frost_debuff_C::ExecuteUbergraph_behemoth_frost_debuff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_frost_debuff_C", "ExecuteUbergraph_behemoth_frost_debuff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "behemoth_frost_debuff_C", "ExecuteUbergraph_behemoth_frost_debuff", FuncInfo);
 
 	Params::behemoth_frost_debuff_C_ExecuteUbergraph_behemoth_frost_debuff Parms{};
 
@@ -36,15 +34,13 @@ void Abehemoth_frost_debuff_C::ExecuteUbergraph_behemoth_frost_debuff(int32 Entr
 }
 
 
-// Function behemoth_frost_debuff.behemoth_frost_debuff_C.ReceiveDestroyed
+// Function behemoth_frost_debuff.behemoth_frost_debuff_C.MulticastOnAdded
 // (Event, Public, BlueprintEvent)
 
-void Abehemoth_frost_debuff_C::ReceiveDestroyed()
+void Abehemoth_frost_debuff_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_frost_debuff_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,20 @@ void Abehemoth_frost_debuff_C::ReceiveDestroyed()
 
 void Abehemoth_frost_debuff_C::OnGameplayEffectRemoved()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameplayEffectRemoved", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_frost_debuff_C", "OnGameplayEffectRemoved");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function behemoth_frost_debuff.behemoth_frost_debuff_C.ReceiveDestroyed
+// (Event, Public, BlueprintEvent)
+
+void Abehemoth_frost_debuff_C::ReceiveDestroyed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,24 +75,8 @@ void Abehemoth_frost_debuff_C::OnGameplayEffectRemoved()
 
 void Abehemoth_frost_debuff_C::OnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_frost_debuff_C", "OnAdded");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function behemoth_frost_debuff.behemoth_frost_debuff_C.MulticastOnAdded
-// (Event, Public, BlueprintEvent)
-
-void Abehemoth_frost_debuff_C::MulticastOnAdded()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_frost_debuff_C", "MulticastOnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UAbility_QuickItem_Base_C::ExecuteUbergraph_Ability_QuickItem_Base(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Base_C", "ExecuteUbergraph_Ability_QuickItem_Base");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "Ability_QuickItem_Base_C", "ExecuteUbergraph_Ability_QuickItem_Base", FuncInfo);
 
 	Params::Ability_QuickItem_Base_C_ExecuteUbergraph_Ability_QuickItem_Base Parms{};
 
@@ -43,10 +41,8 @@ void UAbility_QuickItem_Base_C::ExecuteUbergraph_Ability_QuickItem_Base(int32 En
 
 void UAbility_QuickItem_Base_C::K2_OnEndAbility(bool bWasCancelled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Base_C", "K2_OnEndAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEndAbility", FnName));
 
 	Params::Ability_QuickItem_Base_C_K2_OnEndAbility Parms{};
 
@@ -61,10 +57,8 @@ void UAbility_QuickItem_Base_C::K2_OnEndAbility(bool bWasCancelled)
 
 void UAbility_QuickItem_Base_C::K2_ActivateAbility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Base_C", "K2_ActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void UAbility_QuickItem_Base_C::K2_ActivateAbility()
 
 void UAbility_QuickItem_Base_C::HasEnoughToApplyEffect(bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Base_C", "HasEnoughToApplyEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasEnoughToApplyEffect", FnName));
 
 	Params::Ability_QuickItem_Base_C_HasEnoughToApplyEffect Parms{};
 
@@ -96,10 +88,8 @@ void UAbility_QuickItem_Base_C::HasEnoughToApplyEffect(bool* Result)
 
 void UAbility_QuickItem_Base_C::LogHasAmountFailedToTelemetry()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Base_C", "LogHasAmountFailedToTelemetry");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LogHasAmountFailedToTelemetry", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -112,10 +102,8 @@ void UAbility_QuickItem_Base_C::LogHasAmountFailedToTelemetry()
 
 void UAbility_QuickItem_Base_C::GetAdjustedConsumableDuration(float* AdjustedDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Base_C", "GetAdjustedConsumableDuration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAdjustedConsumableDuration", FnName));
 
 	Params::Ability_QuickItem_Base_C_GetAdjustedConsumableDuration Parms{};
 
@@ -135,10 +123,8 @@ void UAbility_QuickItem_Base_C::GetAdjustedConsumableDuration(float* AdjustedDur
 
 bool UAbility_QuickItem_Base_C::K2_CanActivateAbility(const struct FGameplayAbilityActorInfo& ActorInfo, struct FGameplayTagContainer* RelevantTags) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Base_C", "K2_CanActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_CanActivateAbility", FnName));
 
 	Params::Ability_QuickItem_Base_C_K2_CanActivateAbility Parms{};
 
@@ -166,10 +152,8 @@ bool UAbility_QuickItem_Base_C::K2_CanActivateAbility(const struct FGameplayAbil
 
 void UAbility_QuickItem_Base_C::CustomCanActivateAbility(class AActor* ActorInfoOwnerActor, class AActor* ActorInfoAvatarActor, class APlayerController* ActorInfoPlayerController, class UAbilitySystemComponent* ActorInfoAbilitySystemComponent, class UAnimInstance* ActorInfoAnimInstance, class UMovementComponent* ActorInfoMovementComponent, bool* CanUse) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Base_C", "CustomCanActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomCanActivateAbility", FnName));
 
 	Params::Ability_QuickItem_Base_C_CustomCanActivateAbility Parms{};
 

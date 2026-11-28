@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubase_ambient_component_C::ExecuteUbergraph_base_ambient_component(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_ambient_component_C", "ExecuteUbergraph_base_ambient_component");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "base_ambient_component_C", "ExecuteUbergraph_base_ambient_component", FuncInfo);
 
 	Params::base_ambient_component_C_ExecuteUbergraph_base_ambient_component Parms{};
 
@@ -44,10 +42,8 @@ void Ubase_ambient_component_C::ExecuteUbergraph_base_ambient_component(int32 En
 
 void Ubase_ambient_component_C::OnUserRequestedAmbient_Event_0(class UArchonAmbientUserComponent* User, float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_ambient_component_C", "OnUserRequestedAmbient_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserRequestedAmbient_Event_0", FnName));
 
 	Params::base_ambient_component_C_OnUserRequestedAmbient_Event_0 Parms{};
 
@@ -63,10 +59,8 @@ void Ubase_ambient_component_C::OnUserRequestedAmbient_Event_0(class UArchonAmbi
 
 void Ubase_ambient_component_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_ambient_component_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

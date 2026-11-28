@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udp_base_part_bpc_C::ExecuteUbergraph_dp_base_part_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "ExecuteUbergraph_dp_base_part_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "dp_base_part_bpc_C", "ExecuteUbergraph_dp_base_part_bpc", FuncInfo);
 
 	Params::dp_base_part_bpc_C_ExecuteUbergraph_dp_base_part_bpc Parms{};
 
@@ -43,14 +41,12 @@ void Udp_base_part_bpc_C::ExecuteUbergraph_dp_base_part_bpc(int32 EntryPoint)
 // class USkeletalMeshComponent*           ParentSkeletalMeshComponent                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class USkeletalMeshComponent*           RootWeaponMesh                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    InCombat                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// const TArray<class UPoseableMeshComponent*>&PartMeshComponents                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// const TArray<class UPoseableMeshComponent*>&PartMeshComponents                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 
 void Udp_base_part_bpc_C::ExternalUpdateMeshes(float DeltaTime, class USkeletalMeshComponent* ParentSkeletalMeshComponent, class USkeletalMeshComponent* RootWeaponMesh, bool InCombat, const TArray<class UPoseableMeshComponent*>& PartMeshComponents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "ExternalUpdateMeshes");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExternalUpdateMeshes", FnName));
 
 	Params::dp_base_part_bpc_C_ExternalUpdateMeshes Parms{};
 
@@ -69,10 +65,8 @@ void Udp_base_part_bpc_C::ExternalUpdateMeshes(float DeltaTime, class USkeletalM
 
 void Udp_base_part_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -81,14 +75,12 @@ void Udp_base_part_bpc_C::ReceiveBeginPlay()
 // Function dp_base_part_bpc.dp_base_part_bpc_C.LoadMeshAssetsByStringArray
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<class FString>&            Parts                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class FString>&            Parts                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Udp_base_part_bpc_C::LoadMeshAssetsByStringArray(const TArray<class FString>& Parts)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "LoadMeshAssetsByStringArray");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadMeshAssetsByStringArray", FnName));
 
 	Params::dp_base_part_bpc_C_LoadMeshAssetsByStringArray Parms{};
 
@@ -101,14 +93,12 @@ void Udp_base_part_bpc_C::LoadMeshAssetsByStringArray(const TArray<class FString
 // Function dp_base_part_bpc.dp_base_part_bpc_C.LoadMeshAssets
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FEquippedWeaponPartData>&EquippedWeaponParts_0                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FEquippedWeaponPartData>&EquippedWeaponParts_0                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Udp_base_part_bpc_C::LoadMeshAssets(const TArray<struct FEquippedWeaponPartData>& EquippedWeaponParts_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "LoadMeshAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadMeshAssets", FnName));
 
 	Params::dp_base_part_bpc_C_LoadMeshAssets Parms{};
 
@@ -123,10 +113,8 @@ void Udp_base_part_bpc_C::LoadMeshAssets(const TArray<struct FEquippedWeaponPart
 
 void Udp_base_part_bpc_C::ClearArrays()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "ClearArrays");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearArrays", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -137,10 +125,8 @@ void Udp_base_part_bpc_C::ClearArrays()
 
 void Udp_base_part_bpc_C::LoadAssets()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "LoadAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadAssets", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -149,14 +135,12 @@ void Udp_base_part_bpc_C::LoadAssets()
 // Function dp_base_part_bpc.dp_base_part_bpc_C.LoadAssetsFromWeaponPartsCatalog
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FEquippedWeaponPartData>&EquippedWeaponParts_0                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FEquippedWeaponPartData>&EquippedWeaponParts_0                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Udp_base_part_bpc_C::LoadAssetsFromWeaponPartsCatalog(const TArray<struct FEquippedWeaponPartData>& EquippedWeaponParts_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "LoadAssetsFromWeaponPartsCatalog");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadAssetsFromWeaponPartsCatalog", FnName));
 
 	Params::dp_base_part_bpc_C_LoadAssetsFromWeaponPartsCatalog Parms{};
 
@@ -173,10 +157,8 @@ void Udp_base_part_bpc_C::LoadAssetsFromWeaponPartsCatalog(const TArray<struct F
 
 void Udp_base_part_bpc_C::OnLoaded_ADD5CA9C4BA61671FBFB349E8E208836(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "OnLoaded_ADD5CA9C4BA61671FBFB349E8E208836");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_ADD5CA9C4BA61671FBFB349E8E208836", FnName));
 
 	Params::dp_base_part_bpc_C_OnLoaded_ADD5CA9C4BA61671FBFB349E8E208836 Parms{};
 
@@ -193,10 +175,8 @@ void Udp_base_part_bpc_C::OnLoaded_ADD5CA9C4BA61671FBFB349E8E208836(class UObjec
 
 void Udp_base_part_bpc_C::OnLoaded_CEC4BD2C417E4FAA1F0A72B3918E6340(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "OnLoaded_CEC4BD2C417E4FAA1F0A72B3918E6340");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_CEC4BD2C417E4FAA1F0A72B3918E6340", FnName));
 
 	Params::dp_base_part_bpc_C_OnLoaded_CEC4BD2C417E4FAA1F0A72B3918E6340 Parms{};
 
@@ -211,10 +191,8 @@ void Udp_base_part_bpc_C::OnLoaded_CEC4BD2C417E4FAA1F0A72B3918E6340(class UObjec
 
 void Udp_base_part_bpc_C::OnRep_EquippedWeaponParts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "OnRep_EquippedWeaponParts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_EquippedWeaponParts", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -226,14 +204,12 @@ void Udp_base_part_bpc_C::OnRep_EquippedWeaponParts()
 // class USceneComponent*                  ParentSkeletalMeshComponent                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName                             BoneToSet                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName                             SetToThisBone                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPoseableMeshComponent*>&  PartMeshComponents                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPoseableMeshComponent*>&  PartMeshComponents                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 
 void Udp_base_part_bpc_C::AttachPartsToHand(class USceneComponent* ParentSkeletalMeshComponent, class FName BoneToSet, class FName SetToThisBone, TArray<class UPoseableMeshComponent*>& PartMeshComponents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "AttachPartsToHand");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AttachPartsToHand", FnName));
 
 	Params::dp_base_part_bpc_C_AttachPartsToHand Parms{};
 
@@ -254,14 +230,12 @@ void Udp_base_part_bpc_C::AttachPartsToHand(class USceneComponent* ParentSkeleta
 // class USceneComponent*                  ParentSkeletalMeshComponent                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName                             BoneName                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FTransform&                AttachTransform                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor)
-// TArray<class UPoseableMeshComponent*>&  MeshPartComponents                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UPoseableMeshComponent*>&  MeshPartComponents                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 
 void Udp_base_part_bpc_C::AttachPartsToHip(class USceneComponent* ParentSkeletalMeshComponent, class FName BoneName, const struct FTransform& AttachTransform, TArray<class UPoseableMeshComponent*>& MeshPartComponents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "AttachPartsToHip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AttachPartsToHip", FnName));
 
 	Params::dp_base_part_bpc_C_AttachPartsToHip Parms{};
 
@@ -283,10 +257,8 @@ void Udp_base_part_bpc_C::AttachPartsToHip(class USceneComponent* ParentSkeletal
 
 void Udp_base_part_bpc_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "GetDefaultSecondaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultSecondaryDye", FnName));
 
 	Params::dp_base_part_bpc_C_GetDefaultSecondaryDye Parms{};
 
@@ -304,10 +276,8 @@ void Udp_base_part_bpc_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 
 void Udp_base_part_bpc_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "GetDefaultPrimaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultPrimaryDye", FnName));
 
 	Params::dp_base_part_bpc_C_GetDefaultPrimaryDye Parms{};
 
@@ -328,10 +298,8 @@ void Udp_base_part_bpc_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 
 void Udp_base_part_bpc_C::GetPresentationInfo(ECharacterBodyType BodyType, const class FString& ItemId, TSoftObjectPtr<class USkeletalMesh>* SkeletalMesh, struct FVector* DisplayOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "GetPresentationInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPresentationInfo", FnName));
 
 	Params::dp_base_part_bpc_C_GetPresentationInfo Parms{};
 
@@ -355,10 +323,8 @@ void Udp_base_part_bpc_C::GetPresentationInfo(ECharacterBodyType BodyType, const
 
 void Udp_base_part_bpc_C::GetWeaponElement(EArchonElementType* ElementType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_base_part_bpc_C", "GetWeaponElement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponElement", FnName));
 
 	Params::dp_base_part_bpc_C_GetWeaponElement Parms{};
 

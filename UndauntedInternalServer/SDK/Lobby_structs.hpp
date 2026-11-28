@@ -40,7 +40,7 @@ DUMPER7_ASSERTS_FLobbyPlayerStateActorInfo;
 struct FLobbyPlayerStateInfoArray final : public FFastArraySerializer
 {
 public:
-	TArray<struct FLobbyPlayerStateActorInfo>     Players;                                           // 0x0108(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<struct FLobbyPlayerStateActorInfo>     Players;                                           // 0x0108(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	class ALobbyBeaconState*                      ParentState;                                       // 0x0118(0x0008)(ZeroConstructor, IsPlainOldData, RepSkip, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 };
 DUMPER7_ASSERTS_FLobbyPlayerStateInfoArray;

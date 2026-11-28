@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_chat_whisper_menu_bpw_C::ExecuteUbergraph_w_chat_whisper_menu_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "ExecuteUbergraph_w_chat_whisper_menu_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_chat_whisper_menu_bpw_C", "ExecuteUbergraph_w_chat_whisper_menu_bpw", FuncInfo);
 
 	Params::w_chat_whisper_menu_bpw_C_ExecuteUbergraph_w_chat_whisper_menu_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_chat_whisper_menu_bpw_C::ExecuteUbergraph_w_chat_whisper_menu_bpw(int32 
 
 void Uw_chat_whisper_menu_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_chat_whisper_menu_bpw_C::Construct()
 
 void Uw_chat_whisper_menu_bpw_C::Destruct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "Destruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_chat_whisper_menu_bpw_C::Destruct()
 
 void Uw_chat_whisper_menu_bpw_C::InitializeWhisperMenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "InitializeWhisperMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeWhisperMenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Uw_chat_whisper_menu_bpw_C::InitializeWhisperMenu()
 
 void Uw_chat_whisper_menu_bpw_C::OnRecentWhisperConversationUpdated(struct FRecentWhisperConversation& Conversation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "OnRecentWhisperConversationUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRecentWhisperConversationUpdated", FnName));
 
 	Params::w_chat_whisper_menu_bpw_C_OnRecentWhisperConversationUpdated Parms{};
 
@@ -105,10 +95,8 @@ void Uw_chat_whisper_menu_bpw_C::OnRecentWhisperConversationUpdated(struct FRece
 
 void Uw_chat_whisper_menu_bpw_C::DestroyWhisperMenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "DestroyWhisperMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyWhisperMenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -121,10 +109,8 @@ void Uw_chat_whisper_menu_bpw_C::DestroyWhisperMenu()
 
 void Uw_chat_whisper_menu_bpw_C::OnRecentWhisperConversationRemoved(struct FRecentWhisperConversation& Conversation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "OnRecentWhisperConversationRemoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRecentWhisperConversationRemoved", FnName));
 
 	Params::w_chat_whisper_menu_bpw_C_OnRecentWhisperConversationRemoved Parms{};
 
@@ -145,10 +131,8 @@ void Uw_chat_whisper_menu_bpw_C::OnRecentWhisperConversationRemoved(struct FRece
 
 void Uw_chat_whisper_menu_bpw_C::AddUser(const struct FUniqueNetIdRepl& UserId, const class FString& Username, const struct FSlateColor& TextColor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "AddUser");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddUser", FnName));
 
 	Params::w_chat_whisper_menu_bpw_C_AddUser Parms{};
 
@@ -169,10 +153,8 @@ void Uw_chat_whisper_menu_bpw_C::AddUser(const struct FUniqueNetIdRepl& UserId, 
 
 struct FEventReply Uw_chat_whisper_menu_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_chat_whisper_menu_bpw_C_OnFocusReceived Parms{};
 
@@ -192,10 +174,8 @@ struct FEventReply Uw_chat_whisper_menu_bpw_C::OnFocusReceived(const struct FGeo
 
 void Uw_chat_whisper_menu_bpw_C::OnUserClicked(class Uw_chat_user_list_item_bpw_C* User_Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "OnUserClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserClicked", FnName));
 
 	Params::w_chat_whisper_menu_bpw_C_OnUserClicked Parms{};
 
@@ -214,10 +194,8 @@ void Uw_chat_whisper_menu_bpw_C::OnUserClicked(class Uw_chat_user_list_item_bpw_
 
 struct FEventReply Uw_chat_whisper_menu_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_chat_whisper_menu_bpw_C_OnKeyDown Parms{};
 
@@ -235,10 +213,8 @@ struct FEventReply Uw_chat_whisper_menu_bpw_C::OnKeyDown(const struct FGeometry&
 
 void Uw_chat_whisper_menu_bpw_C::PopulateWhisperMenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "PopulateWhisperMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateWhisperMenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -252,10 +228,8 @@ void Uw_chat_whisper_menu_bpw_C::PopulateWhisperMenu()
 
 void Uw_chat_whisper_menu_bpw_C::OnGetDesiredNavigationWidget(EUINavigation InNavDirection, class UWidget** OutDesiredWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "OnGetDesiredNavigationWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGetDesiredNavigationWidget", FnName));
 
 	Params::w_chat_whisper_menu_bpw_C_OnGetDesiredNavigationWidget Parms{};
 
@@ -273,10 +247,8 @@ void Uw_chat_whisper_menu_bpw_C::OnGetDesiredNavigationWidget(EUINavigation InNa
 
 void Uw_chat_whisper_menu_bpw_C::PopulateWhisperMenu_RecentPlayers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "PopulateWhisperMenu_RecentPlayers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateWhisperMenu_RecentPlayers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -287,10 +259,8 @@ void Uw_chat_whisper_menu_bpw_C::PopulateWhisperMenu_RecentPlayers()
 
 void Uw_chat_whisper_menu_bpw_C::OnReadRecentPlayersCompletedSuccess()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "OnReadRecentPlayersCompletedSuccess");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReadRecentPlayersCompletedSuccess", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -303,10 +273,8 @@ void Uw_chat_whisper_menu_bpw_C::OnReadRecentPlayersCompletedSuccess()
 
 void Uw_chat_whisper_menu_bpw_C::OnReadRecentPlayersCompletedError(const class FText& ErrorText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "OnReadRecentPlayersCompletedError");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReadRecentPlayersCompletedError", FnName));
 
 	Params::w_chat_whisper_menu_bpw_C_OnReadRecentPlayersCompletedError Parms{};
 
@@ -321,10 +289,8 @@ void Uw_chat_whisper_menu_bpw_C::OnReadRecentPlayersCompletedError(const class F
 
 void Uw_chat_whisper_menu_bpw_C::OnWhisperMenuPopulationCompleted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_whisper_menu_bpw_C", "OnWhisperMenuPopulationCompleted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWhisperMenuPopulationCompleted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

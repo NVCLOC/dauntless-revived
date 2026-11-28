@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_CurrencyWidget_bpw_C::ExecuteUbergraph_w_CurrencyWidget_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_CurrencyWidget_bpw_C", "ExecuteUbergraph_w_CurrencyWidget_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_CurrencyWidget_bpw_C", "ExecuteUbergraph_w_CurrencyWidget_bpw", FuncInfo);
 
 	Params::w_CurrencyWidget_bpw_C_ExecuteUbergraph_w_CurrencyWidget_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_CurrencyWidget_bpw_C::ExecuteUbergraph_w_CurrencyWidget_bpw(int32 EntryP
 
 void Uw_CurrencyWidget_bpw_C::Destruct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_CurrencyWidget_bpw_C", "Destruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_CurrencyWidget_bpw_C::Destruct()
 
 void Uw_CurrencyWidget_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_CurrencyWidget_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_CurrencyWidget_bpw_C_PreConstruct Parms{};
 
@@ -75,10 +69,8 @@ void Uw_CurrencyWidget_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_CurrencyWidget_bpw_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_CurrencyWidget_bpw_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uw_CurrencyWidget_bpw_C::Refresh()
 
 void Uw_CurrencyWidget_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_CurrencyWidget_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -107,10 +97,8 @@ void Uw_CurrencyWidget_bpw_C::Construct()
 
 void Uw_CurrencyWidget_bpw_C::GetCurrency(class AArchonInventory*& Inventory, class FString& CurrencyId, int32* CurencyAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_CurrencyWidget_bpw_C", "GetCurrency");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrency", FnName));
 
 	Params::w_CurrencyWidget_bpw_C_GetCurrency Parms{};
 

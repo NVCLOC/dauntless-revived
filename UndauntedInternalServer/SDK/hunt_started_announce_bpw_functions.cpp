@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhunt_started_announce_bpw_C::ExecuteUbergraph_hunt_started_announce_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_started_announce_bpw_C", "ExecuteUbergraph_hunt_started_announce_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "hunt_started_announce_bpw_C", "ExecuteUbergraph_hunt_started_announce_bpw", FuncInfo);
 
 	Params::hunt_started_announce_bpw_C_ExecuteUbergraph_hunt_started_announce_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uhunt_started_announce_bpw_C::ExecuteUbergraph_hunt_started_announce_bpw(in
 
 void Uhunt_started_announce_bpw_C::Close()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_started_announce_bpw_C", "Close");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uhunt_started_announce_bpw_C::Close()
 
 void Uhunt_started_announce_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_started_announce_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

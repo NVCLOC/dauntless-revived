@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UBPW_TeamNameDisplay_C::ExecuteUbergraph_BPW_TeamNameDisplay(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_TeamNameDisplay_C", "ExecuteUbergraph_BPW_TeamNameDisplay");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPW_TeamNameDisplay_C", "ExecuteUbergraph_BPW_TeamNameDisplay", FuncInfo);
 
 	Params::BPW_TeamNameDisplay_C_ExecuteUbergraph_BPW_TeamNameDisplay Parms{};
 
@@ -44,10 +42,8 @@ void UBPW_TeamNameDisplay_C::ExecuteUbergraph_BPW_TeamNameDisplay(int32 EntryPoi
 
 void UBPW_TeamNameDisplay_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_TeamNameDisplay_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::BPW_TeamNameDisplay_C_Tick Parms{};
 
@@ -58,29 +54,25 @@ void UBPW_TeamNameDisplay_C::Tick(const struct FGeometry& MyGeometry, float InDe
 }
 
 
-// Function BPW_TeamNameDisplay.BPW_TeamNameDisplay_C.UpdatePlayerNamesLoop
-// (BlueprintCallable, BlueprintEvent)
-
-void UBPW_TeamNameDisplay_C::UpdatePlayerNamesLoop()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_TeamNameDisplay_C", "UpdatePlayerNamesLoop");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function BPW_TeamNameDisplay.BPW_TeamNameDisplay_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void UBPW_TeamNameDisplay_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_TeamNameDisplay_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function BPW_TeamNameDisplay.BPW_TeamNameDisplay_C.UpdatePlayerNamesLoop
+// (BlueprintCallable, BlueprintEvent)
+
+void UBPW_TeamNameDisplay_C::UpdatePlayerNamesLoop()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePlayerNamesLoop", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

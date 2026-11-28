@@ -23,36 +23,12 @@ SDK_NAMESPACE_START
 
 void Uw_social_tab_controller_bpw_C::ExecuteUbergraph_w_social_tab_controller_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_social_tab_controller_bpw_C", "ExecuteUbergraph_w_social_tab_controller_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_social_tab_controller_bpw_C", "ExecuteUbergraph_w_social_tab_controller_bpw", FuncInfo);
 
 	Params::w_social_tab_controller_bpw_C_ExecuteUbergraph_w_social_tab_controller_bpw Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_social_tab_controller_bpw.w_social_tab_controller_bpw_C.UpdateButtonHints
-// (Event, Protected, HasOutParams, BlueprintEvent)
-// Parameters:
-// const TSoftObjectPtr<class UTexture2D>& PreviousButton                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-// const TSoftObjectPtr<class UTexture2D>& NextButton                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-
-void Uw_social_tab_controller_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_social_tab_controller_bpw_C", "UpdateButtonHints");
-
-	Params::w_social_tab_controller_bpw_C_UpdateButtonHints Parms{};
-
-	Parms.PreviousButton = PreviousButton;
-	Parms.NextButton = NextButton;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -63,10 +39,8 @@ void Uw_social_tab_controller_bpw_C::UpdateButtonHints(const TSoftObjectPtr<clas
 
 void Uw_social_tab_controller_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_social_tab_controller_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -79,10 +53,8 @@ void Uw_social_tab_controller_bpw_C::Construct()
 
 void Uw_social_tab_controller_bpw_C::OnLoaded_A058EA6248D678A919D5DF916E49DDF2(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_social_tab_controller_bpw_C", "OnLoaded_A058EA6248D678A919D5DF916E49DDF2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF916E49DDF2", FnName));
 
 	Params::w_social_tab_controller_bpw_C_OnLoaded_A058EA6248D678A919D5DF916E49DDF2 Parms{};
 
@@ -99,14 +71,32 @@ void Uw_social_tab_controller_bpw_C::OnLoaded_A058EA6248D678A919D5DF916E49DDF2(c
 
 void Uw_social_tab_controller_bpw_C::OnLoaded_A058EA6248D678A919D5DF918C5229AC(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_social_tab_controller_bpw_C", "OnLoaded_A058EA6248D678A919D5DF918C5229AC");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF918C5229AC", FnName));
 
 	Params::w_social_tab_controller_bpw_C_OnLoaded_A058EA6248D678A919D5DF918C5229AC Parms{};
 
 	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_social_tab_controller_bpw.w_social_tab_controller_bpw_C.UpdateButtonHints
+// (Event, Protected, HasOutParams, BlueprintEvent)
+// Parameters:
+// const TSoftObjectPtr<class UTexture2D>& PreviousButton                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+// const TSoftObjectPtr<class UTexture2D>& NextButton                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+
+void Uw_social_tab_controller_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateButtonHints", FnName));
+
+	Params::w_social_tab_controller_bpw_C_UpdateButtonHints Parms{};
+
+	Parms.PreviousButton = PreviousButton;
+	Parms.NextButton = NextButton;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

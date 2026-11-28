@@ -23,30 +23,14 @@ SDK_NAMESPACE_START
 
 void UEndofHunt_Trials_ListItem_C::ExecuteUbergraph_EndofHunt_Trials_ListItem(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndofHunt_Trials_ListItem_C", "ExecuteUbergraph_EndofHunt_Trials_ListItem");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "EndofHunt_Trials_ListItem_C", "ExecuteUbergraph_EndofHunt_Trials_ListItem", FuncInfo);
 
 	Params::EndofHunt_Trials_ListItem_C_ExecuteUbergraph_EndofHunt_Trials_ListItem Parms{};
 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function EndofHunt_Trials_ListItem.EndofHunt_Trials_ListItem_C.OnUpdatedViewModel
-// (Event, Public, BlueprintEvent)
-
-void UEndofHunt_Trials_ListItem_C::OnUpdatedViewModel()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndofHunt_Trials_ListItem_C", "OnUpdatedViewModel");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -57,16 +41,26 @@ void UEndofHunt_Trials_ListItem_C::OnUpdatedViewModel()
 
 void UEndofHunt_Trials_ListItem_C::OnLoaded_26BA899D4EBC7DFBCA1321B71A1B9E1E(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndofHunt_Trials_ListItem_C", "OnLoaded_26BA899D4EBC7DFBCA1321B71A1B9E1E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_26BA899D4EBC7DFBCA1321B71A1B9E1E", FnName));
 
 	Params::EndofHunt_Trials_ListItem_C_OnLoaded_26BA899D4EBC7DFBCA1321B71A1B9E1E Parms{};
 
 	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function EndofHunt_Trials_ListItem.EndofHunt_Trials_ListItem_C.OnUpdatedViewModel
+// (Event, Public, BlueprintEvent)
+
+void UEndofHunt_Trials_ListItem_C::OnUpdatedViewModel()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedViewModel", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

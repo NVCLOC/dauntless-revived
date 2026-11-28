@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aaoe_simple_C::ExecuteUbergraph_aoe_simple(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_simple_C", "ExecuteUbergraph_aoe_simple");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "aoe_simple_C", "ExecuteUbergraph_aoe_simple", FuncInfo);
 
 	Params::aoe_simple_C_ExecuteUbergraph_aoe_simple Parms{};
 
@@ -41,10 +39,8 @@ void Aaoe_simple_C::ExecuteUbergraph_aoe_simple(int32 EntryPoint)
 
 void Aaoe_simple_C::BeginPlayPoolAgnostic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_simple_C", "BeginPlayPoolAgnostic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginPlayPoolAgnostic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Aaoe_simple_C::BeginPlayPoolAgnostic()
 
 void Aaoe_simple_C::ScaleParticle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_simple_C", "ScaleParticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScaleParticle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Aaoe_simple_C::ScaleParticle()
 
 void Aaoe_simple_C::OnSpawnImpulse(class UParticleSystemComponent* ParticleSystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_simple_C", "OnSpawnImpulse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSpawnImpulse", FnName));
 
 	Params::aoe_simple_C_OnSpawnImpulse Parms{};
 
@@ -89,10 +81,8 @@ void Aaoe_simple_C::OnSpawnImpulse(class UParticleSystemComponent* ParticleSyste
 
 void Aaoe_simple_C::OverrideEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_simple_C", "OverrideEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverrideEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,24 +93,8 @@ void Aaoe_simple_C::OverrideEffects()
 
 void Aaoe_simple_C::CustomAOELogic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_simple_C", "CustomAOELogic");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function aoe_simple.aoe_simple_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
-
-void Aaoe_simple_C::UserConstructionScript()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_simple_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomAOELogic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +105,20 @@ void Aaoe_simple_C::UserConstructionScript()
 
 void Aaoe_simple_C::OnRep_ManuallySetParticleScale()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_ManuallySetParticleScale", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_simple_C", "OnRep_ManuallySetParticleScale");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function aoe_simple.aoe_simple_C.UserConstructionScript
+// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+
+void Aaoe_simple_C::UserConstructionScript()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

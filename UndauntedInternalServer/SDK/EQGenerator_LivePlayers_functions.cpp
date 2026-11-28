@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function EQGenerator_LivePlayers.EQGenerator_LivePlayers_C.DoItemGeneration
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
-// const TArray<struct FVector>&           ContextLocations                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FVector>&           ContextLocations                                       (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void UEQGenerator_LivePlayers_C::DoItemGeneration(const TArray<struct FVector>& ContextLocations) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EQGenerator_LivePlayers_C", "DoItemGeneration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoItemGeneration", FnName));
 
 	Params::EQGenerator_LivePlayers_C_DoItemGeneration Parms{};
 

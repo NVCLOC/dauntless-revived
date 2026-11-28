@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UEndOfHunt_FailScreen_bpw_C::ExecuteUbergraph_EndOfHunt_FailScreen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_FailScreen_bpw_C", "ExecuteUbergraph_EndOfHunt_FailScreen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "EndOfHunt_FailScreen_bpw_C", "ExecuteUbergraph_EndOfHunt_FailScreen_bpw", FuncInfo);
 
 	Params::EndOfHunt_FailScreen_bpw_C_ExecuteUbergraph_EndOfHunt_FailScreen_bpw Parms{};
 
@@ -41,10 +39,8 @@ void UEndOfHunt_FailScreen_bpw_C::ExecuteUbergraph_EndOfHunt_FailScreen_bpw(int3
 
 void UEndOfHunt_FailScreen_bpw_C::OnEscalationStingerScreenContinueToNextScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_FailScreen_bpw_C", "OnEscalationStingerScreenContinueToNextScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEscalationStingerScreenContinueToNextScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void UEndOfHunt_FailScreen_bpw_C::OnEscalationStingerScreenContinueToNextScreen(
 
 void UEndOfHunt_FailScreen_bpw_C::ContinueToNextScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_FailScreen_bpw_C", "ContinueToNextScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ContinueToNextScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void UEndOfHunt_FailScreen_bpw_C::ContinueToNextScreen()
 
 void UEndOfHunt_FailScreen_bpw_C::Destruct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_FailScreen_bpw_C", "Destruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void UEndOfHunt_FailScreen_bpw_C::Destruct()
 
 void UEndOfHunt_FailScreen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_FailScreen_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void UEndOfHunt_FailScreen_bpw_C::Construct()
 
 void UEndOfHunt_FailScreen_bpw_C::Set_Success_State(bool Success_State_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_FailScreen_bpw_C", "Set Success State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Success State", FnName));
 
 	Params::EndOfHunt_FailScreen_bpw_C_Set_Success_State Parms{};
 
@@ -119,10 +107,8 @@ void UEndOfHunt_FailScreen_bpw_C::Set_Success_State(bool Success_State_0)
 
 class UWidget* UEndOfHunt_FailScreen_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_FailScreen_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::EndOfHunt_FailScreen_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -137,10 +123,8 @@ class UWidget* UEndOfHunt_FailScreen_bpw_C::GetDefaultFocusedWidget()
 
 void UEndOfHunt_FailScreen_bpw_C::Sort_Loot()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_FailScreen_bpw_C", "Sort Loot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Sort Loot", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

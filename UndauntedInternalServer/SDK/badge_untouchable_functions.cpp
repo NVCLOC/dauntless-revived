@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Abadge_untouchable_C::GetSpecificBadgeScore(class Aplayer_state_bp_C* PlayerState, bool* HitBadgeThreshold, float* ImpressivenessScore, Ebadge_elite_status* EliteLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("badge_untouchable_C", "GetSpecificBadgeScore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSpecificBadgeScore", FnName));
 
 	Params::badge_untouchable_C_GetSpecificBadgeScore Parms{};
 

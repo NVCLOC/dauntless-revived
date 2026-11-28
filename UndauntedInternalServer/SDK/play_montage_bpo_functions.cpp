@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplay_montage_bpo_C::ExecuteUbergraph_play_montage_bpo(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("play_montage_bpo_C", "ExecuteUbergraph_play_montage_bpo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "play_montage_bpo_C", "ExecuteUbergraph_play_montage_bpo", FuncInfo);
 
 	Params::play_montage_bpo_C_ExecuteUbergraph_play_montage_bpo Parms{};
 
@@ -43,10 +41,8 @@ void Uplay_montage_bpo_C::ExecuteUbergraph_play_montage_bpo(int32 EntryPoint)
 
 void Uplay_montage_bpo_C::OnTick(const struct FArchonGameplayOperationTickArgs& Args)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("play_montage_bpo_C", "OnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTick", FnName));
 
 	Params::play_montage_bpo_C_OnTick Parms{};
 
@@ -64,10 +60,8 @@ void Uplay_montage_bpo_C::OnTick(const struct FArchonGameplayOperationTickArgs& 
 
 void Uplay_montage_bpo_C::OnMontageBlendingOut_Event_0(class UAnimMontage* Montage_0, bool bInterrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("play_montage_bpo_C", "OnMontageBlendingOut_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMontageBlendingOut_Event_0", FnName));
 
 	Params::play_montage_bpo_C_OnMontageBlendingOut_Event_0 Parms{};
 
@@ -85,10 +79,8 @@ void Uplay_montage_bpo_C::OnMontageBlendingOut_Event_0(class UAnimMontage* Monta
 
 void Uplay_montage_bpo_C::OnStart(const struct FArchonGameplayOperationArgs& Args)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("play_montage_bpo_C", "OnStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStart", FnName));
 
 	Params::play_montage_bpo_C_OnStart Parms{};
 

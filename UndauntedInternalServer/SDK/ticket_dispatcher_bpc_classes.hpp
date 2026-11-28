@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
-#include "approach_location_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
+#include "approach_location_structs.hpp"
+#include "ticket_data_structs.hpp"
 #include "ticket_requester_info_structs.hpp"
 #include "ticket_modifier_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "ticket_data_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -27,18 +27,18 @@ class Uticket_dispatcher_bpc_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<EObjectTypeQuery>                      ObjectTypesThatObstructApproachPoints;             // 0x00B8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<EObjectTypeQuery>                      ObjectTypesThatObstructApproachPoints;             // 0x00B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         NumLocations;                                      // 0x00C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_CC[0x4];                                       // 0x00CC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fticket_data>                   TicketData;                                        // 0x00D0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TMap<class AActor*, struct Fticket_requester_info> TicketRequesterMap;                           // 0x00E0(0x0050)(Edit, BlueprintVisible, DisableEditOnTemplate, DisableEditOnInstance)
-	TArray<struct Fapproach_location>             Locations;                                         // 0x0130(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fticket_data>                   TicketData;                                        // 0x00D0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TMap<class AActor*, struct Fticket_requester_info> TicketRequesterMap;                           // 0x00E0(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
+	TArray<struct Fapproach_location>             Locations;                                         // 0x0130(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	float                                         LocationRequestMinFrequency;                       // 0x0140(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ShowDebug;                                         // 0x0144(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_145[0x3];                                      // 0x0145(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	TMulticastInlineDelegate<void(class FName TicketCategory, int32 TicketIndex)> OnTicketConsumed;  // 0x0148(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(class FName TicketCategory)> OnTicketAdded;                        // 0x0158(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TMap<struct FGuid, struct Fticket_modifier>   TicketModifiers;                                   // 0x0168(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<struct FGuid, struct Fticket_modifier>   TicketModifiers;                                   // 0x0168(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	int32                                         L_NewCurrTickets;                                  // 0x01B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:

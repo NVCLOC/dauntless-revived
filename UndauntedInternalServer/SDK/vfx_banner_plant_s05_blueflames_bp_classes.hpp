@@ -42,12 +42,12 @@ public:
 public:
 	void ExecuteUbergraph_vfx_banner_plant_s05_blueflames_bp(int32 EntryPoint);
 	void ReceiveBeginPlay();
-	void Timeline_5__UpdateFunc();
-	void Timeline_5__FinishedFunc();
-	void Timeline_4__UpdateFunc();
-	void Timeline_4__FinishedFunc();
-	void Timeline_3__UpdateFunc();
 	void Timeline_3__FinishedFunc();
+	void Timeline_3__UpdateFunc();
+	void Timeline_4__FinishedFunc();
+	void Timeline_4__UpdateFunc();
+	void Timeline_5__FinishedFunc();
+	void Timeline_5__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

@@ -10,26 +10,26 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_appearance_category_tabs_bpw.w_appearance_category_tabs_bpw_C
-// 0x0008 (0x0370 - 0x0368)
+// 0x0008 (0x0368 - 0x0360)
 class Uw_appearance_category_tabs_bpw_C final : public UArchonTabs
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0368(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0360(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_w_appearance_category_tabs_bpw(int32 EntryPoint);
-	void UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton);
-	void OnTabChanged();
 	void OnLoaded_267A00A8405FB467C655939B23A204B3(class UObject* Loaded);
 	void OnLoaded_267A00A8405FB467C655939B8A333B97(class UObject* Loaded);
+	void OnTabChanged();
+	void UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton);
 
 public:
 	static class UClass* StaticClass()

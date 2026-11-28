@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 struct Freward_override_list final
 {
 public:
-	TArray<struct Fpart_reward_override>          RewardOverrides_3_B286AC8F46580FFCECEFEFAC30B94D34; // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fpart_reward_override>          RewardOverrides_3_B286AC8F46580FFCECEFEFAC30B94D34; // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Freward_override_list;
 

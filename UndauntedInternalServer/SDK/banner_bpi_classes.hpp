@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass banner_bpi.banner_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Ibanner_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Ibanner_bpi_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void DisableBannerVFX();
 

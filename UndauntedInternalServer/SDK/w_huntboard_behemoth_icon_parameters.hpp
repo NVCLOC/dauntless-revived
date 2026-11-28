@@ -35,6 +35,15 @@ public:
 };
 DUMPER7_ASSERTS_w_huntboard_behemoth_icon_C_ExecuteUbergraph_w_huntboard_behemoth_icon;
 
+// Function w_huntboard_behemoth_icon.w_huntboard_behemoth_icon_C.OnLoaded_E1142EB0494C47CEC57144A2898EFAF2
+// 0x0008 (0x0008 - 0x0000)
+struct w_huntboard_behemoth_icon_C_OnLoaded_E1142EB0494C47CEC57144A2898EFAF2 final
+{
+public:
+	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_w_huntboard_behemoth_icon_C_OnLoaded_E1142EB0494C47CEC57144A2898EFAF2;
+
 // Function w_huntboard_behemoth_icon.w_huntboard_behemoth_icon_C.SetBehemothInfo
 // 0x0038 (0x0038 - 0x0000)
 struct w_huntboard_behemoth_icon_C_SetBehemothInfo final
@@ -44,15 +53,6 @@ public:
 	class FString                                 NewBehemothName;                                   // 0x0028(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_w_huntboard_behemoth_icon_C_SetBehemothInfo;
-
-// Function w_huntboard_behemoth_icon.w_huntboard_behemoth_icon_C.OnLoaded_E1142EB0494C47CEC57144A2898EFAF2
-// 0x0008 (0x0008 - 0x0000)
-struct w_huntboard_behemoth_icon_C_OnLoaded_E1142EB0494C47CEC57144A2898EFAF2 final
-{
-public:
-	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_w_huntboard_behemoth_icon_C_OnLoaded_E1142EB0494C47CEC57144A2898EFAF2;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

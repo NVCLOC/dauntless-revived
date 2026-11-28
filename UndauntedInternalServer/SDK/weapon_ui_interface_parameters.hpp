@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "ui_combo_attack_info_structs.hpp"
 #include "ui_comboArray_structs.hpp"
-#include "ui_combo_attacktype_structs.hpp"
 #include "ui_weapon_attack_info_structs.hpp"
+#include "ui_combo_attacktype_structs.hpp"
+#include "ui_combo_attack_info_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -64,7 +64,7 @@ DUMPER7_ASSERTS_weapon_ui_interface_C_GetComboAttackInfo;
 struct weapon_ui_interface_C_GetComboMoveInfo final
 {
 public:
-	TArray<struct Fui_comboArray>                 ComboMoves;                                        // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct Fui_comboArray>                 ComboMoves;                                        // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_weapon_ui_interface_C_GetComboMoveInfo;
 

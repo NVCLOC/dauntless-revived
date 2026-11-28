@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UQuickCuriosity_Item_bpw_C::ExecuteUbergraph_QuickCuriosity_Item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosity_Item_bpw_C", "ExecuteUbergraph_QuickCuriosity_Item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "QuickCuriosity_Item_bpw_C", "ExecuteUbergraph_QuickCuriosity_Item_bpw", FuncInfo);
 
 	Params::QuickCuriosity_Item_bpw_C_ExecuteUbergraph_QuickCuriosity_Item_bpw Parms{};
 
@@ -36,77 +34,13 @@ void UQuickCuriosity_Item_bpw_C::ExecuteUbergraph_QuickCuriosity_Item_bpw(int32 
 }
 
 
-// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.OnViewModelUpdated
-// (Event, Protected, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FRadialMenuItemViewModel&  InViewModel                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
+// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.AnimationCompleted
+// (Public, BlueprintCallable, BlueprintEvent)
 
-void UQuickCuriosity_Item_bpw_C::OnViewModelUpdated(const struct FRadialMenuItemViewModel& InViewModel)
+void UQuickCuriosity_Item_bpw_C::AnimationCompleted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosity_Item_bpw_C", "OnViewModelUpdated");
-
-	Params::QuickCuriosity_Item_bpw_C_OnViewModelUpdated Parms{};
-
-	Parms.InViewModel = std::move(InViewModel);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.HandleActionFinished
-// (BlueprintCallable, BlueprintEvent)
-
-void UQuickCuriosity_Item_bpw_C::HandleActionFinished()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosity_Item_bpw_C", "HandleActionFinished");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.HandleAction
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void UQuickCuriosity_Item_bpw_C::HandleAction()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosity_Item_bpw_C", "HandleAction");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.Selected
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void UQuickCuriosity_Item_bpw_C::Selected()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosity_Item_bpw_C", "Selected");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.UnSelected
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-
-void UQuickCuriosity_Item_bpw_C::UnSelected()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosity_Item_bpw_C", "UnSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimationCompleted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,24 +51,62 @@ void UQuickCuriosity_Item_bpw_C::UnSelected()
 
 void UQuickCuriosity_Item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosity_Item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.AnimationCompleted
-// (Public, BlueprintCallable, BlueprintEvent)
+// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.HandleAction
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
-void UQuickCuriosity_Item_bpw_C::AnimationCompleted()
+void UQuickCuriosity_Item_bpw_C::HandleAction()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleAction", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosity_Item_bpw_C", "AnimationCompleted");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.HandleActionFinished
+// (BlueprintCallable, BlueprintEvent)
+
+void UQuickCuriosity_Item_bpw_C::HandleActionFinished()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleActionFinished", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.OnViewModelUpdated
+// (Event, Protected, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FRadialMenuItemViewModel&  InViewModel                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference)
+
+void UQuickCuriosity_Item_bpw_C::OnViewModelUpdated(const struct FRadialMenuItemViewModel& InViewModel)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewModelUpdated", FnName));
+
+	Params::QuickCuriosity_Item_bpw_C_OnViewModelUpdated Parms{};
+
+	Parms.InViewModel = std::move(InViewModel);
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.Selected
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void UQuickCuriosity_Item_bpw_C::Selected()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Selected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +117,20 @@ void UQuickCuriosity_Item_bpw_C::AnimationCompleted()
 
 void UQuickCuriosity_Item_bpw_C::SequenceEvent__ENTRYPOINTQuickCuriosity_Item_bpw_0()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SequenceEvent__ENTRYPOINTQuickCuriosity_Item_bpw_0", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("QuickCuriosity_Item_bpw_C", "SequenceEvent__ENTRYPOINTQuickCuriosity_Item_bpw_0");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function QuickCuriosity_Item_bpw.QuickCuriosity_Item_bpw_C.UnSelected
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+
+void UQuickCuriosity_Item_bpw_C::UnSelected()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnSelected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

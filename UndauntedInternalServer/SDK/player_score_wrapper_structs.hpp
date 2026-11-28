@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 struct Fplayer_score_wrapper final
 {
 public:
-	TArray<struct Fplayer_score_info>             PlayerScoreInfos_3_FD1614AC4C091301EBEEB882A8EB059D; // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fplayer_score_info>             PlayerScoreInfos_3_FD1614AC4C091301EBEEB882A8EB059D; // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fplayer_score_wrapper;
 

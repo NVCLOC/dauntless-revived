@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_context_menu_action_icon_C::ExecuteUbergraph_w_context_menu_action_icon(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "ExecuteUbergraph_w_context_menu_action_icon");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_context_menu_action_icon_C", "ExecuteUbergraph_w_context_menu_action_icon", FuncInfo);
 
 	Params::w_context_menu_action_icon_C_ExecuteUbergraph_w_context_menu_action_icon Parms{};
 
@@ -41,10 +39,8 @@ void Uw_context_menu_action_icon_C::ExecuteUbergraph_w_context_menu_action_icon(
 
 void Uw_context_menu_action_icon_C::Refresh_Action()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "Refresh Action");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Action", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_context_menu_action_icon_C::Refresh_Action()
 
 void Uw_context_menu_action_icon_C::Initialize()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "Initialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Initialize", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_context_menu_action_icon_C::Initialize()
 
 void Uw_context_menu_action_icon_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Uw_context_menu_action_icon_C::Construct()
 
 void Uw_context_menu_action_icon_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_context_menu_action_icon_C_PreConstruct Parms{};
 
@@ -105,10 +95,8 @@ void Uw_context_menu_action_icon_C::PreConstruct(bool IsDesignTime)
 
 void Uw_context_menu_action_icon_C::OnLoaded_A058EA6248D678A919D5DF914AEC729E(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "OnLoaded_A058EA6248D678A919D5DF914AEC729E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF914AEC729E", FnName));
 
 	Params::w_context_menu_action_icon_C_OnLoaded_A058EA6248D678A919D5DF914AEC729E Parms{};
 
@@ -126,10 +114,8 @@ void Uw_context_menu_action_icon_C::OnLoaded_A058EA6248D678A919D5DF914AEC729E(cl
 
 struct FVector2D Uw_context_menu_action_icon_C::Get_Label_Position(float Angle_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "Get Label Position");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Label Position", FnName));
 
 	Params::w_context_menu_action_icon_C_Get_Label_Position Parms{};
 
@@ -148,10 +134,8 @@ struct FVector2D Uw_context_menu_action_icon_C::Get_Label_Position(float Angle_0
 
 void Uw_context_menu_action_icon_C::Set_Action_From_ItemID(const class FString& ItemId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "Set Action From ItemID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Action From ItemID", FnName));
 
 	Params::w_context_menu_action_icon_C_Set_Action_From_ItemID Parms{};
 
@@ -166,10 +150,8 @@ void Uw_context_menu_action_icon_C::Set_Action_From_ItemID(const class FString& 
 
 void Uw_context_menu_action_icon_C::Handle_Action()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "Handle Action");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Handle Action", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -180,10 +162,8 @@ void Uw_context_menu_action_icon_C::Handle_Action()
 
 void Uw_context_menu_action_icon_C::UnSelected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "UnSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnSelected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -194,10 +174,8 @@ void Uw_context_menu_action_icon_C::UnSelected()
 
 void Uw_context_menu_action_icon_C::Selected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "Selected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Selected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -211,10 +189,8 @@ void Uw_context_menu_action_icon_C::Selected()
 
 struct FLinearColor Uw_context_menu_action_icon_C::Get_Rarity_Background_Color(EItemRarityLevelType Rarity) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_icon_C", "Get Rarity Background Color");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Rarity Background Color", FnName));
 
 	Params::w_context_menu_action_icon_C_Get_Rarity_Background_Color Parms{};
 

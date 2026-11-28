@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_message_slate_bpw_C::ExecuteUbergraph_w_message_slate_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "ExecuteUbergraph_w_message_slate_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_message_slate_bpw_C", "ExecuteUbergraph_w_message_slate_bpw", FuncInfo);
 
 	Params::w_message_slate_bpw_C_ExecuteUbergraph_w_message_slate_bpw Parms{};
 
@@ -45,10 +43,8 @@ void Uw_message_slate_bpw_C::ExecuteUbergraph_w_message_slate_bpw(int32 EntryPoi
 
 void Uw_message_slate_bpw_C::OnSetPatameters(const class FName& TutorialId, const struct FMessageSlateParameterDefinition& Parameters_0, const struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "OnSetPatameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSetPatameters", FnName));
 
 	Params::w_message_slate_bpw_C_OnSetPatameters Parms{};
 
@@ -67,10 +63,8 @@ void Uw_message_slate_bpw_C::OnSetPatameters(const class FName& TutorialId, cons
 
 void Uw_message_slate_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_message_slate_bpw_C_PreConstruct Parms{};
 
@@ -85,10 +79,8 @@ void Uw_message_slate_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_message_slate_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +91,8 @@ void Uw_message_slate_bpw_C::Construct()
 
 void Uw_message_slate_bpw_C::BndEvt__CloseButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "BndEvt__CloseButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__CloseButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +103,8 @@ void Uw_message_slate_bpw_C::BndEvt__CloseButton_K2Node_ComponentBoundEvent_1_On
 
 void Uw_message_slate_bpw_C::BndEvt__CloseButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "BndEvt__CloseButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__CloseButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -129,10 +117,8 @@ void Uw_message_slate_bpw_C::BndEvt__CloseButton_K2Node_ComponentBoundEvent_0_On
 
 void Uw_message_slate_bpw_C::OnInputSwap(const bool bUsingGamepad_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::w_message_slate_bpw_C_OnInputSwap Parms{};
 
@@ -147,10 +133,8 @@ void Uw_message_slate_bpw_C::OnInputSwap(const bool bUsingGamepad_0)
 
 void Uw_message_slate_bpw_C::BndEvt__CloseButton_K2Node_ComponentBoundEvent_68_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "BndEvt__CloseButton_K2Node_ComponentBoundEvent_68_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__CloseButton_K2Node_ComponentBoundEvent_68_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -161,10 +145,8 @@ void Uw_message_slate_bpw_C::BndEvt__CloseButton_K2Node_ComponentBoundEvent_68_O
 
 void Uw_message_slate_bpw_C::Process_Message_Tokens()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "Process Message Tokens");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Process Message Tokens", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -175,10 +157,8 @@ void Uw_message_slate_bpw_C::Process_Message_Tokens()
 
 void Uw_message_slate_bpw_C::Load_Background_Texture()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "Load Background Texture");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Load Background Texture", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -189,10 +169,8 @@ void Uw_message_slate_bpw_C::Load_Background_Texture()
 
 void Uw_message_slate_bpw_C::Close()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "Close");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -205,10 +183,8 @@ void Uw_message_slate_bpw_C::Close()
 
 void Uw_message_slate_bpw_C::Add_Tutorial_Slate_Image(const struct Fmessage_slate_image& Image)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "Add Tutorial Slate Image");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Add Tutorial Slate Image", FnName));
 
 	Params::w_message_slate_bpw_C_Add_Tutorial_Slate_Image Parms{};
 
@@ -225,10 +201,8 @@ void Uw_message_slate_bpw_C::Add_Tutorial_Slate_Image(const struct Fmessage_slat
 
 void Uw_message_slate_bpw_C::OnLoaded_5A567FC54B867285FEF160AE05451C8E(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "OnLoaded_5A567FC54B867285FEF160AE05451C8E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_5A567FC54B867285FEF160AE05451C8E", FnName));
 
 	Params::w_message_slate_bpw_C_OnLoaded_5A567FC54B867285FEF160AE05451C8E Parms{};
 
@@ -245,10 +219,8 @@ void Uw_message_slate_bpw_C::OnLoaded_5A567FC54B867285FEF160AE05451C8E(class UOb
 
 class UWidget* Uw_message_slate_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_message_slate_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -267,10 +239,8 @@ class UWidget* Uw_message_slate_bpw_C::GetDefaultFocusedWidget()
 
 struct FEventReply Uw_message_slate_bpw_C::OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "OnKeyUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyUp", FnName));
 
 	Params::w_message_slate_bpw_C_OnKeyUp Parms{};
 
@@ -292,10 +262,8 @@ struct FEventReply Uw_message_slate_bpw_C::OnKeyUp(const struct FGeometry& MyGeo
 
 struct FEventReply Uw_message_slate_bpw_C::OnMouseButtonUp(const struct FGeometry& MyGeometry, const struct FPointerEvent& MouseEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "OnMouseButtonUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseButtonUp", FnName));
 
 	Params::w_message_slate_bpw_C_OnMouseButtonUp Parms{};
 
@@ -316,10 +284,8 @@ struct FEventReply Uw_message_slate_bpw_C::OnMouseButtonUp(const struct FGeometr
 
 void Uw_message_slate_bpw_C::ProcessTokens(const class FText& Text, class FText* New_Text)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "ProcessTokens");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcessTokens", FnName));
 
 	Params::w_message_slate_bpw_C_ProcessTokens Parms{};
 
@@ -337,10 +303,8 @@ void Uw_message_slate_bpw_C::ProcessTokens(const class FText& Text, class FText*
 
 void Uw_message_slate_bpw_C::SetUpActiveText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "SetUpActiveText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetUpActiveText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -351,10 +315,8 @@ void Uw_message_slate_bpw_C::SetUpActiveText()
 
 void Uw_message_slate_bpw_C::ShowHideGamePrompt()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "ShowHideGamePrompt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowHideGamePrompt", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -363,15 +325,13 @@ void Uw_message_slate_bpw_C::ShowHideGamePrompt()
 // Function w_message_slate_bpw.w_message_slate_bpw_C.SetUpImages
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FMessageSlateImageDefinition>&ParametersIn                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct Fmessage_slate_image>*    ParametersOut                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FMessageSlateImageDefinition>&ParametersIn                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct Fmessage_slate_image>*    ParametersOut                                          (Parm, OutParm, ZeroConstructor)
 
 void Uw_message_slate_bpw_C::SetUpImages(TArray<struct FMessageSlateImageDefinition>& ParametersIn, TArray<struct Fmessage_slate_image>* ParametersOut)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "SetUpImages");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetUpImages", FnName));
 
 	Params::w_message_slate_bpw_C_SetUpImages Parms{};
 
@@ -395,10 +355,8 @@ void Uw_message_slate_bpw_C::SetUpImages(TArray<struct FMessageSlateImageDefinit
 
 void Uw_message_slate_bpw_C::ReplaceToken(class FName Token, class FString* Substitution, bool* UseSubstitution) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "ReplaceToken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplaceToken", FnName));
 
 	Params::w_message_slate_bpw_C_ReplaceToken Parms{};
 
@@ -426,10 +384,8 @@ void Uw_message_slate_bpw_C::ReplaceToken(class FName Token, class FString* Subs
 
 bool Uw_message_slate_bpw_C::GetTokenSubstitution(class UObject* WorldContextObject, class FName Token, bool IsWithinSubstitution, class FString* SubstitutionText, bool* RetainBrackets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_bpw_C", "GetTokenSubstitution");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTokenSubstitution", FnName));
 
 	Params::w_message_slate_bpw_C_GetTokenSubstitution Parms{};
 

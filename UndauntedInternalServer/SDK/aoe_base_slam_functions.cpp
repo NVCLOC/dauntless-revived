@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aaoe_base_slam_C::ExecuteUbergraph_aoe_base_slam(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_C", "ExecuteUbergraph_aoe_base_slam");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "aoe_base_slam_C", "ExecuteUbergraph_aoe_base_slam", FuncInfo);
 
 	Params::aoe_base_slam_C_ExecuteUbergraph_aoe_base_slam Parms{};
 
@@ -41,10 +39,8 @@ void Aaoe_base_slam_C::ExecuteUbergraph_aoe_base_slam(int32 EntryPoint)
 
 void Aaoe_base_slam_C::ActivateAoeParticle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_C", "ActivateAoeParticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateAoeParticle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,24 +51,8 @@ void Aaoe_base_slam_C::ActivateAoeParticle()
 
 void Aaoe_base_slam_C::CustomAOELogic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_C", "CustomAOELogic");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function aoe_base_slam.aoe_base_slam_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
-
-void Aaoe_base_slam_C::Timeline_0__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomAOELogic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +63,20 @@ void Aaoe_base_slam_C::Timeline_0__UpdateFunc()
 
 void Aaoe_base_slam_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_C", "Timeline_0__FinishedFunc");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function aoe_base_slam.aoe_base_slam_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void Aaoe_base_slam_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

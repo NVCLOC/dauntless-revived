@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass hunt_panel_bpw.hunt_panel_bpw_C
-// 0x0000 (0x0750 - 0x0750)
+// 0x0000 (0x0748 - 0x0748)
 class Uhunt_panel_bpw_C final : public UHuntPanelWidget
 {
 public:

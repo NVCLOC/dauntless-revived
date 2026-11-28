@@ -16,12 +16,12 @@
 SDK_NAMESPACE_START
 
 // UserDefinedStruct named_attribute.named_attribute
-// 0x0040 (0x0040 - 0x0000)
+// 0x0028 (0x0028 - 0x0000)
 struct Fnamed_attribute final
 {
 public:
 	class FName                                   AttributeName_5_7981BDFF406AE06E09A5E79C89F425C1;  // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FGameplayAttribute                     Attribute_4_E37F273846CCE901CAAD9EA4FBCD18E6;      // 0x0008(0x0038)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	struct FGameplayAttribute                     Attribute_4_E37F273846CCE901CAAD9EA4FBCD18E6;      // 0x0008(0x0020)(Edit, BlueprintVisible, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_Fnamed_attribute;
 

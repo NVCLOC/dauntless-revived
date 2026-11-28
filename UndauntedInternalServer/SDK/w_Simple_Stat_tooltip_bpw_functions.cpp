@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_Simple_Stat_tooltip_bpw_C::ExecuteUbergraph_w_Simple_Stat_tooltip_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Simple_Stat_tooltip_bpw_C", "ExecuteUbergraph_w_Simple_Stat_tooltip_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_Simple_Stat_tooltip_bpw_C", "ExecuteUbergraph_w_Simple_Stat_tooltip_bpw", FuncInfo);
 
 	Params::w_Simple_Stat_tooltip_bpw_C_ExecuteUbergraph_w_Simple_Stat_tooltip_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_Simple_Stat_tooltip_bpw_C::ExecuteUbergraph_w_Simple_Stat_tooltip_bpw(in
 
 void Uw_Simple_Stat_tooltip_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Simple_Stat_tooltip_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_Simple_Stat_tooltip_bpw_C::Construct()
 
 void Uw_Simple_Stat_tooltip_bpw_C::OnLoaded_FCE8185C4D215A2DC53DF99741F5CABC(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Simple_Stat_tooltip_bpw_C", "OnLoaded_FCE8185C4D215A2DC53DF99741F5CABC");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_FCE8185C4D215A2DC53DF99741F5CABC", FnName));
 
 	Params::w_Simple_Stat_tooltip_bpw_C_OnLoaded_FCE8185C4D215A2DC53DF99741F5CABC Parms{};
 
@@ -77,10 +71,8 @@ void Uw_Simple_Stat_tooltip_bpw_C::OnLoaded_FCE8185C4D215A2DC53DF99741F5CABC(cla
 
 class FText Uw_Simple_Stat_tooltip_bpw_C::GetText_Value()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Simple_Stat_tooltip_bpw_C", "GetText_Value");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetText_Value", FnName));
 
 	Params::w_Simple_Stat_tooltip_bpw_C_GetText_Value Parms{};
 

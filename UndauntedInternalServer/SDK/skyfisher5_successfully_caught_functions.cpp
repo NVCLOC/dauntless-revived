@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uskyfisher5_successfully_caught_C::ExecuteUbergraph_skyfisher5_successfully_caught(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher5_successfully_caught_C", "ExecuteUbergraph_skyfisher5_successfully_caught");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfisher5_successfully_caught_C", "ExecuteUbergraph_skyfisher5_successfully_caught", FuncInfo);
 
 	Params::skyfisher5_successfully_caught_C_ExecuteUbergraph_skyfisher5_successfully_caught Parms{};
 
@@ -43,10 +41,8 @@ void Uskyfisher5_successfully_caught_C::ExecuteUbergraph_skyfisher5_successfully
 
 void Uskyfisher5_successfully_caught_C::BP_OnUpdate(const struct FUpdateParams& UpdateParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher5_successfully_caught_C", "BP_OnUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnUpdate", FnName));
 
 	Params::skyfisher5_successfully_caught_C_BP_OnUpdate Parms{};
 
@@ -63,10 +59,8 @@ void Uskyfisher5_successfully_caught_C::BP_OnUpdate(const struct FUpdateParams& 
 
 void Uskyfisher5_successfully_caught_C::BP_OnExit(const struct FOnExitParams& ExitParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher5_successfully_caught_C", "BP_OnExit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnExit", FnName));
 
 	Params::skyfisher5_successfully_caught_C_BP_OnExit Parms{};
 
@@ -84,10 +78,8 @@ void Uskyfisher5_successfully_caught_C::BP_OnExit(const struct FOnExitParams& Ex
 
 void Uskyfisher5_successfully_caught_C::OnBlendOut(class UAnimMontage* Montage, bool bInterrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher5_successfully_caught_C", "OnBlendOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBlendOut", FnName));
 
 	Params::skyfisher5_successfully_caught_C_OnBlendOut Parms{};
 
@@ -105,10 +97,8 @@ void Uskyfisher5_successfully_caught_C::OnBlendOut(class UAnimMontage* Montage, 
 
 void Uskyfisher5_successfully_caught_C::BP_OnEnter(const struct FOnEnterParams& EnterParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher5_successfully_caught_C", "BP_OnEnter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEnter", FnName));
 
 	Params::skyfisher5_successfully_caught_C_BP_OnEnter Parms{};
 
@@ -126,10 +116,8 @@ void Uskyfisher5_successfully_caught_C::BP_OnEnter(const struct FOnEnterParams& 
 
 class UArchonActivityStateNode* Uskyfisher5_successfully_caught_C::BP_EvaluateTransitionToDestStates(const struct FOnTransitionParams& TransitionParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher5_successfully_caught_C", "BP_EvaluateTransitionToDestStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_EvaluateTransitionToDestStates", FnName));
 
 	Params::skyfisher5_successfully_caught_C_BP_EvaluateTransitionToDestStates Parms{};
 
@@ -146,10 +134,8 @@ class UArchonActivityStateNode* Uskyfisher5_successfully_caught_C::BP_EvaluateTr
 
 void Uskyfisher5_successfully_caught_C::AttachTargetSkyfishModelToPlayerHand()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher5_successfully_caught_C", "AttachTargetSkyfishModelToPlayerHand");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AttachTargetSkyfishModelToPlayerHand", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

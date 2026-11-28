@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubpw_hud_dodge_escape_status_C::ExecuteUbergraph_bpw_hud_dodge_escape_status(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_dodge_escape_status_C", "ExecuteUbergraph_bpw_hud_dodge_escape_status");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bpw_hud_dodge_escape_status_C", "ExecuteUbergraph_bpw_hud_dodge_escape_status", FuncInfo);
 
 	Params::bpw_hud_dodge_escape_status_C_ExecuteUbergraph_bpw_hud_dodge_escape_status Parms{};
 
@@ -41,10 +39,8 @@ void Ubpw_hud_dodge_escape_status_C::ExecuteUbergraph_bpw_hud_dodge_escape_statu
 
 void Ubpw_hud_dodge_escape_status_C::Close()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_dodge_escape_status_C", "Close");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Ubpw_hud_dodge_escape_status_C::Close()
 
 void Ubpw_hud_dodge_escape_status_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_dodge_escape_status_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::bpw_hud_dodge_escape_status_C_Tick Parms{};
 
@@ -79,10 +73,8 @@ void Ubpw_hud_dodge_escape_status_C::Tick(const struct FGeometry& MyGeometry, fl
 
 void Ubpw_hud_dodge_escape_status_C::InputSwitch(bool UsingGamepad_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_dodge_escape_status_C", "InputSwitch");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwitch", FnName));
 
 	Params::bpw_hud_dodge_escape_status_C_InputSwitch Parms{};
 
@@ -97,10 +89,8 @@ void Ubpw_hud_dodge_escape_status_C::InputSwitch(bool UsingGamepad_0)
 
 void Ubpw_hud_dodge_escape_status_C::UpdateText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_dodge_escape_status_C", "UpdateText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Ubpw_hud_dodge_escape_status_C::UpdateText()
 
 void Ubpw_hud_dodge_escape_status_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_dodge_escape_status_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -129,10 +117,8 @@ void Ubpw_hud_dodge_escape_status_C::Construct()
 
 struct FEventReply Ubpw_hud_dodge_escape_status_C::OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_hud_dodge_escape_status_C", "OnKeyUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyUp", FnName));
 
 	Params::bpw_hud_dodge_escape_status_C_OnKeyUp Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uammo_bpc_C::ExecuteUbergraph_ammo_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "ExecuteUbergraph_ammo_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ammo_bpc_C", "ExecuteUbergraph_ammo_bpc", FuncInfo);
 
 	Params::ammo_bpc_C_ExecuteUbergraph_ammo_bpc Parms{};
 
@@ -44,10 +42,8 @@ void Uammo_bpc_C::ExecuteUbergraph_ammo_bpc(int32 EntryPoint)
 
 void Uammo_bpc_C::ClampMeterScaleOnAmmoChanged(int32 OldAmmoCount, int32 NewAmmoCount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "ClampMeterScaleOnAmmoChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClampMeterScaleOnAmmoChanged", FnName));
 
 	Params::ammo_bpc_C_ClampMeterScaleOnAmmoChanged Parms{};
 
@@ -63,10 +59,8 @@ void Uammo_bpc_C::ClampMeterScaleOnAmmoChanged(int32 OldAmmoCount, int32 NewAmmo
 
 void Uammo_bpc_C::Internal_RegenAmmoEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "Internal_RegenAmmoEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_RegenAmmoEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uammo_bpc_C::Internal_RegenAmmoEvent()
 
 void Uammo_bpc_C::AuthCheatToggleInfiniteAmmo()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "AuthCheatToggleInfiniteAmmo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthCheatToggleInfiniteAmmo", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,10 +85,8 @@ void Uammo_bpc_C::AuthCheatToggleInfiniteAmmo()
 
 void Uammo_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::ammo_bpc_C_ReceiveTick Parms{};
 
@@ -111,10 +101,8 @@ void Uammo_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uammo_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +115,8 @@ void Uammo_bpc_C::ReceiveBeginPlay()
 
 void Uammo_bpc_C::IsAmmoDepleted(bool* OutOfAmmo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "IsAmmoDepleted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsAmmoDepleted", FnName));
 
 	Params::ammo_bpc_C_IsAmmoDepleted Parms{};
 
@@ -148,10 +134,8 @@ void Uammo_bpc_C::IsAmmoDepleted(bool* OutOfAmmo)
 
 void Uammo_bpc_C::AuthSetCurrentMeterScale(float Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "AuthSetCurrentMeterScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetCurrentMeterScale", FnName));
 
 	Params::ammo_bpc_C_AuthSetCurrentMeterScale Parms{};
 
@@ -166,10 +150,8 @@ void Uammo_bpc_C::AuthSetCurrentMeterScale(float Scale)
 
 void Uammo_bpc_C::OnRep_AmmoMeterScale()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "OnRep_AmmoMeterScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_AmmoMeterScale", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -182,10 +164,8 @@ void Uammo_bpc_C::OnRep_AmmoMeterScale()
 
 void Uammo_bpc_C::GetCurrentAmmoScale(float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "GetCurrentAmmoScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentAmmoScale", FnName));
 
 	Params::ammo_bpc_C_GetCurrentAmmoScale Parms{};
 
@@ -204,10 +184,8 @@ void Uammo_bpc_C::GetCurrentAmmoScale(float* Scale)
 
 void Uammo_bpc_C::AuthReloadWeaponWithAmmoScale(float AmmoScale, bool OverrideExistingAmmoScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "AuthReloadWeaponWithAmmoScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthReloadWeaponWithAmmoScale", FnName));
 
 	Params::ammo_bpc_C_AuthReloadWeaponWithAmmoScale Parms{};
 
@@ -226,10 +204,8 @@ void Uammo_bpc_C::AuthReloadWeaponWithAmmoScale(float AmmoScale, bool OverrideEx
 
 void Uammo_bpc_C::AuthSetAmmoIndexMeterScale(float Scale, int32 AmmoIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "AuthSetAmmoIndexMeterScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetAmmoIndexMeterScale", FnName));
 
 	Params::ammo_bpc_C_AuthSetAmmoIndexMeterScale Parms{};
 
@@ -245,10 +221,8 @@ void Uammo_bpc_C::AuthSetAmmoIndexMeterScale(float Scale, int32 AmmoIndex)
 
 void Uammo_bpc_C::DebugOutputAmmoScale()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "DebugOutputAmmoScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugOutputAmmoScale", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -259,10 +233,8 @@ void Uammo_bpc_C::DebugOutputAmmoScale()
 
 void Uammo_bpc_C::ClampMeterScaleToAmmo()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "ClampMeterScaleToAmmo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClampMeterScaleToAmmo", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -276,10 +248,8 @@ void Uammo_bpc_C::ClampMeterScaleToAmmo()
 
 void Uammo_bpc_C::GetAmmoIndexScale(int32 AmmoIndex, float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "GetAmmoIndexScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAmmoIndexScale", FnName));
 
 	Params::ammo_bpc_C_GetAmmoIndexScale Parms{};
 
@@ -300,10 +270,8 @@ void Uammo_bpc_C::GetAmmoIndexScale(int32 AmmoIndex, float* Scale)
 
 void Uammo_bpc_C::AuthReloadNumAmmo(int32 AmmoToReload, float AmmoWeaponScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "AuthReloadNumAmmo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthReloadNumAmmo", FnName));
 
 	Params::ammo_bpc_C_AuthReloadNumAmmo Parms{};
 
@@ -321,10 +289,8 @@ void Uammo_bpc_C::AuthReloadNumAmmo(int32 AmmoToReload, float AmmoWeaponScale)
 
 void Uammo_bpc_C::SetNewMaxAmmo(int32 newMax)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "SetNewMaxAmmo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNewMaxAmmo", FnName));
 
 	Params::ammo_bpc_C_SetNewMaxAmmo Parms{};
 
@@ -341,10 +307,8 @@ void Uammo_bpc_C::SetNewMaxAmmo(int32 newMax)
 
 void Uammo_bpc_C::GetAverageMeterScale(float* Average)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "GetAverageMeterScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAverageMeterScale", FnName));
 
 	Params::ammo_bpc_C_GetAverageMeterScale Parms{};
 
@@ -362,10 +326,8 @@ void Uammo_bpc_C::GetAverageMeterScale(float* Average)
 
 void Uammo_bpc_C::AuthSetAmmoType(Eammo_type NewAmmoType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "AuthSetAmmoType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetAmmoType", FnName));
 
 	Params::ammo_bpc_C_AuthSetAmmoType Parms{};
 
@@ -382,10 +344,8 @@ void Uammo_bpc_C::AuthSetAmmoType(Eammo_type NewAmmoType)
 
 void Uammo_bpc_C::GetCurrentAmmoType(Eammo_type* AmmoType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ammo_bpc_C", "GetCurrentAmmoType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentAmmoType", FnName));
 
 	Params::ammo_bpc_C_GetCurrentAmmoType Parms{};
 

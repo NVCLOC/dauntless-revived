@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_toggle_C::ExecuteUbergraph_w_options_toggle(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_toggle_C", "ExecuteUbergraph_w_options_toggle");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_toggle_C", "ExecuteUbergraph_w_options_toggle", FuncInfo);
 
 	Params::w_options_toggle_C_ExecuteUbergraph_w_options_toggle Parms{};
 
@@ -41,10 +39,8 @@ void Uw_options_toggle_C::ExecuteUbergraph_w_options_toggle(int32 EntryPoint)
 
 void Uw_options_toggle_C::BndEvt__row_button_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_toggle_C", "BndEvt__row_button_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__row_button_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_options_toggle_C::BndEvt__row_button_K2Node_ComponentBoundEvent_2_OnButt
 
 void Uw_options_toggle_C::BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_toggle_C", "BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_options_toggle_C::BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButt
 
 void Uw_options_toggle_C::BndEvt__CheckboxControl_K2Node_ComponentBoundEvent_1_OnCheckBoxComponentStateChanged__DelegateSignature(bool bIsChecked)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_toggle_C", "BndEvt__CheckboxControl_K2Node_ComponentBoundEvent_1_OnCheckBoxComponentStateChanged__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__CheckboxControl_K2Node_ComponentBoundEvent_1_OnCheckBoxComponentStateChanged__DelegateSignature", FnName));
 
 	Params::w_options_toggle_C_BndEvt__CheckboxControl_K2Node_ComponentBoundEvent_1_OnCheckBoxComponentStateChanged__DelegateSignature Parms{};
 
@@ -91,10 +83,8 @@ void Uw_options_toggle_C::BndEvt__CheckboxControl_K2Node_ComponentBoundEvent_1_O
 
 void Uw_options_toggle_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_toggle_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_options_toggle_C_PreConstruct Parms{};
 
@@ -113,10 +103,8 @@ void Uw_options_toggle_C::PreConstruct(bool IsDesignTime)
 
 struct FEventReply Uw_options_toggle_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_toggle_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_options_toggle_C_OnFocusReceived Parms{};
 

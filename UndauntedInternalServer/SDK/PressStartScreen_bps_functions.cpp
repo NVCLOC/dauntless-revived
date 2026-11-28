@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UPressStartScreen_bps_C::ExecuteUbergraph_PressStartScreen_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartScreen_bps_C", "ExecuteUbergraph_PressStartScreen_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "PressStartScreen_bps_C", "ExecuteUbergraph_PressStartScreen_bps", FuncInfo);
 
 	Params::PressStartScreen_bps_C_ExecuteUbergraph_PressStartScreen_bps Parms{};
 
@@ -43,10 +41,8 @@ void UPressStartScreen_bps_C::ExecuteUbergraph_PressStartScreen_bps(int32 EntryP
 
 void UPressStartScreen_bps_C::SetWelcomeText(const class FText& newText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartScreen_bps_C", "SetWelcomeText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWelcomeText", FnName));
 
 	Params::PressStartScreen_bps_C_SetWelcomeText Parms{};
 
@@ -63,16 +59,56 @@ void UPressStartScreen_bps_C::SetWelcomeText(const class FText& newText)
 
 void UPressStartScreen_bps_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartScreen_bps_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::PressStartScreen_bps_C_PreConstruct Parms{};
 
 	Parms.IsDesignTime = IsDesignTime;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function PressStartScreen_bps.PressStartScreen_bps_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UPressStartScreen_bps_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function PressStartScreen_bps.PressStartScreen_bps_C.GetDefaultFocusedWidget
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UWidget*                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+class UWidget* UPressStartScreen_bps_C::GetDefaultFocusedWidget()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
+
+	Params::PressStartScreen_bps_C_GetDefaultFocusedWidget Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
+}
+
+
+// Function PressStartScreen_bps.PressStartScreen_bps_C.Internal_OnDismissed
+// (BlueprintCallable, BlueprintEvent)
+
+void UPressStartScreen_bps_C::Internal_OnDismissed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnDismissed", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -83,44 +119,14 @@ void UPressStartScreen_bps_C::PreConstruct(bool IsDesignTime)
 
 void UPressStartScreen_bps_C::Internal_OnDismissRequested(int32 UserIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartScreen_bps_C", "Internal_OnDismissRequested");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnDismissRequested", FnName));
 
 	Params::PressStartScreen_bps_C_Internal_OnDismissRequested Parms{};
 
 	Parms.UserIndex = UserIndex;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function PressStartScreen_bps.PressStartScreen_bps_C.Internal_OnDismissed
-// (BlueprintCallable, BlueprintEvent)
-
-void UPressStartScreen_bps_C::Internal_OnDismissed()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartScreen_bps_C", "Internal_OnDismissed");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function PressStartScreen_bps.PressStartScreen_bps_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UPressStartScreen_bps_C::Construct()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartScreen_bps_C", "Construct");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -133,35 +139,13 @@ void UPressStartScreen_bps_C::Construct()
 
 struct FEventReply UPressStartScreen_bps_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartScreen_bps_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::PressStartScreen_bps_C_OnFocusReceived Parms{};
 
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InFocusEvent = std::move(InFocusEvent);
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
-}
-
-
-// Function PressStartScreen_bps.PressStartScreen_bps_C.GetDefaultFocusedWidget
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UWidget*                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-class UWidget* UPressStartScreen_bps_C::GetDefaultFocusedWidget()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartScreen_bps_C", "GetDefaultFocusedWidget");
-
-	Params::PressStartScreen_bps_C_GetDefaultFocusedWidget Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 

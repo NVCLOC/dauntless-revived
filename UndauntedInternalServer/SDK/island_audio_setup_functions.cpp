@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uisland_audio_setup_C::ExecuteUbergraph_island_audio_setup(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_audio_setup_C", "ExecuteUbergraph_island_audio_setup");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "island_audio_setup_C", "ExecuteUbergraph_island_audio_setup", FuncInfo);
 
 	Params::island_audio_setup_C_ExecuteUbergraph_island_audio_setup Parms{};
 
@@ -41,10 +39,8 @@ void Uisland_audio_setup_C::ExecuteUbergraph_island_audio_setup(int32 EntryPoint
 
 void Uisland_audio_setup_C::OnSharkcatsWaveStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_audio_setup_C", "OnSharkcatsWaveStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSharkcatsWaveStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uisland_audio_setup_C::OnSharkcatsWaveStart()
 
 void Uisland_audio_setup_C::OnBunnyHerdingWaveStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_audio_setup_C", "OnBunnyHerdingWaveStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBunnyHerdingWaveStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,34 +65,12 @@ void Uisland_audio_setup_C::OnBunnyHerdingWaveStart()
 
 void Uisland_audio_setup_C::SetState(EAkResult Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_audio_setup_C", "SetState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetState", FnName));
 
 	Params::island_audio_setup_C_SetState Parms{};
 
 	Parms.Result = Result;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function island_audio_setup.island_audio_setup_C.OnAirshipUpdated
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class AArchonGameState*           GameState                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uisland_audio_setup_C::OnAirshipUpdated(const class AArchonGameState* GameState)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_audio_setup_C", "OnAirshipUpdated");
-
-	Params::island_audio_setup_C_OnAirshipUpdated Parms{};
-
-	Parms.GameState = GameState;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -111,12 +83,28 @@ void Uisland_audio_setup_C::OnAirshipUpdated(const class AArchonGameState* GameS
 
 void Uisland_audio_setup_C::Initialize(class AArchonGameState* GameState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("island_audio_setup_C", "Initialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Initialize", FnName));
 
 	Params::island_audio_setup_C_Initialize Parms{};
+
+	Parms.GameState = GameState;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function island_audio_setup.island_audio_setup_C.OnAirshipUpdated
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class AArchonGameState*           GameState                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uisland_audio_setup_C::OnAirshipUpdated(const class AArchonGameState* GameState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAirshipUpdated", FnName));
+
+	Params::island_audio_setup_C_OnAirshipUpdated Parms{};
 
 	Parms.GameState = GameState;
 

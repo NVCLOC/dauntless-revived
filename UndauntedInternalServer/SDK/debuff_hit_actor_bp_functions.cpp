@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Adebuff_hit_actor_bp_C::ExecuteUbergraph_debuff_hit_actor_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "ExecuteUbergraph_debuff_hit_actor_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "debuff_hit_actor_bp_C", "ExecuteUbergraph_debuff_hit_actor_bp", FuncInfo);
 
 	Params::debuff_hit_actor_bp_C_ExecuteUbergraph_debuff_hit_actor_bp Parms{};
 
@@ -41,10 +39,8 @@ void Adebuff_hit_actor_bp_C::ExecuteUbergraph_debuff_hit_actor_bp(int32 EntryPoi
 
 void Adebuff_hit_actor_bp_C::CleanupFromServer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "CleanupFromServer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CleanupFromServer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Adebuff_hit_actor_bp_C::CleanupFromServer()
 
 void Adebuff_hit_actor_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::debuff_hit_actor_bp_C_ReceiveTick Parms{};
 
@@ -79,10 +73,8 @@ void Adebuff_hit_actor_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Adebuff_hit_actor_bp_C::MultiSpawnHitEvent(const struct FTransform& Location, class UParticleSystem* ParticleSystem, class AActor* DamageCauser)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "MultiSpawnHitEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiSpawnHitEvent", FnName));
 
 	Params::debuff_hit_actor_bp_C_MultiSpawnHitEvent Parms{};
 
@@ -100,17 +92,15 @@ void Adebuff_hit_actor_bp_C::MultiSpawnHitEvent(const struct FTransform& Locatio
 // float                                   DamageReceived                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const class UDamageType*                DamageType                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   Origin                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TArray<struct FHitResult>&        HitInfos                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// const TArray<struct FHitResult>&        HitInfos                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // class AController*                      InstigatedBy                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           DamageCauser                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FArchonExtendedDamageInfo& InExtendedDamageInfo                                   (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 
 void Adebuff_hit_actor_bp_C::ReceiveArchonRadialDamage(float DamageReceived, const class UDamageType* DamageType, const struct FVector& Origin, const TArray<struct FHitResult>& HitInfos, class AController* InstigatedBy, class AActor* DamageCauser, const struct FArchonExtendedDamageInfo& InExtendedDamageInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "ReceiveArchonRadialDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveArchonRadialDamage", FnName));
 
 	Params::debuff_hit_actor_bp_C_ReceiveArchonRadialDamage Parms{};
 
@@ -142,10 +132,8 @@ void Adebuff_hit_actor_bp_C::ReceiveArchonRadialDamage(float DamageReceived, con
 
 void Adebuff_hit_actor_bp_C::ReceivePointDamage(float Damage_0, const class UDamageType* DamageType, const struct FVector& HitLocation, const struct FVector& HitNormal, class UPrimitiveComponent* HitComponent, class FName BoneName, const struct FVector& ShotFromDirection, class AController* InstigatedBy, class AActor* DamageCauser, const struct FHitResult& HitInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "ReceivePointDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivePointDamage", FnName));
 
 	Params::debuff_hit_actor_bp_C_ReceivePointDamage Parms{};
 
@@ -169,10 +157,8 @@ void Adebuff_hit_actor_bp_C::ReceivePointDamage(float Damage_0, const class UDam
 
 void Adebuff_hit_actor_bp_C::MultiDestroy()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "MultiDestroy");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiDestroy", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -183,10 +169,8 @@ void Adebuff_hit_actor_bp_C::MultiDestroy()
 
 void Adebuff_hit_actor_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -199,10 +183,8 @@ void Adebuff_hit_actor_bp_C::ReceiveBeginPlay()
 
 void Adebuff_hit_actor_bp_C::ReduceHealth(float Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "ReduceHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReduceHealth", FnName));
 
 	Params::debuff_hit_actor_bp_C_ReduceHealth Parms{};
 
@@ -220,10 +202,8 @@ void Adebuff_hit_actor_bp_C::ReduceHealth(float Amount)
 
 void Adebuff_hit_actor_bp_C::DoDamage(class AActor* HittingActor, const struct FVector& HitLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "DoDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoDamage", FnName));
 
 	Params::debuff_hit_actor_bp_C_DoDamage Parms{};
 
@@ -239,10 +219,8 @@ void Adebuff_hit_actor_bp_C::DoDamage(class AActor* HittingActor, const struct F
 
 void Adebuff_hit_actor_bp_C::Cleanup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "Cleanup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cleanup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -253,10 +231,8 @@ void Adebuff_hit_actor_bp_C::Cleanup()
 
 void Adebuff_hit_actor_bp_C::ResetHealth()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("debuff_hit_actor_bp_C", "ResetHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetHealth", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

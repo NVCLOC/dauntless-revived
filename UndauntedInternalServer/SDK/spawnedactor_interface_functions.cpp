@@ -20,10 +20,8 @@ SDK_NAMESPACE_START
 
 void Ispawnedactor_interface_C::SpawnedActor_Cleanup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("spawnedactor_interface_C", "SpawnedActor_Cleanup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SpawnedActor_Cleanup", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }

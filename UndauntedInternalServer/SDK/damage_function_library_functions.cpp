@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Udamage_function_library_C::ScaleDamageRow(const struct FDamageTableData& DamageTableData, float ScaleFactor, class UObject* __WorldContext, struct FDamageTableData* ScaledDamageTableData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "ScaleDamageRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "ScaleDamageRow", FuncInfo);
 
 	Params::damage_function_library_C_ScaleDamageRow Parms{};
 
@@ -54,10 +52,8 @@ void Udamage_function_library_C::ScaleDamageRow(const struct FDamageTableData& D
 
 void Udamage_function_library_C::CombineDamageTableRows(struct FDamageTableData& DamageRow1, struct FDamageTableData& DamageRow2, class UObject* __WorldContext, struct FDamageTableData* CombinedDamageTableData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "CombineDamageTableRows");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "CombineDamageTableRows", FuncInfo);
 
 	Params::damage_function_library_C_CombineDamageTableRows Parms{};
 
@@ -86,10 +82,8 @@ void Udamage_function_library_C::CombineDamageTableRows(struct FDamageTableData&
 
 void Udamage_function_library_C::GetMissingHealth(class AActor* Actor, Epercent_health_type PercentHealthType, class UObject* __WorldContext, bool* Succeeded, float* MissingHealth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "GetMissingHealth");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "GetMissingHealth", FuncInfo);
 
 	Params::damage_function_library_C_GetMissingHealth Parms{};
 
@@ -118,10 +112,8 @@ void Udamage_function_library_C::GetMissingHealth(class AActor* Actor, Epercent_
 
 void Udamage_function_library_C::GetPercentHealth(class AActor* Actor, Epercent_health_type PercentHealthType, class UObject* __WorldContext, bool* Succeeded, float* PercentHealth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "GetPercentHealth");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "GetPercentHealth", FuncInfo);
 
 	Params::damage_function_library_C_GetPercentHealth Parms{};
 
@@ -148,10 +140,8 @@ void Udamage_function_library_C::GetPercentHealth(class AActor* Actor, Epercent_
 
 void Udamage_function_library_C::GetWeaponScale(class AArchonCharacter* Character, class UObject* __WorldContext, float* PowerScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "GetWeaponScale");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "GetWeaponScale", FuncInfo);
 
 	Params::damage_function_library_C_GetWeaponScale Parms{};
 
@@ -178,10 +168,8 @@ void Udamage_function_library_C::GetWeaponScale(class AArchonCharacter* Characte
 
 void Udamage_function_library_C::GetDistanceDamageScale(const struct FWeaponPowerTableData& WeaponPowerTable, const struct FVector& Distance, float OverrideMinDist, float OverrideMaxDist, float PercentIncrease, class UObject* __WorldContext, float* DamageScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "GetDistanceDamageScale");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "GetDistanceDamageScale", FuncInfo);
 
 	Params::damage_function_library_C_GetDistanceDamageScale Parms{};
 
@@ -200,18 +188,16 @@ void Udamage_function_library_C::GetDistanceDamageScale(const struct FWeaponPowe
 
 
 // Function damage_function_library.damage_function_library_C.DamageRowToElementsArray
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FDamageTableData&          DamageTableData                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<float>*                          ElementArray                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<float>*                          ElementArray                                           (Parm, OutParm, ZeroConstructor)
 
 void Udamage_function_library_C::DamageRowToElementsArray(const struct FDamageTableData& DamageTableData, class UObject* __WorldContext, TArray<float>* ElementArray)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "DamageRowToElementsArray");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "DamageRowToElementsArray", FuncInfo);
 
 	Params::damage_function_library_C_DamageRowToElementsArray Parms{};
 
@@ -234,10 +220,8 @@ void Udamage_function_library_C::DamageRowToElementsArray(const struct FDamageTa
 
 void Udamage_function_library_C::TagContainerToString(const struct FGameplayTagContainer& TagContainer, class UObject* __WorldContext, class FString* String)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "TagContainerToString");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "TagContainerToString", FuncInfo);
 
 	Params::damage_function_library_C_TagContainerToString Parms{};
 
@@ -260,10 +244,8 @@ void Udamage_function_library_C::TagContainerToString(const struct FGameplayTagC
 
 void Udamage_function_library_C::GetWeightFromDamageTags(const struct FGameplayTagContainer& DamageTags, class UObject* __WorldContext, struct FGameplayTag* Weight)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "GetWeightFromDamageTags");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "GetWeightFromDamageTags", FuncInfo);
 
 	Params::damage_function_library_C_GetWeightFromDamageTags Parms{};
 
@@ -286,10 +268,8 @@ void Udamage_function_library_C::GetWeightFromDamageTags(const struct FGameplayT
 
 void Udamage_function_library_C::OverrideAttackWeight(const struct FGameplayTag& NewAttackWeight, struct FGameplayTagContainer& DamageTags, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "OverrideAttackWeight");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "OverrideAttackWeight", FuncInfo);
 
 	Params::damage_function_library_C_OverrideAttackWeight Parms{};
 
@@ -311,10 +291,8 @@ void Udamage_function_library_C::OverrideAttackWeight(const struct FGameplayTag&
 
 void Udamage_function_library_C::GetAttackWeightTags(class UObject* __WorldContext, struct FGameplayTagContainer* AttackWeights)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "GetAttackWeightTags");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "GetAttackWeightTags", FuncInfo);
 
 	Params::damage_function_library_C_GetAttackWeightTags Parms{};
 
@@ -337,10 +315,8 @@ void Udamage_function_library_C::GetAttackWeightTags(class UObject* __WorldConte
 
 void Udamage_function_library_C::GetDamageScaleWithRangeIfApplicable(class AActor* WeaponOwner, const struct FVector& DistanceBetweenSourceAndHit, class UObject* __WorldContext, float* DamageScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "GetDamageScaleWithRangeIfApplicable");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "GetDamageScaleWithRangeIfApplicable", FuncInfo);
 
 	Params::damage_function_library_C_GetDamageScaleWithRangeIfApplicable Parms{};
 
@@ -364,10 +340,8 @@ void Udamage_function_library_C::GetDamageScaleWithRangeIfApplicable(class AActo
 
 void Udamage_function_library_C::GetDamageableActorTags(class AActor* ActorToTest, class UObject* __WorldContext, struct FGameplayTagContainer* DamageableActorTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "GetDamageableActorTags");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "GetDamageableActorTags", FuncInfo);
 
 	Params::damage_function_library_C_GetDamageableActorTags Parms{};
 
@@ -390,10 +364,8 @@ void Udamage_function_library_C::GetDamageableActorTags(class AActor* ActorToTes
 
 void Udamage_function_library_C::IsCombatActor(class AActor* ActorToTest, class UObject* __WorldContext, bool* IsACombatActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "IsCombatActor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "IsCombatActor", FuncInfo);
 
 	Params::damage_function_library_C_IsCombatActor Parms{};
 
@@ -416,10 +388,8 @@ void Udamage_function_library_C::IsCombatActor(class AActor* ActorToTest, class 
 
 void Udamage_function_library_C::SimpleCombineDamageRow(const struct FDamageTableData& DamageRow, class UObject* __WorldContext, int32* TotalPremitDamage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "SimpleCombineDamageRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "SimpleCombineDamageRow", FuncInfo);
 
 	Params::damage_function_library_C_SimpleCombineDamageRow Parms{};
 
@@ -444,10 +414,8 @@ void Udamage_function_library_C::SimpleCombineDamageRow(const struct FDamageTabl
 
 float Udamage_function_library_C::GetEquipmentPowerForLevel(float Base_Value, float Value_Per_Level, uint8 Item_Level, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "GetEquipmentPowerForLevel");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "GetEquipmentPowerForLevel", FuncInfo);
 
 	Params::damage_function_library_C_GetEquipmentPowerForLevel Parms{};
 
@@ -472,10 +440,8 @@ float Udamage_function_library_C::GetEquipmentPowerForLevel(float Base_Value, fl
 
 void Udamage_function_library_C::GetAmountThisActorCanBeHealed(class AActor* Actor, class UObject* __WorldContext, bool* Succeeded, float* AmountThisActorCanBeHealed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("damage_function_library_C", "GetAmountThisActorCanBeHealed");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "damage_function_library_C", "GetAmountThisActorCanBeHealed", FuncInfo);
 
 	Params::damage_function_library_C_GetAmountThisActorCanBeHealed Parms{};
 

@@ -10,19 +10,19 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_appearance_ancestry_panel_bpw.w_appearance_ancestry_panel_bpw_C
-// 0x0008 (0x03A8 - 0x03A0)
+// 0x0008 (0x03A0 - 0x0398)
 class Uw_appearance_ancestry_panel_bpw_C final : public UAppearanceAncestryPanel
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03A0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0398(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_w_appearance_ancestry_panel_bpw(int32 EntryPoint);

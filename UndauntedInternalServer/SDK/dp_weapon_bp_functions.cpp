@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Adp_weapon_bp_C::ExecuteUbergraph_dp_weapon_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ExecuteUbergraph_dp_weapon_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "dp_weapon_bp_C", "ExecuteUbergraph_dp_weapon_bp", FuncInfo);
 
 	Params::dp_weapon_bp_C_ExecuteUbergraph_dp_weapon_bp Parms{};
 
@@ -41,10 +39,8 @@ void Adp_weapon_bp_C::ExecuteUbergraph_dp_weapon_bp(int32 EntryPoint)
 
 void Adp_weapon_bp_C::ClientTestForOwner()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ClientTestForOwner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientTestForOwner", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Adp_weapon_bp_C::ClientTestForOwner()
 
 void Adp_weapon_bp_C::BeginGameplayUnsheathed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "BeginGameplayUnsheathed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginGameplayUnsheathed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Adp_weapon_bp_C::BeginGameplayUnsheathed()
 
 void Adp_weapon_bp_C::Tear_Down_Normal_Repeaters_Stuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Tear Down Normal Repeaters Stuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tear Down Normal Repeaters Stuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Adp_weapon_bp_C::Tear_Down_Normal_Repeaters_Stuff()
 
 void Adp_weapon_bp_C::Setup_Normal_Repeaters_Stuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Setup Normal Repeaters Stuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Normal Repeaters Stuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Adp_weapon_bp_C::Setup_Normal_Repeaters_Stuff()
 
 void Adp_weapon_bp_C::DeactivateWeaponComponentsInCity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "DeactivateWeaponComponentsInCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateWeaponComponentsInCity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void Adp_weapon_bp_C::DeactivateWeaponComponentsInCity()
 
 void Adp_weapon_bp_C::SetPistolHipAttachState(Edp_weapon_attach_states_enum PistolHipAttachState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "SetPistolHipAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPistolHipAttachState", FnName));
 
 	Params::dp_weapon_bp_C_SetPistolHipAttachState Parms{};
 
@@ -134,10 +120,8 @@ void Adp_weapon_bp_C::SetPistolHipAttachState(Edp_weapon_attach_states_enum Pist
 
 void Adp_weapon_bp_C::SetAttachmentSetting(Edp_weapon_attach_states_enum State, bool OverrideAttachment_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "SetAttachmentSetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAttachmentSetting", FnName));
 
 	Params::dp_weapon_bp_C_SetAttachmentSetting Parms{};
 
@@ -153,10 +137,8 @@ void Adp_weapon_bp_C::SetAttachmentSetting(Edp_weapon_attach_states_enum State, 
 
 void Adp_weapon_bp_C::HandlePartIDChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "HandlePartIDChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePartIDChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +149,8 @@ void Adp_weapon_bp_C::HandlePartIDChanged()
 
 void Adp_weapon_bp_C::Cheat_Charge_Weapon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Cheat Charge Weapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cheat Charge Weapon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -184,10 +164,8 @@ void Adp_weapon_bp_C::Cheat_Charge_Weapon()
 
 void Adp_weapon_bp_C::Multi_WeaponPartAudioStop(class AActor* Actor, class UAkAudioEvent* AkEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Multi_WeaponPartAudioStop");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_WeaponPartAudioStop", FnName));
 
 	Params::dp_weapon_bp_C_Multi_WeaponPartAudioStop Parms{};
 
@@ -206,10 +184,8 @@ void Adp_weapon_bp_C::Multi_WeaponPartAudioStop(class AActor* Actor, class UAkAu
 
 void Adp_weapon_bp_C::Multi_WeaponPartAudioStart(class AActor* Actor, class UAkAudioEvent* AkEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Multi_WeaponPartAudioStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_WeaponPartAudioStart", FnName));
 
 	Params::dp_weapon_bp_C_Multi_WeaponPartAudioStart Parms{};
 
@@ -227,10 +203,8 @@ void Adp_weapon_bp_C::Multi_WeaponPartAudioStart(class AActor* Actor, class UAkA
 
 void Adp_weapon_bp_C::K2_OnEquip(bool bOnPaperdoll)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "K2_OnEquip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEquip", FnName));
 
 	Params::dp_weapon_bp_C_K2_OnEquip Parms{};
 
@@ -243,15 +217,13 @@ void Adp_weapon_bp_C::K2_OnEquip(bool bOnPaperdoll)
 // Function dp_weapon_bp.dp_weapon_bp_C.TriggerWeaponPartAudioEnd
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fweapon_part_audio_struct>&Audio                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fweapon_part_audio_struct>&Audio                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    Replicate                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Adp_weapon_bp_C::TriggerWeaponPartAudioEnd(const TArray<struct Fweapon_part_audio_struct>& Audio, bool Replicate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "TriggerWeaponPartAudioEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerWeaponPartAudioEnd", FnName));
 
 	Params::dp_weapon_bp_C_TriggerWeaponPartAudioEnd Parms{};
 
@@ -265,15 +237,13 @@ void Adp_weapon_bp_C::TriggerWeaponPartAudioEnd(const TArray<struct Fweapon_part
 // Function dp_weapon_bp.dp_weapon_bp_C.TriggerWeaponPartAudioStart
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fweapon_part_audio_struct>&Audio                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fweapon_part_audio_struct>&Audio                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    Replicate                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Adp_weapon_bp_C::TriggerWeaponPartAudioStart(const TArray<struct Fweapon_part_audio_struct>& Audio, bool Replicate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "TriggerWeaponPartAudioStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerWeaponPartAudioStart", FnName));
 
 	Params::dp_weapon_bp_C_TriggerWeaponPartAudioStart Parms{};
 
@@ -287,15 +257,13 @@ void Adp_weapon_bp_C::TriggerWeaponPartAudioStart(const TArray<struct Fweapon_pa
 // Function dp_weapon_bp.dp_weapon_bp_C.TriggerWeaponPartFX
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fweapon_part_emitter_struct>&Fx                                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fweapon_part_emitter_struct>&Fx                                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    Replicate                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Adp_weapon_bp_C::TriggerWeaponPartFX(const TArray<struct Fweapon_part_emitter_struct>& Fx, bool Replicate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "TriggerWeaponPartFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerWeaponPartFX", FnName));
 
 	Params::dp_weapon_bp_C_TriggerWeaponPartFX Parms{};
 
@@ -314,10 +282,8 @@ void Adp_weapon_bp_C::TriggerWeaponPartFX(const TArray<struct Fweapon_part_emitt
 
 void Adp_weapon_bp_C::Multi_PlayFX(const struct Femitter_options_struct& emitter_options_struct, class USceneComponent* AttachToComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Multi_PlayFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_PlayFX", FnName));
 
 	Params::dp_weapon_bp_C_Multi_PlayFX Parms{};
 
@@ -338,10 +304,8 @@ void Adp_weapon_bp_C::Multi_PlayFX(const struct Femitter_options_struct& emitter
 
 void Adp_weapon_bp_C::DamageAudio(const struct FGameplayTagContainer& Tags_0, float Damage, class UPrimitiveComponent* CompenentHit, class AActor* ActorHit)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "DamageAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DamageAudio", FnName));
 
 	Params::dp_weapon_bp_C_DamageAudio Parms{};
 
@@ -363,10 +327,8 @@ void Adp_weapon_bp_C::DamageAudio(const struct FGameplayTagContainer& Tags_0, fl
 
 void Adp_weapon_bp_C::OnReload(class FName InputActionName, const struct FKeyEvent& KeyEvent, EInputEvent Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnReload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReload", FnName));
 
 	Params::dp_weapon_bp_C_OnReload Parms{};
 
@@ -386,10 +348,8 @@ void Adp_weapon_bp_C::OnReload(class FName InputActionName, const struct FKeyEve
 
 void Adp_weapon_bp_C::GameplayCue_Combat_OnDamageGiven(EGameplayCueEvent EventType, const struct FGameplayCueParameters& Parameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GameplayCue.Combat.OnDamageGiven");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameplayCue.Combat.OnDamageGiven", FnName));
 
 	Params::dp_weapon_bp_C_GameplayCue_Combat_OnDamageGiven Parms{};
 
@@ -405,10 +365,8 @@ void Adp_weapon_bp_C::GameplayCue_Combat_OnDamageGiven(EGameplayCueEvent EventTy
 
 void Adp_weapon_bp_C::Reload()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Reload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Reload", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -419,10 +377,8 @@ void Adp_weapon_bp_C::Reload()
 
 void Adp_weapon_bp_C::EndReloadWindow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "EndReloadWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndReloadWindow", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -436,10 +392,8 @@ void Adp_weapon_bp_C::EndReloadWindow()
 
 void Adp_weapon_bp_C::StartReloadWindow(bool ForceEmpoweredReload_IfApplicable_, bool ShowToBehemothVFXIfEmpowered)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "StartReloadWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartReloadWindow", FnName));
 
 	Params::dp_weapon_bp_C_StartReloadWindow Parms{};
 
@@ -455,10 +409,8 @@ void Adp_weapon_bp_C::StartReloadWindow(bool ForceEmpoweredReload_IfApplicable_,
 
 void Adp_weapon_bp_C::OnComboEnded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnComboEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboEnded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -471,10 +423,8 @@ void Adp_weapon_bp_C::OnComboEnded()
 
 void Adp_weapon_bp_C::OnComboNextMove(const struct FWeaponComboData& WeaponComboData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnComboNextMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboNextMove", FnName));
 
 	Params::dp_weapon_bp_C_OnComboNextMove Parms{};
 
@@ -492,10 +442,8 @@ void Adp_weapon_bp_C::OnComboNextMove(const struct FWeaponComboData& WeaponCombo
 
 void Adp_weapon_bp_C::OnWasRevived_Event_0(class AActor* Reviver, class AActor* ActorWhoWasRevived)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnWasRevived_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWasRevived_Event_0", FnName));
 
 	Params::dp_weapon_bp_C_OnWasRevived_Event_0 Parms{};
 
@@ -513,10 +461,8 @@ void Adp_weapon_bp_C::OnWasRevived_Event_0(class AActor* Reviver, class AActor* 
 
 void Adp_weapon_bp_C::Server_SetAttachState(Edp_weapon_attach_states_enum PistolsHipAttachState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Server_SetAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_SetAttachState", FnName));
 
 	Params::dp_weapon_bp_C_Server_SetAttachState Parms{};
 
@@ -531,10 +477,8 @@ void Adp_weapon_bp_C::Server_SetAttachState(Edp_weapon_attach_states_enum Pistol
 
 void Adp_weapon_bp_C::UpdateEmpoweredReload()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "UpdateEmpoweredReload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateEmpoweredReload", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -545,10 +489,8 @@ void Adp_weapon_bp_C::UpdateEmpoweredReload()
 
 void Adp_weapon_bp_C::Multi_SpawnReloadFX_Far()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Multi_SpawnReloadFX_Far");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_SpawnReloadFX_Far", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -559,10 +501,8 @@ void Adp_weapon_bp_C::Multi_SpawnReloadFX_Far()
 
 void Adp_weapon_bp_C::Local_SpawnReloadFX_Far()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Local_SpawnReloadFX_Far");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Local_SpawnReloadFX_Far", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -576,10 +516,8 @@ void Adp_weapon_bp_C::Local_SpawnReloadFX_Far()
 
 void Adp_weapon_bp_C::OnSheatheStateChanged_Event(EWeaponSheatheState PreviousState, EWeaponSheatheState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnSheatheStateChanged_Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSheatheStateChanged_Event", FnName));
 
 	Params::dp_weapon_bp_C_OnSheatheStateChanged_Event Parms{};
 
@@ -595,10 +533,8 @@ void Adp_weapon_bp_C::OnSheatheStateChanged_Event(EWeaponSheatheState PreviousSt
 
 void Adp_weapon_bp_C::AddReloadBuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "AddReloadBuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddReloadBuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -609,10 +545,8 @@ void Adp_weapon_bp_C::AddReloadBuff()
 
 void Adp_weapon_bp_C::MulticastDisableAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "MulticastDisableAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastDisableAiming", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -623,10 +557,8 @@ void Adp_weapon_bp_C::MulticastDisableAiming()
 
 void Adp_weapon_bp_C::MulticastEnableAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "MulticastEnableAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastEnableAiming", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -637,10 +569,8 @@ void Adp_weapon_bp_C::MulticastEnableAiming()
 
 void Adp_weapon_bp_C::ServerDisableAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ServerDisableAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerDisableAiming", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -651,10 +581,8 @@ void Adp_weapon_bp_C::ServerDisableAiming()
 
 void Adp_weapon_bp_C::ServerEnableAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ServerEnableAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerEnableAiming", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -665,10 +593,8 @@ void Adp_weapon_bp_C::ServerEnableAiming()
 
 void Adp_weapon_bp_C::K2_OnUnEquip()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "K2_OnUnEquip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnUnEquip", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -683,10 +609,8 @@ void Adp_weapon_bp_C::K2_OnUnEquip()
 
 void Adp_weapon_bp_C::OnTertiaryShoot(class FName InputActionName, const struct FKeyEvent& KeyEvent, EInputEvent Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnTertiaryShoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTertiaryShoot", FnName));
 
 	Params::dp_weapon_bp_C_OnTertiaryShoot Parms{};
 
@@ -707,10 +631,8 @@ void Adp_weapon_bp_C::OnTertiaryShoot(class FName InputActionName, const struct 
 
 void Adp_weapon_bp_C::OnSecondaryShoot(class FName InputActionName, const struct FKeyEvent& KeyEvent, EInputEvent Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnSecondaryShoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSecondaryShoot", FnName));
 
 	Params::dp_weapon_bp_C_OnSecondaryShoot Parms{};
 
@@ -731,10 +653,8 @@ void Adp_weapon_bp_C::OnSecondaryShoot(class FName InputActionName, const struct
 
 void Adp_weapon_bp_C::OnPrimaryShoot(class FName InputActionName, const struct FKeyEvent& KeyEvent, EInputEvent Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnPrimaryShoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrimaryShoot", FnName));
 
 	Params::dp_weapon_bp_C_OnPrimaryShoot Parms{};
 
@@ -751,10 +671,8 @@ void Adp_weapon_bp_C::OnPrimaryShoot(class FName InputActionName, const struct F
 
 void Adp_weapon_bp_C::SetupInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "SetupInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -765,10 +683,8 @@ void Adp_weapon_bp_C::SetupInput()
 
 void Adp_weapon_bp_C::CancelShootIdle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "CancelShootIdle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelShootIdle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -782,10 +698,8 @@ void Adp_weapon_bp_C::CancelShootIdle()
 
 void Adp_weapon_bp_C::Local_SpawnReloadFX(bool ShowEmpoweredLineToBehemothVFX, class UPrimitiveComponent* ReloadTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Local_SpawnReloadFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Local_SpawnReloadFX", FnName));
 
 	Params::dp_weapon_bp_C_Local_SpawnReloadFX Parms{};
 
@@ -803,10 +717,8 @@ void Adp_weapon_bp_C::Local_SpawnReloadFX(bool ShowEmpoweredLineToBehemothVFX, c
 
 void Adp_weapon_bp_C::Server_Reload(bool Empowered)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Server_Reload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_Reload", FnName));
 
 	Params::dp_weapon_bp_C_Server_Reload Parms{};
 
@@ -824,10 +736,8 @@ void Adp_weapon_bp_C::Server_Reload(bool Empowered)
 
 void Adp_weapon_bp_C::Multi_SpawnReloadFX(bool ShowEmpoweredLineToBehemothVFX, class UPrimitiveComponent* ReloadTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Multi_SpawnReloadFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_SpawnReloadFX", FnName));
 
 	Params::dp_weapon_bp_C_Multi_SpawnReloadFX Parms{};
 
@@ -847,10 +757,8 @@ void Adp_weapon_bp_C::Multi_SpawnReloadFX(bool ShowEmpoweredLineToBehemothVFX, c
 
 void Adp_weapon_bp_C::Local_SpawnMuzzleFX(const struct FVector& HitLocation, const struct FRotator& AimDirection, Edp_weapon_hand_enum GunHand_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Local_SpawnMuzzleFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Local_SpawnMuzzleFX", FnName));
 
 	Params::dp_weapon_bp_C_Local_SpawnMuzzleFX Parms{};
 
@@ -871,10 +779,8 @@ void Adp_weapon_bp_C::Local_SpawnMuzzleFX(const struct FVector& HitLocation, con
 
 void Adp_weapon_bp_C::Multi_SpawnMuzzleFX(const struct FVector& HitLocation, const struct FRotator& RotationVector, Edp_weapon_hand_enum GunHand_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Multi_SpawnMuzzleFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multi_SpawnMuzzleFX", FnName));
 
 	Params::dp_weapon_bp_C_Multi_SpawnMuzzleFX Parms{};
 
@@ -895,10 +801,8 @@ void Adp_weapon_bp_C::Multi_SpawnMuzzleFX(const struct FVector& HitLocation, con
 
 void Adp_weapon_bp_C::OnDodgeEnded(class AArchonCharacter* Character, class UAnimMontage* Montage, bool Interrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnDodgeEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDodgeEnded", FnName));
 
 	Params::dp_weapon_bp_C_OnDodgeEnded Parms{};
 
@@ -917,10 +821,8 @@ void Adp_weapon_bp_C::OnDodgeEnded(class AArchonCharacter* Character, class UAni
 
 void Adp_weapon_bp_C::Shoot(Edp_weapon_hand_enum Gun)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Shoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Shoot", FnName));
 
 	Params::dp_weapon_bp_C_Shoot Parms{};
 
@@ -941,10 +843,8 @@ void Adp_weapon_bp_C::Shoot(Edp_weapon_hand_enum Gun)
 
 void Adp_weapon_bp_C::ServerShoot(class AActor* Hit_Actor, class UPrimitiveComponent* HitComponent, const struct FHitResult& HitResult, const struct FVector& HitLocation, Edp_weapon_hand_enum GunHand_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ServerShoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerShoot", FnName));
 
 	Params::dp_weapon_bp_C_ServerShoot Parms{};
 
@@ -965,10 +865,8 @@ void Adp_weapon_bp_C::ServerShoot(class AActor* Hit_Actor, class UPrimitiveCompo
 
 void Adp_weapon_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::dp_weapon_bp_C_ReceiveTick Parms{};
 
@@ -985,10 +883,8 @@ void Adp_weapon_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Adp_weapon_bp_C::OnDodgeRollBegin(class AArchonCharacter* Character)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnDodgeRollBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDodgeRollBegin", FnName));
 
 	Params::dp_weapon_bp_C_OnDodgeRollBegin Parms{};
 
@@ -1003,10 +899,8 @@ void Adp_weapon_bp_C::OnDodgeRollBegin(class AArchonCharacter* Character)
 
 void Adp_weapon_bp_C::OnStaggerEnd_Event_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnStaggerEnd_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStaggerEnd_Event_0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1017,10 +911,8 @@ void Adp_weapon_bp_C::OnStaggerEnd_Event_0()
 
 void Adp_weapon_bp_C::OnStaggerBegin_Event_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnStaggerBegin_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStaggerBegin_Event_0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1031,10 +923,8 @@ void Adp_weapon_bp_C::OnStaggerBegin_Event_0()
 
 void Adp_weapon_bp_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ReceiveGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1045,10 +935,8 @@ void Adp_weapon_bp_C::ReceiveGameplayStart()
 
 void Adp_weapon_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1063,10 +951,8 @@ void Adp_weapon_bp_C::ReceiveBeginPlay()
 
 void Adp_weapon_bp_C::MeshLoadedCallback(EWeaponPartType part, class USkeletalMesh* Mesh, EWeaponRole WeaponRole)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "MeshLoadedCallback");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MeshLoadedCallback", FnName));
 
 	Params::dp_weapon_bp_C_MeshLoadedCallback Parms{};
 
@@ -1083,10 +969,8 @@ void Adp_weapon_bp_C::MeshLoadedCallback(EWeaponPartType part, class USkeletalMe
 
 void Adp_weapon_bp_C::BP_HandleUnequipForGameplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "BP_HandleUnequipForGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_HandleUnequipForGameplay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1097,10 +981,8 @@ void Adp_weapon_bp_C::BP_HandleUnequipForGameplay()
 
 void Adp_weapon_bp_C::BP_HandleEquipForGameplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "BP_HandleEquipForGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_HandleEquipForGameplay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1113,10 +995,8 @@ void Adp_weapon_bp_C::BP_HandleEquipForGameplay()
 
 void Adp_weapon_bp_C::InitializeHUDWidget(class UUserWidget* Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "InitializeHUDWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeHUDWidget", FnName));
 
 	Params::dp_weapon_bp_C_InitializeHUDWidget Parms{};
 
@@ -1131,10 +1011,8 @@ void Adp_weapon_bp_C::InitializeHUDWidget(class UUserWidget* Widget)
 
 void Adp_weapon_bp_C::UpdateWeaponPartAppearance()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "UpdateWeaponPartAppearance");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWeaponPartAppearance", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1145,10 +1023,8 @@ void Adp_weapon_bp_C::UpdateWeaponPartAppearance()
 
 void Adp_weapon_bp_C::CreateSheatheAttachPoint()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "CreateSheatheAttachPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateSheatheAttachPoint", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1159,10 +1035,8 @@ void Adp_weapon_bp_C::CreateSheatheAttachPoint()
 
 void Adp_weapon_bp_C::ClearEmpoweredBuffOverride()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ClearEmpoweredBuffOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearEmpoweredBuffOverride", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1175,10 +1049,8 @@ void Adp_weapon_bp_C::ClearEmpoweredBuffOverride()
 
 void Adp_weapon_bp_C::OverrideEmpoweredBuff(class UClass* NewEmpoweredBuff)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OverrideEmpoweredBuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverrideEmpoweredBuff", FnName));
 
 	Params::dp_weapon_bp_C_OverrideEmpoweredBuff Parms{};
 
@@ -1195,10 +1067,8 @@ void Adp_weapon_bp_C::OverrideEmpoweredBuff(class UClass* NewEmpoweredBuff)
 
 void Adp_weapon_bp_C::UpdateRateOfFire(float BulletsPerSecond)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "UpdateRateOfFire");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateRateOfFire", FnName));
 
 	Params::dp_weapon_bp_C_UpdateRateOfFire Parms{};
 
@@ -1216,10 +1086,8 @@ void Adp_weapon_bp_C::UpdateRateOfFire(float BulletsPerSecond)
 
 void Adp_weapon_bp_C::ClientRequestShootOverride(const struct FGameplayTag& ShootOverrideTag, float Priority)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ClientRequestShootOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientRequestShootOverride", FnName));
 
 	Params::dp_weapon_bp_C_ClientRequestShootOverride Parms{};
 
@@ -1237,10 +1105,8 @@ void Adp_weapon_bp_C::ClientRequestShootOverride(const struct FGameplayTag& Shoo
 
 void Adp_weapon_bp_C::ClientClearShootOverride(const struct FGameplayTag& ShootOverrideTag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ClientClearShootOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientClearShootOverride", FnName));
 
 	Params::dp_weapon_bp_C_ClientClearShootOverride Parms{};
 
@@ -1257,10 +1123,8 @@ void Adp_weapon_bp_C::ClientClearShootOverride(const struct FGameplayTag& ShootO
 
 void Adp_weapon_bp_C::OnLoaded_16C2104543A3FA89258511B3E2DB7E4A(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnLoaded_16C2104543A3FA89258511B3E2DB7E4A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_16C2104543A3FA89258511B3E2DB7E4A", FnName));
 
 	Params::dp_weapon_bp_C_OnLoaded_16C2104543A3FA89258511B3E2DB7E4A Parms{};
 
@@ -1277,10 +1141,8 @@ void Adp_weapon_bp_C::OnLoaded_16C2104543A3FA89258511B3E2DB7E4A(class UObject* L
 
 void Adp_weapon_bp_C::OnLoaded_34A3D38949D573634679D58229E34977(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnLoaded_34A3D38949D573634679D58229E34977");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_34A3D38949D573634679D58229E34977", FnName));
 
 	Params::dp_weapon_bp_C_OnLoaded_34A3D38949D573634679D58229E34977 Parms{};
 
@@ -1297,10 +1159,8 @@ void Adp_weapon_bp_C::OnLoaded_34A3D38949D573634679D58229E34977(class UObject* L
 
 void Adp_weapon_bp_C::OnLoaded_8D138D614AA4ECD762553ABA05B0974B(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnLoaded_8D138D614AA4ECD762553ABA05B0974B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_8D138D614AA4ECD762553ABA05B0974B", FnName));
 
 	Params::dp_weapon_bp_C_OnLoaded_8D138D614AA4ECD762553ABA05B0974B Parms{};
 
@@ -1317,10 +1177,8 @@ void Adp_weapon_bp_C::OnLoaded_8D138D614AA4ECD762553ABA05B0974B(class UClass* Lo
 
 void Adp_weapon_bp_C::OnLoaded_9F6A59C94C0F1F5CE4FA2F9EC4301F6B(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnLoaded_9F6A59C94C0F1F5CE4FA2F9EC4301F6B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_9F6A59C94C0F1F5CE4FA2F9EC4301F6B", FnName));
 
 	Params::dp_weapon_bp_C_OnLoaded_9F6A59C94C0F1F5CE4FA2F9EC4301F6B Parms{};
 
@@ -1337,10 +1195,8 @@ void Adp_weapon_bp_C::OnLoaded_9F6A59C94C0F1F5CE4FA2F9EC4301F6B(class UObject* L
 
 void Adp_weapon_bp_C::OnLoaded_5D51C5604084EAC83750BFA61242CC91(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnLoaded_5D51C5604084EAC83750BFA61242CC91");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_5D51C5604084EAC83750BFA61242CC91", FnName));
 
 	Params::dp_weapon_bp_C_OnLoaded_5D51C5604084EAC83750BFA61242CC91 Parms{};
 
@@ -1355,10 +1211,8 @@ void Adp_weapon_bp_C::OnLoaded_5D51C5604084EAC83750BFA61242CC91(class UObject* L
 
 void Adp_weapon_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1371,10 +1225,8 @@ void Adp_weapon_bp_C::UserConstructionScript()
 
 void Adp_weapon_bp_C::ClientShoot(Edp_weapon_hand_enum GunHand_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ClientShoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientShoot", FnName));
 
 	Params::dp_weapon_bp_C_ClientShoot Parms{};
 
@@ -1385,14 +1237,12 @@ void Adp_weapon_bp_C::ClientShoot(Edp_weapon_hand_enum GunHand_0)
 
 
 // Function dp_weapon_bp.dp_weapon_bp_C.UpdatePoseableMesh
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Adp_weapon_bp_C::UpdatePoseableMesh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "UpdatePoseableMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePoseableMesh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1409,10 +1259,8 @@ void Adp_weapon_bp_C::UpdatePoseableMesh()
 
 void Adp_weapon_bp_C::ServerValidateShoot(class AActor* HitActor, class UPrimitiveComponent* HitComponent, const struct FHitResult& HitResult, float LastShotTime_0, bool* Valid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ServerValidateShoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerValidateShoot", FnName));
 
 	Params::dp_weapon_bp_C_ServerValidateShoot Parms{};
 
@@ -1433,10 +1281,8 @@ void Adp_weapon_bp_C::ServerValidateShoot(class AActor* HitActor, class UPrimiti
 
 void Adp_weapon_bp_C::ApplyRecoil()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ApplyRecoil");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyRecoil", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1450,10 +1296,8 @@ void Adp_weapon_bp_C::ApplyRecoil()
 
 void Adp_weapon_bp_C::CalculateAnimRateOfFire(class UAnimMontage* ShootMontage, float* AnimRateOfFire)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "CalculateAnimRateOfFire");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateAnimRateOfFire", FnName));
 
 	Params::dp_weapon_bp_C_CalculateAnimRateOfFire Parms{};
 
@@ -1473,10 +1317,8 @@ void Adp_weapon_bp_C::CalculateAnimRateOfFire(class UAnimMontage* ShootMontage, 
 
 void Adp_weapon_bp_C::GetHeldReloadTime(float* Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetHeldReloadTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHeldReloadTime", FnName));
 
 	Params::dp_weapon_bp_C_GetHeldReloadTime Parms{};
 
@@ -1492,10 +1334,8 @@ void Adp_weapon_bp_C::GetHeldReloadTime(float* Time)
 
 void Adp_weapon_bp_C::SetupTickPrequisites()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "SetupTickPrequisites");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupTickPrequisites", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1504,16 +1344,14 @@ void Adp_weapon_bp_C::SetupTickPrequisites()
 // Function dp_weapon_bp.dp_weapon_bp_C.IsCellEquipped?
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// TArray<struct FEquippedCellData>&       EquippedCells                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FEquippedCellData>&       EquippedCells                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // const class FString&                    ItemId_0                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // bool*                                   Return                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Adp_weapon_bp_C::IsCellEquipped_(TArray<struct FEquippedCellData>& EquippedCells, const class FString& ItemId_0, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "IsCellEquipped?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsCellEquipped?", FnName));
 
 	Params::dp_weapon_bp_C_IsCellEquipped_ Parms{};
 
@@ -1530,7 +1368,7 @@ void Adp_weapon_bp_C::IsCellEquipped_(TArray<struct FEquippedCellData>& Equipped
 
 
 // Function dp_weapon_bp.dp_weapon_bp_C.FindCellSlotIndex
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // ECellType                               CellType                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UArchonInventoryItem_CellContainer*InventoryItem                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1538,10 +1376,8 @@ void Adp_weapon_bp_C::IsCellEquipped_(TArray<struct FEquippedCellData>& Equipped
 
 void Adp_weapon_bp_C::FindCellSlotIndex(ECellType CellType, class UArchonInventoryItem_CellContainer* InventoryItem, int32* SlotIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "FindCellSlotIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindCellSlotIndex", FnName));
 
 	Params::dp_weapon_bp_C_FindCellSlotIndex Parms{};
 
@@ -1564,10 +1400,8 @@ void Adp_weapon_bp_C::FindCellSlotIndex(ECellType CellType, class UArchonInvento
 
 bool Adp_weapon_bp_C::LookupPowerTableRow(const class FName& RowName, struct FWeaponPowerTableData* OutPowerTableData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "LookupPowerTableRow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LookupPowerTableRow", FnName));
 
 	Params::dp_weapon_bp_C_LookupPowerTableRow Parms{};
 
@@ -1592,10 +1426,8 @@ bool Adp_weapon_bp_C::LookupPowerTableRow(const class FName& RowName, struct FWe
 
 void Adp_weapon_bp_C::ShootVFX(class AActor* WpnOwner, const struct FVector& TargetPosition, const struct FRotator& AimDirection, bool IsShooterLocal)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ShootVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShootVFX", FnName));
 
 	Params::dp_weapon_bp_C_ShootVFX Parms{};
 
@@ -1619,10 +1451,8 @@ void Adp_weapon_bp_C::ShootVFX(class AActor* WpnOwner, const struct FVector& Tar
 
 void Adp_weapon_bp_C::PlayTracerVFX(EArchonElementType ElementType, const struct FVector& TracerStartPos, const struct FVector& TracerEndPos, const struct FRotator& TracerRotation, bool IsShooterLocal)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "PlayTracerVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayTracerVFX", FnName));
 
 	Params::dp_weapon_bp_C_PlayTracerVFX Parms{};
 
@@ -1646,10 +1476,8 @@ void Adp_weapon_bp_C::PlayTracerVFX(EArchonElementType ElementType, const struct
 
 void Adp_weapon_bp_C::PlayMuzzleVFX(EArchonElementType ElementType, const struct FVector& MuzzlePosition, const struct FRotator& MuzzleRotation, bool IsShooterLocal)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "PlayMuzzleVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayMuzzleVFX", FnName));
 
 	Params::dp_weapon_bp_C_PlayMuzzleVFX Parms{};
 
@@ -1673,10 +1501,8 @@ void Adp_weapon_bp_C::PlayMuzzleVFX(EArchonElementType ElementType, const struct
 
 void Adp_weapon_bp_C::Get_VFXLocation(Edp_weapon_hand_enum Hand, struct FVector* Position, struct FRotator* Rotation, class USkeletalMeshComponent** AttachableComponent, class FString* SocketName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "Get VFXLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get VFXLocation", FnName));
 
 	Params::dp_weapon_bp_C_Get_VFXLocation Parms{};
 
@@ -1699,16 +1525,14 @@ void Adp_weapon_bp_C::Get_VFXLocation(Edp_weapon_hand_enum Hand, struct FVector*
 
 
 // Function dp_weapon_bp.dp_weapon_bp_C.GetReloadTarget
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UPrimitiveComponent**             Target                                                 (Parm, OutParm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Adp_weapon_bp_C::GetReloadTarget(class UPrimitiveComponent** Target)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetReloadTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetReloadTarget", FnName));
 
 	Params::dp_weapon_bp_C_GetReloadTarget Parms{};
 
@@ -1726,10 +1550,8 @@ void Adp_weapon_bp_C::GetReloadTarget(class UPrimitiveComponent** Target)
 
 void Adp_weapon_bp_C::HasReticle(bool* Param_HasReticle_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "HasReticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasReticle", FnName));
 
 	Params::dp_weapon_bp_C_HasReticle Parms{};
 
@@ -1747,10 +1569,8 @@ void Adp_weapon_bp_C::HasReticle(bool* Param_HasReticle_0)
 
 void Adp_weapon_bp_C::IsReticleVisible(bool* IsVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "IsReticleVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsReticleVisible", FnName));
 
 	Params::dp_weapon_bp_C_IsReticleVisible Parms{};
 
@@ -1770,10 +1590,8 @@ void Adp_weapon_bp_C::IsReticleVisible(bool* IsVisible)
 
 void Adp_weapon_bp_C::GetReticleData(bool* ValidHit, Ereticle_type* ReticleType, float* AlphaToApply)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetReticleData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetReticleData", FnName));
 
 	Params::dp_weapon_bp_C_GetReticleData Parms{};
 
@@ -1797,10 +1615,8 @@ void Adp_weapon_bp_C::GetReticleData(bool* ValidHit, Ereticle_type* ReticleType,
 
 void Adp_weapon_bp_C::GetWeaponAimPivotLocation(struct FVector* PIvotLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetWeaponAimPivotLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponAimPivotLocation", FnName));
 
 	Params::dp_weapon_bp_C_GetWeaponAimPivotLocation Parms{};
 
@@ -1818,10 +1634,8 @@ void Adp_weapon_bp_C::GetWeaponAimPivotLocation(struct FVector* PIvotLocation)
 
 void Adp_weapon_bp_C::TryStrafing(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "TryStrafing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryStrafing", FnName));
 
 	Params::dp_weapon_bp_C_TryStrafing Parms{};
 
@@ -1836,14 +1650,12 @@ void Adp_weapon_bp_C::TryStrafing(bool* Success)
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    IsShooterLocal                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<struct FStruct_ElementToParticleSystem>*TracersToUse                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FStruct_ElementToParticleSystem>*TracersToUse                                           (Parm, OutParm, ZeroConstructor)
 
 void Adp_weapon_bp_C::GetTracersForShooter(bool IsShooterLocal, TArray<struct FStruct_ElementToParticleSystem>* TracersToUse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetTracersForShooter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTracersForShooter", FnName));
 
 	Params::dp_weapon_bp_C_GetTracersForShooter Parms{};
 
@@ -1864,10 +1676,8 @@ void Adp_weapon_bp_C::GetTracersForShooter(bool IsShooterLocal, TArray<struct FS
 
 void Adp_weapon_bp_C::PlayGunshotAudio(const struct FVector& Location, bool IsLocalPlayerAudioEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "PlayGunshotAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayGunshotAudio", FnName));
 
 	Params::dp_weapon_bp_C_PlayGunshotAudio Parms{};
 
@@ -1885,10 +1695,8 @@ void Adp_weapon_bp_C::PlayGunshotAudio(const struct FVector& Location, bool IsLo
 
 void Adp_weapon_bp_C::SetIsLocalAudio(bool* IsLocalPlayerAudioEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "SetIsLocalAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsLocalAudio", FnName));
 
 	Params::dp_weapon_bp_C_SetIsLocalAudio Parms{};
 
@@ -1906,10 +1714,8 @@ void Adp_weapon_bp_C::SetIsLocalAudio(bool* IsLocalPlayerAudioEnabled)
 
 void Adp_weapon_bp_C::StartXCooldown(float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "StartXCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartXCooldown", FnName));
 
 	Params::dp_weapon_bp_C_StartXCooldown Parms{};
 
@@ -1926,10 +1732,8 @@ void Adp_weapon_bp_C::StartXCooldown(float Duration)
 
 void Adp_weapon_bp_C::StartYCooldown(float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "StartYCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartYCooldown", FnName));
 
 	Params::dp_weapon_bp_C_StartYCooldown Parms{};
 
@@ -1942,14 +1746,12 @@ void Adp_weapon_bp_C::StartYCooldown(float Duration)
 // Function dp_weapon_bp.dp_weapon_bp_C.InputsToIgnore
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>&                    Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class FName>&                    Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Adp_weapon_bp_C::InputsToIgnore(TArray<class FName>& Array)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "InputsToIgnore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputsToIgnore", FnName));
 
 	Params::dp_weapon_bp_C_InputsToIgnore Parms{};
 
@@ -1966,10 +1768,8 @@ void Adp_weapon_bp_C::InputsToIgnore(TArray<class FName>& Array)
 
 void Adp_weapon_bp_C::SetWeaponElementalType()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "SetWeaponElementalType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWeaponElementalType", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1983,10 +1783,8 @@ void Adp_weapon_bp_C::SetWeaponElementalType()
 
 void Adp_weapon_bp_C::GetXCooldown(float* Current, float* MaxValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetXCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetXCooldown", FnName));
 
 	Params::dp_weapon_bp_C_GetXCooldown Parms{};
 
@@ -2008,10 +1806,8 @@ void Adp_weapon_bp_C::GetXCooldown(float* Current, float* MaxValue)
 
 void Adp_weapon_bp_C::GetYCooldown(float* Current, float* MaxValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetYCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetYCooldown", FnName));
 
 	Params::dp_weapon_bp_C_GetYCooldown Parms{};
 
@@ -2032,10 +1828,8 @@ void Adp_weapon_bp_C::GetYCooldown(float* Current, float* MaxValue)
 
 void Adp_weapon_bp_C::ReduceXCooldown(float AmountToReduce)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ReduceXCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReduceXCooldown", FnName));
 
 	Params::dp_weapon_bp_C_ReduceXCooldown Parms{};
 
@@ -2052,10 +1846,8 @@ void Adp_weapon_bp_C::ReduceXCooldown(float AmountToReduce)
 
 void Adp_weapon_bp_C::ReduceYCooldown(float AmountToReduce)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "ReduceYCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReduceYCooldown", FnName));
 
 	Params::dp_weapon_bp_C_ReduceYCooldown Parms{};
 
@@ -2070,10 +1862,8 @@ void Adp_weapon_bp_C::ReduceYCooldown(float AmountToReduce)
 
 void Adp_weapon_bp_C::OnRep_PartEqupped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "OnRep_PartEqupped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_PartEqupped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2089,10 +1879,8 @@ void Adp_weapon_bp_C::OnRep_PartEqupped()
 
 void Adp_weapon_bp_C::BehemothBulletImpactAudio(const struct FGameplayTagContainer& Gameplay_Tags, float Damage, class UPrimitiveComponent* Component_Hit, class AActor* Actor_Hit)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "BehemothBulletImpactAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BehemothBulletImpactAudio", FnName));
 
 	Params::dp_weapon_bp_C_BehemothBulletImpactAudio Parms{};
 
@@ -2113,10 +1901,8 @@ void Adp_weapon_bp_C::BehemothBulletImpactAudio(const struct FGameplayTagContain
 
 void Adp_weapon_bp_C::PlayBulletImpactDebrisAudio(const struct FVector& LTrace_End, class FName SurfaceName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "PlayBulletImpactDebrisAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayBulletImpactDebrisAudio", FnName));
 
 	Params::dp_weapon_bp_C_PlayBulletImpactDebrisAudio Parms{};
 
@@ -2132,10 +1918,8 @@ void Adp_weapon_bp_C::PlayBulletImpactDebrisAudio(const struct FVector& LTrace_E
 
 void Adp_weapon_bp_C::SetAudioElementClient()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "SetAudioElementClient");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAudioElementClient", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2156,10 +1940,8 @@ void Adp_weapon_bp_C::SetAudioElementClient()
 
 void Adp_weapon_bp_C::CustomModifyDamageEventData(const struct FDamageEventData& DamageEventData, class AActor* DamagedActor, const struct FGameplayTagContainer& DamageTags, bool HasHitResult, const struct FHitResult& HitResult, bool* ModifiedDamageEventData, struct FDamageEventData* OverriddenDamageEventData, bool* ShouldOverrideDamageTags, struct FGameplayTagContainer* OverriddenDamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "CustomModifyDamageEventData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomModifyDamageEventData", FnName));
 
 	Params::dp_weapon_bp_C_CustomModifyDamageEventData Parms{};
 
@@ -2193,10 +1975,8 @@ void Adp_weapon_bp_C::CustomModifyDamageEventData(const struct FDamageEventData&
 
 void Adp_weapon_bp_C::GetIndexOfShootingOverride(const struct FGameplayTag& Tag, int32* Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetIndexOfShootingOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIndexOfShootingOverride", FnName));
 
 	Params::dp_weapon_bp_C_GetIndexOfShootingOverride Parms{};
 
@@ -2216,10 +1996,8 @@ void Adp_weapon_bp_C::GetIndexOfShootingOverride(const struct FGameplayTag& Tag,
 
 void Adp_weapon_bp_C::GetCurrentShootingOverride(struct FGameplayTag* ShootingOverrideTag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetCurrentShootingOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentShootingOverride", FnName));
 
 	Params::dp_weapon_bp_C_GetCurrentShootingOverride Parms{};
 
@@ -2237,10 +2015,8 @@ void Adp_weapon_bp_C::GetCurrentShootingOverride(struct FGameplayTag* ShootingOv
 
 void Adp_weapon_bp_C::InsertShootingOverrideInOrder(const struct Fdp_shooting_override_entry& ShootingOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "InsertShootingOverrideInOrder");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InsertShootingOverrideInOrder", FnName));
 
 	Params::dp_weapon_bp_C_InsertShootingOverrideInOrder Parms{};
 
@@ -2251,14 +2027,12 @@ void Adp_weapon_bp_C::InsertShootingOverrideInOrder(const struct Fdp_shooting_ov
 
 
 // Function dp_weapon_bp.dp_weapon_bp_C.AudioLoadBanks
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Adp_weapon_bp_C::AudioLoadBanks()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "AudioLoadBanks");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AudioLoadBanks", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2269,10 +2043,8 @@ void Adp_weapon_bp_C::AudioLoadBanks()
 
 void Adp_weapon_bp_C::AddPartTrackerBuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "AddPartTrackerBuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddPartTrackerBuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2287,10 +2059,8 @@ void Adp_weapon_bp_C::AddPartTrackerBuff()
 
 void Adp_weapon_bp_C::UpdateEmpoweredReloadPositionAndRotation(class USceneComponent* Particle, class FName InSocketName, EWeaponRole WeaponRole)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "UpdateEmpoweredReloadPositionAndRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateEmpoweredReloadPositionAndRotation", FnName));
 
 	Params::dp_weapon_bp_C_UpdateEmpoweredReloadPositionAndRotation Parms{};
 
@@ -2305,14 +2075,12 @@ void Adp_weapon_bp_C::UpdateEmpoweredReloadPositionAndRotation(class USceneCompo
 // Function dp_weapon_bp.dp_weapon_bp_C.GetComboMoveInfo
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fui_comboArray>*          ComboMoves                                             (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fui_comboArray>*          ComboMoves                                             (Parm, OutParm, ZeroConstructor)
 
 void Adp_weapon_bp_C::GetComboMoveInfo(TArray<struct Fui_comboArray>* ComboMoves)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetComboMoveInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetComboMoveInfo", FnName));
 
 	Params::dp_weapon_bp_C_GetComboMoveInfo Parms{};
 
@@ -2324,16 +2092,14 @@ void Adp_weapon_bp_C::GetComboMoveInfo(TArray<struct Fui_comboArray>* ComboMoves
 
 
 // Function dp_weapon_bp.dp_weapon_bp_C.InitializeHUDWidget_Internal
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class Uweapon_dp_bpw_C*                 Widget                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Adp_weapon_bp_C::InitializeHUDWidget_Internal(class Uweapon_dp_bpw_C* Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "InitializeHUDWidget_Internal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeHUDWidget_Internal", FnName));
 
 	Params::dp_weapon_bp_C_InitializeHUDWidget_Internal Parms{};
 
@@ -2352,10 +2118,8 @@ void Adp_weapon_bp_C::InitializeHUDWidget_Internal(class Uweapon_dp_bpw_C* Widge
 
 void Adp_weapon_bp_C::AttachPistolToHip(EWeaponRole WeaponRole, class FName BoneName, const struct FTransform& AttachTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "AttachPistolToHip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AttachPistolToHip", FnName));
 
 	Params::dp_weapon_bp_C_AttachPistolToHip Parms{};
 
@@ -2376,10 +2140,8 @@ void Adp_weapon_bp_C::AttachPistolToHip(EWeaponRole WeaponRole, class FName Bone
 
 void Adp_weapon_bp_C::AttachPistoltoHand(EWeaponRole WeaponRole, class FName BoneToSet, class FName SetToThisBone)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "AttachPistoltoHand");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AttachPistoltoHand", FnName));
 
 	Params::dp_weapon_bp_C_AttachPistoltoHand Parms{};
 
@@ -2399,10 +2161,8 @@ void Adp_weapon_bp_C::AttachPistoltoHand(EWeaponRole WeaponRole, class FName Bon
 
 void Adp_weapon_bp_C::SetupMeshPart(class USkeletalMesh* SkeletalMesh, class USkeletalMeshComponent* PistolPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "SetupMeshPart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupMeshPart", FnName));
 
 	Params::dp_weapon_bp_C_SetupMeshPart Parms{};
 
@@ -2418,10 +2178,8 @@ void Adp_weapon_bp_C::SetupMeshPart(class USkeletalMesh* SkeletalMesh, class USk
 
 void Adp_weapon_bp_C::RemovePartTrackerBuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "RemovePartTrackerBuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemovePartTrackerBuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2434,10 +2192,8 @@ void Adp_weapon_bp_C::RemovePartTrackerBuff()
 
 void Adp_weapon_bp_C::GetRepeaterPartMarkingData(struct Fdp_part_tracker_data_bps* PartMarkingData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetRepeaterPartMarkingData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRepeaterPartMarkingData", FnName));
 
 	Params::dp_weapon_bp_C_GetRepeaterPartMarkingData Parms{};
 
@@ -2455,10 +2211,8 @@ void Adp_weapon_bp_C::GetRepeaterPartMarkingData(struct Fdp_part_tracker_data_bp
 
 void Adp_weapon_bp_C::GetPistolsHipAttachState(Edp_weapon_attach_states_enum* AttachState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetPistolsHipAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPistolsHipAttachState", FnName));
 
 	Params::dp_weapon_bp_C_GetPistolsHipAttachState Parms{};
 
@@ -2476,10 +2230,8 @@ void Adp_weapon_bp_C::GetPistolsHipAttachState(Edp_weapon_attach_states_enum* At
 
 void Adp_weapon_bp_C::GetBarrelMesh(class USceneComponent** BarrelMesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetBarrelMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBarrelMesh", FnName));
 
 	Params::dp_weapon_bp_C_GetBarrelMesh Parms{};
 
@@ -2497,10 +2249,8 @@ void Adp_weapon_bp_C::GetBarrelMesh(class USceneComponent** BarrelMesh)
 
 void Adp_weapon_bp_C::GetDPElementalType(EArchonElementType* Element)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetDPElementalType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDPElementalType", FnName));
 
 	Params::dp_weapon_bp_C_GetDPElementalType Parms{};
 
@@ -2518,10 +2268,8 @@ void Adp_weapon_bp_C::GetDPElementalType(EArchonElementType* Element)
 
 void Adp_weapon_bp_C::GetDefaultAimRequest(struct Fplayer_aim_request* Default_Aim_Request)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetDefaultAimRequest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultAimRequest", FnName));
 
 	Params::dp_weapon_bp_C_GetDefaultAimRequest Parms{};
 
@@ -2540,10 +2288,8 @@ void Adp_weapon_bp_C::GetDefaultAimRequest(struct Fplayer_aim_request* Default_A
 
 bool Adp_weapon_bp_C::CanExecuteComboTransition(const struct FComboInputBuffer& ComboInputBuffer) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "CanExecuteComboTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanExecuteComboTransition", FnName));
 
 	Params::dp_weapon_bp_C_CanExecuteComboTransition Parms{};
 
@@ -2556,16 +2302,14 @@ bool Adp_weapon_bp_C::CanExecuteComboTransition(const struct FComboInputBuffer& 
 
 
 // Function dp_weapon_bp.dp_weapon_bp_C.GetBanksForElementType
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Private, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// TArray<class UAkAudioBank*>*            Banks                                                  (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UAkAudioBank*>*            Banks                                                  (Parm, OutParm, ZeroConstructor)
 
 void Adp_weapon_bp_C::GetBanksForElementType(TArray<class UAkAudioBank*>* Banks) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetBanksForElementType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBanksForElementType", FnName));
 
 	Params::dp_weapon_bp_C_GetBanksForElementType Parms{};
 
@@ -2583,10 +2327,8 @@ void Adp_weapon_bp_C::GetBanksForElementType(TArray<class UAkAudioBank*>* Banks)
 
 void Adp_weapon_bp_C::GetElementalSwitchValue(class FName* SwitchValue) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_weapon_bp_C", "GetElementalSwitchValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetElementalSwitchValue", FnName));
 
 	Params::dp_weapon_bp_C_GetElementalSwitchValue Parms{};
 

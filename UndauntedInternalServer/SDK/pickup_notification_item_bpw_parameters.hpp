@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "Engine_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "SlateCore_structs.hpp"
 #include "UMG_structs.hpp"
@@ -193,21 +193,21 @@ public:
 	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Conv_IntToText_ReturnValue;               // 0x0020(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0038(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0078(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0078(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0088(0x0018)()
 };
 DUMPER7_ASSERTS_pickup_notification_item_bpw_C_GetItemCount;
 
 // Function pickup_notification_item_bpw.pickup_notification_item_bpw_C.GetItemIcon
-// 0x0398 (0x0398 - 0x0000)
+// 0x0388 (0x0388 - 0x0000)
 struct pickup_notification_item_bpw_C_GetItemIcon final
 {
 public:
 	TSoftObjectPtr<class UTexture2D>              Icon;                                              // 0x0000(0x0028)(Parm, OutParm, HasGetValueTypeHash)
 	TSoftObjectPtr<class UTexture2D>              CallFunc_GetHuntPassProgressItemIcon_HuntPassProgressIcon; // 0x0028(0x0028)(HasGetValueTypeHash)
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0058(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0390(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0058(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0380(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_pickup_notification_item_bpw_C_GetItemIcon;
 

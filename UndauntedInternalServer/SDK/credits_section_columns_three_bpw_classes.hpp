@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass credits_section_columns_three_bpw.credits_section_columns_three_bpw_C
-// 0x0000 (0x0380 - 0x0380)
+// 0x0000 (0x0378 - 0x0378)
 class Ucredits_section_columns_three_bpw_C final : public UArchonCreditsSection
 {
 public:

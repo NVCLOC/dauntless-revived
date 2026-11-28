@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "GameplayTags_structs.hpp"
 #include "weight_amount_pair_structs.hpp"
+#include "GameplayTags_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -25,7 +25,7 @@ public:
 	struct FGameplayTagContainer                  TicketCategoryTags_2_F62CDF21482DB080017769B170A5D8E3; // 0x0008(0x0020)(Edit, BlueprintVisible)
 	float                                         TicketRegenFrequency_9_C6340AA049A5FE2A45C50E88C9CA1C15; // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fweight_amount_pair>            TicketRegenAmounts_27_F0EDA6704AE56E25BAE3B7B7B2E6B683; // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fweight_amount_pair>            TicketRegenAmounts_27_F0EDA6704AE56E25BAE3B7B7B2E6B683; // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         MaxTickets_5_1DAE2CD247BBAF71FB11E48A224F8512;     // 0x0040(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CurrentTickets_12_DACE27C84DE76B0669E24D9F68959B0C; // 0x0044(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         INTERNAL_NextTicketTimestamp_18_3BE886854ACA5F838F41F39FB5A2161E; // 0x0048(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

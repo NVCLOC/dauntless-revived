@@ -10,18 +10,18 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass bpw_LowHealthVignette.bpw_LowHealthVignette_C
-// 0x0008 (0x0398 - 0x0390)
+// 0x0008 (0x0390 - 0x0388)
 class Ubpw_LowHealthVignette_C final : public UHUDLowHealthVignetteWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0390(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0388(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_bpw_LowHealthVignette(int32 EntryPoint);

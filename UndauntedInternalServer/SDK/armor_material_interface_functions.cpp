@@ -19,7 +19,7 @@ SDK_NAMESPACE_START
 // Function armor_material_interface.armor_material_interface_C.HideSkinUnderArmor
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>&SkinDynamicMats                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UTexture2D*                       CutMask                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // EArmorType                              ArmourType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Aarmour_part_base_bp_C*           ArmourPart                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -28,10 +28,8 @@ SDK_NAMESPACE_START
 
 void Iarmor_material_interface_C::HideSkinUnderArmor(TArray<class UMaterialInstanceDynamic*>& SkinDynamicMats, class UTexture2D* CutMask, EArmorType ArmourType, class Aarmour_part_base_bp_C* ArmourPart, class USkeletalMesh* SkinMesh, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("armor_material_interface_C", "HideSkinUnderArmor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"HideSkinUnderArmor", FnName));
 
 	Params::armor_material_interface_C_HideSkinUnderArmor Parms{};
 
@@ -57,10 +55,8 @@ void Iarmor_material_interface_C::HideSkinUnderArmor(TArray<class UMaterialInsta
 
 void Iarmor_material_interface_C::ToggleHideCustomFunction(bool Hide)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("armor_material_interface_C", "ToggleHideCustomFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ToggleHideCustomFunction", FnName));
 
 	Params::armor_material_interface_C_ToggleHideCustomFunction Parms{};
 
@@ -77,10 +73,8 @@ void Iarmor_material_interface_C::ToggleHideCustomFunction(bool Hide)
 
 void Iarmor_material_interface_C::SetSkinColourOnArmour(const struct FLinearColor& SkinValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("armor_material_interface_C", "SetSkinColourOnArmour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetSkinColourOnArmour", FnName));
 
 	Params::armor_material_interface_C_SetSkinColourOnArmour Parms{};
 

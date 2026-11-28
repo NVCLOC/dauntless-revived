@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_escalation_relic_buff.w_escalation_relic_buff_C
-// 0x0000 (0x0368 - 0x0368)
+// 0x0000 (0x0360 - 0x0360)
 class Uw_escalation_relic_buff_C final : public UEscalationRelicWidget
 {
 public:

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_appearance_asset_button_bpw_C::ExecuteUbergraph_w_appearance_asset_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_button_bpw_C", "ExecuteUbergraph_w_appearance_asset_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_appearance_asset_button_bpw_C", "ExecuteUbergraph_w_appearance_asset_button_bpw", FuncInfo);
 
 	Params::w_appearance_asset_button_bpw_C_ExecuteUbergraph_w_appearance_asset_button_bpw Parms{};
 
@@ -36,15 +34,13 @@ void Uw_appearance_asset_button_bpw_C::ExecuteUbergraph_w_appearance_asset_butto
 }
 
 
-// Function w_appearance_asset_button_bpw.w_appearance_asset_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature
+// Function w_appearance_asset_button_bpw.w_appearance_asset_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_appearance_asset_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
+void Uw_appearance_asset_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,38 +51,20 @@ void Uw_appearance_asset_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoun
 
 void Uw_appearance_asset_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_appearance_asset_button_bpw.w_appearance_asset_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature
+// Function w_appearance_asset_button_bpw.w_appearance_asset_button_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_appearance_asset_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
+void Uw_appearance_asset_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_appearance_asset_button_bpw.w_appearance_asset_button_bpw_C.OnViewModelUpdate
-// (Event, Protected, BlueprintEvent)
-
-void Uw_appearance_asset_button_bpw_C::OnViewModelUpdate()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_button_bpw_C", "OnViewModelUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,16 +77,26 @@ void Uw_appearance_asset_button_bpw_C::OnViewModelUpdate()
 
 void Uw_appearance_asset_button_bpw_C::OnLoaded_267A00A8405FB467C655939B0ACB2731(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_button_bpw_C", "OnLoaded_267A00A8405FB467C655939B0ACB2731");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B0ACB2731", FnName));
 
 	Params::w_appearance_asset_button_bpw_C_OnLoaded_267A00A8405FB467C655939B0ACB2731 Parms{};
 
 	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_appearance_asset_button_bpw.w_appearance_asset_button_bpw_C.OnViewModelUpdate
+// (Event, Protected, BlueprintEvent)
+
+void Uw_appearance_asset_button_bpw_C::OnViewModelUpdate()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewModelUpdate", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

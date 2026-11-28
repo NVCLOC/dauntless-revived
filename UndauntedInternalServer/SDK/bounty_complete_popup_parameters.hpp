@@ -65,15 +65,6 @@ public:
 };
 DUMPER7_ASSERTS_bounty_complete_popup_C_ActivatePopup;
 
-// Function bounty_complete_popup.bounty_complete_popup_C.OnLoaded_5705A95E451BC849081B2AA498DCCED5
-// 0x0008 (0x0008 - 0x0000)
-struct bounty_complete_popup_C_OnLoaded_5705A95E451BC849081B2AA498DCCED5 final
-{
-public:
-	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_bounty_complete_popup_C_OnLoaded_5705A95E451BC849081B2AA498DCCED5;
-
 // Function bounty_complete_popup.bounty_complete_popup_C.OnLoaded_31223DD849EC70DECC396FBEBAFFC25A
 // 0x0008 (0x0008 - 0x0000)
 struct bounty_complete_popup_C_OnLoaded_31223DD849EC70DECC396FBEBAFFC25A final
@@ -82,6 +73,15 @@ public:
 	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_bounty_complete_popup_C_OnLoaded_31223DD849EC70DECC396FBEBAFFC25A;
+
+// Function bounty_complete_popup.bounty_complete_popup_C.OnLoaded_5705A95E451BC849081B2AA498DCCED5
+// 0x0008 (0x0008 - 0x0000)
+struct bounty_complete_popup_C_OnLoaded_5705A95E451BC849081B2AA498DCCED5 final
+{
+public:
+	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_bounty_complete_popup_C_OnLoaded_5705A95E451BC849081B2AA498DCCED5;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

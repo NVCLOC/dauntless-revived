@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass Hunting_Party_bpw.Hunting_Party_bpw_C
-// 0x0008 (0x0378 - 0x0370)
+// 0x0008 (0x0370 - 0x0368)
 class UHunting_Party_bpw_C final : public UHuntingPartyPlayerWidget
 {
 public:
-	class USizeBox*                               SizeBox;                                           // 0x0370(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class USizeBox*                               SizeBox;                                           // 0x0368(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

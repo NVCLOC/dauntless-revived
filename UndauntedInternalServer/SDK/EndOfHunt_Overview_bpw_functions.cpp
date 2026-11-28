@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UEndOfHunt_Overview_bpw_C::ExecuteUbergraph_EndOfHunt_Overview_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "ExecuteUbergraph_EndOfHunt_Overview_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "EndOfHunt_Overview_bpw_C", "ExecuteUbergraph_EndOfHunt_Overview_bpw", FuncInfo);
 
 	Params::EndOfHunt_Overview_bpw_C_ExecuteUbergraph_EndOfHunt_Overview_bpw Parms{};
 
@@ -41,10 +39,8 @@ void UEndOfHunt_Overview_bpw_C::ExecuteUbergraph_EndOfHunt_Overview_bpw(int32 En
 
 void UEndOfHunt_Overview_bpw_C::OnEscalationStingerScreenContinueToNextScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "OnEscalationStingerScreenContinueToNextScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEscalationStingerScreenContinueToNextScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void UEndOfHunt_Overview_bpw_C::OnEscalationStingerScreenContinueToNextScreen()
 
 void UEndOfHunt_Overview_bpw_C::PlayerInspectResponse(bool Success, const struct FArchonPlayerInspectData& InspectData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "PlayerInspectResponse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerInspectResponse", FnName));
 
 	Params::EndOfHunt_Overview_bpw_C_PlayerInspectResponse Parms{};
 
@@ -77,10 +71,8 @@ void UEndOfHunt_Overview_bpw_C::PlayerInspectResponse(bool Success, const struct
 
 void UEndOfHunt_Overview_bpw_C::Return_To_City()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "Return To City");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Return To City", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -94,10 +86,8 @@ void UEndOfHunt_Overview_bpw_C::Return_To_City()
 
 void UEndOfHunt_Overview_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::EndOfHunt_Overview_bpw_C_Tick Parms{};
 
@@ -113,10 +103,8 @@ void UEndOfHunt_Overview_bpw_C::Tick(const struct FGeometry& MyGeometry, float I
 
 void UEndOfHunt_Overview_bpw_C::ContinueToNextScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "ContinueToNextScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ContinueToNextScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +115,8 @@ void UEndOfHunt_Overview_bpw_C::ContinueToNextScreen()
 
 void UEndOfHunt_Overview_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -143,10 +129,8 @@ void UEndOfHunt_Overview_bpw_C::Construct()
 
 void UEndOfHunt_Overview_bpw_C::OnLoaded_81E6582C44AC44F71B9138A604195D96(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "OnLoaded_81E6582C44AC44F71B9138A604195D96");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_81E6582C44AC44F71B9138A604195D96", FnName));
 
 	Params::EndOfHunt_Overview_bpw_C_OnLoaded_81E6582C44AC44F71B9138A604195D96 Parms{};
 
@@ -163,10 +147,8 @@ void UEndOfHunt_Overview_bpw_C::OnLoaded_81E6582C44AC44F71B9138A604195D96(class 
 
 void UEndOfHunt_Overview_bpw_C::OnLoaded_47C9E2AE40F641779B2704B836E43A6F(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "OnLoaded_47C9E2AE40F641779B2704B836E43A6F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_47C9E2AE40F641779B2704B836E43A6F", FnName));
 
 	Params::EndOfHunt_Overview_bpw_C_OnLoaded_47C9E2AE40F641779B2704B836E43A6F Parms{};
 
@@ -183,10 +165,8 @@ void UEndOfHunt_Overview_bpw_C::OnLoaded_47C9E2AE40F641779B2704B836E43A6F(class 
 
 void UEndOfHunt_Overview_bpw_C::OnLoaded_A234916E4430462C9141BC87F788F670(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "OnLoaded_A234916E4430462C9141BC87F788F670");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A234916E4430462C9141BC87F788F670", FnName));
 
 	Params::EndOfHunt_Overview_bpw_C_OnLoaded_A234916E4430462C9141BC87F788F670 Parms{};
 
@@ -203,10 +183,8 @@ void UEndOfHunt_Overview_bpw_C::OnLoaded_A234916E4430462C9141BC87F788F670(class 
 
 class FText UEndOfHunt_Overview_bpw_C::Get_BehemothNameText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "Get BehemothNameText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get BehemothNameText", FnName));
 
 	Params::EndOfHunt_Overview_bpw_C_Get_BehemothNameText Parms{};
 
@@ -225,10 +203,8 @@ class FText UEndOfHunt_Overview_bpw_C::Get_BehemothNameText()
 
 struct FEventReply UEndOfHunt_Overview_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::EndOfHunt_Overview_bpw_C_OnKeyDown Parms{};
 
@@ -246,10 +222,8 @@ struct FEventReply UEndOfHunt_Overview_bpw_C::OnKeyDown(const struct FGeometry& 
 
 void UEndOfHunt_Overview_bpw_C::Sort_Loot()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "Sort Loot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Sort Loot", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -263,10 +237,8 @@ void UEndOfHunt_Overview_bpw_C::Sort_Loot()
 
 void UEndOfHunt_Overview_bpw_C::SetPlatformIcon(class UWidget* PlatformIconWidget, class AArchonPlayerState* ArchonPlayerState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "SetPlatformIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPlatformIcon", FnName));
 
 	Params::EndOfHunt_Overview_bpw_C_SetPlatformIcon Parms{};
 
@@ -284,10 +256,8 @@ void UEndOfHunt_Overview_bpw_C::SetPlatformIcon(class UWidget* PlatformIconWidge
 
 class UWidget* UEndOfHunt_Overview_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_Overview_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::EndOfHunt_Overview_bpw_C_GetDefaultFocusedWidget Parms{};
 

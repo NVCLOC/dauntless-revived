@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABPGS_Archon_GameState_C::ExecuteUbergraph_BPGS_Archon_GameState(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "ExecuteUbergraph_BPGS_Archon_GameState");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPGS_Archon_GameState_C", "ExecuteUbergraph_BPGS_Archon_GameState", FuncInfo);
 
 	Params::BPGS_Archon_GameState_C_ExecuteUbergraph_BPGS_Archon_GameState Parms{};
 
@@ -43,10 +41,8 @@ void ABPGS_Archon_GameState_C::ExecuteUbergraph_BPGS_Archon_GameState(int32 Entr
 
 void ABPGS_Archon_GameState_C::RemoveSelectedBehemoth(class FName BehemothName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "RemoveSelectedBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveSelectedBehemoth", FnName));
 
 	Params::BPGS_Archon_GameState_C_RemoveSelectedBehemoth Parms{};
 
@@ -63,10 +59,8 @@ void ABPGS_Archon_GameState_C::RemoveSelectedBehemoth(class FName BehemothName)
 
 void ABPGS_Archon_GameState_C::AddSelectedBehemoth(class FName BehemothName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "AddSelectedBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddSelectedBehemoth", FnName));
 
 	Params::BPGS_Archon_GameState_C_AddSelectedBehemoth Parms{};
 
@@ -83,10 +77,8 @@ void ABPGS_Archon_GameState_C::AddSelectedBehemoth(class FName BehemothName)
 
 void ABPGS_Archon_GameState_C::AuthOnNotifcationMessageReceived(const struct Fgamemode_notify_data& GamemodeNotifyData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "AuthOnNotifcationMessageReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthOnNotifcationMessageReceived", FnName));
 
 	Params::BPGS_Archon_GameState_C_AuthOnNotifcationMessageReceived Parms{};
 
@@ -103,10 +95,8 @@ void ABPGS_Archon_GameState_C::AuthOnNotifcationMessageReceived(const struct Fga
 
 void ABPGS_Archon_GameState_C::MulticastGamemodeNotification(const struct Fgamemode_notify_data& GamemodeNotifyData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "MulticastGamemodeNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastGamemodeNotification", FnName));
 
 	Params::BPGS_Archon_GameState_C_MulticastGamemodeNotification Parms{};
 
@@ -123,10 +113,8 @@ void ABPGS_Archon_GameState_C::MulticastGamemodeNotification(const struct Fgamem
 
 void ABPGS_Archon_GameState_C::OnBehemothDestroyed(class AActor* DestroyedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "OnBehemothDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBehemothDestroyed", FnName));
 
 	Params::BPGS_Archon_GameState_C_OnBehemothDestroyed Parms{};
 
@@ -141,10 +129,8 @@ void ABPGS_Archon_GameState_C::OnBehemothDestroyed(class AActor* DestroyedActor)
 
 void ABPGS_Archon_GameState_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -155,10 +141,8 @@ void ABPGS_Archon_GameState_C::ReceiveBeginPlay()
 
 void ABPGS_Archon_GameState_C::AuthUpdateNumPlayers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "AuthUpdateNumPlayers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthUpdateNumPlayers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -171,10 +155,8 @@ void ABPGS_Archon_GameState_C::AuthUpdateNumPlayers()
 
 void ABPGS_Archon_GameState_C::SetCombatTextType(Ecombat_text_type CombatTextType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "SetCombatTextType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCombatTextType", FnName));
 
 	Params::BPGS_Archon_GameState_C_SetCombatTextType Parms{};
 
@@ -191,10 +173,8 @@ void ABPGS_Archon_GameState_C::SetCombatTextType(Ecombat_text_type CombatTextTyp
 
 void ABPGS_Archon_GameState_C::TrackBehemothSpawn(class AArchonBehemoth* NewBehemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "TrackBehemothSpawn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TrackBehemothSpawn", FnName));
 
 	Params::BPGS_Archon_GameState_C_TrackBehemothSpawn Parms{};
 
@@ -209,10 +189,8 @@ void ABPGS_Archon_GameState_C::TrackBehemothSpawn(class AArchonBehemoth* NewBehe
 
 void ABPGS_Archon_GameState_C::PlayersArrivedOnIsland()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "PlayersArrivedOnIsland");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayersArrivedOnIsland", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -225,10 +203,8 @@ void ABPGS_Archon_GameState_C::PlayersArrivedOnIsland()
 
 void ABPGS_Archon_GameState_C::AuthInformMaxDangerActiveState(bool MaxDangerActive_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "AuthInformMaxDangerActiveState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthInformMaxDangerActiveState", FnName));
 
 	Params::BPGS_Archon_GameState_C_AuthInformMaxDangerActiveState Parms{};
 
@@ -245,10 +221,8 @@ void ABPGS_Archon_GameState_C::AuthInformMaxDangerActiveState(bool MaxDangerActi
 
 void ABPGS_Archon_GameState_C::MulticastUpdateDangerTimer(float Time)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "MulticastUpdateDangerTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastUpdateDangerTimer", FnName));
 
 	Params::BPGS_Archon_GameState_C_MulticastUpdateDangerTimer Parms{};
 
@@ -265,10 +239,8 @@ void ABPGS_Archon_GameState_C::MulticastUpdateDangerTimer(float Time)
 
 void ABPGS_Archon_GameState_C::AuthUpdateRemainingTime(float RemainingTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "AuthUpdateRemainingTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthUpdateRemainingTime", FnName));
 
 	Params::BPGS_Archon_GameState_C_AuthUpdateRemainingTime Parms{};
 
@@ -283,10 +255,8 @@ void ABPGS_Archon_GameState_C::AuthUpdateRemainingTime(float RemainingTime)
 
 void ABPGS_Archon_GameState_C::DudEventForTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "DudEventForTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DudEventForTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -299,10 +269,8 @@ void ABPGS_Archon_GameState_C::DudEventForTimer()
 
 void ABPGS_Archon_GameState_C::AuthSetDebugEQSGameplayEnabled(bool Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "AuthSetDebugEQSGameplayEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetDebugEQSGameplayEnabled", FnName));
 
 	Params::BPGS_Archon_GameState_C_AuthSetDebugEQSGameplayEnabled Parms{};
 
@@ -319,10 +287,8 @@ void ABPGS_Archon_GameState_C::AuthSetDebugEQSGameplayEnabled(bool Enabled)
 
 void ABPGS_Archon_GameState_C::AuthPushChatMessage(const class FText& Message)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "AuthPushChatMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthPushChatMessage", FnName));
 
 	Params::BPGS_Archon_GameState_C_AuthPushChatMessage Parms{};
 
@@ -339,10 +305,8 @@ void ABPGS_Archon_GameState_C::AuthPushChatMessage(const class FText& Message)
 
 void ABPGS_Archon_GameState_C::BroadcastChatMessage(const class FText& Text)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "BroadcastChatMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BroadcastChatMessage", FnName));
 
 	Params::BPGS_Archon_GameState_C_BroadcastChatMessage Parms{};
 
@@ -361,10 +325,8 @@ void ABPGS_Archon_GameState_C::BroadcastChatMessage(const class FText& Text)
 
 void ABPGS_Archon_GameState_C::BroadcastDebugTargetting(const struct Fbehemoth_targetting_data& TargettingData, const struct FTransform& SourceTransform, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "BroadcastDebugTargetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BroadcastDebugTargetting", FnName));
 
 	Params::BPGS_Archon_GameState_C_BroadcastDebugTargetting Parms{};
 
@@ -385,10 +347,8 @@ void ABPGS_Archon_GameState_C::BroadcastDebugTargetting(const struct Fbehemoth_t
 
 void ABPGS_Archon_GameState_C::MultiTargetting(const struct Fbehemoth_targetting_data& TargettingData, const struct FTransform& SourceTransform, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "MultiTargetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiTargetting", FnName));
 
 	Params::BPGS_Archon_GameState_C_MultiTargetting Parms{};
 
@@ -412,10 +372,8 @@ void ABPGS_Archon_GameState_C::MultiTargetting(const struct Fbehemoth_targetting
 
 void ABPGS_Archon_GameState_C::MultiSphere(const struct FVector& Center, float Radius, int32 Segments, const struct FLinearColor& LineColor, float Duration, float Thickness)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "MultiSphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiSphere", FnName));
 
 	Params::BPGS_Archon_GameState_C_MultiSphere Parms{};
 
@@ -442,10 +400,8 @@ void ABPGS_Archon_GameState_C::MultiSphere(const struct FVector& Center, float R
 
 void ABPGS_Archon_GameState_C::MultiDebugArrow(const struct FVector& LineStart, const struct FVector& LineEnd, float ArrowSize, const struct FLinearColor& LineColor, float Duration, float Thickness)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "MultiDebugArrow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiDebugArrow", FnName));
 
 	Params::BPGS_Archon_GameState_C_MultiDebugArrow Parms{};
 
@@ -472,10 +428,8 @@ void ABPGS_Archon_GameState_C::MultiDebugArrow(const struct FVector& LineStart, 
 
 void ABPGS_Archon_GameState_C::BroadcastDebugSphere(const struct FVector& Center, float Radius, int32 Segments, const struct FLinearColor& Color, float Duration, float Thickness)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "BroadcastDebugSphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BroadcastDebugSphere", FnName));
 
 	Params::BPGS_Archon_GameState_C_BroadcastDebugSphere Parms{};
 
@@ -502,10 +456,8 @@ void ABPGS_Archon_GameState_C::BroadcastDebugSphere(const struct FVector& Center
 
 void ABPGS_Archon_GameState_C::BroadcastDebugArrow(const struct FVector& Start, const struct FVector& End, float ArrowSize, const struct FLinearColor& Color, float Duration, float Thickness)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "BroadcastDebugArrow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BroadcastDebugArrow", FnName));
 
 	Params::BPGS_Archon_GameState_C_BroadcastDebugArrow Parms{};
 
@@ -528,10 +480,8 @@ void ABPGS_Archon_GameState_C::BroadcastDebugArrow(const struct FVector& Start, 
 
 void ABPGS_Archon_GameState_C::AuthBroadcastSetComponentActive(class UActorComponent* ActorComponent, bool NewActive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "AuthBroadcastSetComponentActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthBroadcastSetComponentActive", FnName));
 
 	Params::BPGS_Archon_GameState_C_AuthBroadcastSetComponentActive Parms{};
 
@@ -550,10 +500,8 @@ void ABPGS_Archon_GameState_C::AuthBroadcastSetComponentActive(class UActorCompo
 
 void ABPGS_Archon_GameState_C::MultiSetComponentActive(class UActorComponent* Component, bool Active)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "MultiSetComponentActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiSetComponentActive", FnName));
 
 	Params::BPGS_Archon_GameState_C_MultiSetComponentActive Parms{};
 
@@ -569,10 +517,8 @@ void ABPGS_Archon_GameState_C::MultiSetComponentActive(class UActorComponent* Co
 
 void ABPGS_Archon_GameState_C::OnRep_BehemothState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "OnRep_BehemothState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_BehemothState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -583,10 +529,8 @@ void ABPGS_Archon_GameState_C::OnRep_BehemothState()
 
 void ABPGS_Archon_GameState_C::OnRep_CurrentMatchState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "OnRep_CurrentMatchState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CurrentMatchState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -597,10 +541,8 @@ void ABPGS_Archon_GameState_C::OnRep_CurrentMatchState()
 
 void ABPGS_Archon_GameState_C::OnRep_MaxDangerActive()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "OnRep_MaxDangerActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_MaxDangerActive", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -611,10 +553,8 @@ void ABPGS_Archon_GameState_C::OnRep_MaxDangerActive()
 
 void ABPGS_Archon_GameState_C::OnRep_DangerSystemEnabled()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "OnRep_DangerSystemEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_DangerSystemEnabled", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -627,10 +567,8 @@ void ABPGS_Archon_GameState_C::OnRep_DangerSystemEnabled()
 
 void ABPGS_Archon_GameState_C::GetMissionTimeRemaining(float* TimeRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "GetMissionTimeRemaining");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMissionTimeRemaining", FnName));
 
 	Params::BPGS_Archon_GameState_C_GetMissionTimeRemaining Parms{};
 
@@ -644,14 +582,12 @@ void ABPGS_Archon_GameState_C::GetMissionTimeRemaining(float* TimeRemaining)
 // Function BPGS_Archon_GameState.BPGS_Archon_GameState_C.GetSpawnedBehemoths
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AArchonBehemoth*>*         SpawnedBehemoths_0                                     (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBehemoth*>*         SpawnedBehemoths_0                                     (Parm, OutParm, ZeroConstructor)
 
 void ABPGS_Archon_GameState_C::GetSpawnedBehemoths(TArray<class AArchonBehemoth*>* SpawnedBehemoths_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "GetSpawnedBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSpawnedBehemoths", FnName));
 
 	Params::BPGS_Archon_GameState_C_GetSpawnedBehemoths Parms{};
 
@@ -669,10 +605,8 @@ void ABPGS_Archon_GameState_C::GetSpawnedBehemoths(TArray<class AArchonBehemoth*
 
 void ABPGS_Archon_GameState_C::GetMusicSystemActor(class AActor** Actor_BP_MusicSystem_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "GetMusicSystemActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMusicSystemActor", FnName));
 
 	Params::BPGS_Archon_GameState_C_GetMusicSystemActor Parms{};
 
@@ -690,10 +624,8 @@ void ABPGS_Archon_GameState_C::GetMusicSystemActor(class AActor** Actor_BP_Music
 
 void ABPGS_Archon_GameState_C::HasGameStarted(bool* GameStarted_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "HasGameStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasGameStarted", FnName));
 
 	Params::BPGS_Archon_GameState_C_HasGameStarted Parms{};
 
@@ -707,14 +639,12 @@ void ABPGS_Archon_GameState_C::HasGameStarted(bool* GameStarted_0)
 // Function BPGS_Archon_GameState.BPGS_Archon_GameState_C.GetTheSelectedBehemoths
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    AllTheSelectedBehemoths                                (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    AllTheSelectedBehemoths                                (Parm, OutParm, ZeroConstructor)
 
 void ABPGS_Archon_GameState_C::GetTheSelectedBehemoths(TArray<class FName>* AllTheSelectedBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "GetTheSelectedBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTheSelectedBehemoths", FnName));
 
 	Params::BPGS_Archon_GameState_C_GetTheSelectedBehemoths Parms{};
 
@@ -732,10 +662,8 @@ void ABPGS_Archon_GameState_C::GetTheSelectedBehemoths(TArray<class FName>* AllT
 
 void ABPGS_Archon_GameState_C::ShouldIgnoreFreebieLootForEarlyBehemoths(bool* IgnoreFreebieLootForEarlyBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "ShouldIgnoreFreebieLootForEarlyBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldIgnoreFreebieLootForEarlyBehemoths", FnName));
 
 	Params::BPGS_Archon_GameState_C_ShouldIgnoreFreebieLootForEarlyBehemoths Parms{};
 
@@ -753,10 +681,8 @@ void ABPGS_Archon_GameState_C::ShouldIgnoreFreebieLootForEarlyBehemoths(bool* Ig
 
 bool ABPGS_Archon_GameState_C::IsCombatTextEnabledNative() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "IsCombatTextEnabledNative");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsCombatTextEnabledNative", FnName));
 
 	Params::BPGS_Archon_GameState_C_IsCombatTextEnabledNative Parms{};
 
@@ -773,10 +699,8 @@ bool ABPGS_Archon_GameState_C::IsCombatTextEnabledNative() const
 
 void ABPGS_Archon_GameState_C::IsCombatTextEnabled(bool* CombatTextEnabled) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "IsCombatTextEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsCombatTextEnabled", FnName));
 
 	Params::BPGS_Archon_GameState_C_IsCombatTextEnabled Parms{};
 
@@ -794,10 +718,8 @@ void ABPGS_Archon_GameState_C::IsCombatTextEnabled(bool* CombatTextEnabled) cons
 
 void ABPGS_Archon_GameState_C::IsDebugEQSGameplayEnabled(bool* DebugEQSGameplayEnabled) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "IsDebugEQSGameplayEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDebugEQSGameplayEnabled", FnName));
 
 	Params::BPGS_Archon_GameState_C_IsDebugEQSGameplayEnabled Parms{};
 
@@ -815,10 +737,8 @@ void ABPGS_Archon_GameState_C::IsDebugEQSGameplayEnabled(bool* DebugEQSGameplayE
 
 void ABPGS_Archon_GameState_C::IsPowerAndResistanceEnabled(bool* PowerAndResistanceEnabled) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "IsPowerAndResistanceEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsPowerAndResistanceEnabled", FnName));
 
 	Params::BPGS_Archon_GameState_C_IsPowerAndResistanceEnabled Parms{};
 
@@ -836,10 +756,8 @@ void ABPGS_Archon_GameState_C::IsPowerAndResistanceEnabled(bool* PowerAndResista
 
 void ABPGS_Archon_GameState_C::GetCombatTextType(Ecombat_text_type* CombatTextType_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "GetCombatTextType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCombatTextType", FnName));
 
 	Params::BPGS_Archon_GameState_C_GetCombatTextType Parms{};
 
@@ -858,10 +776,8 @@ void ABPGS_Archon_GameState_C::GetCombatTextType(Ecombat_text_type* CombatTextTy
 
 void ABPGS_Archon_GameState_C::GetExpectedPlayerCount(int32* ExpectedPlayerCount_0, int32* DebugRawExpectedPlayerCountVariable) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_Archon_GameState_C", "GetExpectedPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetExpectedPlayerCount", FnName));
 
 	Params::BPGS_Archon_GameState_C_GetExpectedPlayerCount Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubpgm_arrival_cinematic_bpc_C::ExecuteUbergraph_bpgm_arrival_cinematic_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpgm_arrival_cinematic_bpc_C", "ExecuteUbergraph_bpgm_arrival_cinematic_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bpgm_arrival_cinematic_bpc_C", "ExecuteUbergraph_bpgm_arrival_cinematic_bpc", FuncInfo);
 
 	Params::bpgm_arrival_cinematic_bpc_C_ExecuteUbergraph_bpgm_arrival_cinematic_bpc Parms{};
 
@@ -36,29 +34,25 @@ void Ubpgm_arrival_cinematic_bpc_C::ExecuteUbergraph_bpgm_arrival_cinematic_bpc(
 }
 
 
-// Function bpgm_arrival_cinematic_bpc.bpgm_arrival_cinematic_bpc_C.PlayArrivalCinematic
-// (BlueprintCallable, BlueprintEvent)
-
-void Ubpgm_arrival_cinematic_bpc_C::PlayArrivalCinematic()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpgm_arrival_cinematic_bpc_C", "PlayArrivalCinematic");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function bpgm_arrival_cinematic_bpc.bpgm_arrival_cinematic_bpc_C.OnServerCineStop
 // (BlueprintCallable, BlueprintEvent)
 
 void Ubpgm_arrival_cinematic_bpc_C::OnServerCineStop()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnServerCineStop", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpgm_arrival_cinematic_bpc_C", "OnServerCineStop");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function bpgm_arrival_cinematic_bpc.bpgm_arrival_cinematic_bpc_C.PlayArrivalCinematic
+// (BlueprintCallable, BlueprintEvent)
+
+void Ubpgm_arrival_cinematic_bpc_C::PlayArrivalCinematic()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayArrivalCinematic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Ubpgm_arrival_cinematic_bpc_C::OnServerCineStop()
 
 void Ubpgm_arrival_cinematic_bpc_C::SpawnCinematicTrigger()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpgm_arrival_cinematic_bpc_C", "SpawnCinematicTrigger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnCinematicTrigger", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

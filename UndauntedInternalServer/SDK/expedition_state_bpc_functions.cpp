@@ -20,10 +20,8 @@ SDK_NAMESPACE_START
 
 void Uexpedition_state_bpc_C::AuthEnableExpedition()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("expedition_state_bpc_C", "AuthEnableExpedition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthEnableExpedition", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

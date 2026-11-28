@@ -654,7 +654,7 @@ void UChromaSDKPluginAnimation2DObject::Unload()
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // EChromaSDKDevice1DEnum                  Device                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<struct FLinearColor>&      Colors                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FLinearColor>&      Colors                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FChromaSDKEffectResult           ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FChromaSDKEffectResult UChromaSDKPluginBPLibrary::ChromaSDKCreateEffectCustom1D(EChromaSDKDevice1DEnum Device, const TArray<struct FLinearColor>& Colors)
@@ -684,7 +684,7 @@ struct FChromaSDKEffectResult UChromaSDKPluginBPLibrary::ChromaSDKCreateEffectCu
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // EChromaSDKDevice2DEnum                  Device                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<struct FChromaSDKColors>&  Colors                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FChromaSDKColors>&  Colors                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FChromaSDKEffectResult           ReturnValue                                            (Parm, OutParm, ReturnParm, NoDestructor, NativeAccessSpecifierPublic)
 
 struct FChromaSDKEffectResult UChromaSDKPluginBPLibrary::ChromaSDKCreateEffectCustom2D(EChromaSDKDevice2DEnum Device, const TArray<struct FChromaSDKColors>& Colors)
@@ -1109,7 +1109,7 @@ void UChromaSDKPluginBPLibrary::CopyKeyColorName(const class FString& sourceAnim
 // int32                                   sourceAnimationId                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   targetAnimationId                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   frameIndex                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::CopyKeysColor(int32 sourceAnimationId, int32 targetAnimationId, int32 frameIndex, const TArray<EChromaSDKKeyboardKey>& Keys)
 {
@@ -1139,7 +1139,7 @@ void UChromaSDKPluginBPLibrary::CopyKeysColor(int32 sourceAnimationId, int32 tar
 // Parameters:
 // int32                                   sourceAnimationId                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   targetAnimationId                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::CopyKeysColorAllFrames(int32 sourceAnimationId, int32 targetAnimationId, const TArray<EChromaSDKKeyboardKey>& Keys)
 {
@@ -1168,7 +1168,7 @@ void UChromaSDKPluginBPLibrary::CopyKeysColorAllFrames(int32 sourceAnimationId, 
 // Parameters:
 // const class FString&                    sourceAnimationName                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const class FString&                    targetAnimationName                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::CopyKeysColorAllFramesName(const class FString& sourceAnimationName, const class FString& targetAnimationName, const TArray<EChromaSDKKeyboardKey>& Keys)
 {
@@ -1198,7 +1198,7 @@ void UChromaSDKPluginBPLibrary::CopyKeysColorAllFramesName(const class FString& 
 // const class FString&                    sourceAnimationName                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const class FString&                    targetAnimationName                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const int32                             frameIndex                                             (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::CopyKeysColorName(const class FString& sourceAnimationName, const class FString& targetAnimationName, const int32 frameIndex, const TArray<EChromaSDKKeyboardKey>& Keys)
 {
@@ -1345,7 +1345,7 @@ void UChromaSDKPluginBPLibrary::CopyNonZeroKeyColorName(const class FString& sou
 // int32                                   sourceAnimationId                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   targetAnimationId                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   frameIndex                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::CopyNonZeroKeysColor(int32 sourceAnimationId, int32 targetAnimationId, int32 frameIndex, const TArray<EChromaSDKKeyboardKey>& Keys)
 {
@@ -1375,7 +1375,7 @@ void UChromaSDKPluginBPLibrary::CopyNonZeroKeysColor(int32 sourceAnimationId, in
 // Parameters:
 // int32                                   sourceAnimationId                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   targetAnimationId                                      (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::CopyNonZeroKeysColorAllFrames(int32 sourceAnimationId, int32 targetAnimationId, const TArray<EChromaSDKKeyboardKey>& Keys)
 {
@@ -1404,7 +1404,7 @@ void UChromaSDKPluginBPLibrary::CopyNonZeroKeysColorAllFrames(int32 sourceAnimat
 // Parameters:
 // const class FString&                    sourceAnimationName                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const class FString&                    targetAnimationName                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::CopyNonZeroKeysColorAllFramesName(const class FString& sourceAnimationName, const class FString& targetAnimationName, const TArray<EChromaSDKKeyboardKey>& Keys)
 {
@@ -1434,7 +1434,7 @@ void UChromaSDKPluginBPLibrary::CopyNonZeroKeysColorAllFramesName(const class FS
 // const class FString&                    sourceAnimationName                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const class FString&                    targetAnimationName                                    (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const int32                             frameIndex                                             (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::CopyNonZeroKeysColorName(const class FString& sourceAnimationName, const class FString& targetAnimationName, const int32 frameIndex, const TArray<EChromaSDKKeyboardKey>& Keys)
 {
@@ -1463,7 +1463,7 @@ void UChromaSDKPluginBPLibrary::CopyNonZeroKeysColorName(const class FString& so
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
 // EChromaSDKDevice1DEnum                  Device                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TArray<struct FLinearColor>             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FLinearColor>             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 
 TArray<struct FLinearColor> UChromaSDKPluginBPLibrary::CreateColors1D(EChromaSDKDevice1DEnum Device)
 {
@@ -1491,7 +1491,7 @@ TArray<struct FLinearColor> UChromaSDKPluginBPLibrary::CreateColors1D(EChromaSDK
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
 // EChromaSDKDevice2DEnum                  Device                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TArray<struct FChromaSDKColors>         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FChromaSDKColors>         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 
 TArray<struct FChromaSDKColors> UChromaSDKPluginBPLibrary::CreateColors2D(EChromaSDKDevice2DEnum Device)
 {
@@ -1519,7 +1519,7 @@ TArray<struct FChromaSDKColors> UChromaSDKPluginBPLibrary::CreateColors2D(EChrom
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
 // EChromaSDKDevice1DEnum                  Device                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TArray<struct FLinearColor>             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FLinearColor>             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 
 TArray<struct FLinearColor> UChromaSDKPluginBPLibrary::CreateRandomColors1D(EChromaSDKDevice1DEnum Device)
 {
@@ -1547,7 +1547,7 @@ TArray<struct FLinearColor> UChromaSDKPluginBPLibrary::CreateRandomColors1D(EChr
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
 // EChromaSDKDevice2DEnum                  Device                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TArray<struct FChromaSDKColors>         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FChromaSDKColors>         ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 
 TArray<struct FChromaSDKColors> UChromaSDKPluginBPLibrary::CreateRandomColors2D(EChromaSDKDevice2DEnum Device)
 {
@@ -1996,7 +1996,7 @@ int32 UChromaSDKPluginBPLibrary::GetFrameCountName(const class FString& animatio
 // (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
 // Parameters:
 // EChromaSDKKeyboardKey                   Key                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TArray<struct FChromaSDKColors>&        Colors                                                 (Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FChromaSDKColors>&        Colors                                                 (Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLinearColor                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 struct FLinearColor UChromaSDKPluginBPLibrary::GetKeyboardKeyColor(EChromaSDKKeyboardKey Key, TArray<struct FChromaSDKColors>& Colors)
@@ -2176,7 +2176,7 @@ int32 UChromaSDKPluginBPLibrary::GetMaxRow(EChromaSDKDevice2DEnum Device)
 // (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
 // Parameters:
 // EChromaSDKMouseLed                      led                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TArray<struct FChromaSDKColors>&        Colors                                                 (Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FChromaSDKColors>&        Colors                                                 (Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FLinearColor                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 struct FLinearColor UChromaSDKPluginBPLibrary::GetMouseLedColor(EChromaSDKMouseLed led, TArray<struct FChromaSDKColors>& Colors)
@@ -2838,7 +2838,7 @@ void UChromaSDKPluginBPLibrary::PlayAnimationComposite(const class FString& anim
 // Function ChromaSDKPlugin.ChromaSDKPluginBPLibrary.PlayAnimations
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// const TArray<class FString>&            animationNames                                         (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<class FString>&            animationNames                                         (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // bool                                    Loop                                                   (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::PlayAnimations(const TArray<class FString>& animationNames, bool Loop)
@@ -2867,7 +2867,7 @@ void UChromaSDKPluginBPLibrary::PlayAnimations(const TArray<class FString>& anim
 // Parameters:
 // EChromaSDKKeyboardKey                   Key                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              colorParam                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TArray<struct FChromaSDKColors>&        Colors                                                 (Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FChromaSDKColors>&        Colors                                                 (Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::SetKeyboardKeyColor(EChromaSDKKeyboardKey Key, const struct FLinearColor& colorParam, TArray<struct FChromaSDKColors>& Colors)
 {
@@ -3138,7 +3138,7 @@ void UChromaSDKPluginBPLibrary::SetKeyNonZeroColorName(const class FString& anim
 // Parameters:
 // int32                                   animationId                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   frameIndex                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              colorParam                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::SetKeysColor(int32 animationId, int32 frameIndex, const TArray<EChromaSDKKeyboardKey>& Keys, const struct FLinearColor& colorParam)
@@ -3168,7 +3168,7 @@ void UChromaSDKPluginBPLibrary::SetKeysColor(int32 animationId, int32 frameIndex
 // (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
 // Parameters:
 // int32                                   animationId                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              colorParam                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::SetKeysColorAllFrames(int32 animationId, const TArray<EChromaSDKKeyboardKey>& Keys, const struct FLinearColor& colorParam)
@@ -3197,7 +3197,7 @@ void UChromaSDKPluginBPLibrary::SetKeysColorAllFrames(int32 animationId, const T
 // (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
 // Parameters:
 // const class FString&                    animationName                                          (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              colorParam                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::SetKeysColorAllFramesName(const class FString& animationName, const TArray<EChromaSDKKeyboardKey>& Keys, const struct FLinearColor& colorParam)
@@ -3227,7 +3227,7 @@ void UChromaSDKPluginBPLibrary::SetKeysColorAllFramesName(const class FString& a
 // Parameters:
 // const class FString&                    animationName                                          (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const int32                             frameIndex                                             (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              colorParam                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::SetKeysColorName(const class FString& animationName, const int32 frameIndex, const TArray<EChromaSDKKeyboardKey>& Keys, const struct FLinearColor& colorParam)
@@ -3258,7 +3258,7 @@ void UChromaSDKPluginBPLibrary::SetKeysColorName(const class FString& animationN
 // Parameters:
 // int32                                   animationId                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // int32                                   frameIndex                                             (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              colorParam                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::SetKeysNonZeroColor(int32 animationId, int32 frameIndex, const TArray<EChromaSDKKeyboardKey>& Keys, const struct FLinearColor& colorParam)
@@ -3288,7 +3288,7 @@ void UChromaSDKPluginBPLibrary::SetKeysNonZeroColor(int32 animationId, int32 fra
 // (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
 // Parameters:
 // int32                                   animationId                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              colorParam                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::SetKeysNonZeroColorAllFrames(int32 animationId, const TArray<EChromaSDKKeyboardKey>& Keys, const struct FLinearColor& colorParam)
@@ -3317,7 +3317,7 @@ void UChromaSDKPluginBPLibrary::SetKeysNonZeroColorAllFrames(int32 animationId, 
 // (Final, Native, Static, Public, HasOutParams, HasDefaults, BlueprintCallable)
 // Parameters:
 // const class FString&                    animationName                                          (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              colorParam                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::SetKeysNonZeroColorAllFramesName(const class FString& animationName, const TArray<EChromaSDKKeyboardKey>& Keys, const struct FLinearColor& colorParam)
@@ -3347,7 +3347,7 @@ void UChromaSDKPluginBPLibrary::SetKeysNonZeroColorAllFramesName(const class FSt
 // Parameters:
 // const class FString&                    animationName                                          (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const int32                             frameIndex                                             (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<EChromaSDKKeyboardKey>&    Keys                                                   (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              colorParam                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::SetKeysNonZeroColorName(const class FString& animationName, const int32 frameIndex, const TArray<EChromaSDKKeyboardKey>& Keys, const struct FLinearColor& colorParam)
@@ -3378,7 +3378,7 @@ void UChromaSDKPluginBPLibrary::SetKeysNonZeroColorName(const class FString& ani
 // Parameters:
 // EChromaSDKMouseLed                      led                                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              colorParam                                             (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TArray<struct FChromaSDKColors>&        Colors                                                 (Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FChromaSDKColors>&        Colors                                                 (Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::SetMouseLedColor(EChromaSDKMouseLed led, const struct FLinearColor& colorParam, TArray<struct FChromaSDKColors>& Colors)
 {
@@ -3476,7 +3476,7 @@ void UChromaSDKPluginBPLibrary::StopAnimationComposite(const class FString& anim
 // Function ChromaSDKPlugin.ChromaSDKPluginBPLibrary.StopAnimations
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// const TArray<class FString>&            animationNames                                         (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<class FString>&            animationNames                                         (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void UChromaSDKPluginBPLibrary::StopAnimations(const TArray<class FString>& animationNames)
 {

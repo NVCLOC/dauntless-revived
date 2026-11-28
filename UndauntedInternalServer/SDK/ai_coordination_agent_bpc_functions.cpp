@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uai_coordination_agent_bpc_C::ExecuteUbergraph_ai_coordination_agent_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "ExecuteUbergraph_ai_coordination_agent_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ai_coordination_agent_bpc_C", "ExecuteUbergraph_ai_coordination_agent_bpc", FuncInfo);
 
 	Params::ai_coordination_agent_bpc_C_ExecuteUbergraph_ai_coordination_agent_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uai_coordination_agent_bpc_C::ExecuteUbergraph_ai_coordination_agent_bpc(in
 
 void Uai_coordination_agent_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uai_coordination_agent_bpc_C::ReceiveBeginPlay()
 
 void Uai_coordination_agent_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::ai_coordination_agent_bpc_C_ReceiveTick Parms{};
 
@@ -75,10 +69,8 @@ void Uai_coordination_agent_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uai_coordination_agent_bpc_C::CheckDistanceFromGroupMembers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "CheckDistanceFromGroupMembers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckDistanceFromGroupMembers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uai_coordination_agent_bpc_C::CheckDistanceFromGroupMembers()
 
 void Uai_coordination_agent_bpc_C::Initialize(const struct FGuid& GroupId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "Initialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Initialize", FnName));
 
 	Params::ai_coordination_agent_bpc_C_Initialize Parms{};
 
@@ -105,16 +95,14 @@ void Uai_coordination_agent_bpc_C::Initialize(const struct FGuid& GroupId)
 
 
 // Function ai_coordination_agent_bpc.ai_coordination_agent_bpc_C.GetAllies
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>*                  Allies                                                 (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  Allies                                                 (Parm, OutParm, ZeroConstructor)
 
 void Uai_coordination_agent_bpc_C::GetAllies(TArray<class AActor*>* Allies)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "GetAllies");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAllies", FnName));
 
 	Params::ai_coordination_agent_bpc_C_GetAllies Parms{};
 
@@ -133,10 +121,8 @@ void Uai_coordination_agent_bpc_C::GetAllies(TArray<class AActor*>* Allies)
 
 void Uai_coordination_agent_bpc_C::GetNextMessage(bool* MessageExists, struct Fcoordination_message* TopMessage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "GetNextMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNextMessage", FnName));
 
 	Params::ai_coordination_agent_bpc_C_GetNextMessage Parms{};
 
@@ -155,10 +141,8 @@ void Uai_coordination_agent_bpc_C::GetNextMessage(bool* MessageExists, struct Fc
 
 void Uai_coordination_agent_bpc_C::ConsumeNextMessage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "ConsumeNextMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConsumeNextMessage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -171,10 +155,8 @@ void Uai_coordination_agent_bpc_C::ConsumeNextMessage()
 
 void Uai_coordination_agent_bpc_C::AddDeferredMessage(const struct Fcoordination_message& Message)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "AddDeferredMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddDeferredMessage", FnName));
 
 	Params::ai_coordination_agent_bpc_C_AddDeferredMessage Parms{};
 
@@ -187,14 +169,12 @@ void Uai_coordination_agent_bpc_C::AddDeferredMessage(const struct Fcoordination
 // Function ai_coordination_agent_bpc.ai_coordination_agent_bpc_C.GetMessages
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fcoordination_message>*   Messages                                               (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fcoordination_message>*   Messages                                               (Parm, OutParm, ZeroConstructor)
 
 void Uai_coordination_agent_bpc_C::GetMessages(TArray<struct Fcoordination_message>* Messages)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "GetMessages");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMessages", FnName));
 
 	Params::ai_coordination_agent_bpc_C_GetMessages Parms{};
 
@@ -214,10 +194,8 @@ void Uai_coordination_agent_bpc_C::GetMessages(TArray<struct Fcoordination_messa
 
 void Uai_coordination_agent_bpc_C::DebugPrintMessage(struct Fcoordination_message& coordination_message, float Duration, const struct FLinearColor& TextColor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "DebugPrintMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugPrintMessage", FnName));
 
 	Params::ai_coordination_agent_bpc_C_DebugPrintMessage Parms{};
 
@@ -238,10 +216,8 @@ void Uai_coordination_agent_bpc_C::DebugPrintMessage(struct Fcoordination_messag
 
 void Uai_coordination_agent_bpc_C::AddInstantMessage(const struct Fcoordination_message& Message)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "AddInstantMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddInstantMessage", FnName));
 
 	Params::ai_coordination_agent_bpc_C_AddInstantMessage Parms{};
 
@@ -258,10 +234,8 @@ void Uai_coordination_agent_bpc_C::AddInstantMessage(const struct Fcoordination_
 
 void Uai_coordination_agent_bpc_C::AddMessage(const struct Fcoordination_message& Message)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "AddMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddMessage", FnName));
 
 	Params::ai_coordination_agent_bpc_C_AddMessage Parms{};
 
@@ -278,10 +252,8 @@ void Uai_coordination_agent_bpc_C::AddMessage(const struct Fcoordination_message
 
 void Uai_coordination_agent_bpc_C::ClearPendingMessagesOfType(Ecoordination_message_type MessageType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "ClearPendingMessagesOfType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearPendingMessagesOfType", FnName));
 
 	Params::ai_coordination_agent_bpc_C_ClearPendingMessagesOfType Parms{};
 
@@ -292,17 +264,15 @@ void Uai_coordination_agent_bpc_C::ClearPendingMessagesOfType(Ecoordination_mess
 
 
 // Function ai_coordination_agent_bpc.ai_coordination_agent_bpc_C.AddAgentToMainGroup
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class Uai_coordination_agent_bpc_C*     Agent                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FGuid*                           GroupId                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_agent_bpc_C::AddAgentToMainGroup(class Uai_coordination_agent_bpc_C* Agent, struct FGuid* GroupId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "AddAgentToMainGroup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddAgentToMainGroup", FnName));
 
 	Params::ai_coordination_agent_bpc_C_AddAgentToMainGroup Parms{};
 
@@ -322,10 +292,8 @@ void Uai_coordination_agent_bpc_C::AddAgentToMainGroup(class Uai_coordination_ag
 
 void Uai_coordination_agent_bpc_C::GetAICoordinationManager(class Uai_coordination_manager_bpc_C** AICoordinationManager) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "GetAICoordinationManager");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAICoordinationManager", FnName));
 
 	Params::ai_coordination_agent_bpc_C_GetAICoordinationManager Parms{};
 
@@ -343,10 +311,8 @@ void Uai_coordination_agent_bpc_C::GetAICoordinationManager(class Uai_coordinati
 
 void Uai_coordination_agent_bpc_C::AllowExecutionOfRules(bool* AllowExecutionOfRules_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_agent_bpc_C", "AllowExecutionOfRules");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllowExecutionOfRules", FnName));
 
 	Params::ai_coordination_agent_bpc_C_AllowExecutionOfRules Parms{};
 

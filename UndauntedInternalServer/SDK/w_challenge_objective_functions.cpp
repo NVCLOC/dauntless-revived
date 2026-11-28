@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_challenge_objective_C::ExecuteUbergraph_w_challenge_objective(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_challenge_objective_C", "ExecuteUbergraph_w_challenge_objective");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_challenge_objective_C", "ExecuteUbergraph_w_challenge_objective", FuncInfo);
 
 	Params::w_challenge_objective_C_ExecuteUbergraph_w_challenge_objective Parms{};
 
@@ -41,10 +39,8 @@ void Uw_challenge_objective_C::ExecuteUbergraph_w_challenge_objective(int32 Entr
 
 void Uw_challenge_objective_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_challenge_objective_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

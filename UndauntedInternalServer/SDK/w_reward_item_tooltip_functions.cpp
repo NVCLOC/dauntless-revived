@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_reward_item_tooltip_C::ExecuteUbergraph_w_reward_item_tooltip(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_tooltip_C", "ExecuteUbergraph_w_reward_item_tooltip");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_reward_item_tooltip_C", "ExecuteUbergraph_w_reward_item_tooltip", FuncInfo);
 
 	Params::w_reward_item_tooltip_C_ExecuteUbergraph_w_reward_item_tooltip Parms{};
 
@@ -36,29 +34,25 @@ void Uw_reward_item_tooltip_C::ExecuteUbergraph_w_reward_item_tooltip(int32 Entr
 }
 
 
-// Function w_reward_item_tooltip.w_reward_item_tooltip_C.Refresh
-// (BlueprintCallable, BlueprintEvent)
-
-void Uw_reward_item_tooltip_C::Refresh()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_tooltip_C", "Refresh");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_reward_item_tooltip.w_reward_item_tooltip_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uw_reward_item_tooltip_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_tooltip_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_reward_item_tooltip.w_reward_item_tooltip_C.Refresh
+// (BlueprintCallable, BlueprintEvent)
+
+void Uw_reward_item_tooltip_C::Refresh()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_EndOfHunt_Retry_ListItem_bpw_C::ExecuteUbergraph_w_EndOfHunt_Retry_ListItem_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_Retry_ListItem_bpw_C", "ExecuteUbergraph_w_EndOfHunt_Retry_ListItem_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_EndOfHunt_Retry_ListItem_bpw_C", "ExecuteUbergraph_w_EndOfHunt_Retry_ListItem_bpw", FuncInfo);
 
 	Params::w_EndOfHunt_Retry_ListItem_bpw_C_ExecuteUbergraph_w_EndOfHunt_Retry_ListItem_bpw Parms{};
 
@@ -36,29 +34,25 @@ void Uw_EndOfHunt_Retry_ListItem_bpw_C::ExecuteUbergraph_w_EndOfHunt_Retry_ListI
 }
 
 
-// Function w_EndOfHunt_Retry_ListItem_bpw.w_EndOfHunt_Retry_ListItem_bpw_C.OnUpdatedViewModel
-// (Event, Public, BlueprintEvent)
-
-void Uw_EndOfHunt_Retry_ListItem_bpw_C::OnUpdatedViewModel()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_Retry_ListItem_bpw_C", "OnUpdatedViewModel");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_EndOfHunt_Retry_ListItem_bpw.w_EndOfHunt_Retry_ListItem_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uw_EndOfHunt_Retry_ListItem_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_Retry_ListItem_bpw_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_EndOfHunt_Retry_ListItem_bpw.w_EndOfHunt_Retry_ListItem_bpw_C.OnUpdatedViewModel
+// (Event, Public, BlueprintEvent)
+
+void Uw_EndOfHunt_Retry_ListItem_bpw_C::OnUpdatedViewModel()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedViewModel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aflare_projectile_bp_C::ExecuteUbergraph_flare_projectile_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("flare_projectile_bp_C", "ExecuteUbergraph_flare_projectile_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "flare_projectile_bp_C", "ExecuteUbergraph_flare_projectile_bp", FuncInfo);
 
 	Params::flare_projectile_bp_C_ExecuteUbergraph_flare_projectile_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aflare_projectile_bp_C::ExecuteUbergraph_flare_projectile_bp(int32 EntryPoi
 
 void Aflare_projectile_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("flare_projectile_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Aflare_projectile_bp_C::ReceiveBeginPlay()
 
 void Aflare_projectile_bp_C::Stop_Particles()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("flare_projectile_bp_C", "Stop Particles");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stop Particles", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Aflare_projectile_bp_C::Stop_Particles()
 
 void Aflare_projectile_bp_C::Explode()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("flare_projectile_bp_C", "Explode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Explode", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Aflare_projectile_bp_C::Explode()
 
 void Aflare_projectile_bp_C::Dismiss_Burst()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("flare_projectile_bp_C", "Dismiss Burst");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Dismiss Burst", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Aflare_projectile_bp_C::Dismiss_Burst()
 
 void Aflare_projectile_bp_C::ExplodeShapedBurst()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("flare_projectile_bp_C", "ExplodeShapedBurst");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExplodeShapedBurst", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void Aflare_projectile_bp_C::ExplodeShapedBurst()
 
 void Aflare_projectile_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("flare_projectile_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::flare_projectile_bp_C_ReceiveTick Parms{};
 
@@ -126,29 +112,25 @@ void Aflare_projectile_bp_C::ReceiveTick(float DeltaSeconds)
 }
 
 
-// Function flare_projectile_bp.flare_projectile_bp_C.ReceiveDestroyed
-// (Event, Public, BlueprintEvent)
-
-void Aflare_projectile_bp_C::ReceiveDestroyed()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("flare_projectile_bp_C", "ReceiveDestroyed");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function flare_projectile_bp.flare_projectile_bp_C.OnRep_DefaultFlare
 // (BlueprintCallable, BlueprintEvent)
 
 void Aflare_projectile_bp_C::OnRep_DefaultFlare()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_DefaultFlare", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("flare_projectile_bp_C", "OnRep_DefaultFlare");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function flare_projectile_bp.flare_projectile_bp_C.ReceiveDestroyed
+// (Event, Public, BlueprintEvent)
+
+void Aflare_projectile_bp_C::ReceiveDestroyed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -161,10 +143,8 @@ void Aflare_projectile_bp_C::OnRep_DefaultFlare()
 
 class UMarkerComponent* Aflare_projectile_bp_C::GetMarkerComponent() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("flare_projectile_bp_C", "GetMarkerComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerComponent", FnName));
 
 	Params::flare_projectile_bp_C_GetMarkerComponent Parms{};
 

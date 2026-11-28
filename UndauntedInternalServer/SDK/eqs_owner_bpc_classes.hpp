@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 class Ueqs_owner_bpc_C final : public UActorComponent
 {
 public:
-	TMap<class FName, struct Feqs_context_item>   EqsContextMap;                                     // 0x00B0(0x0050)(Edit, BlueprintVisible)
+	TMap<class FName, struct Feqs_context_item>   EqsContextMap;                                     // 0x00B0(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void GetEQSContextItem(class FName ContextItemName, bool* Found, struct Feqs_context_item* ContextItem);

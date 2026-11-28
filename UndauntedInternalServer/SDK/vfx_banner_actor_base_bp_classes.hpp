@@ -26,14 +26,14 @@ public:
 	class USceneComponent*                        absolute_rotation;                                 // 0x0230(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class USceneComponent*                        Rotation;                                          // 0x0238(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class USceneComponent*                        DefaultSceneRoot;                                  // 0x0240(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	TArray<class UParticleSystemComponent*>       PersistentParticle;                                // 0x0248(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class UParticleSystemComponent*>       PersistentParticle;                                // 0x0248(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
 	bool                                          AbsoluteRotation;                                  // 0x0258(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 public:
 	void ExecuteUbergraph_vfx_banner_actor_base_bp(int32 EntryPoint);
 	void OnOwnerEndPlay(class AActor* Actor, EEndPlayReason EndPlayReason);
-	void ReceiveBeginPlay();
 	void DisableBannerVFX();
+	void ReceiveBeginPlay();
 
 public:
 	static class UClass* StaticClass()

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uemphasized_gamepad_button_bpw_C::ExecuteUbergraph_emphasized_gamepad_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emphasized_gamepad_button_bpw_C", "ExecuteUbergraph_emphasized_gamepad_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "emphasized_gamepad_button_bpw_C", "ExecuteUbergraph_emphasized_gamepad_button_bpw", FuncInfo);
 
 	Params::emphasized_gamepad_button_bpw_C_ExecuteUbergraph_emphasized_gamepad_button_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uemphasized_gamepad_button_bpw_C::ExecuteUbergraph_emphasized_gamepad_butto
 
 void Uemphasized_gamepad_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emphasized_gamepad_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uemphasized_gamepad_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoun
 
 void Uemphasized_gamepad_button_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("emphasized_gamepad_button_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

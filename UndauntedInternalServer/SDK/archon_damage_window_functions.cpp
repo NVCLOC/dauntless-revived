@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 bool Uarchon_damage_window_C::ShouldApplyDamage(class USkeletalMeshComponent* MeshComp) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_damage_window_C", "ShouldApplyDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldApplyDamage", FnName));
 
 	Params::archon_damage_window_C_ShouldApplyDamage Parms{};
 
@@ -49,10 +47,8 @@ bool Uarchon_damage_window_C::ShouldApplyDamage(class USkeletalMeshComponent* Me
 
 bool Uarchon_damage_window_C::Received_NotifyTick(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float FrameDeltaTime) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_damage_window_C", "Received_NotifyTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyTick", FnName));
 
 	Params::archon_damage_window_C_Received_NotifyTick Parms{};
 
@@ -76,10 +72,8 @@ bool Uarchon_damage_window_C::Received_NotifyTick(class USkeletalMeshComponent* 
 
 bool Uarchon_damage_window_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_damage_window_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::archon_damage_window_C_Received_NotifyBegin Parms{};
 
@@ -102,10 +96,8 @@ bool Uarchon_damage_window_C::Received_NotifyBegin(class USkeletalMeshComponent*
 
 bool Uarchon_damage_window_C::Received_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("archon_damage_window_C", "Received_NotifyEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyEnd", FnName));
 
 	Params::archon_damage_window_C_Received_NotifyEnd Parms{};
 

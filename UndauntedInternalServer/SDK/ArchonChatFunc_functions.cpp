@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void UArchonChatFunc_C::Set_Text_Opacity(class UTextBlock* Text, float Opacity, float Shadow_Opacity, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("ArchonChatFunc_C", "Set Text Opacity");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "ArchonChatFunc_C", "Set Text Opacity", FuncInfo);
 
 	Params::ArchonChatFunc_C_Set_Text_Opacity Parms{};
 
@@ -50,10 +48,8 @@ void UArchonChatFunc_C::Set_Text_Opacity(class UTextBlock* Text, float Opacity, 
 
 void UArchonChatFunc_C::Get_Party_Chat_Color(class UObject* __WorldContext, struct FSlateColor* Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("ArchonChatFunc_C", "Get Party Chat Color");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "ArchonChatFunc_C", "Get Party Chat Color", FuncInfo);
 
 	Params::ArchonChatFunc_C_Get_Party_Chat_Color Parms{};
 
@@ -74,10 +70,8 @@ void UArchonChatFunc_C::Get_Party_Chat_Color(class UObject* __WorldContext, stru
 
 void UArchonChatFunc_C::Get_Whisper_Chat_Color(class UObject* __WorldContext, struct FSlateColor* Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("ArchonChatFunc_C", "Get Whisper Chat Color");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "ArchonChatFunc_C", "Get Whisper Chat Color", FuncInfo);
 
 	Params::ArchonChatFunc_C_Get_Whisper_Chat_Color Parms{};
 
@@ -98,10 +92,8 @@ void UArchonChatFunc_C::Get_Whisper_Chat_Color(class UObject* __WorldContext, st
 
 void UArchonChatFunc_C::Get_Status_Message_Color(class UObject* __WorldContext, struct FSlateColor* Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("ArchonChatFunc_C", "Get Status Message Color");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "ArchonChatFunc_C", "Get Status Message Color", FuncInfo);
 
 	Params::ArchonChatFunc_C_Get_Status_Message_Color Parms{};
 
@@ -122,10 +114,8 @@ void UArchonChatFunc_C::Get_Status_Message_Color(class UObject* __WorldContext, 
 
 void UArchonChatFunc_C::Get_Guild_Chat_Color(class UObject* __WorldContext, struct FSlateColor* Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("ArchonChatFunc_C", "Get Guild Chat Color");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "ArchonChatFunc_C", "Get Guild Chat Color", FuncInfo);
 
 	Params::ArchonChatFunc_C_Get_Guild_Chat_Color Parms{};
 
@@ -146,10 +136,8 @@ void UArchonChatFunc_C::Get_Guild_Chat_Color(class UObject* __WorldContext, stru
 
 void UArchonChatFunc_C::Get_General_Chat_Color(class UObject* __WorldContext, struct FSlateColor* Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("ArchonChatFunc_C", "Get General Chat Color");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "ArchonChatFunc_C", "Get General Chat Color", FuncInfo);
 
 	Params::ArchonChatFunc_C_Get_General_Chat_Color Parms{};
 
@@ -170,10 +158,8 @@ void UArchonChatFunc_C::Get_General_Chat_Color(class UObject* __WorldContext, st
 
 void UArchonChatFunc_C::Get_Timestamp_Chat_Color(class UObject* __WorldContext, struct FSlateColor* Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("ArchonChatFunc_C", "Get Timestamp Chat Color");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "ArchonChatFunc_C", "Get Timestamp Chat Color", FuncInfo);
 
 	Params::ArchonChatFunc_C_Get_Timestamp_Chat_Color Parms{};
 
@@ -195,10 +181,8 @@ void UArchonChatFunc_C::Get_Timestamp_Chat_Color(class UObject* __WorldContext, 
 
 void UArchonChatFunc_C::Get_Message_Context_Menu_User_Color(class Uw_ChatMessage_bpw_C* ContextMessageWidget, class UObject* __WorldContext, struct FSlateColor* Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("ArchonChatFunc_C", "Get Message Context Menu User Color");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "ArchonChatFunc_C", "Get Message Context Menu User Color", FuncInfo);
 
 	Params::ArchonChatFunc_C_Get_Message_Context_Menu_User_Color Parms{};
 
@@ -220,10 +204,8 @@ void UArchonChatFunc_C::Get_Message_Context_Menu_User_Color(class Uw_ChatMessage
 
 void UArchonChatFunc_C::GetWhisperMenuEmptyMessageColor(class UObject* __WorldContext, struct FSlateColor* Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("ArchonChatFunc_C", "GetWhisperMenuEmptyMessageColor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "ArchonChatFunc_C", "GetWhisperMenuEmptyMessageColor", FuncInfo);
 
 	Params::ArchonChatFunc_C_GetWhisperMenuEmptyMessageColor Parms{};
 

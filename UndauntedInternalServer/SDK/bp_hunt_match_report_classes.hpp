@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "badge_infos_structs.hpp"
 #include "player_highlight_info_structs.hpp"
-#include "player_score_info_structs.hpp"
 #include "Archon_classes.hpp"
+#include "player_score_info_structs.hpp"
+#include "badge_infos_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -24,8 +24,8 @@ class Ubp_hunt_match_report_C final : public UHuntMatchReport
 {
 public:
 	struct Fplayer_highlight_info                 MoTHData;                                          // 0x0048(0x0020)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fbadge_infos>                   BadgeInfos;                                        // 0x0068(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct Fplayer_score_info>             PlayerIndividualScores;                            // 0x0078(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fbadge_infos>                   BadgeInfos;                                        // 0x0068(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct Fplayer_score_info>             PlayerIndividualScores;                            // 0x0078(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	static class UClass* StaticClass()

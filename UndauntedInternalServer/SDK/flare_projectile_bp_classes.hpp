@@ -65,7 +65,7 @@ public:
 	bool                                          bIsPaperDoll;                                      // 0x0348(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
 	EPaperDollScreen                              ScreenContext;                                     // 0x0349(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_34A[0x6];                                      // 0x034A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<int32>                                 CloudFBIndex;                                      // 0x0350(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<int32>                                 CloudFBIndex;                                      // 0x0350(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void ExecuteUbergraph_flare_projectile_bp(int32 EntryPoint);
@@ -75,8 +75,8 @@ public:
 	void Dismiss_Burst();
 	void ExplodeShapedBurst();
 	void ReceiveTick(float DeltaSeconds);
-	void ReceiveDestroyed();
 	void OnRep_DefaultFlare();
+	void ReceiveDestroyed();
 
 	class UMarkerComponent* GetMarkerComponent() const;
 

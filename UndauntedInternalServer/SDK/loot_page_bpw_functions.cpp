@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uloot_page_bpw_C::ExecuteUbergraph_loot_page_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_page_bpw_C", "ExecuteUbergraph_loot_page_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "loot_page_bpw_C", "ExecuteUbergraph_loot_page_bpw", FuncInfo);
 
 	Params::loot_page_bpw_C_ExecuteUbergraph_loot_page_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uloot_page_bpw_C::ExecuteUbergraph_loot_page_bpw(int32 EntryPoint)
 
 void Uloot_page_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_page_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,16 +54,14 @@ void Uloot_page_bpw_C::Construct()
 // const Archon::EHuntActivityType         HuntType                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FInfoHeaderWidgetData*           OutInfoHeaderData                                      (Parm, OutParm)
 // struct FBehemothInfoWidgetData*         OutBehemothInfo                                        (Parm, OutParm)
-// TArray<struct FBreakItemData>*          OutBreakParts                                          (Parm, OutParm, HasGetValueTypeHash)
-// TArray<int32>*                          OutItemsPerPart                                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FBreakItemData>*          OutBreakParts                                          (Parm, OutParm, ZeroConstructor)
+// TArray<int32>*                          OutItemsPerPart                                        (Parm, OutParm, ZeroConstructor)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
 bool Uloot_page_bpw_C::GetHuntData(const class FName& PlayerHuntId, const class FString& MatchmackerHuntId, const Archon::EHuntActivityType HuntType, struct FInfoHeaderWidgetData* OutInfoHeaderData, struct FBehemothInfoWidgetData* OutBehemothInfo, TArray<struct FBreakItemData>* OutBreakParts, TArray<int32>* OutItemsPerPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_page_bpw_C", "GetHuntData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHuntData", FnName));
 
 	Params::loot_page_bpw_C_GetHuntData Parms{};
 
@@ -97,16 +91,14 @@ bool Uloot_page_bpw_C::GetHuntData(const class FName& PlayerHuntId, const class 
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class FString&                          BehemothName                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct FGameplayTag>&            Gameplay_Tags                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct Fbreakitem_data>&         SortedBreakPartItems                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TMap<Ebehemoth_bodypart_type, int32>&   Items_Per_Part                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// TArray<struct FGameplayTag>&            Gameplay_Tags                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct Fbreakitem_data>&         SortedBreakPartItems                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TMap<Ebehemoth_bodypart_type, int32>&   Items_Per_Part                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uloot_page_bpw_C::GetBreakPartsData(class FString& BehemothName, TArray<struct FGameplayTag>& Gameplay_Tags, TArray<struct Fbreakitem_data>& SortedBreakPartItems, TMap<Ebehemoth_bodypart_type, int32>& Items_Per_Part)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_page_bpw_C", "GetBreakPartsData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBreakPartsData", FnName));
 
 	Params::loot_page_bpw_C_GetBreakPartsData Parms{};
 
@@ -127,14 +119,12 @@ void Uloot_page_bpw_C::GetBreakPartsData(class FString& BehemothName, TArray<str
 // Function loot_page_bpw.loot_page_bpw_C.SortBreakItemsByRarity
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fbreakitem_data>&         BreakItems                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fbreakitem_data>&         BreakItems                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uloot_page_bpw_C::SortBreakItemsByRarity(TArray<struct Fbreakitem_data>& BreakItems)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loot_page_bpw_C", "SortBreakItemsByRarity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SortBreakItemsByRarity", FnName));
 
 	Params::loot_page_bpw_C_SortBreakItemsByRarity Parms{};
 

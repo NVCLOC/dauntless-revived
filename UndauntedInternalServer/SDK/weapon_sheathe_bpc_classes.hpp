@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "actions_animset_str_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -58,7 +58,7 @@ public:
 	void OnSheathStateBegin_Event(EWeaponSheatheState State);
 	void SetUnSheatheWeapon(bool PlayAnim);
 	void SetSheatheWeapon(bool PlayAnim);
-	void DebugInfo(bool enable);
+	void DebugInfo(bool Enable);
 	void GetWeaponSheatheState(EWeaponSheatheState* SheatheState_0);
 	void Private_GetAnimSet(struct Factions_animset_str* AnimSet_0);
 	void Private_CanPerformSheathe(bool* Result);

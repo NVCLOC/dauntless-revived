@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_aiming_bpc_C::ExecuteUbergraph_player_aiming_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "ExecuteUbergraph_player_aiming_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_aiming_bpc_C", "ExecuteUbergraph_player_aiming_bpc", FuncInfo);
 
 	Params::player_aiming_bpc_C_ExecuteUbergraph_player_aiming_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uplayer_aiming_bpc_C::ExecuteUbergraph_player_aiming_bpc(int32 EntryPoint)
 
 void Uplayer_aiming_bpc_C::ServerSetAimingState(Eplayer_aiming_state NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "ServerSetAimingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSetAimingState", FnName));
 
 	Params::player_aiming_bpc_C_ServerSetAimingState Parms{};
 
@@ -63,10 +59,8 @@ void Uplayer_aiming_bpc_C::ServerSetAimingState(Eplayer_aiming_state NewParam)
 
 void Uplayer_aiming_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::player_aiming_bpc_C_ReceiveTick Parms{};
 
@@ -81,10 +75,8 @@ void Uplayer_aiming_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uplayer_aiming_bpc_C::OnStaggerBegin_Event_1()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "OnStaggerBegin_Event_1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStaggerBegin_Event_1", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Uplayer_aiming_bpc_C::OnStaggerBegin_Event_1()
 
 void Uplayer_aiming_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +103,8 @@ void Uplayer_aiming_bpc_C::ReceiveBeginPlay()
 
 void Uplayer_aiming_bpc_C::ServerSetAimParameters(const struct FVector& AimTarget, const struct FVector& AimSource, Eplayer_aiming_state PlayerAimState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "ServerSetAimParameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerSetAimParameters", FnName));
 
 	Params::player_aiming_bpc_C_ServerSetAimParameters Parms{};
 
@@ -135,10 +123,8 @@ void Uplayer_aiming_bpc_C::ServerSetAimParameters(const struct FVector& AimTarge
 
 void Uplayer_aiming_bpc_C::StartAiming(const struct Fplayer_aim_request& Aim_Request)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "StartAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartAiming", FnName));
 
 	Params::player_aiming_bpc_C_StartAiming Parms{};
 
@@ -153,10 +139,8 @@ void Uplayer_aiming_bpc_C::StartAiming(const struct Fplayer_aim_request& Aim_Req
 
 void Uplayer_aiming_bpc_C::StopAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "StopAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopAiming", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -169,10 +153,8 @@ void Uplayer_aiming_bpc_C::StopAiming()
 
 void Uplayer_aiming_bpc_C::Internal_SetAnimState(Eplayer_aiming_state InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "Internal_SetAnimState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_SetAnimState", FnName));
 
 	Params::player_aiming_bpc_C_Internal_SetAnimState Parms{};
 
@@ -186,18 +168,16 @@ void Uplayer_aiming_bpc_C::Internal_SetAnimState(Eplayer_aiming_state InputPin)
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // float*                                  CameraDistance                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float*                                  CameraFoV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float*                                  CameraFOV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         CameraOffset                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         CameraTargetOffset                                     (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  CameraLagSpeed                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  CameraTimeConstant                                     (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uplayer_aiming_bpc_C::GetCameraModifiers(float* CameraDistance, float* CameraFoV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed, float* CameraTimeConstant)
+void Uplayer_aiming_bpc_C::GetCameraModifiers(float* CameraDistance, float* CameraFOV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed, float* CameraTimeConstant)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "GetCameraModifiers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCameraModifiers", FnName));
 
 	Params::player_aiming_bpc_C_GetCameraModifiers Parms{};
 
@@ -206,8 +186,8 @@ void Uplayer_aiming_bpc_C::GetCameraModifiers(float* CameraDistance, float* Came
 	if (CameraDistance != nullptr)
 		*CameraDistance = Parms.CameraDistance;
 
-	if (CameraFoV != nullptr)
-		*CameraFoV = Parms.CameraFoV;
+	if (CameraFOV != nullptr)
+		*CameraFOV = Parms.CameraFOV;
 
 	if (CameraOffset != nullptr)
 		*CameraOffset = std::move(Parms.CameraOffset);
@@ -234,10 +214,8 @@ void Uplayer_aiming_bpc_C::GetCameraModifiers(float* CameraDistance, float* Came
 
 void Uplayer_aiming_bpc_C::TraceToTarget(float Radius, bool* Hit, struct FHitResult* OutHit, struct FVector* TraceStart, struct FVector* TraceEnd)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "TraceToTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TraceToTarget", FnName));
 
 	Params::player_aiming_bpc_C_TraceToTarget Parms{};
 
@@ -268,10 +246,8 @@ void Uplayer_aiming_bpc_C::TraceToTarget(float Radius, bool* Hit, struct FHitRes
 
 void Uplayer_aiming_bpc_C::DebugAllCollision(bool ShowDebug, bool TestComplexTrace, bool TestSingleTrace)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "DebugAllCollision");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugAllCollision", FnName));
 
 	Params::player_aiming_bpc_C_DebugAllCollision Parms{};
 
@@ -291,10 +267,8 @@ void Uplayer_aiming_bpc_C::DebugAllCollision(bool ShowDebug, bool TestComplexTra
 
 void Uplayer_aiming_bpc_C::DebugTraceResults(bool ShowDebug, const struct FHitResult& HitResult) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "DebugTraceResults");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugTraceResults", FnName));
 
 	Params::player_aiming_bpc_C_DebugTraceResults Parms{};
 
@@ -311,9 +285,9 @@ void Uplayer_aiming_bpc_C::DebugTraceResults(bool ShowDebug, const struct FHitRe
 // const struct FVector&                   Start                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   End                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Radius                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<EObjectTypeQuery>&               Object_Types                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<EObjectTypeQuery>&               Object_Types                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    Trace_Complex                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class UClass*>&                  Filters_To_Apply                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UClass*>&                  Filters_To_Apply                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // EDrawDebugTrace                         Draw_Debug_Type                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    Ignore_Self                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FLinearColor&              Trace_Color                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -325,10 +299,8 @@ void Uplayer_aiming_bpc_C::DebugTraceResults(bool ShowDebug, const struct FHitRe
 
 void Uplayer_aiming_bpc_C::TraceSingle(const struct FVector& Start, const struct FVector& End, float Radius, TArray<EObjectTypeQuery>& Object_Types, bool Trace_Complex, TArray<class UClass*>& Filters_To_Apply, EDrawDebugTrace Draw_Debug_Type, bool Ignore_Self, const struct FLinearColor& Trace_Color, const struct FLinearColor& Trace_Hit_Color, float Draw_Time, bool Show_Debug, struct FHitResult* Out_Hit, bool* Return_Value) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "TraceSingle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TraceSingle", FnName));
 
 	Params::player_aiming_bpc_C_TraceSingle Parms{};
 
@@ -359,28 +331,26 @@ void Uplayer_aiming_bpc_C::TraceSingle(const struct FVector& Start, const struct
 
 
 // Function player_aiming_bpc.player_aiming_bpc_C.TraceMulti
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Private, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // const struct FVector&                   Start                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FVector&                   End                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Radius                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<EObjectTypeQuery>&               Object_Types                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<EObjectTypeQuery>&               Object_Types                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    Trace_Complex                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class UClass*>&                  Filters_To_Apply                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UClass*>&                  Filters_To_Apply                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // EDrawDebugTrace                         Draw_Debug_Type                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    Ignore_Self                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FLinearColor&              Trace_Color                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FLinearColor&              Trace_Hit_Color                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Draw_Time                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FHitResult>*              Out_Hits                                               (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<struct FHitResult>*              Out_Hits                                               (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 // bool*                                   Return_Value                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Uplayer_aiming_bpc_C::TraceMulti(const struct FVector& Start, const struct FVector& End, float Radius, TArray<EObjectTypeQuery>& Object_Types, bool Trace_Complex, TArray<class UClass*>& Filters_To_Apply, EDrawDebugTrace Draw_Debug_Type, bool Ignore_Self, const struct FLinearColor& Trace_Color, const struct FLinearColor& Trace_Hit_Color, float Draw_Time, TArray<struct FHitResult>* Out_Hits, bool* Return_Value) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_aiming_bpc_C", "TraceMulti");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TraceMulti", FnName));
 
 	Params::player_aiming_bpc_C_TraceMulti Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_npc_interact_redeem_quest_bpw_C::ExecuteUbergraph_w_npc_interact_redeem_quest_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_redeem_quest_bpw_C", "ExecuteUbergraph_w_npc_interact_redeem_quest_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_npc_interact_redeem_quest_bpw_C", "ExecuteUbergraph_w_npc_interact_redeem_quest_bpw", FuncInfo);
 
 	Params::w_npc_interact_redeem_quest_bpw_C_ExecuteUbergraph_w_npc_interact_redeem_quest_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_npc_interact_redeem_quest_bpw_C::ExecuteUbergraph_w_npc_interact_redeem_
 
 void Uw_npc_interact_redeem_quest_bpw_C::CheckQuestRedeemTimeout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_redeem_quest_bpw_C", "CheckQuestRedeemTimeout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckQuestRedeemTimeout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_npc_interact_redeem_quest_bpw_C::CheckQuestRedeemTimeout()
 
 void Uw_npc_interact_redeem_quest_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_redeem_quest_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_npc_interact_redeem_quest_bpw_C::Construct()
 
 void Uw_npc_interact_redeem_quest_bpw_C::CheckQuestRedeem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_redeem_quest_bpw_C", "CheckQuestRedeem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckQuestRedeem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_npc_interact_redeem_quest_bpw_C::CheckQuestRedeem()
 
 void Uw_npc_interact_redeem_quest_bpw_C::ShowQuestComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_redeem_quest_bpw_C", "ShowQuestComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowQuestComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Uw_npc_interact_redeem_quest_bpw_C::ShowQuestComplete()
 
 void Uw_npc_interact_redeem_quest_bpw_C::RedeemQuest()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_redeem_quest_bpw_C", "RedeemQuest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RedeemQuest", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Uw_npc_interact_redeem_quest_bpw_C::RedeemQuest()
 
 void Uw_npc_interact_redeem_quest_bpw_C::SkipBackToChoice()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_redeem_quest_bpw_C", "SkipBackToChoice");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkipBackToChoice", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +111,8 @@ void Uw_npc_interact_redeem_quest_bpw_C::SkipBackToChoice()
 
 void Uw_npc_interact_redeem_quest_bpw_C::CloseMenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_redeem_quest_bpw_C", "CloseMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseMenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -141,10 +125,8 @@ void Uw_npc_interact_redeem_quest_bpw_C::CloseMenu()
 
 class UWidget* Uw_npc_interact_redeem_quest_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_redeem_quest_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_npc_interact_redeem_quest_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -163,10 +145,8 @@ class UWidget* Uw_npc_interact_redeem_quest_bpw_C::GetDefaultFocusedWidget()
 
 struct FEventReply Uw_npc_interact_redeem_quest_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_redeem_quest_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_npc_interact_redeem_quest_bpw_C_OnKeyDown Parms{};
 

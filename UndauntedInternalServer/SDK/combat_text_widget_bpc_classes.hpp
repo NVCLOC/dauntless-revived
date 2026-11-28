@@ -10,18 +10,18 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass combat_text_widget_bpc.combat_text_widget_bpc_C
-// 0x0010 (0x05D0 - 0x05C0)
+// 0x0010 (0x05A0 - 0x0590)
 class Ucombat_text_widget_bpc_C final : public UArchonCombatTextWidgetComponent
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x05C0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0590(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_combat_text_widget_bpc(int32 EntryPoint);

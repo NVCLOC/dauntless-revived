@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_escalation_experience_display_C::ExecuteUbergraph_w_escalation_experience_display(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_experience_display_C", "ExecuteUbergraph_w_escalation_experience_display");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_escalation_experience_display_C", "ExecuteUbergraph_w_escalation_experience_display", FuncInfo);
 
 	Params::w_escalation_experience_display_C_ExecuteUbergraph_w_escalation_experience_display Parms{};
 
@@ -41,10 +39,8 @@ void Uw_escalation_experience_display_C::ExecuteUbergraph_w_escalation_experienc
 
 void Uw_escalation_experience_display_C::OnLevelUp()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_experience_display_C", "OnLevelUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLevelUp", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Uw_escalation_experience_display_C::OnLevelUp()
 
 void Uw_escalation_experience_display_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_experience_display_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_escalation_experience_display_C_Tick Parms{};
 
@@ -77,10 +71,8 @@ void Uw_escalation_experience_display_C::Tick(const struct FGeometry& MyGeometry
 
 void Uw_escalation_experience_display_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_experience_display_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

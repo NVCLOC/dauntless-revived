@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubadge_notif_numeric_C::ExecuteUbergraph_badge_notif_numeric(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("badge_notif_numeric_C", "ExecuteUbergraph_badge_notif_numeric");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "badge_notif_numeric_C", "ExecuteUbergraph_badge_notif_numeric", FuncInfo);
 
 	Params::badge_notif_numeric_C_ExecuteUbergraph_badge_notif_numeric Parms{};
 
@@ -36,29 +34,25 @@ void Ubadge_notif_numeric_C::ExecuteUbergraph_badge_notif_numeric(int32 EntryPoi
 }
 
 
-// Function badge_notif_numeric.badge_notif_numeric_C.OnTrackingUpdated
-// (Event, Protected, BlueprintEvent)
-
-void Ubadge_notif_numeric_C::OnTrackingUpdated()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("badge_notif_numeric_C", "OnTrackingUpdated");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function badge_notif_numeric.badge_notif_numeric_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Ubadge_notif_numeric_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("badge_notif_numeric_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function badge_notif_numeric.badge_notif_numeric_C.OnTrackingUpdated
+// (Event, Protected, BlueprintEvent)
+
+void Ubadge_notif_numeric_C::OnTrackingUpdated()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTrackingUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

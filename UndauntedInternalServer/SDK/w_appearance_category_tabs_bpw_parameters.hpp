@@ -69,16 +69,6 @@ public:
 };
 DUMPER7_ASSERTS_w_appearance_category_tabs_bpw_C_ExecuteUbergraph_w_appearance_category_tabs_bpw;
 
-// Function w_appearance_category_tabs_bpw.w_appearance_category_tabs_bpw_C.UpdateButtonHints
-// 0x0050 (0x0050 - 0x0000)
-struct w_appearance_category_tabs_bpw_C_UpdateButtonHints final
-{
-public:
-	TSoftObjectPtr<class UTexture2D>              PreviousButton;                                    // 0x0000(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-	TSoftObjectPtr<class UTexture2D>              NextButton;                                        // 0x0028(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_w_appearance_category_tabs_bpw_C_UpdateButtonHints;
-
 // Function w_appearance_category_tabs_bpw.w_appearance_category_tabs_bpw_C.OnLoaded_267A00A8405FB467C655939B23A204B3
 // 0x0008 (0x0008 - 0x0000)
 struct w_appearance_category_tabs_bpw_C_OnLoaded_267A00A8405FB467C655939B23A204B3 final
@@ -96,6 +86,16 @@ public:
 	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_w_appearance_category_tabs_bpw_C_OnLoaded_267A00A8405FB467C655939B8A333B97;
+
+// Function w_appearance_category_tabs_bpw.w_appearance_category_tabs_bpw_C.UpdateButtonHints
+// 0x0050 (0x0050 - 0x0000)
+struct w_appearance_category_tabs_bpw_C_UpdateButtonHints final
+{
+public:
+	TSoftObjectPtr<class UTexture2D>              PreviousButton;                                    // 0x0000(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+	TSoftObjectPtr<class UTexture2D>              NextButton;                                        // 0x0028(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_w_appearance_category_tabs_bpw_C_UpdateButtonHints;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

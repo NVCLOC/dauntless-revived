@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // Class CustomMeshComponent.CustomMeshComponent
-// 0x0010 (0x0440 - 0x0430)
+// 0x0010 (0x0410 - 0x0400)
 class UCustomMeshComponent final : public UMeshComponent
 {
 public:
-	uint8                                         Pad_430[0x10];                                     // 0x0430(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_400[0x10];                                     // 0x0400(0x0010)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void AddCustomMeshTriangles(const TArray<struct FCustomMeshTriangle>& Triangles);

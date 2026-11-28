@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ugatherable_manager_C::ExecuteUbergraph_gatherable_manager(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "ExecuteUbergraph_gatherable_manager");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "gatherable_manager_C", "ExecuteUbergraph_gatherable_manager", FuncInfo);
 
 	Params::gatherable_manager_C_ExecuteUbergraph_gatherable_manager Parms{};
 
@@ -41,12 +39,30 @@ void Ugatherable_manager_C::ExecuteUbergraph_gatherable_manager(int32 EntryPoint
 
 void Ugatherable_manager_C::Ready_to_Spawn_Gatherables()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "Ready to Spawn Gatherables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Ready to Spawn Gatherables", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function gatherable_manager.gatherable_manager_C.Query Current Hunt Pass Complete
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// bool                                    bHasData                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// const struct FHuntPassSeasonDataTable&  HuntPassData                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void Ugatherable_manager_C::Query_Current_Hunt_Pass_Complete(bool bHasData, const struct FHuntPassSeasonDataTable& HuntPassData)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Query Current Hunt Pass Complete", FnName));
+
+	Params::gatherable_manager_C_Query_Current_Hunt_Pass_Complete Parms{};
+
+	Parms.bHasData = bHasData;
+	Parms.HuntPassData = std::move(HuntPassData);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -55,10 +71,8 @@ void Ugatherable_manager_C::Ready_to_Spawn_Gatherables()
 
 void Ugatherable_manager_C::OnFailedToSpawnGatherable()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "OnFailedToSpawnGatherable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailedToSpawnGatherable", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +85,8 @@ void Ugatherable_manager_C::OnFailedToSpawnGatherable()
 
 void Ugatherable_manager_C::OnGatherableSpawned(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "OnGatherableSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGatherableSpawned", FnName));
 
 	Params::gatherable_manager_C_OnGatherableSpawned Parms{};
 
@@ -89,10 +101,8 @@ void Ugatherable_manager_C::OnGatherableSpawned(class AActor* Actor)
 
 void Ugatherable_manager_C::SpawnNextGatherable()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "SpawnNextGatherable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnNextGatherable", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +113,8 @@ void Ugatherable_manager_C::SpawnNextGatherable()
 
 void Ugatherable_manager_C::SpawnNextGatherableType()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "SpawnNextGatherableType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnNextGatherableType", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +125,8 @@ void Ugatherable_manager_C::SpawnNextGatherableType()
 
 void Ugatherable_manager_C::SpawnGatherables()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "SpawnGatherables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnGatherables", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -133,10 +139,8 @@ void Ugatherable_manager_C::SpawnGatherables()
 
 void Ugatherable_manager_C::OnLoaded_B1D6316E4656D1DA0BDC5586A94D6264(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "OnLoaded_B1D6316E4656D1DA0BDC5586A94D6264");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_B1D6316E4656D1DA0BDC5586A94D6264", FnName));
 
 	Params::gatherable_manager_C_OnLoaded_B1D6316E4656D1DA0BDC5586A94D6264 Parms{};
 
@@ -153,10 +157,8 @@ void Ugatherable_manager_C::OnLoaded_B1D6316E4656D1DA0BDC5586A94D6264(class UCla
 
 void Ugatherable_manager_C::GetMapName(class FString* MapName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "GetMapName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMapName", FnName));
 
 	Params::gatherable_manager_C_GetMapName Parms{};
 
@@ -174,10 +176,8 @@ void Ugatherable_manager_C::GetMapName(class FString* MapName)
 
 void Ugatherable_manager_C::GetCurrentMapBiome(EHuntBiome* Biome)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "GetCurrentMapBiome");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentMapBiome", FnName));
 
 	Params::gatherable_manager_C_GetCurrentMapBiome Parms{};
 
@@ -195,10 +195,8 @@ void Ugatherable_manager_C::GetCurrentMapBiome(EHuntBiome* Biome)
 
 void Ugatherable_manager_C::GetHuntID(class FString* HuntID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "GetHuntID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHuntID", FnName));
 
 	Params::gatherable_manager_C_GetHuntID Parms{};
 
@@ -212,14 +210,12 @@ void Ugatherable_manager_C::GetHuntID(class FString* HuntID)
 // Function gatherable_manager.gatherable_manager_C.GetSpawnedGatherables
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>                   ReturnValue                                            (Parm, OutParm, ReturnParm, HasGetValueTypeHash)
+// TArray<class AActor*>                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm)
 
 TArray<class AActor*> Ugatherable_manager_C::GetSpawnedGatherables()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "GetSpawnedGatherables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSpawnedGatherables", FnName));
 
 	Params::gatherable_manager_C_GetSpawnedGatherables Parms{};
 
@@ -236,10 +232,8 @@ TArray<class AActor*> Ugatherable_manager_C::GetSpawnedGatherables()
 
 void Ugatherable_manager_C::GetHuntMapData(struct FHunt_MapInfo* MapInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_manager_C", "GetHuntMapData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHuntMapData", FnName));
 
 	Params::gatherable_manager_C_GetHuntMapData Parms{};
 

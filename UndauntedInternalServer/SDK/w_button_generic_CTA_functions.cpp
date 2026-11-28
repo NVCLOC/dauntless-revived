@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_button_generic_CTA_C::ExecuteUbergraph_w_button_generic_CTA(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_generic_CTA_C", "ExecuteUbergraph_w_button_generic_CTA");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_button_generic_CTA_C", "ExecuteUbergraph_w_button_generic_CTA", FuncInfo);
 
 	Params::w_button_generic_CTA_C_ExecuteUbergraph_w_button_generic_CTA Parms{};
 
@@ -43,10 +41,8 @@ void Uw_button_generic_CTA_C::ExecuteUbergraph_w_button_generic_CTA(int32 EntryP
 
 void Uw_button_generic_CTA_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_generic_CTA_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_button_generic_CTA_C_InputSwap Parms{};
 
@@ -61,10 +57,8 @@ void Uw_button_generic_CTA_C::InputSwap(const bool UsingGamepad)
 
 void Uw_button_generic_CTA_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_generic_CTA_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

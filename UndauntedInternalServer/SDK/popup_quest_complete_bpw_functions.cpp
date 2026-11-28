@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Upopup_quest_complete_bpw_C::ExecuteUbergraph_popup_quest_complete_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_quest_complete_bpw_C", "ExecuteUbergraph_popup_quest_complete_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "popup_quest_complete_bpw_C", "ExecuteUbergraph_popup_quest_complete_bpw", FuncInfo);
 
 	Params::popup_quest_complete_bpw_C_ExecuteUbergraph_popup_quest_complete_bpw Parms{};
 
@@ -36,15 +34,13 @@ void Upopup_quest_complete_bpw_C::ExecuteUbergraph_popup_quest_complete_bpw(int3
 }
 
 
-// Function popup_quest_complete_bpw.popup_quest_complete_bpw_C.OnScreenHideBeginEvent
-// (Event, Protected, BlueprintEvent)
+// Function popup_quest_complete_bpw.popup_quest_complete_bpw_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
-void Upopup_quest_complete_bpw_C::OnScreenHideBeginEvent()
+void Upopup_quest_complete_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_quest_complete_bpw_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,24 +51,20 @@ void Upopup_quest_complete_bpw_C::OnScreenHideBeginEvent()
 
 void Upopup_quest_complete_bpw_C::OnIntroFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_quest_complete_bpw_C", "OnIntroFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnIntroFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function popup_quest_complete_bpw.popup_quest_complete_bpw_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+// Function popup_quest_complete_bpw.popup_quest_complete_bpw_C.OnScreenHideBeginEvent
+// (Event, Protected, BlueprintEvent)
 
-void Upopup_quest_complete_bpw_C::Construct()
+void Upopup_quest_complete_bpw_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_quest_complete_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

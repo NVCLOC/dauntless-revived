@@ -10,18 +10,18 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass paperdoll_widget_panel_bpw.paperdoll_widget_panel_bpw_C
-// 0x0008 (0x0308 - 0x0300)
+// 0x0008 (0x0300 - 0x02F8)
 class Upaperdoll_widget_panel_bpw_C final : public UPaperDollWidgetPanel
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0300(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02F8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_paperdoll_widget_panel_bpw(int32 EntryPoint);

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_button_simple_base_large_C::ExecuteUbergraph_w_button_simple_base_large(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_simple_base_large_C", "ExecuteUbergraph_w_button_simple_base_large");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_button_simple_base_large_C", "ExecuteUbergraph_w_button_simple_base_large", FuncInfo);
 
 	Params::w_button_simple_base_large_C_ExecuteUbergraph_w_button_simple_base_large Parms{};
 
@@ -43,10 +41,8 @@ void Uw_button_simple_base_large_C::ExecuteUbergraph_w_button_simple_base_large(
 
 void Uw_button_simple_base_large_C::SetIsSelected(bool IsSelected)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_simple_base_large_C", "SetIsSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsSelected", FnName));
 
 	Params::w_button_simple_base_large_C_SetIsSelected Parms{};
 
@@ -63,10 +59,8 @@ void Uw_button_simple_base_large_C::SetIsSelected(bool IsSelected)
 
 void Uw_button_simple_base_large_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_simple_base_large_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_button_simple_base_large_C_PreConstruct Parms{};
 

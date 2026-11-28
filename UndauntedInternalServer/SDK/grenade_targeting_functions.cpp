@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Agrenade_targeting_C::ExecuteUbergraph_grenade_targeting(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "ExecuteUbergraph_grenade_targeting");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "grenade_targeting_C", "ExecuteUbergraph_grenade_targeting", FuncInfo);
 
 	Params::grenade_targeting_C_ExecuteUbergraph_grenade_targeting Parms{};
 
@@ -48,10 +46,8 @@ void Agrenade_targeting_C::ExecuteUbergraph_grenade_targeting(int32 EntryPoint)
 
 void Agrenade_targeting_C::PrimeEffects(class UParticleSystem* HeldSparkleEffect, const struct FVector& HeldSparkleColor, class UParticleSystem* GroundEffect_0, const struct FVector& GroundEffectColor, class UAkAudioEventBase* PrimedGrenadeSound, const struct FVector& SplineColor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "PrimeEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrimeEffects", FnName));
 
 	Params::grenade_targeting_C_PrimeEffects Parms{};
 
@@ -71,10 +67,8 @@ void Agrenade_targeting_C::PrimeEffects(class UParticleSystem* HeldSparkleEffect
 
 void Agrenade_targeting_C::TurnOffTrajectory()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "TurnOffTrajectory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOffTrajectory", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -87,10 +81,8 @@ void Agrenade_targeting_C::TurnOffTrajectory()
 
 void Agrenade_targeting_C::UpdateGroundEffect(const struct FVector& Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "UpdateGroundEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateGroundEffect", FnName));
 
 	Params::grenade_targeting_C_UpdateGroundEffect Parms{};
 
@@ -105,10 +97,8 @@ void Agrenade_targeting_C::UpdateGroundEffect(const struct FVector& Location)
 
 void Agrenade_targeting_C::DrawProjectileTrajectory()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "DrawProjectileTrajectory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawProjectileTrajectory", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -121,10 +111,8 @@ void Agrenade_targeting_C::DrawProjectileTrajectory()
 
 void Agrenade_targeting_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::grenade_targeting_C_ReceiveEndPlay Parms{};
 
@@ -141,10 +129,8 @@ void Agrenade_targeting_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void Agrenade_targeting_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::grenade_targeting_C_ReceiveTick Parms{};
 
@@ -159,10 +145,8 @@ void Agrenade_targeting_C::ReceiveTick(float DeltaSeconds)
 
 void Agrenade_targeting_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -179,10 +163,8 @@ void Agrenade_targeting_C::ReceiveBeginPlay()
 
 void Agrenade_targeting_C::GetStartLocationAndVelocity(class AActor* Actor, struct FMinimalViewInfo& Camera_View, class UCameraComponent* FollowCam_0, struct FVector* StartLocation_0, struct FVector* Velocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "GetStartLocationAndVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetStartLocationAndVelocity", FnName));
 
 	Params::grenade_targeting_C_GetStartLocationAndVelocity Parms{};
 
@@ -211,10 +193,8 @@ void Agrenade_targeting_C::GetStartLocationAndVelocity(class AActor* Actor, stru
 
 void Agrenade_targeting_C::SetupSplineArc(int32 NumSegmentsToAdd, class UStaticMesh* MeshToUse, const struct FVector& MeshColor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "SetupSplineArc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSplineArc", FnName));
 
 	Params::grenade_targeting_C_SetupSplineArc Parms{};
 
@@ -231,10 +211,8 @@ void Agrenade_targeting_C::SetupSplineArc(int32 NumSegmentsToAdd, class UStaticM
 
 void Agrenade_targeting_C::RenderSplineArc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "RenderSplineArc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RenderSplineArc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -248,10 +226,8 @@ void Agrenade_targeting_C::RenderSplineArc()
 
 void Agrenade_targeting_C::RenderSplineArcMesh(bool ShowMesh, int32 MeshIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "RenderSplineArcMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RenderSplineArcMesh", FnName));
 
 	Params::grenade_targeting_C_RenderSplineArcMesh Parms{};
 
@@ -270,10 +246,8 @@ void Agrenade_targeting_C::RenderSplineArcMesh(bool ShowMesh, int32 MeshIndex)
 
 void Agrenade_targeting_C::RenderSplineArcFX(bool ShowFX, int32 FXIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "RenderSplineArcFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RenderSplineArcFX", FnName));
 
 	Params::grenade_targeting_C_RenderSplineArcFX Parms{};
 
@@ -287,14 +261,12 @@ void Agrenade_targeting_C::RenderSplineArcFX(bool ShowFX, int32 FXIndex)
 // Function grenade_targeting.grenade_targeting_C.CalculateSplinePoints
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FVector>*                 SplinePoints                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FVector>*                 SplinePoints                                           (Parm, OutParm, ZeroConstructor)
 
 void Agrenade_targeting_C::CalculateSplinePoints(TArray<struct FVector>* SplinePoints)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("grenade_targeting_C", "CalculateSplinePoints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateSplinePoints", FnName));
 
 	Params::grenade_targeting_C_CalculateSplinePoints Parms{};
 

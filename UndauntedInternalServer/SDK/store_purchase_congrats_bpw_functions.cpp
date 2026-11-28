@@ -23,48 +23,12 @@ SDK_NAMESPACE_START
 
 void Ustore_purchase_congrats_bpw_C::ExecuteUbergraph_store_purchase_congrats_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_purchase_congrats_bpw_C", "ExecuteUbergraph_store_purchase_congrats_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "store_purchase_congrats_bpw_C", "ExecuteUbergraph_store_purchase_congrats_bpw", FuncInfo);
 
 	Params::store_purchase_congrats_bpw_C_ExecuteUbergraph_store_purchase_congrats_bpw Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function store_purchase_congrats_bpw.store_purchase_congrats_bpw_C.WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0
-// (BlueprintEvent)
-
-void Ustore_purchase_congrats_bpw_C::WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_purchase_congrats_bpw_C", "WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function store_purchase_congrats_bpw.store_purchase_congrats_bpw_C.OnAnimationStarted
-// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
-// Parameters:
-// const class UWidgetAnimation*           Animation                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Ustore_purchase_congrats_bpw_C::OnAnimationStarted(const class UWidgetAnimation* Animation)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_purchase_congrats_bpw_C", "OnAnimationStarted");
-
-	Params::store_purchase_congrats_bpw_C_OnAnimationStarted Parms{};
-
-	Parms.Animation = Animation;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -75,10 +39,8 @@ void Ustore_purchase_congrats_bpw_C::OnAnimationStarted(const class UWidgetAnima
 
 void Ustore_purchase_congrats_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_purchase_congrats_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,16 +53,44 @@ void Ustore_purchase_congrats_bpw_C::Construct()
 
 class UWidget* Ustore_purchase_congrats_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_purchase_congrats_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::store_purchase_congrats_bpw_C_GetDefaultFocusedWidget Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function store_purchase_congrats_bpw.store_purchase_congrats_bpw_C.OnAnimationStarted
+// (BlueprintCosmetic, Event, Protected, BlueprintEvent)
+// Parameters:
+// const class UWidgetAnimation*           Animation                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Ustore_purchase_congrats_bpw_C::OnAnimationStarted(const class UWidgetAnimation* Animation)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationStarted", FnName));
+
+	Params::store_purchase_congrats_bpw_C_OnAnimationStarted Parms{};
+
+	Parms.Animation = Animation;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function store_purchase_congrats_bpw.store_purchase_congrats_bpw_C.WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0
+// (BlueprintEvent)
+
+void Ustore_purchase_congrats_bpw_C::WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WidgetAnimationEvt_intro_K2Node_WidgetAnimationEvent_0", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "behemoth_part_type_structs.hpp"
 #include "behemoth_bodypart_type_structs.hpp"
+#include "behemoth_part_type_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -28,7 +28,7 @@ public:
 	TScriptInterface<class Ibpi_gamestate_C>      K2Node_DynamicCast_AsBpi_Gamestate;                // 0x0010(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0020(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_21[0x7];                                       // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AArchonBehemoth*>                CallFunc_GetSpawnedBehemoths_SpawnedBehemoths;     // 0x0028(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonBehemoth*>                CallFunc_GetSpawnedBehemoths_SpawnedBehemoths;     // 0x0028(0x0010)(ZeroConstructor, ReferenceParm)
 	TDelegate<void(class Umonsterpart_bpc_C* PartChanged)> K2Node_CreateDelegate_OutputDelegate;     // 0x0038(0x0010)(ZeroConstructor, NoDestructor)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x004C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -43,16 +43,16 @@ public:
 	class AArchonBehemoth*                        CallFunc_Array_Get_Item;                           // 0x0088(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 K2Node_CustomEvent_Behemoth;                       // 0x0090(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Umonsterpart_bpc_C*                     K2Node_CustomEvent_PartChanged;                    // 0x0098(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<Ebehemoth_part_type>                   K2Node_MakeArray_Array;                            // 0x00A0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<Ebehemoth_part_type>                   K2Node_MakeArray_Array;                            // 0x00A0(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Loop_Counter_Variable_1;                  // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue;      // 0x00B4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x00B5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_B6[0x2];                                       // 0x00B6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x00B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_BC[0x4];                                       // 0x00BC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<Ebehemoth_part_type>                   K2Node_MakeArray_Array_1;                          // 0x00C0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<Ebehemoth_bodypart_type>               K2Node_MakeArray_Array_2;                          // 0x00D0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class UMonsterPartComponent*>          CallFunc_GetMonsterPartsFiltered_MonsterPartsFound; // 0x00E0(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<Ebehemoth_part_type>                   K2Node_MakeArray_Array_1;                          // 0x00C0(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<Ebehemoth_bodypart_type>               K2Node_MakeArray_Array_2;                          // 0x00D0(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class UMonsterPartComponent*>          CallFunc_GetMonsterPartsFiltered_MonsterPartsFound; // 0x00E0(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	class UMonsterPartComponent*                  CallFunc_Array_Get_Item_1;                         // 0x00F0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_FC[0x4];                                       // 0x00FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])

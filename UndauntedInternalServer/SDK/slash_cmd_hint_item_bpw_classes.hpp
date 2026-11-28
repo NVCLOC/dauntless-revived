@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass slash_cmd_hint_item_bpw.slash_cmd_hint_item_bpw_C
-// 0x0000 (0x0480 - 0x0480)
+// 0x0000 (0x0478 - 0x0478)
 class Uslash_cmd_hint_item_bpw_C final : public USlashCommandHintItemWidget
 {
 public:

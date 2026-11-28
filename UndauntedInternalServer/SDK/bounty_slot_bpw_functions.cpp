@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubounty_slot_bpw_C::ExecuteUbergraph_bounty_slot_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_slot_bpw_C", "ExecuteUbergraph_bounty_slot_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bounty_slot_bpw_C", "ExecuteUbergraph_bounty_slot_bpw", FuncInfo);
 
 	Params::bounty_slot_bpw_C_ExecuteUbergraph_bounty_slot_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Ubounty_slot_bpw_C::ExecuteUbergraph_bounty_slot_bpw(int32 EntryPoint)
 
 void Ubounty_slot_bpw_C::BndEvt__w_button_confirm_K2Node_ComponentBoundEvent_4_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_slot_bpw_C", "BndEvt__w_button_confirm_K2Node_ComponentBoundEvent_4_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__w_button_confirm_K2Node_ComponentBoundEvent_4_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::bounty_slot_bpw_C_BndEvt__w_button_confirm_K2Node_ComponentBoundEvent_4_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -61,10 +57,8 @@ void Ubounty_slot_bpw_C::BndEvt__w_button_confirm_K2Node_ComponentBoundEvent_4_O
 
 void Ubounty_slot_bpw_C::CustomEvent_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_slot_bpw_C", "CustomEvent_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent_0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Ubounty_slot_bpw_C::CustomEvent_0()
 
 void Ubounty_slot_bpw_C::SetInputKeyVisibility(ESlateVisibility InputKeyVis)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_slot_bpw_C", "SetInputKeyVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInputKeyVisibility", FnName));
 
 	Params::bounty_slot_bpw_C_SetInputKeyVisibility Parms{};
 
@@ -95,10 +87,8 @@ void Ubounty_slot_bpw_C::SetInputKeyVisibility(ESlateVisibility InputKeyVis)
 
 void Ubounty_slot_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_slot_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Ubounty_slot_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnBut
 
 void Ubounty_slot_bpw_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_slot_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::bounty_slot_bpw_C_InputSwap Parms{};
 
@@ -124,29 +112,25 @@ void Ubounty_slot_bpw_C::InputSwap(const bool UsingGamepad)
 }
 
 
-// Function bounty_slot_bpw.bounty_slot_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Ubounty_slot_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_slot_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function bounty_slot_bpw.bounty_slot_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
 void Ubounty_slot_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_slot_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function bounty_slot_bpw.bounty_slot_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Ubounty_slot_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -157,10 +141,8 @@ void Ubounty_slot_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnBut
 
 void Ubounty_slot_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_slot_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

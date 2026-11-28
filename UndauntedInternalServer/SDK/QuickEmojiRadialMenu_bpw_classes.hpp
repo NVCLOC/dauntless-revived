@@ -10,19 +10,19 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "UMG_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass QuickEmojiRadialMenu_bpw.QuickEmojiRadialMenu_bpw_C
-// 0x0008 (0x03E8 - 0x03E0)
+// 0x0008 (0x03E0 - 0x03D8)
 class UQuickEmojiRadialMenu_bpw_C final : public UQuickEmojiRadialMenu
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03E0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_QuickEmojiRadialMenu_bpw(int32 EntryPoint);

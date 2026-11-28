@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Agatherable_driveby_base_bp_C::ExecuteUbergraph_gatherable_driveby_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "ExecuteUbergraph_gatherable_driveby_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "gatherable_driveby_base_bp_C", "ExecuteUbergraph_gatherable_driveby_base_bp", FuncInfo);
 
 	Params::gatherable_driveby_base_bp_C_ExecuteUbergraph_gatherable_driveby_base_bp Parms{};
 
@@ -43,10 +41,8 @@ void Agatherable_driveby_base_bp_C::ExecuteUbergraph_gatherable_driveby_base_bp(
 
 void Agatherable_driveby_base_bp_C::OnPickupPayload_Client(class AArchonCharacter* PlayerPickingUp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "OnPickupPayload_Client");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPickupPayload_Client", FnName));
 
 	Params::gatherable_driveby_base_bp_C_OnPickupPayload_Client Parms{};
 
@@ -61,10 +57,8 @@ void Agatherable_driveby_base_bp_C::OnPickupPayload_Client(class AArchonCharacte
 
 void Agatherable_driveby_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Agatherable_driveby_base_bp_C::ReceiveBeginPlay()
 
 void Agatherable_driveby_base_bp_C::ReceiveDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Agatherable_driveby_base_bp_C::ReceiveDestroyed()
 
 void Agatherable_driveby_base_bp_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "ReceiveGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Agatherable_driveby_base_bp_C::ReceiveGameplayStart()
 
 void Agatherable_driveby_base_bp_C::OnPickupPayload(class AArchonCharacter* PlayerPickingUp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "OnPickupPayload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPickupPayload", FnName));
 
 	Params::gatherable_driveby_base_bp_C_OnPickupPayload Parms{};
 
@@ -123,10 +111,8 @@ void Agatherable_driveby_base_bp_C::OnPickupPayload(class AArchonCharacter* Play
 
 void Agatherable_driveby_base_bp_C::EventOnDisableHighlight()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "EventOnDisableHighlight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventOnDisableHighlight", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void Agatherable_driveby_base_bp_C::EventOnDisableHighlight()
 
 void Agatherable_driveby_base_bp_C::EventOnEnableHighlight(float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "EventOnEnableHighlight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventOnEnableHighlight", FnName));
 
 	Params::gatherable_driveby_base_bp_C_EventOnEnableHighlight Parms{};
 
@@ -164,10 +148,8 @@ void Agatherable_driveby_base_bp_C::EventOnEnableHighlight(float Duration)
 
 void Agatherable_driveby_base_bp_C::BndEvt__Sphere_K2Node_ComponentBoundEvent_318_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "BndEvt__Sphere_K2Node_ComponentBoundEvent_318_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Sphere_K2Node_ComponentBoundEvent_318_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::gatherable_driveby_base_bp_C_BndEvt__Sphere_K2Node_ComponentBoundEvent_318_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -190,10 +172,8 @@ void Agatherable_driveby_base_bp_C::BndEvt__Sphere_K2Node_ComponentBoundEvent_31
 
 void Agatherable_driveby_base_bp_C::SetMesh(TSoftObjectPtr<class UStaticMesh> Mesh, TSoftObjectPtr<class UParticleSystem> VFX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "SetMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMesh", FnName));
 
 	Params::gatherable_driveby_base_bp_C_SetMesh Parms{};
 
@@ -214,10 +194,8 @@ void Agatherable_driveby_base_bp_C::SetMesh(TSoftObjectPtr<class UStaticMesh> Me
 
 void Agatherable_driveby_base_bp_C::SpawnShinyLoot(class FName LootID, const struct Feqs_lobbed_projectile_data& ShinyInfo, class UEnvQuery* ShinyEQS, float LifeTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "SpawnShinyLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnShinyLoot", FnName));
 
 	Params::gatherable_driveby_base_bp_C_SpawnShinyLoot Parms{};
 
@@ -235,10 +213,8 @@ void Agatherable_driveby_base_bp_C::SpawnShinyLoot(class FName LootID, const str
 
 void Agatherable_driveby_base_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -251,10 +227,8 @@ void Agatherable_driveby_base_bp_C::UserConstructionScript()
 
 void Agatherable_driveby_base_bp_C::Grant_Abilities_On_Pickup(class AArchonCharacter* Character)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "Grant Abilities On Pickup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Grant Abilities On Pickup", FnName));
 
 	Params::gatherable_driveby_base_bp_C_Grant_Abilities_On_Pickup Parms{};
 
@@ -271,10 +245,8 @@ void Agatherable_driveby_base_bp_C::Grant_Abilities_On_Pickup(class AArchonChara
 
 void Agatherable_driveby_base_bp_C::Grant_Buffs_On_Pickup(class AArchonCharacter* Character)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "Grant Buffs On Pickup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Grant Buffs On Pickup", FnName));
 
 	Params::gatherable_driveby_base_bp_C_Grant_Buffs_On_Pickup Parms{};
 
@@ -292,10 +264,8 @@ void Agatherable_driveby_base_bp_C::Grant_Buffs_On_Pickup(class AArchonCharacter
 
 void Agatherable_driveby_base_bp_C::EnableHighlightForDuration(float Duration, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "EnableHighlightForDuration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableHighlightForDuration", FnName));
 
 	Params::gatherable_driveby_base_bp_C_EnableHighlightForDuration Parms{};
 
@@ -316,10 +286,8 @@ void Agatherable_driveby_base_bp_C::EnableHighlightForDuration(float Duration, b
 
 void Agatherable_driveby_base_bp_C::SetGrantItemID(const class FString& GatherID, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "SetGrantItemID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGrantItemID", FnName));
 
 	Params::gatherable_driveby_base_bp_C_SetGrantItemID Parms{};
 
@@ -340,10 +308,8 @@ void Agatherable_driveby_base_bp_C::SetGrantItemID(const class FString& GatherID
 
 void Agatherable_driveby_base_bp_C::SetTrackingID(const struct FGuid& TrackingId, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "SetTrackingID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTrackingID", FnName));
 
 	Params::gatherable_driveby_base_bp_C_SetTrackingID Parms{};
 
@@ -363,10 +329,8 @@ void Agatherable_driveby_base_bp_C::SetTrackingID(const struct FGuid& TrackingId
 
 void Agatherable_driveby_base_bp_C::GetTrackingID(struct FGuid* TrackingId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "GetTrackingID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTrackingID", FnName));
 
 	Params::gatherable_driveby_base_bp_C_GetTrackingID Parms{};
 
@@ -385,10 +349,8 @@ void Agatherable_driveby_base_bp_C::GetTrackingID(struct FGuid* TrackingId)
 
 bool Agatherable_driveby_base_bp_C::SetGatherableVisible(bool IsVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "SetGatherableVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGatherableVisible", FnName));
 
 	Params::gatherable_driveby_base_bp_C_SetGatherableVisible Parms{};
 
@@ -408,10 +370,8 @@ bool Agatherable_driveby_base_bp_C::SetGatherableVisible(bool IsVisible)
 
 void Agatherable_driveby_base_bp_C::Can_Actor_Collect_Gatherable(class AActor* Actor, bool* Can_Collect) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_driveby_base_bp_C", "Can Actor Collect Gatherable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Can Actor Collect Gatherable", FnName));
 
 	Params::gatherable_driveby_base_bp_C_Can_Actor_Collect_Gatherable Parms{};
 

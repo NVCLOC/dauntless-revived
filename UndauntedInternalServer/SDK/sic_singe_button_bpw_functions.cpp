@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Usic_singe_button_bpw_C::ExecuteUbergraph_sic_singe_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sic_singe_button_bpw_C", "ExecuteUbergraph_sic_singe_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "sic_singe_button_bpw_C", "ExecuteUbergraph_sic_singe_button_bpw", FuncInfo);
 
 	Params::sic_singe_button_bpw_C_ExecuteUbergraph_sic_singe_button_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Usic_singe_button_bpw_C::ExecuteUbergraph_sic_singe_button_bpw(int32 EntryP
 
 void Usic_singe_button_bpw_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sic_singe_button_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::sic_singe_button_bpw_C_OnInputSwap Parms{};
 
@@ -61,10 +57,8 @@ void Usic_singe_button_bpw_C::OnInputSwap(const bool bUsingGamepad)
 
 void Usic_singe_button_bpw_C::BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sic_singe_button_bpw_C", "BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Usic_singe_button_bpw_C::BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButt
 
 void Usic_singe_button_bpw_C::BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sic_singe_button_bpw_C", "BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Usic_singe_button_bpw_C::BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButt
 
 void Usic_singe_button_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sic_singe_button_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Usic_singe_button_bpw_C::Construct()
 
 void Usic_singe_button_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sic_singe_button_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::sic_singe_button_bpw_C_PreConstruct Parms{};
 
@@ -125,10 +113,8 @@ void Usic_singe_button_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Usic_singe_button_bpw_C::SetLabel(const class FText& NewLabel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("sic_singe_button_bpw_C", "SetLabel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLabel", FnName));
 
 	Params::sic_singe_button_bpw_C_SetLabel Parms{};
 

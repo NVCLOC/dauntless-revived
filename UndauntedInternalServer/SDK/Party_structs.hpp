@@ -202,6 +202,18 @@ public:
 };
 DUMPER7_ASSERTS_FOnlinePartyRepDataBase;
 
+// ScriptStruct Party.SocialChatChannelConfig
+// 0x0040 (0x0040 - 0x0000)
+struct FSocialChatChannelConfig final
+{
+public:
+	class USocialUser*                            SocialUser;                                        // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_8[0x10];                                       // 0x0008(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class USocialChatChannel*>             ListenChannels;                                    // 0x0018(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+	uint8                                         Pad_28[0x18];                                      // 0x0028(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
+};
+DUMPER7_ASSERTS_FSocialChatChannelConfig;
+
 // ScriptStruct Party.PartyMemberRepData
 // 0x0118 (0x0130 - 0x0018)
 struct FPartyMemberRepData final : public FOnlinePartyRepDataBase
@@ -241,18 +253,6 @@ public:
 };
 DUMPER7_ASSERTS_FPartyPlatformSessionInfo;
 
-// ScriptStruct Party.SocialChatChannelConfig
-// 0x0040 (0x0040 - 0x0000)
-struct FSocialChatChannelConfig final
-{
-public:
-	class USocialUser*                            SocialUser;                                        // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_8[0x10];                                       // 0x0008(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class USocialChatChannel*>             ListenChannels;                                    // 0x0018(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_28[0x18];                                      // 0x0028(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FSocialChatChannelConfig;
-
 // ScriptStruct Party.PartyRepData
 // 0x0068 (0x0080 - 0x0018)
 struct FPartyRepData final : public FOnlinePartyRepDataBase
@@ -261,7 +261,7 @@ public:
 	uint8                                         Pad_18[0x8];                                       // 0x0018(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPartyPrivacySettings                  PrivacySettings;                                   // 0x0020(0x0003)(NoDestructor, Protected, NativeAccessSpecifierProtected)
 	uint8                                         Pad_23[0x35];                                      // 0x0023(0x0035)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FPartyPlatformSessionInfo>      PlatformSessions;                                  // 0x0058(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPartyPlatformSessionInfo>      PlatformSessions;                                  // 0x0058(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	uint8                                         Pad_68[0x18];                                      // 0x0068(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FPartyRepData;

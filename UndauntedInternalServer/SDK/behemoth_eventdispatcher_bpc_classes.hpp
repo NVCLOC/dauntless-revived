@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "behemoth_state_event_structs.hpp"
-#include "behemoth_states_enum_structs.hpp"
-#include "Engine_classes.hpp"
-#include "Archon_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "behemoth_states_enum_structs.hpp"
+#include "behemoth_state_event_structs.hpp"
+#include "Archon_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "Engine_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -27,7 +27,7 @@ class Ubehemoth_eventdispatcher_bpc_C final : public UActorComponent
 public:
 	TMulticastInlineDelegate<void(Ebehemoth_states_enum State, Ebehemoth_state_event ChangeThatHappened)> AuthOnStateChanged; // 0x00B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(class FName CustomNotifyEventName)> OnCustomNotifyEvent;           // 0x00C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifiersRegisteredToModifyOutgoingDamagePreMitigation; // 0x00D0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModifiersRegisteredToModifyOutgoingDamagePreMitigation; // 0x00D0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TMulticastInlineDelegate<void(const struct FArchonAbilityDamageInfo& DamageInfo, float DamageDealt, class AActor* DamagedActor)> OnHitWithPhysicalAttack; // 0x00E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(const struct FVector& SlamLocation, class UClass* SlamClass)> OnDidSlamAttack; // 0x00F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	TMulticastInlineDelegate<void(class AArchonCharacter* FrozenCharacter)> OnFrozePlayer;           // 0x0100(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)

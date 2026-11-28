@@ -12,10 +12,10 @@
 
 #include "buff_GUID_pair_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
-#include "hunt_mod_soft_guid_pair_structs.hpp"
+#include "Archon_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
+#include "hunt_mod_soft_guid_pair_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -121,7 +121,7 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess_1;                     // 0x0520(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_521[0x3];                                      // 0x0521(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0524(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AArchonBehemoth*>                CallFunc_GetSpawnedBehemoths_Behemoths;            // 0x0528(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonBehemoth*>                CallFunc_GetSpawnedBehemoths_Behemoths;            // 0x0528(0x0010)(ZeroConstructor, ReferenceParm)
 	class AArchonBehemoth*                        CallFunc_Array_Get_Item_5;                         // 0x0538(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0540(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class UArchonBuffableComponent*               CallFunc_GetComponentByClass_ReturnValue;          // 0x0550(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -137,8 +137,8 @@ public:
 	class AActor*                                 K2Node_CustomEvent_DestroyedActor;                 // 0x0588(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_9;                 // 0x0590(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_594[0x4];                                      // 0x0594(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0598(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x05A8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates; // 0x0598(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters; // 0x05A8(0x0010)(ZeroConstructor, ReferenceParm)
 	class AArchonCharacter*                       CallFunc_Array_Get_Item_6;                         // 0x05B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UArchonBuffableComponent*               CallFunc_GetComponentByClass_ReturnValue_1;        // 0x05C0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue;      // 0x05C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -181,8 +181,8 @@ public:
 	class AActor*                                 CallFunc_BeginDeferredActorSpawnFromClass_ReturnValue; // 0x0730(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Aglobal_modifier_actor_bp_C*            CallFunc_FinishSpawningActor_ReturnValue;          // 0x0738(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UArchonBuffableComponent*               CallFunc_GetComponentByClass_ReturnValue_2;        // 0x0740(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates_1; // 0x0748(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters_1; // 0x0758(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonPlayerState*>             CallFunc_GetPlayerStatesAndCharacters_PlayerStates_1; // 0x0748(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class AArchonCharacter*>               CallFunc_GetPlayerStatesAndCharacters_PlayerCharacters_1; // 0x0758(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0768(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_769[0x7];                                      // 0x0769(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AArchonCharacter*                       CallFunc_Array_Get_Item_8;                         // 0x0770(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -253,7 +253,7 @@ struct modifier_manager_bpc_C_AuthStopModifiersByGUID final
 {
 public:
 	struct FGuid                                  Guid;                                              // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AArchonBuff*>                    CallFunc_GetModifierBuffsByGUID_Buffs;             // 0x0010(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonBuff*>                    CallFunc_GetModifierBuffsByGUID_Buffs;             // 0x0010(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonBuff*                            CallFunc_Array_Get_Item;                           // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -273,8 +273,8 @@ struct modifier_manager_bpc_C_GetModifierBuffsByGUID final
 {
 public:
 	struct FGuid                                  Guid;                                              // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AArchonBuff*>                    Buffs;                                             // 0x0010(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class AArchonBuff*>                    L_Buffs;                                           // 0x0020(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
+	TArray<class AArchonBuff*>                    Buffs;                                             // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class AArchonBuff*>                    L_Buffs;                                           // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -291,7 +291,7 @@ DUMPER7_ASSERTS_modifier_manager_bpc_C_GetModifierBuffsByGUID;
 struct modifier_manager_bpc_C_AuthQueueActorsForCleanup final
 {
 public:
-	TArray<class AActor*>                         ActorsToBeCleaned;                                 // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         ActorsToBeCleaned;                                 // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -386,7 +386,7 @@ DUMPER7_ASSERTS_modifier_manager_bpc_C_AuthStopAllActiveModifiers;
 struct modifier_manager_bpc_C_AuthClearAllModifiers final
 {
 public:
-	TArray<struct FGuid>                          L_GUIDS;                                           // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FGuid>                          L_GUIDS;                                           // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -408,8 +408,8 @@ DUMPER7_ASSERTS_modifier_manager_bpc_C_AuthClearAllModifiers;
 struct modifier_manager_bpc_C_AuthGetAllModifiers final
 {
 public:
-	TArray<class AArchonBuff*>                    Modifiers;                                         // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class AArchonBuff*>                    L_Modifiers;                                       // 0x0010(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
+	TArray<class AArchonBuff*>                    Modifiers;                                         // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class AArchonBuff*>                    L_Modifiers;                                       // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 CallFunc_GetOwner_ReturnValue;                     // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

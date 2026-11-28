@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uskyfisher_base_node_C::ExecuteUbergraph_skyfisher_base_node(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_base_node_C", "ExecuteUbergraph_skyfisher_base_node");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfisher_base_node_C", "ExecuteUbergraph_skyfisher_base_node", FuncInfo);
 
 	Params::skyfisher_base_node_C_ExecuteUbergraph_skyfisher_base_node Parms{};
 
@@ -43,10 +41,8 @@ void Uskyfisher_base_node_C::ExecuteUbergraph_skyfisher_base_node(int32 EntryPoi
 
 void Uskyfisher_base_node_C::BP_OnEnter(const struct FOnEnterParams& EnterParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher_base_node_C", "BP_OnEnter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEnter", FnName));
 
 	Params::skyfisher_base_node_C_BP_OnEnter Parms{};
 

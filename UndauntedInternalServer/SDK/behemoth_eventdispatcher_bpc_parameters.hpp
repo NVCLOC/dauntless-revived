@@ -11,10 +11,10 @@
 #include "Basic.hpp"
 
 #include "Archon_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "GameplayTags_structs.hpp"
-#include "behemoth_state_event_structs.hpp"
 #include "behemoth_states_enum_structs.hpp"
+#include "GameplayTags_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "behemoth_state_event_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -31,7 +31,7 @@ public:
 	class AActor*                                 CallFunc_GetOwner_ReturnValue;                     // 0x0018(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0020(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0030(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> CallFunc_AddPrioritizedModifier_OutModifierList; // 0x0040(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> CallFunc_AddPrioritizedModifier_OutModifierList; // 0x0040(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x0050(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_2;              // 0x0060(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Array_Contains_ReturnValue;               // 0x0070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -44,9 +44,9 @@ DUMPER7_ASSERTS_behemoth_eventdispatcher_bpc_C_RegisterToPreMitigateOutgoingDama
 struct behemoth_eventdispatcher_bpc_C_AddPrioritizedModifier final
 {
 public:
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModList;                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> ModList;                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	TScriptInterface<class Ibpi_damageevent_modifier_C> NewMod;                                      // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor)
-	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> OutModifierList;                     // 0x0020(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>> OutModifierList;                     // 0x0020(0x0010)(Parm, OutParm, ZeroConstructor)
 	int32                                         CallFunc_Array_AddUnique_ReturnValue;              // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_GetModifyDamageEventPriority_Priority;    // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_AddUnique_ReturnValue_1;            // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

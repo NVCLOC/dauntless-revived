@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function mesh_swap_interaction_bp.mesh_swap_interaction_bp_C.ExecuteUbergraph_mesh_swap_interaction_bp
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Amesh_swap_interaction_bp_C::ExecuteUbergraph_mesh_swap_interaction_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "ExecuteUbergraph_mesh_swap_interaction_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mesh_swap_interaction_bp_C", "ExecuteUbergraph_mesh_swap_interaction_bp", FuncInfo);
 
 	Params::mesh_swap_interaction_bp_C_ExecuteUbergraph_mesh_swap_interaction_bp Parms{};
 
@@ -41,10 +39,8 @@ void Amesh_swap_interaction_bp_C::ExecuteUbergraph_mesh_swap_interaction_bp(int3
 
 void Amesh_swap_interaction_bp_C::BndEvt__base_interactioncode_component_K2Node_ComponentBoundEvent_1_OnUnhighlightInteraction__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "BndEvt__base_interactioncode_component_K2Node_ComponentBoundEvent_1_OnUnhighlightInteraction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__base_interactioncode_component_K2Node_ComponentBoundEvent_1_OnUnhighlightInteraction__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Amesh_swap_interaction_bp_C::BndEvt__base_interactioncode_component_K2Node_
 
 void Amesh_swap_interaction_bp_C::BndEvt__base_interactioncode_component_K2Node_ComponentBoundEvent_0_OnHighlightInteraction__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "BndEvt__base_interactioncode_component_K2Node_ComponentBoundEvent_0_OnHighlightInteraction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__base_interactioncode_component_K2Node_ComponentBoundEvent_0_OnHighlightInteraction__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Amesh_swap_interaction_bp_C::BndEvt__base_interactioncode_component_K2Node_
 
 void Amesh_swap_interaction_bp_C::ClientOnUserRemainingUsesZero(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "ClientOnUserRemainingUsesZero");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientOnUserRemainingUsesZero", FnName));
 
 	Params::mesh_swap_interaction_bp_C_ClientOnUserRemainingUsesZero Parms{};
 
@@ -89,10 +81,8 @@ void Amesh_swap_interaction_bp_C::ClientOnUserRemainingUsesZero(class UArchonInt
 
 void Amesh_swap_interaction_bp_C::OnMeshSwap()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "OnMeshSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMeshSwap", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Amesh_swap_interaction_bp_C::OnMeshSwap()
 
 void Amesh_swap_interaction_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "OnUserCompletedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCompletedInteraction", FnName));
 
 	Params::mesh_swap_interaction_bp_C_OnUserCompletedInteraction Parms{};
 
@@ -125,10 +113,8 @@ void Amesh_swap_interaction_bp_C::OnUserCompletedInteraction(class UArchonIntera
 
 void Amesh_swap_interaction_bp_C::OnUserCanceledInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "OnUserCanceledInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCanceledInteraction", FnName));
 
 	Params::mesh_swap_interaction_bp_C_OnUserCanceledInteraction Parms{};
 
@@ -145,10 +131,8 @@ void Amesh_swap_interaction_bp_C::OnUserCanceledInteraction(class UArchonInterac
 
 void Amesh_swap_interaction_bp_C::OnUserStartedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "OnUserStartedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserStartedInteraction", FnName));
 
 	Params::mesh_swap_interaction_bp_C_OnUserStartedInteraction Parms{};
 
@@ -163,10 +147,8 @@ void Amesh_swap_interaction_bp_C::OnUserStartedInteraction(class UArchonInteract
 
 void Amesh_swap_interaction_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -177,10 +159,8 @@ void Amesh_swap_interaction_bp_C::ReceiveBeginPlay()
 
 void Amesh_swap_interaction_bp_C::Timeline__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "Timeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,10 +171,8 @@ void Amesh_swap_interaction_bp_C::Timeline__UpdateFunc()
 
 void Amesh_swap_interaction_bp_C::Timeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "Timeline__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -207,10 +185,8 @@ void Amesh_swap_interaction_bp_C::Timeline__FinishedFunc()
 
 void Amesh_swap_interaction_bp_C::OnSuccessfulInteraction___Client(class APawn* Successful_Interactor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "OnSuccessfulInteraction - Client");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccessfulInteraction - Client", FnName));
 
 	Params::mesh_swap_interaction_bp_C_OnSuccessfulInteraction___Client Parms{};
 
@@ -227,10 +203,8 @@ void Amesh_swap_interaction_bp_C::OnSuccessfulInteraction___Client(class APawn* 
 
 void Amesh_swap_interaction_bp_C::OnSuccessfulInteraction___Server(class APawn* Successful_Interactor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "OnSuccessfulInteraction - Server");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccessfulInteraction - Server", FnName));
 
 	Params::mesh_swap_interaction_bp_C_OnSuccessfulInteraction___Server Parms{};
 
@@ -245,10 +219,8 @@ void Amesh_swap_interaction_bp_C::OnSuccessfulInteraction___Server(class APawn* 
 
 void Amesh_swap_interaction_bp_C::OnRep_MeshSwappedToUsedState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "OnRep_MeshSwappedToUsedState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_MeshSwappedToUsedState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -259,10 +231,8 @@ void Amesh_swap_interaction_bp_C::OnRep_MeshSwappedToUsedState()
 
 void Amesh_swap_interaction_bp_C::SwapMesh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "SwapMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwapMesh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -276,10 +246,8 @@ void Amesh_swap_interaction_bp_C::SwapMesh()
 
 void Amesh_swap_interaction_bp_C::CanUserStartInteraction_(class UArchonInteractionUserComponent* User, bool* CanUse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "CanUserStartInteraction ");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanUserStartInteraction ", FnName));
 
 	Params::mesh_swap_interaction_bp_C_CanUserStartInteraction_ Parms{};
 
@@ -300,10 +268,8 @@ void Amesh_swap_interaction_bp_C::CanUserStartInteraction_(class UArchonInteract
 
 void Amesh_swap_interaction_bp_C::SetInteractionAvailability(bool Active, bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "SetInteractionAvailability");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInteractionAvailability", FnName));
 
 	Params::mesh_swap_interaction_bp_C_SetInteractionAvailability Parms{};
 
@@ -323,10 +289,8 @@ void Amesh_swap_interaction_bp_C::SetInteractionAvailability(bool Active, bool* 
 
 class UMarkerComponent* Amesh_swap_interaction_bp_C::GetMarkerComponent() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mesh_swap_interaction_bp_C", "GetMarkerComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMarkerComponent", FnName));
 
 	Params::mesh_swap_interaction_bp_C_GetMarkerComponent Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ulanternactive_base_ab_C::ExecuteUbergraph_lanternactive_base_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lanternactive_base_ab_C", "ExecuteUbergraph_lanternactive_base_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "lanternactive_base_ab_C", "ExecuteUbergraph_lanternactive_base_ab", FuncInfo);
 
 	Params::lanternactive_base_ab_C_ExecuteUbergraph_lanternactive_base_ab Parms{};
 
@@ -43,10 +41,8 @@ void Ulanternactive_base_ab_C::ExecuteUbergraph_lanternactive_base_ab(int32 Entr
 
 void Ulanternactive_base_ab_C::StartDischarge(float DischargeDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lanternactive_base_ab_C", "StartDischarge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartDischarge", FnName));
 
 	Params::lanternactive_base_ab_C_StartDischarge Parms{};
 
@@ -61,10 +57,8 @@ void Ulanternactive_base_ab_C::StartDischarge(float DischargeDuration)
 
 void Ulanternactive_base_ab_C::OnFinish_C21894154EC4604DD4EC4081A5A5C8BB()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lanternactive_base_ab_C", "OnFinish_C21894154EC4604DD4EC4081A5A5C8BB");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_C21894154EC4604DD4EC4081A5A5C8BB", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Ulanternactive_base_ab_C::OnFinish_C21894154EC4604DD4EC4081A5A5C8BB()
 
 void Ulanternactive_base_ab_C::K2_ActivateAbilityFromEvent(const struct FGameplayEventData& EventData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lanternactive_base_ab_C", "K2_ActivateAbilityFromEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbilityFromEvent", FnName));
 
 	Params::lanternactive_base_ab_C_K2_ActivateAbilityFromEvent Parms{};
 
@@ -99,10 +91,8 @@ void Ulanternactive_base_ab_C::K2_ActivateAbilityFromEvent(const struct FGamepla
 
 bool Ulanternactive_base_ab_C::K2_CanActivateAbility(const struct FGameplayAbilityActorInfo& ActorInfo, struct FGameplayTagContainer* RelevantTags) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lanternactive_base_ab_C", "K2_CanActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_CanActivateAbility", FnName));
 
 	Params::lanternactive_base_ab_C_K2_CanActivateAbility Parms{};
 
@@ -125,10 +115,8 @@ bool Ulanternactive_base_ab_C::K2_CanActivateAbility(const struct FGameplayAbili
 
 void Ulanternactive_base_ab_C::CanUseInMontage(class UAnimMontage* ActiveMontage, bool* CanUse) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lanternactive_base_ab_C", "CanUseInMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanUseInMontage", FnName));
 
 	Params::lanternactive_base_ab_C_CanUseInMontage Parms{};
 

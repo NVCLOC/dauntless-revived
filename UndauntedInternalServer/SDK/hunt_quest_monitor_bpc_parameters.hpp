@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "LocalizationFramework_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -36,7 +36,7 @@ public:
 	class AArchonPlayerController*                CallFunc_GetLocalController_ArchonPlayerController; // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable_1;                  // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0048(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0048(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x005C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsComplete_ReturnValue;                   // 0x005D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -49,11 +49,11 @@ public:
 	bool                                          CallFunc_StartQuest_ReturnValue;                   // 0x0098(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_99[0x7];                                       // 0x0099(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSoftObjectPath                        CallFunc_GetOriginator_ReturnValue_2;              // 0x00A0(0x0018)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class UQuestEventData*>                CallFunc_GetEvents_ReturnValue;                    // 0x00B8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                CallFunc_GetEvents_ReturnValue;                    // 0x00B8(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FSoftObjectPath                        CallFunc_GetOriginator_ReturnValue_3;              // 0x00C8(0x0018)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class UQuestEventData*>                CallFunc_GetEvents_ReturnValue_1;                  // 0x00E0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class UQuestEventData*>                CallFunc_GetEvents_ReturnValue_2;                  // 0x00F0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class UQuestEventData*>                CallFunc_GetEvents_ReturnValue_3;                  // 0x0100(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                CallFunc_GetEvents_ReturnValue_1;                  // 0x00E0(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class UQuestEventData*>                CallFunc_GetEvents_ReturnValue_2;                  // 0x00F0(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class UQuestEventData*>                CallFunc_GetEvents_ReturnValue_3;                  // 0x0100(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0110(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x0120(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_2;              // 0x0130(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -271,7 +271,7 @@ public:
 	class AArchonPlayerController*                CallFunc_GetLocalController_ArchonPlayerController; // 0x01D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_8;              // 0x01D8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_9;              // 0x01E8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x01F8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x01F8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_10;             // 0x0208(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class UQuest*                                 CallFunc_Array_Get_Item_1;                         // 0x0218(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_11;             // 0x0220(0x0010)(ZeroConstructor, HasGetValueTypeHash)

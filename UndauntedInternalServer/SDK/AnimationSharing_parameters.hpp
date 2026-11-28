@@ -19,7 +19,7 @@ SDK_PARAM_NAMESPACE_START
 struct AnimSharingStateInstance_GetInstancedActors final
 {
 public:
-	TArray<class AActor*>                         Actors;                                            // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class AActor*>                         Actors;                                            // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_AnimSharingStateInstance_GetInstancedActors;
 

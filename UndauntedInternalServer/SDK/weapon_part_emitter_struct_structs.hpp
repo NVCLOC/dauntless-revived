@@ -21,7 +21,7 @@ struct Fweapon_part_emitter_struct final
 {
 public:
 	class FString                                 WeaponPartID_19_EC95B27E4A31F8F7B8511CAEC75D6A4B;  // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct Femitter_options_struct>        Particle_21_A3C8E04F48E0659FF1B273A45487B9A0;      // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Femitter_options_struct>        Particle_21_A3C8E04F48E0659FF1B273A45487B9A0;      // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fweapon_part_emitter_struct;
 

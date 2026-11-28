@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void Iweapon_ui_interface_C::GetXCooldown(float* Current, float* MaxValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_ui_interface_C", "GetXCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetXCooldown", FnName));
 
 	Params::weapon_ui_interface_C_GetXCooldown Parms{};
 
@@ -49,10 +47,8 @@ void Iweapon_ui_interface_C::GetXCooldown(float* Current, float* MaxValue)
 
 void Iweapon_ui_interface_C::GetYCooldown(float* Current, float* MaxValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_ui_interface_C", "GetYCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetYCooldown", FnName));
 
 	Params::weapon_ui_interface_C_GetYCooldown Parms{};
 
@@ -73,10 +69,8 @@ void Iweapon_ui_interface_C::GetYCooldown(float* Current, float* MaxValue)
 
 void Iweapon_ui_interface_C::GetWeaponAttackInfo(struct Fui_weapon_attack_info* OutputInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_ui_interface_C", "GetWeaponAttackInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetWeaponAttackInfo", FnName));
 
 	Params::weapon_ui_interface_C_GetWeaponAttackInfo Parms{};
 
@@ -95,10 +89,8 @@ void Iweapon_ui_interface_C::GetWeaponAttackInfo(struct Fui_weapon_attack_info* 
 
 void Iweapon_ui_interface_C::GetComboAttackInfo(Eui_combo_attacktype AttackType, struct Fui_combo_attack_info* OutputInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_ui_interface_C", "GetComboAttackInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetComboAttackInfo", FnName));
 
 	Params::weapon_ui_interface_C_GetComboAttackInfo Parms{};
 
@@ -114,14 +106,12 @@ void Iweapon_ui_interface_C::GetComboAttackInfo(Eui_combo_attacktype AttackType,
 // Function weapon_ui_interface.weapon_ui_interface_C.GetComboMoveInfo
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fui_comboArray>*          ComboMoves                                             (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fui_comboArray>*          ComboMoves                                             (Parm, OutParm, ZeroConstructor)
 
 void Iweapon_ui_interface_C::GetComboMoveInfo(TArray<struct Fui_comboArray>* ComboMoves)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_ui_interface_C", "GetComboMoveInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetComboMoveInfo", FnName));
 
 	Params::weapon_ui_interface_C_GetComboMoveInfo Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_loadout_cosmetic_dye_tab_button_C::ExecuteUbergraph_w_loadout_cosmetic_dye_tab_button(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_tab_button_C", "ExecuteUbergraph_w_loadout_cosmetic_dye_tab_button");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_loadout_cosmetic_dye_tab_button_C", "ExecuteUbergraph_w_loadout_cosmetic_dye_tab_button", FuncInfo);
 
 	Params::w_loadout_cosmetic_dye_tab_button_C_ExecuteUbergraph_w_loadout_cosmetic_dye_tab_button Parms{};
 
@@ -36,29 +34,25 @@ void Uw_loadout_cosmetic_dye_tab_button_C::ExecuteUbergraph_w_loadout_cosmetic_d
 }
 
 
-// Function w_loadout_cosmetic_dye_tab_button.w_loadout_cosmetic_dye_tab_button_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_loadout_cosmetic_dye_tab_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_tab_button_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_loadout_cosmetic_dye_tab_button.w_loadout_cosmetic_dye_tab_button_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
 void Uw_loadout_cosmetic_dye_tab_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_tab_button_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_loadout_cosmetic_dye_tab_button.w_loadout_cosmetic_dye_tab_button_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_loadout_cosmetic_dye_tab_button_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

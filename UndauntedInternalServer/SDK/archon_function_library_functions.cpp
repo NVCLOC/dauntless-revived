@@ -29,10 +29,8 @@ SDK_NAMESPACE_START
 
 void Uarchon_function_library_C::FindLobbedProjectileAim(const struct FVector& Origin, const struct FVector& Target, float LateralSpeed, float PeakHeight, class UObject* __WorldContext, struct FVector* Velocity, float* TotalGravity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "FindLobbedProjectileAim");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "FindLobbedProjectileAim", FuncInfo);
 
 	Params::archon_function_library_C_FindLobbedProjectileAim Parms{};
 
@@ -65,10 +63,8 @@ void Uarchon_function_library_C::FindLobbedProjectileAim(const struct FVector& O
 
 void Uarchon_function_library_C::RescaleAndClamp(float OldMin, float OldMax, float newMin, float newMax, float Old_Value, class UObject* __WorldContext, float* NewValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "RescaleAndClamp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "RescaleAndClamp", FuncInfo);
 
 	Params::archon_function_library_C_RescaleAndClamp Parms{};
 
@@ -100,10 +96,8 @@ void Uarchon_function_library_C::RescaleAndClamp(float OldMin, float OldMax, flo
 
 void Uarchon_function_library_C::GetPointOnLineForTargets(const struct FVector& Origin, const struct FVector& Target, float TotalSizeOfPerpendicularLine, int32 NumPoints, int32 PointIndex, float Angle, class UObject* __WorldContext, struct FVector* Offset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetPointOnLineForTargets");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetPointOnLineForTargets", FuncInfo);
 
 	Params::archon_function_library_C_GetPointOnLineForTargets Parms{};
 
@@ -137,10 +131,8 @@ void Uarchon_function_library_C::GetPointOnLineForTargets(const struct FVector& 
 
 void Uarchon_function_library_C::ModifyProjectileTargetPosition(struct Fprojectile_target_modifier& projectile_target_modifier, const struct FVector& TargetPosition, const struct FVector& ProjectileSpawnLocation, int32 TotalNumProjectiles, int32 CurrentProjectileIndex, class AActor* Instigator, class AActor* OptionalTargetActor, class UObject* __WorldContext, struct FVector* AdjustedTargetPos)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ModifyProjectileTargetPosition");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ModifyProjectileTargetPosition", FuncInfo);
 
 	Params::archon_function_library_C_ModifyProjectileTargetPosition Parms{};
 
@@ -172,10 +164,8 @@ void Uarchon_function_library_C::ModifyProjectileTargetPosition(struct Fprojecti
 
 void Uarchon_function_library_C::SpawnEmitterFromStruct(const struct Fvfx_with_socket_struct& VFXInfo, class USceneComponent* ComponentToAttachTo, class UObject* __WorldContext, class UParticleSystemComponent** Particle_System_Component)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "SpawnEmitterFromStruct");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "SpawnEmitterFromStruct", FuncInfo);
 
 	Params::archon_function_library_C_SpawnEmitterFromStruct Parms{};
 
@@ -203,10 +193,8 @@ void Uarchon_function_library_C::SpawnEmitterFromStruct(const struct Fvfx_with_s
 
 void Uarchon_function_library_C::CompareBlackboardValues(class UBlackboardComponent* BlackboardComponent, class FName LeftSideKeyName, Enum_CompareOperators CompareOperator, Eblackboard_comparable_key_type CompareType, const struct Fsimplified_blackboard_key_data& RightSideData, class UObject* __WorldContext, bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "CompareBlackboardValues");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "CompareBlackboardValues", FuncInfo);
 
 	Params::archon_function_library_C_CompareBlackboardValues Parms{};
 
@@ -234,10 +222,8 @@ void Uarchon_function_library_C::CompareBlackboardValues(class UBlackboardCompon
 
 void Uarchon_function_library_C::IsCompareTypeAllowedForBlackboardKey(Eblackboard_comparable_key_type KeyType, Enum_CompareOperators Operator, class UObject* __WorldContext, bool* IsAllowed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "IsCompareTypeAllowedForBlackboardKey");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "IsCompareTypeAllowedForBlackboardKey", FuncInfo);
 
 	Params::archon_function_library_C_IsCompareTypeAllowedForBlackboardKey Parms{};
 
@@ -261,10 +247,8 @@ void Uarchon_function_library_C::IsCompareTypeAllowedForBlackboardKey(Eblackboar
 
 void Uarchon_function_library_C::SimplifyBlackboardKeyType(class UClass* KeyTypeClass, class UObject* __WorldContext, Eblackboard_comparable_key_type* SimplifiedType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "SimplifyBlackboardKeyType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "SimplifyBlackboardKeyType", FuncInfo);
 
 	Params::archon_function_library_C_SimplifyBlackboardKeyType Parms{};
 
@@ -290,10 +274,8 @@ void Uarchon_function_library_C::SimplifyBlackboardKeyType(class UClass* KeyType
 
 void Uarchon_function_library_C::SetBlackBoardValue(class UBlackboardComponent* BlackboardComponent, const struct FBlackboardKeySelector& ResultKey, const struct Fsimplified_blackboard_key_data& SourceData, Eblackboard_comparable_key_type Variable_Type, class UObject* __WorldContext, bool* Sucessfully_Set)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "SetBlackBoardValue");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "SetBlackBoardValue", FuncInfo);
 
 	Params::archon_function_library_C_SetBlackBoardValue Parms{};
 
@@ -320,10 +302,8 @@ void Uarchon_function_library_C::SetBlackBoardValue(class UBlackboardComponent* 
 
 void Uarchon_function_library_C::SimplifiedBBData_GetFloat(const struct Fsimplified_blackboard_key_data& Data, class UBlackboardComponent* Blackboard, class UObject* __WorldContext, float* FloatValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "SimplifiedBBData_GetFloat");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "SimplifiedBBData_GetFloat", FuncInfo);
 
 	Params::archon_function_library_C_SimplifiedBBData_GetFloat Parms{};
 
@@ -348,10 +328,8 @@ void Uarchon_function_library_C::SimplifiedBBData_GetFloat(const struct Fsimplif
 
 void Uarchon_function_library_C::GetDistanceSqr(const struct FVector& Pos1, const struct FVector& Pos2, class UObject* __WorldContext, float* DistanceSqr)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetDistanceSqr");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetDistanceSqr", FuncInfo);
 
 	Params::archon_function_library_C_GetDistanceSqr Parms{};
 
@@ -377,10 +355,8 @@ void Uarchon_function_library_C::GetDistanceSqr(const struct FVector& Pos1, cons
 
 void Uarchon_function_library_C::IsWithinDistanceFast(const struct FVector& Pos1, const struct FVector& Pos2, float Distance, class UObject* __WorldContext, bool* IsWithinDistance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "IsWithinDistanceFast");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "IsWithinDistanceFast", FuncInfo);
 
 	Params::archon_function_library_C_IsWithinDistanceFast Parms{};
 
@@ -409,10 +385,8 @@ void Uarchon_function_library_C::IsWithinDistanceFast(const struct FVector& Pos1
 
 void Uarchon_function_library_C::BlackboardMath(class UBlackboardComponent* Blackboard, const struct FBlackboardKeySelector& LeftSideKey, Eblackboard_comparable_key_type Type, Eblackboard_math_operators Operator, const struct Fsimplified_blackboard_key_data& RightSideData, class UObject* __WorldContext, float* FloatResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "BlackboardMath");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "BlackboardMath", FuncInfo);
 
 	Params::archon_function_library_C_BlackboardMath Parms{};
 
@@ -440,10 +414,8 @@ void Uarchon_function_library_C::BlackboardMath(class UBlackboardComponent* Blac
 
 void Uarchon_function_library_C::SimplifiedBBData_GetInt(const struct Fsimplified_blackboard_key_data& Data, class UBlackboardComponent* Blackboard, class UObject* __WorldContext, int32* IntValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "SimplifiedBBData_GetInt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "SimplifiedBBData_GetInt", FuncInfo);
 
 	Params::archon_function_library_C_SimplifiedBBData_GetInt Parms{};
 
@@ -467,10 +439,8 @@ void Uarchon_function_library_C::SimplifiedBBData_GetInt(const struct Fsimplifie
 
 void Uarchon_function_library_C::CanDoMathWithBlackboardType(Eblackboard_comparable_key_type BlackboardType, class UObject* __WorldContext, bool* CanMath)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "CanDoMathWithBlackboardType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "CanDoMathWithBlackboardType", FuncInfo);
 
 	Params::archon_function_library_C_CanDoMathWithBlackboardType Parms{};
 
@@ -494,10 +464,8 @@ void Uarchon_function_library_C::CanDoMathWithBlackboardType(Eblackboard_compara
 
 void Uarchon_function_library_C::GetHorizPredictedMovement(class AActor* Target, float TimeInFuture, class UObject* __WorldContext, struct FVector* FutureLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetHorizPredictedMovement");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetHorizPredictedMovement", FuncInfo);
 
 	Params::archon_function_library_C_GetHorizPredictedMovement Parms{};
 
@@ -513,7 +481,7 @@ void Uarchon_function_library_C::GetHorizPredictedMovement(class AActor* Target,
 
 
 // Function archon_function_library.archon_function_library_C.SpawnImpulse
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct Farchon_impulse&           Impulse                                                (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class USceneComponent*                  ComponentToSpawnAt                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -523,10 +491,8 @@ void Uarchon_function_library_C::GetHorizPredictedMovement(class AActor* Target,
 
 void Uarchon_function_library_C::SpawnImpulse(const struct Farchon_impulse& Impulse, class USceneComponent* ComponentToSpawnAt, class UObject* __WorldContext, class UParticleSystemComponent** ParticleRefIfSpawned, class UAkComponent** UsedAkComponentRef)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "SpawnImpulse");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "SpawnImpulse", FuncInfo);
 
 	Params::archon_function_library_C_SpawnImpulse Parms{};
 
@@ -555,10 +521,8 @@ void Uarchon_function_library_C::SpawnImpulse(const struct Farchon_impulse& Impu
 
 void Uarchon_function_library_C::ScaleHealthByPlayerCount(float HealthValue, float PerPlayerHealthIncRatio, int32 TotalPlayers, class UObject* __WorldContext, float* ScaledHealthValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ScaleHealthByPlayerCount");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ScaleHealthByPlayerCount", FuncInfo);
 
 	Params::archon_function_library_C_ScaleHealthByPlayerCount Parms{};
 
@@ -583,10 +547,8 @@ void Uarchon_function_library_C::ScaleHealthByPlayerCount(float HealthValue, flo
 
 void Uarchon_function_library_C::ConvertAngleToSigned180(float Angle, class UObject* __WorldContext, float* Signed180Angle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ConvertAngleToSigned180");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ConvertAngleToSigned180", FuncInfo);
 
 	Params::archon_function_library_C_ConvertAngleToSigned180 Parms{};
 
@@ -601,22 +563,20 @@ void Uarchon_function_library_C::ConvertAngleToSigned180(float Angle, class UObj
 
 
 // Function archon_function_library.archon_function_library_C.GetAvailablePlayerTargets
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fbehemoth_targetting_data>&Targetting_Data                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fbehemoth_targetting_data>&Targetting_Data                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AActor*                           ActorWhoIsTargetting                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    ScaleAreaWithMesh                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FTransform&                TargetFromThisTransform                                (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 // float                                   PredictionTime                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>*                  AvailableTargets                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  AvailableTargets                                       (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::GetAvailablePlayerTargets(TArray<struct Fbehemoth_targetting_data>& Targetting_Data, class AActor* ActorWhoIsTargetting, bool ScaleAreaWithMesh, const struct FTransform& TargetFromThisTransform, float PredictionTime, class UObject* __WorldContext, TArray<class AActor*>* AvailableTargets)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetAvailablePlayerTargets");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetAvailablePlayerTargets", FuncInfo);
 
 	Params::archon_function_library_C_GetAvailablePlayerTargets Parms{};
 
@@ -646,10 +606,8 @@ void Uarchon_function_library_C::GetAvailablePlayerTargets(TArray<struct Fbehemo
 
 void Uarchon_function_library_C::PostEventTemp(class UAkAudioEventBase* AkEvent, class AActor* Actor, bool StopWhenAttachedToDestroyed, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "PostEventTemp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "PostEventTemp", FuncInfo);
 
 	Params::archon_function_library_C_PostEventTemp Parms{};
 
@@ -674,10 +632,8 @@ void Uarchon_function_library_C::PostEventTemp(class UAkAudioEventBase* AkEvent,
 
 void Uarchon_function_library_C::GetWeaponSwingStrength(class AActor* DamageCauser, float DamageAmount, class AController* DamageInstigator, class UObject* __WorldContext, bool* IsWeaponDamage, float* SwingStrengthPercent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetWeaponSwingStrength");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetWeaponSwingStrength", FuncInfo);
 
 	Params::archon_function_library_C_GetWeaponSwingStrength Parms{};
 
@@ -707,10 +663,8 @@ void Uarchon_function_library_C::GetWeaponSwingStrength(class AActor* DamageCaus
 
 void Uarchon_function_library_C::GetDamageRow(class APawn* Instigator, class FName RowName, class UObject* __WorldContext, struct FDamageTableData* DamageInfo, bool* RowFound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetDamageRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetDamageRow", FuncInfo);
 
 	Params::archon_function_library_C_GetDamageRow Parms{};
 
@@ -742,10 +696,8 @@ void Uarchon_function_library_C::GetDamageRow(class APawn* Instigator, class FNa
 
 void Uarchon_function_library_C::ApplyDamageFromRow(class AActor* DamagedActor, struct FDamageTableData& DamageTable, struct FVector& HitFromDirection, struct FHitResult& HitInfo, class AController* EventInstigator, class AActor* DamageCauser, class UClass* DamageTypeClass, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ApplyDamageFromRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ApplyDamageFromRow", FuncInfo);
 
 	Params::archon_function_library_C_ApplyDamageFromRow Parms{};
 
@@ -774,10 +726,8 @@ void Uarchon_function_library_C::ApplyDamageFromRow(class AActor* DamagedActor, 
 
 void Uarchon_function_library_C::TryDeactivateComponent(class UActorComponent* ActorComponent, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "TryDeactivateComponent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "TryDeactivateComponent", FuncInfo);
 
 	Params::archon_function_library_C_TryDeactivateComponent Parms{};
 
@@ -796,10 +746,8 @@ void Uarchon_function_library_C::TryDeactivateComponent(class UActorComponent* A
 
 void Uarchon_function_library_C::TryDestroyComponent(class UActorComponent* ActorComponent, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "TryDestroyComponent");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "TryDestroyComponent", FuncInfo);
 
 	Params::archon_function_library_C_TryDestroyComponent Parms{};
 
@@ -826,10 +774,8 @@ void Uarchon_function_library_C::TryDestroyComponent(class UActorComponent* Acto
 
 void Uarchon_function_library_C::DrawDebugHorizontalAngle(const struct FVector& Center, const struct FVector& Facing, float Angle, float Range, const struct FLinearColor& ArcColor, const struct FLinearColor& FullCylinderColor, const struct FLinearColor& PartialCylinderColor, float Duration, bool DrawMaxRangeCylinder, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "DrawDebugHorizontalAngle");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "DrawDebugHorizontalAngle", FuncInfo);
 
 	Params::archon_function_library_C_DrawDebugHorizontalAngle Parms{};
 
@@ -857,10 +803,8 @@ void Uarchon_function_library_C::DrawDebugHorizontalAngle(const struct FVector& 
 
 void Uarchon_function_library_C::GetXYAngle(const struct FVector& Vector, class UObject* __WorldContext, float* AngleDegrees)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetXYAngle");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetXYAngle", FuncInfo);
 
 	Params::archon_function_library_C_GetXYAngle Parms{};
 
@@ -883,10 +827,8 @@ void Uarchon_function_library_C::GetXYAngle(const struct FVector& Vector, class 
 
 void Uarchon_function_library_C::XY(const struct FVector& In, class UObject* __WorldContext, struct FVector* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "XY");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "XY", FuncInfo);
 
 	Params::archon_function_library_C_XY Parms{};
 
@@ -909,10 +851,8 @@ void Uarchon_function_library_C::XY(const struct FVector& In, class UObject* __W
 
 void Uarchon_function_library_C::GetMeshLocation(class AActor* Actor, class UObject* __WorldContext, struct FVector* Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetMeshLocation");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetMeshLocation", FuncInfo);
 
 	Params::archon_function_library_C_GetMeshLocation Parms{};
 
@@ -930,16 +870,14 @@ void Uarchon_function_library_C::GetMeshLocation(class AActor* Actor, class UObj
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // struct FGameplayTagContainer&           Tags                                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// TArray<struct FStruct_TagToSpecialEffects>&Effects                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FStruct_TagToSpecialEffects>&Effects                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FStruct_TagToSpecialEffects>*Particle_Systems                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FStruct_TagToSpecialEffects>*Particle_Systems                                       (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::GetSpecialEffectsForTags(struct FGameplayTagContainer& Tags, TArray<struct FStruct_TagToSpecialEffects>& Effects, class UObject* __WorldContext, TArray<struct FStruct_TagToSpecialEffects>* Particle_Systems)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetSpecialEffectsForTags");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetSpecialEffectsForTags", FuncInfo);
 
 	Params::archon_function_library_C_GetSpecialEffectsForTags Parms{};
 
@@ -968,10 +906,8 @@ void Uarchon_function_library_C::GetSpecialEffectsForTags(struct FGameplayTagCon
 
 void Uarchon_function_library_C::GetStatusEffectResistanceMultiplier(float SourcePower, float TargetResistance, class UCurveFloat* ScalingCurve, class UObject* __WorldContext, float* Multiplier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetStatusEffectResistanceMultiplier");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetStatusEffectResistanceMultiplier", FuncInfo);
 
 	Params::archon_function_library_C_GetStatusEffectResistanceMultiplier Parms{};
 
@@ -997,10 +933,8 @@ void Uarchon_function_library_C::GetStatusEffectResistanceMultiplier(float Sourc
 
 void Uarchon_function_library_C::InheritResistancesFromActor(class AActor* ApplyResistancesToThisActor, class AActor* InheritResistancesFromThisActor, Einherit_stat_type InheritType, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "InheritResistancesFromActor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "InheritResistancesFromActor", FuncInfo);
 
 	Params::archon_function_library_C_InheritResistancesFromActor Parms{};
 
@@ -1017,18 +951,16 @@ void Uarchon_function_library_C::InheritResistancesFromActor(class AActor* Apply
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           TargetActor                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UClass*>&                  BuffClasses                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UClass*>&                  BuffClasses                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AActor*                           Instigator                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    StartBuffs                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonBuff*>*             AppliedBuffs                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBuff*>*             AppliedBuffs                                           (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::TryAddBuffs(class AActor* TargetActor, TArray<class UClass*>& BuffClasses, class AActor* Instigator, bool StartBuffs, class UObject* __WorldContext, TArray<class AArchonBuff*>* AppliedBuffs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "TryAddBuffs");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "TryAddBuffs", FuncInfo);
 
 	Params::archon_function_library_C_TryAddBuffs Parms{};
 
@@ -1056,10 +988,8 @@ void Uarchon_function_library_C::TryAddBuffs(class AActor* TargetActor, TArray<c
 
 void Uarchon_function_library_C::CalculateSpeedOrDurationValue(const struct Fspeed_or_duration_info& SpeedOrDuration, class UObject* __WorldContext, struct Fspeed_or_duration_info* UpdatedSpeedOrDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "CalculateSpeedOrDurationValue");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "CalculateSpeedOrDurationValue", FuncInfo);
 
 	Params::archon_function_library_C_CalculateSpeedOrDurationValue Parms{};
 
@@ -1082,10 +1012,8 @@ void Uarchon_function_library_C::CalculateSpeedOrDurationValue(const struct Fspe
 
 void Uarchon_function_library_C::GetOwnerMesh(class UActorComponent* Component, class UObject* __WorldContext, class USkeletalMeshComponent** SkeletalMeshComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetOwnerMesh");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetOwnerMesh", FuncInfo);
 
 	Params::archon_function_library_C_GetOwnerMesh Parms{};
 
@@ -1109,10 +1037,8 @@ void Uarchon_function_library_C::GetOwnerMesh(class UActorComponent* Component, 
 
 void Uarchon_function_library_C::AuthGetNewOrExistingGUID(class AActor* OwnerActor, class FName Name_0, class UObject* __WorldContext, struct FGuid* NewOrExistingGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "AuthGetNewOrExistingGUID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "AuthGetNewOrExistingGUID", FuncInfo);
 
 	Params::archon_function_library_C_AuthGetNewOrExistingGUID Parms{};
 
@@ -1137,10 +1063,8 @@ void Uarchon_function_library_C::AuthGetNewOrExistingGUID(class AActor* OwnerAct
 
 void Uarchon_function_library_C::XYAngleBetweenVectors(const struct FVector& V0, const struct FVector& v1, class UObject* __WorldContext, float* Angle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "XYAngleBetweenVectors");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "XYAngleBetweenVectors", FuncInfo);
 
 	Params::archon_function_library_C_XYAngleBetweenVectors Parms{};
 
@@ -1167,10 +1091,8 @@ void Uarchon_function_library_C::XYAngleBetweenVectors(const struct FVector& V0,
 
 void Uarchon_function_library_C::IsWithinAngleRange(const struct FVector& Center, const struct FVector& ComparePoint, const struct FVector& ForwardVector, float TotalAngle, class UObject* __WorldContext, bool* IsWithinAngleRange_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "IsWithinAngleRange");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "IsWithinAngleRange", FuncInfo);
 
 	Params::archon_function_library_C_IsWithinAngleRange Parms{};
 
@@ -1200,10 +1122,8 @@ void Uarchon_function_library_C::IsWithinAngleRange(const struct FVector& Center
 
 void Uarchon_function_library_C::LowPassFilter(float Sample, float PreviousValue, float TimeConstant, float DeltaSeconds, float MaxDelta, class UObject* __WorldContext, float* SmoothedValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "LowPassFilter");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "LowPassFilter", FuncInfo);
 
 	Params::archon_function_library_C_LowPassFilter Parms{};
 
@@ -1232,10 +1152,8 @@ void Uarchon_function_library_C::LowPassFilter(float Sample, float PreviousValue
 
 void Uarchon_function_library_C::GetShortestArcRotator(const struct FVector& V0, const struct FVector& v1, const struct FVector& DefaultAxis, class UObject* __WorldContext, struct FRotator* OutRotator)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetShortestArcRotator");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetShortestArcRotator", FuncInfo);
 
 	Params::archon_function_library_C_GetShortestArcRotator Parms{};
 
@@ -1260,10 +1178,8 @@ void Uarchon_function_library_C::GetShortestArcRotator(const struct FVector& V0,
 
 void Uarchon_function_library_C::NegateFloatPure(float Fin, class UObject* __WorldContext, float* Fout)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "NegateFloatPure");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "NegateFloatPure", FuncInfo);
 
 	Params::archon_function_library_C_NegateFloatPure Parms{};
 
@@ -1278,19 +1194,17 @@ void Uarchon_function_library_C::NegateFloatPure(float Fin, class UObject* __Wor
 
 
 // Function archon_function_library.archon_function_library_C.GetPlayerCharacters
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    IncludeBots                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // bool                                    OnlyAlivePlayers                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonCharacter*>*        PlayerCharacters                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonCharacter*>*        PlayerCharacters                                       (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::GetPlayerCharacters(bool IncludeBots, bool OnlyAlivePlayers, class UObject* __WorldContext, TArray<class AArchonCharacter*>* PlayerCharacters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetPlayerCharacters");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetPlayerCharacters", FuncInfo);
 
 	Params::archon_function_library_C_GetPlayerCharacters Parms{};
 
@@ -1314,10 +1228,8 @@ void Uarchon_function_library_C::GetPlayerCharacters(bool IncludeBots, bool Only
 
 void Uarchon_function_library_C::ActorIsAlive(class AActor* Actor, class UObject* __WorldContext, bool* IsAlive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ActorIsAlive");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ActorIsAlive", FuncInfo);
 
 	Params::archon_function_library_C_ActorIsAlive Parms{};
 
@@ -1334,21 +1246,19 @@ void Uarchon_function_library_C::ActorIsAlive(class AActor* Actor, class UObject
 // Function archon_function_library.archon_function_library_C.RunTargettingChecksOnTargetSet
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fbehemoth_targetting_data>&Targetting_Data                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fbehemoth_targetting_data>&Targetting_Data                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AActor*                           ActorWhoIsTargetting                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>&                  TargetSet                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  TargetSet                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    ScaleAreaWithMesh_DisabledForNow_                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FTransform&                TargetFromTransform                                    (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 // float                                   PredictionTime                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>*                  AvailableTargets                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  AvailableTargets                                       (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::RunTargettingChecksOnTargetSet(TArray<struct Fbehemoth_targetting_data>& Targetting_Data, class AActor* ActorWhoIsTargetting, TArray<class AActor*>& TargetSet, bool ScaleAreaWithMesh_DisabledForNow_, const struct FTransform& TargetFromTransform, float PredictionTime, class UObject* __WorldContext, TArray<class AActor*>* AvailableTargets)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "RunTargettingChecksOnTargetSet");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "RunTargettingChecksOnTargetSet", FuncInfo);
 
 	Params::archon_function_library_C_RunTargettingChecksOnTargetSet Parms{};
 
@@ -1383,10 +1293,8 @@ void Uarchon_function_library_C::RunTargettingChecksOnTargetSet(TArray<struct Fb
 
 void Uarchon_function_library_C::LowPassFilterVector(const struct FVector& Sample, const struct FVector& PreviousValue, float TimeConstant, float DeltaSeconds, float MaxDelta, class UObject* __WorldContext, struct FVector* SmoothedValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "LowPassFilterVector");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "LowPassFilterVector", FuncInfo);
 
 	Params::archon_function_library_C_LowPassFilterVector Parms{};
 
@@ -1417,10 +1325,8 @@ void Uarchon_function_library_C::LowPassFilterVector(const struct FVector& Sampl
 
 void Uarchon_function_library_C::GetHitOptimality(struct FGameplayTagContainer& Tags, const struct Fhitfx_optimality& InVFXOptimality, class UObject* __WorldContext, class UParticleSystem** Return, float* RateScale, float* SizeScale, float* SphereRadius)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetHitOptimality");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetHitOptimality", FuncInfo);
 
 	Params::archon_function_library_C_GetHitOptimality Parms{};
 
@@ -1464,10 +1370,8 @@ void Uarchon_function_library_C::GetHitOptimality(struct FGameplayTagContainer& 
 
 void Uarchon_function_library_C::GetElementHitVFX(struct FGameplayTagContainer& Tags, struct Fhitfx_optimality& Flame, struct Fhitfx_optimality& Frost, struct Fhitfx_optimality& Shock, struct Fhitfx_optimality& Radiant, struct Fhitfx_optimality& Umbral, struct Fhitfx_optimality& RawElemental, struct Fhitfx_optimality& Terra, class UObject* World_Context_Object, bool LogErrors, class UObject* __WorldContext, class UParticleSystem** Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetElementHitVFX");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetElementHitVFX", FuncInfo);
 
 	Params::archon_function_library_C_GetElementHitVFX Parms{};
 
@@ -1507,10 +1411,8 @@ void Uarchon_function_library_C::GetElementHitVFX(struct FGameplayTagContainer& 
 
 void Uarchon_function_library_C::PrintAllTagsFunc(struct FGameplayTagContainer& Tags, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "PrintAllTagsFunc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "PrintAllTagsFunc", FuncInfo);
 
 	Params::archon_function_library_C_PrintAllTagsFunc Parms{};
 
@@ -1533,10 +1435,8 @@ void Uarchon_function_library_C::PrintAllTagsFunc(struct FGameplayTagContainer& 
 
 void Uarchon_function_library_C::InheritPowerFromActor(Einherit_stat_type InheritType, class AActor* ApplyPowerToThisActor, class AActor* InheritPowerFromThisActor, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "InheritPowerFromActor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "InheritPowerFromActor", FuncInfo);
 
 	Params::archon_function_library_C_InheritPowerFromActor Parms{};
 
@@ -1553,14 +1453,12 @@ void Uarchon_function_library_C::InheritPowerFromActor(Einherit_stat_type Inheri
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fnamed_attribute>*        ResistanceStats                                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fnamed_attribute>*        ResistanceStats                                        (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::GetAllResistanceStats(class UObject* __WorldContext, TArray<struct Fnamed_attribute>* ResistanceStats)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetAllResistanceStats");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetAllResistanceStats", FuncInfo);
 
 	Params::archon_function_library_C_GetAllResistanceStats Parms{};
 
@@ -1587,10 +1485,8 @@ void Uarchon_function_library_C::GetAllResistanceStats(class UObject* __WorldCon
 
 void Uarchon_function_library_C::BadgeIsBetter(float Impressiveness1, Ebadge_elite_status EliteStatus1, Ebadge_levels BadgeLevel1, float Impressiveness2, Ebadge_elite_status EliteStatus2, Ebadge_levels BadgeLevel2, class UObject* __WorldContext, Ebadge_compare* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "BadgeIsBetter");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "BadgeIsBetter", FuncInfo);
 
 	Params::archon_function_library_C_BadgeIsBetter Parms{};
 
@@ -1620,10 +1516,8 @@ void Uarchon_function_library_C::BadgeIsBetter(float Impressiveness1, Ebadge_eli
 
 void Uarchon_function_library_C::IsCancelWindowNotifyActive(class AActor* Actor, EArchonAttackActionKeyModifier ModifierKey, bool TrueIfNoMontageActive_, class UObject* __WorldContext, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "IsCancelWindowNotifyActive");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "IsCancelWindowNotifyActive", FuncInfo);
 
 	Params::archon_function_library_C_IsCancelWindowNotifyActive Parms{};
 
@@ -1649,10 +1543,8 @@ void Uarchon_function_library_C::IsCancelWindowNotifyActive(class AActor* Actor,
 
 void Uarchon_function_library_C::GetBehemothIs_ElementVulnerabilityText(EArchonElementType ElementType, float Value, class UObject* __WorldContext, class FText* ElementName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetBehemothIs_ElementVulnerabilityText");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetBehemothIs_ElementVulnerabilityText", FuncInfo);
 
 	Params::archon_function_library_C_GetBehemothIs_ElementVulnerabilityText Parms{};
 
@@ -1676,10 +1568,8 @@ void Uarchon_function_library_C::GetBehemothIs_ElementVulnerabilityText(EArchonE
 
 void Uarchon_function_library_C::GetElementHUDColor(EArchonElementType Element, class UObject* __WorldContext, struct FLinearColor* Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetElementHUDColor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetElementHUDColor", FuncInfo);
 
 	Params::archon_function_library_C_GetElementHUDColor Parms{};
 
@@ -1694,7 +1584,7 @@ void Uarchon_function_library_C::GetElementHUDColor(EArchonElementType Element, 
 
 
 // Function archon_function_library.archon_function_library_C.BuildElementalFloatArray
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float                                   Flame                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Frost                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1704,14 +1594,12 @@ void Uarchon_function_library_C::GetElementHUDColor(EArchonElementType Element, 
 // float                                   Terra                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   IgnoreElementsWithThisValue                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Felement_float_pair>*     ElementalFloatArray                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>*     ElementalFloatArray                                    (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::BuildElementalFloatArray(float Flame, float Frost, float Shock, float Radiant, float Umbral, float Terra, float IgnoreElementsWithThisValue, class UObject* __WorldContext, TArray<struct Felement_float_pair>* ElementalFloatArray)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "BuildElementalFloatArray");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "BuildElementalFloatArray", FuncInfo);
 
 	Params::archon_function_library_C_BuildElementalFloatArray Parms{};
 
@@ -1734,16 +1622,14 @@ void Uarchon_function_library_C::BuildElementalFloatArray(float Flame, float Fro
 // Function archon_function_library.archon_function_library_C.GetSumOfPower
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Felement_float_pair>&     ElementalPowers                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>&     ElementalPowers                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  Sum                                                    (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uarchon_function_library_C::GetSumOfPower(TArray<struct Felement_float_pair>& ElementalPowers, class UObject* __WorldContext, float* Sum)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetSumOfPower");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetSumOfPower", FuncInfo);
 
 	Params::archon_function_library_C_GetSumOfPower Parms{};
 
@@ -1763,17 +1649,15 @@ void Uarchon_function_library_C::GetSumOfPower(TArray<struct Felement_float_pair
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // EArchonElementType                      Element                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Felement_float_pair>&     ElementList                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>&     ElementList                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   Found                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // float*                                  Value                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uarchon_function_library_C::GetElementValueFromArray(EArchonElementType Element, TArray<struct Felement_float_pair>& ElementList, class UObject* __WorldContext, bool* Found, float* Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetElementValueFromArray");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetElementValueFromArray", FuncInfo);
 
 	Params::archon_function_library_C_GetElementValueFromArray Parms{};
 
@@ -1802,10 +1686,8 @@ void Uarchon_function_library_C::GetElementValueFromArray(EArchonElementType Ele
 
 void Uarchon_function_library_C::GetElementOfStat(ELoadoutStatTypes StatType, class UObject* __WorldContext, EArchonElementType* ElementType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetElementOfStat");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetElementOfStat", FuncInfo);
 
 	Params::archon_function_library_C_GetElementOfStat Parms{};
 
@@ -1823,16 +1705,14 @@ void Uarchon_function_library_C::GetElementOfStat(ELoadoutStatTypes StatType, cl
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           ActorToBuff                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fbuff_init_data>&         BuffInitData                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fbuff_init_data>&         BuffInitData                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonBuff*>*             AddedBuffs                                             (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBuff*>*             AddedBuffs                                             (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::ApplyBuffs(class AActor* ActorToBuff, TArray<struct Fbuff_init_data>& BuffInitData, class UObject* __WorldContext, TArray<class AArchonBuff*>* AddedBuffs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ApplyBuffs");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ApplyBuffs", FuncInfo);
 
 	Params::archon_function_library_C_ApplyBuffs Parms{};
 
@@ -1850,22 +1730,20 @@ void Uarchon_function_library_C::ApplyBuffs(class AActor* ActorToBuff, TArray<st
 
 
 // Function archon_function_library.archon_function_library_C.ApplyCellBuffsAndEffects
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Feffect_magitudes_struct>&GameplayEffectData                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct Fbuff_init_data>&         BuffInitData                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Feffect_magitudes_struct>&GameplayEffectData                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct Fbuff_init_data>&         BuffInitData                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float                                   Magnitude                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FActiveGameplayEffectHandle>*AppliedEffects                                         (Parm, OutParm, HasGetValueTypeHash)
-// TArray<class AArchonBuff*>*             AppliedBuffs                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FActiveGameplayEffectHandle>*AppliedEffects                                         (Parm, OutParm, ZeroConstructor)
+// TArray<class AArchonBuff*>*             AppliedBuffs                                           (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::ApplyCellBuffsAndEffects(TArray<struct Feffect_magitudes_struct>& GameplayEffectData, TArray<struct Fbuff_init_data>& BuffInitData, float Magnitude, class AActor* Actor, class UObject* __WorldContext, TArray<struct FActiveGameplayEffectHandle>* AppliedEffects, TArray<class AArchonBuff*>* AppliedBuffs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ApplyCellBuffsAndEffects");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ApplyCellBuffsAndEffects", FuncInfo);
 
 	Params::archon_function_library_C_ApplyCellBuffsAndEffects Parms{};
 
@@ -1892,18 +1770,16 @@ void Uarchon_function_library_C::ApplyCellBuffsAndEffects(TArray<struct Feffect_
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    StartBuffs                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<struct Fbuff_init_data>&         BuffInitDat                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fbuff_init_data>&         BuffInitDat                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AActor*                           BuffTarget                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           BuffInstigator                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonBuff*>*             AddedBuffs                                             (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBuff*>*             AddedBuffs                                             (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::ApplyBuffsConditionalStart(bool StartBuffs, TArray<struct Fbuff_init_data>& BuffInitDat, class AActor* BuffTarget, class AActor* BuffInstigator, class UObject* __WorldContext, TArray<class AArchonBuff*>* AddedBuffs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ApplyBuffsConditionalStart");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ApplyBuffsConditionalStart", FuncInfo);
 
 	Params::archon_function_library_C_ApplyBuffsConditionalStart Parms{};
 
@@ -1923,7 +1799,7 @@ void Uarchon_function_library_C::ApplyBuffsConditionalStart(bool StartBuffs, TAr
 
 
 // Function archon_function_library.archon_function_library_C.GetComponentImplementingInterface
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UClass*                           Interface                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1932,10 +1808,8 @@ void Uarchon_function_library_C::ApplyBuffsConditionalStart(bool StartBuffs, TAr
 
 void Uarchon_function_library_C::GetComponentImplementingInterface(class AActor* Actor, class UClass* Interface, class UObject* __WorldContext, class UActorComponent** Component)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetComponentImplementingInterface");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetComponentImplementingInterface", FuncInfo);
 
 	Params::archon_function_library_C_GetComponentImplementingInterface Parms{};
 
@@ -1959,10 +1833,8 @@ void Uarchon_function_library_C::GetComponentImplementingInterface(class AActor*
 
 void Uarchon_function_library_C::Set_ArmourPrimaryDyeSurfaceType(class UMaterialInstanceDynamic* DynamicMaterial, EArmourDyeSurfaceType Selection, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "Set_ArmourPrimaryDyeSurfaceType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "Set_ArmourPrimaryDyeSurfaceType", FuncInfo);
 
 	Params::archon_function_library_C_Set_ArmourPrimaryDyeSurfaceType Parms{};
 
@@ -1983,10 +1855,8 @@ void Uarchon_function_library_C::Set_ArmourPrimaryDyeSurfaceType(class UMaterial
 
 void Uarchon_function_library_C::Set_ArmourSecondaryDyeSurfaceType(class UMaterialInstanceDynamic* DynamicMaterial, EArmourDyeSurfaceType Selection, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "Set_ArmourSecondaryDyeSurfaceType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "Set_ArmourSecondaryDyeSurfaceType", FuncInfo);
 
 	Params::archon_function_library_C_Set_ArmourSecondaryDyeSurfaceType Parms{};
 
@@ -2011,10 +1881,8 @@ void Uarchon_function_library_C::Set_ArmourSecondaryDyeSurfaceType(class UMateri
 
 void Uarchon_function_library_C::IsCharacterInvulnerable(class AActor* ActorReference, bool Invulnerable, bool InvulnerableDodge, bool InvulnerableEdgeRecovery, bool InvulnerablePotion, class UObject* __WorldContext, bool* IsInvulnerable_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "IsCharacterInvulnerable");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "IsCharacterInvulnerable", FuncInfo);
 
 	Params::archon_function_library_C_IsCharacterInvulnerable Parms{};
 
@@ -2043,10 +1911,8 @@ void Uarchon_function_library_C::IsCharacterInvulnerable(class AActor* ActorRefe
 
 void Uarchon_function_library_C::HealTarget(class AActor* TargetActor, class AActor* SourceActor, class UObject* SourceObject, float Amount, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "HealTarget");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "HealTarget", FuncInfo);
 
 	Params::archon_function_library_C_HealTarget Parms{};
 
@@ -2074,10 +1940,8 @@ void Uarchon_function_library_C::HealTarget(class AActor* TargetActor, class AAc
 
 void Uarchon_function_library_C::ApplyDamageFromRowPassTableTags(class AActor* DamagedActor, struct FDamageTableData& DamageTable, const struct FVector& HitFromDirection, const struct FHitResult& HitInfo, class AController* EventInstigator, class AActor* DamageCauser, class UClass* DamageTypeClass, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ApplyDamageFromRowPassTableTags");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ApplyDamageFromRowPassTableTags", FuncInfo);
 
 	Params::archon_function_library_C_ApplyDamageFromRowPassTableTags Parms{};
 
@@ -2101,14 +1965,12 @@ void Uarchon_function_library_C::ApplyDamageFromRowPassTableTags(class AActor* D
 // Parameters:
 // class AArchonPlayerController*          Player                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonPlayerController*>* PartyMembers                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonPlayerController*>* PartyMembers                                           (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::GetPartyMemberControllers(class AArchonPlayerController* Player, class UObject* __WorldContext, TArray<class AArchonPlayerController*>* PartyMembers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetPartyMemberControllers");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetPartyMemberControllers", FuncInfo);
 
 	Params::archon_function_library_C_GetPartyMemberControllers Parms{};
 
@@ -2128,15 +1990,13 @@ void Uarchon_function_library_C::GetPartyMemberControllers(class AArchonPlayerCo
 // float                                   Delta                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float&                                  Elapsed                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   UpdateRate                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class ASkeletalMeshActor*>&      SkeletalMeshes                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class ASkeletalMeshActor*>&      SkeletalMeshes                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uarchon_function_library_C::UpdateSkeletalMeshesShouldClothSim(float Delta, float& Elapsed, float UpdateRate, TArray<class ASkeletalMeshActor*>& SkeletalMeshes, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "UpdateSkeletalMeshesShouldClothSim");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "UpdateSkeletalMeshesShouldClothSim", FuncInfo);
 
 	Params::archon_function_library_C_UpdateSkeletalMeshesShouldClothSim Parms{};
 
@@ -2165,10 +2025,8 @@ void Uarchon_function_library_C::UpdateSkeletalMeshesShouldClothSim(float Delta,
 
 void Uarchon_function_library_C::UpdateSkeletalMeshShouldClothSim(float Delta, float& Elapsed, float UpdateRate, class AActor* Actor, class USkeletalMeshComponent* SkeletalMesh, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "UpdateSkeletalMeshShouldClothSim");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "UpdateSkeletalMeshShouldClothSim", FuncInfo);
 
 	Params::archon_function_library_C_UpdateSkeletalMeshShouldClothSim Parms{};
 
@@ -2193,10 +2051,8 @@ void Uarchon_function_library_C::UpdateSkeletalMeshShouldClothSim(float Delta, f
 
 void Uarchon_function_library_C::IsOnIslandHunt(class UObject* __WorldContext, bool* IsOnIslandHunt_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "IsOnIslandHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "IsOnIslandHunt", FuncInfo);
 
 	Params::archon_function_library_C_IsOnIslandHunt Parms{};
 
@@ -2220,10 +2076,8 @@ void Uarchon_function_library_C::IsOnIslandHunt(class UObject* __WorldContext, b
 
 void Uarchon_function_library_C::ClampVector(const struct FVector& Input, const struct FVector& Min, const struct FVector& Max, class UObject* __WorldContext, struct FVector* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ClampVector");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ClampVector", FuncInfo);
 
 	Params::archon_function_library_C_ClampVector Parms{};
 
@@ -2256,10 +2110,8 @@ void Uarchon_function_library_C::ClampVector(const struct FVector& Input, const 
 
 void Uarchon_function_library_C::ApplyDamageFromRow_Flexible(class AActor* DamagedActor, struct FDamageTableData& DamageTable, const struct FVector& HitFromDirection, const struct FHitResult& HitInfo, class AController* EventInstigator, class AActor* DamageCauser, class UClass* DamageTypeClass, const struct FGuid& AttackGUID, class UPrimitiveComponent* HitComponent, float DamageScale, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ApplyDamageFromRow_Flexible");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ApplyDamageFromRow_Flexible", FuncInfo);
 
 	Params::archon_function_library_C_ApplyDamageFromRow_Flexible Parms{};
 
@@ -2282,13 +2134,13 @@ void Uarchon_function_library_C::ApplyDamageFromRow_Flexible(class AActor* Damag
 
 
 // Function archon_function_library.archon_function_library_C.GetClosestLivePlayerCharacter
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float                                   MaxDistance                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    RequireTargetNavTrace                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FVector&                   SourcePoint                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AController*                      QueryingController                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>&                  IgnoreActors                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  IgnoreActors                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float                                   PredictTimeInFuture                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor**                          ClosestActor                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -2296,10 +2148,8 @@ void Uarchon_function_library_C::ApplyDamageFromRow_Flexible(class AActor* Damag
 
 void Uarchon_function_library_C::GetClosestLivePlayerCharacter(float MaxDistance, bool RequireTargetNavTrace, const struct FVector& SourcePoint, class AController* QueryingController, TArray<class AActor*>& IgnoreActors, float PredictTimeInFuture, class UObject* __WorldContext, class AActor** ClosestActor, float* DistSqr)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetClosestLivePlayerCharacter");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetClosestLivePlayerCharacter", FuncInfo);
 
 	Params::archon_function_library_C_GetClosestLivePlayerCharacter Parms{};
 
@@ -2336,10 +2186,8 @@ void Uarchon_function_library_C::GetClosestLivePlayerCharacter(float MaxDistance
 
 void Uarchon_function_library_C::ClampPointByAngle(const struct FVector& CenterPos, const struct FVector& EndPoint, const struct FVector& Facing, float MinAngle, float MaxAngle, class UObject* __WorldContext, struct FVector* ClampedPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ClampPointByAngle");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ClampPointByAngle", FuncInfo);
 
 	Params::archon_function_library_C_ClampPointByAngle Parms{};
 
@@ -2358,9 +2206,9 @@ void Uarchon_function_library_C::ClampPointByAngle(const struct FVector& CenterP
 
 
 // Function archon_function_library.archon_function_library_C.LineOfBestFit
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FVector>&                 Points                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FVector>&                 Points                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  Slope                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  YIntercept                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -2368,10 +2216,8 @@ void Uarchon_function_library_C::ClampPointByAngle(const struct FVector& CenterP
 
 void Uarchon_function_library_C::LineOfBestFit(TArray<struct FVector>& Points, class UObject* __WorldContext, float* Slope, float* YIntercept, struct FVector* UnitVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "LineOfBestFit");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "LineOfBestFit", FuncInfo);
 
 	Params::archon_function_library_C_LineOfBestFit Parms{};
 
@@ -2402,10 +2248,8 @@ void Uarchon_function_library_C::LineOfBestFit(TArray<struct FVector>& Points, c
 
 bool Uarchon_function_library_C::IsInputActionKeyDown(class FName InputAction, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "IsInputActionKeyDown");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "IsInputActionKeyDown", FuncInfo);
 
 	Params::archon_function_library_C_IsInputActionKeyDown Parms{};
 
@@ -2427,10 +2271,8 @@ bool Uarchon_function_library_C::IsInputActionKeyDown(class FName InputAction, c
 
 bool Uarchon_function_library_C::CanPerformAction(class AActor* Actor, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "CanPerformAction");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "CanPerformAction", FuncInfo);
 
 	Params::archon_function_library_C_CanPerformAction Parms{};
 
@@ -2444,7 +2286,7 @@ bool Uarchon_function_library_C::CanPerformAction(class AActor* Actor, class UOb
 
 
 // Function archon_function_library.archon_function_library_C.StopNetworkedMontageOnSlot
-// (Static, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonCharacter*                 Target                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName                             SlotName                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -2453,10 +2295,8 @@ bool Uarchon_function_library_C::CanPerformAction(class AActor* Actor, class UOb
 
 void Uarchon_function_library_C::StopNetworkedMontageOnSlot(class AArchonCharacter* Target, class FName SlotName, float OverrideBlendOutTime, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "StopNetworkedMontageOnSlot");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "StopNetworkedMontageOnSlot", FuncInfo);
 
 	Params::archon_function_library_C_StopNetworkedMontageOnSlot Parms{};
 
@@ -2472,7 +2312,7 @@ void Uarchon_function_library_C::StopNetworkedMontageOnSlot(class AArchonCharact
 // Function archon_function_library.archon_function_library_C.LocationInTargettingArea
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fbehemoth_targetting_data>&Targetting_Data                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fbehemoth_targetting_data>&Targetting_Data                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // const struct FTransform&                TargettingAreaTransform                                (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 // const struct FVector&                   Location                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -2480,10 +2320,8 @@ void Uarchon_function_library_C::StopNetworkedMontageOnSlot(class AArchonCharact
 
 void Uarchon_function_library_C::LocationInTargettingArea(TArray<struct Fbehemoth_targetting_data>& Targetting_Data, const struct FTransform& TargettingAreaTransform, const struct FVector& Location, class UObject* __WorldContext, bool* IsInArea)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "LocationInTargettingArea");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "LocationInTargettingArea", FuncInfo);
 
 	Params::archon_function_library_C_LocationInTargettingArea Parms{};
 
@@ -2502,19 +2340,17 @@ void Uarchon_function_library_C::LocationInTargettingArea(TArray<struct Fbehemot
 
 
 // Function archon_function_library.archon_function_library_C.GetLivePlayerCharacters
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    bIncludeBots                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonCharacter*>*        LiveCharacters                                         (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonCharacter*>*        LiveCharacters                                         (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::GetLivePlayerCharacters(class UObject* WorldContextObject, bool bIncludeBots, class UObject* __WorldContext, TArray<class AArchonCharacter*>* LiveCharacters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetLivePlayerCharacters");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetLivePlayerCharacters", FuncInfo);
 
 	Params::archon_function_library_C_GetLivePlayerCharacters Parms{};
 
@@ -2539,10 +2375,8 @@ void Uarchon_function_library_C::GetLivePlayerCharacters(class UObject* WorldCon
 
 void Uarchon_function_library_C::AudioCreatedByLocal(class AActor* InstigatingActor, class AActor* TargetActor, class UActorComponent* TargetComponent, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "AudioCreatedByLocal");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "AudioCreatedByLocal", FuncInfo);
 
 	Params::archon_function_library_C_AudioCreatedByLocal Parms{};
 
@@ -2569,10 +2403,8 @@ void Uarchon_function_library_C::AudioCreatedByLocal(class AActor* InstigatingAc
 
 void Uarchon_function_library_C::RateControl(float Delta, float& LastUpdate, float RateLimit, const struct FVector& ObjectLocation, class AActor* Actor, class UObject* __WorldContext, float* TickInterval, bool* Update)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "RateControl");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "RateControl", FuncInfo);
 
 	Params::archon_function_library_C_RateControl Parms{};
 
@@ -2604,10 +2436,8 @@ void Uarchon_function_library_C::RateControl(float Delta, float& LastUpdate, flo
 
 void Uarchon_function_library_C::GetInputKey(class FName ActionName, class UObject* __WorldContext, struct FKey* Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetInputKey");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetInputKey", FuncInfo);
 
 	Params::archon_function_library_C_GetInputKey Parms{};
 
@@ -2633,15 +2463,13 @@ void Uarchon_function_library_C::GetInputKey(class FName ActionName, class UObje
 // class FName                             Damage_Row_Name                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Damage_Multiplier                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FGuid&                     GUID_Of_Attack                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UClass*>&                  BuffsToApplyOnHit_ServerAuthFlowOnly                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UClass*>&                  BuffsToApplyOnHit_ServerAuthFlowOnly                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uarchon_function_library_C::ApplySingleHitDamageFromAOE(class AActor* Damage_Causer, class AActor* Damage_Source, class APawn* Instigator, class AActor* Hit_Actor, class UPrimitiveComponent* Hit_Component, const struct FHitResult& Hit_Info, class FName Damage_Row_Name, float Damage_Multiplier, const struct FGuid& GUID_Of_Attack, TArray<class UClass*>& BuffsToApplyOnHit_ServerAuthFlowOnly, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ApplySingleHitDamageFromAOE");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ApplySingleHitDamageFromAOE", FuncInfo);
 
 	Params::archon_function_library_C_ApplySingleHitDamageFromAOE Parms{};
 
@@ -2674,10 +2502,8 @@ void Uarchon_function_library_C::ApplySingleHitDamageFromAOE(class AActor* Damag
 
 void Uarchon_function_library_C::ActorsWithinDistanceFast(class AActor* Actor1, class AActor* Actor2, float Distance, class UObject* __WorldContext, bool* IsWithinDistance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ActorsWithinDistanceFast");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ActorsWithinDistanceFast", FuncInfo);
 
 	Params::archon_function_library_C_ActorsWithinDistanceFast Parms{};
 
@@ -2704,10 +2530,8 @@ void Uarchon_function_library_C::ActorsWithinDistanceFast(class AActor* Actor1, 
 
 void Uarchon_function_library_C::GetTopdownAngleBetween(class AActor* CenterActor, const struct FVector& CenterOffset, const struct FVector& Location, class UObject* __WorldContext, float* Angle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetTopdownAngleBetween");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetTopdownAngleBetween", FuncInfo);
 
 	Params::archon_function_library_C_GetTopdownAngleBetween Parms{};
 
@@ -2728,7 +2552,7 @@ void Uarchon_function_library_C::GetTopdownAngleBetween(class AActor* CenterActo
 // Parameters:
 // const struct FVector&                   Location                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   AmountUpToStart                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>&                  ActorsToIgnore                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  ActorsToIgnore                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // EDrawDebugTrace                         DrawDebugType                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   DistanceToTraceDown                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -2738,10 +2562,8 @@ void Uarchon_function_library_C::GetTopdownAngleBetween(class AActor* CenterActo
 
 void Uarchon_function_library_C::GetGroundPosAndNormal(const struct FVector& Location, float AmountUpToStart, TArray<class AActor*>& ActorsToIgnore, EDrawDebugTrace DrawDebugType, float DistanceToTraceDown, class UObject* __WorldContext, struct FVector* GroundPos, struct FVector* GroundNormal, bool* HitGround)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetGroundPosAndNormal");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetGroundPosAndNormal", FuncInfo);
 
 	Params::archon_function_library_C_GetGroundPosAndNormal Parms{};
 
@@ -2776,10 +2598,8 @@ void Uarchon_function_library_C::GetGroundPosAndNormal(const struct FVector& Loc
 
 void Uarchon_function_library_C::GetGlobalBlueprintValue(Ebp_globals_enum Global, class UObject* __WorldContext, float* Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetGlobalBlueprintValue");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetGlobalBlueprintValue", FuncInfo);
 
 	Params::archon_function_library_C_GetGlobalBlueprintValue Parms{};
 
@@ -2802,10 +2622,8 @@ void Uarchon_function_library_C::GetGlobalBlueprintValue(Ebp_globals_enum Global
 
 void Uarchon_function_library_C::RotateObjectToNormal(const struct FVector& Normal, class UObject* __WorldContext, struct FRotator* Rotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "RotateObjectToNormal");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "RotateObjectToNormal", FuncInfo);
 
 	Params::archon_function_library_C_RotateObjectToNormal Parms{};
 
@@ -2830,10 +2648,8 @@ void Uarchon_function_library_C::RotateObjectToNormal(const struct FVector& Norm
 
 void Uarchon_function_library_C::GetTopdownAngleBetweenPoints(const struct FVector& StartPoint, const struct FVector& Facing, const struct FVector& EndPoint, class UObject* __WorldContext, float* Angle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetTopdownAngleBetweenPoints");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetTopdownAngleBetweenPoints", FuncInfo);
 
 	Params::archon_function_library_C_GetTopdownAngleBetweenPoints Parms{};
 
@@ -2858,10 +2674,8 @@ void Uarchon_function_library_C::GetTopdownAngleBetweenPoints(const struct FVect
 
 void Uarchon_function_library_C::ConvertAngleTo360(float Angle, class UObject* __WorldContext, float* Angle360)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "ConvertAngleTo360");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "ConvertAngleTo360", FuncInfo);
 
 	Params::archon_function_library_C_ConvertAngleTo360 Parms{};
 
@@ -2883,10 +2697,8 @@ void Uarchon_function_library_C::ConvertAngleTo360(float Angle, class UObject* _
 
 void Uarchon_function_library_C::GetLocalController(class UObject* __WorldContext, class AArchonPlayerController** ArchonPlayerController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetLocalController");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetLocalController", FuncInfo);
 
 	Params::archon_function_library_C_GetLocalController Parms{};
 
@@ -2908,10 +2720,8 @@ void Uarchon_function_library_C::GetLocalController(class UObject* __WorldContex
 
 void Uarchon_function_library_C::GetComponentName(class UActorComponent* Component, class UObject* __WorldContext, class FString* ComponentName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetComponentName");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetComponentName", FuncInfo);
 
 	Params::archon_function_library_C_GetComponentName Parms{};
 
@@ -2940,10 +2750,8 @@ void Uarchon_function_library_C::GetComponentName(class UActorComponent* Compone
 
 void Uarchon_function_library_C::GetArcPoint(int32 CurrPoint, int32 TotalPoints, const struct FVector& Center, float Radius, const struct FVector& Facing, float AngleWidth, float AngleCenter, class UObject* __WorldContext, struct FVector* ArcPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetArcPoint");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetArcPoint", FuncInfo);
 
 	Params::archon_function_library_C_GetArcPoint Parms{};
 
@@ -2971,10 +2779,8 @@ void Uarchon_function_library_C::GetArcPoint(int32 CurrPoint, int32 TotalPoints,
 
 void Uarchon_function_library_C::GetRandom2DUnitVector(class UObject* __WorldContext, struct FVector* Random2DUnitVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetRandom2DUnitVector");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetRandom2DUnitVector", FuncInfo);
 
 	Params::archon_function_library_C_GetRandom2DUnitVector Parms{};
 
@@ -2998,10 +2804,8 @@ void Uarchon_function_library_C::GetRandom2DUnitVector(class UObject* __WorldCon
 
 void Uarchon_function_library_C::CalculateScalingStatValue(float ScalingFactor, float BaseValue, float ContributionFromScalingFactor, class UObject* __WorldContext, float* CalculatedValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "CalculateScalingStatValue");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "CalculateScalingStatValue", FuncInfo);
 
 	Params::archon_function_library_C_CalculateScalingStatValue Parms{};
 
@@ -3026,10 +2830,8 @@ void Uarchon_function_library_C::CalculateScalingStatValue(float ScalingFactor, 
 
 void Uarchon_function_library_C::GetAngleForDirection(Edirection_enum Direction, class UObject* __WorldContext, float* Angle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetAngleForDirection");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetAngleForDirection", FuncInfo);
 
 	Params::archon_function_library_C_GetAngleForDirection Parms{};
 
@@ -3052,10 +2854,8 @@ void Uarchon_function_library_C::GetAngleForDirection(Edirection_enum Direction,
 
 void Uarchon_function_library_C::GetUnitVectorForDirection(Edirection_enum Direction, class UObject* __WorldContext, struct FVector* UnitVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetUnitVectorForDirection");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetUnitVectorForDirection", FuncInfo);
 
 	Params::archon_function_library_C_GetUnitVectorForDirection Parms{};
 
@@ -3073,14 +2873,12 @@ void Uarchon_function_library_C::GetUnitVectorForDirection(Edirection_enum Direc
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fnamed_attribute>*        AttributeInfo                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fnamed_attribute>*        AttributeInfo                                          (Parm, OutParm, ZeroConstructor)
 
 void Uarchon_function_library_C::GetAllPowerStats(class UObject* __WorldContext, TArray<struct Fnamed_attribute>* AttributeInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetAllPowerStats");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetAllPowerStats", FuncInfo);
 
 	Params::archon_function_library_C_GetAllPowerStats Parms{};
 
@@ -3103,10 +2901,8 @@ void Uarchon_function_library_C::GetAllPowerStats(class UObject* __WorldContext,
 
 void Uarchon_function_library_C::GetStandardBehemothStrengthMultipiers(class UObject* __WorldContext, float* NeutralMultiplier, float* StrongAgainstMultiplier, float* WeakAgainstMultiplier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetStandardBehemothStrengthMultipiers");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetStandardBehemothStrengthMultipiers", FuncInfo);
 
 	Params::archon_function_library_C_GetStandardBehemothStrengthMultipiers Parms{};
 
@@ -3135,10 +2931,8 @@ void Uarchon_function_library_C::GetStandardBehemothStrengthMultipiers(class UOb
 
 void Uarchon_function_library_C::GetHUDStatType(Eplayer_stat_type StatType, EArchonElementType ElementType, class UObject* __WorldContext, ELoadoutStatTypes* LoadoutStatType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetHUDStatType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetHUDStatType", FuncInfo);
 
 	Params::archon_function_library_C_GetHUDStatType Parms{};
 
@@ -3164,10 +2958,8 @@ void Uarchon_function_library_C::GetHUDStatType(Eplayer_stat_type StatType, EArc
 
 void Uarchon_function_library_C::GetPostMitigationMultiplierAttribute(EArchonElementType Element, bool SelfMultiplier_, class UObject* __WorldContext, struct FGameplayAttribute* Attribute, bool* HasAttribute)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "GetPostMitigationMultiplierAttribute");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "GetPostMitigationMultiplierAttribute", FuncInfo);
 
 	Params::archon_function_library_C_GetPostMitigationMultiplierAttribute Parms{};
 
@@ -3194,10 +2986,8 @@ void Uarchon_function_library_C::GetPostMitigationMultiplierAttribute(EArchonEle
 
 void Uarchon_function_library_C::IsElementConsideredForElementalMultipliers(EArchonElementType Element, class UObject* __WorldContext, bool* ConsideredForElementalMultipliers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("archon_function_library_C", "IsElementConsideredForElementalMultipliers");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "archon_function_library_C", "IsElementConsideredForElementalMultipliers", FuncInfo);
 
 	Params::archon_function_library_C_IsElementConsideredForElementalMultipliers Parms{};
 

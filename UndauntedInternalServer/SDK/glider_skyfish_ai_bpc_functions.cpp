@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function glider_skyfish_ai_bpc.glider_skyfish_ai_bpc_C.ExecuteUbergraph_glider_skyfish_ai_bpc
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uglider_skyfish_ai_bpc_C::ExecuteUbergraph_glider_skyfish_ai_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_skyfish_ai_bpc_C", "ExecuteUbergraph_glider_skyfish_ai_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "glider_skyfish_ai_bpc_C", "ExecuteUbergraph_glider_skyfish_ai_bpc", FuncInfo);
 
 	Params::glider_skyfish_ai_bpc_C_ExecuteUbergraph_glider_skyfish_ai_bpc Parms{};
 
@@ -39,14 +37,12 @@ void Uglider_skyfish_ai_bpc_C::ExecuteUbergraph_glider_skyfish_ai_bpc(int32 Entr
 // Function glider_skyfish_ai_bpc.glider_skyfish_ai_bpc_C.SetNewDestinations
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FVector2D>&         Destinations                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FVector2D>&         Destinations                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uglider_skyfish_ai_bpc_C::SetNewDestinations(const TArray<struct FVector2D>& Destinations)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_skyfish_ai_bpc_C", "SetNewDestinations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNewDestinations", FnName));
 
 	Params::glider_skyfish_ai_bpc_C_SetNewDestinations Parms{};
 
@@ -61,10 +57,8 @@ void Uglider_skyfish_ai_bpc_C::SetNewDestinations(const TArray<struct FVector2D>
 
 void Uglider_skyfish_ai_bpc_C::BP_AllComponentsLoaded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_skyfish_ai_bpc_C", "BP_AllComponentsLoaded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_AllComponentsLoaded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uglider_skyfish_ai_bpc_C::BP_AllComponentsLoaded()
 
 void Uglider_skyfish_ai_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_skyfish_ai_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uglider_skyfish_ai_bpc_C::ReceiveBeginPlay()
 
 void Uglider_skyfish_ai_bpc_C::AILoaded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_skyfish_ai_bpc_C", "AILoaded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AILoaded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Uglider_skyfish_ai_bpc_C::AILoaded()
 
 void Uglider_skyfish_ai_bpc_C::SetNewDestination(const struct FVector2D& InNewDestination)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_skyfish_ai_bpc_C", "SetNewDestination");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNewDestination", FnName));
 
 	Params::glider_skyfish_ai_bpc_C_SetNewDestination Parms{};
 
@@ -125,10 +113,8 @@ void Uglider_skyfish_ai_bpc_C::SetNewDestination(const struct FVector2D& InNewDe
 
 void Uglider_skyfish_ai_bpc_C::HandleMovementUpdate(float InAlpha)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_skyfish_ai_bpc_C", "HandleMovementUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleMovementUpdate", FnName));
 
 	Params::glider_skyfish_ai_bpc_C_HandleMovementUpdate Parms{};
 
@@ -145,37 +131,14 @@ void Uglider_skyfish_ai_bpc_C::HandleMovementUpdate(float InAlpha)
 
 void Uglider_skyfish_ai_bpc_C::StartMovement(const struct FVector2D& InNewDestination)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_skyfish_ai_bpc_C", "StartMovement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartMovement", FnName));
 
 	Params::glider_skyfish_ai_bpc_C_StartMovement Parms{};
 
 	Parms.InNewDestination = std::move(InNewDestination);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function glider_skyfish_ai_bpc.glider_skyfish_ai_bpc_C.GetSourceName
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class FString*                          OutText                                                (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
-
-void Uglider_skyfish_ai_bpc_C::GetSourceName(class FString* OutText)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_skyfish_ai_bpc_C", "GetSourceName");
-
-	Params::glider_skyfish_ai_bpc_C_GetSourceName Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (OutText != nullptr)
-		*OutText = std::move(Parms.OutText);
 }
 
 
@@ -186,10 +149,8 @@ void Uglider_skyfish_ai_bpc_C::GetSourceName(class FString* OutText)
 
 void Uglider_skyfish_ai_bpc_C::GetCurrentVelocity(struct FVector2D* OutCurrentVelocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_skyfish_ai_bpc_C", "GetCurrentVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentVelocity", FnName));
 
 	Params::glider_skyfish_ai_bpc_C_GetCurrentVelocity Parms{};
 
@@ -197,6 +158,25 @@ void Uglider_skyfish_ai_bpc_C::GetCurrentVelocity(struct FVector2D* OutCurrentVe
 
 	if (OutCurrentVelocity != nullptr)
 		*OutCurrentVelocity = std::move(Parms.OutCurrentVelocity);
+}
+
+
+// Function glider_skyfish_ai_bpc.glider_skyfish_ai_bpc_C.GetSourceName
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class FString*                          OutText                                                (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
+
+void Uglider_skyfish_ai_bpc_C::GetSourceName(class FString* OutText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSourceName", FnName));
+
+	Params::glider_skyfish_ai_bpc_C_GetSourceName Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (OutText != nullptr)
+		*OutText = std::move(Parms.OutText);
 }
 
 

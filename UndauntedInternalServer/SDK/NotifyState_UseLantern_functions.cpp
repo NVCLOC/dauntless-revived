@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 bool UNotifyState_UseLantern_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("NotifyState_UseLantern_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::NotifyState_UseLantern_C_Received_NotifyBegin Parms{};
 
@@ -52,10 +50,8 @@ bool UNotifyState_UseLantern_C::Received_NotifyBegin(class USkeletalMeshComponen
 
 bool UNotifyState_UseLantern_C::Received_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("NotifyState_UseLantern_C", "Received_NotifyEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyEnd", FnName));
 
 	Params::NotifyState_UseLantern_C_Received_NotifyEnd Parms{};
 

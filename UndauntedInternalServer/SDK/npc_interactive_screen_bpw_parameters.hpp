@@ -31,7 +31,7 @@ public:
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_29[0x7];                                       // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FArchonWeightedAmbientDialogLine       CallFunc_PickIntro_LineOUT;                        // 0x0030(0x0048)()
-	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0078(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         CallFunc_QueryQuestsFor_ReturnValue;               // 0x0078(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0088(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_8C[0x4];                                       // 0x008C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FArchonWeightedAmbientDialogLine       CallFunc_PickSimpleIntro_LineOUT;                  // 0x0090(0x0048)()

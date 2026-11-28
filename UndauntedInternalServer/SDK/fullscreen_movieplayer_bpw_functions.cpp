@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ufullscreen_movieplayer_bpw_C::ExecuteUbergraph_fullscreen_movieplayer_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fullscreen_movieplayer_bpw_C", "ExecuteUbergraph_fullscreen_movieplayer_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "fullscreen_movieplayer_bpw_C", "ExecuteUbergraph_fullscreen_movieplayer_bpw", FuncInfo);
 
 	Params::fullscreen_movieplayer_bpw_C_ExecuteUbergraph_fullscreen_movieplayer_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ufullscreen_movieplayer_bpw_C::ExecuteUbergraph_fullscreen_movieplayer_bpw(
 
 void Ufullscreen_movieplayer_bpw_C::EndReached()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fullscreen_movieplayer_bpw_C", "EndReached");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndReached", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ufullscreen_movieplayer_bpw_C::EndReached()
 
 void Ufullscreen_movieplayer_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fullscreen_movieplayer_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Ufullscreen_movieplayer_bpw_C::Construct()
 
 void Ufullscreen_movieplayer_bpw_C::OnMovieStarted(const class FString& OpenedUrl)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fullscreen_movieplayer_bpw_C", "OnMovieStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMovieStarted", FnName));
 
 	Params::fullscreen_movieplayer_bpw_C_OnMovieStarted Parms{};
 
@@ -89,10 +81,8 @@ void Ufullscreen_movieplayer_bpw_C::OnMovieStarted(const class FString& OpenedUr
 
 void Ufullscreen_movieplayer_bpw_C::ForceCloseVideo()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fullscreen_movieplayer_bpw_C", "ForceCloseVideo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ForceCloseVideo", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -107,10 +97,8 @@ void Ufullscreen_movieplayer_bpw_C::ForceCloseVideo()
 
 struct FEventReply Ufullscreen_movieplayer_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fullscreen_movieplayer_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::fullscreen_movieplayer_bpw_C_OnKeyDown Parms{};
 
@@ -130,10 +118,8 @@ struct FEventReply Ufullscreen_movieplayer_bpw_C::OnKeyDown(const struct FGeomet
 
 class UWidget* Ufullscreen_movieplayer_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fullscreen_movieplayer_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::fullscreen_movieplayer_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -144,16 +130,14 @@ class UWidget* Ufullscreen_movieplayer_bpw_C::GetDefaultFocusedWidget()
 
 
 // Function fullscreen_movieplayer_bpw.fullscreen_movieplayer_bpw_C.Get Media Source for Viewport Size
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // class UMediaSource**                    MediaSource_0                                          (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ufullscreen_movieplayer_bpw_C::Get_Media_Source_for_Viewport_Size(class UMediaSource** MediaSource_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fullscreen_movieplayer_bpw_C", "Get Media Source for Viewport Size");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Media Source for Viewport Size", FnName));
 
 	Params::fullscreen_movieplayer_bpw_C_Get_Media_Source_for_Viewport_Size Parms{};
 
@@ -173,10 +157,8 @@ void Ufullscreen_movieplayer_bpw_C::Get_Media_Source_for_Viewport_Size(class UMe
 
 struct FEventReply Ufullscreen_movieplayer_bpw_C::OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("fullscreen_movieplayer_bpw_C", "OnKeyUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyUp", FnName));
 
 	Params::fullscreen_movieplayer_bpw_C_OnKeyUp Parms{};
 

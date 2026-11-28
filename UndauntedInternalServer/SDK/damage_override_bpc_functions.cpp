@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Udamage_override_bpc_C::CheckDamageOverrides(struct FDamageEventData& DamageEventData_ref, struct FGameplayTagContainer& DamageTags, class AActor* DamageInstigator, bool* DidOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("damage_override_bpc_C", "CheckDamageOverrides");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckDamageOverrides", FnName));
 
 	Params::damage_override_bpc_C_CheckDamageOverrides Parms{};
 

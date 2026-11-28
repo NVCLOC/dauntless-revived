@@ -23,16 +23,44 @@ SDK_NAMESPACE_START
 
 void Uw_EndOfHunt_GridItem_bpw_C::ExecuteUbergraph_w_EndOfHunt_GridItem_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_GridItem_bpw_C", "ExecuteUbergraph_w_EndOfHunt_GridItem_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_EndOfHunt_GridItem_bpw_C", "ExecuteUbergraph_w_EndOfHunt_GridItem_bpw", FuncInfo);
 
 	Params::w_EndOfHunt_GridItem_bpw_C_ExecuteUbergraph_w_EndOfHunt_GridItem_bpw Parms{};
 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void Uw_EndOfHunt_GridItem_bpw_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C.GetText_0
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// Parameters:
+// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
+
+class FText Uw_EndOfHunt_GridItem_bpw_C::GetText_0()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetText_0", FnName));
+
+	Params::w_EndOfHunt_GridItem_bpw_C_GetText_0 Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 
@@ -45,10 +73,8 @@ void Uw_EndOfHunt_GridItem_bpw_C::ExecuteUbergraph_w_EndOfHunt_GridItem_bpw(int3
 
 void Uw_EndOfHunt_GridItem_bpw_C::Load_Reward(const class FString& ItemId, TSoftObjectPtr<class UTexture2D> Icon, int32 Count_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_GridItem_bpw_C", "Load Reward");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Load Reward", FnName));
 
 	Params::w_EndOfHunt_GridItem_bpw_C_Load_Reward Parms{};
 
@@ -60,34 +86,6 @@ void Uw_EndOfHunt_GridItem_bpw_C::Load_Reward(const class FString& ItemId, TSoft
 }
 
 
-// Function w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C.PlayEntranceAnim
-// (BlueprintCallable, BlueprintEvent)
-
-void Uw_EndOfHunt_GridItem_bpw_C::PlayEntranceAnim()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_GridItem_bpw_C", "PlayEntranceAnim");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void Uw_EndOfHunt_GridItem_bpw_C::Construct()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_GridItem_bpw_C", "Construct");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C.OnLoaded_5F62F44841A79E8E95CFDEBC7641C056
 // (BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -95,10 +93,8 @@ void Uw_EndOfHunt_GridItem_bpw_C::Construct()
 
 void Uw_EndOfHunt_GridItem_bpw_C::OnLoaded_5F62F44841A79E8E95CFDEBC7641C056(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_GridItem_bpw_C", "OnLoaded_5F62F44841A79E8E95CFDEBC7641C056");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_5F62F44841A79E8E95CFDEBC7641C056", FnName));
 
 	Params::w_EndOfHunt_GridItem_bpw_C_OnLoaded_5F62F44841A79E8E95CFDEBC7641C056 Parms{};
 
@@ -108,23 +104,15 @@ void Uw_EndOfHunt_GridItem_bpw_C::OnLoaded_5F62F44841A79E8E95CFDEBC7641C056(clas
 }
 
 
-// Function w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C.GetText_0
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
-// Parameters:
-// class FText                             ReturnValue                                            (Parm, OutParm, ReturnParm)
+// Function w_EndOfHunt_GridItem_bpw.w_EndOfHunt_GridItem_bpw_C.PlayEntranceAnim
+// (BlueprintCallable, BlueprintEvent)
 
-class FText Uw_EndOfHunt_GridItem_bpw_C::GetText_0()
+void Uw_EndOfHunt_GridItem_bpw_C::PlayEntranceAnim()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEntranceAnim", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_GridItem_bpw_C", "GetText_0");
-
-	Params::w_EndOfHunt_GridItem_bpw_C_GetText_0 Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	return Parms.ReturnValue;
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

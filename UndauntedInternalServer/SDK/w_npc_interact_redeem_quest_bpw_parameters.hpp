@@ -11,11 +11,11 @@
 #include "Basic.hpp"
 
 #include "InputCore_structs.hpp"
-#include "AkAudio_structs.hpp"
 #include "SlateCore_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "UMG_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -37,7 +37,7 @@ public:
 	int32                                         CallFunc_Get_Screen_Layer_ZOrder;                  // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_1;            // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UQuestEventData*>                CallFunc_GetEventsFor_ReturnValue;                 // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                CallFunc_GetEventsFor_ReturnValue;                 // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_NPCHasQuestActions_HasQuestActions;       // 0x0068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_69[0x7];                                       // 0x0069(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_2;            // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

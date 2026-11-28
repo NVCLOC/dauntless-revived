@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_lobby_modifier_item_C::ExecuteUbergraph_w_lobby_modifier_item(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_lobby_modifier_item_C", "ExecuteUbergraph_w_lobby_modifier_item");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_lobby_modifier_item_C", "ExecuteUbergraph_w_lobby_modifier_item", FuncInfo);
 
 	Params::w_lobby_modifier_item_C_ExecuteUbergraph_w_lobby_modifier_item Parms{};
 
@@ -36,29 +34,13 @@ void Uw_lobby_modifier_item_C::ExecuteUbergraph_w_lobby_modifier_item(int32 Entr
 }
 
 
-// Function w_lobby_modifier_item.w_lobby_modifier_item_C.OnModifierInfoUpdated
-// (Event, Protected, BlueprintEvent)
-
-void Uw_lobby_modifier_item_C::OnModifierInfoUpdated()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_lobby_modifier_item_C", "OnModifierInfoUpdated");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_lobby_modifier_item.w_lobby_modifier_item_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uw_lobby_modifier_item_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_lobby_modifier_item_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,16 +53,26 @@ void Uw_lobby_modifier_item_C::Construct()
 
 void Uw_lobby_modifier_item_C::OnLoaded_0E903BC145E079340AD4D28FA008F34B(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_lobby_modifier_item_C", "OnLoaded_0E903BC145E079340AD4D28FA008F34B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_0E903BC145E079340AD4D28FA008F34B", FnName));
 
 	Params::w_lobby_modifier_item_C_OnLoaded_0E903BC145E079340AD4D28FA008F34B Parms{};
 
 	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_lobby_modifier_item.w_lobby_modifier_item_C.OnModifierInfoUpdated
+// (Event, Protected, BlueprintEvent)
+
+void Uw_lobby_modifier_item_C::OnModifierInfoUpdated()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnModifierInfoUpdated", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

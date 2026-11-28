@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ulantern_meter_secondary_bpw_C::ExecuteUbergraph_lantern_meter_secondary_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_meter_secondary_bpw_C", "ExecuteUbergraph_lantern_meter_secondary_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "lantern_meter_secondary_bpw_C", "ExecuteUbergraph_lantern_meter_secondary_bpw", FuncInfo);
 
 	Params::lantern_meter_secondary_bpw_C_ExecuteUbergraph_lantern_meter_secondary_bpw Parms{};
 
@@ -36,15 +34,13 @@ void Ulantern_meter_secondary_bpw_C::ExecuteUbergraph_lantern_meter_secondary_bp
 }
 
 
-// Function lantern_meter_secondary_bpw.lantern_meter_secondary_bpw_C.OnFullChargeLost
-// (Event, Protected, BlueprintEvent)
+// Function lantern_meter_secondary_bpw.lantern_meter_secondary_bpw_C.CollapseAnimationEffects
+// (BlueprintCallable, BlueprintEvent)
 
-void Ulantern_meter_secondary_bpw_C::OnFullChargeLost()
+void Ulantern_meter_secondary_bpw_C::CollapseAnimationEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_meter_secondary_bpw_C", "OnFullChargeLost");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CollapseAnimationEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,24 +51,20 @@ void Ulantern_meter_secondary_bpw_C::OnFullChargeLost()
 
 void Ulantern_meter_secondary_bpw_C::OnFullChargeGained()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_meter_secondary_bpw_C", "OnFullChargeGained");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFullChargeGained", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function lantern_meter_secondary_bpw.lantern_meter_secondary_bpw_C.CollapseAnimationEffects
-// (BlueprintCallable, BlueprintEvent)
+// Function lantern_meter_secondary_bpw.lantern_meter_secondary_bpw_C.OnFullChargeLost
+// (Event, Protected, BlueprintEvent)
 
-void Ulantern_meter_secondary_bpw_C::CollapseAnimationEffects()
+void Ulantern_meter_secondary_bpw_C::OnFullChargeLost()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_meter_secondary_bpw_C", "CollapseAnimationEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFullChargeLost", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Ulantern_meter_secondary_bpw_C::CollapseAnimationEffects()
 
 void Ulantern_meter_secondary_bpw_C::SequenceEvent__ENTRYPOINTlantern_meter_secondary_bpw_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lantern_meter_secondary_bpw_C", "SequenceEvent__ENTRYPOINTlantern_meter_secondary_bpw_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SequenceEvent__ENTRYPOINTlantern_meter_secondary_bpw_0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

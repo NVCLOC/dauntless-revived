@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Adot_base_debuff_C::ExecuteUbergraph_dot_base_debuff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "ExecuteUbergraph_dot_base_debuff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "dot_base_debuff_C", "ExecuteUbergraph_dot_base_debuff", FuncInfo);
 
 	Params::dot_base_debuff_C_ExecuteUbergraph_dot_base_debuff Parms{};
 
@@ -43,10 +41,8 @@ void Adot_base_debuff_C::ExecuteUbergraph_dot_base_debuff(int32 EntryPoint)
 
 void Adot_base_debuff_C::TriggerCombatText(float DamageAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "TriggerCombatText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerCombatText", FnName));
 
 	Params::dot_base_debuff_C_TriggerCombatText Parms{};
 
@@ -61,10 +57,8 @@ void Adot_base_debuff_C::TriggerCombatText(float DamageAmount)
 
 void Adot_base_debuff_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "MulticastOnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,20 @@ void Adot_base_debuff_C::MulticastOnAdded()
 
 void Adot_base_debuff_C::AuthDoDamage()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthDoDamage", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "AuthDoDamage");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function dot_base_debuff.dot_base_debuff_C.ReceiveDestroyed
+// (Event, Public, BlueprintEvent)
+
+void Adot_base_debuff_C::ReceiveDestroyed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +95,8 @@ void Adot_base_debuff_C::AuthDoDamage()
 
 void Adot_base_debuff_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::dot_base_debuff_C_ReceiveTick Parms{};
 
@@ -111,10 +113,8 @@ void Adot_base_debuff_C::ReceiveTick(float DeltaSeconds)
 
 void Adot_base_debuff_C::UpdateEffectTime(float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "UpdateEffectTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateEffectTime", FnName));
 
 	Params::dot_base_debuff_C_UpdateEffectTime Parms{};
 
@@ -129,10 +129,8 @@ void Adot_base_debuff_C::UpdateEffectTime(float Duration)
 
 void Adot_base_debuff_C::StartPersistentAudio()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "StartPersistentAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartPersistentAudio", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -143,38 +141,32 @@ void Adot_base_debuff_C::StartPersistentAudio()
 
 void Adot_base_debuff_C::StopPersistentAudio()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "StopPersistentAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopPersistentAudio", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function dot_base_debuff.dot_base_debuff_C.StartPersistentVFX
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Adot_base_debuff_C::StartPersistentVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "StartPersistentVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartPersistentVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function dot_base_debuff.dot_base_debuff_C.StopPersistentVFX
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Adot_base_debuff_C::StopPersistentVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "StopPersistentVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopPersistentVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -185,24 +177,8 @@ void Adot_base_debuff_C::StopPersistentVFX()
 
 void Adot_base_debuff_C::OnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "OnAdded");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function dot_base_debuff.dot_base_debuff_C.ReceiveDestroyed
-// (Event, Public, BlueprintEvent)
-
-void Adot_base_debuff_C::ReceiveDestroyed()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dot_base_debuff_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

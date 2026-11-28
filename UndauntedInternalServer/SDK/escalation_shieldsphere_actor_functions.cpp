@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aescalation_shieldsphere_actor_C::ExecuteUbergraph_escalation_shieldsphere_actor(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_shieldsphere_actor_C", "ExecuteUbergraph_escalation_shieldsphere_actor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_shieldsphere_actor_C", "ExecuteUbergraph_escalation_shieldsphere_actor", FuncInfo);
 
 	Params::escalation_shieldsphere_actor_C_ExecuteUbergraph_escalation_shieldsphere_actor Parms{};
 
@@ -52,10 +50,8 @@ void Aescalation_shieldsphere_actor_C::ExecuteUbergraph_escalation_shieldsphere_
 
 void Aescalation_shieldsphere_actor_C::ReceivePointDamage(float Damage, const class UDamageType* DamageType, const struct FVector& HitLocation, const struct FVector& HitNormal, class UPrimitiveComponent* HitComponent, class FName BoneName, const struct FVector& ShotFromDirection, class AController* InstigatedBy, class AActor* DamageCauser, const struct FHitResult& HitInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_shieldsphere_actor_C", "ReceivePointDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivePointDamage", FnName));
 
 	Params::escalation_shieldsphere_actor_C_ReceivePointDamage Parms{};
 
@@ -74,65 +70,13 @@ void Aescalation_shieldsphere_actor_C::ReceivePointDamage(float Damage, const cl
 }
 
 
-// Function escalation_shieldsphere_actor.escalation_shieldsphere_actor_C.PositionAndFireVFX
-// (Net, NetMulticast, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class AActor*                           Target                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// class AActor*                           Instagator                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Aescalation_shieldsphere_actor_C::PositionAndFireVFX(class AActor* Target, class AActor* Instagator)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_shieldsphere_actor_C", "PositionAndFireVFX");
-
-	Params::escalation_shieldsphere_actor_C_PositionAndFireVFX Parms{};
-
-	Parms.Target = Target;
-	Parms.Instagator = Instagator;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function escalation_shieldsphere_actor.escalation_shieldsphere_actor_C.DestroyedByPlayer
 // (Net, NetMulticast, BlueprintCallable, BlueprintEvent)
 
 void Aescalation_shieldsphere_actor_C::DestroyedByPlayer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_shieldsphere_actor_C", "DestroyedByPlayer");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function escalation_shieldsphere_actor.escalation_shieldsphere_actor_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void Aescalation_shieldsphere_actor_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_shieldsphere_actor_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function escalation_shieldsphere_actor.escalation_shieldsphere_actor_C.Timeout
-// (BlueprintCallable, BlueprintEvent)
-
-void Aescalation_shieldsphere_actor_C::Timeout()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_shieldsphere_actor_C", "Timeout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyedByPlayer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -143,10 +87,52 @@ void Aescalation_shieldsphere_actor_C::Timeout()
 
 void Aescalation_shieldsphere_actor_C::DestroyVFXMulti()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyVFXMulti", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_shieldsphere_actor_C", "DestroyVFXMulti");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function escalation_shieldsphere_actor.escalation_shieldsphere_actor_C.PositionAndFireVFX
+// (Net, NetMulticast, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class AActor*                           Target                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class AActor*                           Instagator                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Aescalation_shieldsphere_actor_C::PositionAndFireVFX(class AActor* Target, class AActor* Instagator)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PositionAndFireVFX", FnName));
+
+	Params::escalation_shieldsphere_actor_C_PositionAndFireVFX Parms{};
+
+	Parms.Target = Target;
+	Parms.Instagator = Instagator;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function escalation_shieldsphere_actor.escalation_shieldsphere_actor_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void Aescalation_shieldsphere_actor_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function escalation_shieldsphere_actor.escalation_shieldsphere_actor_C.Timeout
+// (BlueprintCallable, BlueprintEvent)
+
+void Aescalation_shieldsphere_actor_C::Timeout()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

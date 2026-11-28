@@ -148,10 +148,8 @@ class UPhxBaseSyncedAnimationTask* UPhxBaseSyncedAnimationControllerTask::GetSyn
 
 struct FPhxSyncedAnimInstanceSelection UPhxBaseSyncedAnimInstanceControllerTask::Authority_SelectAnimationBlueprint()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxBaseSyncedAnimInstanceControllerTask", "Authority_SelectAnimationBlueprint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectAnimationBlueprint", FnName));
 
 	Params::PhxBaseSyncedAnimInstanceControllerTask_Authority_SelectAnimationBlueprint Parms{};
 
@@ -192,10 +190,8 @@ void UPhxBaseSyncedAnimInstanceControllerTask::OnAnimInstanceInitialized()
 
 void UPhxBaseSyncedAnimInstanceControllerTask::ReceiveOnAnimationBlueprintInitialized(class UAnimInstance* AnimInstance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxBaseSyncedAnimInstanceControllerTask", "ReceiveOnAnimationBlueprintInitialized");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnAnimationBlueprintInitialized", FnName));
 
 	Params::PhxBaseSyncedAnimInstanceControllerTask_ReceiveOnAnimationBlueprintInitialized Parms{};
 
@@ -1043,7 +1039,7 @@ void UPhxAnimationDebugStatics::DrawDebugBoneTransform(class USkeletalMeshCompon
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
 // Parameters:
 // class USkeletalMeshComponent*           SkeletalMeshComponent                                  (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<class FName>&              BoneNames                                              (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<class FName>&              BoneNames                                              (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // bool                                    bRenderRefPoseDeltaRotation                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Radius                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              Color                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1152,7 +1148,7 @@ void UPhxAnimationDebugStatics::DrawDebugSocketTransform(class USceneComponent* 
 // (Final, Native, Static, Public, HasDefaults, BlueprintCallable)
 // Parameters:
 // class USceneComponent*                  SceneComponent                                         (Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<class FName>&              SocketNames                                            (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<class FName>&              SocketNames                                            (Parm, ZeroConstructor, NativeAccessSpecifierPublic)
 // float                                   Radius                                                 (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const struct FLinearColor&              Color                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // float                                   Duration                                               (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -1828,10 +1824,8 @@ void UPhxBaseAnimInstance::RemoveNotifyData(const class UAnimNotifyState* notify
 
 struct FPhxAnimMontageSelection UPhxBaseSyncedAnimationMontageControllerTask::Authority_SelectMontage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxBaseSyncedAnimationMontageControllerTask", "Authority_SelectMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectMontage", FnName));
 
 	Params::PhxBaseSyncedAnimationMontageControllerTask_Authority_SelectMontage Parms{};
 
@@ -2192,10 +2186,8 @@ bool UPhxBaseSyncedAnimationTask::HasPartnerTask() const
 
 bool UPhxBaseSyncedAnimInstance::HasCustomAlignmentWindow() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxBaseSyncedAnimInstance", "HasCustomAlignmentWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasCustomAlignmentWindow", FnName));
 
 	Params::PhxBaseSyncedAnimInstance_HasCustomAlignmentWindow Parms{};
 

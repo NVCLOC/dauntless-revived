@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ufloating_combat_text_bpc_C::ExecuteUbergraph_floating_combat_text_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "ExecuteUbergraph_floating_combat_text_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "floating_combat_text_bpc_C", "ExecuteUbergraph_floating_combat_text_bpc", FuncInfo);
 
 	Params::floating_combat_text_bpc_C_ExecuteUbergraph_floating_combat_text_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Ufloating_combat_text_bpc_C::ExecuteUbergraph_floating_combat_text_bpc(int3
 
 void Ufloating_combat_text_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -59,10 +55,8 @@ void Ufloating_combat_text_bpc_C::ReceiveBeginPlay()
 
 void Ufloating_combat_text_bpc_C::AddDamageText(float DamageAmount, class AActor* DamageInstigator, const struct FLinearColor& BaseColor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "AddDamageText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddDamageText", FnName));
 
 	Params::floating_combat_text_bpc_C_AddDamageText Parms{};
 
@@ -83,10 +77,8 @@ void Ufloating_combat_text_bpc_C::AddDamageText(float DamageAmount, class AActor
 
 void Ufloating_combat_text_bpc_C::AddText(const class FText& Text, class AActor* DamageInstigator, const struct FLinearColor& BaseColor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "AddText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddText", FnName));
 
 	Params::floating_combat_text_bpc_C_AddText Parms{};
 
@@ -115,10 +107,8 @@ void Ufloating_combat_text_bpc_C::AddText(const class FText& Text, class AActor*
 
 void Ufloating_combat_text_bpc_C::AddMultitypeDamageText(class AActor* DamageInstigator, class AActor* DamageGiver, float CoreDamage, float PartDamage, float StaggerDamage, float ExposeDamage, float ShieldDamage, bool HasImpactLocation, const struct FVector& ImpactLocation, bool HitWasAbsorbed, const struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "AddMultitypeDamageText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddMultitypeDamageText", FnName));
 
 	Params::floating_combat_text_bpc_C_AddMultitypeDamageText Parms{};
 
@@ -145,10 +135,8 @@ void Ufloating_combat_text_bpc_C::AddMultitypeDamageText(class AActor* DamageIns
 
 void Ufloating_combat_text_bpc_C::AddCustomText(const struct Ffloating_combat_text_item& CombatTextData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "AddCustomText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddCustomText", FnName));
 
 	Params::floating_combat_text_bpc_C_AddCustomText Parms{};
 
@@ -165,10 +153,8 @@ void Ufloating_combat_text_bpc_C::AddCustomText(const struct Ffloating_combat_te
 
 void Ufloating_combat_text_bpc_C::OnLoaded_3F8F2A934A35165B4ED75488BF0AFF32(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "OnLoaded_3F8F2A934A35165B4ED75488BF0AFF32");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_3F8F2A934A35165B4ED75488BF0AFF32", FnName));
 
 	Params::floating_combat_text_bpc_C_OnLoaded_3F8F2A934A35165B4ED75488BF0AFF32 Parms{};
 
@@ -185,10 +171,8 @@ void Ufloating_combat_text_bpc_C::OnLoaded_3F8F2A934A35165B4ED75488BF0AFF32(clas
 
 void Ufloating_combat_text_bpc_C::OnLoaded_6E69D648459A4512843B78B64E1B3C58(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "OnLoaded_6E69D648459A4512843B78B64E1B3C58");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_6E69D648459A4512843B78B64E1B3C58", FnName));
 
 	Params::floating_combat_text_bpc_C_OnLoaded_6E69D648459A4512843B78B64E1B3C58 Parms{};
 
@@ -205,10 +189,8 @@ void Ufloating_combat_text_bpc_C::OnLoaded_6E69D648459A4512843B78B64E1B3C58(clas
 
 void Ufloating_combat_text_bpc_C::OnLoaded_DFC6253B4EEAC3B789AB23A355833C02(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "OnLoaded_DFC6253B4EEAC3B789AB23A355833C02");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_DFC6253B4EEAC3B789AB23A355833C02", FnName));
 
 	Params::floating_combat_text_bpc_C_OnLoaded_DFC6253B4EEAC3B789AB23A355833C02 Parms{};
 
@@ -225,10 +207,8 @@ void Ufloating_combat_text_bpc_C::OnLoaded_DFC6253B4EEAC3B789AB23A355833C02(clas
 
 void Ufloating_combat_text_bpc_C::OnLoaded_11C3411B430F438505E76D9F7032A1AD(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "OnLoaded_11C3411B430F438505E76D9F7032A1AD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_11C3411B430F438505E76D9F7032A1AD", FnName));
 
 	Params::floating_combat_text_bpc_C_OnLoaded_11C3411B430F438505E76D9F7032A1AD Parms{};
 
@@ -245,10 +225,8 @@ void Ufloating_combat_text_bpc_C::OnLoaded_11C3411B430F438505E76D9F7032A1AD(clas
 
 void Ufloating_combat_text_bpc_C::OnLoaded_C06F42B4478FD6F77CA5A8A54E83B74F(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "OnLoaded_C06F42B4478FD6F77CA5A8A54E83B74F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_C06F42B4478FD6F77CA5A8A54E83B74F", FnName));
 
 	Params::floating_combat_text_bpc_C_OnLoaded_C06F42B4478FD6F77CA5A8A54E83B74F Parms{};
 
@@ -267,10 +245,8 @@ void Ufloating_combat_text_bpc_C::OnLoaded_C06F42B4478FD6F77CA5A8A54E83B74F(clas
 
 void Ufloating_combat_text_bpc_C::GetDamageSourceActor(class AActor* Damage_Giver, class AActor* Instigator, class AActor** Source_Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("floating_combat_text_bpc_C", "GetDamageSourceActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDamageSourceActor", FnName));
 
 	Params::floating_combat_text_bpc_C_GetDamageSourceActor Parms{};
 

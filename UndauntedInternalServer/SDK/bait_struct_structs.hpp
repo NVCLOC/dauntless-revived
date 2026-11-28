@@ -25,7 +25,7 @@ public:
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   DisplayName_5_80610BC7466D4A84F76683A923225DB3;    // 0x0008(0x0018)(Edit, BlueprintVisible)
 	class FText                                   Description_13_08D5929E42DDF1A6CBF75996AB5B81BC;   // 0x0020(0x0018)(Edit, BlueprintVisible)
-	TArray<struct Fbait_property_struct>          Properties_14_275791E0431601F39A2723AAD4B5A505;    // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbait_property_struct>          Properties_14_275791E0431601F39A2723AAD4B5A505;    // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class UTexture2D*                             Image_19_CB350BFC4ABF33916D3D5E8479138F70;         // 0x0048(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_Fbait_struct;

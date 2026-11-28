@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Upaperdoll_animbp_C::ExecuteUbergraph_paperdoll_animbp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "ExecuteUbergraph_paperdoll_animbp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "paperdoll_animbp_C", "ExecuteUbergraph_paperdoll_animbp", FuncInfo);
 
 	Params::paperdoll_animbp_C_ExecuteUbergraph_paperdoll_animbp Parms{};
 
@@ -41,10 +39,8 @@ void Upaperdoll_animbp_C::ExecuteUbergraph_paperdoll_animbp(int32 EntryPoint)
 
 void Upaperdoll_animbp_C::AnimNotify_OnCrafting()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "AnimNotify_OnCrafting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnCrafting", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Upaperdoll_animbp_C::AnimNotify_OnCrafting()
 
 void Upaperdoll_animbp_C::AnimNotify_OnDefault()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "AnimNotify_OnDefault");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnDefault", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Upaperdoll_animbp_C::AnimNotify_OnDefault()
 
 void Upaperdoll_animbp_C::AnimNotify_OnWeaponIdle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "AnimNotify_OnWeaponIdle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnWeaponIdle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Upaperdoll_animbp_C::AnimNotify_OnWeaponIdle()
 
 void Upaperdoll_animbp_C::OnEventAppearanceUpdated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "OnEventAppearanceUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEventAppearanceUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Upaperdoll_animbp_C::OnEventAppearanceUpdated()
 
 void Upaperdoll_animbp_C::ResetHandIKOffset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "ResetHandIKOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetHandIKOffset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Upaperdoll_animbp_C::ResetHandIKOffset()
 
 void Upaperdoll_animbp_C::UpdateHandIKOffsets()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "UpdateHandIKOffsets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHandIKOffsets", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +111,8 @@ void Upaperdoll_animbp_C::UpdateHandIKOffsets()
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_0CBC2B2141C85291001C3C96829932CC()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_0CBC2B2141C85291001C3C96829932CC");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_0CBC2B2141C85291001C3C96829932CC", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -142,10 +126,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::Montage_End(class UAnimMontage* Montage, bool bInterrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "Montage_End");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Montage_End", FnName));
 
 	Params::paperdoll_animbp_C_Montage_End Parms{};
 
@@ -163,10 +145,8 @@ void Upaperdoll_animbp_C::Montage_End(class UAnimMontage* Montage, bool bInterru
 
 void Upaperdoll_animbp_C::Montage_Start(class UAnimMontage* Montage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "Montage_Start");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Montage_Start", FnName));
 
 	Params::paperdoll_animbp_C_Montage_Start Parms{};
 
@@ -183,10 +163,8 @@ void Upaperdoll_animbp_C::Montage_Start(class UAnimMontage* Montage)
 
 void Upaperdoll_animbp_C::OnScreenChanged(EPaperDollScreen ScreenState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "OnScreenChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenChanged", FnName));
 
 	Params::paperdoll_animbp_C_OnScreenChanged Parms{};
 
@@ -201,10 +179,8 @@ void Upaperdoll_animbp_C::OnScreenChanged(EPaperDollScreen ScreenState_0)
 
 void Upaperdoll_animbp_C::AnimNotify_OnTransitionOut()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "AnimNotify_OnTransitionOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransitionOut", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,10 +191,8 @@ void Upaperdoll_animbp_C::AnimNotify_OnTransitionOut()
 
 void Upaperdoll_animbp_C::AnimNotify_OnTransitionIn()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "AnimNotify_OnTransitionIn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransitionIn", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -231,10 +205,8 @@ void Upaperdoll_animbp_C::AnimNotify_OnTransitionIn()
 
 void Upaperdoll_animbp_C::OnPresentationStateEnded(EArchonCharacterPresentation EndedState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "OnPresentationStateEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPresentationStateEnded", FnName));
 
 	Params::paperdoll_animbp_C_OnPresentationStateEnded Parms{};
 
@@ -251,10 +223,8 @@ void Upaperdoll_animbp_C::OnPresentationStateEnded(EArchonCharacterPresentation 
 
 void Upaperdoll_animbp_C::OnPresentationStateChanged(EArchonCharacterPresentation NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "OnPresentationStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPresentationStateChanged", FnName));
 
 	Params::paperdoll_animbp_C_OnPresentationStateChanged Parms{};
 
@@ -269,10 +239,8 @@ void Upaperdoll_animbp_C::OnPresentationStateChanged(EArchonCharacterPresentatio
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_EC6A15DC47D8BE446C55AFBEBD569619()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_EC6A15DC47D8BE446C55AFBEBD569619");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_EC6A15DC47D8BE446C55AFBEBD569619", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -283,10 +251,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::BlueprintInitializeAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "BlueprintInitializeAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintInitializeAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -299,10 +265,8 @@ void Upaperdoll_animbp_C::BlueprintInitializeAnimation()
 
 void Upaperdoll_animbp_C::BlueprintUpdateAnimation(float DeltaTimeX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "BlueprintUpdateAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintUpdateAnimation", FnName));
 
 	Params::paperdoll_animbp_C_BlueprintUpdateAnimation Parms{};
 
@@ -317,10 +281,8 @@ void Upaperdoll_animbp_C::BlueprintUpdateAnimation(float DeltaTimeX)
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_2F058A01420CED07DD07CA93496886EA()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_2F058A01420CED07DD07CA93496886EA");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_2F058A01420CED07DD07CA93496886EA", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -331,10 +293,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_48C80BC04C6795FB921BE0A65863613E()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_48C80BC04C6795FB921BE0A65863613E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_48C80BC04C6795FB921BE0A65863613E", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -345,10 +305,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_4540C0404AEEE685ADB2C08B50A114AA()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_4540C0404AEEE685ADB2C08B50A114AA");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_4540C0404AEEE685ADB2C08B50A114AA", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -359,10 +317,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_1A8139CB47B5A701479D99A9605037C8()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_1A8139CB47B5A701479D99A9605037C8");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_1A8139CB47B5A701479D99A9605037C8", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -373,10 +329,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_B5697F6C46FAE16EF12BCDB7C8CBC87B()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_B5697F6C46FAE16EF12BCDB7C8CBC87B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_B5697F6C46FAE16EF12BCDB7C8CBC87B", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -387,10 +341,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_C2C6FB85412F3B818F7448BDFBBA711E()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_C2C6FB85412F3B818F7448BDFBBA711E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_C2C6FB85412F3B818F7448BDFBBA711E", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -401,10 +353,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_5898BC2C4A4B0D01D1D437A602BCED3A()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_5898BC2C4A4B0D01D1D437A602BCED3A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_5898BC2C4A4B0D01D1D437A602BCED3A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -415,10 +365,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_47F6D174466891E47FAD2282BE941095()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_47F6D174466891E47FAD2282BE941095");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_47F6D174466891E47FAD2282BE941095", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -429,10 +377,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_4912EFFA46A86FF667AAB99080A06D13()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_4912EFFA46A86FF667AAB99080A06D13");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_4912EFFA46A86FF667AAB99080A06D13", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -443,10 +389,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_38E8A19B42C162C7F5617A83C972482A()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_38E8A19B42C162C7F5617A83C972482A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_38E8A19B42C162C7F5617A83C972482A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -457,10 +401,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_BlendListByBool_81BDD9CC4C0AC0630B620B81D5D40FC8()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_BlendListByBool_81BDD9CC4C0AC0630B620B81D5D40FC8");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_BlendListByBool_81BDD9CC4C0AC0630B620B81D5D40FC8", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -471,10 +413,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_FD92B68744F3856A15945FA56871CBD1()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_FD92B68744F3856A15945FA56871CBD1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_FD92B68744F3856A15945FA56871CBD1", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -485,10 +425,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_F856BECA4BBF59AB1472BEB31A077AB8()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_F856BECA4BBF59AB1472BEB31A077AB8");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_F856BECA4BBF59AB1472BEB31A077AB8", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -499,10 +437,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_C457924C45E7FC68CEDAE2B3FCBA66C7()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_C457924C45E7FC68CEDAE2B3FCBA66C7");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_C457924C45E7FC68CEDAE2B3FCBA66C7", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -513,10 +449,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_989052EE484A6B0A3C4184B6AA8292AC()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_989052EE484A6B0A3C4184B6AA8292AC");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_989052EE484A6B0A3C4184B6AA8292AC", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -527,10 +461,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_46FE91EF4834DBBB36B9E88909B23417()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_46FE91EF4834DBBB36B9E88909B23417");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_animbp_AnimGraphNode_TransitionResult_46FE91EF4834DBBB36B9E88909B23417", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -543,10 +475,8 @@ void Upaperdoll_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_paperdoll_
 
 void Upaperdoll_animbp_C::getCurrentWeaponType(EWeaponType* Output_Get)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "getCurrentWeaponType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"getCurrentWeaponType", FnName));
 
 	Params::paperdoll_animbp_C_getCurrentWeaponType Parms{};
 
@@ -565,10 +495,8 @@ void Upaperdoll_animbp_C::getCurrentWeaponType(EWeaponType* Output_Get)
 
 void Upaperdoll_animbp_C::getWeaponTypeByString(const class FString& Weapon_Display_Name, EWeaponType* Output_Get)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "getWeaponTypeByString");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"getWeaponTypeByString", FnName));
 
 	Params::paperdoll_animbp_C_getWeaponTypeByString Parms{};
 
@@ -588,10 +516,8 @@ void Upaperdoll_animbp_C::getWeaponTypeByString(const class FString& Weapon_Disp
 
 void Upaperdoll_animbp_C::getUnarmedIdleLayerAnim(class UAnimSequenceBase** Output_Get)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "getUnarmedIdleLayerAnim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"getUnarmedIdleLayerAnim", FnName));
 
 	Params::paperdoll_animbp_C_getUnarmedIdleLayerAnim Parms{};
 
@@ -609,10 +535,8 @@ void Upaperdoll_animbp_C::getUnarmedIdleLayerAnim(class UAnimSequenceBase** Outp
 
 void Upaperdoll_animbp_C::UpdateSheatheState(EWeaponSheatheState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "UpdateSheatheState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSheatheState", FnName));
 
 	Params::paperdoll_animbp_C_UpdateSheatheState Parms{};
 
@@ -629,10 +553,8 @@ void Upaperdoll_animbp_C::UpdateSheatheState(EWeaponSheatheState NewState)
 
 void Upaperdoll_animbp_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("paperdoll_animbp_C", "AnimGraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
 
 	Params::paperdoll_animbp_C_AnimGraph Parms{};
 

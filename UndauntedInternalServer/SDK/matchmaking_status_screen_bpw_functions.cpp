@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umatchmaking_status_screen_bpw_C::ExecuteUbergraph_matchmaking_status_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "ExecuteUbergraph_matchmaking_status_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "matchmaking_status_screen_bpw_C", "ExecuteUbergraph_matchmaking_status_screen_bpw", FuncInfo);
 
 	Params::matchmaking_status_screen_bpw_C_ExecuteUbergraph_matchmaking_status_screen_bpw Parms{};
 
@@ -44,10 +42,8 @@ void Umatchmaking_status_screen_bpw_C::ExecuteUbergraph_matchmaking_status_scree
 
 void Umatchmaking_status_screen_bpw_C::Close(bool PlayMinimizeAnim, bool MatchmakingCancelled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "Close");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close", FnName));
 
 	Params::matchmaking_status_screen_bpw_C_Close Parms{};
 
@@ -63,10 +59,8 @@ void Umatchmaking_status_screen_bpw_C::Close(bool PlayMinimizeAnim, bool Matchma
 
 void Umatchmaking_status_screen_bpw_C::Update_Scaling_Images()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "Update Scaling Images");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Scaling Images", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Umatchmaking_status_screen_bpw_C::Update_Scaling_Images()
 
 void Umatchmaking_status_screen_bpw_C::UpdateSkipMatchmakingButtonForLeader()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "UpdateSkipMatchmakingButtonForLeader");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSkipMatchmakingButtonForLeader", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Umatchmaking_status_screen_bpw_C::UpdateSkipMatchmakingButtonForLeader()
 
 void Umatchmaking_status_screen_bpw_C::UpdateCancelButtonForLeader()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "UpdateCancelButtonForLeader");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCancelButtonForLeader", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Umatchmaking_status_screen_bpw_C::UpdateCancelButtonForLeader()
 
 void Umatchmaking_status_screen_bpw_C::Matchmaking_UpdateButtons()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "Matchmaking_UpdateButtons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Matchmaking_UpdateButtons", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -119,10 +107,8 @@ void Umatchmaking_status_screen_bpw_C::Matchmaking_UpdateButtons()
 
 void Umatchmaking_status_screen_bpw_C::Matchmaking_UpdateCountdown()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "Matchmaking_UpdateCountdown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Matchmaking_UpdateCountdown", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -135,10 +121,8 @@ void Umatchmaking_status_screen_bpw_C::Matchmaking_UpdateCountdown()
 
 void Umatchmaking_status_screen_bpw_C::BndEvt__Button_GoNow_K2Node_ComponentBoundEvent_106_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "BndEvt__Button_GoNow_K2Node_ComponentBoundEvent_106_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_GoNow_K2Node_ComponentBoundEvent_106_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::matchmaking_status_screen_bpw_C_BndEvt__Button_GoNow_K2Node_ComponentBoundEvent_106_OnArchonUserButtonAction__DelegateSignature Parms{};
 
@@ -153,10 +137,8 @@ void Umatchmaking_status_screen_bpw_C::BndEvt__Button_GoNow_K2Node_ComponentBoun
 
 void Umatchmaking_status_screen_bpw_C::InitialUpdate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "InitialUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitialUpdate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +149,8 @@ void Umatchmaking_status_screen_bpw_C::InitialUpdate()
 
 void Umatchmaking_status_screen_bpw_C::MatchedUpdate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "MatchedUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MatchedUpdate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -181,10 +161,8 @@ void Umatchmaking_status_screen_bpw_C::MatchedUpdate()
 
 void Umatchmaking_status_screen_bpw_C::MatchmakingUpdate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "MatchmakingUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MatchmakingUpdate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -198,10 +176,8 @@ void Umatchmaking_status_screen_bpw_C::MatchmakingUpdate()
 
 void Umatchmaking_status_screen_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::matchmaking_status_screen_bpw_C_Tick Parms{};
 
@@ -217,10 +193,8 @@ void Umatchmaking_status_screen_bpw_C::Tick(const struct FGeometry& MyGeometry, 
 
 void Umatchmaking_status_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -233,10 +207,8 @@ void Umatchmaking_status_screen_bpw_C::Construct()
 
 class UWidget* Umatchmaking_status_screen_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::matchmaking_status_screen_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -255,10 +227,8 @@ class UWidget* Umatchmaking_status_screen_bpw_C::GetDefaultFocusedWidget()
 
 struct FEventReply Umatchmaking_status_screen_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::matchmaking_status_screen_bpw_C_OnKeyDown Parms{};
 
@@ -278,10 +248,8 @@ struct FEventReply Umatchmaking_status_screen_bpw_C::OnKeyDown(const struct FGeo
 
 void Umatchmaking_status_screen_bpw_C::Refresh(class FName HuntID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	Params::matchmaking_status_screen_bpw_C_Refresh Parms{};
 
@@ -298,10 +266,8 @@ void Umatchmaking_status_screen_bpw_C::Refresh(class FName HuntID)
 
 void Umatchmaking_status_screen_bpw_C::ScalePreviewImage(class UImage* ImageWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "ScalePreviewImage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScalePreviewImage", FnName));
 
 	Params::matchmaking_status_screen_bpw_C_ScalePreviewImage Parms{};
 
@@ -318,10 +284,8 @@ void Umatchmaking_status_screen_bpw_C::ScalePreviewImage(class UImage* ImageWidg
 
 void Umatchmaking_status_screen_bpw_C::PlaySlideshowAnimation(class FName Zone)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "PlaySlideshowAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaySlideshowAnimation", FnName));
 
 	Params::matchmaking_status_screen_bpw_C_PlaySlideshowAnimation Parms{};
 
@@ -336,10 +300,8 @@ void Umatchmaking_status_screen_bpw_C::PlaySlideshowAnimation(class FName Zone)
 
 void Umatchmaking_status_screen_bpw_C::SetButtonsPostMatchFound()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("matchmaking_status_screen_bpw_C", "SetButtonsPostMatchFound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetButtonsPostMatchFound", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

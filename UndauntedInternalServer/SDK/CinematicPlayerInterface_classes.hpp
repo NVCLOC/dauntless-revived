@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass CinematicPlayerInterface.CinematicPlayerInterface_C
-// 0x0000 (0x0000 - 0x0000)
-class ICinematicPlayerInterface_C final
+// 0x0008 (0x0008 - 0x0000)
+class ICinematicPlayerInterface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void SetClientCinematicState(ECinematicPlayerState CinematicState);
 	void SetCinematicMaterials();

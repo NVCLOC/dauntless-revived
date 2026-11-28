@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubeam_firing_bpc_C::ExecuteUbergraph_beam_firing_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "ExecuteUbergraph_beam_firing_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "beam_firing_bpc_C", "ExecuteUbergraph_beam_firing_bpc", FuncInfo);
 
 	Params::beam_firing_bpc_C_ExecuteUbergraph_beam_firing_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Ubeam_firing_bpc_C::ExecuteUbergraph_beam_firing_bpc(int32 EntryPoint)
 
 void Ubeam_firing_bpc_C::BindReturnToPoolEvent(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "BindReturnToPoolEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BindReturnToPoolEvent", FnName));
 
 	Params::beam_firing_bpc_C_BindReturnToPoolEvent Parms{};
 
@@ -63,10 +59,8 @@ void Ubeam_firing_bpc_C::BindReturnToPoolEvent(class AActor* Actor)
 
 void Ubeam_firing_bpc_C::OnOwnerDestroyed(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "OnOwnerDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOwnerDestroyed", FnName));
 
 	Params::beam_firing_bpc_C_OnOwnerDestroyed Parms{};
 
@@ -81,10 +75,8 @@ void Ubeam_firing_bpc_C::OnOwnerDestroyed(class AActor* Actor)
 
 void Ubeam_firing_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void Ubeam_firing_bpc_C::ReceiveBeginPlay()
 
 void Ubeam_firing_bpc_C::BindDestroyEvent(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "BindDestroyEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BindDestroyEvent", FnName));
 
 	Params::beam_firing_bpc_C_BindDestroyEvent Parms{};
 
@@ -117,10 +107,8 @@ void Ubeam_firing_bpc_C::BindDestroyEvent(class AActor* Actor)
 
 void Ubeam_firing_bpc_C::OnABeamDestroyed(class AActor* DestroyedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "OnABeamDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnABeamDestroyed", FnName));
 
 	Params::beam_firing_bpc_C_OnABeamDestroyed Parms{};
 
@@ -137,10 +125,8 @@ void Ubeam_firing_bpc_C::OnABeamDestroyed(class AActor* DestroyedActor)
 
 void Ubeam_firing_bpc_C::RemoveTheBeamIndex(int32 Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "RemoveTheBeamIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveTheBeamIndex", FnName));
 
 	Params::beam_firing_bpc_C_RemoveTheBeamIndex Parms{};
 
@@ -157,10 +143,8 @@ void Ubeam_firing_bpc_C::RemoveTheBeamIndex(int32 Index_0)
 
 void Ubeam_firing_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::beam_firing_bpc_C_ReceiveTick Parms{};
 
@@ -179,10 +163,8 @@ void Ubeam_firing_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Ubeam_firing_bpc_C::AuthRequestBeam(const struct Fbeam_request& BeamRequest, class Abase_beam_bp_C** BeamRef, struct FGuid* BeamGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "AuthRequestBeam");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthRequestBeam", FnName));
 
 	Params::beam_firing_bpc_C_AuthRequestBeam Parms{};
 
@@ -206,10 +188,8 @@ void Ubeam_firing_bpc_C::AuthRequestBeam(const struct Fbeam_request& BeamRequest
 
 void Ubeam_firing_bpc_C::ValidateBeamRequest(const struct Fbeam_request& BeamRequest, bool* IsValid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "ValidateBeamRequest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ValidateBeamRequest", FnName));
 
 	Params::beam_firing_bpc_C_ValidateBeamRequest Parms{};
 
@@ -227,10 +207,8 @@ void Ubeam_firing_bpc_C::ValidateBeamRequest(const struct Fbeam_request& BeamReq
 
 void Ubeam_firing_bpc_C::OnRep_ActiveServerBeamRequests()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "OnRep_ActiveServerBeamRequests");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_ActiveServerBeamRequests", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -243,10 +221,8 @@ void Ubeam_firing_bpc_C::OnRep_ActiveServerBeamRequests()
 
 void Ubeam_firing_bpc_C::AuthTryStopBeamByUniqueName(class FName UniqueName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "AuthTryStopBeamByUniqueName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthTryStopBeamByUniqueName", FnName));
 
 	Params::beam_firing_bpc_C_AuthTryStopBeamByUniqueName Parms{};
 
@@ -263,10 +239,8 @@ void Ubeam_firing_bpc_C::AuthTryStopBeamByUniqueName(class FName UniqueName)
 
 void Ubeam_firing_bpc_C::INTERNAL_RemoveBeamByRef(class AActor* BeamRef)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "INTERNAL_RemoveBeamByRef");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"INTERNAL_RemoveBeamByRef", FnName));
 
 	Params::beam_firing_bpc_C_INTERNAL_RemoveBeamByRef Parms{};
 
@@ -283,10 +257,8 @@ void Ubeam_firing_bpc_C::INTERNAL_RemoveBeamByRef(class AActor* BeamRef)
 
 void Ubeam_firing_bpc_C::AuthTryStopBeamByGUID(const struct FGuid& BeamGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "AuthTryStopBeamByGUID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthTryStopBeamByGUID", FnName));
 
 	Params::beam_firing_bpc_C_AuthTryStopBeamByGUID Parms{};
 
@@ -311,10 +283,8 @@ void Ubeam_firing_bpc_C::AuthTryStopBeamByGUID(const struct FGuid& BeamGUID)
 
 void Ubeam_firing_bpc_C::SpawnBeamFromPool(class UPhxActorPool* Actor_Pool, const struct FTransform& Params_SpawnTransform, class AActor* Params_Owner, class FName BoneToAttachTo, const struct Fbeam_request& OriginalBeamRequest, class FName DamageRowName, const struct FGuid& DamageGUID, class APawn* Instigator, class Abase_beam_bp_C** AsBase_Beam_Bp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("beam_firing_bpc_C", "SpawnBeamFromPool");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBeamFromPool", FnName));
 
 	Params::beam_firing_bpc_C_SpawnBeamFromPool Parms{};
 

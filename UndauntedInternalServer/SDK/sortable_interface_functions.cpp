@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Isortable_interface_C::CompareTo(TScriptInterface<class Isortable_interface_C> OtherItem, Esort_type SortType, int32* CompareResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("sortable_interface_C", "CompareTo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CompareTo", FnName));
 
 	Params::sortable_interface_C_CompareTo Parms{};
 

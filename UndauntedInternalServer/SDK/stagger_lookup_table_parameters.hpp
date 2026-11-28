@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "stagger_lookup_table_entry_structs.hpp"
 #include "stagger_type_structs.hpp"
+#include "stagger_lookup_table_entry_structs.hpp"
 #include "object_lookup_table_struct_structs.hpp"
 
 
@@ -25,7 +25,7 @@ struct stagger_lookup_table_C_GetStaggerData final
 public:
 	Estagger_type                                 StaggerType;                                       // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Fstagger_lookup_table_entry            StaggerData_0;                                     // 0x0008(0x0020)(Parm, OutParm, HasGetValueTypeHash)
+	struct Fstagger_lookup_table_entry            StaggerData_0;                                     // 0x0008(0x0020)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
 	bool                                          FoundData;                                         // 0x0028(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_29[0x7];                                       // 0x0029(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class Ubase_lookup_data_wrapper_C*            CallFunc_GetDataForEnum_Data;                      // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -47,13 +47,13 @@ DUMPER7_ASSERTS_stagger_lookup_table_C_GetStaggerData;
 struct stagger_lookup_table_C_GenerateData final
 {
 public:
-	TArray<struct Fobject_lookup_table_struct>    DataEntries;                                       // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct Fobject_lookup_table_struct>    LocalData;                                         // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fobject_lookup_table_struct>    DataEntries;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct Fobject_lookup_table_struct>    LocalData;                                         // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Fstagger_lookup_table_entry            CallFunc_Array_Get_Item;                           // 0x0030(0x0020)(HasGetValueTypeHash)
+	struct Fstagger_lookup_table_entry            CallFunc_Array_Get_Item;                           // 0x0030(0x0020)(ZeroConstructor, HasGetValueTypeHash)
 	class Ustagger_lookup_data_wrapper_C*         CallFunc_SpawnObject_ReturnValue;                  // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct Fobject_lookup_table_struct            K2Node_MakeStruct_object_lookup_table_struct;      // 0x0058(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uescalation_round_announce_screen_C::ExecuteUbergraph_escalation_round_announce_screen(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_round_announce_screen_C", "ExecuteUbergraph_escalation_round_announce_screen");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_round_announce_screen_C", "ExecuteUbergraph_escalation_round_announce_screen", FuncInfo);
 
 	Params::escalation_round_announce_screen_C_ExecuteUbergraph_escalation_round_announce_screen Parms{};
 
@@ -43,10 +41,8 @@ void Uescalation_round_announce_screen_C::ExecuteUbergraph_escalation_round_anno
 
 void Uescalation_round_announce_screen_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_round_announce_screen_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::escalation_round_announce_screen_C_PreConstruct Parms{};
 
@@ -61,10 +57,8 @@ void Uescalation_round_announce_screen_C::PreConstruct(bool IsDesignTime)
 
 void Uescalation_round_announce_screen_C::CloseScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_round_announce_screen_C", "CloseScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -73,14 +67,12 @@ void Uescalation_round_announce_screen_C::CloseScreen()
 // Function escalation_round_announce_screen.escalation_round_announce_screen_C.SetBehemothNames
 // (Event, Protected, HasOutParams, BlueprintEvent)
 // Parameters:
-// const TArray<class FName>&              BehemothIds                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class FName>&              BehemothIds                                            (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uescalation_round_announce_screen_C::SetBehemothNames(const TArray<class FName>& BehemothIds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_round_announce_screen_C", "SetBehemothNames");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBehemothNames", FnName));
 
 	Params::escalation_round_announce_screen_C_SetBehemothNames Parms{};
 
@@ -95,10 +87,8 @@ void Uescalation_round_announce_screen_C::SetBehemothNames(const TArray<class FN
 
 void Uescalation_round_announce_screen_C::ShowScreen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_round_announce_screen_C", "ShowScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowScreen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucinematic_overlay_bpw_C::ExecuteUbergraph_cinematic_overlay_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "ExecuteUbergraph_cinematic_overlay_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "cinematic_overlay_bpw_C", "ExecuteUbergraph_cinematic_overlay_bpw", FuncInfo);
 
 	Params::cinematic_overlay_bpw_C_ExecuteUbergraph_cinematic_overlay_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Ucinematic_overlay_bpw_C::ExecuteUbergraph_cinematic_overlay_bpw(int32 Entr
 
 void Ucinematic_overlay_bpw_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::cinematic_overlay_bpw_C_OnInputSwap Parms{};
 
@@ -63,10 +59,8 @@ void Ucinematic_overlay_bpw_C::OnInputSwap(const bool bUsingGamepad)
 
 void Ucinematic_overlay_bpw_C::SetEnableSkipping(bool skipping_enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "SetEnableSkipping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEnableSkipping", FnName));
 
 	Params::cinematic_overlay_bpw_C_SetEnableSkipping Parms{};
 
@@ -84,10 +78,8 @@ void Ucinematic_overlay_bpw_C::SetEnableSkipping(bool skipping_enabled)
 
 void Ucinematic_overlay_bpw_C::Update_Subtitle(const class FText& SubtitleText, bool Show)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "Update Subtitle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Subtitle", FnName));
 
 	Params::cinematic_overlay_bpw_C_Update_Subtitle Parms{};
 
@@ -105,10 +97,8 @@ void Ucinematic_overlay_bpw_C::Update_Subtitle(const class FText& SubtitleText, 
 
 void Ucinematic_overlay_bpw_C::ConfigureForCinematics(bool Activating)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "ConfigureForCinematics");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConfigureForCinematics", FnName));
 
 	Params::cinematic_overlay_bpw_C_ConfigureForCinematics Parms{};
 
@@ -126,10 +116,8 @@ void Ucinematic_overlay_bpw_C::ConfigureForCinematics(bool Activating)
 
 void Ucinematic_overlay_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::cinematic_overlay_bpw_C_Tick Parms{};
 
@@ -145,10 +133,8 @@ void Ucinematic_overlay_bpw_C::Tick(const struct FGeometry& MyGeometry, float In
 
 void Ucinematic_overlay_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -161,10 +147,8 @@ void Ucinematic_overlay_bpw_C::Construct()
 
 class UWidget* Ucinematic_overlay_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::cinematic_overlay_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -183,10 +167,8 @@ class UWidget* Ucinematic_overlay_bpw_C::GetDefaultFocusedWidget()
 
 struct FEventReply Ucinematic_overlay_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::cinematic_overlay_bpw_C_OnKeyDown Parms{};
 
@@ -204,10 +186,8 @@ struct FEventReply Ucinematic_overlay_bpw_C::OnKeyDown(const struct FGeometry& M
 
 void Ucinematic_overlay_bpw_C::CreateSubtitleWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "CreateSubtitleWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateSubtitleWidget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -218,10 +198,8 @@ void Ucinematic_overlay_bpw_C::CreateSubtitleWidget()
 
 void Ucinematic_overlay_bpw_C::DestroySubtitleWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "DestroySubtitleWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroySubtitleWidget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -234,10 +212,8 @@ void Ucinematic_overlay_bpw_C::DestroySubtitleWidget()
 
 void Ucinematic_overlay_bpw_C::ShowTeamDisplay(bool bShow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "ShowTeamDisplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowTeamDisplay", FnName));
 
 	Params::cinematic_overlay_bpw_C_ShowTeamDisplay Parms{};
 
@@ -256,10 +232,8 @@ void Ucinematic_overlay_bpw_C::ShowTeamDisplay(bool bShow)
 
 struct FEventReply Ucinematic_overlay_bpw_C::OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "OnKeyUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyUp", FnName));
 
 	Params::cinematic_overlay_bpw_C_OnKeyUp Parms{};
 
@@ -280,10 +254,8 @@ struct FEventReply Ucinematic_overlay_bpw_C::OnKeyUp(const struct FGeometry& MyG
 
 void Ucinematic_overlay_bpw_C::StartSkipFill(const struct FKey& Initiator_Key, bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "StartSkipFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartSkipFill", FnName));
 
 	Params::cinematic_overlay_bpw_C_StartSkipFill Parms{};
 
@@ -301,10 +273,8 @@ void Ucinematic_overlay_bpw_C::StartSkipFill(const struct FKey& Initiator_Key, b
 
 void Ucinematic_overlay_bpw_C::CancelSkipFill()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "CancelSkipFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelSkipFill", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -317,10 +287,8 @@ void Ucinematic_overlay_bpw_C::CancelSkipFill()
 
 void Ucinematic_overlay_bpw_C::GetIsSkippable(bool* IsSkippable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("cinematic_overlay_bpw_C", "GetIsSkippable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsSkippable", FnName));
 
 	Params::cinematic_overlay_bpw_C_GetIsSkippable Parms{};
 

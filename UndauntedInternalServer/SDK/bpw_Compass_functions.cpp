@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubpw_Compass_C::ExecuteUbergraph_bpw_Compass(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Compass_C", "ExecuteUbergraph_bpw_Compass");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bpw_Compass_C", "ExecuteUbergraph_bpw_Compass", FuncInfo);
 
 	Params::bpw_Compass_C_ExecuteUbergraph_bpw_Compass Parms{};
 
@@ -44,10 +42,8 @@ void Ubpw_Compass_C::ExecuteUbergraph_bpw_Compass(int32 EntryPoint)
 
 void Ubpw_Compass_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Compass_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::bpw_Compass_C_Tick Parms{};
 
@@ -63,10 +59,8 @@ void Ubpw_Compass_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 
 void Ubpw_Compass_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpw_Compass_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

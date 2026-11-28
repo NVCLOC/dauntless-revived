@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
-#include "UMG_structs.hpp"
-#include "message_slate_image_structs.hpp"
-#include "SlateCore_structs.hpp"
 #include "InputCore_structs.hpp"
-#include "AkAudio_structs.hpp"
+#include "message_slate_image_structs.hpp"
+#include "Engine_structs.hpp"
+#include "SlateCore_structs.hpp"
 #include "message_slate_parameters_structs.hpp"
+#include "UMG_structs.hpp"
+#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -87,7 +87,7 @@ public:
 	uint8                                         Pad_1D4[0x4];                                      // 0x01D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FMessageSlateParameterDefinition       K2Node_Event_Parameters;                           // 0x01D8(0x00F8)(ConstParm)
 	struct FKey                                   K2Node_Event_Key;                                  // 0x02D0(0x0018)(ConstParm, HasGetValueTypeHash)
-	TArray<struct Fmessage_slate_image>           CallFunc_SetUpImages_ParametersOut;                // 0x02E8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fmessage_slate_image>           CallFunc_SetUpImages_ParametersOut;                // 0x02E8(0x0010)(ZeroConstructor, ReferenceParm)
 	struct Fmessage_slate_parameters              K2Node_MakeStruct_message_slate_parameters;        // 0x02F8(0x00F8)(HasGetValueTypeHash)
 	TDelegate<void(class UObject* Loaded)>        K2Node_CreateDelegate_OutputDelegate;              // 0x03F0(0x0010)(ZeroConstructor, NoDestructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0400(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -202,7 +202,7 @@ struct w_message_slate_bpw_C_ProcessTokens final
 public:
 	class FText                                   Text;                                              // 0x0000(0x0018)(BlueprintVisible, BlueprintReadOnly, Parm)
 	class FText                                   New_Text;                                          // 0x0018(0x0018)(Parm, OutParm)
-	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x0030(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<TScriptInterface<class IArchonTokenSubstitutionInterface>> Temp_interface_Variable;       // 0x0030(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_ReplaceTokens_ReturnValue;                // 0x0040(0x0018)()
 };
 DUMPER7_ASSERTS_w_message_slate_bpw_C_ProcessTokens;
@@ -224,9 +224,9 @@ DUMPER7_ASSERTS_w_message_slate_bpw_C_SetUpActiveText;
 struct w_message_slate_bpw_C_SetUpImages final
 {
 public:
-	TArray<struct FMessageSlateImageDefinition>   ParametersIn;                                      // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fmessage_slate_image>           ParametersOut;                                     // 0x0010(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct Fmessage_slate_image>           ImageArray;                                        // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FMessageSlateImageDefinition>   ParametersIn;                                      // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<struct Fmessage_slate_image>           ParametersOut;                                     // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct Fmessage_slate_image>           ImageArray;                                        // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -260,7 +260,7 @@ public:
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_41[0x7];                                       // 0x0041(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping;    // 0x0048(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FInputActionKeyMapping>         CallFunc_FindActionMappingByName_ActionMapping;    // 0x0048(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FInputActionKeyMapping                 CallFunc_Array_Get_Item;                           // 0x0058(0x0028)()
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0080(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0084(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -271,7 +271,7 @@ public:
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x00A0(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x00B8(0x0040)(HasGetValueTypeHash)
 	class FText                                   CallFunc_GetInputKeyDisplayName_Display_Name;      // 0x00F8(0x0018)()
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0110(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0110(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsGamepadKey_ReturnValue;                 // 0x0120(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_121[0x7];                                      // 0x0121(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0128(0x0018)()

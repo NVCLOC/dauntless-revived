@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "bone_offset_str_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "bone_offset_str_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -58,7 +58,7 @@ public:
 	TDelegate<void(class UAnimMontage* Montage, bool bInterrupted)> K2Node_CreateDelegate_OutputDelegate; // 0x0040(0x0010)(ZeroConstructor, NoDestructor)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue_10;       // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UAnimMetaData*>                  CallFunc_GetSectionMetaData_ReturnValue;           // 0x0058(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UAnimMetaData*>                  CallFunc_GetSectionMetaData_ReturnValue;           // 0x0058(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	const class UAnimMetaData*                    CallFunc_Array_Get_Item;                           // 0x0068(0x0008)(ConstParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_SwitchEnum_CmpSuccess_1;                    // 0x0070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_71[0x7];                                       // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])

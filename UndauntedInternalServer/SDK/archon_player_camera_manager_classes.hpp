@@ -10,37 +10,37 @@
 
 #include "Basic.hpp"
 
+#include "Engine_structs.hpp"
+#include "player_camera_states_enum_structs.hpp"
+#include "camera_info_struct_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "player_camera_states_enum_structs.hpp"
-#include "Engine_structs.hpp"
-#include "camera_info_struct_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass archon_player_camera_manager.archon_player_camera_manager_C
-// 0x00A0 (0x27E0 - 0x2740)
+// 0x00A0 (0x2770 - 0x26D0)
 class Aarchon_player_camera_manager_C final : public AArchonPlayerCameraManager
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x2740(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class AArchonCharacter*                       Player;                                            // 0x2748(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class Uplayer_eventdispatcher_bpc_C*          PlayerEventDispatcher;                             // 0x2750(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	Eplayer_camera_states_enum                    CameraState;                                       // 0x2758(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
-	uint8                                         Pad_2759[0x7];                                     // 0x2759(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class Ubase_gameplay_camera_modifier_bp_C*    CurrentCameraModifier;                             // 0x2760(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
-	class UDataTable*                             CoreGameplayCameraModifiersDataTable;              // 0x2768(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
-	class Uplayer_aiming_bpc_C*                   AimingBpc;                                         // 0x2770(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class Uplayer_state_machine_bpc_C*            PlayerStateMachine;                                // 0x2778(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UPhxCameraAlignmentComponent*           CameraAlignmentComponent;                          // 0x2780(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UCameraComponent*                       Camera;                                            // 0x2788(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fcamera_info_struct                    TargetCameraInfo;                                  // 0x2790(0x0024)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
-	uint8                                         Pad_27B4[0x4];                                     // 0x27B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UArchonSpringArmComponent*              SpringArm;                                         // 0x27B8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CachedCameraDistance;                              // 0x27C0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
-	uint8                                         Pad_27C4[0x4];                                     // 0x27C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<EObjectTypeQuery>                      CameraCollisionObjectTypes;                        // 0x27C8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x26D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class AArchonCharacter*                       Player;                                            // 0x26D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class Uplayer_eventdispatcher_bpc_C*          PlayerEventDispatcher;                             // 0x26E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	Eplayer_camera_states_enum                    CameraState;                                       // 0x26E8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
+	uint8                                         Pad_26E9[0x7];                                     // 0x26E9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class Ubase_gameplay_camera_modifier_bp_C*    CurrentCameraModifier;                             // 0x26F0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
+	class UDataTable*                             CoreGameplayCameraModifiersDataTable;              // 0x26F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
+	class Uplayer_aiming_bpc_C*                   AimingBpc;                                         // 0x2700(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class Uplayer_state_machine_bpc_C*            PlayerStateMachine;                                // 0x2708(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UPhxCameraAlignmentComponent*           CameraAlignmentComponent;                          // 0x2710(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UCameraComponent*                       Camera;                                            // 0x2718(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct Fcamera_info_struct                    TargetCameraInfo;                                  // 0x2720(0x0024)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
+	uint8                                         Pad_2744[0x4];                                     // 0x2744(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UArchonSpringArmComponent*              SpringArm;                                         // 0x2748(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CachedCameraDistance;                              // 0x2750(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, AdvancedDisplay, HasGetValueTypeHash)
+	uint8                                         Pad_2754[0x4];                                     // 0x2754(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<EObjectTypeQuery>                      CameraCollisionObjectTypes;                        // 0x2758(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void ExecuteUbergraph_archon_player_camera_manager(int32 EntryPoint);

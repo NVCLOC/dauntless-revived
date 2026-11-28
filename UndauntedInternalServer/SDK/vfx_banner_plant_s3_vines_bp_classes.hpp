@@ -39,10 +39,10 @@ public:
 	void ExecuteUbergraph_vfx_banner_plant_s3_vines_bp(int32 EntryPoint);
 	void DisableBannerVFX();
 	void ReceiveBeginPlay();
-	void Timeline_2__UpdateFunc();
-	void Timeline_2__FinishedFunc();
-	void Timeline_1__UpdateFunc();
 	void Timeline_1__FinishedFunc();
+	void Timeline_1__UpdateFunc();
+	void Timeline_2__FinishedFunc();
+	void Timeline_2__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

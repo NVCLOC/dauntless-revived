@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_classes.hpp"
 #include "part_break_stage_structs.hpp"
+#include "CoreUObject_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 class Ubase_part_bspreset_C : public UObject
 {
 public:
-	TArray<struct Fpart_break_stage>              PresetData;                                        // 0x0028(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fpart_break_stage>              PresetData;                                        // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          IgnoreThisAndUseCustomBreakData;                   // 0x0038(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 public:

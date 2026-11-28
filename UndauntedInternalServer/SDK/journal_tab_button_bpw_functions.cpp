@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ujournal_tab_button_bpw_C::ExecuteUbergraph_journal_tab_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tab_button_bpw_C", "ExecuteUbergraph_journal_tab_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "journal_tab_button_bpw_C", "ExecuteUbergraph_journal_tab_button_bpw", FuncInfo);
 
 	Params::journal_tab_button_bpw_C_ExecuteUbergraph_journal_tab_button_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ujournal_tab_button_bpw_C::ExecuteUbergraph_journal_tab_button_bpw(int32 En
 
 void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonPressedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tab_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonPressedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonPressedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_
 
 void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tab_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_
 
 void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tab_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_
 
 void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tab_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_
 
 void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tab_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_
 
 void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tab_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +111,8 @@ void Ujournal_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_
 
 void Ujournal_tab_button_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tab_button_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -141,10 +125,8 @@ void Ujournal_tab_button_bpw_C::Construct()
 
 void Ujournal_tab_button_bpw_C::OnLoaded_267A00A8405FB467C655939BD8ABAE1F(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tab_button_bpw_C", "OnLoaded_267A00A8405FB467C655939BD8ABAE1F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939BD8ABAE1F", FnName));
 
 	Params::journal_tab_button_bpw_C_OnLoaded_267A00A8405FB467C655939BD8ABAE1F Parms{};
 
@@ -161,10 +143,8 @@ void Ujournal_tab_button_bpw_C::OnLoaded_267A00A8405FB467C655939BD8ABAE1F(class 
 
 void Ujournal_tab_button_bpw_C::GetBountyCTA(class UWidget** BountyCTA)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("journal_tab_button_bpw_C", "GetBountyCTA");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBountyCTA", FnName));
 
 	Params::journal_tab_button_bpw_C_GetBountyCTA Parms{};
 

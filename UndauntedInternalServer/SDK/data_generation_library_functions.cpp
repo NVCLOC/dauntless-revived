@@ -22,15 +22,13 @@ SDK_NAMESPACE_START
 // class FName                             ItemName                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          WorldContextObject                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>*                    OutResults                                             (Parm, OutParm, HasGetValueTypeHash)
-// TArray<class FName>*                    OutOpenedBundles                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    OutResults                                             (Parm, OutParm, ZeroConstructor)
+// TArray<class FName>*                    OutOpenedBundles                                       (Parm, OutParm, ZeroConstructor)
 
 void Udata_generation_library_C::UnpackAllPossibleBundleItems(class FName ItemName, class UObject* WorldContextObject, class UObject* __WorldContext, TArray<class FName>* OutResults, TArray<class FName>* OutOpenedBundles)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("data_generation_library_C", "UnpackAllPossibleBundleItems");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "data_generation_library_C", "UnpackAllPossibleBundleItems", FuncInfo);
 
 	Params::data_generation_library_C_UnpackAllPossibleBundleItems Parms{};
 
@@ -55,15 +53,13 @@ void Udata_generation_library_C::UnpackAllPossibleBundleItems(class FName ItemNa
 // class UObject*                          __WorldContext1                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   Succeeded                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class FName>*                    OutResults                                             (Parm, OutParm, HasGetValueTypeHash)
-// TArray<class FName>*                    OutOpenedBundles                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    OutResults                                             (Parm, OutParm, ZeroConstructor)
+// TArray<class FName>*                    OutOpenedBundles                                       (Parm, OutParm, ZeroConstructor)
 
 void Udata_generation_library_C::UnpackBreakPartDropTable(class FName RowName, class UObject* __WorldContext1, class UObject* __WorldContext, bool* Succeeded, TArray<class FName>* OutResults, TArray<class FName>* OutOpenedBundles)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("data_generation_library_C", "UnpackBreakPartDropTable");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "data_generation_library_C", "UnpackBreakPartDropTable", FuncInfo);
 
 	Params::data_generation_library_C_UnpackBreakPartDropTable Parms{};
 
@@ -96,10 +92,8 @@ void Udata_generation_library_C::UnpackBreakPartDropTable(class FName RowName, c
 
 void Udata_generation_library_C::CreateBreakItem(class FName ItemName, class FName BehemothName, Ebehemoth_bodypart_type BodyPartType, EItemRarityLevelType ItemRarity, class UObject* __WorldContext, struct Fpartbreak_metainfo* PartBreakMetaInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("data_generation_library_C", "CreateBreakItem");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "data_generation_library_C", "CreateBreakItem", FuncInfo);
 
 	Params::data_generation_library_C_CreateBreakItem Parms{};
 
@@ -128,10 +122,8 @@ void Udata_generation_library_C::CreateBreakItem(class FName ItemName, class FNa
 
 void Udata_generation_library_C::CreateBreakItemDescription(class FName BehemothName, Ebehemoth_bodypart_type BodyPartType, EItemRarityLevelType ItemRarity, bool ItemSource, class UObject* __WorldContext, class FString* PartBreakDescription)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("data_generation_library_C", "CreateBreakItemDescription");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "data_generation_library_C", "CreateBreakItemDescription", FuncInfo);
 
 	Params::data_generation_library_C_CreateBreakItemDescription Parms{};
 
@@ -157,10 +149,8 @@ void Udata_generation_library_C::CreateBreakItemDescription(class FName Behemoth
 
 void Udata_generation_library_C::GetPathToGeneratedTables(class UObject* __WorldContext, class FString* GeneratedTablesPath, class FString* DisplayPathName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("data_generation_library_C", "GetPathToGeneratedTables");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "data_generation_library_C", "GetPathToGeneratedTables", FuncInfo);
 
 	Params::data_generation_library_C_GetPathToGeneratedTables Parms{};
 
@@ -177,7 +167,7 @@ void Udata_generation_library_C::GetPathToGeneratedTables(class UObject* __World
 
 
 // Function data_generation_library.data_generation_library_C.StringStartsWithAVowel
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // const class FString&                    SourceString                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -185,10 +175,8 @@ void Udata_generation_library_C::GetPathToGeneratedTables(class UObject* __World
 
 void Udata_generation_library_C::StringStartsWithAVowel(const class FString& SourceString, class UObject* __WorldContext, bool* StartsWithVowel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("data_generation_library_C", "StringStartsWithAVowel");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "data_generation_library_C", "StringStartsWithAVowel", FuncInfo);
 
 	Params::data_generation_library_C_StringStartsWithAVowel Parms{};
 

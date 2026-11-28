@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass behemoth_add_shock_max_health_ge.behemoth_add_shock_max_health_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Ubehemoth_add_shock_max_health_ge_C final : public UGameplayEffect
 {
 public:

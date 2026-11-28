@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uslayer_identity_card_bps_C::ExecuteUbergraph_slayer_identity_card_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("slayer_identity_card_bps_C", "ExecuteUbergraph_slayer_identity_card_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "slayer_identity_card_bps_C", "ExecuteUbergraph_slayer_identity_card_bps", FuncInfo);
 
 	Params::slayer_identity_card_bps_C_ExecuteUbergraph_slayer_identity_card_bps Parms{};
 
@@ -41,10 +39,8 @@ void Uslayer_identity_card_bps_C::ExecuteUbergraph_slayer_identity_card_bps(int3
 
 void Uslayer_identity_card_bps_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("slayer_identity_card_bps_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

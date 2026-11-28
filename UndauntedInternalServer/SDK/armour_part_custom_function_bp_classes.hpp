@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -28,8 +28,8 @@ public:
 	void ExecuteUbergraph_armour_part_custom_function_bp(int32 EntryPoint);
 	void DyeChanged(int32 PrimaryDye, int32 SecondaryDye, int32 TertiaryDye);
 	void ToggleHide(bool Hide);
-	void OnUnEquip();
 	void OnEquip();
+	void OnUnEquip();
 
 public:
 	static class UClass* StaticClass()

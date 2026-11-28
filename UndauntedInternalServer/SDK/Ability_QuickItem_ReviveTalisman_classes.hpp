@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "Ability_QuickItem_Base_classes.hpp"
 #include "AkAudio_structs.hpp"
+#include "Ability_QuickItem_Base_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -29,8 +29,8 @@ public:
 	void ExecuteUbergraph_Ability_QuickItem_ReviveTalisman(int32 EntryPoint);
 	void K2_ActivateAbility();
 
+	void InBasecampReviveMode(bool* InBasecampReviveMode_0) const;
 	void CustomCanActivateAbility(class AActor* ActorInfoOwnerActor, class AActor* ActorInfoAvatarActor, class APlayerController* ActorInfoPlayerController, class UAbilitySystemComponent* ActorInfoAbilitySystemComponent, class UAnimInstance* ActorInfoAnimInstance, class UMovementComponent* ActorInfoMovementComponent, bool* CanUse) const;
-	void InBaseCampReviveMode(bool* InBaseCampReviveMode_0) const;
 
 public:
 	static class UClass* StaticClass()

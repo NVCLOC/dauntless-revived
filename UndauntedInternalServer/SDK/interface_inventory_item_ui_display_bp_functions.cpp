@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Iinterface_inventory_item_ui_display_bp_C::GetPresentationInfo(ECharacterBodyType BodyType, const class FString& ItemId, TSoftObjectPtr<class USkeletalMesh>* SkeletalMesh, struct FVector* DisplayOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interface_inventory_item_ui_display_bp_C", "GetPresentationInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPresentationInfo", FnName));
 
 	Params::interface_inventory_item_ui_display_bp_C_GetPresentationInfo Parms{};
 
@@ -53,10 +51,8 @@ void Iinterface_inventory_item_ui_display_bp_C::GetPresentationInfo(ECharacterBo
 
 void Iinterface_inventory_item_ui_display_bp_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interface_inventory_item_ui_display_bp_C", "GetDefaultPrimaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDefaultPrimaryDye", FnName));
 
 	Params::interface_inventory_item_ui_display_bp_C_GetDefaultPrimaryDye Parms{};
 
@@ -74,10 +70,8 @@ void Iinterface_inventory_item_ui_display_bp_C::GetDefaultPrimaryDye(class FName
 
 void Iinterface_inventory_item_ui_display_bp_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interface_inventory_item_ui_display_bp_C", "GetDefaultSecondaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDefaultSecondaryDye", FnName));
 
 	Params::interface_inventory_item_ui_display_bp_C_GetDefaultSecondaryDye Parms{};
 

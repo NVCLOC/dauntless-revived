@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ustaggerable_bpc_C::ExecuteUbergraph_staggerable_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "ExecuteUbergraph_staggerable_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "staggerable_bpc_C", "ExecuteUbergraph_staggerable_bpc", FuncInfo);
 
 	Params::staggerable_bpc_C_ExecuteUbergraph_staggerable_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Ustaggerable_bpc_C::ExecuteUbergraph_staggerable_bpc(int32 EntryPoint)
 
 void Ustaggerable_bpc_C::ShowStaggerVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "ShowStaggerVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowStaggerVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ustaggerable_bpc_C::ShowStaggerVFX()
 
 void Ustaggerable_bpc_C::HideStaggerVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "HideStaggerVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideStaggerVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Ustaggerable_bpc_C::HideStaggerVFX()
 
 void Ustaggerable_bpc_C::RefreshStaggerEffectsActive()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "RefreshStaggerEffectsActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshStaggerEffectsActive", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Ustaggerable_bpc_C::RefreshStaggerEffectsActive()
 
 void Ustaggerable_bpc_C::DegenStaggerArmor()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "DegenStaggerArmor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DegenStaggerArmor", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,14 +85,12 @@ void Ustaggerable_bpc_C::DegenStaggerArmor()
 // Function staggerable_bpc.staggerable_bpc_C.MulticastTelemetryData
 // (Net, NetMulticast, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fstagger_telemetry_data>&StaggerTelemetryData_0                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fstagger_telemetry_data>&StaggerTelemetryData_0                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Ustaggerable_bpc_C::MulticastTelemetryData(const TArray<struct Fstagger_telemetry_data>& StaggerTelemetryData_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "MulticastTelemetryData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastTelemetryData", FnName));
 
 	Params::staggerable_bpc_C_MulticastTelemetryData Parms{};
 
@@ -117,10 +105,8 @@ void Ustaggerable_bpc_C::MulticastTelemetryData(const TArray<struct Fstagger_tel
 
 void Ustaggerable_bpc_C::AuthSendStaggerTelemetryData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "AuthSendStaggerTelemetryData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSendStaggerTelemetryData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +117,8 @@ void Ustaggerable_bpc_C::AuthSendStaggerTelemetryData()
 
 void Ustaggerable_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -147,10 +131,8 @@ void Ustaggerable_bpc_C::ReceiveBeginPlay()
 
 void Ustaggerable_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::staggerable_bpc_C_ReceiveTick Parms{};
 
@@ -176,10 +158,8 @@ void Ustaggerable_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Ustaggerable_bpc_C::TryAddStaggerDamage(float TotalBaseStaggerDamage, class AActor* Instigator, float PostCalcStaggerMultiplier, float BaseDamageStaggerMultiplier, float PerHitStaggerBonus, float StaggerResistPenetrationPercent, class UMonsterPartComponent* StaggeredPart, const struct FGameplayTagContainer& StaggerAttackDamageEventTags, bool* StaggerCausedByThisDamage, float* StaggerDamageDealt)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "TryAddStaggerDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryAddStaggerDamage", FnName));
 
 	Params::staggerable_bpc_C_TryAddStaggerDamage Parms{};
 
@@ -209,10 +189,8 @@ void Ustaggerable_bpc_C::TryAddStaggerDamage(float TotalBaseStaggerDamage, class
 
 void Ustaggerable_bpc_C::GetCurrentStaggerData(struct Fstagger_stage* StaggerData_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "GetCurrentStaggerData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentStaggerData", FnName));
 
 	Params::staggerable_bpc_C_GetCurrentStaggerData Parms{};
 
@@ -230,10 +208,8 @@ void Ustaggerable_bpc_C::GetCurrentStaggerData(struct Fstagger_stage* StaggerDat
 
 void Ustaggerable_bpc_C::CanReceiveStaggerDamage(bool* Staggerable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "CanReceiveStaggerDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanReceiveStaggerDamage", FnName));
 
 	Params::staggerable_bpc_C_CanReceiveStaggerDamage Parms{};
 
@@ -256,10 +232,8 @@ void Ustaggerable_bpc_C::CanReceiveStaggerDamage(bool* Staggerable)
 
 void Ustaggerable_bpc_C::ChangeStaggerStage(bool DoStagger, int32 NewStaggerStage, class UMonsterPartComponent* StaggeredPart, Estagger_type StaggerType, class AActor* StaggerCauser, const struct FGameplayTagContainer& StaggerAttackDamageEventTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "ChangeStaggerStage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ChangeStaggerStage", FnName));
 
 	Params::staggerable_bpc_C_ChangeStaggerStage Parms{};
 
@@ -283,10 +257,8 @@ void Ustaggerable_bpc_C::ChangeStaggerStage(bool DoStagger, int32 NewStaggerStag
 
 void Ustaggerable_bpc_C::RecordStaggerDamage(class AActor* Instigator, float StaggerDamage, bool CausedAStagger)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "RecordStaggerDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RecordStaggerDamage", FnName));
 
 	Params::staggerable_bpc_C_RecordStaggerDamage Parms{};
 
@@ -306,10 +278,8 @@ void Ustaggerable_bpc_C::RecordStaggerDamage(class AActor* Instigator, float Sta
 
 void Ustaggerable_bpc_C::GetIndexOfStaggerData(class AActor* Instigator, int32* Index_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "GetIndexOfStaggerData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIndexOfStaggerData", FnName));
 
 	Params::staggerable_bpc_C_GetIndexOfStaggerData Parms{};
 
@@ -327,10 +297,8 @@ void Ustaggerable_bpc_C::GetIndexOfStaggerData(class AActor* Instigator, int32* 
 
 void Ustaggerable_bpc_C::OnRep_CloseToStaggerEffectsActive()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "OnRep_CloseToStaggerEffectsActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CloseToStaggerEffectsActive", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -346,10 +314,8 @@ void Ustaggerable_bpc_C::OnRep_CloseToStaggerEffectsActive()
 
 void Ustaggerable_bpc_C::AddStaggerArmor(float UnscaledArmorAmount, float ArmorDuration, int32 Player_Count, struct FGuid* ArmorGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "AddStaggerArmor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddStaggerArmor", FnName));
 
 	Params::staggerable_bpc_C_AddStaggerArmor Parms{};
 
@@ -372,10 +338,8 @@ void Ustaggerable_bpc_C::AddStaggerArmor(float UnscaledArmorAmount, float ArmorD
 
 void Ustaggerable_bpc_C::ReduceArmor(float Amount, float* AmountRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "ReduceArmor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReduceArmor", FnName));
 
 	Params::staggerable_bpc_C_ReduceArmor Parms{};
 
@@ -396,10 +360,8 @@ void Ustaggerable_bpc_C::ReduceArmor(float Amount, float* AmountRemaining)
 
 void Ustaggerable_bpc_C::GetTotalArmor(float* TotalArmor, float* TotalInitalArmor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "GetTotalArmor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTotalArmor", FnName));
 
 	Params::staggerable_bpc_C_GetTotalArmor Parms{};
 
@@ -420,10 +382,8 @@ void Ustaggerable_bpc_C::GetTotalArmor(float* TotalArmor, float* TotalInitalArmo
 
 void Ustaggerable_bpc_C::RetroactivelyAdjustStaggerHealthForPlayerCount(int32 Player_Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "RetroactivelyAdjustStaggerHealthForPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RetroactivelyAdjustStaggerHealthForPlayerCount", FnName));
 
 	Params::staggerable_bpc_C_RetroactivelyAdjustStaggerHealthForPlayerCount Parms{};
 
@@ -441,10 +401,8 @@ void Ustaggerable_bpc_C::RetroactivelyAdjustStaggerHealthForPlayerCount(int32 Pl
 
 void Ustaggerable_bpc_C::GetPlayerScalingFactor(int32 Player_Count, float* ScalingFactor) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "GetPlayerScalingFactor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerScalingFactor", FnName));
 
 	Params::staggerable_bpc_C_GetPlayerScalingFactor Parms{};
 
@@ -466,10 +424,8 @@ void Ustaggerable_bpc_C::GetPlayerScalingFactor(int32 Player_Count, float* Scali
 
 void Ustaggerable_bpc_C::GetStaggerMaxHealthForStage(int32 Stage, int32 Player_Count, float* Max_Health) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("staggerable_bpc_C", "GetStaggerMaxHealthForStage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetStaggerMaxHealthForStage", FnName));
 
 	Params::staggerable_bpc_C_GetStaggerMaxHealthForStage Parms{};
 

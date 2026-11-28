@@ -17,7 +17,7 @@
 SDK_NAMESPACE_START
 
 // Function targetting_function_library.targetting_function_library_C.SimpleTargettingCheck
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           QueryingActor                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Epattern_targetting_type                TargettingType                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -32,10 +32,8 @@ SDK_NAMESPACE_START
 
 void Utargetting_function_library_C::SimpleTargettingCheck(class AActor* QueryingActor, Epattern_targetting_type TargettingType, float Distance, bool RequireNavTraceToTarget, class AController* QueryingController, float MostInFront_MinimumDot, class UObject* __WorldContext, class AActor** Target, struct FVector* TargetLoc, bool* FoundTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targetting_function_library_C", "SimpleTargettingCheck");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targetting_function_library_C", "SimpleTargettingCheck", FuncInfo);
 
 	Params::targetting_function_library_C_SimpleTargettingCheck Parms{};
 
@@ -61,17 +59,15 @@ void Utargetting_function_library_C::SimpleTargettingCheck(class AActor* Queryin
 
 
 // Function targetting_function_library.targetting_function_library_C.GetPlayerAlliedTargets
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>*                  Targets                                                (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  Targets                                                (Parm, OutParm, ZeroConstructor)
 
 void Utargetting_function_library_C::GetPlayerAlliedTargets(class UObject* __WorldContext, TArray<class AActor*>* Targets)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targetting_function_library_C", "GetPlayerAlliedTargets");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targetting_function_library_C", "GetPlayerAlliedTargets", FuncInfo);
 
 	Params::targetting_function_library_C_GetPlayerAlliedTargets Parms{};
 
@@ -85,28 +81,26 @@ void Utargetting_function_library_C::GetPlayerAlliedTargets(class UObject* __Wor
 
 
 // Function targetting_function_library.targetting_function_library_C.GetTargetsFromActionData
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Ebehemoth_action_eval_type              TargettingType                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPrimitiveComponent*>&     ComplexDataHitAreaComponents                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-// TArray<struct Fbehemoth_targetting_data>&SimpleTargetting_Data                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UPrimitiveComponent*>&     ComplexDataHitAreaComponents                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+// TArray<struct Fbehemoth_targetting_data>&SimpleTargetting_Data                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class APawn*                            ActorWhoIsTargetting                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    RequiresNavTrace                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// float                                   DistanceTargetCanBeOffNavMesh                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UClass*>&                  ValidParentClasses                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<class AActor*>&                  SimpleTargettingTargetSet                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// float                                   DistanceTargetCanBeOffNavmesh                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// TArray<class UClass*>&                  ValidParentClasses                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<class AActor*>&                  SimpleTargettingTargetSet                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    ScaleAreaWithMesh                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const struct FTransform&                TargetFromThisTransform                                (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor)
 // float                                   PredictionTime                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>*                  Targets                                                (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  Targets                                                (Parm, OutParm, ZeroConstructor)
 
-void Utargetting_function_library_C::GetTargetsFromActionData(Ebehemoth_action_eval_type TargettingType, TArray<class UPrimitiveComponent*>& ComplexDataHitAreaComponents, TArray<struct Fbehemoth_targetting_data>& SimpleTargetting_Data, class APawn* ActorWhoIsTargetting, bool RequiresNavTrace, float DistanceTargetCanBeOffNavMesh, TArray<class UClass*>& ValidParentClasses, TArray<class AActor*>& SimpleTargettingTargetSet, bool ScaleAreaWithMesh, const struct FTransform& TargetFromThisTransform, float PredictionTime, class UObject* __WorldContext, TArray<class AActor*>* Targets)
+void Utargetting_function_library_C::GetTargetsFromActionData(Ebehemoth_action_eval_type TargettingType, TArray<class UPrimitiveComponent*>& ComplexDataHitAreaComponents, TArray<struct Fbehemoth_targetting_data>& SimpleTargetting_Data, class APawn* ActorWhoIsTargetting, bool RequiresNavTrace, float DistanceTargetCanBeOffNavmesh, TArray<class UClass*>& ValidParentClasses, TArray<class AActor*>& SimpleTargettingTargetSet, bool ScaleAreaWithMesh, const struct FTransform& TargetFromThisTransform, float PredictionTime, class UObject* __WorldContext, TArray<class AActor*>* Targets)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targetting_function_library_C", "GetTargetsFromActionData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targetting_function_library_C", "GetTargetsFromActionData", FuncInfo);
 
 	Params::targetting_function_library_C_GetTargetsFromActionData Parms{};
 
@@ -115,7 +109,7 @@ void Utargetting_function_library_C::GetTargetsFromActionData(Ebehemoth_action_e
 	Parms.SimpleTargetting_Data = std::move(SimpleTargetting_Data);
 	Parms.ActorWhoIsTargetting = ActorWhoIsTargetting;
 	Parms.RequiresNavTrace = RequiresNavTrace;
-	Parms.DistanceTargetCanBeOffNavMesh = DistanceTargetCanBeOffNavMesh;
+	Parms.DistanceTargetCanBeOffNavmesh = DistanceTargetCanBeOffNavmesh;
 	Parms.ValidParentClasses = std::move(ValidParentClasses);
 	Parms.SimpleTargettingTargetSet = std::move(SimpleTargettingTargetSet);
 	Parms.ScaleAreaWithMesh = ScaleAreaWithMesh;
@@ -139,16 +133,14 @@ void Utargetting_function_library_C::GetTargetsFromActionData(Ebehemoth_action_e
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   Location                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fbehemoth_targetting_data>&TargettingData                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fbehemoth_targetting_data>&TargettingData                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fbehemoth_targetting_data>*NewParam                                               (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fbehemoth_targetting_data>*NewParam                                               (Parm, OutParm, ZeroConstructor)
 
 void Utargetting_function_library_C::IsLocationHitBySimpleTargettingCheck(const struct FVector& Location, TArray<struct Fbehemoth_targetting_data>& TargettingData, class UObject* __WorldContext, TArray<struct Fbehemoth_targetting_data>* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("targetting_function_library_C", "IsLocationHitBySimpleTargettingCheck");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "targetting_function_library_C", "IsLocationHitBySimpleTargettingCheck", FuncInfo);
 
 	Params::targetting_function_library_C_IsLocationHitBySimpleTargettingCheck Parms{};
 

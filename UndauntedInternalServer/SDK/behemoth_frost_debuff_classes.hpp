@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "base_debuff_classes.hpp"
+#include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
 
 
@@ -29,10 +29,10 @@ public:
 
 public:
 	void ExecuteUbergraph_behemoth_frost_debuff(int32 EntryPoint);
-	void ReceiveDestroyed();
-	void OnGameplayEffectRemoved();
-	void OnAdded();
 	void MulticastOnAdded();
+	void OnGameplayEffectRemoved();
+	void ReceiveDestroyed();
+	void OnAdded();
 
 public:
 	static class UClass* StaticClass()

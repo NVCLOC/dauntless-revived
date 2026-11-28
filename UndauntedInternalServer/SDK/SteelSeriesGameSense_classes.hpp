@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "SteelSeriesGameSense_structs.hpp"
 #include "Engine_classes.hpp"
+#include "SteelSeriesGameSense_structs.hpp"
 #include "CoreUObject_classes.hpp"
 
 
@@ -102,7 +102,7 @@ DUMPER7_ASSERTS_USSGS_ColorEffectSpecificationGradient;
 class USSGS_ColorEffectSpecificationRanges final : public USSGS_ColorEffectSpecification
 {
 public:
-	TArray<struct FSSGS_ColorRange>               Ranges;                                            // 0x0030(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_ColorRange>               Ranges;                                            // 0x0030(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 
 public:
 	static struct FSSGS_ColorRange MakeGradientColorRange(int32 Low, int32 High, const struct FSSGS_RGB& Zero, const struct FSSGS_RGB& hundred);
@@ -361,7 +361,7 @@ DUMPER7_ASSERTS_USSGS_ImageDataArray;
 class USSGS_FrameObject final : public USSGS_Frame
 {
 public:
-	TArray<struct FSSGS_KeyValuePair>             properties;                                        // 0x0030(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_KeyValuePair>             properties;                                        // 0x0030(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 
 public:
 	static class USSGS_FrameObject* MakeFrameObject(const TArray<struct FSSGS_KeyValuePair>& properties_0);
@@ -636,7 +636,7 @@ DUMPER7_ASSERTS_USSGS_ScreenDataSpecification;
 class USSGS_ScreenDataSpecificationRanges final : public USSGS_ScreenDataSpecification
 {
 public:
-	TArray<struct FSSGS_FrameDataRange>           datas;                                             // 0x0030(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_FrameDataRange>           datas;                                             // 0x0030(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 
 public:
 	static class USSGS_ScreenDataSpecificationRanges* MakeScreenDataRanges(const TArray<struct FSSGS_FrameDataRange>& datas_0);
@@ -662,7 +662,7 @@ DUMPER7_ASSERTS_USSGS_ScreenDataSpecificationRanges;
 class USSGS_ScreenDataSpecificationStatic final : public USSGS_ScreenDataSpecification
 {
 public:
-	TArray<struct FSSGS_FrameData>                datas;                                             // 0x0030(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FSSGS_FrameData>                datas;                                             // 0x0030(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 
 public:
 	static class USSGS_ScreenDataSpecificationStatic* MakeStaticScreenData(const TArray<struct FSSGS_FrameData>& datas_0);

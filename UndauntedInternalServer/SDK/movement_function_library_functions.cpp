@@ -17,7 +17,7 @@
 SDK_NAMESPACE_START
 
 // Function movement_function_library.movement_function_library_C.AdjustPositionToFollowGround
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   DeltaTime                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -30,10 +30,8 @@ SDK_NAMESPACE_START
 
 void Umovement_function_library_C::AdjustPositionToFollowGround(class AActor* Actor, float DeltaTime, float DesiredGroundOffset, float MaxDistanceToSearchForGround, float HeightAdjustSpeed, bool FallIfGroundNotFound, class UObject* __WorldContext, struct FVector* UpdatedPosition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("movement_function_library_C", "AdjustPositionToFollowGround");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "movement_function_library_C", "AdjustPositionToFollowGround", FuncInfo);
 
 	Params::movement_function_library_C_AdjustPositionToFollowGround Parms{};
 
@@ -53,19 +51,17 @@ void Umovement_function_library_C::AdjustPositionToFollowGround(class AActor* Ac
 
 
 // Function movement_function_library.movement_function_library_C.GetCollisionChannelsThisComponentRespondsTo
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UPrimitiveComponent*              PrimitiveComponent                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // ECollisionResponse                      ResponseTypeDesired                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<ECollisionChannel>*              MatchingChannels                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<ECollisionChannel>*              MatchingChannels                                       (Parm, OutParm, ZeroConstructor)
 
 void Umovement_function_library_C::GetCollisionChannelsThisComponentRespondsTo(class UPrimitiveComponent* PrimitiveComponent, ECollisionResponse ResponseTypeDesired, class UObject* __WorldContext, TArray<ECollisionChannel>* MatchingChannels)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("movement_function_library_C", "GetCollisionChannelsThisComponentRespondsTo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "movement_function_library_C", "GetCollisionChannelsThisComponentRespondsTo", FuncInfo);
 
 	Params::movement_function_library_C_GetCollisionChannelsThisComponentRespondsTo Parms{};
 
@@ -81,19 +77,17 @@ void Umovement_function_library_C::GetCollisionChannelsThisComponentRespondsTo(c
 
 
 // Function movement_function_library.movement_function_library_C.GetObjectTypesThisComponentRespondsTo
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UPrimitiveComponent*              PrimitiveComponent                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // ECollisionResponse                      ResponseTypeDesired                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<EObjectTypeQuery>*               MatchingObjectTypes                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<EObjectTypeQuery>*               MatchingObjectTypes                                    (Parm, OutParm, ZeroConstructor)
 
 void Umovement_function_library_C::GetObjectTypesThisComponentRespondsTo(class UPrimitiveComponent* PrimitiveComponent, ECollisionResponse ResponseTypeDesired, class UObject* __WorldContext, TArray<EObjectTypeQuery>* MatchingObjectTypes)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("movement_function_library_C", "GetObjectTypesThisComponentRespondsTo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "movement_function_library_C", "GetObjectTypesThisComponentRespondsTo", FuncInfo);
 
 	Params::movement_function_library_C_GetObjectTypesThisComponentRespondsTo Parms{};
 
@@ -124,10 +118,8 @@ void Umovement_function_library_C::GetObjectTypesThisComponentRespondsTo(class U
 
 void Umovement_function_library_C::PullCharacter(const struct FVector& PullSourcePos, class AActor* TargetActor, float IdealPullDistance, float MinPullDistanceFromSource, float MaxPullDistanceFromSource, float PullPeakHeight, float PullDuration, class UClass* BuffToApply, class AActor* Instigator, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("movement_function_library_C", "PullCharacter");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "movement_function_library_C", "PullCharacter", FuncInfo);
 
 	Params::movement_function_library_C_PullCharacter Parms{};
 
@@ -158,10 +150,8 @@ void Umovement_function_library_C::PullCharacter(const struct FVector& PullSourc
 
 void Umovement_function_library_C::FindSafeLocation(class AActor* PlayerCharacter, class UCapsuleComponent* CapsuleComponent, float MinDistance, class UObject* __WorldContext, struct FTransform* SafeLocation, bool* FoundLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("movement_function_library_C", "FindSafeLocation");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "movement_function_library_C", "FindSafeLocation", FuncInfo);
 
 	Params::movement_function_library_C_FindSafeLocation Parms{};
 

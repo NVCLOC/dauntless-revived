@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uexploration_game_mode_bpc_C::ExecuteUbergraph_exploration_game_mode_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "ExecuteUbergraph_exploration_game_mode_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "exploration_game_mode_bpc_C", "ExecuteUbergraph_exploration_game_mode_bpc", FuncInfo);
 
 	Params::exploration_game_mode_bpc_C_ExecuteUbergraph_exploration_game_mode_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uexploration_game_mode_bpc_C::ExecuteUbergraph_exploration_game_mode_bpc(in
 
 void Uexploration_game_mode_bpc_C::OnGameStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "OnGameStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Uexploration_game_mode_bpc_C::OnGameStarted()
 
 void Uexploration_game_mode_bpc_C::OnPublicEventComplete(class UPhxBaseGameContent* GameContent, EGameModeContentResult Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "OnPublicEventComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPublicEventComplete", FnName));
 
 	Params::exploration_game_mode_bpc_C_OnPublicEventComplete Parms{};
 
@@ -77,10 +71,8 @@ void Uexploration_game_mode_bpc_C::OnPublicEventComplete(class UPhxBaseGameConte
 
 void Uexploration_game_mode_bpc_C::TagNextContentAsPublicEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "TagNextContentAsPublicEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TagNextContentAsPublicEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uexploration_game_mode_bpc_C::TagNextContentAsPublicEvent()
 
 void Uexploration_game_mode_bpc_C::ResetPublicEventTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "ResetPublicEventTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetPublicEventTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Uexploration_game_mode_bpc_C::ResetPublicEventTimer()
 
 void Uexploration_game_mode_bpc_C::CustomEvent_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "CustomEvent_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent_0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -122,10 +110,8 @@ void Uexploration_game_mode_bpc_C::CustomEvent_0()
 
 void Uexploration_game_mode_bpc_C::OnAnyContentInTreeComplete_Event_0(class UPhxBaseGameContent* GameContent, EGameModeContentResult Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "OnAnyContentInTreeComplete_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnyContentInTreeComplete_Event_0", FnName));
 
 	Params::exploration_game_mode_bpc_C_OnAnyContentInTreeComplete_Event_0 Parms{};
 
@@ -143,10 +129,8 @@ void Uexploration_game_mode_bpc_C::OnAnyContentInTreeComplete_Event_0(class UPhx
 
 void Uexploration_game_mode_bpc_C::OnAnyContentInTreeBegin_Event_0(class UPhxBaseGameContent* GameContent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "OnAnyContentInTreeBegin_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnyContentInTreeBegin_Event_0", FnName));
 
 	Params::exploration_game_mode_bpc_C_OnAnyContentInTreeBegin_Event_0 Parms{};
 
@@ -163,10 +147,8 @@ void Uexploration_game_mode_bpc_C::OnAnyContentInTreeBegin_Event_0(class UPhxBas
 
 void Uexploration_game_mode_bpc_C::OnContentFinishedLoading_Event_0(class UPhxBaseGameContent* GameContent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "OnContentFinishedLoading_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnContentFinishedLoading_Event_0", FnName));
 
 	Params::exploration_game_mode_bpc_C_OnContentFinishedLoading_Event_0 Parms{};
 
@@ -184,10 +166,8 @@ void Uexploration_game_mode_bpc_C::OnContentFinishedLoading_Event_0(class UPhxBa
 
 void Uexploration_game_mode_bpc_C::OnContentComplete_Event_0(class UPhxBaseGameContent* GameContent, EGameModeContentResult Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "OnContentComplete_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnContentComplete_Event_0", FnName));
 
 	Params::exploration_game_mode_bpc_C_OnContentComplete_Event_0 Parms{};
 
@@ -203,10 +183,8 @@ void Uexploration_game_mode_bpc_C::OnContentComplete_Event_0(class UPhxBaseGameC
 
 void Uexploration_game_mode_bpc_C::TryQueueUpContent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "TryQueueUpContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryQueueUpContent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -217,10 +195,8 @@ void Uexploration_game_mode_bpc_C::TryQueueUpContent()
 
 void Uexploration_game_mode_bpc_C::QueueUpNextContent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "QueueUpNextContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QueueUpNextContent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -231,10 +207,8 @@ void Uexploration_game_mode_bpc_C::QueueUpNextContent()
 
 void Uexploration_game_mode_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -247,10 +221,8 @@ void Uexploration_game_mode_bpc_C::ReceiveBeginPlay()
 
 void Uexploration_game_mode_bpc_C::OnLoaded_B0BB46334B17C8B4D4D11FAB00E19204(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "OnLoaded_B0BB46334B17C8B4D4D11FAB00E19204");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_B0BB46334B17C8B4D4D11FAB00E19204", FnName));
 
 	Params::exploration_game_mode_bpc_C_OnLoaded_B0BB46334B17C8B4D4D11FAB00E19204 Parms{};
 
@@ -268,10 +240,8 @@ void Uexploration_game_mode_bpc_C::OnLoaded_B0BB46334B17C8B4D4D11FAB00E19204(cla
 
 void Uexploration_game_mode_bpc_C::PickNextBehemoth(bool* FoundContent, struct Fbehemoth_metadata* ChosenContent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "PickNextBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PickNextBehemoth", FnName));
 
 	Params::exploration_game_mode_bpc_C_PickNextBehemoth Parms{};
 
@@ -288,14 +258,12 @@ void Uexploration_game_mode_bpc_C::PickNextBehemoth(bool* FoundContent, struct F
 // Function exploration_game_mode_bpc.exploration_game_mode_bpc_C.GetActiveBehemoths
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    ActiveBehemothNames                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    ActiveBehemothNames                                    (Parm, OutParm, ZeroConstructor)
 
 void Uexploration_game_mode_bpc_C::GetActiveBehemoths(TArray<class FName>* ActiveBehemothNames)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "GetActiveBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetActiveBehemoths", FnName));
 
 	Params::exploration_game_mode_bpc_C_GetActiveBehemoths Parms{};
 
@@ -313,10 +281,8 @@ void Uexploration_game_mode_bpc_C::GetActiveBehemoths(TArray<class FName>* Activ
 
 void Uexploration_game_mode_bpc_C::GetCurrentSessionDuration(float* Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("exploration_game_mode_bpc_C", "GetCurrentSessionDuration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentSessionDuration", FnName));
 
 	Params::exploration_game_mode_bpc_C_GetCurrentSessionDuration Parms{};
 

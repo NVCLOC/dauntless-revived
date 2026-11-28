@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABPGS_ArchonTrainingGrounds_GameState_C::ExecuteUbergraph_BPGS_ArchonTrainingGrounds_GameState(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_ArchonTrainingGrounds_GameState_C", "ExecuteUbergraph_BPGS_ArchonTrainingGrounds_GameState");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPGS_ArchonTrainingGrounds_GameState_C", "ExecuteUbergraph_BPGS_ArchonTrainingGrounds_GameState", FuncInfo);
 
 	Params::BPGS_ArchonTrainingGrounds_GameState_C_ExecuteUbergraph_BPGS_ArchonTrainingGrounds_GameState Parms{};
 
@@ -41,10 +39,8 @@ void ABPGS_ArchonTrainingGrounds_GameState_C::ExecuteUbergraph_BPGS_ArchonTraini
 
 void ABPGS_ArchonTrainingGrounds_GameState_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGS_ArchonTrainingGrounds_GameState_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

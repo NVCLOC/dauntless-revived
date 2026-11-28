@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "GameplayTags_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "eqs_projectile_share_guid_type_structs.hpp"
+#include "Archon_structs.hpp"
 #include "spawn_location_type_structs.hpp"
 #include "arc_distribution_info_structs.hpp"
-#include "eqs_result_iteration_method_structs.hpp"
-#include "eqs_projectile_share_guid_type_structs.hpp"
 #include "projectile_target_modifier_structs.hpp"
-#include "Archon_structs.hpp"
+#include "eqs_result_iteration_method_structs.hpp"
+#include "GameplayTags_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -42,7 +42,7 @@ public:
 	int32                                         ProjectilesPerTarget_47_B20535834A1C230F05BDADA737DAC3E8; // 0x0074(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         MaxTargetsToConsider_48_AE3FE9D54A1DE0A93B5628A57753B9B1; // 0x0078(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_7C[0x4];                                       // 0x007C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fprojectile_target_modifier>    TargetModifiers_56_64C5F25F4A1273176B2B63B31D0BA415; // 0x0080(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fprojectile_target_modifier>    TargetModifiers_56_64C5F25F4A1273176B2B63B31D0BA415; // 0x0080(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class FName                                   HomingTargetBlackboardVar_59_DF9154094155EF0EEC7EA69E20644D5D; // 0x0090(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          HomeToEQSTargetIfActor_62_110A4D2F4CA0643C1C1373AE6A03A710; // 0x0098(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_99[0x3];                                       // 0x0099(0x0003)(Fixing Size After Last Property [ Dumper-7 ])

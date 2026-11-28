@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uprogression_event_bpw_C::ExecuteUbergraph_progression_event_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_event_bpw_C", "ExecuteUbergraph_progression_event_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "progression_event_bpw_C", "ExecuteUbergraph_progression_event_bpw", FuncInfo);
 
 	Params::progression_event_bpw_C_ExecuteUbergraph_progression_event_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uprogression_event_bpw_C::ExecuteUbergraph_progression_event_bpw(int32 Entr
 
 void Uprogression_event_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_event_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Uprogression_event_bpw_C::Construct()
 
 void Uprogression_event_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_event_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::progression_event_bpw_C_Tick Parms{};
 
@@ -77,10 +71,8 @@ void Uprogression_event_bpw_C::Tick(const struct FGeometry& MyGeometry, float In
 
 void Uprogression_event_bpw_C::Bar_Fill_Started()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_event_bpw_C", "Bar Fill Started");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Bar Fill Started", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uprogression_event_bpw_C::Bar_Fill_Started()
 
 void Uprogression_event_bpw_C::Bar_Fill_Finished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_event_bpw_C", "Bar Fill Finished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Bar Fill Finished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -108,10 +98,8 @@ void Uprogression_event_bpw_C::Bar_Fill_Finished()
 
 void Uprogression_event_bpw_C::Setup_Animation(struct Fprogression_event& progression_event, float* Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("progression_event_bpw_C", "Setup Animation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Animation", FnName));
 
 	Params::progression_event_bpw_C_Setup_Animation Parms{};
 

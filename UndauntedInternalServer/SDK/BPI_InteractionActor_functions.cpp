@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void IBPI_InteractionActor_C::CanUserStartInteraction_(class UArchonInteractionUserComponent* User, bool* CanUse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_InteractionActor_C", "CanUserStartInteraction ");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CanUserStartInteraction ", FnName));
 
 	Params::BPI_InteractionActor_C_CanUserStartInteraction_ Parms{};
 
@@ -48,10 +46,8 @@ void IBPI_InteractionActor_C::CanUserStartInteraction_(class UArchonInteractionU
 
 void IBPI_InteractionActor_C::SetInteractionAvailability(bool Active, bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_InteractionActor_C", "SetInteractionAvailability");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetInteractionAvailability", FnName));
 
 	Params::BPI_InteractionActor_C_SetInteractionAvailability Parms{};
 

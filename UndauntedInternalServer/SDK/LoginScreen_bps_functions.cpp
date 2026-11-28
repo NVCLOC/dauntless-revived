@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ULoginScreen_bps_C::ExecuteUbergraph_LoginScreen_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "ExecuteUbergraph_LoginScreen_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "LoginScreen_bps_C", "ExecuteUbergraph_LoginScreen_bps", FuncInfo);
 
 	Params::LoginScreen_bps_C_ExecuteUbergraph_LoginScreen_bps Parms{};
 
@@ -41,10 +39,8 @@ void ULoginScreen_bps_C::ExecuteUbergraph_LoginScreen_bps(int32 EntryPoint)
 
 void ULoginScreen_bps_C::Start_Matchmaking_into_city()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Start Matchmaking into city");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Start Matchmaking into city", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void ULoginScreen_bps_C::Start_Matchmaking_into_city()
 
 void ULoginScreen_bps_C::OnPlayNewRamsgateCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnPlayNewRamsgateCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayNewRamsgateCinematic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void ULoginScreen_bps_C::OnPlayNewRamsgateCinematic()
 
 void ULoginScreen_bps_C::TryTransitionToState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "TryTransitionToState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryTransitionToState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void ULoginScreen_bps_C::TryTransitionToState()
 
 void ULoginScreen_bps_C::OnFTUEBotResetAccount()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFTUEBotResetAccount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFTUEBotResetAccount", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void ULoginScreen_bps_C::OnFTUEBotResetAccount()
 
 void ULoginScreen_bps_C::StartMatchmakingIntoCity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "StartMatchmakingIntoCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartMatchmakingIntoCity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void ULoginScreen_bps_C::StartMatchmakingIntoCity()
 
 void ULoginScreen_bps_C::OnHideLatentMessage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnHideLatentMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHideLatentMessage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +111,8 @@ void ULoginScreen_bps_C::OnHideLatentMessage()
 
 void ULoginScreen_bps_C::StartTutorial()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "StartTutorial");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartTutorial", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -141,10 +125,8 @@ void ULoginScreen_bps_C::StartTutorial()
 
 void ULoginScreen_bps_C::SetOpeningCinematicPlaying(bool bPlayingCinematic)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "SetOpeningCinematicPlaying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetOpeningCinematicPlaying", FnName));
 
 	Params::LoginScreen_bps_C_SetOpeningCinematicPlaying Parms{};
 
@@ -159,10 +141,8 @@ void ULoginScreen_bps_C::SetOpeningCinematicPlaying(bool bPlayingCinematic)
 
 void ULoginScreen_bps_C::InternalDataMigration()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "InternalDataMigration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalDataMigration", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -175,10 +155,8 @@ void ULoginScreen_bps_C::InternalDataMigration()
 
 void ULoginScreen_bps_C::OnViewPortResizedEvent(const struct FIntPoint& Size)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnViewPortResizedEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewPortResizedEvent", FnName));
 
 	Params::LoginScreen_bps_C_OnViewPortResizedEvent Parms{};
 
@@ -193,10 +171,8 @@ void ULoginScreen_bps_C::OnViewPortResizedEvent(const struct FIntPoint& Size)
 
 void ULoginScreen_bps_C::TravelToTutorialIsland()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "TravelToTutorialIsland");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TravelToTutorialIsland", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -207,10 +183,8 @@ void ULoginScreen_bps_C::TravelToTutorialIsland()
 
 void ULoginScreen_bps_C::OnIntroMovieplayerMovieFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnIntroMovieplayerMovieFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnIntroMovieplayerMovieFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -221,10 +195,8 @@ void ULoginScreen_bps_C::OnIntroMovieplayerMovieFinished()
 
 void ULoginScreen_bps_C::Internal_OnPlayButtonClicked()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_OnPlayButtonClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnPlayButtonClicked", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -235,10 +207,8 @@ void ULoginScreen_bps_C::Internal_OnPlayButtonClicked()
 
 void ULoginScreen_bps_C::EpicDisplayNameComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "EpicDisplayNameComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EpicDisplayNameComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -249,10 +219,8 @@ void ULoginScreen_bps_C::EpicDisplayNameComplete()
 
 void ULoginScreen_bps_C::TrySetEpicDisplayName()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "TrySetEpicDisplayName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TrySetEpicDisplayName", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -263,10 +231,8 @@ void ULoginScreen_bps_C::TrySetEpicDisplayName()
 
 void ULoginScreen_bps_C::BndEvt__Button_DisplayNameSelected_K2Node_ComponentBoundEvent_13_OnClicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__Button_DisplayNameSelected_K2Node_ComponentBoundEvent_13_OnClicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_DisplayNameSelected_K2Node_ComponentBoundEvent_13_OnClicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -277,10 +243,8 @@ void ULoginScreen_bps_C::BndEvt__Button_DisplayNameSelected_K2Node_ComponentBoun
 
 void ULoginScreen_bps_C::UnbindTutorialDirectToIslandEvents()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "UnbindTutorialDirectToIslandEvents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnbindTutorialDirectToIslandEvents", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -294,10 +258,8 @@ void ULoginScreen_bps_C::UnbindTutorialDirectToIslandEvents()
 
 void ULoginScreen_bps_C::OnTutorialDirectToIslandMatchmakingFailed(const class FString& ErrorMessage, const class FText& ErrorText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnTutorialDirectToIslandMatchmakingFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTutorialDirectToIslandMatchmakingFailed", FnName));
 
 	Params::LoginScreen_bps_C_OnTutorialDirectToIslandMatchmakingFailed Parms{};
 
@@ -313,10 +275,8 @@ void ULoginScreen_bps_C::OnTutorialDirectToIslandMatchmakingFailed(const class F
 
 void ULoginScreen_bps_C::OnTutorialDirectToIslandMatchmakingCompleted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnTutorialDirectToIslandMatchmakingCompleted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTutorialDirectToIslandMatchmakingCompleted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -327,10 +287,8 @@ void ULoginScreen_bps_C::OnTutorialDirectToIslandMatchmakingCompleted()
 
 void ULoginScreen_bps_C::BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent_12_OnLostFocus__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent_12_OnLostFocus__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent_12_OnLostFocus__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -341,10 +299,8 @@ void ULoginScreen_bps_C::BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent
 
 void ULoginScreen_bps_C::BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent_1_OnFocused__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent_1_OnFocused__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent_1_OnFocused__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -355,10 +311,8 @@ void ULoginScreen_bps_C::BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent
 
 void ULoginScreen_bps_C::EnableCreateHeadlessEpicButton()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "EnableCreateHeadlessEpicButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableCreateHeadlessEpicButton", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -372,10 +326,8 @@ void ULoginScreen_bps_C::EnableCreateHeadlessEpicButton()
 
 void ULoginScreen_bps_C::OnUpdatePhoenixStatusMessage(bool bShowMessage, const class FString& Message)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnUpdatePhoenixStatusMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatePhoenixStatusMessage", FnName));
 
 	Params::LoginScreen_bps_C_OnUpdatePhoenixStatusMessage Parms{};
 
@@ -391,10 +343,8 @@ void ULoginScreen_bps_C::OnUpdatePhoenixStatusMessage(bool bShowMessage, const c
 
 void ULoginScreen_bps_C::Internal_OnLoginFlowCompleted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_OnLoginFlowCompleted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnLoginFlowCompleted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -405,10 +355,8 @@ void ULoginScreen_bps_C::Internal_OnLoginFlowCompleted()
 
 void ULoginScreen_bps_C::Internal_OnAttemptAutoLogin_Failure()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_OnAttemptAutoLogin_Failure");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnAttemptAutoLogin_Failure", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -419,10 +367,8 @@ void ULoginScreen_bps_C::Internal_OnAttemptAutoLogin_Failure()
 
 void ULoginScreen_bps_C::Internal_OnAttemptAutoLogin_NoLinkedAccount()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_OnAttemptAutoLogin_NoLinkedAccount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnAttemptAutoLogin_NoLinkedAccount", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -433,10 +379,8 @@ void ULoginScreen_bps_C::Internal_OnAttemptAutoLogin_NoLinkedAccount()
 
 void ULoginScreen_bps_C::Internal_OnAttemptAutoLogin_Success()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_OnAttemptAutoLogin_Success");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnAttemptAutoLogin_Success", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -447,10 +391,8 @@ void ULoginScreen_bps_C::Internal_OnAttemptAutoLogin_Success()
 
 void ULoginScreen_bps_C::Internal_AttemptPreAuthorizedLogin()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_AttemptPreAuthorizedLogin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_AttemptPreAuthorizedLogin", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -461,10 +403,8 @@ void ULoginScreen_bps_C::Internal_AttemptPreAuthorizedLogin()
 
 void ULoginScreen_bps_C::Internal_RefreshWallOfChampions()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_RefreshWallOfChampions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_RefreshWallOfChampions", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -475,10 +415,8 @@ void ULoginScreen_bps_C::Internal_RefreshWallOfChampions()
 
 void ULoginScreen_bps_C::Internal_PrepareForLogin()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_PrepareForLogin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_PrepareForLogin", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -489,10 +427,8 @@ void ULoginScreen_bps_C::Internal_PrepareForLogin()
 
 void ULoginScreen_bps_C::Internal_CheckCrossPlayAndProgression()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_CheckCrossPlayAndProgression");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_CheckCrossPlayAndProgression", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -503,10 +439,8 @@ void ULoginScreen_bps_C::Internal_CheckCrossPlayAndProgression()
 
 void ULoginScreen_bps_C::Internal_CheckTermsOfService()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_CheckTermsOfService");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_CheckTermsOfService", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -517,10 +451,8 @@ void ULoginScreen_bps_C::Internal_CheckTermsOfService()
 
 void ULoginScreen_bps_C::BndEvt__ActivateEpicAccountButton_K2Node_ComponentBoundEvent_11_OnClicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__ActivateEpicAccountButton_K2Node_ComponentBoundEvent_11_OnClicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActivateEpicAccountButton_K2Node_ComponentBoundEvent_11_OnClicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -531,10 +463,8 @@ void ULoginScreen_bps_C::BndEvt__ActivateEpicAccountButton_K2Node_ComponentBound
 
 void ULoginScreen_bps_C::BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent_10_OnClicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent_10_OnClicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent_10_OnClicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -545,10 +475,8 @@ void ULoginScreen_bps_C::BndEvt__CreateHeadlessButton_K2Node_ComponentBoundEvent
 
 void ULoginScreen_bps_C::BndEvt__InitialCreateHeadlessButton_K2Node_ComponentBoundEvent_9_OnClicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__InitialCreateHeadlessButton_K2Node_ComponentBoundEvent_9_OnClicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__InitialCreateHeadlessButton_K2Node_ComponentBoundEvent_9_OnClicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -559,10 +487,8 @@ void ULoginScreen_bps_C::BndEvt__InitialCreateHeadlessButton_K2Node_ComponentBou
 
 void ULoginScreen_bps_C::Internal_BeginDauntlessLinking()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_BeginDauntlessLinking");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_BeginDauntlessLinking", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -573,10 +499,8 @@ void ULoginScreen_bps_C::Internal_BeginDauntlessLinking()
 
 void ULoginScreen_bps_C::Internal_LoginAndLinkDauntlessAccountWithPin()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_LoginAndLinkDauntlessAccountWithPin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_LoginAndLinkDauntlessAccountWithPin", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -587,10 +511,8 @@ void ULoginScreen_bps_C::Internal_LoginAndLinkDauntlessAccountWithPin()
 
 void ULoginScreen_bps_C::Internal_LinkEpicAccountToPlatform()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_LinkEpicAccountToPlatform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_LinkEpicAccountToPlatform", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -601,10 +523,8 @@ void ULoginScreen_bps_C::Internal_LinkEpicAccountToPlatform()
 
 void ULoginScreen_bps_C::Internal_LoginAndLinkEpicAccountWithPin()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_LoginAndLinkEpicAccountWithPin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_LoginAndLinkEpicAccountWithPin", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -615,10 +535,8 @@ void ULoginScreen_bps_C::Internal_LoginAndLinkEpicAccountWithPin()
 
 void ULoginScreen_bps_C::BndEvt__LinkDauntlessToEpicButton_K2Node_ComponentBoundEvent_8_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__LinkDauntlessToEpicButton_K2Node_ComponentBoundEvent_8_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__LinkDauntlessToEpicButton_K2Node_ComponentBoundEvent_8_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -629,10 +547,8 @@ void ULoginScreen_bps_C::BndEvt__LinkDauntlessToEpicButton_K2Node_ComponentBound
 
 void ULoginScreen_bps_C::BndEvt__SkipLinkDauntlessToEpicButton_K2Node_ComponentBoundEvent_7_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__SkipLinkDauntlessToEpicButton_K2Node_ComponentBoundEvent_7_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__SkipLinkDauntlessToEpicButton_K2Node_ComponentBoundEvent_7_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -643,10 +559,8 @@ void ULoginScreen_bps_C::BndEvt__SkipLinkDauntlessToEpicButton_K2Node_ComponentB
 
 void ULoginScreen_bps_C::BndEvt__InitialSkipLinkDauntlessToEpicButton_K2Node_ComponentBoundEvent_6_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__InitialSkipLinkDauntlessToEpicButton_K2Node_ComponentBoundEvent_6_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__InitialSkipLinkDauntlessToEpicButton_K2Node_ComponentBoundEvent_6_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -657,10 +571,8 @@ void ULoginScreen_bps_C::BndEvt__InitialSkipLinkDauntlessToEpicButton_K2Node_Com
 
 void ULoginScreen_bps_C::BndEvt__PinLoginNewCodeButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__PinLoginNewCodeButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PinLoginNewCodeButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -671,10 +583,8 @@ void ULoginScreen_bps_C::BndEvt__PinLoginNewCodeButton_K2Node_ComponentBoundEven
 
 void ULoginScreen_bps_C::Internal_CheckCanPlayOnline()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_CheckCanPlayOnline");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_CheckCanPlayOnline", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -688,10 +598,8 @@ void ULoginScreen_bps_C::Internal_CheckCanPlayOnline()
 
 void ULoginScreen_bps_C::BndEvt__TextBox_Password_K2Node_ComponentBoundEvent_5_OnEditableTextBoxCommittedEvent__DelegateSignature(const class FText& Text, ETextCommit CommitMethod)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__TextBox_Password_K2Node_ComponentBoundEvent_5_OnEditableTextBoxCommittedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__TextBox_Password_K2Node_ComponentBoundEvent_5_OnEditableTextBoxCommittedEvent__DelegateSignature", FnName));
 
 	Params::LoginScreen_bps_C_BndEvt__TextBox_Password_K2Node_ComponentBoundEvent_5_OnEditableTextBoxCommittedEvent__DelegateSignature Parms{};
 
@@ -709,10 +617,8 @@ void ULoginScreen_bps_C::BndEvt__TextBox_Password_K2Node_ComponentBoundEvent_5_O
 
 void ULoginScreen_bps_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::LoginScreen_bps_C_OnInputSwap Parms{};
 
@@ -727,10 +633,8 @@ void ULoginScreen_bps_C::OnInputSwap(const bool bUsingGamepad)
 
 void ULoginScreen_bps_C::FadeInUI()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "FadeInUI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FadeInUI", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -741,10 +645,8 @@ void ULoginScreen_bps_C::FadeInUI()
 
 void ULoginScreen_bps_C::OpenOptionsMenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OpenOptionsMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenOptionsMenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -758,10 +660,8 @@ void ULoginScreen_bps_C::OpenOptionsMenu()
 
 void ULoginScreen_bps_C::Internal_LoginAndLinkEpicAccount(const class FString& Username, const class FString& Password)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_LoginAndLinkEpicAccount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_LoginAndLinkEpicAccount", FnName));
 
 	Params::LoginScreen_bps_C_Internal_LoginAndLinkEpicAccount Parms{};
 
@@ -777,10 +677,8 @@ void ULoginScreen_bps_C::Internal_LoginAndLinkEpicAccount(const class FString& U
 
 void ULoginScreen_bps_C::BndEvt__w_loginbutton_K2Node_ComponentBoundEvent_4_Button_Clicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__w_loginbutton_K2Node_ComponentBoundEvent_4_Button Clicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__w_loginbutton_K2Node_ComponentBoundEvent_4_Button Clicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -791,10 +689,8 @@ void ULoginScreen_bps_C::BndEvt__w_loginbutton_K2Node_ComponentBoundEvent_4_Butt
 
 void ULoginScreen_bps_C::BndEvt__Button_LogInCreds_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BndEvt__Button_LogInCreds_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_LogInCreds_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -805,10 +701,8 @@ void ULoginScreen_bps_C::BndEvt__Button_LogInCreds_K2Node_ComponentBoundEvent_3_
 
 void ULoginScreen_bps_C::Internal_CreateHeadlessAccount()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_CreateHeadlessAccount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_CreateHeadlessAccount", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -819,10 +713,8 @@ void ULoginScreen_bps_C::Internal_CreateHeadlessAccount()
 
 void ULoginScreen_bps_C::Internal_AttemptAutoLogin()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_AttemptAutoLogin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_AttemptAutoLogin", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -833,10 +725,8 @@ void ULoginScreen_bps_C::Internal_AttemptAutoLogin()
 
 void ULoginScreen_bps_C::Switch_Platform_Accounts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Switch Platform Accounts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Switch Platform Accounts", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -847,10 +737,8 @@ void ULoginScreen_bps_C::Switch_Platform_Accounts()
 
 void ULoginScreen_bps_C::Internal_LoginToDauntless()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_LoginToDauntless");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_LoginToDauntless", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -861,10 +749,8 @@ void ULoginScreen_bps_C::Internal_LoginToDauntless()
 
 void ULoginScreen_bps_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -875,10 +761,8 @@ void ULoginScreen_bps_C::OnScreenHideBeginEvent()
 
 void ULoginScreen_bps_C::FadeOutUI()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "FadeOutUI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FadeOutUI", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -889,10 +773,8 @@ void ULoginScreen_bps_C::FadeOutUI()
 
 void ULoginScreen_bps_C::Start_Tutorial_Transition()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Start Tutorial Transition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Start Tutorial Transition", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -903,10 +785,8 @@ void ULoginScreen_bps_C::Start_Tutorial_Transition()
 
 void ULoginScreen_bps_C::OpenCredits()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OpenCredits");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenCredits", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -917,10 +797,8 @@ void ULoginScreen_bps_C::OpenCredits()
 
 void ULoginScreen_bps_C::GTFO()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "GTFO");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GTFO", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -933,10 +811,8 @@ void ULoginScreen_bps_C::GTFO()
 
 void ULoginScreen_bps_C::OnMatchMakingFailed(const class FText& Error)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnMatchMakingFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMatchMakingFailed", FnName));
 
 	Params::LoginScreen_bps_C_OnMatchMakingFailed Parms{};
 
@@ -951,10 +827,8 @@ void ULoginScreen_bps_C::OnMatchMakingFailed(const class FText& Error)
 
 void ULoginScreen_bps_C::OnMatchMakingComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnMatchMakingComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMatchMakingComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -965,10 +839,8 @@ void ULoginScreen_bps_C::OnMatchMakingComplete()
 
 void ULoginScreen_bps_C::OnMatchMakingStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnMatchMakingStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMatchMakingStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -979,10 +851,8 @@ void ULoginScreen_bps_C::OnMatchMakingStarted()
 
 void ULoginScreen_bps_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -993,10 +863,8 @@ void ULoginScreen_bps_C::Construct()
 
 void ULoginScreen_bps_C::OnExperimentAccessDenied_CEDC948D496A2BA5F9B868A26C32AC2F()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExperimentAccessDenied_CEDC948D496A2BA5F9B868A26C32AC2F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExperimentAccessDenied_CEDC948D496A2BA5F9B868A26C32AC2F", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1007,10 +875,8 @@ void ULoginScreen_bps_C::OnExperimentAccessDenied_CEDC948D496A2BA5F9B868A26C32AC
 
 void ULoginScreen_bps_C::OnExperimentNotActive_CEDC948D496A2BA5F9B868A26C32AC2F()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExperimentNotActive_CEDC948D496A2BA5F9B868A26C32AC2F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExperimentNotActive_CEDC948D496A2BA5F9B868A26C32AC2F", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1021,10 +887,8 @@ void ULoginScreen_bps_C::OnExperimentNotActive_CEDC948D496A2BA5F9B868A26C32AC2F(
 
 void ULoginScreen_bps_C::OnSuccess_CEDC948D496A2BA5F9B868A26C32AC2F()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_CEDC948D496A2BA5F9B868A26C32AC2F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_CEDC948D496A2BA5F9B868A26C32AC2F", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1035,10 +899,8 @@ void ULoginScreen_bps_C::OnSuccess_CEDC948D496A2BA5F9B868A26C32AC2F()
 
 void ULoginScreen_bps_C::OnFailure_CEDC948D496A2BA5F9B868A26C32AC2F()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_CEDC948D496A2BA5F9B868A26C32AC2F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_CEDC948D496A2BA5F9B868A26C32AC2F", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1049,10 +911,8 @@ void ULoginScreen_bps_C::OnFailure_CEDC948D496A2BA5F9B868A26C32AC2F()
 
 void ULoginScreen_bps_C::OnSuccess_140643344AEBDB53DC07A88070B3A7B1()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_140643344AEBDB53DC07A88070B3A7B1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_140643344AEBDB53DC07A88070B3A7B1", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1063,10 +923,8 @@ void ULoginScreen_bps_C::OnSuccess_140643344AEBDB53DC07A88070B3A7B1()
 
 void ULoginScreen_bps_C::OnFailure_140643344AEBDB53DC07A88070B3A7B1()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_140643344AEBDB53DC07A88070B3A7B1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_140643344AEBDB53DC07A88070B3A7B1", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1077,10 +935,8 @@ void ULoginScreen_bps_C::OnFailure_140643344AEBDB53DC07A88070B3A7B1()
 
 void ULoginScreen_bps_C::OnSuccess_07C7CA9D4F43018798CD1B931F86906D()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_07C7CA9D4F43018798CD1B931F86906D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_07C7CA9D4F43018798CD1B931F86906D", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1091,10 +947,8 @@ void ULoginScreen_bps_C::OnSuccess_07C7CA9D4F43018798CD1B931F86906D()
 
 void ULoginScreen_bps_C::OnFailure_07C7CA9D4F43018798CD1B931F86906D()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_07C7CA9D4F43018798CD1B931F86906D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_07C7CA9D4F43018798CD1B931F86906D", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1107,10 +961,8 @@ void ULoginScreen_bps_C::OnFailure_07C7CA9D4F43018798CD1B931F86906D()
 
 void ULoginScreen_bps_C::OnError_B3B1817641A49FC0378BB9BDF1BF0F04(const class FText& ErrorMsg)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnError_B3B1817641A49FC0378BB9BDF1BF0F04");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnError_B3B1817641A49FC0378BB9BDF1BF0F04", FnName));
 
 	Params::LoginScreen_bps_C_OnError_B3B1817641A49FC0378BB9BDF1BF0F04 Parms{};
 
@@ -1125,10 +977,8 @@ void ULoginScreen_bps_C::OnError_B3B1817641A49FC0378BB9BDF1BF0F04(const class FT
 
 void ULoginScreen_bps_C::OnSuccess_B3B1817641A49FC0378BB9BDF1BF0F04()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_B3B1817641A49FC0378BB9BDF1BF0F04");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_B3B1817641A49FC0378BB9BDF1BF0F04", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1139,10 +989,8 @@ void ULoginScreen_bps_C::OnSuccess_B3B1817641A49FC0378BB9BDF1BF0F04()
 
 void ULoginScreen_bps_C::OnSuccess_C0E0CB0A4E5DB72DE6FF0A84DAE3F510()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_C0E0CB0A4E5DB72DE6FF0A84DAE3F510");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_C0E0CB0A4E5DB72DE6FF0A84DAE3F510", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1153,10 +1001,8 @@ void ULoginScreen_bps_C::OnSuccess_C0E0CB0A4E5DB72DE6FF0A84DAE3F510()
 
 void ULoginScreen_bps_C::OnFailure_C0E0CB0A4E5DB72DE6FF0A84DAE3F510()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_C0E0CB0A4E5DB72DE6FF0A84DAE3F510");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_C0E0CB0A4E5DB72DE6FF0A84DAE3F510", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1167,10 +1013,8 @@ void ULoginScreen_bps_C::OnFailure_C0E0CB0A4E5DB72DE6FF0A84DAE3F510()
 
 void ULoginScreen_bps_C::OnSuccess_1D7443264E79333AB709F1A0A552C3FC()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_1D7443264E79333AB709F1A0A552C3FC");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_1D7443264E79333AB709F1A0A552C3FC", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1181,10 +1025,8 @@ void ULoginScreen_bps_C::OnSuccess_1D7443264E79333AB709F1A0A552C3FC()
 
 void ULoginScreen_bps_C::OnFailure_1D7443264E79333AB709F1A0A552C3FC()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_1D7443264E79333AB709F1A0A552C3FC");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_1D7443264E79333AB709F1A0A552C3FC", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1195,10 +1037,8 @@ void ULoginScreen_bps_C::OnFailure_1D7443264E79333AB709F1A0A552C3FC()
 
 void ULoginScreen_bps_C::OnSuccess_885D1D154716353EED2B5A9CB215DD5F()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_885D1D154716353EED2B5A9CB215DD5F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_885D1D154716353EED2B5A9CB215DD5F", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1209,10 +1049,8 @@ void ULoginScreen_bps_C::OnSuccess_885D1D154716353EED2B5A9CB215DD5F()
 
 void ULoginScreen_bps_C::OnFailure_885D1D154716353EED2B5A9CB215DD5F()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_885D1D154716353EED2B5A9CB215DD5F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_885D1D154716353EED2B5A9CB215DD5F", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1223,10 +1061,8 @@ void ULoginScreen_bps_C::OnFailure_885D1D154716353EED2B5A9CB215DD5F()
 
 void ULoginScreen_bps_C::OnNoLinkedAccount_B57350234D16CADE59E66EA6DD233B40()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnNoLinkedAccount_B57350234D16CADE59E66EA6DD233B40");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNoLinkedAccount_B57350234D16CADE59E66EA6DD233B40", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1237,10 +1073,8 @@ void ULoginScreen_bps_C::OnNoLinkedAccount_B57350234D16CADE59E66EA6DD233B40()
 
 void ULoginScreen_bps_C::OnSuccess_B57350234D16CADE59E66EA6DD233B40()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_B57350234D16CADE59E66EA6DD233B40");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_B57350234D16CADE59E66EA6DD233B40", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1251,10 +1085,8 @@ void ULoginScreen_bps_C::OnSuccess_B57350234D16CADE59E66EA6DD233B40()
 
 void ULoginScreen_bps_C::OnFailure_B57350234D16CADE59E66EA6DD233B40()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_B57350234D16CADE59E66EA6DD233B40");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_B57350234D16CADE59E66EA6DD233B40", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1265,10 +1097,8 @@ void ULoginScreen_bps_C::OnFailure_B57350234D16CADE59E66EA6DD233B40()
 
 void ULoginScreen_bps_C::OnSuccess_5A9461964BF624424ADD9ABE0A8F4295()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_5A9461964BF624424ADD9ABE0A8F4295");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_5A9461964BF624424ADD9ABE0A8F4295", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1279,10 +1109,8 @@ void ULoginScreen_bps_C::OnSuccess_5A9461964BF624424ADD9ABE0A8F4295()
 
 void ULoginScreen_bps_C::OnFailure_5A9461964BF624424ADD9ABE0A8F4295()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_5A9461964BF624424ADD9ABE0A8F4295");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_5A9461964BF624424ADD9ABE0A8F4295", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1293,10 +1121,8 @@ void ULoginScreen_bps_C::OnFailure_5A9461964BF624424ADD9ABE0A8F4295()
 
 void ULoginScreen_bps_C::OnSuccess_41CF85F241E564841C7B69A04A8F1467()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_41CF85F241E564841C7B69A04A8F1467");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_41CF85F241E564841C7B69A04A8F1467", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1307,10 +1133,8 @@ void ULoginScreen_bps_C::OnSuccess_41CF85F241E564841C7B69A04A8F1467()
 
 void ULoginScreen_bps_C::OnFailure_41CF85F241E564841C7B69A04A8F1467()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_41CF85F241E564841C7B69A04A8F1467");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_41CF85F241E564841C7B69A04A8F1467", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1321,10 +1145,8 @@ void ULoginScreen_bps_C::OnFailure_41CF85F241E564841C7B69A04A8F1467()
 
 void ULoginScreen_bps_C::OnSuccess_FC0A422240A07777B5F5C6B919DBA2D1()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_FC0A422240A07777B5F5C6B919DBA2D1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_FC0A422240A07777B5F5C6B919DBA2D1", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1335,10 +1157,8 @@ void ULoginScreen_bps_C::OnSuccess_FC0A422240A07777B5F5C6B919DBA2D1()
 
 void ULoginScreen_bps_C::OnFailure_FC0A422240A07777B5F5C6B919DBA2D1()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_FC0A422240A07777B5F5C6B919DBA2D1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_FC0A422240A07777B5F5C6B919DBA2D1", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1353,10 +1173,8 @@ void ULoginScreen_bps_C::OnFailure_FC0A422240A07777B5F5C6B919DBA2D1()
 
 void ULoginScreen_bps_C::OnPinUpdated_D4730558494EA662CFCD0EBB87F076AE(const class FString& Pin, const class FString& VerificationUrl, class UPinLoginOperationController* Controller)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnPinUpdated_D4730558494EA662CFCD0EBB87F076AE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPinUpdated_D4730558494EA662CFCD0EBB87F076AE", FnName));
 
 	Params::LoginScreen_bps_C_OnPinUpdated_D4730558494EA662CFCD0EBB87F076AE Parms{};
 
@@ -1373,10 +1191,8 @@ void ULoginScreen_bps_C::OnPinUpdated_D4730558494EA662CFCD0EBB87F076AE(const cla
 
 void ULoginScreen_bps_C::OnSuccess_D4730558494EA662CFCD0EBB87F076AE()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_D4730558494EA662CFCD0EBB87F076AE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_D4730558494EA662CFCD0EBB87F076AE", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1387,10 +1203,8 @@ void ULoginScreen_bps_C::OnSuccess_D4730558494EA662CFCD0EBB87F076AE()
 
 void ULoginScreen_bps_C::OnFailure_D4730558494EA662CFCD0EBB87F076AE()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_D4730558494EA662CFCD0EBB87F076AE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_D4730558494EA662CFCD0EBB87F076AE", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1401,10 +1215,8 @@ void ULoginScreen_bps_C::OnFailure_D4730558494EA662CFCD0EBB87F076AE()
 
 void ULoginScreen_bps_C::OnSuccess_F676541846C3FAF908B4D39B18D8FA2B()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_F676541846C3FAF908B4D39B18D8FA2B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_F676541846C3FAF908B4D39B18D8FA2B", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1415,10 +1227,8 @@ void ULoginScreen_bps_C::OnSuccess_F676541846C3FAF908B4D39B18D8FA2B()
 
 void ULoginScreen_bps_C::OnFailure_F676541846C3FAF908B4D39B18D8FA2B()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_F676541846C3FAF908B4D39B18D8FA2B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_F676541846C3FAF908B4D39B18D8FA2B", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1433,10 +1243,8 @@ void ULoginScreen_bps_C::OnFailure_F676541846C3FAF908B4D39B18D8FA2B()
 
 void ULoginScreen_bps_C::OnPinUpdated_EB435135450A789A717265A429B7C3B2(const class FString& Pin, const class FString& VerificationUrl, class UPinLoginOperationController* Controller)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnPinUpdated_EB435135450A789A717265A429B7C3B2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPinUpdated_EB435135450A789A717265A429B7C3B2", FnName));
 
 	Params::LoginScreen_bps_C_OnPinUpdated_EB435135450A789A717265A429B7C3B2 Parms{};
 
@@ -1453,10 +1261,8 @@ void ULoginScreen_bps_C::OnPinUpdated_EB435135450A789A717265A429B7C3B2(const cla
 
 void ULoginScreen_bps_C::OnSuccess_EB435135450A789A717265A429B7C3B2()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_EB435135450A789A717265A429B7C3B2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_EB435135450A789A717265A429B7C3B2", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1467,10 +1273,8 @@ void ULoginScreen_bps_C::OnSuccess_EB435135450A789A717265A429B7C3B2()
 
 void ULoginScreen_bps_C::OnFailure_EB435135450A789A717265A429B7C3B2()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_EB435135450A789A717265A429B7C3B2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_EB435135450A789A717265A429B7C3B2", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1481,10 +1285,8 @@ void ULoginScreen_bps_C::OnFailure_EB435135450A789A717265A429B7C3B2()
 
 void ULoginScreen_bps_C::OnFailureDueToSystemUpdate_39158774453CE6743FE7798401073388()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailureDueToSystemUpdate_39158774453CE6743FE7798401073388");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailureDueToSystemUpdate_39158774453CE6743FE7798401073388", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1495,10 +1297,8 @@ void ULoginScreen_bps_C::OnFailureDueToSystemUpdate_39158774453CE6743FE779840107
 
 void ULoginScreen_bps_C::OnFailureDueToRequiredPatch_39158774453CE6743FE7798401073388()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailureDueToRequiredPatch_39158774453CE6743FE7798401073388");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailureDueToRequiredPatch_39158774453CE6743FE7798401073388", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1509,10 +1309,8 @@ void ULoginScreen_bps_C::OnFailureDueToRequiredPatch_39158774453CE6743FE77984010
 
 void ULoginScreen_bps_C::OnSuccess_39158774453CE6743FE7798401073388()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_39158774453CE6743FE7798401073388");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_39158774453CE6743FE7798401073388", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1523,10 +1321,8 @@ void ULoginScreen_bps_C::OnSuccess_39158774453CE6743FE7798401073388()
 
 void ULoginScreen_bps_C::OnFailure_39158774453CE6743FE7798401073388()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_39158774453CE6743FE7798401073388");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_39158774453CE6743FE7798401073388", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1541,10 +1337,8 @@ void ULoginScreen_bps_C::OnFailure_39158774453CE6743FE7798401073388()
 
 void ULoginScreen_bps_C::OnPinUpdated_2CD8E58F462B9C3A6B56D2AD0A0B2B65(const class FString& Pin, const class FString& VerificationUrl, class UPinLoginOperationController* Controller)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnPinUpdated_2CD8E58F462B9C3A6B56D2AD0A0B2B65");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPinUpdated_2CD8E58F462B9C3A6B56D2AD0A0B2B65", FnName));
 
 	Params::LoginScreen_bps_C_OnPinUpdated_2CD8E58F462B9C3A6B56D2AD0A0B2B65 Parms{};
 
@@ -1561,10 +1355,8 @@ void ULoginScreen_bps_C::OnPinUpdated_2CD8E58F462B9C3A6B56D2AD0A0B2B65(const cla
 
 void ULoginScreen_bps_C::OnSuccess_2CD8E58F462B9C3A6B56D2AD0A0B2B65()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_2CD8E58F462B9C3A6B56D2AD0A0B2B65");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_2CD8E58F462B9C3A6B56D2AD0A0B2B65", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1575,10 +1367,8 @@ void ULoginScreen_bps_C::OnSuccess_2CD8E58F462B9C3A6B56D2AD0A0B2B65()
 
 void ULoginScreen_bps_C::OnFailure_2CD8E58F462B9C3A6B56D2AD0A0B2B65()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_2CD8E58F462B9C3A6B56D2AD0A0B2B65");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_2CD8E58F462B9C3A6B56D2AD0A0B2B65", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1589,10 +1379,8 @@ void ULoginScreen_bps_C::OnFailure_2CD8E58F462B9C3A6B56D2AD0A0B2B65()
 
 void ULoginScreen_bps_C::OnPlatformAccountSwitched_38B7A5404D5671A5D6A4A38684FF47F0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnPlatformAccountSwitched_38B7A5404D5671A5D6A4A38684FF47F0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlatformAccountSwitched_38B7A5404D5671A5D6A4A38684FF47F0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1603,10 +1391,8 @@ void ULoginScreen_bps_C::OnPlatformAccountSwitched_38B7A5404D5671A5D6A4A38684FF4
 
 void ULoginScreen_bps_C::OnPlatformAccountLoggedOut_38B7A5404D5671A5D6A4A38684FF47F0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnPlatformAccountLoggedOut_38B7A5404D5671A5D6A4A38684FF47F0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlatformAccountLoggedOut_38B7A5404D5671A5D6A4A38684FF47F0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1617,10 +1403,8 @@ void ULoginScreen_bps_C::OnPlatformAccountLoggedOut_38B7A5404D5671A5D6A4A38684FF
 
 void ULoginScreen_bps_C::OnCanceled_38B7A5404D5671A5D6A4A38684FF47F0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnCanceled_38B7A5404D5671A5D6A4A38684FF47F0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCanceled_38B7A5404D5671A5D6A4A38684FF47F0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1631,10 +1415,8 @@ void ULoginScreen_bps_C::OnCanceled_38B7A5404D5671A5D6A4A38684FF47F0()
 
 void ULoginScreen_bps_C::OnFailure_38B7A5404D5671A5D6A4A38684FF47F0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_38B7A5404D5671A5D6A4A38684FF47F0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_38B7A5404D5671A5D6A4A38684FF47F0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1645,10 +1427,8 @@ void ULoginScreen_bps_C::OnFailure_38B7A5404D5671A5D6A4A38684FF47F0()
 
 void ULoginScreen_bps_C::OnNoLinkedAccount_33B1501B47A27FE842CB28B498FA6570()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnNoLinkedAccount_33B1501B47A27FE842CB28B498FA6570");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNoLinkedAccount_33B1501B47A27FE842CB28B498FA6570", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1659,10 +1439,8 @@ void ULoginScreen_bps_C::OnNoLinkedAccount_33B1501B47A27FE842CB28B498FA6570()
 
 void ULoginScreen_bps_C::OnSuccess_33B1501B47A27FE842CB28B498FA6570()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_33B1501B47A27FE842CB28B498FA6570");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_33B1501B47A27FE842CB28B498FA6570", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1673,10 +1451,8 @@ void ULoginScreen_bps_C::OnSuccess_33B1501B47A27FE842CB28B498FA6570()
 
 void ULoginScreen_bps_C::OnFailure_33B1501B47A27FE842CB28B498FA6570()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_33B1501B47A27FE842CB28B498FA6570");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_33B1501B47A27FE842CB28B498FA6570", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1687,10 +1463,8 @@ void ULoginScreen_bps_C::OnFailure_33B1501B47A27FE842CB28B498FA6570()
 
 void ULoginScreen_bps_C::OnSuccess_CE8691FE4C3043B55E08F39C57250D73()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_CE8691FE4C3043B55E08F39C57250D73");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_CE8691FE4C3043B55E08F39C57250D73", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1701,10 +1475,8 @@ void ULoginScreen_bps_C::OnSuccess_CE8691FE4C3043B55E08F39C57250D73()
 
 void ULoginScreen_bps_C::OnFailure_CE8691FE4C3043B55E08F39C57250D73()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_CE8691FE4C3043B55E08F39C57250D73");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_CE8691FE4C3043B55E08F39C57250D73", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1715,10 +1487,8 @@ void ULoginScreen_bps_C::OnFailure_CE8691FE4C3043B55E08F39C57250D73()
 
 void ULoginScreen_bps_C::OnSuccess_1BC0FF0447B1929662A6DCAFAD15729B()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_1BC0FF0447B1929662A6DCAFAD15729B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_1BC0FF0447B1929662A6DCAFAD15729B", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1729,10 +1499,8 @@ void ULoginScreen_bps_C::OnSuccess_1BC0FF0447B1929662A6DCAFAD15729B()
 
 void ULoginScreen_bps_C::OnFailure_1BC0FF0447B1929662A6DCAFAD15729B()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_1BC0FF0447B1929662A6DCAFAD15729B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_1BC0FF0447B1929662A6DCAFAD15729B", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1747,10 +1515,8 @@ void ULoginScreen_bps_C::OnFailure_1BC0FF0447B1929662A6DCAFAD15729B()
 
 void ULoginScreen_bps_C::OnPinUpdated_992E7F274CAB908291F45B9E9737BE13(const class FString& Pin, const class FString& VerificationUrl, class UPinLoginOperationController* Controller)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnPinUpdated_992E7F274CAB908291F45B9E9737BE13");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPinUpdated_992E7F274CAB908291F45B9E9737BE13", FnName));
 
 	Params::LoginScreen_bps_C_OnPinUpdated_992E7F274CAB908291F45B9E9737BE13 Parms{};
 
@@ -1767,10 +1533,8 @@ void ULoginScreen_bps_C::OnPinUpdated_992E7F274CAB908291F45B9E9737BE13(const cla
 
 void ULoginScreen_bps_C::OnSuccess_992E7F274CAB908291F45B9E9737BE13()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnSuccess_992E7F274CAB908291F45B9E9737BE13");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSuccess_992E7F274CAB908291F45B9E9737BE13", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1781,10 +1545,8 @@ void ULoginScreen_bps_C::OnSuccess_992E7F274CAB908291F45B9E9737BE13()
 
 void ULoginScreen_bps_C::OnFailure_992E7F274CAB908291F45B9E9737BE13()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFailure_992E7F274CAB908291F45B9E9737BE13");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFailure_992E7F274CAB908291F45B9E9737BE13", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1797,10 +1559,8 @@ void ULoginScreen_bps_C::OnFailure_992E7F274CAB908291F45B9E9737BE13()
 
 void ULoginScreen_bps_C::ShowLatentMessage(const class FText& MessageToDisplay)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "ShowLatentMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowLatentMessage", FnName));
 
 	Params::LoginScreen_bps_C_ShowLatentMessage Parms{};
 
@@ -1815,10 +1575,8 @@ void ULoginScreen_bps_C::ShowLatentMessage(const class FText& MessageToDisplay)
 
 void ULoginScreen_bps_C::HideLatentMessage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "HideLatentMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideLatentMessage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1832,10 +1590,8 @@ void ULoginScreen_bps_C::HideLatentMessage()
 
 void ULoginScreen_bps_C::Create_Error_Popup(const class FText& Message, class Upopup_bpw_C** Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Create Error Popup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Create Error Popup", FnName));
 
 	Params::LoginScreen_bps_C_Create_Error_Popup Parms{};
 
@@ -1857,10 +1613,8 @@ void ULoginScreen_bps_C::Create_Error_Popup(const class FText& Message, class Up
 
 struct FEventReply ULoginScreen_bps_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::LoginScreen_bps_C_OnKeyDown Parms{};
 
@@ -1880,10 +1634,8 @@ struct FEventReply ULoginScreen_bps_C::OnKeyDown(const struct FGeometry& MyGeome
 
 class UWidget* ULoginScreen_bps_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::LoginScreen_bps_C_GetDefaultFocusedWidget Parms{};
 
@@ -1901,10 +1653,8 @@ class UWidget* ULoginScreen_bps_C::GetDefaultFocusedWidget()
 
 void ULoginScreen_bps_C::Try_Transition_to_State(EEpicLoginMenuState State, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Try Transition to State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Try Transition to State", FnName));
 
 	Params::LoginScreen_bps_C_Try_Transition_to_State Parms{};
 
@@ -1924,10 +1674,8 @@ void ULoginScreen_bps_C::Try_Transition_to_State(EEpicLoginMenuState State, bool
 
 void ULoginScreen_bps_C::OnEnteredState(EEpicLoginMenuState State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredState", FnName));
 
 	Params::LoginScreen_bps_C_OnEnteredState Parms{};
 
@@ -1944,10 +1692,8 @@ void ULoginScreen_bps_C::OnEnteredState(EEpicLoginMenuState State)
 
 void ULoginScreen_bps_C::OnExitedState(EEpicLoginMenuState State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedState", FnName));
 
 	Params::LoginScreen_bps_C_OnExitedState Parms{};
 
@@ -1962,10 +1708,8 @@ void ULoginScreen_bps_C::OnExitedState(EEpicLoginMenuState State)
 
 void ULoginScreen_bps_C::OnEnteredPressToStartState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredPressToStartState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredPressToStartState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1976,10 +1720,8 @@ void ULoginScreen_bps_C::OnEnteredPressToStartState()
 
 void ULoginScreen_bps_C::OnEnteredAttemptingAutoLoginState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredAttemptingAutoLoginState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredAttemptingAutoLoginState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1990,10 +1732,8 @@ void ULoginScreen_bps_C::OnEnteredAttemptingAutoLoginState()
 
 void ULoginScreen_bps_C::OnEnteredEndUserLicenseAgreementState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredEndUserLicenseAgreementState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredEndUserLicenseAgreementState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2004,10 +1744,8 @@ void ULoginScreen_bps_C::OnEnteredEndUserLicenseAgreementState()
 
 void ULoginScreen_bps_C::OnEnteredPlayScreenState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredPlayScreenState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredPlayScreenState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2018,10 +1756,8 @@ void ULoginScreen_bps_C::OnEnteredPlayScreenState()
 
 void ULoginScreen_bps_C::OnExitedPressToStartState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedPressToStartState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedPressToStartState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2032,10 +1768,8 @@ void ULoginScreen_bps_C::OnExitedPressToStartState()
 
 void ULoginScreen_bps_C::OnExitedAttemptingAutoLoginState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedAttemptingAutoLoginState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedAttemptingAutoLoginState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2046,10 +1780,8 @@ void ULoginScreen_bps_C::OnExitedAttemptingAutoLoginState()
 
 void ULoginScreen_bps_C::OnExitedEndUserLicenseAgreementState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedEndUserLicenseAgreementState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedEndUserLicenseAgreementState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2060,10 +1792,8 @@ void ULoginScreen_bps_C::OnExitedEndUserLicenseAgreementState()
 
 void ULoginScreen_bps_C::OnExitedPlayScreenState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedPlayScreenState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedPlayScreenState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2076,10 +1806,8 @@ void ULoginScreen_bps_C::OnExitedPlayScreenState()
 
 void ULoginScreen_bps_C::OnPressToStartDismissed(int32 UserIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnPressToStartDismissed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPressToStartDismissed", FnName));
 
 	Params::LoginScreen_bps_C_OnPressToStartDismissed Parms{};
 
@@ -2094,10 +1822,8 @@ void ULoginScreen_bps_C::OnPressToStartDismissed(int32 UserIndex)
 
 void ULoginScreen_bps_C::OnEndUserLicenseAgreementAccepted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEndUserLicenseAgreementAccepted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEndUserLicenseAgreementAccepted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2108,10 +1834,8 @@ void ULoginScreen_bps_C::OnEndUserLicenseAgreementAccepted()
 
 void ULoginScreen_bps_C::OnEndUserLicenseAgreementDeclined()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEndUserLicenseAgreementDeclined");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEndUserLicenseAgreementDeclined", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2129,10 +1853,8 @@ void ULoginScreen_bps_C::OnEndUserLicenseAgreementDeclined()
 
 void ULoginScreen_bps_C::OnLoginQueueStatusUpdated(bool bIsInQueue, bool bCanLogin, const class FString& ErrorCode, const class FString& ErrorTitle, const class FString& Message, const class FText& ErrorText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnLoginQueueStatusUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoginQueueStatusUpdated", FnName));
 
 	Params::LoginScreen_bps_C_OnLoginQueueStatusUpdated Parms{};
 
@@ -2152,10 +1874,8 @@ void ULoginScreen_bps_C::OnLoginQueueStatusUpdated(bool bIsInQueue, bool bCanLog
 
 void ULoginScreen_bps_C::OnLoginQueueDismissed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnLoginQueueDismissed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoginQueueDismissed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2166,10 +1886,8 @@ void ULoginScreen_bps_C::OnLoginQueueDismissed()
 
 void ULoginScreen_bps_C::OnEnteredLoginQueueState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredLoginQueueState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredLoginQueueState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2180,10 +1898,8 @@ void ULoginScreen_bps_C::OnEnteredLoginQueueState()
 
 void ULoginScreen_bps_C::OnExitedLoginQueueState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedLoginQueueState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedLoginQueueState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2194,10 +1910,8 @@ void ULoginScreen_bps_C::OnExitedLoginQueueState()
 
 void ULoginScreen_bps_C::BeginDauntlessLogin()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BeginDauntlessLogin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginDauntlessLogin", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2208,10 +1922,8 @@ void ULoginScreen_bps_C::BeginDauntlessLogin()
 
 void ULoginScreen_bps_C::RefreshLoggedInAccountsOverlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "RefreshLoggedInAccountsOverlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshLoggedInAccountsOverlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2226,10 +1938,8 @@ void ULoginScreen_bps_C::RefreshLoggedInAccountsOverlay()
 
 struct FEventReply ULoginScreen_bps_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::LoginScreen_bps_C_OnFocusReceived Parms{};
 
@@ -2250,10 +1960,8 @@ struct FEventReply ULoginScreen_bps_C::OnFocusReceived(const struct FGeometry& M
 
 void ULoginScreen_bps_C::SetDescendantFocusForState(EEpicLoginMenuState State, bool* bWasFocusSet)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "SetDescendantFocusForState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDescendantFocusForState", FnName));
 
 	Params::LoginScreen_bps_C_SetDescendantFocusForState Parms{};
 
@@ -2273,10 +1981,8 @@ void ULoginScreen_bps_C::SetDescendantFocusForState(EEpicLoginMenuState State, b
 
 void ULoginScreen_bps_C::GetPlatformSwitchProfileKey(struct FKey* Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "GetPlatformSwitchProfileKey");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlatformSwitchProfileKey", FnName));
 
 	Params::LoginScreen_bps_C_GetPlatformSwitchProfileKey Parms{};
 
@@ -2294,10 +2000,8 @@ void ULoginScreen_bps_C::GetPlatformSwitchProfileKey(struct FKey* Key)
 
 void ULoginScreen_bps_C::OnLoginQueueDismissRequested(int32 UserIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnLoginQueueDismissRequested");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoginQueueDismissRequested", FnName));
 
 	Params::LoginScreen_bps_C_OnLoginQueueDismissRequested Parms{};
 
@@ -2314,10 +2018,8 @@ void ULoginScreen_bps_C::OnLoginQueueDismissRequested(int32 UserIndex)
 
 void ULoginScreen_bps_C::IsLoggedIntoPlatform(bool* bIsLoggedIn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "IsLoggedIntoPlatform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLoggedIntoPlatform", FnName));
 
 	Params::LoginScreen_bps_C_IsLoggedIntoPlatform Parms{};
 
@@ -2335,10 +2037,8 @@ void ULoginScreen_bps_C::IsLoggedIntoPlatform(bool* bIsLoggedIn)
 
 void ULoginScreen_bps_C::IsLoggedIntoEpic(bool* bIsLoggedIn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "IsLoggedIntoEpic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLoggedIntoEpic", FnName));
 
 	Params::LoginScreen_bps_C_IsLoggedIntoEpic Parms{};
 
@@ -2356,10 +2056,8 @@ void ULoginScreen_bps_C::IsLoggedIntoEpic(bool* bIsLoggedIn)
 
 void ULoginScreen_bps_C::IsLoggedIntoPhoenix(bool* bIsLoggedIn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "IsLoggedIntoPhoenix");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLoggedIntoPhoenix", FnName));
 
 	Params::LoginScreen_bps_C_IsLoggedIntoPhoenix Parms{};
 
@@ -2375,10 +2073,8 @@ void ULoginScreen_bps_C::IsLoggedIntoPhoenix(bool* bIsLoggedIn)
 
 void ULoginScreen_bps_C::OnEnteredDisconnectErrorState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredDisconnectErrorState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredDisconnectErrorState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2389,10 +2085,8 @@ void ULoginScreen_bps_C::OnEnteredDisconnectErrorState()
 
 void ULoginScreen_bps_C::OnExitedDisconnectErrorState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedDisconnectErrorState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedDisconnectErrorState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2403,10 +2097,8 @@ void ULoginScreen_bps_C::OnExitedDisconnectErrorState()
 
 void ULoginScreen_bps_C::TransitionToInitialLoginMenuState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "TransitionToInitialLoginMenuState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TransitionToInitialLoginMenuState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2417,10 +2109,8 @@ void ULoginScreen_bps_C::TransitionToInitialLoginMenuState()
 
 void ULoginScreen_bps_C::OnDisconnectErrorPopupClosed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnDisconnectErrorPopupClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDisconnectErrorPopupClosed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2431,10 +2121,8 @@ void ULoginScreen_bps_C::OnDisconnectErrorPopupClosed()
 
 void ULoginScreen_bps_C::OnEnteredCannotPlayOnlineState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredCannotPlayOnlineState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredCannotPlayOnlineState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2445,10 +2133,8 @@ void ULoginScreen_bps_C::OnEnteredCannotPlayOnlineState()
 
 void ULoginScreen_bps_C::OnExitedCannotPlayOnlineState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedCannotPlayOnlineState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedCannotPlayOnlineState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2461,10 +2147,8 @@ void ULoginScreen_bps_C::OnExitedCannotPlayOnlineState()
 
 void ULoginScreen_bps_C::OnCannotPlayOnlineDismissRequested(int32 UserIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnCannotPlayOnlineDismissRequested");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCannotPlayOnlineDismissRequested", FnName));
 
 	Params::LoginScreen_bps_C_OnCannotPlayOnlineDismissRequested Parms{};
 
@@ -2479,10 +2163,8 @@ void ULoginScreen_bps_C::OnCannotPlayOnlineDismissRequested(int32 UserIndex)
 
 void ULoginScreen_bps_C::OnCannotPlayOnlineDismissed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnCannotPlayOnlineDismissed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCannotPlayOnlineDismissed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2495,10 +2177,8 @@ void ULoginScreen_bps_C::OnCannotPlayOnlineDismissed()
 
 void ULoginScreen_bps_C::Internal_SetAcountSwitchingPolicy(EAccountSwitchingPolicy Policy)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Internal_SetAcountSwitchingPolicy");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_SetAcountSwitchingPolicy", FnName));
 
 	Params::LoginScreen_bps_C_Internal_SetAcountSwitchingPolicy Parms{};
 
@@ -2513,10 +2193,8 @@ void ULoginScreen_bps_C::Internal_SetAcountSwitchingPolicy(EAccountSwitchingPoli
 
 void ULoginScreen_bps_C::OnLocalPlayerSwitchedAccounts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnLocalPlayerSwitchedAccounts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLocalPlayerSwitchedAccounts", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2529,10 +2207,8 @@ void ULoginScreen_bps_C::OnLocalPlayerSwitchedAccounts()
 
 void ULoginScreen_bps_C::OnDisconnectErrorPopupClosedByUser(int32 UserIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnDisconnectErrorPopupClosedByUser");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDisconnectErrorPopupClosedByUser", FnName));
 
 	Params::LoginScreen_bps_C_OnDisconnectErrorPopupClosedByUser Parms{};
 
@@ -2549,10 +2225,8 @@ void ULoginScreen_bps_C::OnDisconnectErrorPopupClosedByUser(int32 UserIndex)
 
 void ULoginScreen_bps_C::TryTransitionToPreviousState(bool* bSuccess)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "TryTransitionToPreviousState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryTransitionToPreviousState", FnName));
 
 	Params::LoginScreen_bps_C_TryTransitionToPreviousState Parms{};
 
@@ -2568,10 +2242,8 @@ void ULoginScreen_bps_C::TryTransitionToPreviousState(bool* bSuccess)
 
 void ULoginScreen_bps_C::OnEnteredLinkEpicToPlatformDialogState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredLinkEpicToPlatformDialogState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredLinkEpicToPlatformDialogState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2582,10 +2254,8 @@ void ULoginScreen_bps_C::OnEnteredLinkEpicToPlatformDialogState()
 
 void ULoginScreen_bps_C::OnEnteredLinkEpicToPlatformPinState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredLinkEpicToPlatformPinState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredLinkEpicToPlatformPinState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2596,10 +2266,8 @@ void ULoginScreen_bps_C::OnEnteredLinkEpicToPlatformPinState()
 
 void ULoginScreen_bps_C::OnEnteredLinkDauntlessToEpicDialogState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredLinkDauntlessToEpicDialogState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredLinkDauntlessToEpicDialogState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2610,10 +2278,8 @@ void ULoginScreen_bps_C::OnEnteredLinkDauntlessToEpicDialogState()
 
 void ULoginScreen_bps_C::OnEnteredLinkDauntlessToEpicPinState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredLinkDauntlessToEpicPinState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredLinkDauntlessToEpicPinState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2624,10 +2290,8 @@ void ULoginScreen_bps_C::OnEnteredLinkDauntlessToEpicPinState()
 
 void ULoginScreen_bps_C::OnExitedLinkEpicToPlatformDialogState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedLinkEpicToPlatformDialogState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedLinkEpicToPlatformDialogState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2638,10 +2302,8 @@ void ULoginScreen_bps_C::OnExitedLinkEpicToPlatformDialogState()
 
 void ULoginScreen_bps_C::OnExitedLinkEpicToPlatformPinState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedLinkEpicToPlatformPinState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedLinkEpicToPlatformPinState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2652,10 +2314,8 @@ void ULoginScreen_bps_C::OnExitedLinkEpicToPlatformPinState()
 
 void ULoginScreen_bps_C::OnExitedLinkDauntlessToEpicDialogState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedLinkDauntlessToEpicDialogState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedLinkDauntlessToEpicDialogState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2666,10 +2326,8 @@ void ULoginScreen_bps_C::OnExitedLinkDauntlessToEpicDialogState()
 
 void ULoginScreen_bps_C::OnExitedLinkDauntlessToEpicPinState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedLinkDauntlessToEpicPinState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedLinkDauntlessToEpicPinState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2683,10 +2341,8 @@ void ULoginScreen_bps_C::OnExitedLinkDauntlessToEpicPinState()
 
 void ULoginScreen_bps_C::UpdatePinLoginGroupText(const class FString& PinCode, const class FString& VerificationUrl)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "UpdatePinLoginGroupText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePinLoginGroupText", FnName));
 
 	Params::LoginScreen_bps_C_UpdatePinLoginGroupText Parms{};
 
@@ -2704,10 +2360,8 @@ void ULoginScreen_bps_C::UpdatePinLoginGroupText(const class FString& PinCode, c
 
 void ULoginScreen_bps_C::IsBot(bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "IsBot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsBot", FnName));
 
 	Params::LoginScreen_bps_C_IsBot Parms{};
 
@@ -2723,10 +2377,8 @@ void ULoginScreen_bps_C::IsBot(bool* Result)
 
 void ULoginScreen_bps_C::OnEnteredLinkEpicToPlatformCredsState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredLinkEpicToPlatformCredsState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredLinkEpicToPlatformCredsState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2737,10 +2389,8 @@ void ULoginScreen_bps_C::OnEnteredLinkEpicToPlatformCredsState()
 
 void ULoginScreen_bps_C::OnExitedLinkEpicToPlatformCredsState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedLinkEpicToPlatformCredsState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedLinkEpicToPlatformCredsState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2751,10 +2401,8 @@ void ULoginScreen_bps_C::OnExitedLinkEpicToPlatformCredsState()
 
 void ULoginScreen_bps_C::OnGenerateNewPinCodeAvailable()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnGenerateNewPinCodeAvailable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGenerateNewPinCodeAvailable", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2767,10 +2415,8 @@ void ULoginScreen_bps_C::OnGenerateNewPinCodeAvailable()
 
 void ULoginScreen_bps_C::TriggerDisconnectError(const class FText& ErrorMessage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "TriggerDisconnectError");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerDisconnectError", FnName));
 
 	Params::LoginScreen_bps_C_TriggerDisconnectError Parms{};
 
@@ -2787,10 +2433,8 @@ void ULoginScreen_bps_C::TriggerDisconnectError(const class FText& ErrorMessage)
 
 void ULoginScreen_bps_C::ShouldSkipPlay(bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "ShouldSkipPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldSkipPlay", FnName));
 
 	Params::LoginScreen_bps_C_ShouldSkipPlay Parms{};
 
@@ -2809,10 +2453,8 @@ void ULoginScreen_bps_C::ShouldSkipPlay(bool* Result)
 
 void ULoginScreen_bps_C::GetLoginOperationFailureMessage(const class FText& DefaultMessage, class FText* Message)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "GetLoginOperationFailureMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLoginOperationFailureMessage", FnName));
 
 	Params::LoginScreen_bps_C_GetLoginOperationFailureMessage Parms{};
 
@@ -2830,10 +2472,8 @@ void ULoginScreen_bps_C::GetLoginOperationFailureMessage(const class FText& Defa
 
 void ULoginScreen_bps_C::OnEnteredConfirmCrossplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredConfirmCrossplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredConfirmCrossplay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2844,10 +2484,8 @@ void ULoginScreen_bps_C::OnEnteredConfirmCrossplay()
 
 void ULoginScreen_bps_C::OnExitConfirmedCrossplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitConfirmedCrossplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitConfirmedCrossplay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2858,10 +2496,8 @@ void ULoginScreen_bps_C::OnExitConfirmedCrossplay()
 
 void ULoginScreen_bps_C::BeginCrossplaySettingConfirmed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "BeginCrossplaySettingConfirmed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginCrossplaySettingConfirmed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2872,10 +2508,8 @@ void ULoginScreen_bps_C::BeginCrossplaySettingConfirmed()
 
 void ULoginScreen_bps_C::OnCrossplayConfirm()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnCrossplayConfirm");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCrossplayConfirm", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2886,10 +2520,8 @@ void ULoginScreen_bps_C::OnCrossplayConfirm()
 
 void ULoginScreen_bps_C::OnCrossplayDeny()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnCrossplayDeny");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCrossplayDeny", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2902,10 +2534,8 @@ void ULoginScreen_bps_C::OnCrossplayDeny()
 
 void ULoginScreen_bps_C::IsEstablishedLocalPlayer(bool* bIsEstablishedLocalPlayer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "IsEstablishedLocalPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsEstablishedLocalPlayer", FnName));
 
 	Params::LoginScreen_bps_C_IsEstablishedLocalPlayer Parms{};
 
@@ -2921,10 +2551,8 @@ void ULoginScreen_bps_C::IsEstablishedLocalPlayer(bool* bIsEstablishedLocalPlaye
 
 void ULoginScreen_bps_C::OnPlayScreenPollTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnPlayScreenPollTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayScreenPollTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2938,10 +2566,8 @@ void ULoginScreen_bps_C::OnPlayScreenPollTimer()
 
 void ULoginScreen_bps_C::ShowDisclaimer(const class FText& Top, const class FText& Bottom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "ShowDisclaimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowDisclaimer", FnName));
 
 	Params::LoginScreen_bps_C_ShowDisclaimer Parms{};
 
@@ -2957,10 +2583,8 @@ void ULoginScreen_bps_C::ShowDisclaimer(const class FText& Top, const class FTex
 
 void ULoginScreen_bps_C::HideDisclaimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "HideDisclaimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideDisclaimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -2974,10 +2598,8 @@ void ULoginScreen_bps_C::HideDisclaimer()
 
 void ULoginScreen_bps_C::GetLinkEpicToPlatformDisclaimer(class FText* Top, class FText* Bottom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "GetLinkEpicToPlatformDisclaimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLinkEpicToPlatformDisclaimer", FnName));
 
 	Params::LoginScreen_bps_C_GetLinkEpicToPlatformDisclaimer Parms{};
 
@@ -2999,10 +2621,8 @@ void ULoginScreen_bps_C::GetLinkEpicToPlatformDisclaimer(class FText* Top, class
 
 void ULoginScreen_bps_C::GetLinkDauntlessToEpicDisclaimer(class FText* Top, class FText* Bottom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "GetLinkDauntlessToEpicDisclaimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLinkDauntlessToEpicDisclaimer", FnName));
 
 	Params::LoginScreen_bps_C_GetLinkDauntlessToEpicDisclaimer Parms{};
 
@@ -3024,10 +2644,8 @@ void ULoginScreen_bps_C::GetLinkDauntlessToEpicDisclaimer(class FText* Top, clas
 
 void ULoginScreen_bps_C::GetCreateHeadlessEpicDisclaimer(class FText* Top, class FText* Bottom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "GetCreateHeadlessEpicDisclaimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCreateHeadlessEpicDisclaimer", FnName));
 
 	Params::LoginScreen_bps_C_GetCreateHeadlessEpicDisclaimer Parms{};
 
@@ -3049,10 +2667,8 @@ void ULoginScreen_bps_C::GetCreateHeadlessEpicDisclaimer(class FText* Top, class
 
 void ULoginScreen_bps_C::GetCreateNewDauntlessDisclaimer(class FText* Top, class FText* Bottom)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "GetCreateNewDauntlessDisclaimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCreateNewDauntlessDisclaimer", FnName));
 
 	Params::LoginScreen_bps_C_GetCreateNewDauntlessDisclaimer Parms{};
 
@@ -3071,10 +2687,8 @@ void ULoginScreen_bps_C::GetCreateNewDauntlessDisclaimer(class FText* Top, class
 
 void ULoginScreen_bps_C::OnEnteredLinkEpicToPlatformDisplayNameState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnteredLinkEpicToPlatformDisplayNameState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredLinkEpicToPlatformDisplayNameState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3085,10 +2699,8 @@ void ULoginScreen_bps_C::OnEnteredLinkEpicToPlatformDisplayNameState()
 
 void ULoginScreen_bps_C::OnExitedLinkEpicToPlatformDisplayNameState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitedLinkEpicToPlatformDisplayNameState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitedLinkEpicToPlatformDisplayNameState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3099,10 +2711,8 @@ void ULoginScreen_bps_C::OnExitedLinkEpicToPlatformDisplayNameState()
 
 void ULoginScreen_bps_C::OpenCharacterCreator()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OpenCharacterCreator");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenCharacterCreator", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3116,10 +2726,8 @@ void ULoginScreen_bps_C::OpenCharacterCreator()
 
 void ULoginScreen_bps_C::Create_Error_Popup_With_Quit(const class FText& Message, class Upopup_login_error_quit_bpw_C** Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "Create Error Popup With Quit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Create Error Popup With Quit", FnName));
 
 	Params::LoginScreen_bps_C_Create_Error_Popup_With_Quit Parms{};
 
@@ -3139,10 +2747,8 @@ void ULoginScreen_bps_C::Create_Error_Popup_With_Quit(const class FText& Message
 
 void ULoginScreen_bps_C::IsFTUEBot(bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "IsFTUEBot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsFTUEBot", FnName));
 
 	Params::LoginScreen_bps_C_IsFTUEBot Parms{};
 
@@ -3158,10 +2764,8 @@ void ULoginScreen_bps_C::IsFTUEBot(bool* Result)
 
 void ULoginScreen_bps_C::OnEnterDataMigration()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnterDataMigration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnterDataMigration", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3172,10 +2776,8 @@ void ULoginScreen_bps_C::OnEnterDataMigration()
 
 void ULoginScreen_bps_C::OnExitDataMigration()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitDataMigration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitDataMigration", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3186,10 +2788,8 @@ void ULoginScreen_bps_C::OnExitDataMigration()
 
 void ULoginScreen_bps_C::OnEnterDataMigrationErrorState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnEnterDataMigrationErrorState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnterDataMigrationErrorState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3200,10 +2800,8 @@ void ULoginScreen_bps_C::OnEnterDataMigrationErrorState()
 
 void ULoginScreen_bps_C::OnExitDataMigrationErrorState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExitDataMigrationErrorState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitDataMigrationErrorState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -3216,10 +2814,8 @@ void ULoginScreen_bps_C::OnExitDataMigrationErrorState()
 
 bool ULoginScreen_bps_C::IsBotThatSkipsTutorial()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "IsBotThatSkipsTutorial");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsBotThatSkipsTutorial", FnName));
 
 	Params::LoginScreen_bps_C_IsBotThatSkipsTutorial Parms{};
 
@@ -3234,10 +2830,8 @@ bool ULoginScreen_bps_C::IsBotThatSkipsTutorial()
 
 void ULoginScreen_bps_C::OnExperimentalRealmErrorClosed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LoginScreen_bps_C", "OnExperimentalRealmErrorClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExperimentalRealmErrorClosed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

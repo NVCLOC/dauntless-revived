@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uarena_modifier_bpw_C::ExecuteUbergraph_arena_modifier_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_modifier_bpw_C", "ExecuteUbergraph_arena_modifier_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "arena_modifier_bpw_C", "ExecuteUbergraph_arena_modifier_bpw", FuncInfo);
 
 	Params::arena_modifier_bpw_C_ExecuteUbergraph_arena_modifier_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uarena_modifier_bpw_C::ExecuteUbergraph_arena_modifier_bpw(int32 EntryPoint
 
 void Uarena_modifier_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_modifier_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uarena_modifier_bpw_C::Construct()
 
 void Uarena_modifier_bpw_C::OnLoaded_3759A91F46D511C0FA356B8736CB3EEB(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_modifier_bpw_C", "OnLoaded_3759A91F46D511C0FA356B8736CB3EEB");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_3759A91F46D511C0FA356B8736CB3EEB", FnName));
 
 	Params::arena_modifier_bpw_C_OnLoaded_3759A91F46D511C0FA356B8736CB3EEB Parms{};
 

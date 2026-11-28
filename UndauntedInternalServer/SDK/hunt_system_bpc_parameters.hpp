@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "min_and_max_rewards_structs.hpp"
 #include "Archon_structs.hpp"
 #include "behemoth_metadata_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "min_and_max_rewards_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -25,10 +25,10 @@ struct hunt_system_bpc_C_GetPossibleHuntRewards final
 {
 public:
 	class FName                                   PlayerHuntId_0;                                    // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FGameplayReward>                PossibleRewards;                                   // 0x0008(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct FGameplayReward>                PossibleRewards;                                   // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor)
 	bool                                          ReturnValue;                                       // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FGameplayReward>                Rewards;                                           // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FGameplayReward>                Rewards;                                           // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_34[0x4];                                       // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0038(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -41,14 +41,14 @@ public:
 	int32                                         Temp_int_Loop_Counter_Variable_2;                  // 0x0060(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_2;                 // 0x0064(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<class FName, struct Fmin_and_max_rewards> CallFunc_GetPossibleRewardsForPlayerHunt_SuccessItemReward; // 0x0070(0x0050)()
-	TMap<class FName, struct Fmin_and_max_rewards> CallFunc_GetPossibleRewardsForPlayerHunt_SuccessProgressReward; // 0x00C0(0x0050)()
+	TMap<class FName, struct Fmin_and_max_rewards> CallFunc_GetPossibleRewardsForPlayerHunt_SuccessItemReward; // 0x0070(0x0050)(ZeroConstructor)
+	TMap<class FName, struct Fmin_and_max_rewards> CallFunc_GetPossibleRewardsForPlayerHunt_SuccessProgressReward; // 0x00C0(0x0050)(ZeroConstructor)
 	class FName                                   CallFunc_GetPossibleRewardsForPlayerHunt_FirstCompletionItemReward; // 0x0110(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FProgressTrackEvent>            CallFunc_GetPossibleRewardsForPlayerHunt_FirstCompletionSuccessProgress; // 0x0118(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FProgressTrackEvent>            CallFunc_GetPossibleRewardsForPlayerHunt_FirstCompletionSuccessProgress; // 0x0118(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_GetPossibleRewardsForPlayerHunt_HasHuntPassReward; // 0x0128(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_129[0x7];                                      // 0x0129(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGameplayReward                        CallFunc_GetPossibleRewardsForPlayerHunt_HuntPassReward; // 0x0130(0x00B8)()
-	TArray<class FName>                           CallFunc_Map_Keys_Keys;                            // 0x01E8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_Map_Keys_Keys;                            // 0x01E8(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x01F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x01FC(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0204(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -76,7 +76,7 @@ public:
 	struct FGameplayReward                        CallFunc_MakeGrantItemRewardData_ReturnValue_1;    // 0x0498(0x00B8)()
 	int32                                         CallFunc_Array_Add_ReturnValue_4;                  // 0x0550(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_554[0x4];                                      // 0x0554(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_Map_Keys_Keys_1;                          // 0x0558(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_Map_Keys_Keys_1;                          // 0x0558(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x0568(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item_2;                         // 0x056C(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_2;                // 0x0574(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -99,15 +99,15 @@ DUMPER7_ASSERTS_hunt_system_bpc_C_GetPossibleHuntRewards;
 struct hunt_system_bpc_C_GetBehemothTagMap final
 {
 public:
-	TMap<class FName, struct FGameplayTagContainer> BehemothTagMap;                                  // 0x0000(0x0050)(Parm, OutParm)
+	TMap<class FName, struct FGameplayTagContainer> BehemothTagMap;                                  // 0x0000(0x0050)(Parm, OutParm, ZeroConstructor)
 	bool                                          ReturnValue;                                       // 0x0050(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class FName, struct FGameplayTagContainer> BehemothTags;                                    // 0x0058(0x0050)(Edit, BlueprintVisible)
+	TMap<class FName, struct FGameplayTagContainer> BehemothTags;                                    // 0x0058(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x00AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_B4[0x4];                                       // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x00B8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x00B8(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x00CC(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x00D4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -122,15 +122,15 @@ DUMPER7_ASSERTS_hunt_system_bpc_C_GetBehemothTagMap;
 struct hunt_system_bpc_C_GetBehemothMetadata final
 {
 public:
-	TMap<class FName, struct FBehemothViewInfo>   BehemothMetadataMap;                               // 0x0000(0x0050)(Parm, OutParm)
+	TMap<class FName, struct FBehemothViewInfo>   BehemothMetadataMap;                               // 0x0000(0x0050)(Parm, OutParm, ZeroConstructor)
 	bool                                          ReturnValue;                                       // 0x0050(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class FName, struct FBehemothViewInfo>   BehemothMetadata;                                  // 0x0058(0x0050)(Edit, BlueprintVisible)
+	TMap<class FName, struct FBehemothViewInfo>   BehemothMetadata;                                  // 0x0058(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x00AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_B4[0x4];                                       // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x00B8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x00B8(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x00CC(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x00D4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

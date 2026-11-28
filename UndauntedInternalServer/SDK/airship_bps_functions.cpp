@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uairship_bps_C::ExecuteUbergraph_airship_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "ExecuteUbergraph_airship_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "airship_bps_C", "ExecuteUbergraph_airship_bps", FuncInfo);
 
 	Params::airship_bps_C_ExecuteUbergraph_airship_bps Parms{};
 
@@ -41,10 +39,8 @@ void Uairship_bps_C::ExecuteUbergraph_airship_bps(int32 EntryPoint)
 
 void Uairship_bps_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uairship_bps_C::OnScreenHideBeginEvent()
 
 void Uairship_bps_C::AutoReadyUp()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "AutoReadyUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AutoReadyUp", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uairship_bps_C::AutoReadyUp()
 
 void Uairship_bps_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Uairship_bps_C::Construct()
 
 void Uairship_bps_C::OnClosed(bool bCinematicShutdown)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "OnClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnClosed", FnName));
 
 	Params::airship_bps_C_OnClosed Parms{};
 
@@ -103,10 +93,8 @@ void Uairship_bps_C::OnClosed(bool bCinematicShutdown)
 
 void Uairship_bps_C::CustomEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "CustomEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Uairship_bps_C::CustomEvent()
 
 void Uairship_bps_C::AllowGameStateToClose()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "AllowGameStateToClose");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllowGameStateToClose", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +117,8 @@ void Uairship_bps_C::AllowGameStateToClose()
 
 void Uairship_bps_C::CloseViaCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "CloseViaCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseViaCinematic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -147,10 +131,8 @@ void Uairship_bps_C::CloseViaCinematic()
 
 void Uairship_bps_C::AllowCinematicToClose(class Udynamic_cinematic_component_bp_C* Cinematic)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "AllowCinematicToClose");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllowCinematicToClose", FnName));
 
 	Params::airship_bps_C_AllowCinematicToClose Parms{};
 
@@ -165,10 +147,8 @@ void Uairship_bps_C::AllowCinematicToClose(class Udynamic_cinematic_component_bp
 
 void Uairship_bps_C::CloseViaLobby()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "CloseViaLobby");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseViaLobby", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -179,10 +159,8 @@ void Uairship_bps_C::CloseViaLobby()
 
 void Uairship_bps_C::OnFadeToBlackFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "OnFadeToBlackFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFadeToBlackFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -193,10 +171,8 @@ void Uairship_bps_C::OnFadeToBlackFinished()
 
 void Uairship_bps_C::ShutdownAllUIScreens()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "ShutdownAllUIScreens");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShutdownAllUIScreens", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -207,10 +183,8 @@ void Uairship_bps_C::ShutdownAllUIScreens()
 
 void Uairship_bps_C::OnIslandCountdownStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "OnIslandCountdownStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnIslandCountdownStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -221,10 +195,8 @@ void Uairship_bps_C::OnIslandCountdownStarted()
 
 void Uairship_bps_C::OnFadeoutStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "OnFadeoutStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFadeoutStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -235,10 +207,8 @@ void Uairship_bps_C::OnFadeoutStarted()
 
 void Uairship_bps_C::ReadyButtonUpdated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "ReadyButtonUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReadyButtonUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -249,10 +219,8 @@ void Uairship_bps_C::ReadyButtonUpdated()
 
 void Uairship_bps_C::OnLoadoutOpened()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "OnLoadoutOpened");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoadoutOpened", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -263,10 +231,8 @@ void Uairship_bps_C::OnLoadoutOpened()
 
 void Uairship_bps_C::RefreshButtonLegend()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "RefreshButtonLegend");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshButtonLegend", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -277,10 +243,8 @@ void Uairship_bps_C::RefreshButtonLegend()
 
 void Uairship_bps_C::OnAquireTopOfFocusStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "OnAquireTopOfFocusStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAquireTopOfFocusStack", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -291,10 +255,8 @@ void Uairship_bps_C::OnAquireTopOfFocusStack()
 
 void Uairship_bps_C::OnLoseTopOfFocusStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "OnLoseTopOfFocusStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoseTopOfFocusStack", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -309,10 +271,8 @@ void Uairship_bps_C::OnLoseTopOfFocusStack()
 
 struct FEventReply Uairship_bps_C::OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "OnKeyUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyUp", FnName));
 
 	Params::airship_bps_C_OnKeyUp Parms{};
 
@@ -332,10 +292,8 @@ struct FEventReply Uairship_bps_C::OnKeyUp(const struct FGeometry& MyGeometry, c
 
 int32 Uairship_bps_C::GetChatLayer() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "GetChatLayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetChatLayer", FnName));
 
 	Params::airship_bps_C_GetChatLayer Parms{};
 
@@ -353,10 +311,8 @@ int32 Uairship_bps_C::GetChatLayer() const
 
 Archon::EHuntActivityType Uairship_bps_C::GetHuntType(const struct FGameplayTagContainer& HuntTags) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_bps_C", "GetHuntType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHuntType", FnName));
 
 	Params::airship_bps_C_GetHuntType Parms{};
 

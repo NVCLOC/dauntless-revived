@@ -17,23 +17,21 @@
 SDK_NAMESPACE_START
 
 // Function end_of_hunt_function_library.end_of_hunt_function_library_C.GetBadgeDisplayInfoForPlayer
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fbadge_infos>&            BadgeInfos                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fbadge_infos>&            BadgeInfos                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // int32                                   MaxBadgesToDisplay                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class APlayerState*                     SelectedPlayerState                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fbadge_display_info>*     BadgeDisplayInfo                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fbadge_display_info>*     BadgeDisplayInfo                                       (Parm, OutParm, ZeroConstructor)
 // float*                                  TotalBadgeImpressivenessScore                          (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UClass**                          BestBadgeClass                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Ebadge_elite_status*                    BadgeEliteStatus                                       (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uend_of_hunt_function_library_C::GetBadgeDisplayInfoForPlayer(TArray<struct Fbadge_infos>& BadgeInfos, int32 MaxBadgesToDisplay, class APlayerState* SelectedPlayerState, class UObject* __WorldContext, TArray<struct Fbadge_display_info>* BadgeDisplayInfo, float* TotalBadgeImpressivenessScore, class UClass** BestBadgeClass, Ebadge_elite_status* BadgeEliteStatus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("end_of_hunt_function_library_C", "GetBadgeDisplayInfoForPlayer");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "end_of_hunt_function_library_C", "GetBadgeDisplayInfoForPlayer", FuncInfo);
 
 	Params::end_of_hunt_function_library_C_GetBadgeDisplayInfoForPlayer Parms{};
 
@@ -63,17 +61,15 @@ void Uend_of_hunt_function_library_C::GetBadgeDisplayInfoForPlayer(TArray<struct
 // Function end_of_hunt_function_library.end_of_hunt_function_library_C.CalculateMoth
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fplayer_highlight_info>&  PlayerScorePairs                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fplayer_highlight_info>&  PlayerScorePairs                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float                                   RandomVariance                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct Fplayer_highlight_info*          BestScorePair                                          (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uend_of_hunt_function_library_C::CalculateMoth(TArray<struct Fplayer_highlight_info>& PlayerScorePairs, float RandomVariance, class UObject* __WorldContext, struct Fplayer_highlight_info* BestScorePair)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("end_of_hunt_function_library_C", "CalculateMoth");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "end_of_hunt_function_library_C", "CalculateMoth", FuncInfo);
 
 	Params::end_of_hunt_function_library_C_CalculateMoth Parms{};
 
@@ -91,18 +87,16 @@ void Uend_of_hunt_function_library_C::CalculateMoth(TArray<struct Fplayer_highli
 
 
 // Function end_of_hunt_function_library.end_of_hunt_function_library_C.CalculateBestMothBadge
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fbadge_display_info>&     SortedBadgeDisplayInfos                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fbadge_display_info>&     SortedBadgeDisplayInfos                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32*                                  BestIndex                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uend_of_hunt_function_library_C::CalculateBestMothBadge(TArray<struct Fbadge_display_info>& SortedBadgeDisplayInfos, class UObject* __WorldContext, int32* BestIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("end_of_hunt_function_library_C", "CalculateBestMothBadge");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "end_of_hunt_function_library_C", "CalculateBestMothBadge", FuncInfo);
 
 	Params::end_of_hunt_function_library_C_CalculateBestMothBadge Parms{};
 
@@ -127,10 +121,8 @@ void Uend_of_hunt_function_library_C::CalculateBestMothBadge(TArray<struct Fbadg
 
 void Uend_of_hunt_function_library_C::GetRankForScore(float Score, class UObject* __WorldContext, Erankings_enum* Ranking)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("end_of_hunt_function_library_C", "GetRankForScore");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "end_of_hunt_function_library_C", "GetRankForScore", FuncInfo);
 
 	Params::end_of_hunt_function_library_C_GetRankForScore Parms{};
 
@@ -147,18 +139,16 @@ void Uend_of_hunt_function_library_C::GetRankForScore(float Score, class UObject
 // Function end_of_hunt_function_library.end_of_hunt_function_library_C.CalculateBoostedRewards
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FHunt_BoostedRewardEntry>&ConditionalBoostedRewards                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FHunt_BoostedRewardEntry>&ConditionalBoostedRewards                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AArchonPlayerController*          PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FPlayFabCatalogItemQuantity>*ItemsToRemoveFromInventory                             (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FPlayFabCatalogItemQuantity>*RewardItems                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FPlayFabCatalogItemQuantity>*ItemsToRemoveFromInventory                             (Parm, OutParm, ZeroConstructor)
+// TArray<struct FPlayFabCatalogItemQuantity>*RewardItems                                            (Parm, OutParm, ZeroConstructor)
 
 void Uend_of_hunt_function_library_C::CalculateBoostedRewards(TArray<struct FHunt_BoostedRewardEntry>& ConditionalBoostedRewards, class AArchonPlayerController* PlayerController, class UObject* __WorldContext, TArray<struct FPlayFabCatalogItemQuantity>* ItemsToRemoveFromInventory, TArray<struct FPlayFabCatalogItemQuantity>* RewardItems)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("end_of_hunt_function_library_C", "CalculateBoostedRewards");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "end_of_hunt_function_library_C", "CalculateBoostedRewards", FuncInfo);
 
 	Params::end_of_hunt_function_library_C_CalculateBoostedRewards Parms{};
 
@@ -187,10 +177,8 @@ void Uend_of_hunt_function_library_C::CalculateBoostedRewards(TArray<struct FHun
 
 void Uend_of_hunt_function_library_C::GetRankIcon(Erankings_enum Rank, class UObject* __WorldContext, TSoftObjectPtr<class UTexture2D>* Icon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("end_of_hunt_function_library_C", "GetRankIcon");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "end_of_hunt_function_library_C", "GetRankIcon", FuncInfo);
 
 	Params::end_of_hunt_function_library_C_GetRankIcon Parms{};
 
@@ -213,10 +201,8 @@ void Uend_of_hunt_function_library_C::GetRankIcon(Erankings_enum Rank, class UOb
 
 void Uend_of_hunt_function_library_C::GetEscalationRankForScore(float Score, class UObject* __WorldContext, Erankings_enum* Ranking)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("end_of_hunt_function_library_C", "GetEscalationRankForScore");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "end_of_hunt_function_library_C", "GetEscalationRankForScore", FuncInfo);
 
 	Params::end_of_hunt_function_library_C_GetEscalationRankForScore Parms{};
 

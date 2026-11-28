@@ -21,10 +21,8 @@ SDK_NAMESPACE_START
 
 void Iinteraction_callout_interface_C::HighlightInteraction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interaction_callout_interface_C", "HighlightInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"HighlightInteraction", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -35,10 +33,8 @@ void Iinteraction_callout_interface_C::HighlightInteraction()
 
 void Iinteraction_callout_interface_C::UnhighlightInteraction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interaction_callout_interface_C", "UnhighlightInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UnhighlightInteraction", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -52,10 +48,8 @@ void Iinteraction_callout_interface_C::UnhighlightInteraction()
 
 void Iinteraction_callout_interface_C::StartFill(class APawn* UsingPawn, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interaction_callout_interface_C", "StartFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StartFill", FnName));
 
 	Params::interaction_callout_interface_C_StartFill Parms{};
 
@@ -73,10 +67,8 @@ void Iinteraction_callout_interface_C::StartFill(class APawn* UsingPawn, float D
 
 void Iinteraction_callout_interface_C::CancelFill(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interaction_callout_interface_C", "CancelFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CancelFill", FnName));
 
 	Params::interaction_callout_interface_C_CancelFill Parms{};
 
@@ -95,10 +87,8 @@ void Iinteraction_callout_interface_C::CancelFill(class APawn* UsingPawn)
 
 void Iinteraction_callout_interface_C::SetDisabled(bool NewIsDisabled, const class FText& DisabledReason, class UTexture2D* DisabledIcon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interaction_callout_interface_C", "SetDisabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetDisabled", FnName));
 
 	Params::interaction_callout_interface_C_SetDisabled Parms{};
 
@@ -117,10 +107,8 @@ void Iinteraction_callout_interface_C::SetDisabled(bool NewIsDisabled, const cla
 
 void Iinteraction_callout_interface_C::SetShowDisabledIconWhenEnabled(class UTexture2D* DisabledIcon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("interaction_callout_interface_C", "SetShowDisabledIconWhenEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetShowDisabledIconWhenEnabled", FnName));
 
 	Params::interaction_callout_interface_C_SetShowDisabledIconWhenEnabled Parms{};
 

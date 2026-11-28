@@ -17,11 +17,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_lobby_modifier_list_bpw.w_lobby_modifier_list_bpw_C
-// 0x0008 (0x0340 - 0x0338)
+// 0x0008 (0x0338 - 0x0330)
 class Uw_lobby_modifier_list_bpw_C final : public UHuntModifierListWidget
 {
 public:
-	class UImage*                                 Image_4;                                           // 0x0338(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UImage*                                 Image_4;                                           // 0x0330(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	void SetModifiers(TArray<class FName>& Modifiers);

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UMenuCallout_bpw_C::ExecuteUbergraph_MenuCallout_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MenuCallout_bpw_C", "ExecuteUbergraph_MenuCallout_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "MenuCallout_bpw_C", "ExecuteUbergraph_MenuCallout_bpw", FuncInfo);
 
 	Params::MenuCallout_bpw_C_ExecuteUbergraph_MenuCallout_bpw Parms{};
 
@@ -43,10 +41,8 @@ void UMenuCallout_bpw_C::ExecuteUbergraph_MenuCallout_bpw(int32 EntryPoint)
 
 void UMenuCallout_bpw_C::OnSideQuestTrackingUpdated(ESlateVisibility CurrentVisibility)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MenuCallout_bpw_C", "OnSideQuestTrackingUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSideQuestTrackingUpdated", FnName));
 
 	Params::MenuCallout_bpw_C_OnSideQuestTrackingUpdated Parms{};
 
@@ -63,10 +59,8 @@ void UMenuCallout_bpw_C::OnSideQuestTrackingUpdated(ESlateVisibility CurrentVisi
 
 void UMenuCallout_bpw_C::OnMainQuestTrackingUpdated(ESlateVisibility CurrentVisibility)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MenuCallout_bpw_C", "OnMainQuestTrackingUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMainQuestTrackingUpdated", FnName));
 
 	Params::MenuCallout_bpw_C_OnMainQuestTrackingUpdated Parms{};
 
@@ -83,10 +77,8 @@ void UMenuCallout_bpw_C::OnMainQuestTrackingUpdated(ESlateVisibility CurrentVisi
 
 void UMenuCallout_bpw_C::OnActionBreadcrumbTrackingUpdated(ESlateVisibility CurrentVisibility)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MenuCallout_bpw_C", "OnActionBreadcrumbTrackingUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActionBreadcrumbTrackingUpdated", FnName));
 
 	Params::MenuCallout_bpw_C_OnActionBreadcrumbTrackingUpdated Parms{};
 
@@ -103,10 +95,8 @@ void UMenuCallout_bpw_C::OnActionBreadcrumbTrackingUpdated(ESlateVisibility Curr
 
 void UMenuCallout_bpw_C::OnNewBreadcrumbTrackingUpdated(ESlateVisibility CurrentVisibility)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MenuCallout_bpw_C", "OnNewBreadcrumbTrackingUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNewBreadcrumbTrackingUpdated", FnName));
 
 	Params::MenuCallout_bpw_C_OnNewBreadcrumbTrackingUpdated Parms{};
 
@@ -121,10 +111,8 @@ void UMenuCallout_bpw_C::OnNewBreadcrumbTrackingUpdated(ESlateVisibility Current
 
 void UMenuCallout_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MenuCallout_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

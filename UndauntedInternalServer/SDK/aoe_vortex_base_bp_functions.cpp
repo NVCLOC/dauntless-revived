@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aaoe_vortex_base_bp_C::ExecuteUbergraph_aoe_vortex_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "ExecuteUbergraph_aoe_vortex_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "aoe_vortex_base_bp_C", "ExecuteUbergraph_aoe_vortex_base_bp", FuncInfo);
 
 	Params::aoe_vortex_base_bp_C_ExecuteUbergraph_aoe_vortex_base_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aaoe_vortex_base_bp_C::ExecuteUbergraph_aoe_vortex_base_bp(int32 EntryPoint
 
 void Aaoe_vortex_base_bp_C::MultiStartPull()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "MultiStartPull");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiStartPull", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Aaoe_vortex_base_bp_C::MultiStartPull()
 
 void Aaoe_vortex_base_bp_C::MultiRemoveTempActor(const class AActor*& Item)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "MultiRemoveTempActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiRemoveTempActor", FnName));
 
 	Params::aoe_vortex_base_bp_C_MultiRemoveTempActor Parms{};
 
@@ -77,10 +71,8 @@ void Aaoe_vortex_base_bp_C::MultiRemoveTempActor(const class AActor*& Item)
 
 void Aaoe_vortex_base_bp_C::MultiClearRootMotion(class AActor* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "MultiClearRootMotion");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiClearRootMotion", FnName));
 
 	Params::aoe_vortex_base_bp_C_MultiClearRootMotion Parms{};
 
@@ -99,10 +91,8 @@ void Aaoe_vortex_base_bp_C::MultiClearRootMotion(class AActor* NewParam)
 
 void Aaoe_vortex_base_bp_C::OnDodgeRollEnd_Event_0(class AArchonCharacter* Character, class UAnimMontage* Montage, bool Interrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "OnDodgeRollEnd_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDodgeRollEnd_Event_0", FnName));
 
 	Params::aoe_vortex_base_bp_C_OnDodgeRollEnd_Event_0 Parms{};
 
@@ -121,10 +111,8 @@ void Aaoe_vortex_base_bp_C::OnDodgeRollEnd_Event_0(class AArchonCharacter* Chara
 
 void Aaoe_vortex_base_bp_C::OnDodgeRollBegin_Event_0(class AArchonCharacter* Character)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "OnDodgeRollBegin_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDodgeRollBegin_Event_0", FnName));
 
 	Params::aoe_vortex_base_bp_C_OnDodgeRollBegin_Event_0 Parms{};
 
@@ -139,10 +127,8 @@ void Aaoe_vortex_base_bp_C::OnDodgeRollBegin_Event_0(class AArchonCharacter* Cha
 
 void Aaoe_vortex_base_bp_C::CustomEvent_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "CustomEvent_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent_0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +139,8 @@ void Aaoe_vortex_base_bp_C::CustomEvent_0()
 
 void Aaoe_vortex_base_bp_C::InternalDestroy()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "InternalDestroy");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InternalDestroy", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -174,10 +158,8 @@ void Aaoe_vortex_base_bp_C::InternalDestroy()
 
 void Aaoe_vortex_base_bp_C::BndEvt__SphereCollision_K2Node_ComponentBoundEvent_16_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "BndEvt__SphereCollision_K2Node_ComponentBoundEvent_16_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__SphereCollision_K2Node_ComponentBoundEvent_16_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::aoe_vortex_base_bp_C_BndEvt__SphereCollision_K2Node_ComponentBoundEvent_16_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -197,10 +179,8 @@ void Aaoe_vortex_base_bp_C::BndEvt__SphereCollision_K2Node_ComponentBoundEvent_1
 
 void Aaoe_vortex_base_bp_C::SpawnedActor_Cleanup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "SpawnedActor_Cleanup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnedActor_Cleanup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -216,10 +196,8 @@ void Aaoe_vortex_base_bp_C::SpawnedActor_Cleanup()
 
 void Aaoe_vortex_base_bp_C::BndEvt__PullCollision_K2Node_ComponentBoundEvent_12_ComponentEndOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "BndEvt__PullCollision_K2Node_ComponentBoundEvent_12_ComponentEndOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PullCollision_K2Node_ComponentBoundEvent_12_ComponentEndOverlapSignature__DelegateSignature", FnName));
 
 	Params::aoe_vortex_base_bp_C_BndEvt__PullCollision_K2Node_ComponentBoundEvent_12_ComponentEndOverlapSignature__DelegateSignature Parms{};
 
@@ -244,10 +222,8 @@ void Aaoe_vortex_base_bp_C::BndEvt__PullCollision_K2Node_ComponentBoundEvent_12_
 
 void Aaoe_vortex_base_bp_C::BndEvt__PullCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature(class UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const struct FHitResult& SweepResult)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "BndEvt__PullCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PullCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", FnName));
 
 	Params::aoe_vortex_base_bp_C_BndEvt__PullCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature Parms{};
 
@@ -269,10 +245,8 @@ void Aaoe_vortex_base_bp_C::BndEvt__PullCollision_K2Node_ComponentBoundEvent_0_C
 
 void Aaoe_vortex_base_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::aoe_vortex_base_bp_C_ReceiveTick Parms{};
 
@@ -287,10 +261,8 @@ void Aaoe_vortex_base_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Aaoe_vortex_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -301,10 +273,8 @@ void Aaoe_vortex_base_bp_C::ReceiveBeginPlay()
 
 void Aaoe_vortex_base_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_vortex_base_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

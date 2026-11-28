@@ -13,24 +13,12 @@
 
 SDK_NAMESPACE_START
 
-// Enum UdpMessaging.EUdpMessageFormat
-// NumValues: 0x0006
-enum class EUdpMessageFormat : uint8
-{
-	None                                     = 0,
-	Json                                     = 1,
-	TaggedProperty                           = 2,
-	CborPlatformEndianness                   = 3,
-	CborStandardEndianness                   = 4,
-	EUdpMessageFormat_MAX                    = 5,
-};
-
 // ScriptStruct UdpMessaging.UdpMockMessage
 // 0x0010 (0x0010 - 0x0000)
 struct FUdpMockMessage final
 {
 public:
-	TArray<uint8>                                 Data;                                              // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<uint8>                                 Data;                                              // 0x0000(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FUdpMockMessage;
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Alobbed_projectile_base_bp_C::AuthInitializeLobbedProjectile(const struct FVector& Target)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lobbed_projectile_base_bp_C", "AuthInitializeLobbedProjectile");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthInitializeLobbedProjectile", FnName));
 
 	Params::lobbed_projectile_base_bp_C_AuthInitializeLobbedProjectile Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UPressStartPanel_bpw_C::ExecuteUbergraph_PressStartPanel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "ExecuteUbergraph_PressStartPanel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "PressStartPanel_bpw_C", "ExecuteUbergraph_PressStartPanel_bpw", FuncInfo);
 
 	Params::PressStartPanel_bpw_C_ExecuteUbergraph_PressStartPanel_bpw Parms{};
 
@@ -43,10 +41,8 @@ void UPressStartPanel_bpw_C::ExecuteUbergraph_PressStartPanel_bpw(int32 EntryPoi
 
 void UPressStartPanel_bpw_C::BndEvt__QuitButton_K2Node_ComponentBoundEvent_1_Menu_Button_Clicked__DelegateSignature(int32 ClickedIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "BndEvt__QuitButton_K2Node_ComponentBoundEvent_1_Menu Button Clicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__QuitButton_K2Node_ComponentBoundEvent_1_Menu Button Clicked__DelegateSignature", FnName));
 
 	Params::PressStartPanel_bpw_C_BndEvt__QuitButton_K2Node_ComponentBoundEvent_1_Menu_Button_Clicked__DelegateSignature Parms{};
 
@@ -61,10 +57,8 @@ void UPressStartPanel_bpw_C::BndEvt__QuitButton_K2Node_ComponentBoundEvent_1_Men
 
 void UPressStartPanel_bpw_C::RequestQuit()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "RequestQuit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestQuit", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void UPressStartPanel_bpw_C::RequestQuit()
 
 void UPressStartPanel_bpw_C::BndEvt__BPW_FloatingButton_C_2_K2Node_ComponentBoundEvent_0_Menu_Button_Clicked__DelegateSignature(int32 ClickedIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "BndEvt__BPW_FloatingButton_C_2_K2Node_ComponentBoundEvent_0_Menu Button Clicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BPW_FloatingButton_C_2_K2Node_ComponentBoundEvent_0_Menu Button Clicked__DelegateSignature", FnName));
 
 	Params::PressStartPanel_bpw_C_BndEvt__BPW_FloatingButton_C_2_K2Node_ComponentBoundEvent_0_Menu_Button_Clicked__DelegateSignature Parms{};
 
@@ -95,10 +87,8 @@ void UPressStartPanel_bpw_C::BndEvt__BPW_FloatingButton_C_2_K2Node_ComponentBoun
 
 void UPressStartPanel_bpw_C::RefreshDialogStyle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "RefreshDialogStyle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshDialogStyle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void UPressStartPanel_bpw_C::RefreshDialogStyle()
 
 void UPressStartPanel_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void UPressStartPanel_bpw_C::Construct()
 
 void UPressStartPanel_bpw_C::RequestDismissal(int32 UserIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "RequestDismissal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestDismissal", FnName));
 
 	Params::PressStartPanel_bpw_C_RequestDismissal Parms{};
 
@@ -143,10 +129,8 @@ void UPressStartPanel_bpw_C::RequestDismissal(int32 UserIndex)
 
 void UPressStartPanel_bpw_C::Dismiss()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "Dismiss");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Dismiss", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +143,8 @@ void UPressStartPanel_bpw_C::Dismiss()
 
 void UPressStartPanel_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::PressStartPanel_bpw_C_PreConstruct Parms{};
 
@@ -179,10 +161,8 @@ void UPressStartPanel_bpw_C::PreConstruct(bool IsDesignTime)
 
 void UPressStartPanel_bpw_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::PressStartPanel_bpw_C_OnInputSwap Parms{};
 
@@ -197,10 +177,8 @@ void UPressStartPanel_bpw_C::OnInputSwap(const bool bUsingGamepad)
 
 void UPressStartPanel_bpw_C::OnDismissAnimationFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "OnDismissAnimationFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDismissAnimationFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,10 +193,8 @@ void UPressStartPanel_bpw_C::OnDismissAnimationFinished()
 
 struct FEventReply UPressStartPanel_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::PressStartPanel_bpw_C_OnFocusReceived Parms{};
 
@@ -238,10 +214,8 @@ struct FEventReply UPressStartPanel_bpw_C::OnFocusReceived(const struct FGeometr
 
 class UWidget* UPressStartPanel_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::PressStartPanel_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -260,10 +234,8 @@ class UWidget* UPressStartPanel_bpw_C::GetDefaultFocusedWidget()
 
 struct FEventReply UPressStartPanel_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::PressStartPanel_bpw_C_OnKeyDown Parms{};
 
@@ -283,10 +255,8 @@ struct FEventReply UPressStartPanel_bpw_C::OnKeyDown(const struct FGeometry& MyG
 
 void UPressStartPanel_bpw_C::HandleInputSwap(bool bIsUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "HandleInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleInputSwap", FnName));
 
 	Params::PressStartPanel_bpw_C_HandleInputSwap Parms{};
 
@@ -301,10 +271,8 @@ void UPressStartPanel_bpw_C::HandleInputSwap(bool bIsUsingGamepad)
 
 void UPressStartPanel_bpw_C::UpdateText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "UpdateText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -315,10 +283,8 @@ void UPressStartPanel_bpw_C::UpdateText()
 
 void UPressStartPanel_bpw_C::ShowDismissButton()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "ShowDismissButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowDismissButton", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -332,10 +298,8 @@ void UPressStartPanel_bpw_C::ShowDismissButton()
 
 void UPressStartPanel_bpw_C::ShowQuitButton(const class FText& GamepadLabel, const class FText& ButtonLabel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PressStartPanel_bpw_C", "ShowQuitButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowQuitButton", FnName));
 
 	Params::PressStartPanel_bpw_C_ShowQuitButton Parms{};
 

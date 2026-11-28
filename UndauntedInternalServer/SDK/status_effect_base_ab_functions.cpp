@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool Ustatus_effect_base_ab_C::K2_CanActivateAbility(const struct FGameplayAbilityActorInfo& ActorInfo, struct FGameplayTagContainer* RelevantTags) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_base_ab_C", "K2_CanActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_CanActivateAbility", FnName));
 
 	Params::status_effect_base_ab_C_K2_CanActivateAbility Parms{};
 

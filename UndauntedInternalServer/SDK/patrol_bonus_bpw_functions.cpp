@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Upatrol_bonus_bpw_C::ExecuteUbergraph_patrol_bonus_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("patrol_bonus_bpw_C", "ExecuteUbergraph_patrol_bonus_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "patrol_bonus_bpw_C", "ExecuteUbergraph_patrol_bonus_bpw", FuncInfo);
 
 	Params::patrol_bonus_bpw_C_ExecuteUbergraph_patrol_bonus_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Upatrol_bonus_bpw_C::ExecuteUbergraph_patrol_bonus_bpw(int32 EntryPoint)
 
 void Upatrol_bonus_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("patrol_bonus_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Upatrol_bonus_bpw_C::Construct()
 
 void Upatrol_bonus_bpw_C::UpdateChestCooldownRemaining()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("patrol_bonus_bpw_C", "UpdateChestCooldownRemaining");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateChestCooldownRemaining", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

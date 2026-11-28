@@ -29,7 +29,7 @@ public:
 	uint8                                         Pad_14[0xC];                                       // 0x0014(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
 	struct Feqs_spawn_query                       SpawnQuery_63_3FB82B3D4EAD510AEB66BC8618244F43;    // 0x0020(0x0340)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	struct FGuid                                  SharedDamageGUID_29_84A9BC3545E0960DDE55CCBCB962A068; // 0x0360(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<int32>                                 AvailableIndexesForRandomSampling_34_2D3B13C34C48D6AFCE47DE9E62FDBADF; // 0x0370(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<int32>                                 AvailableIndexesForRandomSampling_34_2D3B13C34C48D6AFCE47DE9E62FDBADF; // 0x0370(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         FirstSpawnTimeStamp_61_043B16E24436FE448A80F2A994E3A23B; // 0x0380(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         ItemsSpawned_67_3173D18D49D64D8550C606A553ADEE6C;  // 0x0384(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FGuid                                  SpawnGUID_70_D153089D40E800F63DED83B4D5D1668B;     // 0x0388(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

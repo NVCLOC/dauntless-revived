@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABP_BaseArchonWeapon_C::ExecuteUbergraph_BP_BaseArchonWeapon(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ExecuteUbergraph_BP_BaseArchonWeapon");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_BaseArchonWeapon_C", "ExecuteUbergraph_BP_BaseArchonWeapon", FuncInfo);
 
 	Params::BP_BaseArchonWeapon_C_ExecuteUbergraph_BP_BaseArchonWeapon Parms{};
 
@@ -43,10 +41,8 @@ void ABP_BaseArchonWeapon_C::ExecuteUbergraph_BP_BaseArchonWeapon(int32 EntryPoi
 
 void ABP_BaseArchonWeapon_C::OnSheatheWeaponAnimChange(EWeaponSheatheState SheathState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnSheatheWeaponAnimChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSheatheWeaponAnimChange", FnName));
 
 	Params::BP_BaseArchonWeapon_C_OnSheatheWeaponAnimChange Parms{};
 
@@ -63,10 +59,8 @@ void ABP_BaseArchonWeapon_C::OnSheatheWeaponAnimChange(EWeaponSheatheState Sheat
 
 void ABP_BaseArchonWeapon_C::OnMaterialsLoaded(bool MaterialsSuccessfullyLoaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnMaterialsLoaded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMaterialsLoaded", FnName));
 
 	Params::BP_BaseArchonWeapon_C_OnMaterialsLoaded Parms{};
 
@@ -83,10 +77,8 @@ void ABP_BaseArchonWeapon_C::OnMaterialsLoaded(bool MaterialsSuccessfullyLoaded)
 
 void ABP_BaseArchonWeapon_C::OnMeshesLoaded(bool MeshesSuccessfullyLoaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnMeshesLoaded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMeshesLoaded", FnName));
 
 	Params::BP_BaseArchonWeapon_C_OnMeshesLoaded Parms{};
 
@@ -101,10 +93,8 @@ void ABP_BaseArchonWeapon_C::OnMeshesLoaded(bool MeshesSuccessfullyLoaded)
 
 void ABP_BaseArchonWeapon_C::SetupArchonInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "SetupArchonInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupArchonInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +107,8 @@ void ABP_BaseArchonWeapon_C::SetupArchonInput()
 
 void ABP_BaseArchonWeapon_C::AoeElementType(EArchonElementType AoeElementType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "AoeElementType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AoeElementType", FnName));
 
 	Params::BP_BaseArchonWeapon_C_AoeElementType Parms{};
 
@@ -135,10 +123,8 @@ void ABP_BaseArchonWeapon_C::AoeElementType(EArchonElementType AoeElementType_0)
 
 void ABP_BaseArchonWeapon_C::ReceiveDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -149,10 +135,8 @@ void ABP_BaseArchonWeapon_C::ReceiveDestroyed()
 
 void ABP_BaseArchonWeapon_C::OnChargeStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnChargeStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnChargeStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -166,10 +150,8 @@ void ABP_BaseArchonWeapon_C::OnChargeStarted()
 
 void ABP_BaseArchonWeapon_C::OnChargeLevelChanged(int32 PreviousChargeLevel, int32 NewChargeLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnChargeLevelChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnChargeLevelChanged", FnName));
 
 	Params::BP_BaseArchonWeapon_C_OnChargeLevelChanged Parms{};
 
@@ -188,10 +170,8 @@ void ABP_BaseArchonWeapon_C::OnChargeLevelChanged(int32 PreviousChargeLevel, int
 
 void ABP_BaseArchonWeapon_C::SpawnAndAddComponents(const struct FPlayFabWeaponPartCatalogTableData& WeaponPartData, const class FString& WeaponPartID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "SpawnAndAddComponents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnAndAddComponents", FnName));
 
 	Params::BP_BaseArchonWeapon_C_SpawnAndAddComponents Parms{};
 
@@ -207,10 +187,8 @@ void ABP_BaseArchonWeapon_C::SpawnAndAddComponents(const struct FPlayFabWeaponPa
 
 void ABP_BaseArchonWeapon_C::ClearWeaponPartSpawnedComponents()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ClearWeaponPartSpawnedComponents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearWeaponPartSpawnedComponents", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -221,10 +199,8 @@ void ABP_BaseArchonWeapon_C::ClearWeaponPartSpawnedComponents()
 
 void ABP_BaseArchonWeapon_C::SetupWeaponPartData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "SetupWeaponPartData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupWeaponPartData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -235,10 +211,8 @@ void ABP_BaseArchonWeapon_C::SetupWeaponPartData()
 
 void ABP_BaseArchonWeapon_C::UpdateWeaponPartAppearance()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "UpdateWeaponPartAppearance");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWeaponPartAppearance", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -252,10 +226,8 @@ void ABP_BaseArchonWeapon_C::UpdateWeaponPartAppearance()
 
 void ABP_BaseArchonWeapon_C::OnSheatheStateChanged_Event(EWeaponSheatheState PreviousState, EWeaponSheatheState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnSheatheStateChanged_Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSheatheStateChanged_Event", FnName));
 
 	Params::BP_BaseArchonWeapon_C_OnSheatheStateChanged_Event Parms{};
 
@@ -273,10 +245,8 @@ void ABP_BaseArchonWeapon_C::OnSheatheStateChanged_Event(EWeaponSheatheState Pre
 
 void ABP_BaseArchonWeapon_C::OnSetOwnerHiddenInGame(bool bNewHidden)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnSetOwnerHiddenInGame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSetOwnerHiddenInGame", FnName));
 
 	Params::BP_BaseArchonWeapon_C_OnSetOwnerHiddenInGame Parms{};
 
@@ -291,10 +261,8 @@ void ABP_BaseArchonWeapon_C::OnSetOwnerHiddenInGame(bool bNewHidden)
 
 void ABP_BaseArchonWeapon_C::OnComboEnded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnComboEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboEnded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -307,10 +275,8 @@ void ABP_BaseArchonWeapon_C::OnComboEnded()
 
 void ABP_BaseArchonWeapon_C::OnComboNextMove(const struct FWeaponComboData& WeaponComboData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnComboNextMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboNextMove", FnName));
 
 	Params::BP_BaseArchonWeapon_C_OnComboNextMove Parms{};
 
@@ -325,10 +291,8 @@ void ABP_BaseArchonWeapon_C::OnComboNextMove(const struct FWeaponComboData& Weap
 
 void ABP_BaseArchonWeapon_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ReceiveGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -339,10 +303,8 @@ void ABP_BaseArchonWeapon_C::ReceiveGameplayStart()
 
 void ABP_BaseArchonWeapon_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -353,10 +315,8 @@ void ABP_BaseArchonWeapon_C::ReceiveBeginPlay()
 
 void ABP_BaseArchonWeapon_C::ClientTestForOwner()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ClientTestForOwner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientTestForOwner", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -367,10 +327,8 @@ void ABP_BaseArchonWeapon_C::ClientTestForOwner()
 
 void ABP_BaseArchonWeapon_C::K2_OnUnEquip()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "K2_OnUnEquip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnUnEquip", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -383,10 +341,8 @@ void ABP_BaseArchonWeapon_C::K2_OnUnEquip()
 
 void ABP_BaseArchonWeapon_C::HandleEquip(bool IsOnPaperdoll)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "HandleEquip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleEquip", FnName));
 
 	Params::BP_BaseArchonWeapon_C_HandleEquip Parms{};
 
@@ -401,10 +357,8 @@ void ABP_BaseArchonWeapon_C::HandleEquip(bool IsOnPaperdoll)
 
 void ABP_BaseArchonWeapon_C::ReEquip()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ReEquip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReEquip", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -418,10 +372,8 @@ void ABP_BaseArchonWeapon_C::ReEquip()
 
 void ABP_BaseArchonWeapon_C::DestroyDebrisState(class UObject* Data, float LifeTime_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "DestroyDebrisState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyDebrisState", FnName));
 
 	Params::BP_BaseArchonWeapon_C_DestroyDebrisState Parms{};
 
@@ -441,10 +393,8 @@ void ABP_BaseArchonWeapon_C::DestroyDebrisState(class UObject* Data, float LifeT
 
 void ABP_BaseArchonWeapon_C::UpdateDebrisState(const struct FVector& Location, const struct FRotator& Rotation, class UObject* Data)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "UpdateDebrisState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDebrisState", FnName));
 
 	Params::BP_BaseArchonWeapon_C_UpdateDebrisState Parms{};
 
@@ -464,10 +414,8 @@ void ABP_BaseArchonWeapon_C::UpdateDebrisState(const struct FVector& Location, c
 
 void ABP_BaseArchonWeapon_C::AddDebrisState(const class UAnimNotifyState* CallerEvent, const struct Fvfx_state_id_struct& StateId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "AddDebrisState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddDebrisState", FnName));
 
 	Params::BP_BaseArchonWeapon_C_AddDebrisState Parms{};
 
@@ -485,10 +433,8 @@ void ABP_BaseArchonWeapon_C::AddDebrisState(const class UAnimNotifyState* Caller
 
 void ABP_BaseArchonWeapon_C::K2_OnEquip(bool bOnPaperdoll)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "K2_OnEquip");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEquip", FnName));
 
 	Params::BP_BaseArchonWeapon_C_K2_OnEquip Parms{};
 
@@ -506,10 +452,8 @@ void ABP_BaseArchonWeapon_C::K2_OnEquip(bool bOnPaperdoll)
 
 void ABP_BaseArchonWeapon_C::OnDamageGivenImpl(EGameplayCueEvent Selection, const struct FGameplayCueParameters& GameplayCueParameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnDamageGivenImpl");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDamageGivenImpl", FnName));
 
 	Params::BP_BaseArchonWeapon_C_OnDamageGivenImpl Parms{};
 
@@ -528,10 +472,8 @@ void ABP_BaseArchonWeapon_C::OnDamageGivenImpl(EGameplayCueEvent Selection, cons
 
 void ABP_BaseArchonWeapon_C::GameplayCue_Combat_OnDamageGiven(EGameplayCueEvent EventType, const struct FGameplayCueParameters& Parameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GameplayCue.Combat.OnDamageGiven");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameplayCue.Combat.OnDamageGiven", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GameplayCue_Combat_OnDamageGiven Parms{};
 
@@ -552,10 +494,8 @@ void ABP_BaseArchonWeapon_C::GameplayCue_Combat_OnDamageGiven(EGameplayCueEvent 
 
 void ABP_BaseArchonWeapon_C::CreateGameplayCueFX(EGameplayCueEvent EventType, const struct FGameplayCueParameters& Parameters, class UParticleSystem* Particle, class FName SocketLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "CreateGameplayCueFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateGameplayCueFX", FnName));
 
 	Params::BP_BaseArchonWeapon_C_CreateGameplayCueFX Parms{};
 
@@ -576,10 +516,8 @@ void ABP_BaseArchonWeapon_C::CreateGameplayCueFX(EGameplayCueEvent EventType, co
 
 void ABP_BaseArchonWeapon_C::GameplayCue_Combat_Glint(EGameplayCueEvent EventType, const struct FGameplayCueParameters& Parameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GameplayCue.Combat.Glint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameplayCue.Combat.Glint", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GameplayCue_Combat_Glint Parms{};
 
@@ -595,10 +533,8 @@ void ABP_BaseArchonWeapon_C::GameplayCue_Combat_Glint(EGameplayCueEvent EventTyp
 
 void ABP_BaseArchonWeapon_C::ActivateWeaponPartGameplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ActivateWeaponPartGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateWeaponPartGameplay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -609,10 +545,8 @@ void ABP_BaseArchonWeapon_C::ActivateWeaponPartGameplay()
 
 void ABP_BaseArchonWeapon_C::EndReloadWindow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "EndReloadWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndReloadWindow", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -626,10 +560,8 @@ void ABP_BaseArchonWeapon_C::EndReloadWindow()
 
 void ABP_BaseArchonWeapon_C::StartReloadWindow(bool ForceEmpoweredReload_IfApplicable_, bool ShowToBehemothVFXIfEmpowered)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "StartReloadWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartReloadWindow", FnName));
 
 	Params::BP_BaseArchonWeapon_C_StartReloadWindow Parms{};
 
@@ -645,10 +577,8 @@ void ABP_BaseArchonWeapon_C::StartReloadWindow(bool ForceEmpoweredReload_IfAppli
 
 void ABP_BaseArchonWeapon_C::ModifyAmmo()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ModifyAmmo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyAmmo", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -659,10 +589,8 @@ void ABP_BaseArchonWeapon_C::ModifyAmmo()
 
 void ABP_BaseArchonWeapon_C::Reload()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "Reload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Reload", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -675,10 +603,8 @@ void ABP_BaseArchonWeapon_C::Reload()
 
 void ABP_BaseArchonWeapon_C::CallWeaponSpecificFunction(class FName Function_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "CallWeaponSpecificFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CallWeaponSpecificFunction", FnName));
 
 	Params::BP_BaseArchonWeapon_C_CallWeaponSpecificFunction Parms{};
 
@@ -695,10 +621,8 @@ void ABP_BaseArchonWeapon_C::CallWeaponSpecificFunction(class FName Function_Nam
 
 void ABP_BaseArchonWeapon_C::OnLoaded_DDF6000E40AE29E679C061A9B6B24D64(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnLoaded_DDF6000E40AE29E679C061A9B6B24D64");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_DDF6000E40AE29E679C061A9B6B24D64", FnName));
 
 	Params::BP_BaseArchonWeapon_C_OnLoaded_DDF6000E40AE29E679C061A9B6B24D64 Parms{};
 
@@ -713,10 +637,8 @@ void ABP_BaseArchonWeapon_C::OnLoaded_DDF6000E40AE29E679C061A9B6B24D64(class UCl
 
 void ABP_BaseArchonWeapon_C::Cheat_Charge_Weapon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "Cheat Charge Weapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cheat Charge Weapon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -727,10 +649,8 @@ void ABP_BaseArchonWeapon_C::Cheat_Charge_Weapon()
 
 void ABP_BaseArchonWeapon_C::OnMoveSkill()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnMoveSkill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMoveSkill", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -740,15 +660,13 @@ void ABP_BaseArchonWeapon_C::OnMoveSkill()
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // const struct FGameplayTagContainer&     SourceTags                                             (BlueprintVisible, BlueprintReadOnly, Parm)
-// TArray<struct FStruct_TagToHitEffects>& Effects                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct FStruct_TagToHitEffects>* Particle_Systems                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FStruct_TagToHitEffects>& Effects                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct FStruct_TagToHitEffects>* Particle_Systems                                       (Parm, OutParm, ZeroConstructor)
 
 void ABP_BaseArchonWeapon_C::Get_Hit_Effects_For_Tags(const struct FGameplayTagContainer& SourceTags, TArray<struct FStruct_TagToHitEffects>& Effects, TArray<struct FStruct_TagToHitEffects>* Particle_Systems)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "Get Hit Effects For Tags");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Hit Effects For Tags", FnName));
 
 	Params::BP_BaseArchonWeapon_C_Get_Hit_Effects_For_Tags Parms{};
 
@@ -775,10 +693,8 @@ void ABP_BaseArchonWeapon_C::Get_Hit_Effects_For_Tags(const struct FGameplayTagC
 
 void ABP_BaseArchonWeapon_C::SelectCameraShakeForHit(const struct FGameplayTagContainer& Container, int32 HitPauseFrames, class UClass** Shake, float* IntensityScale, float* DurationScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "SelectCameraShakeForHit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectCameraShakeForHit", FnName));
 
 	Params::BP_BaseArchonWeapon_C_SelectCameraShakeForHit Parms{};
 
@@ -808,10 +724,8 @@ void ABP_BaseArchonWeapon_C::SelectCameraShakeForHit(const struct FGameplayTagCo
 
 void ABP_BaseArchonWeapon_C::DamageAudio(const struct FGameplayTagContainer& Tags_0, float Damage, class UPrimitiveComponent* CompenentHit, class AActor* ActorHit)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "DamageAudio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DamageAudio", FnName));
 
 	Params::BP_BaseArchonWeapon_C_DamageAudio Parms{};
 
@@ -833,10 +747,8 @@ void ABP_BaseArchonWeapon_C::DamageAudio(const struct FGameplayTagContainer& Tag
 
 void ABP_BaseArchonWeapon_C::GetHitPauseDuration(struct FGameplayTagContainer& Tags_0, float* HitDuration_0, int32* HitFrames_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetHitPauseDuration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHitPauseDuration", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetHitPauseDuration Parms{};
 
@@ -857,16 +769,14 @@ void ABP_BaseArchonWeapon_C::GetHitPauseDuration(struct FGameplayTagContainer& T
 // Function BP_BaseArchonWeapon.BP_BaseArchonWeapon_C.ExtractSwitchFromTags
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FGameplayTag>&            Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FGameplayTag>&            Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // const struct FGameplayTagContainer&     TagContainer                                           (BlueprintVisible, BlueprintReadOnly, Parm)
 // class FName                             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 class FName ABP_BaseArchonWeapon_C::ExtractSwitchFromTags(TArray<struct FGameplayTag>& Array, const struct FGameplayTagContainer& TagContainer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ExtractSwitchFromTags");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExtractSwitchFromTags", FnName));
 
 	Params::BP_BaseArchonWeapon_C_ExtractSwitchFromTags Parms{};
 
@@ -889,10 +799,8 @@ class FName ABP_BaseArchonWeapon_C::ExtractSwitchFromTags(TArray<struct FGamepla
 
 void ABP_BaseArchonWeapon_C::IsPlayingHeavyJumpLandAnimation(class UAnimMontage* Montage, bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "IsPlayingHeavyJumpLandAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsPlayingHeavyJumpLandAnimation", FnName));
 
 	Params::BP_BaseArchonWeapon_C_IsPlayingHeavyJumpLandAnimation Parms{};
 
@@ -918,10 +826,8 @@ void ABP_BaseArchonWeapon_C::IsPlayingHeavyJumpLandAnimation(class UAnimMontage*
 
 void ABP_BaseArchonWeapon_C::GetBaseHitVFX(struct FGameplayTagContainer& Tags_0, class UParticleSystem** ElementalVFX, float* RateScale, float* SizeScale, float* SphereRadius, class UParticleSystem** HitFX, class UParticleSystem** CritVFX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetBaseHitVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBaseHitVFX", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetBaseHitVFX Parms{};
 
@@ -955,15 +861,13 @@ void ABP_BaseArchonWeapon_C::GetBaseHitVFX(struct FGameplayTagContainer& Tags_0,
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // const struct FGameplayTagContainer&     SourceTags                                             (BlueprintVisible, BlueprintReadOnly, Parm)
-// TArray<struct FStruct_TagToSpecialEffects>&Effects                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct FStruct_TagToSpecialEffects>*Particle_Systems                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FStruct_TagToSpecialEffects>&Effects                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct FStruct_TagToSpecialEffects>*Particle_Systems                                       (Parm, OutParm, ZeroConstructor)
 
 void ABP_BaseArchonWeapon_C::GetSpecialEffectsForTags(const struct FGameplayTagContainer& SourceTags, TArray<struct FStruct_TagToSpecialEffects>& Effects, TArray<struct FStruct_TagToSpecialEffects>* Particle_Systems)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetSpecialEffectsForTags");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSpecialEffectsForTags", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetSpecialEffectsForTags Parms{};
 
@@ -988,10 +892,8 @@ void ABP_BaseArchonWeapon_C::GetSpecialEffectsForTags(const struct FGameplayTagC
 
 void ABP_BaseArchonWeapon_C::GetHitPauseOptimalityScale(struct FGameplayTagContainer& Container, float PauseDuration, float* ScaledDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetHitPauseOptimalityScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHitPauseOptimalityScale", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetHitPauseOptimalityScale Parms{};
 
@@ -1016,10 +918,8 @@ void ABP_BaseArchonWeapon_C::GetHitPauseOptimalityScale(struct FGameplayTagConta
 
 void ABP_BaseArchonWeapon_C::SpawnGameplayCueFX(EGameplayCueEvent Selection, class UParticleSystem* EmitterTemplate, class FName SocketLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "SpawnGameplayCueFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnGameplayCueFX", FnName));
 
 	Params::BP_BaseArchonWeapon_C_SpawnGameplayCueFX Parms{};
 
@@ -1040,10 +940,8 @@ void ABP_BaseArchonWeapon_C::SpawnGameplayCueFX(EGameplayCueEvent Selection, cla
 
 bool ABP_BaseArchonWeapon_C::LookupPowerTableRow(const class FName& RowName, struct FWeaponPowerTableData* OutPowerTableData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "LookupPowerTableRow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LookupPowerTableRow", FnName));
 
 	Params::BP_BaseArchonWeapon_C_LookupPowerTableRow Parms{};
 
@@ -1066,10 +964,8 @@ bool ABP_BaseArchonWeapon_C::LookupPowerTableRow(const class FName& RowName, str
 
 void ABP_BaseArchonWeapon_C::OnSheatheStateChanged(EWeaponSheatheState PreviousState, EWeaponSheatheState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnSheatheStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSheatheStateChanged", FnName));
 
 	Params::BP_BaseArchonWeapon_C_OnSheatheStateChanged Parms{};
 
@@ -1085,10 +981,8 @@ void ABP_BaseArchonWeapon_C::OnSheatheStateChanged(EWeaponSheatheState PreviousS
 
 void ABP_BaseArchonWeapon_C::UpdateWeaponPartIDs()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "UpdateWeaponPartIDs");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWeaponPartIDs", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1099,10 +993,8 @@ void ABP_BaseArchonWeapon_C::UpdateWeaponPartIDs()
 
 void ABP_BaseArchonWeapon_C::OnRep_WeaponPartIds()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnRep_WeaponPartIds");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_WeaponPartIds", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1116,10 +1008,8 @@ void ABP_BaseArchonWeapon_C::OnRep_WeaponPartIds()
 
 void ABP_BaseArchonWeapon_C::UpdateWeaponPartChargeLevel(int32 PreviousChargeLevel, int32 NewChargeLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "UpdateWeaponPartChargeLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWeaponPartChargeLevel", FnName));
 
 	Params::BP_BaseArchonWeapon_C_UpdateWeaponPartChargeLevel Parms{};
 
@@ -1135,10 +1025,8 @@ void ABP_BaseArchonWeapon_C::UpdateWeaponPartChargeLevel(int32 PreviousChargeLev
 
 void ABP_BaseArchonWeapon_C::UpdateWeaponPartChargeStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "UpdateWeaponPartChargeStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWeaponPartChargeStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1149,10 +1037,8 @@ void ABP_BaseArchonWeapon_C::UpdateWeaponPartChargeStarted()
 
 void ABP_BaseArchonWeapon_C::UpdateWeaponPartComboMoveInfo()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "UpdateWeaponPartComboMoveInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWeaponPartComboMoveInfo", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1166,10 +1052,8 @@ void ABP_BaseArchonWeapon_C::UpdateWeaponPartComboMoveInfo()
 
 void ABP_BaseArchonWeapon_C::Get_TransmogClass(bool* Return, struct FSoftClassPath* Class_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "Get TransmogClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get TransmogClass", FnName));
 
 	Params::BP_BaseArchonWeapon_C_Get_TransmogClass Parms{};
 
@@ -1188,24 +1072,20 @@ void ABP_BaseArchonWeapon_C::Get_TransmogClass(bool* Return, struct FSoftClassPa
 
 void ABP_BaseArchonWeapon_C::HandlePartIDChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "HandlePartIDChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePartIDChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BP_BaseArchonWeapon.BP_BaseArchonWeapon_C.AttachOrSkin
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void ABP_BaseArchonWeapon_C::AttachOrSkin()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "AttachOrSkin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AttachOrSkin", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1216,10 +1096,8 @@ void ABP_BaseArchonWeapon_C::AttachOrSkin()
 
 void ABP_BaseArchonWeapon_C::RunCustomOnEquipFunction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "RunCustomOnEquipFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunCustomOnEquipFunction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1230,10 +1108,8 @@ void ABP_BaseArchonWeapon_C::RunCustomOnEquipFunction()
 
 void ABP_BaseArchonWeapon_C::RunCustomOnUnequipFunction()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "RunCustomOnUnequipFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunCustomOnUnequipFunction", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1244,10 +1120,8 @@ void ABP_BaseArchonWeapon_C::RunCustomOnUnequipFunction()
 
 void ABP_BaseArchonWeapon_C::DeactivateWeaponComponentsInCity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "DeactivateWeaponComponentsInCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateWeaponComponentsInCity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1256,15 +1130,13 @@ void ABP_BaseArchonWeapon_C::DeactivateWeaponComponentsInCity()
 // Function BP_BaseArchonWeapon.BP_BaseArchonWeapon_C.AddWeaponInputList
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UClass*>&                  InputComponentClass                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UClass*>&                  InputComponentClass                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          BindingsOwner                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABP_BaseArchonWeapon_C::AddWeaponInputList(TArray<class UClass*>& InputComponentClass, class UObject* BindingsOwner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "AddWeaponInputList");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddWeaponInputList", FnName));
 
 	Params::BP_BaseArchonWeapon_C_AddWeaponInputList Parms{};
 
@@ -1282,10 +1154,8 @@ void ABP_BaseArchonWeapon_C::AddWeaponInputList(TArray<class UClass*>& InputComp
 
 void ABP_BaseArchonWeapon_C::RemoveWeaponInputList()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "RemoveWeaponInputList");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveWeaponInputList", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1300,10 +1170,8 @@ void ABP_BaseArchonWeapon_C::RemoveWeaponInputList()
 
 void ABP_BaseArchonWeapon_C::AddWeaponInput(class UClass* InputClassToAdd, class UObject* BindingsOwner, class UArchonInputComponent** Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "AddWeaponInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddWeaponInput", FnName));
 
 	Params::BP_BaseArchonWeapon_C_AddWeaponInput Parms{};
 
@@ -1324,10 +1192,8 @@ void ABP_BaseArchonWeapon_C::AddWeaponInput(class UClass* InputClassToAdd, class
 
 void ABP_BaseArchonWeapon_C::RemoveWeaponInput(class UArchonInputComponent* InputToRemove)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "RemoveWeaponInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveWeaponInput", FnName));
 
 	Params::BP_BaseArchonWeapon_C_RemoveWeaponInput Parms{};
 
@@ -1342,26 +1208,22 @@ void ABP_BaseArchonWeapon_C::RemoveWeaponInput(class UArchonInputComponent* Inpu
 
 void ABP_BaseArchonWeapon_C::WeaponSeparationFixup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "WeaponSeparationFixup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WeaponSeparationFixup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BP_BaseArchonWeapon.BP_BaseArchonWeapon_C.ApplyTransmogFromClass
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UClass*                           ClassName                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABP_BaseArchonWeapon_C::ApplyTransmogFromClass(class UClass* ClassName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ApplyTransmogFromClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyTransmogFromClass", FnName));
 
 	Params::BP_BaseArchonWeapon_C_ApplyTransmogFromClass Parms{};
 
@@ -1376,10 +1238,8 @@ void ABP_BaseArchonWeapon_C::ApplyTransmogFromClass(class UClass* ClassName)
 
 void ABP_BaseArchonWeapon_C::OnRep_WeaponPartComponents()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OnRep_WeaponPartComponents");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_WeaponPartComponents", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1392,10 +1252,8 @@ void ABP_BaseArchonWeapon_C::OnRep_WeaponPartComponents()
 
 void ABP_BaseArchonWeapon_C::GetActionsAnimset(struct Factions_animset_str* ActionsAnimset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetActionsAnimset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetActionsAnimset", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetActionsAnimset Parms{};
 
@@ -1413,10 +1271,8 @@ void ABP_BaseArchonWeapon_C::GetActionsAnimset(struct Factions_animset_str* Acti
 
 void ABP_BaseArchonWeapon_C::GetLocoAnimset(struct Floco_animset_str* LocoAnimset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetLocoAnimset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLocoAnimset", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetLocoAnimset Parms{};
 
@@ -1430,14 +1286,12 @@ void ABP_BaseArchonWeapon_C::GetLocoAnimset(struct Floco_animset_str* LocoAnimse
 // Function BP_BaseArchonWeapon.BP_BaseArchonWeapon_C.GetIntroAnimations
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UAnimSequenceBase*>*       IntroAnimations                                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UAnimSequenceBase*>*       IntroAnimations                                        (Parm, OutParm, ZeroConstructor)
 
 void ABP_BaseArchonWeapon_C::GetIntroAnimations(TArray<class UAnimSequenceBase*>* IntroAnimations)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetIntroAnimations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIntroAnimations", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetIntroAnimations Parms{};
 
@@ -1458,10 +1312,8 @@ void ABP_BaseArchonWeapon_C::GetIntroAnimations(TArray<class UAnimSequenceBase*>
 
 void ABP_BaseArchonWeapon_C::GetPresentationInfo(ECharacterBodyType BodyType, const class FString& ItemId_0, TSoftObjectPtr<class USkeletalMesh>* SkeletalMesh, struct FVector* DisplayOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetPresentationInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPresentationInfo", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetPresentationInfo Parms{};
 
@@ -1485,10 +1337,8 @@ void ABP_BaseArchonWeapon_C::GetPresentationInfo(ECharacterBodyType BodyType, co
 
 void ABP_BaseArchonWeapon_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetDefaultSecondaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultSecondaryDye", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetDefaultSecondaryDye Parms{};
 
@@ -1506,10 +1356,8 @@ void ABP_BaseArchonWeapon_C::GetDefaultSecondaryDye(class FName* DyeRowName)
 
 void ABP_BaseArchonWeapon_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetDefaultPrimaryDye");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultPrimaryDye", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetDefaultPrimaryDye Parms{};
 
@@ -1527,10 +1375,8 @@ void ABP_BaseArchonWeapon_C::GetDefaultPrimaryDye(class FName* DyeRowName)
 
 void ABP_BaseArchonWeapon_C::SpecialAttackReady(bool* QReady)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "SpecialAttackReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpecialAttackReady", FnName));
 
 	Params::BP_BaseArchonWeapon_C_SpecialAttackReady Parms{};
 
@@ -1548,10 +1394,8 @@ void ABP_BaseArchonWeapon_C::SpecialAttackReady(bool* QReady)
 
 void ABP_BaseArchonWeapon_C::GetUsesAutoAttachment(bool* UsesAutoAttachment_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetUsesAutoAttachment");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetUsesAutoAttachment", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetUsesAutoAttachment Parms{};
 
@@ -1569,10 +1413,8 @@ void ABP_BaseArchonWeapon_C::GetUsesAutoAttachment(bool* UsesAutoAttachment_0)
 
 void ABP_BaseArchonWeapon_C::GetBackSocketName(class FName* BackSocket)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetBackSocketName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBackSocketName", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetBackSocketName Parms{};
 
@@ -1591,10 +1433,8 @@ void ABP_BaseArchonWeapon_C::GetBackSocketName(class FName* BackSocket)
 
 void ABP_BaseArchonWeapon_C::ActivateSpecialAbilities_Interface(EAbilitySlot SlotToActivate, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ActivateSpecialAbilities_Interface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateSpecialAbilities_Interface", FnName));
 
 	Params::BP_BaseArchonWeapon_C_ActivateSpecialAbilities_Interface Parms{};
 
@@ -1614,10 +1454,8 @@ void ABP_BaseArchonWeapon_C::ActivateSpecialAbilities_Interface(EAbilitySlot Slo
 
 void ABP_BaseArchonWeapon_C::GetWeaponAimPivotLocation(struct FVector* PIvotLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetWeaponAimPivotLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponAimPivotLocation", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetWeaponAimPivotLocation Parms{};
 
@@ -1635,10 +1473,8 @@ void ABP_BaseArchonWeapon_C::GetWeaponAimPivotLocation(struct FVector* PIvotLoca
 
 void ABP_BaseArchonWeapon_C::GetBaseElementalHealthDamageModifier(float* BaseElementalHealthDamageModifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetBaseElementalHealthDamageModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBaseElementalHealthDamageModifier", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetBaseElementalHealthDamageModifier Parms{};
 
@@ -1656,10 +1492,8 @@ void ABP_BaseArchonWeapon_C::GetBaseElementalHealthDamageModifier(float* BaseEle
 
 void ABP_BaseArchonWeapon_C::GetHammerClipOffset(struct FTransform* ClipOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetHammerClipOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHammerClipOffset", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetHammerClipOffset Parms{};
 
@@ -1678,10 +1512,8 @@ void ABP_BaseArchonWeapon_C::GetHammerClipOffset(struct FTransform* ClipOffset)
 
 void ABP_BaseArchonWeapon_C::GetWeaponPartByType(EWeaponPartType WeaponPartType, class Uweapon_part_base_bpc_C** WeaponPartRef)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetWeaponPartByType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponPartByType", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetWeaponPartByType Parms{};
 
@@ -1701,10 +1533,8 @@ void ABP_BaseArchonWeapon_C::GetWeaponPartByType(EWeaponPartType WeaponPartType,
 
 void ABP_BaseArchonWeapon_C::GetTeamWeaponIcon(class UTexture2D** IconTexture)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetTeamWeaponIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTeamWeaponIcon", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetTeamWeaponIcon Parms{};
 
@@ -1722,10 +1552,8 @@ void ABP_BaseArchonWeapon_C::GetTeamWeaponIcon(class UTexture2D** IconTexture)
 
 void ABP_BaseArchonWeapon_C::GetSlowChargeBaseSpeed(float* SlowChargeBaseSpeed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetSlowChargeBaseSpeed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSlowChargeBaseSpeed", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetSlowChargeBaseSpeed Parms{};
 
@@ -1751,10 +1579,8 @@ void ABP_BaseArchonWeapon_C::GetSlowChargeBaseSpeed(float* SlowChargeBaseSpeed)
 
 void ABP_BaseArchonWeapon_C::CustomModifyDamageEventData(const struct FDamageEventData& DamageEventData, class AActor* DamagedActor, const struct FGameplayTagContainer& DamageTags, bool HasHitResult, const struct FHitResult& HitResult, bool* ModifiedDamageEventData, struct FDamageEventData* OverriddenDamageEventData, bool* ShouldOverrideDamageTags, struct FGameplayTagContainer* OverriddenDamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "CustomModifyDamageEventData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomModifyDamageEventData", FnName));
 
 	Params::BP_BaseArchonWeapon_C_CustomModifyDamageEventData Parms{};
 
@@ -1787,10 +1613,8 @@ void ABP_BaseArchonWeapon_C::CustomModifyDamageEventData(const struct FDamageEve
 
 void ABP_BaseArchonWeapon_C::GetModifyDamageEventPriority(int32* Priority)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetModifyDamageEventPriority");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetModifyDamageEventPriority", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetModifyDamageEventPriority Parms{};
 
@@ -1808,10 +1632,8 @@ void ABP_BaseArchonWeapon_C::GetModifyDamageEventPriority(int32* Priority)
 
 void ABP_BaseArchonWeapon_C::HasReticle(bool* HasReticle_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "HasReticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasReticle", FnName));
 
 	Params::BP_BaseArchonWeapon_C_HasReticle Parms{};
 
@@ -1829,10 +1651,8 @@ void ABP_BaseArchonWeapon_C::HasReticle(bool* HasReticle_0)
 
 void ABP_BaseArchonWeapon_C::IsReticleVisible(bool* IsVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "IsReticleVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsReticleVisible", FnName));
 
 	Params::BP_BaseArchonWeapon_C_IsReticleVisible Parms{};
 
@@ -1852,10 +1672,8 @@ void ABP_BaseArchonWeapon_C::IsReticleVisible(bool* IsVisible)
 
 void ABP_BaseArchonWeapon_C::GetReticleData(bool* ValidHit, Ereticle_type* ReticleType, float* AlphaToApply)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetReticleData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetReticleData", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetReticleData Parms{};
 
@@ -1880,10 +1698,8 @@ void ABP_BaseArchonWeapon_C::GetReticleData(bool* ValidHit, Ereticle_type* Retic
 
 void ABP_BaseArchonWeapon_C::GetYCooldown(float* Current, float* MaxValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetYCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetYCooldown", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetYCooldown Parms{};
 
@@ -1905,10 +1721,8 @@ void ABP_BaseArchonWeapon_C::GetYCooldown(float* Current, float* MaxValue)
 
 void ABP_BaseArchonWeapon_C::GetXCooldown(float* Current, float* MaxValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetXCooldown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetXCooldown", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetXCooldown Parms{};
 
@@ -1929,10 +1743,8 @@ void ABP_BaseArchonWeapon_C::GetXCooldown(float* Current, float* MaxValue)
 
 void ABP_BaseArchonWeapon_C::GetWeaponAttackInfo(struct Fui_weapon_attack_info* OutputInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetWeaponAttackInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponAttackInfo", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetWeaponAttackInfo Parms{};
 
@@ -1951,10 +1763,8 @@ void ABP_BaseArchonWeapon_C::GetWeaponAttackInfo(struct Fui_weapon_attack_info* 
 
 void ABP_BaseArchonWeapon_C::GetComboAttackInfo(Eui_combo_attacktype AttackType, struct Fui_combo_attack_info* OutputInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetComboAttackInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetComboAttackInfo", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetComboAttackInfo Parms{};
 
@@ -1968,16 +1778,14 @@ void ABP_BaseArchonWeapon_C::GetComboAttackInfo(Eui_combo_attacktype AttackType,
 
 
 // Function BP_BaseArchonWeapon.BP_BaseArchonWeapon_C.GetComboMoveInfo
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fui_comboArray>*          ComboMoves                                             (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fui_comboArray>*          ComboMoves                                             (Parm, OutParm, ZeroConstructor)
 
 void ABP_BaseArchonWeapon_C::GetComboMoveInfo(TArray<struct Fui_comboArray>* ComboMoves)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "GetComboMoveInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetComboMoveInfo", FnName));
 
 	Params::BP_BaseArchonWeapon_C_GetComboMoveInfo Parms{};
 
@@ -1996,10 +1804,8 @@ void ABP_BaseArchonWeapon_C::GetComboMoveInfo(TArray<struct Fui_comboArray>* Com
 
 bool ABP_BaseArchonWeapon_C::CanExecuteComboTransition(const struct FComboInputBuffer& ComboInputBuffer) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "CanExecuteComboTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanExecuteComboTransition", FnName));
 
 	Params::BP_BaseArchonWeapon_C_CanExecuteComboTransition Parms{};
 
@@ -2024,10 +1830,8 @@ bool ABP_BaseArchonWeapon_C::CanExecuteComboTransition(const struct FComboInputB
 
 void ABP_BaseArchonWeapon_C::ActivateTrail(class UParticleSystem* InParticle_System, float InLifetime, class FName InFirstSocketName_0, class FName InSecondSocketName_0, class UParticleSystem* InSecondaryParticle, class FName InSecondarySocketName, const struct FLinearColor& InAspectColor) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "ActivateTrail");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateTrail", FnName));
 
 	Params::BP_BaseArchonWeapon_C_ActivateTrail Parms{};
 
@@ -2050,10 +1854,8 @@ void ABP_BaseArchonWeapon_C::ActivateTrail(class UParticleSystem* InParticle_Sys
 
 bool ABP_BaseArchonWeapon_C::HasFinishedLoading() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "HasFinishedLoading");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasFinishedLoading", FnName));
 
 	Params::BP_BaseArchonWeapon_C_HasFinishedLoading Parms{};
 
@@ -2068,10 +1870,8 @@ bool ABP_BaseArchonWeapon_C::HasFinishedLoading() const
 
 void ABP_BaseArchonWeapon_C::OutputDebugInformation() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_BaseArchonWeapon_C", "OutputDebugInformation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OutputDebugInformation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

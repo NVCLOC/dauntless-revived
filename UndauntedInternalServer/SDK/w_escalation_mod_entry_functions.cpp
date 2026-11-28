@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_escalation_mod_entry_C::ExecuteUbergraph_w_escalation_mod_entry(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_C", "ExecuteUbergraph_w_escalation_mod_entry");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_escalation_mod_entry_C", "ExecuteUbergraph_w_escalation_mod_entry", FuncInfo);
 
 	Params::w_escalation_mod_entry_C_ExecuteUbergraph_w_escalation_mod_entry Parms{};
 
@@ -46,10 +44,8 @@ void Uw_escalation_mod_entry_C::ExecuteUbergraph_w_escalation_mod_entry(int32 En
 
 void Uw_escalation_mod_entry_C::UpdateDisplay(const class FText& Name_0, const class FText& Description, const TSoftObjectPtr<class UTexture2D>& IconPtr, float DescriptionWrapLength)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_C", "UpdateDisplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDisplay", FnName));
 
 	Params::w_escalation_mod_entry_C_UpdateDisplay Parms{};
 
@@ -69,10 +65,8 @@ void Uw_escalation_mod_entry_C::UpdateDisplay(const class FText& Name_0, const c
 
 void Uw_escalation_mod_entry_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_escalation_mod_entry_C_PreConstruct Parms{};
 
@@ -89,10 +83,8 @@ void Uw_escalation_mod_entry_C::PreConstruct(bool IsDesignTime)
 
 void Uw_escalation_mod_entry_C::LoadIcon(TSoftObjectPtr<class UTexture2D> Icon_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_C", "LoadIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadIcon", FnName));
 
 	Params::w_escalation_mod_entry_C_LoadIcon Parms{};
 
@@ -109,10 +101,8 @@ void Uw_escalation_mod_entry_C::LoadIcon(TSoftObjectPtr<class UTexture2D> Icon_0
 
 void Uw_escalation_mod_entry_C::OnLoaded_7901503043E0E9BC513D39986AF428D2(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_mod_entry_C", "OnLoaded_7901503043E0E9BC513D39986AF428D2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_7901503043E0E9BC513D39986AF428D2", FnName));
 
 	Params::w_escalation_mod_entry_C_OnLoaded_7901503043E0E9BC513D39986AF428D2 Parms{};
 

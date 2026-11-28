@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_MenuButtonParent.BPI_MenuButtonParent_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_MenuButtonParent_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_MenuButtonParent_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void ReturnFocusedButton(class Uw_MenuButton_C* FocusedButton);
 

@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass danger_maxed_ge.danger_maxed_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Udanger_maxed_ge_C final : public UGameplayEffect
 {
 public:

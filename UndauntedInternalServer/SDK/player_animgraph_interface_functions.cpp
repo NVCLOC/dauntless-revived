@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iplayer_animgraph_interface_C::SetWeaponOnBack(bool OnBack)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_animgraph_interface_C", "SetWeaponOnBack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetWeaponOnBack", FnName));
 
 	Params::player_animgraph_interface_C_SetWeaponOnBack Parms{};
 
@@ -44,10 +42,8 @@ void Iplayer_animgraph_interface_C::SetWeaponOnBack(bool OnBack)
 
 void Iplayer_animgraph_interface_C::SetCBladePullAttachTarget(class UPrimitiveComponent* AttachTarget, const struct FVector& ImpactPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_animgraph_interface_C", "SetCBladePullAttachTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCBladePullAttachTarget", FnName));
 
 	Params::player_animgraph_interface_C_SetCBladePullAttachTarget Parms{};
 
@@ -61,18 +57,16 @@ void Iplayer_animgraph_interface_C::SetCBladePullAttachTarget(class UPrimitiveCo
 // Function player_animgraph_interface.player_animgraph_interface_C.SetCBladeEnablePullAim
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Iplayer_animgraph_interface_C::SetCBladeEnablePullAim(bool enable)
+void Iplayer_animgraph_interface_C::SetCBladeEnablePullAim(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_animgraph_interface_C", "SetCBladeEnablePullAim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCBladeEnablePullAim", FnName));
 
 	Params::player_animgraph_interface_C_SetCBladeEnablePullAim Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	AsUObject()->ProcessEvent(Func, &Parms);
 }
@@ -85,10 +79,8 @@ void Iplayer_animgraph_interface_C::SetCBladeEnablePullAim(bool enable)
 
 void Iplayer_animgraph_interface_C::SetCBladePullAimTarget(class UPrimitiveComponent* AimTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_animgraph_interface_C", "SetCBladePullAimTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCBladePullAimTarget", FnName));
 
 	Params::player_animgraph_interface_C_SetCBladePullAimTarget Parms{};
 
@@ -105,10 +97,8 @@ void Iplayer_animgraph_interface_C::SetCBladePullAimTarget(class UPrimitiveCompo
 
 void Iplayer_animgraph_interface_C::SetCBladePullAimRotation(const struct FRotator& Rotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_animgraph_interface_C", "SetCBladePullAimRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCBladePullAimRotation", FnName));
 
 	Params::player_animgraph_interface_C_SetCBladePullAimRotation Parms{};
 
@@ -125,10 +115,8 @@ void Iplayer_animgraph_interface_C::SetCBladePullAimRotation(const struct FRotat
 
 void Iplayer_animgraph_interface_C::EnableAiming(const struct Fplayer_aim_request& AimRequest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_animgraph_interface_C", "EnableAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EnableAiming", FnName));
 
 	Params::player_animgraph_interface_C_EnableAiming Parms{};
 
@@ -145,10 +133,8 @@ void Iplayer_animgraph_interface_C::EnableAiming(const struct Fplayer_aim_reques
 
 void Iplayer_animgraph_interface_C::UpdateAimOffsetTarget(const struct FVector& Target)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_animgraph_interface_C", "UpdateAimOffsetTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateAimOffsetTarget", FnName));
 
 	Params::player_animgraph_interface_C_UpdateAimOffsetTarget Parms{};
 
@@ -168,10 +154,8 @@ void Iplayer_animgraph_interface_C::UpdateAimOffsetTarget(const struct FVector& 
 
 void Iplayer_animgraph_interface_C::SetSecondaryMotion(bool SkirtHeavyAlpha, bool SkirtLightAlpha, bool TabardAdjustAlpha, bool UseShoulderPad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_animgraph_interface_C", "SetSecondaryMotion");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetSecondaryMotion", FnName));
 
 	Params::player_animgraph_interface_C_SetSecondaryMotion Parms{};
 
@@ -191,10 +175,8 @@ void Iplayer_animgraph_interface_C::SetSecondaryMotion(bool SkirtHeavyAlpha, boo
 
 void Iplayer_animgraph_interface_C::SetIsClient(bool IsClient)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_animgraph_interface_C", "SetIsClient");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetIsClient", FnName));
 
 	Params::player_animgraph_interface_C_SetIsClient Parms{};
 
@@ -209,10 +191,8 @@ void Iplayer_animgraph_interface_C::SetIsClient(bool IsClient)
 
 void Iplayer_animgraph_interface_C::DisableAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_animgraph_interface_C", "DisableAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DisableAiming", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }

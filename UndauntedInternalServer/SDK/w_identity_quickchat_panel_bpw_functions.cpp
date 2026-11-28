@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_identity_quickchat_panel_bpw_C::ExecuteUbergraph_w_identity_quickchat_panel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickchat_panel_bpw_C", "ExecuteUbergraph_w_identity_quickchat_panel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_identity_quickchat_panel_bpw_C", "ExecuteUbergraph_w_identity_quickchat_panel_bpw", FuncInfo);
 
 	Params::w_identity_quickchat_panel_bpw_C_ExecuteUbergraph_w_identity_quickchat_panel_bpw Parms{};
 
@@ -36,15 +34,25 @@ void Uw_identity_quickchat_panel_bpw_C::ExecuteUbergraph_w_identity_quickchat_pa
 }
 
 
+// Function w_identity_quickchat_panel_bpw.w_identity_quickchat_panel_bpw_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void Uw_identity_quickchat_panel_bpw_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function w_identity_quickchat_panel_bpw.w_identity_quickchat_panel_bpw_C.SelectQuickChat
 // (Event, Protected, BlueprintEvent)
 
 void Uw_identity_quickchat_panel_bpw_C::SelectQuickChat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickchat_panel_bpw_C", "SelectQuickChat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectQuickChat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,24 +63,8 @@ void Uw_identity_quickchat_panel_bpw_C::SelectQuickChat()
 
 void Uw_identity_quickchat_panel_bpw_C::SelectRadialSlot()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickchat_panel_bpw_C", "SelectRadialSlot");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_identity_quickchat_panel_bpw.w_identity_quickchat_panel_bpw_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void Uw_identity_quickchat_panel_bpw_C::Construct()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickchat_panel_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectRadialSlot", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uai_coordination_manager_bpc_C::ExecuteUbergraph_ai_coordination_manager_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "ExecuteUbergraph_ai_coordination_manager_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ai_coordination_manager_bpc_C", "ExecuteUbergraph_ai_coordination_manager_bpc", FuncInfo);
 
 	Params::ai_coordination_manager_bpc_C_ExecuteUbergraph_ai_coordination_manager_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Uai_coordination_manager_bpc_C::ExecuteUbergraph_ai_coordination_manager_bp
 
 void Uai_coordination_manager_bpc_C::UpdateGroups()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "UpdateGroups");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateGroups", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uai_coordination_manager_bpc_C::UpdateGroups()
 
 void Uai_coordination_manager_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uai_coordination_manager_bpc_C::ReceiveBeginPlay()
 
 void Uai_coordination_manager_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::ai_coordination_manager_bpc_C_ReceiveTick Parms{};
 
@@ -85,17 +77,15 @@ void Uai_coordination_manager_bpc_C::ReceiveTick(float DeltaSeconds)
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.CreateAgentGroup
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UClass*>&                  Rules                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UClass*>&                  Rules                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // struct FGuid*                           GroupGUID                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::CreateAgentGroup(TArray<class UClass*>& Rules, struct FGuid* GroupGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "CreateAgentGroup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CreateAgentGroup", FnName));
 
 	Params::ai_coordination_manager_bpc_C_CreateAgentGroup Parms{};
 
@@ -111,17 +101,15 @@ void Uai_coordination_manager_bpc_C::CreateAgentGroup(TArray<class UClass*>& Rul
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.AddAgentToGroup_Internal
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class Uai_coordination_agent_bpc_C*     Agent                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FGuid&                     GroupId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::AddAgentToGroup_Internal(class Uai_coordination_agent_bpc_C* Agent, const struct FGuid& GroupId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "AddAgentToGroup_Internal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddAgentToGroup_Internal", FnName));
 
 	Params::ai_coordination_manager_bpc_C_AddAgentToGroup_Internal Parms{};
 
@@ -133,7 +121,7 @@ void Uai_coordination_manager_bpc_C::AddAgentToGroup_Internal(class Uai_coordina
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.FindFirstIndexOfAgent
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class Uai_coordination_agent_bpc_C*     Agent                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32*                                  GroupIndex                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -141,10 +129,8 @@ void Uai_coordination_manager_bpc_C::AddAgentToGroup_Internal(class Uai_coordina
 
 void Uai_coordination_manager_bpc_C::FindFirstIndexOfAgent(class Uai_coordination_agent_bpc_C* Agent, int32* GroupIndex, int32* AgentIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "FindFirstIndexOfAgent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindFirstIndexOfAgent", FnName));
 
 	Params::ai_coordination_manager_bpc_C_FindFirstIndexOfAgent Parms{};
 
@@ -161,17 +147,15 @@ void Uai_coordination_manager_bpc_C::FindFirstIndexOfAgent(class Uai_coordinatio
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.AddClaim
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class Uai_coordination_agent_bpc_C*     ClaimingAgent                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Ecoordination_message_type              ClaimedType                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::AddClaim(class Uai_coordination_agent_bpc_C* ClaimingAgent, Ecoordination_message_type ClaimedType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "AddClaim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddClaim", FnName));
 
 	Params::ai_coordination_manager_bpc_C_AddClaim Parms{};
 
@@ -191,10 +175,8 @@ void Uai_coordination_manager_bpc_C::AddClaim(class Uai_coordination_agent_bpc_C
 
 void Uai_coordination_manager_bpc_C::ClaimExists(const struct FGuid& GroupId, Ecoordination_message_type Type, bool* ClaimExists_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "ClaimExists");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClaimExists", FnName));
 
 	Params::ai_coordination_manager_bpc_C_ClaimExists Parms{};
 
@@ -209,7 +191,7 @@ void Uai_coordination_manager_bpc_C::ClaimExists(const struct FGuid& GroupId, Ec
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.FindIndexOfClaim
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32                                   GroupIndex                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Ecoordination_message_type              TaskType                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -217,10 +199,8 @@ void Uai_coordination_manager_bpc_C::ClaimExists(const struct FGuid& GroupId, Ec
 
 void Uai_coordination_manager_bpc_C::FindIndexOfClaim(int32 GroupIndex, Ecoordination_message_type TaskType, int32* ClaimIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "FindIndexOfClaim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindIndexOfClaim", FnName));
 
 	Params::ai_coordination_manager_bpc_C_FindIndexOfClaim Parms{};
 
@@ -235,17 +215,15 @@ void Uai_coordination_manager_bpc_C::FindIndexOfClaim(int32 GroupIndex, Ecoordin
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.RemoveClaimByType
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FGuid&                     GroupId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Ecoordination_message_type              Type                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::RemoveClaimByType(const struct FGuid& GroupId, Ecoordination_message_type Type)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "RemoveClaimByType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveClaimByType", FnName));
 
 	Params::ai_coordination_manager_bpc_C_RemoveClaimByType Parms{};
 
@@ -264,10 +242,8 @@ void Uai_coordination_manager_bpc_C::RemoveClaimByType(const struct FGuid& Group
 
 void Uai_coordination_manager_bpc_C::PushMessageToGroup(struct Fcoordination_message& coordination_message, const struct FGuid& GroupId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "PushMessageToGroup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PushMessageToGroup", FnName));
 
 	Params::ai_coordination_manager_bpc_C_PushMessageToGroup Parms{};
 
@@ -285,14 +261,12 @@ void Uai_coordination_manager_bpc_C::PushMessageToGroup(struct Fcoordination_mes
 // Parameters:
 // const struct Fcoordination_message&     Message                                                (BlueprintVisible, BlueprintReadOnly, Parm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FGuid&                     GroupId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class Uai_coordination_agent_bpc_C*>*Agents                                                 (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class Uai_coordination_agent_bpc_C*>*Agents                                                 (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Uai_coordination_manager_bpc_C::GetMessageTargets(const struct Fcoordination_message& Message, const struct FGuid& GroupId, TArray<class Uai_coordination_agent_bpc_C*>* Agents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "GetMessageTargets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMessageTargets", FnName));
 
 	Params::ai_coordination_manager_bpc_C_GetMessageTargets Parms{};
 
@@ -307,17 +281,15 @@ void Uai_coordination_manager_bpc_C::GetMessageTargets(const struct Fcoordinatio
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.ClearPendingMessagesOfType
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Ecoordination_message_type              MessageType                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FGuid&                     GroupId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::ClearPendingMessagesOfType(Ecoordination_message_type MessageType, const struct FGuid& GroupId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "ClearPendingMessagesOfType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearPendingMessagesOfType", FnName));
 
 	Params::ai_coordination_manager_bpc_C_ClearPendingMessagesOfType Parms{};
 
@@ -329,17 +301,15 @@ void Uai_coordination_manager_bpc_C::ClearPendingMessagesOfType(Ecoordination_me
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.RemoveClaimsByAgent
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FGuid&                     GroupId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class Uai_coordination_agent_bpc_C*     Agent                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::RemoveClaimsByAgent(const struct FGuid& GroupId, class Uai_coordination_agent_bpc_C* Agent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "RemoveClaimsByAgent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveClaimsByAgent", FnName));
 
 	Params::ai_coordination_manager_bpc_C_RemoveClaimsByAgent Parms{};
 
@@ -351,17 +321,15 @@ void Uai_coordination_manager_bpc_C::RemoveClaimsByAgent(const struct FGuid& Gro
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.RemoveAgentFromGroup
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class Uai_coordination_agent_bpc_C*     Agent                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FGuid&                     GroupId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::RemoveAgentFromGroup(class Uai_coordination_agent_bpc_C* Agent, const struct FGuid& GroupId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "RemoveAgentFromGroup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveAgentFromGroup", FnName));
 
 	Params::ai_coordination_manager_bpc_C_RemoveAgentFromGroup Parms{};
 
@@ -373,17 +341,15 @@ void Uai_coordination_manager_bpc_C::RemoveAgentFromGroup(class Uai_coordination
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.RegisterDangerZone
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FGuid&                     GroupId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct Fdanger_zone&              NewDangerZone                                          (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::RegisterDangerZone(const struct FGuid& GroupId, const struct Fdanger_zone& NewDangerZone)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "RegisterDangerZone");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterDangerZone", FnName));
 
 	Params::ai_coordination_manager_bpc_C_RegisterDangerZone Parms{};
 
@@ -402,10 +368,8 @@ void Uai_coordination_manager_bpc_C::RegisterDangerZone(const struct FGuid& Grou
 
 void Uai_coordination_manager_bpc_C::RemoveDangerZone(const struct FGuid& GroupId, const struct FGuid& DangerZoneGUID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "RemoveDangerZone");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveDangerZone", FnName));
 
 	Params::ai_coordination_manager_bpc_C_RemoveDangerZone Parms{};
 
@@ -425,10 +389,8 @@ void Uai_coordination_manager_bpc_C::RemoveDangerZone(const struct FGuid& GroupI
 
 void Uai_coordination_manager_bpc_C::IsLocationInDangerZone(const struct FVector& Location, struct Fdanger_zone& DangerZone, bool* IsInDangerZone)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "IsLocationInDangerZone");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLocationInDangerZone", FnName));
 
 	Params::ai_coordination_manager_bpc_C_IsLocationInDangerZone Parms{};
 
@@ -454,10 +416,8 @@ void Uai_coordination_manager_bpc_C::IsLocationInDangerZone(const struct FVector
 
 void Uai_coordination_manager_bpc_C::IsLocationInAnyDangerZone(const struct FGuid& GroupId, const struct FVector& Location, bool* IsInDangerZone, struct Fdanger_zone* Zone)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "IsLocationInAnyDangerZone");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLocationInAnyDangerZone", FnName));
 
 	Params::ai_coordination_manager_bpc_C_IsLocationInAnyDangerZone Parms{};
 
@@ -475,16 +435,14 @@ void Uai_coordination_manager_bpc_C::IsLocationInAnyDangerZone(const struct FGui
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.OnAgentDestroyed
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           DestroyedActor                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::OnAgentDestroyed(class AActor* DestroyedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "OnAgentDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAgentDestroyed", FnName));
 
 	Params::ai_coordination_manager_bpc_C_OnAgentDestroyed Parms{};
 
@@ -495,18 +453,16 @@ void Uai_coordination_manager_bpc_C::OnAgentDestroyed(class AActor* DestroyedAct
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.FindAllGroupsContainingAgent
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class Uai_coordination_agent_bpc_C*     Agent                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<int32>*                          GroupIndexes                                           (Parm, OutParm, HasGetValueTypeHash)
-// TArray<int32>*                          AgentIndexes                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<int32>*                          GroupIndexes                                           (Parm, OutParm, ZeroConstructor)
+// TArray<int32>*                          AgentIndexes                                           (Parm, OutParm, ZeroConstructor)
 
 void Uai_coordination_manager_bpc_C::FindAllGroupsContainingAgent(class Uai_coordination_agent_bpc_C* Agent, TArray<int32>* GroupIndexes, TArray<int32>* AgentIndexes)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "FindAllGroupsContainingAgent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindAllGroupsContainingAgent", FnName));
 
 	Params::ai_coordination_manager_bpc_C_FindAllGroupsContainingAgent Parms{};
 
@@ -523,16 +479,14 @@ void Uai_coordination_manager_bpc_C::FindAllGroupsContainingAgent(class Uai_coor
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.RemoveGroupByGUID
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FGuid&                     GroupId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::RemoveGroupByGUID(const struct FGuid& GroupId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "RemoveGroupByGUID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveGroupByGUID", FnName));
 
 	Params::ai_coordination_manager_bpc_C_RemoveGroupByGUID Parms{};
 
@@ -543,17 +497,15 @@ void Uai_coordination_manager_bpc_C::RemoveGroupByGUID(const struct FGuid& Group
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.FindIndexOfGroup
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // const struct FGuid&                     GroupId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32*                                  Index_0                                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_coordination_manager_bpc_C::FindIndexOfGroup(const struct FGuid& GroupId, int32* Index_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "FindIndexOfGroup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindIndexOfGroup", FnName));
 
 	Params::ai_coordination_manager_bpc_C_FindIndexOfGroup Parms{};
 
@@ -567,17 +519,15 @@ void Uai_coordination_manager_bpc_C::FindIndexOfGroup(const struct FGuid& GroupI
 
 
 // Function ai_coordination_manager_bpc.ai_coordination_manager_bpc_C.GetGroupMembers
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // const struct FGuid&                     GroupId                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class Uai_coordination_agent_bpc_C*>*Agents                                                 (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class Uai_coordination_agent_bpc_C*>*Agents                                                 (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Uai_coordination_manager_bpc_C::GetGroupMembers(const struct FGuid& GroupId, TArray<class Uai_coordination_agent_bpc_C*>* Agents) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_coordination_manager_bpc_C", "GetGroupMembers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetGroupMembers", FnName));
 
 	Params::ai_coordination_manager_bpc_C_GetGroupMembers Parms{};
 

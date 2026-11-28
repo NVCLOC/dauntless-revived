@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Uthreat_level_library_C::GetThreatLevelRangeForPlayerHunt(class FString& PlayerHuntId, class UObject* __WorldContext, int32* MinThreatLevel, int32* MaxThreatLevel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "GetThreatLevelRangeForPlayerHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "GetThreatLevelRangeForPlayerHunt", FuncInfo);
 
 	Params::threat_level_library_C_GetThreatLevelRangeForPlayerHunt Parms{};
 
@@ -53,15 +51,13 @@ void Uthreat_level_library_C::GetThreatLevelRangeForPlayerHunt(class FString& Pl
 // Parameters:
 // class FString&                          PlayerHuntId                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TMap<class FName, struct Fmin_and_max_rewards>*ItemMinAndMax                                          (Parm, OutParm)
-// TMap<class FName, struct Fmin_and_max_rewards>*ProgressionMinAndMax                                   (Parm, OutParm)
+// TMap<class FName, struct Fmin_and_max_rewards>*ItemMinAndMax                                          (Parm, OutParm, ZeroConstructor)
+// TMap<class FName, struct Fmin_and_max_rewards>*ProgressionMinAndMax                                   (Parm, OutParm, ZeroConstructor)
 
 void Uthreat_level_library_C::GetPlayerHuntThreatLevelRewards(class FString& PlayerHuntId, class UObject* __WorldContext, TMap<class FName, struct Fmin_and_max_rewards>* ItemMinAndMax, TMap<class FName, struct Fmin_and_max_rewards>* ProgressionMinAndMax)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "GetPlayerHuntThreatLevelRewards");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "GetPlayerHuntThreatLevelRewards", FuncInfo);
 
 	Params::threat_level_library_C_GetPlayerHuntThreatLevelRewards Parms{};
 
@@ -91,10 +87,8 @@ void Uthreat_level_library_C::GetPlayerHuntThreatLevelRewards(class FString& Pla
 
 void Uthreat_level_library_C::GetThreatLevelForBehemoth(class FName BehemothMetaDataName, class UObject* __WorldContext, bool* Success, int32* ThreatLevel, struct Fthreat_level_data* ThreatLevelData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "GetThreatLevelForBehemoth");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "GetThreatLevelForBehemoth", FuncInfo);
 
 	Params::threat_level_library_C_GetThreatLevelForBehemoth Parms{};
 
@@ -122,19 +116,17 @@ void Uthreat_level_library_C::GetThreatLevelForBehemoth(class FName BehemothMeta
 // class FString&                          PlayerHuntId                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
 // bool                                    ShowFirstTimeRewards                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TMap<class FName, struct Fmin_and_max_rewards>*SuccessItemReward                                      (Parm, OutParm)
-// TMap<class FName, struct Fmin_and_max_rewards>*SuccessProgressReward                                  (Parm, OutParm)
+// TMap<class FName, struct Fmin_and_max_rewards>*SuccessItemReward                                      (Parm, OutParm, ZeroConstructor)
+// TMap<class FName, struct Fmin_and_max_rewards>*SuccessProgressReward                                  (Parm, OutParm, ZeroConstructor)
 // class FName*                            FirstCompletionItemReward                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FProgressTrackEvent>*     FirstCompletionSuccessProgress                         (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FProgressTrackEvent>*     FirstCompletionSuccessProgress                         (Parm, OutParm, ZeroConstructor)
 // bool*                                   HasHuntPassReward                                      (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // struct FGameplayReward*                 HuntPassReward                                         (Parm, OutParm)
 
 void Uthreat_level_library_C::GetPossibleRewardsForPlayerHunt(const class UObject* WorldContextObject, class APlayerController* PlayerController, class FString& PlayerHuntId, bool ShowFirstTimeRewards, class UObject* __WorldContext, TMap<class FName, struct Fmin_and_max_rewards>* SuccessItemReward, TMap<class FName, struct Fmin_and_max_rewards>* SuccessProgressReward, class FName* FirstCompletionItemReward, TArray<struct FProgressTrackEvent>* FirstCompletionSuccessProgress, bool* HasHuntPassReward, struct FGameplayReward* HuntPassReward)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "GetPossibleRewardsForPlayerHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "GetPossibleRewardsForPlayerHunt", FuncInfo);
 
 	Params::threat_level_library_C_GetPossibleRewardsForPlayerHunt Parms{};
 
@@ -171,17 +163,15 @@ void Uthreat_level_library_C::GetPossibleRewardsForPlayerHunt(const class UObjec
 // Function threat_level_library.threat_level_library_C.UpdateMinAndMaxRewardBounds
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TMap<class FName, struct Fmin_and_max_rewards>&MinMaxMap                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// TMap<class FName, struct Fmin_and_max_rewards>&MinMaxMap                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class FName&                            RewardName                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32&                                  RewardAmount                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uthreat_level_library_C::UpdateMinAndMaxRewardBounds(TMap<class FName, struct Fmin_and_max_rewards>& MinMaxMap, class FName& RewardName, int32& RewardAmount, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "UpdateMinAndMaxRewardBounds");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "UpdateMinAndMaxRewardBounds", FuncInfo);
 
 	Params::threat_level_library_C_UpdateMinAndMaxRewardBounds Parms{};
 
@@ -201,17 +191,15 @@ void Uthreat_level_library_C::UpdateMinAndMaxRewardBounds(TMap<class FName, stru
 // Function threat_level_library.threat_level_library_C.AddFlatValueToRewardMap
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TMap<class FName, struct Fmin_and_max_rewards>&MinMaxMap                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// TMap<class FName, struct Fmin_and_max_rewards>&MinMaxMap                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class FName                             RewardName                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32                                   Amount                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uthreat_level_library_C::AddFlatValueToRewardMap(TMap<class FName, struct Fmin_and_max_rewards>& MinMaxMap, class FName RewardName, int32 Amount, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "AddFlatValueToRewardMap");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "AddFlatValueToRewardMap", FuncInfo);
 
 	Params::threat_level_library_C_AddFlatValueToRewardMap Parms{};
 
@@ -235,10 +223,8 @@ void Uthreat_level_library_C::AddFlatValueToRewardMap(TMap<class FName, struct F
 
 void Uthreat_level_library_C::GetTuningPresetFromThreatLevelRow(struct Fthreat_level_data& ThreatLevelRow, class UObject* __WorldContext, struct Fbehemoth_tuning_data* TuningPreset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "GetTuningPresetFromThreatLevelRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "GetTuningPresetFromThreatLevelRow", FuncInfo);
 
 	Params::threat_level_library_C_GetTuningPresetFromThreatLevelRow Parms{};
 
@@ -264,10 +250,8 @@ void Uthreat_level_library_C::GetTuningPresetFromThreatLevelRow(struct Fthreat_l
 
 void Uthreat_level_library_C::GetRecommendedPowerForThreatLevel(int32 ThreatLevel, bool UnclampedByMaxGearPower, class UObject* __WorldContext, int32* RecommendedPower)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "GetRecommendedPowerForThreatLevel");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "GetRecommendedPowerForThreatLevel", FuncInfo);
 
 	Params::threat_level_library_C_GetRecommendedPowerForThreatLevel Parms{};
 
@@ -292,10 +276,8 @@ void Uthreat_level_library_C::GetRecommendedPowerForThreatLevel(int32 ThreatLeve
 
 void Uthreat_level_library_C::GetThreatLevelDataForLevel(int32 ThreatLevel, class UObject* __WorldContext, struct Fthreat_level_data* ThreatLevelData, bool* Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "GetThreatLevelDataForLevel");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "GetThreatLevelDataForLevel", FuncInfo);
 
 	Params::threat_level_library_C_GetThreatLevelDataForLevel Parms{};
 
@@ -317,14 +299,12 @@ void Uthreat_level_library_C::GetThreatLevelDataForLevel(int32 ThreatLevel, clas
 // Parameters:
 // class FName                             BundleItemId                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FPlayFabCatalogItemQuantity>*UnpackedItems                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FPlayFabCatalogItemQuantity>*UnpackedItems                                          (Parm, OutParm, ZeroConstructor)
 
 void Uthreat_level_library_C::UnpackHuntBundleItems(class FName BundleItemId, class UObject* __WorldContext, TArray<struct FPlayFabCatalogItemQuantity>* UnpackedItems)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "UnpackHuntBundleItems");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "UnpackHuntBundleItems", FuncInfo);
 
 	Params::threat_level_library_C_UnpackHuntBundleItems Parms{};
 
@@ -349,10 +329,8 @@ void Uthreat_level_library_C::UnpackHuntBundleItems(class FName BundleItemId, cl
 
 void Uthreat_level_library_C::GetChallengeLevelRowForPower(class UDataTable* ChallengeLevelTable, int32 DesiredPower, class UObject* __WorldContext, bool* FoundRow, int32* Level)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("threat_level_library_C", "GetChallengeLevelRowForPower");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "threat_level_library_C", "GetChallengeLevelRowForPower", FuncInfo);
 
 	Params::threat_level_library_C_GetChallengeLevelRowForPower Parms{};
 

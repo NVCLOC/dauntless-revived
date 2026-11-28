@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ustory_quest_panel_list_bpw_C::ExecuteUbergraph_story_quest_panel_list_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("story_quest_panel_list_bpw_C", "ExecuteUbergraph_story_quest_panel_list_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "story_quest_panel_list_bpw_C", "ExecuteUbergraph_story_quest_panel_list_bpw", FuncInfo);
 
 	Params::story_quest_panel_list_bpw_C_ExecuteUbergraph_story_quest_panel_list_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ustory_quest_panel_list_bpw_C::ExecuteUbergraph_story_quest_panel_list_bpw(
 
 void Ustory_quest_panel_list_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("story_quest_panel_list_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Ustory_quest_panel_list_bpw_C::Construct()
 
 class UWidget* Ustory_quest_panel_list_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("story_quest_panel_list_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::story_quest_panel_list_bpw_C_GetDefaultFocusedWidget Parms{};
 

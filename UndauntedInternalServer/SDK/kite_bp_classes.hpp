@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "AkAudio_structs.hpp"
+#include "kite_struct_structs.hpp"
+#include "Engine_structs.hpp"
 #include "PlaneBounds_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
-#include "kite_struct_structs.hpp"
+#include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START

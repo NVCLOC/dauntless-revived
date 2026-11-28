@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_debris_vfx.BPI_debris_vfx_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_debris_vfx_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_debris_vfx_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void UpdateDebrisState(const struct FVector& Location, const struct FRotator& Rotation, class UObject* Data);
 	void AddDebrisState(const class UAnimNotifyState* CallerEvent, const struct Fvfx_state_id_struct& StateId);

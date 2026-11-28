@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_options_keybinding_screen_row.w_options_keybinding_screen_row_C
-// 0x0000 (0x0430 - 0x0430)
+// 0x0000 (0x0428 - 0x0428)
 class Uw_options_keybinding_screen_row_C final : public UOptionsKeyBindingWidget
 {
 public:

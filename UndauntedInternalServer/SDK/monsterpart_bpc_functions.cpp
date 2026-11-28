@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umonsterpart_bpc_C::ExecuteUbergraph_monsterpart_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ExecuteUbergraph_monsterpart_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "monsterpart_bpc_C", "ExecuteUbergraph_monsterpart_bpc", FuncInfo);
 
 	Params::monsterpart_bpc_C_ExecuteUbergraph_monsterpart_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Umonsterpart_bpc_C::ExecuteUbergraph_monsterpart_bpc(int32 EntryPoint)
 
 void Umonsterpart_bpc_C::MulticastExposeEndingTelegraph()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "MulticastExposeEndingTelegraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastExposeEndingTelegraph", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Umonsterpart_bpc_C::MulticastExposeEndingTelegraph()
 
 void Umonsterpart_bpc_C::AuthExposeEndingSoon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AuthExposeEndingSoon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthExposeEndingSoon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Umonsterpart_bpc_C::AuthExposeEndingSoon()
 
 void Umonsterpart_bpc_C::RefreshHealth()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "RefreshHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshHealth", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Umonsterpart_bpc_C::RefreshHealth()
 
 void Umonsterpart_bpc_C::MulticastExposeEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "MulticastExposeEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastExposeEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -100,10 +90,8 @@ void Umonsterpart_bpc_C::MulticastExposeEffects()
 
 void Umonsterpart_bpc_C::ReplicateExpose(float Current, float Max)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ReplicateExpose");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplicateExpose", FnName));
 
 	Params::monsterpart_bpc_C_ReplicateExpose Parms{};
 
@@ -119,10 +107,8 @@ void Umonsterpart_bpc_C::ReplicateExpose(float Current, float Max)
 
 void Umonsterpart_bpc_C::AuthReplicateExpose()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AuthReplicateExpose");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthReplicateExpose", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -144,10 +130,8 @@ void Umonsterpart_bpc_C::AuthReplicateExpose()
 
 void Umonsterpart_bpc_C::TriggerDamageNumbers(class AActor* Instigator, float CoreDamage, float PartDamage, float StaggerDamage, float ExposeDamage, float ShieldDamage, bool HasImpactLocation, const struct FVector& ImpactLocation, bool HitWasAbsorbed, const struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "TriggerDamageNumbers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerDamageNumbers", FnName));
 
 	Params::monsterpart_bpc_C_TriggerDamageNumbers Parms{};
 
@@ -171,10 +155,8 @@ void Umonsterpart_bpc_C::TriggerDamageNumbers(class AActor* Instigator, float Co
 
 void Umonsterpart_bpc_C::ForceSetSeveredSet()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ForceSetSeveredSet");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ForceSetSeveredSet", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -185,10 +167,8 @@ void Umonsterpart_bpc_C::ForceSetSeveredSet()
 
 void Umonsterpart_bpc_C::MulticastSpawnBreakImpulses()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "MulticastSpawnBreakImpulses");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastSpawnBreakImpulses", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +181,8 @@ void Umonsterpart_bpc_C::MulticastSpawnBreakImpulses()
 
 void Umonsterpart_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::monsterpart_bpc_C_ReceiveTick Parms{};
 
@@ -222,10 +200,8 @@ void Umonsterpart_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Umonsterpart_bpc_C::MulticastLoot(class AActor* Instigator, class FName LootName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "MulticastLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastLoot", FnName));
 
 	Params::monsterpart_bpc_C_MulticastLoot Parms{};
 
@@ -243,10 +219,8 @@ void Umonsterpart_bpc_C::MulticastLoot(class AActor* Instigator, class FName Loo
 
 void Umonsterpart_bpc_C::MulticastCollisionUpdate(bool CollisionEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "MulticastCollisionUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastCollisionUpdate", FnName));
 
 	Params::monsterpart_bpc_C_MulticastCollisionUpdate Parms{};
 
@@ -261,10 +235,8 @@ void Umonsterpart_bpc_C::MulticastCollisionUpdate(bool CollisionEnabled)
 
 void Umonsterpart_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -277,10 +249,8 @@ void Umonsterpart_bpc_C::ReceiveBeginPlay()
 
 void Umonsterpart_bpc_C::MulticastStagger(class AActor* DamageInstigator)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "MulticastStagger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastStagger", FnName));
 
 	Params::monsterpart_bpc_C_MulticastStagger Parms{};
 
@@ -293,15 +263,13 @@ void Umonsterpart_bpc_C::MulticastStagger(class AActor* DamageInstigator)
 // Function monsterpart_bpc.monsterpart_bpc_C.AddAttackID
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FGuid>&                   AttackTable                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FGuid>&                   AttackTable                                            (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // const struct FGuid&                     NewAttackID                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Umonsterpart_bpc_C::AddAttackID(TArray<struct FGuid>& AttackTable, const struct FGuid& NewAttackID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AddAttackID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddAttackID", FnName));
 
 	Params::monsterpart_bpc_C_AddAttackID Parms{};
 
@@ -322,10 +290,8 @@ void Umonsterpart_bpc_C::AddAttackID(TArray<struct FGuid>& AttackTable, const st
 
 void Umonsterpart_bpc_C::IsAttackIDAlreadyRegistered(const struct FGuid& AttackID, bool* AttackExisted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "IsAttackIDAlreadyRegistered");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsAttackIDAlreadyRegistered", FnName));
 
 	Params::monsterpart_bpc_C_IsAttackIDAlreadyRegistered Parms{};
 
@@ -339,14 +305,12 @@ void Umonsterpart_bpc_C::IsAttackIDAlreadyRegistered(const struct FGuid& AttackI
 
 
 // Function monsterpart_bpc.monsterpart_bpc_C.OnRep_PartSevered
-// (HasDefaults, BlueprintCallable, BlueprintEvent)
+// (BlueprintCallable, BlueprintEvent)
 
 void Umonsterpart_bpc_C::OnRep_PartSevered()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "OnRep_PartSevered");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_PartSevered", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -359,10 +323,8 @@ void Umonsterpart_bpc_C::OnRep_PartSevered()
 
 void Umonsterpart_bpc_C::AuthChangePartType(Ebehemoth_part_type NewPartType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AuthChangePartType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthChangePartType", FnName));
 
 	Params::monsterpart_bpc_C_AuthChangePartType Parms{};
 
@@ -373,7 +335,7 @@ void Umonsterpart_bpc_C::AuthChangePartType(Ebehemoth_part_type NewPartType)
 
 
 // Function monsterpart_bpc.monsterpart_bpc_C.GetResistancesForPartType
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Ebehemoth_part_type                     PartType_0                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    ShouldCalculatePerTypeModifiers                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -388,10 +350,8 @@ void Umonsterpart_bpc_C::AuthChangePartType(Ebehemoth_part_type NewPartType)
 
 void Umonsterpart_bpc_C::GetResistancesForPartType(Ebehemoth_part_type PartType_0, bool ShouldCalculatePerTypeModifiers, bool Repeaters, float* CuttingResistance, float* CuttingCorePassthrough, float* BluntResistance, float* BluntCorePassthrough, float* PiercingResistance, float* PiercingCorePassthrough, float* NonWearponResistance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetResistancesForPartType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetResistancesForPartType", FnName));
 
 	Params::monsterpart_bpc_C_GetResistancesForPartType Parms{};
 
@@ -435,10 +395,8 @@ void Umonsterpart_bpc_C::GetResistancesForPartType(Ebehemoth_part_type PartType_
 
 void Umonsterpart_bpc_C::AuthSetBreakStage(int32 StageIndex, Ebreak_stage_transit_reason Reason, class AActor* OptionalInstigator, const struct FVector& OptionalHitLocation, const struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AuthSetBreakStage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthSetBreakStage", FnName));
 
 	Params::monsterpart_bpc_C_AuthSetBreakStage Parms{};
 
@@ -459,10 +417,8 @@ void Umonsterpart_bpc_C::AuthSetBreakStage(int32 StageIndex, Ebreak_stage_transi
 
 void Umonsterpart_bpc_C::ValidateBreakData(bool* DataIsValid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ValidateBreakData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ValidateBreakData", FnName));
 
 	Params::monsterpart_bpc_C_ValidateBreakData Parms{};
 
@@ -481,10 +437,8 @@ void Umonsterpart_bpc_C::ValidateBreakData(bool* DataIsValid)
 
 void Umonsterpart_bpc_C::GetBreakLootName(int32 BreakIndex, class FName* LootName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetBreakLootName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBreakLootName", FnName));
 
 	Params::monsterpart_bpc_C_GetBreakLootName Parms{};
 
@@ -510,10 +464,8 @@ void Umonsterpart_bpc_C::GetBreakLootName(int32 BreakIndex, class FName* LootNam
 
 void Umonsterpart_bpc_C::HandleStaggerProne(const struct FGameplayTagContainer& DamageTags, float PartDamage, float StaggerDamage, float ExposeDamage, float CoreDamage, bool* WasStaggered, Estagger_type* StaggerType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "HandleStaggerProne");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleStaggerProne", FnName));
 
 	Params::monsterpart_bpc_C_HandleStaggerProne Parms{};
 
@@ -543,10 +495,8 @@ void Umonsterpart_bpc_C::HandleStaggerProne(const struct FGameplayTagContainer& 
 
 void Umonsterpart_bpc_C::HandleDamage(class AActor* DamageCauser, float DamageAmount, const struct FGameplayTagContainer& DamageTags, const struct FVector& ServerHitLoc)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "HandleDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleDamage", FnName));
 
 	Params::monsterpart_bpc_C_HandleDamage Parms{};
 
@@ -570,10 +520,8 @@ void Umonsterpart_bpc_C::HandleDamage(class AActor* DamageCauser, float DamageAm
 
 void Umonsterpart_bpc_C::AuthMoveToNextStage(Ebreak_stage_transit_reason Reason, int32 SetByHandStage, class AActor* OptionalInstigator, struct FGameplayTagContainer& DamageTags, const struct FVector& HitLocationForBreak)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AuthMoveToNextStage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthMoveToNextStage", FnName));
 
 	Params::monsterpart_bpc_C_AuthMoveToNextStage Parms{};
 
@@ -598,10 +546,8 @@ void Umonsterpart_bpc_C::AuthMoveToNextStage(Ebreak_stage_transit_reason Reason,
 
 void Umonsterpart_bpc_C::AuthAddLoot(int32 BreakIndex, class AActor* Instigator, const struct FVector& BreakHitLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AuthAddLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthAddLoot", FnName));
 
 	Params::monsterpart_bpc_C_AuthAddLoot Parms{};
 
@@ -618,10 +564,8 @@ void Umonsterpart_bpc_C::AuthAddLoot(int32 BreakIndex, class AActor* Instigator,
 
 void Umonsterpart_bpc_C::OnRep_CurrentBreakStage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "OnRep_CurrentBreakStage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_CurrentBreakStage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -637,10 +581,8 @@ void Umonsterpart_bpc_C::OnRep_CurrentBreakStage()
 
 void Umonsterpart_bpc_C::AuthHandleBreak(class AActor* BreakInstigator, int32 NextStage, const struct FVector& BreakHitLocation, struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AuthHandleBreak");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthHandleBreak", FnName));
 
 	Params::monsterpart_bpc_C_AuthHandleBreak Parms{};
 
@@ -666,10 +608,8 @@ void Umonsterpart_bpc_C::AuthHandleBreak(class AActor* BreakInstigator, int32 Ne
 
 void Umonsterpart_bpc_C::DoStaggerFromPart(Estagger_type StaggerTypeNew, bool PartSevered_0, class AActor* StaggerInstigator, Ebehemoth_stagger_type StaggerSource, struct FGameplayTagContainer& SttackerAttackDamageEventTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "DoStaggerFromPart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoStaggerFromPart", FnName));
 
 	Params::monsterpart_bpc_C_DoStaggerFromPart Parms{};
 
@@ -692,10 +632,8 @@ void Umonsterpart_bpc_C::DoStaggerFromPart(Estagger_type StaggerTypeNew, bool Pa
 
 void Umonsterpart_bpc_C::GetBaseLootName(class FString* BaseLootName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetBaseLootName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBaseLootName", FnName));
 
 	Params::monsterpart_bpc_C_GetBaseLootName Parms{};
 
@@ -713,10 +651,8 @@ void Umonsterpart_bpc_C::GetBaseLootName(class FString* BaseLootName)
 
 void Umonsterpart_bpc_C::AuthOnBreak(int32 NextStage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AuthOnBreak");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthOnBreak", FnName));
 
 	Params::monsterpart_bpc_C_AuthOnBreak Parms{};
 
@@ -733,10 +669,8 @@ void Umonsterpart_bpc_C::AuthOnBreak(int32 NextStage)
 
 void Umonsterpart_bpc_C::AuthHandleCollisionUpdate(int32 NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AuthHandleCollisionUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthHandleCollisionUpdate", FnName));
 
 	Params::monsterpart_bpc_C_AuthHandleCollisionUpdate Parms{};
 
@@ -749,14 +683,12 @@ void Umonsterpart_bpc_C::AuthHandleCollisionUpdate(int32 NewState)
 // Function monsterpart_bpc.monsterpart_bpc_C.VisualLogNameArray
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>&                    Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class FName>&                    Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Umonsterpart_bpc_C::VisualLogNameArray(TArray<class FName>& Array)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "VisualLogNameArray");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"VisualLogNameArray", FnName));
 
 	Params::monsterpart_bpc_C_VisualLogNameArray Parms{};
 
@@ -775,10 +707,8 @@ void Umonsterpart_bpc_C::VisualLogNameArray(TArray<class FName>& Array)
 
 void Umonsterpart_bpc_C::GetCurrentPartResistType(Ebehemoth_part_type* PartResistType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetCurrentPartResistType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentPartResistType", FnName));
 
 	Params::monsterpart_bpc_C_GetCurrentPartResistType Parms{};
 
@@ -801,10 +731,8 @@ void Umonsterpart_bpc_C::GetCurrentPartResistType(Ebehemoth_part_type* PartResis
 
 void Umonsterpart_bpc_C::HandleStaggerDamage(float BaseDamage, float ExplicitStaggerDamage, class AActor* DamageInstigator, const struct FGameplayTagContainer& DamageEventTags, float PrimaryElementPowerDelta, float* StaggerDamageDealt)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "HandleStaggerDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleStaggerDamage", FnName));
 
 	Params::monsterpart_bpc_C_HandleStaggerDamage Parms{};
 
@@ -835,10 +763,8 @@ void Umonsterpart_bpc_C::HandleStaggerDamage(float BaseDamage, float ExplicitSta
 
 struct FDamageEventData Umonsterpart_bpc_C::OnPreMitigateDamageBP(class AActor* DamageGiver, const struct FDamageEventData& DamageEventData, const struct FGameplayTagContainer& DamageEventTags, bool bHasHitResult, const struct FHitResult& HitResult, bool* bOverrideDamageData, struct FGameplayTagContainer* OutDamageEventTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "OnPreMitigateDamageBP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreMitigateDamageBP", FnName));
 
 	Params::monsterpart_bpc_C_OnPreMitigateDamageBP Parms{};
 
@@ -870,10 +796,8 @@ struct FDamageEventData Umonsterpart_bpc_C::OnPreMitigateDamageBP(class AActor* 
 
 void Umonsterpart_bpc_C::ApplyDamageToCore(float BaseDamage, class AActor* Instigator, const struct FGameplayTagContainer& Tags, class UPrimitiveComponent* ComponentHit)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ApplyDamageToCore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyDamageToCore", FnName));
 
 	Params::monsterpart_bpc_C_ApplyDamageToCore Parms{};
 
@@ -893,10 +817,8 @@ void Umonsterpart_bpc_C::ApplyDamageToCore(float BaseDamage, class AActor* Insti
 
 void Umonsterpart_bpc_C::ApplyPartPreset(class UClass* PresetClass)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ApplyPartPreset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyPartPreset", FnName));
 
 	Params::monsterpart_bpc_C_ApplyPartPreset Parms{};
 
@@ -922,10 +844,8 @@ void Umonsterpart_bpc_C::ApplyPartPreset(class UClass* PresetClass)
 
 void Umonsterpart_bpc_C::DoDamageEventEffects(class AActor* DamageGiver, float CoreDamage, float PartDamage, float StaggerDamage, float ExposeDamage, float ShieldDamage, bool HasHitResult, const struct FHitResult& HitResult, bool HitWasAbsorbed, const struct FGameplayTagContainer& DamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "DoDamageEventEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoDamageEventEffects", FnName));
 
 	Params::monsterpart_bpc_C_DoDamageEventEffects Parms{};
 
@@ -951,10 +871,8 @@ void Umonsterpart_bpc_C::DoDamageEventEffects(class AActor* DamageGiver, float C
 
 void Umonsterpart_bpc_C::GetHealthMaterialName(class FName* HealthMaterialName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetHealthMaterialName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHealthMaterialName", FnName));
 
 	Params::monsterpart_bpc_C_GetHealthMaterialName Parms{};
 
@@ -973,10 +891,8 @@ void Umonsterpart_bpc_C::GetHealthMaterialName(class FName* HealthMaterialName)
 
 void Umonsterpart_bpc_C::GetPartAndTypeMaterialName(Ebehemoth_part_type PartType_0, class FName* StageMaterialName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetPartAndTypeMaterialName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPartAndTypeMaterialName", FnName));
 
 	Params::monsterpart_bpc_C_GetPartAndTypeMaterialName Parms{};
 
@@ -998,10 +914,8 @@ void Umonsterpart_bpc_C::GetPartAndTypeMaterialName(Ebehemoth_part_type PartType
 
 void Umonsterpart_bpc_C::GetStageTypeInterpTime(Ebehemoth_part_type PartType_0, bool TurningOn_, float* InterpSpeed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetStageTypeInterpTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetStageTypeInterpTime", FnName));
 
 	Params::monsterpart_bpc_C_GetStageTypeInterpTime Parms{};
 
@@ -1016,14 +930,12 @@ void Umonsterpart_bpc_C::GetStageTypeInterpTime(Ebehemoth_part_type PartType_0, 
 
 
 // Function monsterpart_bpc.monsterpart_bpc_C.UpdateMaterials
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Umonsterpart_bpc_C::UpdateMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "UpdateMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMaterials", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1043,10 +955,8 @@ void Umonsterpart_bpc_C::UpdateMaterials()
 
 void Umonsterpart_bpc_C::HandleExposeDamage(float BaseDamage, float ExplicitExposeDamage, class AActor* DamageInstigator, const struct FGameplayTagContainer& DamageTags, float PrimaryElementPowerDelta, float* ExposeDamageDealt, bool* PartWasExposedByThisDamage, bool* CanWoundCrit)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "HandleExposeDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleExposeDamage", FnName));
 
 	Params::monsterpart_bpc_C_HandleExposeDamage Parms{};
 
@@ -1076,10 +986,8 @@ void Umonsterpart_bpc_C::HandleExposeDamage(float BaseDamage, float ExplicitExpo
 
 void Umonsterpart_bpc_C::GetExposeMultiplier(float* ExposeMultiplier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetExposeMultiplier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetExposeMultiplier", FnName));
 
 	Params::monsterpart_bpc_C_GetExposeMultiplier Parms{};
 
@@ -1095,24 +1003,20 @@ void Umonsterpart_bpc_C::GetExposeMultiplier(float* ExposeMultiplier)
 
 void Umonsterpart_bpc_C::HandlePartExposed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "HandlePartExposed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePartExposed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function monsterpart_bpc.monsterpart_bpc_C.OnRep_ExposedPartType
-// (HasDefaults, BlueprintCallable, BlueprintEvent)
+// (BlueprintCallable, BlueprintEvent)
 
 void Umonsterpart_bpc_C::OnRep_ExposedPartType()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "OnRep_ExposedPartType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_ExposedPartType", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1125,10 +1029,8 @@ void Umonsterpart_bpc_C::OnRep_ExposedPartType()
 
 void Umonsterpart_bpc_C::GetExposedPartMaterialName(class FName* ExposedMaterialName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetExposedPartMaterialName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetExposedPartMaterialName", FnName));
 
 	Params::monsterpart_bpc_C_GetExposedPartMaterialName Parms{};
 
@@ -1149,10 +1051,8 @@ void Umonsterpart_bpc_C::GetExposedPartMaterialName(class FName* ExposedMaterial
 
 void Umonsterpart_bpc_C::GetParticleAttachBoneAndLocation(class USceneComponent** AttachComponent, class FName* BoneName, struct FVector* OffsetFromBone, struct FVector* FinalWorldLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetParticleAttachBoneAndLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetParticleAttachBoneAndLocation", FnName));
 
 	Params::monsterpart_bpc_C_GetParticleAttachBoneAndLocation Parms{};
 
@@ -1181,10 +1081,8 @@ void Umonsterpart_bpc_C::GetParticleAttachBoneAndLocation(class USceneComponent*
 
 void Umonsterpart_bpc_C::CanPartBeBrokenByThisAttack(class AActor* Instigator, const struct FGameplayTagContainer& DamageTags, bool* PartCanBeBrokenByThisAttack)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "CanPartBeBrokenByThisAttack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanPartBeBrokenByThisAttack", FnName));
 
 	Params::monsterpart_bpc_C_CanPartBeBrokenByThisAttack Parms{};
 
@@ -1203,10 +1101,8 @@ void Umonsterpart_bpc_C::CanPartBeBrokenByThisAttack(class AActor* Instigator, c
 
 void Umonsterpart_bpc_C::OnRep_IsActivated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "OnRep_IsActivated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_IsActivated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1217,10 +1113,8 @@ void Umonsterpart_bpc_C::OnRep_IsActivated()
 
 void Umonsterpart_bpc_C::SetupBaseHealthValues()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "SetupBaseHealthValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupBaseHealthValues", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1233,10 +1127,8 @@ void Umonsterpart_bpc_C::SetupBaseHealthValues()
 
 void Umonsterpart_bpc_C::GetScarredMaterialName(class FName* HealthMaterialName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetScarredMaterialName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetScarredMaterialName", FnName));
 
 	Params::monsterpart_bpc_C_GetScarredMaterialName Parms{};
 
@@ -1251,15 +1143,13 @@ void Umonsterpart_bpc_C::GetScarredMaterialName(class FName* HealthMaterialName)
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FGameplayTagContainer&     Tags                                                   (BlueprintVisible, BlueprintReadOnly, Parm)
-// TArray<float>&                          ResistanceDeltas                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<float>&                          ResistanceDeltas                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // float*                                  PowerDelta                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Umonsterpart_bpc_C::GetPowerDelta(const struct FGameplayTagContainer& Tags, TArray<float>& ResistanceDeltas, float* PowerDelta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetPowerDelta");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPowerDelta", FnName));
 
 	Params::monsterpart_bpc_C_GetPowerDelta Parms{};
 
@@ -1276,42 +1166,36 @@ void Umonsterpart_bpc_C::GetPowerDelta(const struct FGameplayTagContainer& Tags,
 
 
 // Function monsterpart_bpc.monsterpart_bpc_C.InitMaterialParams
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Umonsterpart_bpc_C::InitMaterialParams()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "InitMaterialParams");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitMaterialParams", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function monsterpart_bpc.monsterpart_bpc_C.DeactivateChildShapes
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Umonsterpart_bpc_C::DeactivateChildShapes()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "DeactivateChildShapes");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateChildShapes", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function monsterpart_bpc.monsterpart_bpc_C.ActivateChildShapes
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Umonsterpart_bpc_C::ActivateChildShapes()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ActivateChildShapes");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateChildShapes", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1322,26 +1206,22 @@ void Umonsterpart_bpc_C::ActivateChildShapes()
 
 void Umonsterpart_bpc_C::OnRep_PartType()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "OnRep_PartType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_PartType", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function monsterpart_bpc.monsterpart_bpc_C.Set Collision State
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Eset_collision_state_enum               ChangeVisibilityState                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Umonsterpart_bpc_C::Set_Collision_State(Eset_collision_state_enum ChangeVisibilityState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "Set Collision State");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Collision State", FnName));
 
 	Params::monsterpart_bpc_C_Set_Collision_State Parms{};
 
@@ -1352,16 +1232,14 @@ void Umonsterpart_bpc_C::Set_Collision_State(Eset_collision_state_enum ChangeVis
 
 
 // Function monsterpart_bpc.monsterpart_bpc_C.ResolvePartStageData
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fpart_break_stage>*       PartStageData                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fpart_break_stage>*       PartStageData                                          (Parm, OutParm, ZeroConstructor)
 
 void Umonsterpart_bpc_C::ResolvePartStageData(TArray<struct Fpart_break_stage>* PartStageData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ResolvePartStageData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResolvePartStageData", FnName));
 
 	Params::monsterpart_bpc_C_ResolvePartStageData Parms{};
 
@@ -1376,15 +1254,13 @@ void Umonsterpart_bpc_C::ResolvePartStageData(TArray<struct Fpart_break_stage>* 
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32                                   Index_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fpart_break_stage>&       PartBreakData_0                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fpart_break_stage>&       PartBreakData_0                                        (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class FName*                            LootName                                               (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Umonsterpart_bpc_C::GetLootBreakNameFromPartData(int32 Index_0, TArray<struct Fpart_break_stage>& PartBreakData_0, class FName* LootName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetLootBreakNameFromPartData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLootBreakNameFromPartData", FnName));
 
 	Params::monsterpart_bpc_C_GetLootBreakNameFromPartData Parms{};
 
@@ -1408,10 +1284,8 @@ void Umonsterpart_bpc_C::GetLootBreakNameFromPartData(int32 Index_0, TArray<stru
 
 void Umonsterpart_bpc_C::ProcFireDamage(class AActor* Damage_Giver, const struct FDamageEventData& Original_Damage_Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ProcFireDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcFireDamage", FnName));
 
 	Params::monsterpart_bpc_C_ProcFireDamage Parms{};
 
@@ -1430,10 +1304,8 @@ void Umonsterpart_bpc_C::ProcFireDamage(class AActor* Damage_Giver, const struct
 
 void Umonsterpart_bpc_C::HealElementToMax(const struct FGameplayAttribute& MaxHealthAttribute, class FName GameplayEffectData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "HealElementToMax");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HealElementToMax", FnName));
 
 	Params::monsterpart_bpc_C_HealElementToMax Parms{};
 
@@ -1452,10 +1324,8 @@ void Umonsterpart_bpc_C::HealElementToMax(const struct FGameplayAttribute& MaxHe
 
 void Umonsterpart_bpc_C::ProcFrostDamage(class AActor* Damage_Giver, const struct FDamageEventData& Original_Damage_Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ProcFrostDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcFrostDamage", FnName));
 
 	Params::monsterpart_bpc_C_ProcFrostDamage Parms{};
 
@@ -1474,10 +1344,8 @@ void Umonsterpart_bpc_C::ProcFrostDamage(class AActor* Damage_Giver, const struc
 
 void Umonsterpart_bpc_C::ProcShockDamage(class AActor* Damage_Giver, const struct FDamageEventData& Original_Damage_Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "ProcShockDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcShockDamage", FnName));
 
 	Params::monsterpart_bpc_C_ProcShockDamage Parms{};
 
@@ -1498,10 +1366,8 @@ void Umonsterpart_bpc_C::ProcShockDamage(class AActor* Damage_Giver, const struc
 
 void Umonsterpart_bpc_C::RepeatersBonusesCalc(class AActor* DamageGiver, bool IsWeaponSwing, float* FlatValue, float* AdditiveMultValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "RepeatersBonusesCalc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RepeatersBonusesCalc", FnName));
 
 	Params::monsterpart_bpc_C_RepeatersBonusesCalc Parms{};
 
@@ -1525,10 +1391,8 @@ void Umonsterpart_bpc_C::RepeatersBonusesCalc(class AActor* DamageGiver, bool Is
 
 void Umonsterpart_bpc_C::TryToIncrementPartBreakCount(class UObject* Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "TryToIncrementPartBreakCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryToIncrementPartBreakCount", FnName));
 
 	Params::monsterpart_bpc_C_TryToIncrementPartBreakCount Parms{};
 
@@ -1542,14 +1406,12 @@ void Umonsterpart_bpc_C::TryToIncrementPartBreakCount(class UObject* Object)
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class USkeletalMeshComponent**          AttachComponent                                        (Parm, OutParm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>*                    VFXTailBoneNames                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    VFXTailBoneNames                                       (Parm, OutParm, ZeroConstructor)
 
 void Umonsterpart_bpc_C::GetParticleAttachBonesForTailMods(class USkeletalMeshComponent** AttachComponent, TArray<class FName>* VFXTailBoneNames)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetParticleAttachBonesForTailMods");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetParticleAttachBonesForTailMods", FnName));
 
 	Params::monsterpart_bpc_C_GetParticleAttachBonesForTailMods Parms{};
 
@@ -1570,10 +1432,8 @@ void Umonsterpart_bpc_C::GetParticleAttachBonesForTailMods(class USkeletalMeshCo
 
 void Umonsterpart_bpc_C::AdjustExposeHealthForPlayerCount(int32 Player_Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "AdjustExposeHealthForPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustExposeHealthForPlayerCount", FnName));
 
 	Params::monsterpart_bpc_C_AdjustExposeHealthForPlayerCount Parms{};
 
@@ -1590,10 +1450,8 @@ void Umonsterpart_bpc_C::AdjustExposeHealthForPlayerCount(int32 Player_Count)
 
 struct FVector Umonsterpart_bpc_C::GetParticleAttachWorldLocation_BP()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetParticleAttachWorldLocation_BP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetParticleAttachWorldLocation_BP", FnName));
 
 	Params::monsterpart_bpc_C_GetParticleAttachWorldLocation_BP Parms{};
 
@@ -1608,10 +1466,8 @@ struct FVector Umonsterpart_bpc_C::GetParticleAttachWorldLocation_BP()
 
 void Umonsterpart_bpc_C::HealExpose()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "HealExpose");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HealExpose", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1624,10 +1480,8 @@ void Umonsterpart_bpc_C::HealExpose()
 
 void Umonsterpart_bpc_C::GetBodyPartType(Ebehemoth_bodypart_type* BodyPartType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetBodyPartType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBodyPartType", FnName));
 
 	Params::monsterpart_bpc_C_GetBodyPartType Parms{};
 
@@ -1645,10 +1499,8 @@ void Umonsterpart_bpc_C::GetBodyPartType(Ebehemoth_bodypart_type* BodyPartType_0
 
 void Umonsterpart_bpc_C::GetCurrentPartType(Ebehemoth_part_type* PartType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetCurrentPartType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentPartType", FnName));
 
 	Params::monsterpart_bpc_C_GetCurrentPartType Parms{};
 
@@ -1662,14 +1514,12 @@ void Umonsterpart_bpc_C::GetCurrentPartType(Ebehemoth_part_type* PartType_0)
 // Function monsterpart_bpc.monsterpart_bpc_C.GetPhatBones
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    PhATBones_0                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    PhATBones_0                                            (Parm, OutParm, ZeroConstructor)
 
 void Umonsterpart_bpc_C::GetPhatBones(TArray<class FName>* PhATBones_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetPhatBones");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPhatBones", FnName));
 
 	Params::monsterpart_bpc_C_GetPhatBones Parms{};
 
@@ -1683,14 +1533,12 @@ void Umonsterpart_bpc_C::GetPhatBones(TArray<class FName>* PhATBones_0)
 // Function monsterpart_bpc.monsterpart_bpc_C.GetSeverPhatBones
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class FName>*                    SeverPhatBones                                         (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    SeverPhatBones                                         (Parm, OutParm, ZeroConstructor)
 
 void Umonsterpart_bpc_C::GetSeverPhatBones(TArray<class FName>* SeverPhatBones)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetSeverPhatBones");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSeverPhatBones", FnName));
 
 	Params::monsterpart_bpc_C_GetSeverPhatBones Parms{};
 
@@ -1711,10 +1559,8 @@ void Umonsterpart_bpc_C::GetSeverPhatBones(TArray<class FName>* SeverPhatBones)
 
 void Umonsterpart_bpc_C::GetParticleAttachBoneAndLocationInterface(class USceneComponent** AttachComponent, class FName* BoneName, struct FVector* OffsetFromBone, struct FVector* FinalWorldLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetParticleAttachBoneAndLocationInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetParticleAttachBoneAndLocationInterface", FnName));
 
 	Params::monsterpart_bpc_C_GetParticleAttachBoneAndLocationInterface Parms{};
 
@@ -1741,10 +1587,8 @@ void Umonsterpart_bpc_C::GetParticleAttachBoneAndLocationInterface(class USceneC
 
 void Umonsterpart_bpc_C::DisablePart(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "DisablePart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisablePart", FnName));
 
 	Params::monsterpart_bpc_C_DisablePart Parms{};
 
@@ -1762,10 +1606,8 @@ void Umonsterpart_bpc_C::DisablePart(bool* Success)
 
 void Umonsterpart_bpc_C::RestorePart(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "RestorePart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RestorePart", FnName));
 
 	Params::monsterpart_bpc_C_RestorePart Parms{};
 
@@ -1783,10 +1625,8 @@ void Umonsterpart_bpc_C::RestorePart(bool* Success)
 
 void Umonsterpart_bpc_C::CanBeSelectedForFocusFire(bool* CanBeSelectedForFocusFire_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "CanBeSelectedForFocusFire");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanBeSelectedForFocusFire", FnName));
 
 	Params::monsterpart_bpc_C_CanBeSelectedForFocusFire Parms{};
 
@@ -1804,10 +1644,8 @@ void Umonsterpart_bpc_C::CanBeSelectedForFocusFire(bool* CanBeSelectedForFocusFi
 
 void Umonsterpart_bpc_C::GetVFXBoneName(class FName* BoneName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetVFXBoneName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVFXBoneName", FnName));
 
 	Params::monsterpart_bpc_C_GetVFXBoneName Parms{};
 
@@ -1826,10 +1664,8 @@ void Umonsterpart_bpc_C::GetVFXBoneName(class FName* BoneName)
 
 void Umonsterpart_bpc_C::GetBreakStageForIndex(int32 Index_0, struct Fpart_break_stage* BreakStage) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetBreakStageForIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBreakStageForIndex", FnName));
 
 	Params::monsterpart_bpc_C_GetBreakStageForIndex Parms{};
 
@@ -1850,10 +1686,8 @@ void Umonsterpart_bpc_C::GetBreakStageForIndex(int32 Index_0, struct Fpart_break
 
 void Umonsterpart_bpc_C::GetBreakDescriptionByType(Ebreak_part_descriptions BreakType, struct Fpart_break_description* BreakDescription) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetBreakDescriptionByType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBreakDescriptionByType", FnName));
 
 	Params::monsterpart_bpc_C_GetBreakDescriptionByType Parms{};
 
@@ -1874,10 +1708,8 @@ void Umonsterpart_bpc_C::GetBreakDescriptionByType(Ebreak_part_descriptions Brea
 
 void Umonsterpart_bpc_C::GetCurrentBreakStage(struct Fpart_break_stage* BreakStage, struct Fpart_break_description* StageDescription) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetCurrentBreakStage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentBreakStage", FnName));
 
 	Params::monsterpart_bpc_C_GetCurrentBreakStage Parms{};
 
@@ -1898,10 +1730,8 @@ void Umonsterpart_bpc_C::GetCurrentBreakStage(struct Fpart_break_stage* BreakSta
 
 void Umonsterpart_bpc_C::GetOwningBehemothActor(class AActor** OwningBehemothActor_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetOwningBehemothActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetOwningBehemothActor", FnName));
 
 	Params::monsterpart_bpc_C_GetOwningBehemothActor Parms{};
 
@@ -1920,10 +1750,8 @@ void Umonsterpart_bpc_C::GetOwningBehemothActor(class AActor** OwningBehemothAct
 
 void Umonsterpart_bpc_C::GetBreakDescriptionForStage(int32 NewParam, struct Fpart_break_description* BreakDescription) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetBreakDescriptionForStage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBreakDescriptionForStage", FnName));
 
 	Params::monsterpart_bpc_C_GetBreakDescriptionForStage Parms{};
 
@@ -1947,10 +1775,8 @@ void Umonsterpart_bpc_C::GetBreakDescriptionForStage(int32 NewParam, struct Fpar
 
 void Umonsterpart_bpc_C::GetDamageParticleInfo(float DamageValue, float SizeUpThreshold, float DamagePerSmall, int32* NumToSpawn, float* Size) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetDamageParticleInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDamageParticleInfo", FnName));
 
 	Params::monsterpart_bpc_C_GetDamageParticleInfo Parms{};
 
@@ -1975,10 +1801,8 @@ void Umonsterpart_bpc_C::GetDamageParticleInfo(float DamageValue, float SizeUpTh
 
 void Umonsterpart_bpc_C::GetPartType(Ebehemoth_part_type* PartType_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetPartType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPartType", FnName));
 
 	Params::monsterpart_bpc_C_GetPartType Parms{};
 
@@ -1996,10 +1820,8 @@ void Umonsterpart_bpc_C::GetPartType(Ebehemoth_part_type* PartType_0) const
 
 void Umonsterpart_bpc_C::CanPartBeExposed(bool* CanBeExposed) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "CanPartBeExposed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanPartBeExposed", FnName));
 
 	Params::monsterpart_bpc_C_CanPartBeExposed Parms{};
 
@@ -2017,10 +1839,8 @@ void Umonsterpart_bpc_C::CanPartBeExposed(bool* CanBeExposed) const
 
 bool Umonsterpart_bpc_C::IsBroken() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "IsBroken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsBroken", FnName));
 
 	Params::monsterpart_bpc_C_IsBroken Parms{};
 
@@ -2037,10 +1857,8 @@ bool Umonsterpart_bpc_C::IsBroken() const
 
 bool Umonsterpart_bpc_C::CanBeBroken() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "CanBeBroken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanBeBroken", FnName));
 
 	Params::monsterpart_bpc_C_CanBeBroken Parms{};
 
@@ -2058,10 +1876,8 @@ bool Umonsterpart_bpc_C::CanBeBroken() const
 
 void Umonsterpart_bpc_C::GetMaxExposeHealthForPlayerCount(int32 Player_Count, float* Max_Health) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetMaxExposeHealthForPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaxExposeHealthForPlayerCount", FnName));
 
 	Params::monsterpart_bpc_C_GetMaxExposeHealthForPlayerCount Parms{};
 
@@ -2081,10 +1897,8 @@ void Umonsterpart_bpc_C::GetMaxExposeHealthForPlayerCount(int32 Player_Count, fl
 
 float Umonsterpart_bpc_C::GetMaxExposeHealth() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetMaxExposeHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaxExposeHealth", FnName));
 
 	Params::monsterpart_bpc_C_GetMaxExposeHealth Parms{};
 
@@ -2101,10 +1915,8 @@ float Umonsterpart_bpc_C::GetMaxExposeHealth() const
 
 float Umonsterpart_bpc_C::GetCurrentExposeHealth() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetCurrentExposeHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentExposeHealth", FnName));
 
 	Params::monsterpart_bpc_C_GetCurrentExposeHealth Parms{};
 
@@ -2121,10 +1933,8 @@ float Umonsterpart_bpc_C::GetCurrentExposeHealth() const
 
 bool Umonsterpart_bpc_C::IsExposed() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "IsExposed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsExposed", FnName));
 
 	Params::monsterpart_bpc_C_IsExposed Parms{};
 
@@ -2141,10 +1951,8 @@ bool Umonsterpart_bpc_C::IsExposed() const
 
 void Umonsterpart_bpc_C::GetPartName(class FName* PartName_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monsterpart_bpc_C", "GetPartName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPartName", FnName));
 
 	Params::monsterpart_bpc_C_GetPartName Parms{};
 

@@ -29,10 +29,8 @@ SDK_NAMESPACE_START
 
 void Ubodytype_library_C::GetBodyTypeRow(ECharacterBodyType BodyType, class UObject* __WorldContext, class USkeletalMesh** SkinMesh, class USkeletalMesh** HeadMesh, float* AnimAdditive, class FName* PonyTailSocket, bool* Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bodytype_library_C", "GetBodyTypeRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bodytype_library_C", "GetBodyTypeRow", FuncInfo);
 
 	Params::bodytype_library_C_GetBodyTypeRow Parms{};
 
@@ -65,17 +63,15 @@ void Ubodytype_library_C::GetBodyTypeRow(ECharacterBodyType BodyType, class UObj
 // ECharacterBodyType                      BodyType                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class USkeletalMeshComponent*           Mesh                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class USkeletalMeshComponent*           HeadSlot                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UMaterialInstanceDynamic*>&DynamicPlayerMaterials                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>&DynamicPlayerMaterials                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    ReinitPose                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // bool                                    SetAudioRTPC                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ubodytype_library_C::SetBodyTypeMeshAndAudio(class AActor* Actor, ECharacterBodyType BodyType, class USkeletalMeshComponent* Mesh, class USkeletalMeshComponent* HeadSlot, TArray<class UMaterialInstanceDynamic*>& DynamicPlayerMaterials, bool ReinitPose, bool SetAudioRTPC, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bodytype_library_C", "SetBodyTypeMeshAndAudio");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bodytype_library_C", "SetBodyTypeMeshAndAudio", FuncInfo);
 
 	Params::bodytype_library_C_SetBodyTypeMeshAndAudio Parms{};
 

@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_classes.hpp"
-#include "player_stat_type_structs.hpp"
 #include "LoadoutStatTypes_structs.hpp"
+#include "Archon_structs.hpp"
+#include "player_stat_type_structs.hpp"
 #include "E_aspect_mode_structs.hpp"
 #include "stat_value_type_structs.hpp"
 #include "EquipmentVendor_structs.hpp"

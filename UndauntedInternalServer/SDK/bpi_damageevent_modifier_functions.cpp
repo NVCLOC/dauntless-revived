@@ -31,10 +31,8 @@ SDK_NAMESPACE_START
 
 void Ibpi_damageevent_modifier_C::CustomModifyDamageEventData(const struct FDamageEventData& DamageEventData, class AActor* DamagedActor, const struct FGameplayTagContainer& DamageTags, bool HasHitResult, const struct FHitResult& HitResult, bool* ModifiedDamageEventData, struct FDamageEventData* OverriddenDamageEventData, bool* ShouldOverrideDamageTags, struct FGameplayTagContainer* OverriddenDamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_damageevent_modifier_C", "CustomModifyDamageEventData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CustomModifyDamageEventData", FnName));
 
 	Params::bpi_damageevent_modifier_C_CustomModifyDamageEventData Parms{};
 
@@ -67,10 +65,8 @@ void Ibpi_damageevent_modifier_C::CustomModifyDamageEventData(const struct FDama
 
 void Ibpi_damageevent_modifier_C::GetModifyDamageEventPriority(int32* Priority)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_damageevent_modifier_C", "GetModifyDamageEventPriority");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetModifyDamageEventPriority", FnName));
 
 	Params::bpi_damageevent_modifier_C_GetModifyDamageEventPriority Parms{};
 

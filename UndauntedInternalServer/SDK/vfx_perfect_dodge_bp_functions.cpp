@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Avfx_perfect_dodge_bp_C::ExecuteUbergraph_vfx_perfect_dodge_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_perfect_dodge_bp_C", "ExecuteUbergraph_vfx_perfect_dodge_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "vfx_perfect_dodge_bp_C", "ExecuteUbergraph_vfx_perfect_dodge_bp", FuncInfo);
 
 	Params::vfx_perfect_dodge_bp_C_ExecuteUbergraph_vfx_perfect_dodge_bp Parms{};
 
@@ -41,10 +39,8 @@ void Avfx_perfect_dodge_bp_C::ExecuteUbergraph_vfx_perfect_dodge_bp(int32 EntryP
 
 void Avfx_perfect_dodge_bp_C::SetupCharacterMeshes()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_perfect_dodge_bp_C", "SetupCharacterMeshes");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupCharacterMeshes", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Avfx_perfect_dodge_bp_C::SetupCharacterMeshes()
 
 void Avfx_perfect_dodge_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_perfect_dodge_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::vfx_perfect_dodge_bp_C_ReceiveTick Parms{};
 
@@ -70,57 +64,13 @@ void Avfx_perfect_dodge_bp_C::ReceiveTick(float DeltaSeconds)
 }
 
 
-// Function vfx_perfect_dodge_bp.vfx_perfect_dodge_bp_C.RemoveVFX
-// (Net, NetReliable, NetMulticast, BlueprintCallable, BlueprintEvent)
-
-void Avfx_perfect_dodge_bp_C::RemoveVFX()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_perfect_dodge_bp_C", "RemoveVFX");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function vfx_perfect_dodge_bp.vfx_perfect_dodge_bp_C.ActivateAnimatedParams
 // (BlueprintCallable, BlueprintEvent)
 
 void Avfx_perfect_dodge_bp_C::ActivateAnimatedParams()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_perfect_dodge_bp_C", "ActivateAnimatedParams");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_perfect_dodge_bp.vfx_perfect_dodge_bp_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void Avfx_perfect_dodge_bp_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_perfect_dodge_bp_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function vfx_perfect_dodge_bp.vfx_perfect_dodge_bp_C.AnimationTimeline__UpdateFunc
-// (BlueprintEvent)
-
-void Avfx_perfect_dodge_bp_C::AnimationTimeline__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_perfect_dodge_bp_C", "AnimationTimeline__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateAnimatedParams", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +81,44 @@ void Avfx_perfect_dodge_bp_C::AnimationTimeline__UpdateFunc()
 
 void Avfx_perfect_dodge_bp_C::AnimationTimeline__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimationTimeline__FinishedFunc", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_perfect_dodge_bp_C", "AnimationTimeline__FinishedFunc");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_perfect_dodge_bp.vfx_perfect_dodge_bp_C.AnimationTimeline__UpdateFunc
+// (BlueprintEvent)
+
+void Avfx_perfect_dodge_bp_C::AnimationTimeline__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimationTimeline__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_perfect_dodge_bp.vfx_perfect_dodge_bp_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void Avfx_perfect_dodge_bp_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_perfect_dodge_bp.vfx_perfect_dodge_bp_C.RemoveVFX
+// (Net, NetReliable, NetMulticast, BlueprintCallable, BlueprintEvent)
+
+void Avfx_perfect_dodge_bp_C::RemoveVFX()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +129,8 @@ void Avfx_perfect_dodge_bp_C::AnimationTimeline__FinishedFunc()
 
 void Avfx_perfect_dodge_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_perfect_dodge_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,30 +23,14 @@ SDK_NAMESPACE_START
 
 void Uw_loadout_element_item_C::ExecuteUbergraph_w_loadout_element_item(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_element_item_C", "ExecuteUbergraph_w_loadout_element_item");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_loadout_element_item_C", "ExecuteUbergraph_w_loadout_element_item", FuncInfo);
 
 	Params::w_loadout_element_item_C_ExecuteUbergraph_w_loadout_element_item Parms{};
 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_loadout_element_item.w_loadout_element_item_C.OnViewModelUpdate
-// (Event, Protected, BlueprintEvent)
-
-void Uw_loadout_element_item_C::OnViewModelUpdate()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_element_item_C", "OnViewModelUpdate");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -57,16 +41,26 @@ void Uw_loadout_element_item_C::OnViewModelUpdate()
 
 void Uw_loadout_element_item_C::OnLoaded_267A00A8405FB467C655939BB7BB6BE6(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_element_item_C", "OnLoaded_267A00A8405FB467C655939BB7BB6BE6");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939BB7BB6BE6", FnName));
 
 	Params::w_loadout_element_item_C_OnLoaded_267A00A8405FB467C655939BB7BB6BE6 Parms{};
 
 	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_loadout_element_item.w_loadout_element_item_C.OnViewModelUpdate
+// (Event, Protected, BlueprintEvent)
+
+void Uw_loadout_element_item_C::OnViewModelUpdate()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewModelUpdate", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

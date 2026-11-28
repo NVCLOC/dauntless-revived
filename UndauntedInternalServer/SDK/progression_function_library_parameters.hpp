@@ -97,7 +97,7 @@ public:
 	bool                                          FoundRow;                                          // 0x00A0(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_A1[0x7];                                       // 0x00A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UDataTable*                             DataTableForRow;                                   // 0x00A8(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UDataTable*>                     CallFunc_GetCellEffectTables_CellEffectDataTables; // 0x00B0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UDataTable*>                     CallFunc_GetCellEffectTables_CellEffectDataTables; // 0x00B0(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x00C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00C4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UDataTable*                             CallFunc_Array_Get_Item;                           // 0x00C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -112,28 +112,28 @@ public:
 DUMPER7_ASSERTS_progression_function_library_C_LookupCellEffectRow;
 
 // Function progression_function_library.progression_function_library_C.LookupCellCatalogRow
-// 0x0900 (0x0900 - 0x0000)
+// 0x08D0 (0x08D0 - 0x0000)
 struct progression_function_library_C_LookupCellCatalogRow final
 {
 public:
 	class FName                                   RowName;                                           // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FCellCatalogTableData                  CellCatalogRow;                                    // 0x0010(0x02E0)(Parm, OutParm)
-	bool                                          FoundRow;                                          // 0x02F0(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_2F1[0x7];                                      // 0x02F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UDataTable*>                     LCatalogs;                                         // 0x02F8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	struct FCellCatalogTableData                  DefaultCellCatalogRow;                             // 0x0308(0x02E0)(Edit, BlueprintVisible)
-	TArray<class UDataTable*>                     CallFunc_GetCellCatalogs_CellCatalogs;             // 0x05E8(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	int32                                         Temp_int_Array_Index_Variable;                     // 0x05F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x05FC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0600(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_604[0x4];                                      // 0x0604(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UDataTable*                             CallFunc_Array_Get_Item;                           // 0x0608(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0610(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_614[0x4];                                      // 0x0614(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FCellCatalogTableData                  CallFunc_GetDataTableRowFromName_OutRow;           // 0x0618(0x02E0)()
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x08F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x08F9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FCellCatalogTableData                  CellCatalogRow;                                    // 0x0010(0x02D0)(Parm, OutParm)
+	bool                                          FoundRow;                                          // 0x02E0(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_2E1[0x7];                                      // 0x02E1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class UDataTable*>                     LCatalogs;                                         // 0x02E8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	struct FCellCatalogTableData                  DefaultCellCatalogRow;                             // 0x02F8(0x02D0)(Edit, BlueprintVisible)
+	TArray<class UDataTable*>                     CallFunc_GetCellCatalogs_CellCatalogs;             // 0x05C8(0x0010)(ZeroConstructor, ReferenceParm)
+	int32                                         Temp_int_Array_Index_Variable;                     // 0x05D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x05DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x05E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5E4[0x4];                                      // 0x05E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UDataTable*                             CallFunc_Array_Get_Item;                           // 0x05E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x05F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5F4[0x4];                                      // 0x05F4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FCellCatalogTableData                  CallFunc_GetDataTableRowFromName_OutRow;           // 0x05F8(0x02D0)()
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x08C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x08C9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_progression_function_library_C_LookupCellCatalogRow;
 
@@ -168,7 +168,7 @@ struct progression_function_library_C_PlayerPassesQuestRequirements final
 {
 public:
 	class AArchonPlayerController*                PlayerController;                                  // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FQuestRequirement>              QuestRequirements;                                 // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FQuestRequirement>              QuestRequirements;                                 // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	Econdition_requirement_type                   RequirementType;                                   // 0x0018(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -195,7 +195,7 @@ public:
 DUMPER7_ASSERTS_progression_function_library_C_PlayerPassesQuestRequirements;
 
 // Function progression_function_library.progression_function_library_C.GetArmourItemMaxResistance
-// 0x06C0 (0x06C0 - 0x0000)
+// 0x06A0 (0x06A0 - 0x0000)
 struct progression_function_library_C_GetArmourItemMaxResistance final
 {
 public:
@@ -209,77 +209,77 @@ public:
 	struct FArmourResistanceTableData             PowerRowData;                                      // 0x0020(0x0090)(Edit, BlueprintVisible)
 	int32                                         MaxLevel;                                          // 0x00B0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_B4[0x4];                                       // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabCraftedCatalogTableData        CatalogRowData;                                    // 0x00B8(0x0508)(Edit, BlueprintVisible)
-	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x05C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPlayFabCraftedCatalogTableData        CatalogRowData;                                    // 0x00B8(0x04E8)(Edit, BlueprintVisible)
+	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x05A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5A4[0x4];                                      // 0x05A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x05A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x05B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5B4[0x4];                                      // 0x05B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UArchonGlobalTuning*                    CallFunc_GetArchonGlobalTuning_ReturnValue;        // 0x05B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Array_Index_Variable;                     // 0x05C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5C4[0x4];                                      // 0x05C4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x05C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x05D0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_5D4[0x4];                                      // 0x05D4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UArchonGlobalTuning*                    CallFunc_GetArchonGlobalTuning_ReturnValue;        // 0x05D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Array_Index_Variable;                     // 0x05E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_5E4[0x4];                                      // 0x05E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UEquipmentCatalogItem*                  CallFunc_GetEquipmentCatalogItem_ReturnValue;      // 0x05E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EUpgradeableItemLevel                         CallFunc_GetMaxUpgradeLevel_ReturnValue;           // 0x05F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_5F1[0x3];                                      // 0x05F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Conv_ByteToInt_ReturnValue;               // 0x05F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         CallFunc_Conv_IntToByte_ReturnValue;               // 0x05F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         CallFunc_GetValidValue_ReturnValue;                // 0x05F9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_5FA[0x2];                                      // 0x05FA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Temp_int_Variable;                                 // 0x05FC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UDataTable*                             CallFunc_GetArmourResistanceTable_ReturnValue;     // 0x0600(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0608(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_609[0x3];                                      // 0x0609(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x060C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x0610(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPowerPerLevelOverride                 CallFunc_Array_Get_Item;                           // 0x0614(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_LessEqual_IntInt_ReturnValue;             // 0x061C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x061D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_61E[0x2];                                      // 0x061E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0620(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0624(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_625[0x3];                                      // 0x0625(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FArmourResistanceTableData             CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0628(0x0090)()
-	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x06B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	class UEquipmentCatalogItem*                  CallFunc_GetEquipmentCatalogItem_ReturnValue;      // 0x05C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EUpgradeableItemLevel                         CallFunc_GetMaxUpgradeLevel_ReturnValue;           // 0x05D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5D1[0x3];                                      // 0x05D1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Conv_ByteToInt_ReturnValue;               // 0x05D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         CallFunc_Conv_IntToByte_ReturnValue;               // 0x05D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         CallFunc_GetValidValue_ReturnValue;                // 0x05D9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5DA[0x2];                                      // 0x05DA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         Temp_int_Variable;                                 // 0x05DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UDataTable*                             CallFunc_GetArmourResistanceTable_ReturnValue;     // 0x05E0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x05E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_5E9[0x3];                                      // 0x05E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x05EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x05F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPowerPerLevelOverride                 CallFunc_Array_Get_Item;                           // 0x05F4(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_LessEqual_IntInt_ReturnValue;             // 0x05FC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_GreaterEqual_IntInt_ReturnValue;          // 0x05FD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_5FE[0x2];                                      // 0x05FE(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0600(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0604(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_605[0x3];                                      // 0x0605(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FArmourResistanceTableData             CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0608(0x0090)()
+	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0698(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetArmourItemMaxResistance;
 
 // Function progression_function_library.progression_function_library_C.GetWeaponGameplayCatalogRowData
-// 0x0F58 (0x0F58 - 0x0000)
+// 0x0EF8 (0x0EF8 - 0x0000)
 struct progression_function_library_C_GetWeaponGameplayCatalogRowData final
 {
 public:
 	class FString                                 ItemId;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPlayFabCraftedCatalogTableData        CatalogRowData;                                    // 0x0018(0x0508)(Parm, OutParm)
-	struct FPlayFabCraftedCatalogTableData        RowData;                                           // 0x0520(0x0508)(Edit, BlueprintVisible)
-	EWeaponType                                   CallFunc_GetWeaponTypeInternal_ReturnValue;        // 0x0A28(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_A29[0x7];                                      // 0x0A29(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UDataTable*                             CallFunc_GetWeaponCatalog_GearCatalog;             // 0x0A30(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0A38(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0A40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_A41[0x7];                                      // 0x0A41(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabCraftedCatalogTableData        CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0A48(0x0508)()
-	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0F50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FPlayFabCraftedCatalogTableData        CatalogRowData;                                    // 0x0018(0x04E8)(Parm, OutParm)
+	struct FPlayFabCraftedCatalogTableData        RowData;                                           // 0x0500(0x04E8)(Edit, BlueprintVisible)
+	EWeaponType                                   CallFunc_GetWeaponTypeInternal_ReturnValue;        // 0x09E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_9E9[0x7];                                      // 0x09E9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UDataTable*                             CallFunc_GetWeaponCatalog_GearCatalog;             // 0x09F0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x09F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0A00(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_A01[0x7];                                      // 0x0A01(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FPlayFabCraftedCatalogTableData        CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0A08(0x04E8)()
+	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0EF0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetWeaponGameplayCatalogRowData;
 
 // Function progression_function_library.progression_function_library_C.GetArmorGameplayCatalogRowData
-// 0x0F58 (0x0F58 - 0x0000)
+// 0x0EF8 (0x0EF8 - 0x0000)
 struct progression_function_library_C_GetArmorGameplayCatalogRowData final
 {
 public:
 	class FString                                 ItemId;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPlayFabCraftedCatalogTableData        CatalogRowData;                                    // 0x0018(0x0508)(Parm, OutParm)
-	bool                                          FoundRow;                                          // 0x0520(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_521[0x7];                                      // 0x0521(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabCraftedCatalogTableData        RowData;                                           // 0x0528(0x0508)(Edit, BlueprintVisible)
-	class UPlayFabCatalogDataTable*               CallFunc_GetArmorCatalog_ArmorCatalog;             // 0x0A30(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0A38(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0A40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_A41[0x7];                                      // 0x0A41(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabCraftedCatalogTableData        CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0A48(0x0508)()
-	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0F50(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FPlayFabCraftedCatalogTableData        CatalogRowData;                                    // 0x0018(0x04E8)(Parm, OutParm)
+	bool                                          FoundRow;                                          // 0x0500(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_501[0x7];                                      // 0x0501(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FPlayFabCraftedCatalogTableData        RowData;                                           // 0x0508(0x04E8)(Edit, BlueprintVisible)
+	class UPlayFabCatalogDataTable*               CallFunc_GetArmorCatalog_ArmorCatalog;             // 0x09F0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x09F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0A00(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_A01[0x7];                                      // 0x0A01(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FPlayFabCraftedCatalogTableData        CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0A08(0x04E8)()
+	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0EF0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetArmorGameplayCatalogRowData;
 
@@ -294,7 +294,7 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EWeaponType                                   ReturnValue;                                       // 0x0020(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_21[0x7];                                       // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         CallFunc_ParseIntoArray_ReturnValue;               // 0x0028(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         CallFunc_ParseIntoArray_ReturnValue;               // 0x0028(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0038(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Array_Get_Item;                           // 0x0048(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0058(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -370,7 +370,7 @@ public:
 DUMPER7_ASSERTS_progression_function_library_C_GetWeaponPartCatalog;
 
 // Function progression_function_library.progression_function_library_C.GetWeaponPartType
-// 0x0BE0 (0x0BE0 - 0x0000)
+// 0x0BA0 (0x0BA0 - 0x0000)
 struct progression_function_library_C_GetWeaponPartType final
 {
 public:
@@ -378,10 +378,10 @@ public:
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EWeaponPartType                               WeaponPartType;                                    // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_19[0x7];                                       // 0x0019(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabWeaponPartCatalogTableData     RowData;                                           // 0x0020(0x05D8)(Edit, BlueprintVisible)
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x05F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPlayFabWeaponPartCatalogTableData     CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0600(0x05D8)()
-	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0BD8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FPlayFabWeaponPartCatalogTableData     RowData;                                           // 0x0020(0x05B8)(Edit, BlueprintVisible)
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x05D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPlayFabWeaponPartCatalogTableData     CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x05E0(0x05B8)()
+	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0B98(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetWeaponPartType;
 
@@ -396,7 +396,7 @@ public:
 DUMPER7_ASSERTS_progression_function_library_C_GetRepeaterItemId;
 
 // Function progression_function_library.progression_function_library_C.GetWeaponPartMaxPower
-// 0x07B0 (0x07B0 - 0x0000)
+// 0x0790 (0x0790 - 0x0000)
 struct progression_function_library_C_GetWeaponPartMaxPower final
 {
 public:
@@ -407,60 +407,60 @@ public:
 	struct FArmourResistanceTableData             PowerRowData;                                      // 0x0018(0x0090)(Edit, BlueprintVisible)
 	int32                                         MaxLevel;                                          // 0x00A8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_AC[0x4];                                       // 0x00AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabCraftedCatalogTableData        CatalogRowData;                                    // 0x00B0(0x0508)(Edit, BlueprintVisible)
-	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x05B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UEquipmentCatalogItem*                  CallFunc_GetEquipmentCatalogItem_ReturnValue;      // 0x05C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         CallFunc_Conv_IntToByte_ReturnValue;               // 0x05C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	EUpgradeableItemLevel                         CallFunc_GetMaxUpgradeLevel_ReturnValue;           // 0x05C9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         CallFunc_GetValidValue_ReturnValue;                // 0x05CA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_5CB[0x1];                                      // 0x05CB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Conv_ByteToInt_ReturnValue;               // 0x05CC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FWeaponPowerTableData                  CallFunc_Get_Weapon_Power_Table_Row_WeaponPowerRow; // 0x05D0(0x01C8)()
-	class UDataTable*                             CallFunc_Get_Weapon_Power_Table_Row_PowerTable;    // 0x0798(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Get_Weapon_Power_Table_Row_FoundRow;      // 0x07A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_7A1[0x3];                                      // 0x07A1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	float                                         CallFunc_GetWeaponPowerAtLevel_ReturnValue;        // 0x07A4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_GetWeaponPowerAtLevel_ReturnValue_1;      // 0x07A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x07AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPlayFabCraftedCatalogTableData        CatalogRowData;                                    // 0x00B0(0x04E8)(Edit, BlueprintVisible)
+	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x0598(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UEquipmentCatalogItem*                  CallFunc_GetEquipmentCatalogItem_ReturnValue;      // 0x05A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         CallFunc_Conv_IntToByte_ReturnValue;               // 0x05A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	EUpgradeableItemLevel                         CallFunc_GetMaxUpgradeLevel_ReturnValue;           // 0x05A9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         CallFunc_GetValidValue_ReturnValue;                // 0x05AA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_5AB[0x1];                                      // 0x05AB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Conv_ByteToInt_ReturnValue;               // 0x05AC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FWeaponPowerTableData                  CallFunc_Get_Weapon_Power_Table_Row_WeaponPowerRow; // 0x05B0(0x01C8)()
+	class UDataTable*                             CallFunc_Get_Weapon_Power_Table_Row_PowerTable;    // 0x0778(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Get_Weapon_Power_Table_Row_FoundRow;      // 0x0780(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_781[0x3];                                      // 0x0781(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	float                                         CallFunc_GetWeaponPowerAtLevel_ReturnValue;        // 0x0784(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_GetWeaponPowerAtLevel_ReturnValue_1;      // 0x0788(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x078C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetWeaponPartMaxPower;
 
 // Function progression_function_library.progression_function_library_C.GetWeaponPartCatalogRowData
-// 0x0F50 (0x0F50 - 0x0000)
+// 0x0EF0 (0x0EF0 - 0x0000)
 struct progression_function_library_C_GetWeaponPartCatalogRowData final
 {
 public:
 	class FString                                 ItemId;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPlayFabCraftedCatalogTableData        CatalogRowData;                                    // 0x0018(0x0508)(Parm, OutParm)
-	struct FPlayFabCraftedCatalogTableData        RowData;                                           // 0x0520(0x0508)(Edit, BlueprintVisible)
-	class UDataTable*                             CallFunc_GetWeaponPartCatalog_WeaponPartTable;     // 0x0A28(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0A30(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_A31[0x3];                                      // 0x0A31(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0A34(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_A3C[0x4];                                      // 0x0A3C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabCraftedCatalogTableData        CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0A40(0x0508)()
-	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0F48(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FPlayFabCraftedCatalogTableData        CatalogRowData;                                    // 0x0018(0x04E8)(Parm, OutParm)
+	struct FPlayFabCraftedCatalogTableData        RowData;                                           // 0x0500(0x04E8)(Edit, BlueprintVisible)
+	class UDataTable*                             CallFunc_GetWeaponPartCatalog_WeaponPartTable;     // 0x09E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x09F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_9F1[0x3];                                      // 0x09F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x09F4(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_9FC[0x4];                                      // 0x09FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FPlayFabCraftedCatalogTableData        CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x0A00(0x04E8)()
+	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0EE8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetWeaponPartCatalogRowData;
 
 // Function progression_function_library.progression_function_library_C.GetGearGameplayCatalogRow
-// 0x0F48 (0x0F48 - 0x0000)
+// 0x0EE8 (0x0EE8 - 0x0000)
 struct progression_function_library_C_GetGearGameplayCatalogRow final
 {
 public:
 	class FString                                 ItemId;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPlayFabCraftedCatalogTableData        CraftedItemRowData;                                // 0x0018(0x0508)(Parm, OutParm)
-	bool                                          FoundRow;                                          // 0x0520(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_521[0x7];                                      // 0x0521(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabCraftedCatalogTableData        CallFunc_GetArmorGameplayCatalogRowData_CatalogRowData; // 0x0528(0x0508)()
-	bool                                          CallFunc_GetArmorGameplayCatalogRowData_FoundRow;  // 0x0A30(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	EWeaponType                                   CallFunc_GetWeaponTypeInternal_ReturnValue;        // 0x0A31(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue;            // 0x0A32(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_A33[0x5];                                      // 0x0A33(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	class UDataTable*                             CallFunc_GetWeaponCatalog_GearCatalog;             // 0x0A38(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPlayFabCraftedCatalogTableData        CallFunc_GetWeaponGameplayCatalogRowData_CatalogRowData; // 0x0A40(0x0508)()
+	struct FPlayFabCraftedCatalogTableData        CraftedItemRowData;                                // 0x0018(0x04E8)(Parm, OutParm)
+	bool                                          FoundRow;                                          // 0x0500(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_501[0x7];                                      // 0x0501(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FPlayFabCraftedCatalogTableData        CallFunc_GetArmorGameplayCatalogRowData_CatalogRowData; // 0x0508(0x04E8)()
+	bool                                          CallFunc_GetArmorGameplayCatalogRowData_FoundRow;  // 0x09F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	EWeaponType                                   CallFunc_GetWeaponTypeInternal_ReturnValue;        // 0x09F1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_NotEqual_ByteByte_ReturnValue;            // 0x09F2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_9F3[0x5];                                      // 0x09F3(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	class UDataTable*                             CallFunc_GetWeaponCatalog_GearCatalog;             // 0x09F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FPlayFabCraftedCatalogTableData        CallFunc_GetWeaponGameplayCatalogRowData_CatalogRowData; // 0x0A00(0x04E8)()
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetGearGameplayCatalogRow;
 
@@ -543,39 +543,39 @@ struct progression_function_library_C_GetArmourCatalogRowNames final
 {
 public:
 	class UObject*                                __WorldContext;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class FName>                           Rows;                                              // 0x0008(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class FName>                           ReturnRows;                                        // 0x0018(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FName>                           Rows;                                              // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class FName>                           ReturnRows;                                        // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class UPlayFabCatalogDataTable*               CallFunc_GetArmorCatalog_ArmorCatalog;             // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_31[0x7];                                       // 0x0031(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0038(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0038(0x0010)(ZeroConstructor, ReferenceParm)
 	class UPlayFabCatalogDataTable*               CallFunc_GetArmorCatalog_ArmorCatalog_1;           // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames_1;       // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames_1;       // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetArmourCatalogRowNames;
 
 // Function progression_function_library.progression_function_library_C.GetArmourCatalogRow
-// 0x1A98 (0x1A98 - 0x0000)
+// 0x1A38 (0x1A38 - 0x0000)
 struct progression_function_library_C_GetArmourCatalogRow final
 {
 public:
 	class FName                                   Row;                                               // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FPlayFabArmorCatalogTableData          ArmourCatalogRowData;                              // 0x0010(0x08C8)(Parm, OutParm)
-	bool                                          Success;                                           // 0x08D8(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_8D9[0x7];                                      // 0x08D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UPlayFabCatalogDataTable*               CallFunc_GetArmorCatalog_ArmorCatalog;             // 0x08E0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UPlayFabCatalogDataTable*               CallFunc_GetArmorCatalog_ArmorCatalog_1;           // 0x08E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x08F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x08F1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_8F2[0x6];                                      // 0x08F2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabArmorCatalogTableData          CallFunc_GetDataTableRowFromName_OutRow;           // 0x08F8(0x08C8)()
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x11C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_11C1[0x7];                                     // 0x11C1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FPlayFabArmorCatalogTableData          CallFunc_GetDataTableRowFromName_OutRow_1;         // 0x11C8(0x08C8)()
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue_1;    // 0x1A90(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FPlayFabArmorCatalogTableData          ArmourCatalogRowData;                              // 0x0010(0x08A8)(Parm, OutParm)
+	bool                                          Success;                                           // 0x08B8(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_8B9[0x7];                                      // 0x08B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UPlayFabCatalogDataTable*               CallFunc_GetArmorCatalog_ArmorCatalog;             // 0x08C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UPlayFabCatalogDataTable*               CallFunc_GetArmorCatalog_ArmorCatalog_1;           // 0x08C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x08D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x08D1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_8D2[0x6];                                      // 0x08D2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FPlayFabArmorCatalogTableData          CallFunc_GetDataTableRowFromName_OutRow;           // 0x08D8(0x08A8)()
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x1180(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1181[0x7];                                     // 0x1181(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FPlayFabArmorCatalogTableData          CallFunc_GetDataTableRowFromName_OutRow_1;         // 0x1188(0x08A8)()
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue_1;    // 0x1A30(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetArmourCatalogRow;
 
@@ -608,10 +608,10 @@ public:
 	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UDataTable*                             GearCatalog;                                       // 0x0020(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<EWeaponType, class UDataTable*>          CosmeticCatalogMap;                                // 0x0028(0x0050)(Edit, BlueprintVisible)
-	TMap<EWeaponType, class UDataTable*>          GameplayCatalogMap;                                // 0x0078(0x0050)(Edit, BlueprintVisible)
-	TMap<EWeaponType, class UDataTable*>          K2Node_MakeVariable_MakeVariableOutput;            // 0x00C8(0x0050)()
-	TMap<EWeaponType, class UDataTable*>          K2Node_MakeVariable_MakeVariableOutput_1;          // 0x0118(0x0050)()
+	TMap<EWeaponType, class UDataTable*>          CosmeticCatalogMap;                                // 0x0028(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
+	TMap<EWeaponType, class UDataTable*>          GameplayCatalogMap;                                // 0x0078(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
+	TMap<EWeaponType, class UDataTable*>          K2Node_MakeVariable_MakeVariableOutput;            // 0x00C8(0x0050)(ZeroConstructor)
+	TMap<EWeaponType, class UDataTable*>          K2Node_MakeVariable_MakeVariableOutput_1;          // 0x0118(0x0050)(ZeroConstructor)
 	class UDataTable*                             CallFunc_Map_Find_Value;                           // 0x0168(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0170(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_171[0x7];                                      // 0x0171(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -626,8 +626,8 @@ struct progression_function_library_C_GetCellEffectTables final
 {
 public:
 	class UObject*                                __WorldContext;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UDataTable*>                     CellEffectDataTables;                              // 0x0008(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class UDataTable*>                     K2Node_MakeArray_Array;                            // 0x0018(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UDataTable*>                     CellEffectDataTables;                              // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class UDataTable*>                     K2Node_MakeArray_Array;                            // 0x0018(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetCellEffectTables;
 
@@ -637,8 +637,8 @@ struct progression_function_library_C_GetCellCatalogs final
 {
 public:
 	class UObject*                                __WorldContext;                                    // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UDataTable*>                     CellCatalogs;                                      // 0x0008(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class UDataTable*>                     K2Node_MakeArray_Array;                            // 0x0018(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UDataTable*>                     CellCatalogs;                                      // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class UDataTable*>                     K2Node_MakeArray_Array;                            // 0x0018(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_progression_function_library_C_GetCellCatalogs;
 

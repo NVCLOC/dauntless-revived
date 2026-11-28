@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UAetherVentChargeAbility_C::ExecuteUbergraph_AetherVentChargeAbility(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AetherVentChargeAbility_C", "ExecuteUbergraph_AetherVentChargeAbility");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "AetherVentChargeAbility_C", "ExecuteUbergraph_AetherVentChargeAbility", FuncInfo);
 
 	Params::AetherVentChargeAbility_C_ExecuteUbergraph_AetherVentChargeAbility Parms{};
 
@@ -43,10 +41,8 @@ void UAetherVentChargeAbility_C::ExecuteUbergraph_AetherVentChargeAbility(int32 
 
 void UAetherVentChargeAbility_C::K2_OnEndAbility(bool bWasCancelled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AetherVentChargeAbility_C", "K2_OnEndAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEndAbility", FnName));
 
 	Params::AetherVentChargeAbility_C_K2_OnEndAbility Parms{};
 
@@ -61,10 +57,8 @@ void UAetherVentChargeAbility_C::K2_OnEndAbility(bool bWasCancelled)
 
 void UAetherVentChargeAbility_C::K2_ActivateAbility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AetherVentChargeAbility_C", "K2_ActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

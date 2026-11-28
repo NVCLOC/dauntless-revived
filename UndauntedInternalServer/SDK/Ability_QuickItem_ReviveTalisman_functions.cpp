@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UAbility_QuickItem_ReviveTalisman_C::ExecuteUbergraph_Ability_QuickItem_ReviveTalisman(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_ReviveTalisman_C", "ExecuteUbergraph_Ability_QuickItem_ReviveTalisman");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "Ability_QuickItem_ReviveTalisman_C", "ExecuteUbergraph_Ability_QuickItem_ReviveTalisman", FuncInfo);
 
 	Params::Ability_QuickItem_ReviveTalisman_C_ExecuteUbergraph_Ability_QuickItem_ReviveTalisman Parms{};
 
@@ -41,12 +39,29 @@ void UAbility_QuickItem_ReviveTalisman_C::ExecuteUbergraph_Ability_QuickItem_Rev
 
 void UAbility_QuickItem_ReviveTalisman_C::K2_ActivateAbility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_ReviveTalisman_C", "K2_ActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function Ability_QuickItem_ReviveTalisman.Ability_QuickItem_ReviveTalisman_C.InBasecampReviveMode
+// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// Parameters:
+// bool*                                   InBasecampReviveMode_0                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
+
+void UAbility_QuickItem_ReviveTalisman_C::InBasecampReviveMode(bool* InBasecampReviveMode_0) const
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InBasecampReviveMode", FnName));
+
+	Params::Ability_QuickItem_ReviveTalisman_C_InBasecampReviveMode Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (InBasecampReviveMode_0 != nullptr)
+		*InBasecampReviveMode_0 = Parms.InBasecampReviveMode_0;
 }
 
 
@@ -63,10 +78,8 @@ void UAbility_QuickItem_ReviveTalisman_C::K2_ActivateAbility()
 
 void UAbility_QuickItem_ReviveTalisman_C::CustomCanActivateAbility(class AActor* ActorInfoOwnerActor, class AActor* ActorInfoAvatarActor, class APlayerController* ActorInfoPlayerController, class UAbilitySystemComponent* ActorInfoAbilitySystemComponent, class UAnimInstance* ActorInfoAnimInstance, class UMovementComponent* ActorInfoMovementComponent, bool* CanUse) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_ReviveTalisman_C", "CustomCanActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomCanActivateAbility", FnName));
 
 	Params::Ability_QuickItem_ReviveTalisman_C_CustomCanActivateAbility Parms{};
 
@@ -81,27 +94,6 @@ void UAbility_QuickItem_ReviveTalisman_C::CustomCanActivateAbility(class AActor*
 
 	if (CanUse != nullptr)
 		*CanUse = Parms.CanUse;
-}
-
-
-// Function Ability_QuickItem_ReviveTalisman.Ability_QuickItem_ReviveTalisman_C.InBaseCampReviveMode
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
-// Parameters:
-// bool*                                   InBaseCampReviveMode_0                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-
-void UAbility_QuickItem_ReviveTalisman_C::InBaseCampReviveMode(bool* InBaseCampReviveMode_0) const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_ReviveTalisman_C", "InBaseCampReviveMode");
-
-	Params::Ability_QuickItem_ReviveTalisman_C_InBaseCampReviveMode Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (InBaseCampReviveMode_0 != nullptr)
-		*InBaseCampReviveMode_0 = Parms.InBaseCampReviveMode_0;
 }
 
 

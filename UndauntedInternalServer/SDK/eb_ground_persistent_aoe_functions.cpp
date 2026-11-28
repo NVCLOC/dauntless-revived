@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aeb_ground_persistent_aoe_C::ExecuteUbergraph_eb_ground_persistent_aoe(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_aoe_C", "ExecuteUbergraph_eb_ground_persistent_aoe");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "eb_ground_persistent_aoe_C", "ExecuteUbergraph_eb_ground_persistent_aoe", FuncInfo);
 
 	Params::eb_ground_persistent_aoe_C_ExecuteUbergraph_eb_ground_persistent_aoe Parms{};
 
@@ -41,10 +39,8 @@ void Aeb_ground_persistent_aoe_C::ExecuteUbergraph_eb_ground_persistent_aoe(int3
 
 void Aeb_ground_persistent_aoe_C::SpawnVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_aoe_C", "SpawnVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Aeb_ground_persistent_aoe_C::SpawnVFX()
 
 void Aeb_ground_persistent_aoe_C::DealDamage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_aoe_C", "DealDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DealDamage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -72,10 +66,8 @@ void Aeb_ground_persistent_aoe_C::DealDamage()
 
 void Aeb_ground_persistent_aoe_C::GetCustomDamageScale(class AActor* TargetActor, float* Scale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_aoe_C", "GetCustomDamageScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCustomDamageScale", FnName));
 
 	Params::eb_ground_persistent_aoe_C_GetCustomDamageScale Parms{};
 

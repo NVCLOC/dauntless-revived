@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UMoveList_TabPage_bpw_C::ExecuteUbergraph_MoveList_TabPage_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_TabPage_bpw_C", "ExecuteUbergraph_MoveList_TabPage_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "MoveList_TabPage_bpw_C", "ExecuteUbergraph_MoveList_TabPage_bpw", FuncInfo);
 
 	Params::MoveList_TabPage_bpw_C_ExecuteUbergraph_MoveList_TabPage_bpw Parms{};
 
@@ -44,10 +42,8 @@ void UMoveList_TabPage_bpw_C::ExecuteUbergraph_MoveList_TabPage_bpw(int32 EntryP
 
 void UMoveList_TabPage_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_TabPage_bpw_C", "UpdateButtonHints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateButtonHints", FnName));
 
 	Params::MoveList_TabPage_bpw_C_UpdateButtonHints Parms{};
 
@@ -65,10 +61,8 @@ void UMoveList_TabPage_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UText
 
 void UMoveList_TabPage_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_TabPage_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::MoveList_TabPage_bpw_C_PreConstruct Parms{};
 
@@ -85,10 +79,8 @@ void UMoveList_TabPage_bpw_C::PreConstruct(bool IsDesignTime)
 
 void UMoveList_TabPage_bpw_C::OnLoaded_A058EA6248D678A919D5DF91FE719BD2(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_TabPage_bpw_C", "OnLoaded_A058EA6248D678A919D5DF91FE719BD2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF91FE719BD2", FnName));
 
 	Params::MoveList_TabPage_bpw_C_OnLoaded_A058EA6248D678A919D5DF91FE719BD2 Parms{};
 
@@ -105,10 +97,8 @@ void UMoveList_TabPage_bpw_C::OnLoaded_A058EA6248D678A919D5DF91FE719BD2(class UO
 
 void UMoveList_TabPage_bpw_C::OnLoaded_A058EA6248D678A919D5DF91775623D9(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_TabPage_bpw_C", "OnLoaded_A058EA6248D678A919D5DF91775623D9");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF91775623D9", FnName));
 
 	Params::MoveList_TabPage_bpw_C_OnLoaded_A058EA6248D678A919D5DF91775623D9 Parms{};
 
@@ -123,10 +113,8 @@ void UMoveList_TabPage_bpw_C::OnLoaded_A058EA6248D678A919D5DF91775623D9(class UO
 
 void UMoveList_TabPage_bpw_C::SetContentAlignment()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_TabPage_bpw_C", "SetContentAlignment");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetContentAlignment", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

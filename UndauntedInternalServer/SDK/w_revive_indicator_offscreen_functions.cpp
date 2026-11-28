@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_revive_indicator_offscreen_C::ExecuteUbergraph_w_revive_indicator_offscreen(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_offscreen_C", "ExecuteUbergraph_w_revive_indicator_offscreen");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_revive_indicator_offscreen_C", "ExecuteUbergraph_w_revive_indicator_offscreen", FuncInfo);
 
 	Params::w_revive_indicator_offscreen_C_ExecuteUbergraph_w_revive_indicator_offscreen Parms{};
 
@@ -43,10 +41,8 @@ void Uw_revive_indicator_offscreen_C::ExecuteUbergraph_w_revive_indicator_offscr
 
 void Uw_revive_indicator_offscreen_C::Update_Offscreen_Visibility(bool IsOffscreen_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_offscreen_C", "Update Offscreen Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Offscreen Visibility", FnName));
 
 	Params::w_revive_indicator_offscreen_C_Update_Offscreen_Visibility Parms{};
 
@@ -61,10 +57,8 @@ void Uw_revive_indicator_offscreen_C::Update_Offscreen_Visibility(bool IsOffscre
 
 void Uw_revive_indicator_offscreen_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_offscreen_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -78,10 +72,8 @@ void Uw_revive_indicator_offscreen_C::Construct()
 
 void Uw_revive_indicator_offscreen_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_offscreen_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_revive_indicator_offscreen_C_Tick Parms{};
 
@@ -99,10 +91,8 @@ void Uw_revive_indicator_offscreen_C::Tick(const struct FGeometry& MyGeometry, f
 
 void Uw_revive_indicator_offscreen_C::Update_Is_Being_Revived(bool IsBeingRevived)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_offscreen_C", "Update Is Being Revived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Is Being Revived", FnName));
 
 	Params::w_revive_indicator_offscreen_C_Update_Is_Being_Revived Parms{};
 
@@ -119,10 +109,8 @@ void Uw_revive_indicator_offscreen_C::Update_Is_Being_Revived(bool IsBeingRevive
 
 void Uw_revive_indicator_offscreen_C::Update_Revives_Disabled(bool IsDisabled_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_offscreen_C", "Update Revives Disabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Revives Disabled", FnName));
 
 	Params::w_revive_indicator_offscreen_C_Update_Revives_Disabled Parms{};
 
@@ -139,10 +127,8 @@ void Uw_revive_indicator_offscreen_C::Update_Revives_Disabled(bool IsDisabled_0)
 
 void Uw_revive_indicator_offscreen_C::Update_Offscreen_Rotation(float Angle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_revive_indicator_offscreen_C", "Update Offscreen Rotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Offscreen Rotation", FnName));
 
 	Params::w_revive_indicator_offscreen_C_Update_Offscreen_Rotation Parms{};
 

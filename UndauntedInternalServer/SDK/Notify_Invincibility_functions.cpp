@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 bool UNotify_Invincibility_C::Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Notify_Invincibility_C", "Received_NotifyBegin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin", FnName));
 
 	Params::Notify_Invincibility_C_Received_NotifyBegin Parms{};
 
@@ -52,10 +50,8 @@ bool UNotify_Invincibility_C::Received_NotifyBegin(class USkeletalMeshComponent*
 
 bool UNotify_Invincibility_C::Received_NotifyEnd(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Notify_Invincibility_C", "Received_NotifyEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyEnd", FnName));
 
 	Params::Notify_Invincibility_C_Received_NotifyEnd Parms{};
 
@@ -78,10 +74,8 @@ bool UNotify_Invincibility_C::Received_NotifyEnd(class USkeletalMeshComponent* M
 
 void UNotify_Invincibility_C::Received_NotifyBegin_ServerAuthoritative(class USkeletalMeshComponent* Mesh_Comp, class UAnimSequenceBase* Animation, float Total_Duration, bool* Return_Value) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Notify_Invincibility_C", "Received_NotifyBegin_ServerAuthoritative");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin_ServerAuthoritative", FnName));
 
 	Params::Notify_Invincibility_C_Received_NotifyBegin_ServerAuthoritative Parms{};
 
@@ -106,10 +100,8 @@ void UNotify_Invincibility_C::Received_NotifyBegin_ServerAuthoritative(class USk
 
 void UNotify_Invincibility_C::Received_NotifyBegin_ClientAuthoritative(class USkeletalMeshComponent* Mesh_Comp, class UAnimSequenceBase* Animation, float Total_Duration, bool* Return_Value) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Notify_Invincibility_C", "Received_NotifyBegin_ClientAuthoritative");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyBegin_ClientAuthoritative", FnName));
 
 	Params::Notify_Invincibility_C_Received_NotifyBegin_ClientAuthoritative Parms{};
 
@@ -133,10 +125,8 @@ void UNotify_Invincibility_C::Received_NotifyBegin_ClientAuthoritative(class USk
 
 void UNotify_Invincibility_C::Calculate_Invincibility_Duration(class AActor* Actor, float Base_Duration, float* Duration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Notify_Invincibility_C", "Calculate Invincibility Duration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Calculate Invincibility Duration", FnName));
 
 	Params::Notify_Invincibility_C_Calculate_Invincibility_Duration Parms{};
 
@@ -158,10 +148,8 @@ void UNotify_Invincibility_C::Calculate_Invincibility_Duration(class AActor* Act
 
 void UNotify_Invincibility_C::ApplyGameplayEffectDuringWindow(class AActor* Owner, float Duration) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Notify_Invincibility_C", "ApplyGameplayEffectDuringWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyGameplayEffectDuringWindow", FnName));
 
 	Params::Notify_Invincibility_C_ApplyGameplayEffectDuringWindow Parms{};
 

@@ -20,8 +20,8 @@ struct Fah_arms_shrinking_struct final
 public:
 	bool                                          DisableHiding_134_4279F7D44F8ADAA5083406A02F778D1D; // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<float, float>                            LeftArm_HeightDepth_132_7DBFEC854308F8C7308358A11E5E48F1; // 0x0008(0x0050)(Edit, BlueprintVisible)
-	TMap<float, float>                            RightArm_HeightDepth_131_35ED3EFB402D4657A24389BC58AB9FB7; // 0x0058(0x0050)(Edit, BlueprintVisible)
+	TMap<float, float>                            LeftArm_HeightDepth_132_7DBFEC854308F8C7308358A11E5E48F1; // 0x0008(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
+	TMap<float, float>                            RightArm_HeightDepth_131_35ED3EFB402D4657A24389BC58AB9FB7; // 0x0058(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fah_arms_shrinking_struct;
 

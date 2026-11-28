@@ -12,11 +12,11 @@
 
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
+#include "Engine_structs.hpp"
+#include "Engine_classes.hpp"
 #include "PhoenixGameplayBase_structs.hpp"
 #include "PhoenixGameplayBase_classes.hpp"
 #include "PhoenixAnimationCore_structs.hpp"
-#include "Engine_structs.hpp"
-#include "Engine_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -554,7 +554,7 @@ DUMPER7_ASSERTS_UPhxBaseAnimatedCameraTask;
 class SDK_ALIGN(0x10) UPhxBaseAnimInstance : public UAnimInstance
 {
 public:
-	TMap<class UAnimNotifyState*, class UObject*> NotifyData;                                        // 0x0278(0x0050)(NativeAccessSpecifierPublic)
+	TMap<class UAnimNotifyState*, class UObject*> NotifyData;                                        // 0x0278(0x0050)(ZeroConstructor, NativeAccessSpecifierPublic)
 
 public:
 	void AddNotifyData(const class UAnimNotifyState* notify_event, class UObject* data_object);
@@ -1096,12 +1096,12 @@ class UPhxPoseMatchingDataAsset final : public UPhxProceduralDataAsset
 {
 public:
 	class UPhxPoseMatchingRig*                    PoseMatchingRig;                                   // 0x0038(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, AssetRegistrySearchable, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TArray<class UPhxBasePoseMatchingDataAssetFilter*> AnimAssetFilters;                             // 0x0040(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TArray<class UPhxBasePoseMatchingDataAssetRangeChooser*> PoseMatchingRanges;                     // 0x0050(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<class UPhxBasePoseMatchingDataAssetFilter*> AnimAssetFilters;                             // 0x0040(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
+	TArray<class UPhxBasePoseMatchingDataAssetRangeChooser*> PoseMatchingRanges;                     // 0x0050(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
 	float                                         MinPoseMatchingSampleTimeStep;                     // 0x0060(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	float                                         MinPoseMatchingScore;                              // 0x0064(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TArray<struct FPhxPoseMatchingDataEntry>      PoseMatchingData;                                  // 0x0068(0x0010)(ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TArray<struct FPhxPoseMatchingAnimData>       PoseMatchedAnimations;                             // 0x0078(0x0010)(Edit, ZeroConstructor, EditConst, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxPoseMatchingDataEntry>      PoseMatchingData;                                  // 0x0068(0x0010)(ZeroConstructor, Protected, NativeAccessSpecifierProtected)
+	TArray<struct FPhxPoseMatchingAnimData>       PoseMatchedAnimations;                             // 0x0078(0x0010)(Edit, ZeroConstructor, EditConst, Protected, NativeAccessSpecifierProtected)
 
 public:
 	static class UClass* StaticClass()
@@ -1214,7 +1214,7 @@ class UPhxPoseMatchingRig final : public UDataAsset
 {
 public:
 	class USkeleton*                              Skeleton;                                          // 0x0030(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, AssetRegistrySearchable, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FPhxPoseMatchingRigBone>        Bones;                                             // 0x0038(0x0010)(Edit, ZeroConstructor, ContainsInstancedReference, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<struct FPhxPoseMatchingRigBone>        Bones;                                             // 0x0038(0x0010)(Edit, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPublic)
 	struct FPhxPoseMatchingRigPoseExtractionParameters PoseExtractionParameters;                     // 0x0048(0x0008)(Edit, NoDestructor, NativeAccessSpecifierPublic)
 
 public:

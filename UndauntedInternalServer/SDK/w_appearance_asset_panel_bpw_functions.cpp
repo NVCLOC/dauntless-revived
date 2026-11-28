@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_appearance_asset_panel_bpw_C::ExecuteUbergraph_w_appearance_asset_panel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_panel_bpw_C", "ExecuteUbergraph_w_appearance_asset_panel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_appearance_asset_panel_bpw_C", "ExecuteUbergraph_w_appearance_asset_panel_bpw", FuncInfo);
 
 	Params::w_appearance_asset_panel_bpw_C_ExecuteUbergraph_w_appearance_asset_panel_bpw Parms{};
 
@@ -36,63 +34,13 @@ void Uw_appearance_asset_panel_bpw_C::ExecuteUbergraph_w_appearance_asset_panel_
 }
 
 
-// Function w_appearance_asset_panel_bpw.w_appearance_asset_panel_bpw_C.PurchaseAsset
-// (Event, Protected, HasOutParams, BlueprintEvent)
-// Parameters:
-// const struct FOnlineStorePhoenixPurchasableAsset&Asset                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void Uw_appearance_asset_panel_bpw_C::PurchaseAsset(const struct FOnlineStorePhoenixPurchasableAsset& Asset)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_panel_bpw_C", "PurchaseAsset");
-
-	Params::w_appearance_asset_panel_bpw_C_PurchaseAsset Parms{};
-
-	Parms.Asset = std::move(Asset);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_appearance_asset_panel_bpw.w_appearance_asset_panel_bpw_C.OnPurchaseButtonVisible
-// (Event, Protected, BlueprintEvent)
-
-void Uw_appearance_asset_panel_bpw_C::OnPurchaseButtonVisible()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_panel_bpw_C", "OnPurchaseButtonVisible");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_appearance_asset_panel_bpw.w_appearance_asset_panel_bpw_C.OnApplied
 // (Event, Protected, BlueprintEvent)
 
 void Uw_appearance_asset_panel_bpw_C::OnApplied()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_panel_bpw_C", "OnApplied");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_appearance_asset_panel_bpw.w_appearance_asset_panel_bpw_C.OnDyePurchaseFailed
-// (BlueprintCallable, BlueprintEvent)
-
-void Uw_appearance_asset_panel_bpw_C::OnDyePurchaseFailed()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_panel_bpw_C", "OnDyePurchaseFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnApplied", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,12 +51,52 @@ void Uw_appearance_asset_panel_bpw_C::OnDyePurchaseFailed()
 
 void Uw_appearance_asset_panel_bpw_C::OnDyePurchaseComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_asset_panel_bpw_C", "OnDyePurchaseComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDyePurchaseComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_appearance_asset_panel_bpw.w_appearance_asset_panel_bpw_C.OnDyePurchaseFailed
+// (BlueprintCallable, BlueprintEvent)
+
+void Uw_appearance_asset_panel_bpw_C::OnDyePurchaseFailed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDyePurchaseFailed", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_appearance_asset_panel_bpw.w_appearance_asset_panel_bpw_C.OnPurchaseButtonVisible
+// (Event, Protected, BlueprintEvent)
+
+void Uw_appearance_asset_panel_bpw_C::OnPurchaseButtonVisible()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPurchaseButtonVisible", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_appearance_asset_panel_bpw.w_appearance_asset_panel_bpw_C.PurchaseAsset
+// (Event, Protected, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FOnlineStorePhoenixPurchasableAsset&Asset                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void Uw_appearance_asset_panel_bpw_C::PurchaseAsset(const struct FOnlineStorePhoenixPurchasableAsset& Asset)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PurchaseAsset", FnName));
+
+	Params::w_appearance_asset_panel_bpw_C_PurchaseAsset Parms{};
+
+	Parms.Asset = std::move(Asset);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

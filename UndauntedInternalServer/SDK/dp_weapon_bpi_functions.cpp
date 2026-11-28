@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Idp_weapon_bpi_C::Shoot(Edp_weapon_hand_enum Gun)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "Shoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Shoot", FnName));
 
 	Params::dp_weapon_bpi_C_Shoot Parms{};
 
@@ -43,10 +41,8 @@ void Idp_weapon_bpi_C::Shoot(Edp_weapon_hand_enum Gun)
 
 void Idp_weapon_bpi_C::GetRepeaterPartMarkingData(struct Fdp_part_tracker_data_bps* PartMarkingData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "GetRepeaterPartMarkingData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetRepeaterPartMarkingData", FnName));
 
 	Params::dp_weapon_bpi_C_GetRepeaterPartMarkingData Parms{};
 
@@ -64,10 +60,8 @@ void Idp_weapon_bpi_C::GetRepeaterPartMarkingData(struct Fdp_part_tracker_data_b
 
 void Idp_weapon_bpi_C::GetPistolsHipAttachState(Edp_weapon_attach_states_enum* AttachState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "GetPistolsHipAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPistolsHipAttachState", FnName));
 
 	Params::dp_weapon_bpi_C_GetPistolsHipAttachState Parms{};
 
@@ -85,10 +79,8 @@ void Idp_weapon_bpi_C::GetPistolsHipAttachState(Edp_weapon_attach_states_enum* A
 
 void Idp_weapon_bpi_C::GetBarrelMesh(class USceneComponent** BarrelMesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "GetBarrelMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBarrelMesh", FnName));
 
 	Params::dp_weapon_bpi_C_GetBarrelMesh Parms{};
 
@@ -107,10 +99,8 @@ void Idp_weapon_bpi_C::GetBarrelMesh(class USceneComponent** BarrelMesh)
 
 void Idp_weapon_bpi_C::ClientRequestShootOverride(const struct FGameplayTag& ShootOverrideTag, float Priority)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "ClientRequestShootOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ClientRequestShootOverride", FnName));
 
 	Params::dp_weapon_bpi_C_ClientRequestShootOverride Parms{};
 
@@ -128,10 +118,8 @@ void Idp_weapon_bpi_C::ClientRequestShootOverride(const struct FGameplayTag& Sho
 
 void Idp_weapon_bpi_C::ClientClearShootOverride(const struct FGameplayTag& ShootOverrideTag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "ClientClearShootOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ClientClearShootOverride", FnName));
 
 	Params::dp_weapon_bpi_C_ClientClearShootOverride Parms{};
 
@@ -148,10 +136,8 @@ void Idp_weapon_bpi_C::ClientClearShootOverride(const struct FGameplayTag& Shoot
 
 void Idp_weapon_bpi_C::UpdateRateOfFire(float BulletsPerSecond)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "UpdateRateOfFire");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateRateOfFire", FnName));
 
 	Params::dp_weapon_bpi_C_UpdateRateOfFire Parms{};
 
@@ -168,10 +154,8 @@ void Idp_weapon_bpi_C::UpdateRateOfFire(float BulletsPerSecond)
 
 void Idp_weapon_bpi_C::OverrideEmpoweredBuff(class UClass* NewEmpoweredBuff)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "OverrideEmpoweredBuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OverrideEmpoweredBuff", FnName));
 
 	Params::dp_weapon_bpi_C_OverrideEmpoweredBuff Parms{};
 
@@ -186,10 +170,8 @@ void Idp_weapon_bpi_C::OverrideEmpoweredBuff(class UClass* NewEmpoweredBuff)
 
 void Idp_weapon_bpi_C::ClearEmpoweredBuffOverride()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "ClearEmpoweredBuffOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ClearEmpoweredBuffOverride", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -203,10 +185,8 @@ void Idp_weapon_bpi_C::ClearEmpoweredBuffOverride()
 
 void Idp_weapon_bpi_C::SetAttachmentSetting(Edp_weapon_attach_states_enum State, bool OverrideAttachment)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "SetAttachmentSetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetAttachmentSetting", FnName));
 
 	Params::dp_weapon_bpi_C_SetAttachmentSetting Parms{};
 
@@ -224,10 +204,8 @@ void Idp_weapon_bpi_C::SetAttachmentSetting(Edp_weapon_attach_states_enum State,
 
 void Idp_weapon_bpi_C::GetDPElementalType(EArchonElementType* Element)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "GetDPElementalType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDPElementalType", FnName));
 
 	Params::dp_weapon_bpi_C_GetDPElementalType Parms{};
 
@@ -245,10 +223,8 @@ void Idp_weapon_bpi_C::GetDPElementalType(EArchonElementType* Element)
 
 void Idp_weapon_bpi_C::SetPistolHipAttachState(Edp_weapon_attach_states_enum PistolHipAttachState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "SetPistolHipAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetPistolHipAttachState", FnName));
 
 	Params::dp_weapon_bpi_C_SetPistolHipAttachState Parms{};
 
@@ -265,10 +241,8 @@ void Idp_weapon_bpi_C::SetPistolHipAttachState(Edp_weapon_attach_states_enum Pis
 
 void Idp_weapon_bpi_C::GetDefaultAimRequest(struct Fplayer_aim_request* Default_Aim_Request)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("dp_weapon_bpi_C", "GetDefaultAimRequest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDefaultAimRequest", FnName));
 
 	Params::dp_weapon_bpi_C_GetDefaultAimRequest Parms{};
 

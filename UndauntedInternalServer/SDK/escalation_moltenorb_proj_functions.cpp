@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aescalation_moltenorb_proj_C::ExecuteUbergraph_escalation_moltenorb_proj(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_moltenorb_proj_C", "ExecuteUbergraph_escalation_moltenorb_proj");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_moltenorb_proj_C", "ExecuteUbergraph_escalation_moltenorb_proj", FuncInfo);
 
 	Params::escalation_moltenorb_proj_C_ExecuteUbergraph_escalation_moltenorb_proj Parms{};
 
@@ -41,10 +39,8 @@ void Aescalation_moltenorb_proj_C::ExecuteUbergraph_escalation_moltenorb_proj(in
 
 void Aescalation_moltenorb_proj_C::ActivateDeath()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_moltenorb_proj_C", "ActivateDeath");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateDeath", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Aescalation_moltenorb_proj_C::ActivateDeath()
 
 void Aescalation_moltenorb_proj_C::ActivateTelegraph()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_moltenorb_proj_C", "ActivateTelegraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateTelegraph", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Aescalation_moltenorb_proj_C::ActivateTelegraph()
 
 void Aescalation_moltenorb_proj_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_moltenorb_proj_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -88,10 +80,8 @@ void Aescalation_moltenorb_proj_C::ReceiveBeginPlay()
 
 void Aescalation_moltenorb_proj_C::ReceivedArchonAbilityDamage(float DamageReceived, class AController* InstigatedBy, class AActor* DamageCauser, const struct FArchonAbilityDamageInfo& DamageInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_moltenorb_proj_C", "ReceivedArchonAbilityDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedArchonAbilityDamage", FnName));
 
 	Params::escalation_moltenorb_proj_C_ReceivedArchonAbilityDamage Parms{};
 
@@ -109,10 +99,8 @@ void Aescalation_moltenorb_proj_C::ReceivedArchonAbilityDamage(float DamageRecei
 
 void Aescalation_moltenorb_proj_C::OnProjectileStopped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_moltenorb_proj_C", "OnProjectileStopped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileStopped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -126,10 +114,8 @@ void Aescalation_moltenorb_proj_C::OnProjectileStopped()
 
 void Aescalation_moltenorb_proj_C::GameplayCue_Combat_OnDamageReceived(EGameplayCueEvent EventType, const struct FGameplayCueParameters& Parameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_moltenorb_proj_C", "GameplayCue.Combat.OnDamageReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameplayCue.Combat.OnDamageReceived", FnName));
 
 	Params::escalation_moltenorb_proj_C_GameplayCue_Combat_OnDamageReceived Parms{};
 
@@ -148,10 +134,8 @@ void Aescalation_moltenorb_proj_C::GameplayCue_Combat_OnDamageReceived(EGameplay
 
 void Aescalation_moltenorb_proj_C::ProjectileExploded(const struct FVector& ExplosionLocation, EProjectileExplodeType ExplodeType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_moltenorb_proj_C", "ProjectileExploded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProjectileExploded", FnName));
 
 	Params::escalation_moltenorb_proj_C_ProjectileExploded Parms{};
 
@@ -170,10 +154,8 @@ void Aescalation_moltenorb_proj_C::ProjectileExploded(const struct FVector& Expl
 
 void Aescalation_moltenorb_proj_C::MultiSetVelAndRot(const struct FVector& vel, const struct FRotator& Rot)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_moltenorb_proj_C", "MultiSetVelAndRot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiSetVelAndRot", FnName));
 
 	Params::escalation_moltenorb_proj_C_MultiSetVelAndRot Parms{};
 
@@ -192,10 +174,8 @@ void Aescalation_moltenorb_proj_C::MultiSetVelAndRot(const struct FVector& vel, 
 
 void Aescalation_moltenorb_proj_C::GetTarget(class AActor* AttackingActor, class AActor** TargetActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_moltenorb_proj_C", "GetTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTarget", FnName));
 
 	Params::escalation_moltenorb_proj_C_GetTarget Parms{};
 

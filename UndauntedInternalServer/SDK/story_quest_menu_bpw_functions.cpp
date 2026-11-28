@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 class UWidget* Ustory_quest_menu_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("story_quest_menu_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::story_quest_menu_bpw_C_GetDefaultFocusedWidget Parms{};
 

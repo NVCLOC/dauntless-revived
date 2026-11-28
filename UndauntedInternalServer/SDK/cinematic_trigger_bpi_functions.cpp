@@ -21,10 +21,8 @@ SDK_NAMESPACE_START
 
 void Icinematic_trigger_bpi_C::SkipCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cinematic_trigger_bpi_C", "SkipCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SkipCinematic", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -37,10 +35,8 @@ void Icinematic_trigger_bpi_C::SkipCinematic()
 
 void Icinematic_trigger_bpi_C::BlendCameraOut(float BlendTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cinematic_trigger_bpi_C", "BlendCameraOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BlendCameraOut", FnName));
 
 	Params::cinematic_trigger_bpi_C_BlendCameraOut Parms{};
 
@@ -55,10 +51,8 @@ void Icinematic_trigger_bpi_C::BlendCameraOut(float BlendTime)
 
 void Icinematic_trigger_bpi_C::ToggleShowSequenceTime()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cinematic_trigger_bpi_C", "ToggleShowSequenceTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ToggleShowSequenceTime", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Icinematic_trigger_bpi_C::ToggleShowSequenceTime()
 
 void Icinematic_trigger_bpi_C::SwapCineMatsOut(class AArchonCharacter* Player_Char)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("cinematic_trigger_bpi_C", "SwapCineMatsOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SwapCineMatsOut", FnName));
 
 	Params::cinematic_trigger_bpi_C_SwapCineMatsOut Parms{};
 

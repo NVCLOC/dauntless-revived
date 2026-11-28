@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void Imorph_target_interface_C::GetMorphTargetDriver(class USkeletalMeshComponent** MorphTargetOwner, class USkeletalMeshComponent** AnimInstanceOwner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("morph_target_interface_C", "GetMorphTargetDriver");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMorphTargetDriver", FnName));
 
 	Params::morph_target_interface_C_GetMorphTargetDriver Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Amonster_part_ability_actor_bp_C::ExecuteUbergraph_monster_part_ability_actor_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monster_part_ability_actor_bp_C", "ExecuteUbergraph_monster_part_ability_actor_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "monster_part_ability_actor_bp_C", "ExecuteUbergraph_monster_part_ability_actor_bp", FuncInfo);
 
 	Params::monster_part_ability_actor_bp_C_ExecuteUbergraph_monster_part_ability_actor_bp Parms{};
 
@@ -41,10 +39,8 @@ void Amonster_part_ability_actor_bp_C::ExecuteUbergraph_monster_part_ability_act
 
 void Amonster_part_ability_actor_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("monster_part_ability_actor_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

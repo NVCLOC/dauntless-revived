@@ -10,20 +10,20 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "UMG_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_identity_quickcuriosities_panel_radial_bpw.w_identity_quickcuriosities_panel_radial_bpw_C
-// 0x0010 (0x0380 - 0x0370)
+// 0x0010 (0x0378 - 0x0368)
 class Uw_identity_quickcuriosities_panel_radial_bpw_C final : public UIdentityQuickCuriositiesRadialPanel
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0370(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	class Uw_inputkey_bpw_C*                      w_inputkey_bpw;                                    // 0x0378(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0368(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	class Uw_inputkey_bpw_C*                      w_inputkey_bpw;                                    // 0x0370(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_w_identity_quickcuriosities_panel_radial_bpw(int32 EntryPoint);

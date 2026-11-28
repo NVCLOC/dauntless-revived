@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ugamepad_message_popup_bpw_C::ExecuteUbergraph_gamepad_message_popup_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gamepad_message_popup_bpw_C", "ExecuteUbergraph_gamepad_message_popup_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "gamepad_message_popup_bpw_C", "ExecuteUbergraph_gamepad_message_popup_bpw", FuncInfo);
 
 	Params::gamepad_message_popup_bpw_C_ExecuteUbergraph_gamepad_message_popup_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Ugamepad_message_popup_bpw_C::ExecuteUbergraph_gamepad_message_popup_bpw(in
 
 void Ugamepad_message_popup_bpw_C::DestroySelf(Eui_character_screen_mode Previous_Screen)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gamepad_message_popup_bpw_C", "DestroySelf");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroySelf", FnName));
 
 	Params::gamepad_message_popup_bpw_C_DestroySelf Parms{};
 
@@ -61,10 +57,8 @@ void Ugamepad_message_popup_bpw_C::DestroySelf(Eui_character_screen_mode Previou
 
 void Ugamepad_message_popup_bpw_C::OnControllerReconnect()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gamepad_message_popup_bpw_C", "OnControllerReconnect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnControllerReconnect", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Ugamepad_message_popup_bpw_C::OnControllerReconnect()
 
 void Ugamepad_message_popup_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gamepad_message_popup_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,10 +85,8 @@ void Ugamepad_message_popup_bpw_C::Construct()
 
 struct FEventReply Ugamepad_message_popup_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gamepad_message_popup_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::gamepad_message_popup_bpw_C_OnKeyDown Parms{};
 

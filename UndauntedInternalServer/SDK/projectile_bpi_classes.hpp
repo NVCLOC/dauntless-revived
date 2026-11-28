@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass projectile_bpi.projectile_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Iprojectile_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iprojectile_bpi_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void SetProjectileMovementType(Eprojectile_movement_type NewMovementType);
 	void UpdateParticlePosition(float DeltaSeconds, class Aprojectile_base_bp_C* ProjectileActor, struct FVector* Position, struct FRotator* Rotation);

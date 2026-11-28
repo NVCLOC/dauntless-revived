@@ -33,10 +33,8 @@ SDK_NAMESPACE_START
 
 void Ubehemoth_function_library_C::GetResistsForResistPowerType(Ebehemoth_resistset_type ResistAndPowerSetType, class UObject* __WorldContext, EArchonElementType* PrimaryOffenseType, float* PhysicalResistMult, float* FlameResistMult, float* FrostResistMult, float* ShockResistMult, float* RadiantResistMult, float* UmbralResistMult, float* TerraResistMult, bool* CustomResists_SetByHand_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "GetResistsForResistPowerType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "GetResistsForResistPowerType", FuncInfo);
 
 	Params::behemoth_function_library_C_GetResistsForResistPowerType Parms{};
 
@@ -83,10 +81,8 @@ void Ubehemoth_function_library_C::GetResistsForResistPowerType(Ebehemoth_resist
 
 void Ubehemoth_function_library_C::GetTagForBodyPartType(Ebehemoth_bodypart_type BodyPart, class UObject* __WorldContext, struct FGameplayTag* Tag)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "GetTagForBodyPartType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "GetTagForBodyPartType", FuncInfo);
 
 	Params::behemoth_function_library_C_GetTagForBodyPartType Parms{};
 
@@ -109,10 +105,8 @@ void Ubehemoth_function_library_C::GetTagForBodyPartType(Ebehemoth_bodypart_type
 
 void Ubehemoth_function_library_C::GetBodyPartTypeForTag(const struct FGameplayTag& Tag, class UObject* __WorldContext, Ebehemoth_bodypart_type* BodyPartType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "GetBodyPartTypeForTag");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "GetBodyPartTypeForTag", FuncInfo);
 
 	Params::behemoth_function_library_C_GetBodyPartTypeForTag Parms{};
 
@@ -127,7 +121,7 @@ void Ubehemoth_function_library_C::GetBodyPartTypeForTag(const struct FGameplayT
 
 
 // Function behemoth_function_library.behemoth_function_library_C.ClipThroughPortal
-// (Static, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           PortalActor                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           ClippingActor                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -135,10 +129,8 @@ void Ubehemoth_function_library_C::GetBodyPartTypeForTag(const struct FGameplayT
 
 void Ubehemoth_function_library_C::ClipThroughPortal(class AActor* PortalActor, class AActor* ClippingActor, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "ClipThroughPortal");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "ClipThroughPortal", FuncInfo);
 
 	Params::behemoth_function_library_C_ClipThroughPortal Parms{};
 
@@ -151,17 +143,15 @@ void Ubehemoth_function_library_C::ClipThroughPortal(class AActor* PortalActor, 
 
 
 // Function behemoth_function_library.behemoth_function_library_C.StopClippingThroughPortal
-// (Static, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           ClippingActor                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ubehemoth_function_library_C::StopClippingThroughPortal(class AActor* ClippingActor, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "StopClippingThroughPortal");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "StopClippingThroughPortal", FuncInfo);
 
 	Params::behemoth_function_library_C_StopClippingThroughPortal Parms{};
 
@@ -173,22 +163,20 @@ void Ubehemoth_function_library_C::StopClippingThroughPortal(class AActor* Clipp
 
 
 // Function behemoth_function_library.behemoth_function_library_C.GetMonsterPartsFiltered
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonBehemoth*                  BehemothActor                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<Ebehemoth_part_type>&            OnlyThesePartTypes                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<Ebehemoth_part_type>&            ExcludedPartTypes                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<Ebehemoth_bodypart_type>&        OnlyTheseBodyPartTypes                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<Ebehemoth_bodypart_type>&        ExcludedBodyPartTypes                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<Ebehemoth_part_type>&            OnlyThesePartTypes                                     (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<Ebehemoth_part_type>&            ExcludedPartTypes                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<Ebehemoth_bodypart_type>&        OnlyTheseBodyPartTypes                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<Ebehemoth_bodypart_type>&        ExcludedBodyPartTypes                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UMonsterPartComponent*>*   MonsterPartsFound                                      (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UMonsterPartComponent*>*   MonsterPartsFound                                      (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Ubehemoth_function_library_C::GetMonsterPartsFiltered(class AArchonBehemoth* BehemothActor, TArray<Ebehemoth_part_type>& OnlyThesePartTypes, TArray<Ebehemoth_part_type>& ExcludedPartTypes, TArray<Ebehemoth_bodypart_type>& OnlyTheseBodyPartTypes, TArray<Ebehemoth_bodypart_type>& ExcludedBodyPartTypes, class UObject* __WorldContext, TArray<class UMonsterPartComponent*>* MonsterPartsFound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "GetMonsterPartsFiltered");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "GetMonsterPartsFiltered", FuncInfo);
 
 	Params::behemoth_function_library_C_GetMonsterPartsFiltered Parms{};
 
@@ -221,10 +209,8 @@ void Ubehemoth_function_library_C::GetMonsterPartsFiltered(class AArchonBehemoth
 
 void Ubehemoth_function_library_C::PassesBehemothConditionalObjectCheck(class FName BehemothMetaDataName, struct Fbehemoth_conditional_object& ConditionalObjectRules, class UObject* __WorldContext, bool* PassesCheck)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "PassesBehemothConditionalObjectCheck");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "PassesBehemothConditionalObjectCheck", FuncInfo);
 
 	Params::behemoth_function_library_C_PassesBehemothConditionalObjectCheck Parms{};
 
@@ -251,10 +237,8 @@ void Ubehemoth_function_library_C::PassesBehemothConditionalObjectCheck(class FN
 
 void Ubehemoth_function_library_C::GetBehemothMetadata(class FName MetadataName, class UObject* __WorldContext, struct Fbehemoth_metadata* Out_Row, bool* FoundMetadata)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "GetBehemothMetadata");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "GetBehemothMetadata", FuncInfo);
 
 	Params::behemoth_function_library_C_GetBehemothMetadata Parms{};
 
@@ -276,14 +260,12 @@ void Ubehemoth_function_library_C::GetBehemothMetadata(class FName MetadataName,
 // Parameters:
 // const struct FGameplayTagQuery&         TagQuery                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>*                    FilteredBehemoths                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    FilteredBehemoths                                      (Parm, OutParm, ZeroConstructor)
 
 void Ubehemoth_function_library_C::GetBehemothsMatchingTagQuery(const struct FGameplayTagQuery& TagQuery, class UObject* __WorldContext, TArray<class FName>* FilteredBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "GetBehemothsMatchingTagQuery");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "GetBehemothsMatchingTagQuery", FuncInfo);
 
 	Params::behemoth_function_library_C_GetBehemothsMatchingTagQuery Parms{};
 
@@ -307,10 +289,8 @@ void Ubehemoth_function_library_C::GetBehemothsMatchingTagQuery(const struct FGa
 
 void Ubehemoth_function_library_C::CreateSpecificationForBehemoth(class FName BehemothMetadataTableName, class UObject* __WorldContext, bool* Succeeded, struct FBehemothSpecification* Specification)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "CreateSpecificationForBehemoth");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "CreateSpecificationForBehemoth", FuncInfo);
 
 	Params::behemoth_function_library_C_CreateSpecificationForBehemoth Parms{};
 
@@ -339,10 +319,8 @@ void Ubehemoth_function_library_C::CreateSpecificationForBehemoth(class FName Be
 
 void Ubehemoth_function_library_C::GetPerPlayerScalingValuesForNewTuning(class UObject* __WorldContext, float* BaseHealthScale, float* PerPlayerCoreHealthScale, float* PerPlayerWoundHealthScale, float* BaseStaggerScale, float* PerPlayerStaggerHealthScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "GetPerPlayerScalingValuesForNewTuning");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "GetPerPlayerScalingValuesForNewTuning", FuncInfo);
 
 	Params::behemoth_function_library_C_GetPerPlayerScalingValuesForNewTuning Parms{};
 
@@ -368,7 +346,7 @@ void Ubehemoth_function_library_C::GetPerPlayerScalingValuesForNewTuning(class U
 
 
 // Function behemoth_function_library.behemoth_function_library_C.AuthFindClosestBehemoth
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FVector&                   SourceLocation                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   MaxRange                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -378,10 +356,8 @@ void Ubehemoth_function_library_C::GetPerPlayerScalingValuesForNewTuning(class U
 
 void Ubehemoth_function_library_C::AuthFindClosestBehemoth(const struct FVector& SourceLocation, float MaxRange, const class UObject* WorldContextObject, class UObject* __WorldContext, class AArchonBehemoth** ClosestBehemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "AuthFindClosestBehemoth");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "AuthFindClosestBehemoth", FuncInfo);
 
 	Params::behemoth_function_library_C_AuthFindClosestBehemoth Parms{};
 
@@ -407,10 +383,8 @@ void Ubehemoth_function_library_C::AuthFindClosestBehemoth(const struct FVector&
 
 void Ubehemoth_function_library_C::PortalForwardTest(class UMonsterPartComponent* part, class AActor* portal_actor, class UObject* __WorldContext, bool* is_forward)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "PortalForwardTest");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "PortalForwardTest", FuncInfo);
 
 	Params::behemoth_function_library_C_PortalForwardTest Parms{};
 
@@ -428,18 +402,16 @@ void Ubehemoth_function_library_C::PortalForwardTest(class UMonsterPartComponent
 // Function behemoth_function_library.behemoth_function_library_C.GetNumBehemothsInState
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AArchonBehemoth*>&         BehemothsToCheck                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<Ebehemoth_states_enum>&          StatesToCheck                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AArchonBehemoth*>&         BehemothsToCheck                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<Ebehemoth_states_enum>&          StatesToCheck                                          (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // Econdition_requirement_type             StatesCondition                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32*                                  NumBehemothsInState                                    (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Ubehemoth_function_library_C::GetNumBehemothsInState(TArray<class AArchonBehemoth*>& BehemothsToCheck, TArray<Ebehemoth_states_enum>& StatesToCheck, Econdition_requirement_type StatesCondition, class UObject* __WorldContext, int32* NumBehemothsInState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "GetNumBehemothsInState");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "GetNumBehemothsInState", FuncInfo);
 
 	Params::behemoth_function_library_C_GetNumBehemothsInState Parms{};
 
@@ -459,18 +431,16 @@ void Ubehemoth_function_library_C::GetNumBehemothsInState(TArray<class AArchonBe
 
 
 // Function behemoth_function_library.behemoth_function_library_C.CreatePartTypeMap
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMonsterPartComponent*>&   MonsterParts                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class UMonsterPartComponent*>&   MonsterParts                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TMap<Ebehemoth_bodypart_type, struct Fmonsterpart_array>*BodyPartToComponentListMap                             (Parm, OutParm, ContainsInstancedReference)
+// TMap<Ebehemoth_bodypart_type, struct Fmonsterpart_array>*BodyPartToComponentListMap                             (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Ubehemoth_function_library_C::CreatePartTypeMap(TArray<class UMonsterPartComponent*>& MonsterParts, class UObject* __WorldContext, TMap<Ebehemoth_bodypart_type, struct Fmonsterpart_array>* BodyPartToComponentListMap)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "CreatePartTypeMap");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "CreatePartTypeMap", FuncInfo);
 
 	Params::behemoth_function_library_C_CreatePartTypeMap Parms{};
 
@@ -499,10 +469,8 @@ void Ubehemoth_function_library_C::CreatePartTypeMap(TArray<class UMonsterPartCo
 
 void Ubehemoth_function_library_C::RollPercentChanceAgainstThreat(class AActor* ThreatTrackingActor, float MinThreatAmount, float MaxThreatAmount, float PercentChanceAtMinThreat, float PercentChanceAtMaxThreat, class UObject* __WorldContext, bool* PercentChanceSucceeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "RollPercentChanceAgainstThreat");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "RollPercentChanceAgainstThreat", FuncInfo);
 
 	Params::behemoth_function_library_C_RollPercentChanceAgainstThreat Parms{};
 
@@ -524,16 +492,14 @@ void Ubehemoth_function_library_C::RollPercentChanceAgainstThreat(class AActor* 
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           Actor                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TMap<Eintensity_level, float>&    PercentChanceFromIntensityMap                          (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const TMap<Eintensity_level, float>&    PercentChanceFromIntensityMap                          (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 
 bool Ubehemoth_function_library_C::RollPercentChanceFromIntensity(class AActor* Actor, const TMap<Eintensity_level, float>& PercentChanceFromIntensityMap, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "RollPercentChanceFromIntensity");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "RollPercentChanceFromIntensity", FuncInfo);
 
 	Params::behemoth_function_library_C_RollPercentChanceFromIntensity Parms{};
 
@@ -558,10 +524,8 @@ bool Ubehemoth_function_library_C::RollPercentChanceFromIntensity(class AActor* 
 
 void Ubehemoth_function_library_C::Can_Stagger_Interrupt_Other_Stagger(Estagger_type CurrentStagger, Estagger_type NewStagger, class AArchonBehemoth* BehemothRef, class UObject* __WorldContext, bool* CanNewStaggerInterruptCurrentStagger)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "Can Stagger Interrupt Other Stagger");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "Can Stagger Interrupt Other Stagger", FuncInfo);
 
 	Params::behemoth_function_library_C_Can_Stagger_Interrupt_Other_Stagger Parms{};
 
@@ -586,10 +550,8 @@ void Ubehemoth_function_library_C::Can_Stagger_Interrupt_Other_Stagger(Estagger_
 
 void Ubehemoth_function_library_C::GetStaggerPriority(Estagger_type StaggerType, class UObject* __WorldContext, Estagger_priority* Priority)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "GetStaggerPriority");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "GetStaggerPriority", FuncInfo);
 
 	Params::behemoth_function_library_C_GetStaggerPriority Parms{};
 
@@ -609,14 +571,12 @@ void Ubehemoth_function_library_C::GetStaggerPriority(Estagger_type StaggerType,
 // const struct FGameplayTagQuery&         TagQuery                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 // const struct FGeneratorBounds&          ThreatLevelBounds                                      (BlueprintVisible, BlueprintReadOnly, Parm, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fbehemoth_metadata>*      FilteredBehemoths                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fbehemoth_metadata>*      FilteredBehemoths                                      (Parm, OutParm, ZeroConstructor)
 
 void Ubehemoth_function_library_C::GetBehemothMetadataMatchingQuery(const struct FGameplayTagQuery& TagQuery, const struct FGeneratorBounds& ThreatLevelBounds, class UObject* __WorldContext, TArray<struct Fbehemoth_metadata>* FilteredBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "GetBehemothMetadataMatchingQuery");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "GetBehemothMetadataMatchingQuery", FuncInfo);
 
 	Params::behemoth_function_library_C_GetBehemothMetadataMatchingQuery Parms{};
 
@@ -634,17 +594,15 @@ void Ubehemoth_function_library_C::GetBehemothMetadataMatchingQuery(const struct
 // Function behemoth_function_library.behemoth_function_library_C.FilterBehemothMetadataArray
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Fbehemoth_metadata>&      BehemothMetadata                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<class FName>&                    ExcludeTheseBehemoths                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Fbehemoth_metadata>&      BehemothMetadata                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<class FName>&                    ExcludeTheseBehemoths                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fbehemoth_metadata>*      FilteredBehemothMetadata                               (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fbehemoth_metadata>*      FilteredBehemothMetadata                               (Parm, OutParm, ZeroConstructor)
 
 void Ubehemoth_function_library_C::FilterBehemothMetadataArray(TArray<struct Fbehemoth_metadata>& BehemothMetadata, TArray<class FName>& ExcludeTheseBehemoths, class UObject* __WorldContext, TArray<struct Fbehemoth_metadata>* FilteredBehemothMetadata)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("behemoth_function_library_C", "FilterBehemothMetadataArray");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "behemoth_function_library_C", "FilterBehemothMetadataArray", FuncInfo);
 
 	Params::behemoth_function_library_C_FilterBehemothMetadataArray Parms{};
 

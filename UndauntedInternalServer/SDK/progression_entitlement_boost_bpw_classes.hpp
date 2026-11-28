@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass progression_entitlement_boost_bpw.progression_entitlement_boost_bpw_C
-// 0x0008 (0x02E0 - 0x02D8)
+// 0x0008 (0x02D8 - 0x02D0)
 class Uprogression_entitlement_boost_bpw_C final : public UUserWidget
 {
 public:
-	class UTextBlock*                             TextEntry;                                         // 0x02D8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             TextEntry;                                         // 0x02D0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

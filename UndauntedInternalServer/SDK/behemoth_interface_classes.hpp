@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "TranslateWarpOverrideType_structs.hpp"
-#include "CoreUObject_classes.hpp"
 #include "behemoth_part_type_structs.hpp"
+#include "CoreUObject_classes.hpp"
+#include "behemoth_loco_type_structs.hpp"
 #include "stagger_type_structs.hpp"
 #include "damage_types_structs.hpp"
-#include "behemoth_states_enum_structs.hpp"
 #include "TurnWarpOverrideType_structs.hpp"
-#include "behemoth_loco_type_structs.hpp"
+#include "behemoth_states_enum_structs.hpp"
+#include "TranslateWarpOverrideType_structs.hpp"
 #include "behemoth_generic_action_type_structs.hpp"
 #include "behemoth_stagger_type_structs.hpp"
 #include "behemoth_requirement_result_structs.hpp"
@@ -27,9 +27,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass behemoth_interface.behemoth_interface_C
-// 0x0000 (0x0000 - 0x0000)
-class Ibehemoth_interface_C final
+// 0x0008 (0x0008 - 0x0000)
+class Ibehemoth_interface_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void BehemothDamageLookup(class FName DamageKey, struct FDamageTableData* DamageData, bool* RowFound);
 	void HideBehemoth(bool DisableCollisionOnParts);

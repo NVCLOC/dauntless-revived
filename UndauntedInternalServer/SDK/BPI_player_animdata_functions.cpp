@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IBPI_player_animdata_C::GetActionsAnimset(struct Factions_animset_str* ActionsAnimset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_player_animdata_C", "GetActionsAnimset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetActionsAnimset", FnName));
 
 	Params::BPI_player_animdata_C_GetActionsAnimset Parms{};
 
@@ -44,10 +42,8 @@ void IBPI_player_animdata_C::GetActionsAnimset(struct Factions_animset_str* Acti
 
 void IBPI_player_animdata_C::GetLocoAnimset(struct Floco_animset_str* LocoAnimset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_player_animdata_C", "GetLocoAnimset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetLocoAnimset", FnName));
 
 	Params::BPI_player_animdata_C_GetLocoAnimset Parms{};
 
@@ -61,14 +57,12 @@ void IBPI_player_animdata_C::GetLocoAnimset(struct Floco_animset_str* LocoAnimse
 // Function BPI_player_animdata.BPI_player_animdata_C.GetIntroAnimations
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UAnimSequenceBase*>*       IntroAnimations                                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UAnimSequenceBase*>*       IntroAnimations                                        (Parm, OutParm, ZeroConstructor)
 
 void IBPI_player_animdata_C::GetIntroAnimations(TArray<class UAnimSequenceBase*>* IntroAnimations)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_player_animdata_C", "GetIntroAnimations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetIntroAnimations", FnName));
 
 	Params::BPI_player_animdata_C_GetIntroAnimations Parms{};
 

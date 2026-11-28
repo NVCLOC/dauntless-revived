@@ -22,7 +22,7 @@ public:
 	float                                         RegenRate_16_78F917574E72642E6671059CA723F597;     // 0x0004(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TimeBeforeRegenStarts_40_FA356DBE48EDFFB32175D59D0821FE1E; // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         PercentIncreasePerState_42_6E5980364240FB20C9935AB501F8C071; // 0x000C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<float>                                 PercentIncreasePerPlayer_44_8ACF454E4B8F7F3422BC41BFB8D09313; // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<float>                                 PercentIncreasePerPlayer_44_8ACF454E4B8F7F3422BC41BFB8D09313; // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Felemental_health_init_updated_data;
 

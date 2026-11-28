@@ -12,8 +12,8 @@
 
 #include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
 #include "AkAudio_structs.hpp"
 
@@ -295,7 +295,7 @@ DUMPER7_ASSERTS_base_gameobject_bp_C_ShouldPlayMonsterHitSounds;
 struct base_gameobject_bp_C_GetLockOnSockets final
 {
 public:
-	TArray<class FName>                           SocketNames;                                       // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class FName>                           SocketNames;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_base_gameobject_bp_C_GetLockOnSockets;
 

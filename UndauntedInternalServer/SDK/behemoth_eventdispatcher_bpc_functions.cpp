@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function behemoth_eventdispatcher_bpc.behemoth_eventdispatcher_bpc_C.RegisterToPreMitigateOutgoingDamage
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // TScriptInterface<class Ibpi_damageevent_modifier_C>DamageModifierObject                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Ubehemoth_eventdispatcher_bpc_C::RegisterToPreMitigateOutgoingDamage(TScriptInterface<class Ibpi_damageevent_modifier_C> DamageModifierObject)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_eventdispatcher_bpc_C", "RegisterToPreMitigateOutgoingDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterToPreMitigateOutgoingDamage", FnName));
 
 	Params::behemoth_eventdispatcher_bpc_C_RegisterToPreMitigateOutgoingDamage Parms{};
 
@@ -39,16 +37,14 @@ void Ubehemoth_eventdispatcher_bpc_C::RegisterToPreMitigateOutgoingDamage(TScrip
 // Function behemoth_eventdispatcher_bpc.behemoth_eventdispatcher_bpc_C.AddPrioritizedModifier
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>&ModList                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>&ModList                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // TScriptInterface<class Ibpi_damageevent_modifier_C>&NewMod                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor)
-// TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>*OutModifierList                                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>*OutModifierList                                        (Parm, OutParm, ZeroConstructor)
 
 void Ubehemoth_eventdispatcher_bpc_C::AddPrioritizedModifier(TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>& ModList, TScriptInterface<class Ibpi_damageevent_modifier_C>& NewMod, TArray<TScriptInterface<class Ibpi_damageevent_modifier_C>>* OutModifierList)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_eventdispatcher_bpc_C", "AddPrioritizedModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddPrioritizedModifier", FnName));
 
 	Params::behemoth_eventdispatcher_bpc_C_AddPrioritizedModifier Parms{};
 
@@ -78,10 +74,8 @@ void Ubehemoth_eventdispatcher_bpc_C::AddPrioritizedModifier(TArray<TScriptInter
 
 void Ubehemoth_eventdispatcher_bpc_C::TryModifyOutgoingDamage(const struct FDamageEventData& DamageEvent, const struct FGameplayTagContainer& DamageTags, class AActor* DamagedActor, bool* DamageModified, struct FDamageEventData* ModifiedDamageEvent, bool* TagsModified, struct FGameplayTagContainer* ModifiedTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_eventdispatcher_bpc_C", "TryModifyOutgoingDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryModifyOutgoingDamage", FnName));
 
 	Params::behemoth_eventdispatcher_bpc_C_TryModifyOutgoingDamage Parms{};
 
@@ -112,10 +106,8 @@ void Ubehemoth_eventdispatcher_bpc_C::TryModifyOutgoingDamage(const struct FDama
 
 void Ubehemoth_eventdispatcher_bpc_C::UnregisterToPreMitigateOutgoingDamage(TScriptInterface<class Ibpi_damageevent_modifier_C> Modifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_eventdispatcher_bpc_C", "UnregisterToPreMitigateOutgoingDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnregisterToPreMitigateOutgoingDamage", FnName));
 
 	Params::behemoth_eventdispatcher_bpc_C_UnregisterToPreMitigateOutgoingDamage Parms{};
 

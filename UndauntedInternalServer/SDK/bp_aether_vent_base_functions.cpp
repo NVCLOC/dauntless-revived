@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abp_aether_vent_base_C::ExecuteUbergraph_bp_aether_vent_base(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "ExecuteUbergraph_bp_aether_vent_base");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bp_aether_vent_base_C", "ExecuteUbergraph_bp_aether_vent_base", FuncInfo);
 
 	Params::bp_aether_vent_base_C_ExecuteUbergraph_bp_aether_vent_base Parms{};
 
@@ -43,10 +41,8 @@ void Abp_aether_vent_base_C::ExecuteUbergraph_bp_aether_vent_base(int32 EntryPoi
 
 void Abp_aether_vent_base_C::SetInteractionAvailability_Multi(bool Active)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "SetInteractionAvailability_Multi");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInteractionAvailability_Multi", FnName));
 
 	Params::bp_aether_vent_base_C_SetInteractionAvailability_Multi Parms{};
 
@@ -61,10 +57,8 @@ void Abp_aether_vent_base_C::SetInteractionAvailability_Multi(bool Active)
 
 void Abp_aether_vent_base_C::ActivateUseVFX_Multi()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "ActivateUseVFX_Multi");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateUseVFX_Multi", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Abp_aether_vent_base_C::ActivateUseVFX_Multi()
 
 void Abp_aether_vent_base_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "OnUserCompletedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCompletedInteraction", FnName));
 
 	Params::bp_aether_vent_base_C_OnUserCompletedInteraction Parms{};
 
@@ -95,24 +87,20 @@ void Abp_aether_vent_base_C::OnUserCompletedInteraction(class UArchonInteraction
 
 void Abp_aether_vent_base_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function bp_aether_vent_base.bp_aether_vent_base_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
 void Abp_aether_vent_base_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Abp_aether_vent_base_C::UserConstructionScript()
 
 void Abp_aether_vent_base_C::OnRep_EmberLeft()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "OnRep_EmberLeft");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_EmberLeft", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void Abp_aether_vent_base_C::OnRep_EmberLeft()
 
 void Abp_aether_vent_base_C::ReduceEmber(float Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "ReduceEmber");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReduceEmber", FnName));
 
 	Params::bp_aether_vent_base_C_ReduceEmber Parms{};
 
@@ -159,10 +143,8 @@ void Abp_aether_vent_base_C::ReduceEmber(float Amount)
 
 void Abp_aether_vent_base_C::AdjustComponentToGround(class USceneComponent* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "AdjustComponentToGround");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustComponentToGround", FnName));
 
 	Params::bp_aether_vent_base_C_AdjustComponentToGround Parms{};
 
@@ -177,10 +159,8 @@ void Abp_aether_vent_base_C::AdjustComponentToGround(class USceneComponent* NewP
 
 void Abp_aether_vent_base_C::AdjustAetherEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "AdjustAetherEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustAetherEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -194,10 +174,8 @@ void Abp_aether_vent_base_C::AdjustAetherEffects()
 
 void Abp_aether_vent_base_C::CanUserStartInteraction_(class UArchonInteractionUserComponent* User, bool* CanUse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "CanUserStartInteraction ");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanUserStartInteraction ", FnName));
 
 	Params::bp_aether_vent_base_C_CanUserStartInteraction_ Parms{};
 
@@ -211,14 +189,12 @@ void Abp_aether_vent_base_C::CanUserStartInteraction_(class UArchonInteractionUs
 
 
 // Function bp_aether_vent_base.bp_aether_vent_base_C.OnRep_VentActivated
-// (HasDefaults, BlueprintCallable, BlueprintEvent)
+// (BlueprintCallable, BlueprintEvent)
 
 void Abp_aether_vent_base_C::OnRep_VentActivated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "OnRep_VentActivated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_VentActivated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -232,10 +208,8 @@ void Abp_aether_vent_base_C::OnRep_VentActivated()
 
 void Abp_aether_vent_base_C::SetInteractionAvailability(bool Active, bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "SetInteractionAvailability");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInteractionAvailability", FnName));
 
 	Params::bp_aether_vent_base_C_SetInteractionAvailability Parms{};
 
@@ -253,10 +227,8 @@ void Abp_aether_vent_base_C::SetInteractionAvailability(bool Active, bool* Out)
 
 void Abp_aether_vent_base_C::UpdateVFXUse()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_aether_vent_base_C", "UpdateVFXUse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateVFXUse", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

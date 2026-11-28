@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Ueqs_owner_bpc_C::GetEQSContextItem(class FName ContextItemName, bool* Found, struct Feqs_context_item* ContextItem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_owner_bpc_C", "GetEQSContextItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetEQSContextItem", FnName));
 
 	Params::eqs_owner_bpc_C_GetEQSContextItem Parms{};
 
@@ -52,10 +50,8 @@ void Ueqs_owner_bpc_C::GetEQSContextItem(class FName ContextItemName, bool* Foun
 
 void Ueqs_owner_bpc_C::UpdateEQSContextItem(class FName ContextItemName, const struct Feqs_context_item& ContextItem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_owner_bpc_C", "UpdateEQSContextItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateEQSContextItem", FnName));
 
 	Params::eqs_owner_bpc_C_UpdateEQSContextItem Parms{};
 
@@ -74,10 +70,8 @@ void Ueqs_owner_bpc_C::UpdateEQSContextItem(class FName ContextItemName, const s
 
 void Ueqs_owner_bpc_C::RemoveEQSContextItem(const class FName& ContextItemName, bool* ItemWasRemoved)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eqs_owner_bpc_C", "RemoveEQSContextItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveEQSContextItem", FnName));
 
 	Params::eqs_owner_bpc_C_RemoveEQSContextItem Parms{};
 

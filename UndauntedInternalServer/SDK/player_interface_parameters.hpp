@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "player_requirements_str_structs.hpp"
 #include "LocalizationFramework_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "jump_type_enum_structs.hpp"
 #include "Engine_structs.hpp"
-#include "Archon_structs.hpp"
 #include "player_states_struct_structs.hpp"
 #include "CinematicPlayerState_structs.hpp"
+#include "Archon_structs.hpp"
+#include "player_requirements_str_structs.hpp"
 #include "GameplayTags_structs.hpp"
 
 
@@ -132,7 +132,7 @@ DUMPER7_ASSERTS_player_interface_C_GetClientUsedMouse;
 struct player_interface_C_GatherStringDataInterface final
 {
 public:
-	TArray<struct FAppearanceStringData>          AssetData;                                         // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct FAppearanceStringData>          AssetData;                                         // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_player_interface_C_GatherStringDataInterface;
 
@@ -141,7 +141,7 @@ DUMPER7_ASSERTS_player_interface_C_GatherStringDataInterface;
 struct player_interface_C_ApplyStringDataInterface final
 {
 public:
-	TArray<struct FAppearanceStringData>          String_Data;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppearanceStringData>          String_Data;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_player_interface_C_ApplyStringDataInterface;
 
@@ -250,7 +250,7 @@ DUMPER7_ASSERTS_player_interface_C_GetSkeletalMeshComponent;
 struct player_interface_C_GetWeaponMesh final
 {
 public:
-	TArray<class USkeletalMeshComponent*>         Mesh;                                              // 0x0000(0x0010)(Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class USkeletalMeshComponent*>         Mesh;                                              // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 };
 DUMPER7_ASSERTS_player_interface_C_GetWeaponMesh;
 
@@ -286,7 +286,7 @@ DUMPER7_ASSERTS_player_interface_C_GetHairSlotComponent;
 struct player_interface_C_DoEmote final
 {
 public:
-	int32                                         EmoteId;                                           // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         emoteID;                                           // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_player_interface_C_DoEmote;
 
@@ -389,7 +389,7 @@ DUMPER7_ASSERTS_player_interface_C_EnterBleedout;
 struct player_interface_C_GetDynamicMaterials final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       DynamicMaterials;                                  // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       DynamicMaterials;                                  // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_player_interface_C_GetDynamicMaterials;
 
@@ -444,7 +444,7 @@ DUMPER7_ASSERTS_player_interface_C_EnableIKinema;
 struct player_interface_C_SetMaxDesiredLocoState final
 {
 public:
-	bool                                          enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          Enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	EArchonLocomotionState                        MaxDesiredLocoState;                               // 0x0001(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_player_interface_C_SetMaxDesiredLocoState;
@@ -609,7 +609,7 @@ DUMPER7_ASSERTS_player_interface_C_GetFacialHairSlotComponent;
 struct player_interface_C_SetEmoteTurnWarpEnabled final
 {
 public:
-	bool                                          enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          Enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_player_interface_C_SetEmoteTurnWarpEnabled;
 
@@ -654,7 +654,7 @@ DUMPER7_ASSERTS_player_interface_C_ResetMaxFallTimer;
 struct player_interface_C_GetBodyMaterials final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       MaterialInstances;                                 // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       MaterialInstances;                                 // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_player_interface_C_GetBodyMaterials;
 
@@ -663,7 +663,7 @@ DUMPER7_ASSERTS_player_interface_C_GetBodyMaterials;
 struct player_interface_C_GetWeaponMaterials final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       MaterialInstances;                                 // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       MaterialInstances;                                 // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_player_interface_C_GetWeaponMaterials;
 
@@ -924,7 +924,7 @@ DUMPER7_ASSERTS_player_interface_C_SetStrafeSpeedMod;
 struct player_interface_C_EnableWeatherParticles final
 {
 public:
-	bool                                          enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          Enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_player_interface_C_EnableWeatherParticles;
 
@@ -951,7 +951,7 @@ DUMPER7_ASSERTS_player_interface_C_GetPlayerStates;
 struct player_interface_C_GetPlayerSkinMaterials final
 {
 public:
-	TArray<class UMaterialInstanceDynamic*>       PlayerSkinMaterials;                               // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       PlayerSkinMaterials;                               // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_player_interface_C_GetPlayerSkinMaterials;
 
@@ -960,7 +960,7 @@ DUMPER7_ASSERTS_player_interface_C_GetPlayerSkinMaterials;
 struct player_interface_C_SetPelvisCorrection final
 {
 public:
-	bool                                          enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          Enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_player_interface_C_SetPelvisCorrection;
 

@@ -154,6 +154,15 @@ public:
 };
 DUMPER7_ASSERTS_w_SwappableButton_C_Get_Slot_Position_from_Anchors;
 
+// Function w_SwappableButton.w_SwappableButton_C.Refresh Clickable Button Style
+// 0x0028 (0x0028 - 0x0000)
+struct w_SwappableButton_C_Refresh_Clickable_Button_Style final
+{
+public:
+	struct FSlateColor                            K2Node_MakeStruct_SlateColor;                      // 0x0000(0x0028)()
+};
+DUMPER7_ASSERTS_w_SwappableButton_C_Refresh_Clickable_Button_Style;
+
 // Function w_SwappableButton.w_SwappableButton_C.Refresh Position
 // 0x0018 (0x0018 - 0x0000)
 struct w_SwappableButton_C_Refresh_Position final
@@ -164,15 +173,6 @@ public:
 	struct FVector2D                              CallFunc_Get_Slot_Position_from_Anchors_Position;  // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_w_SwappableButton_C_Refresh_Position;
-
-// Function w_SwappableButton.w_SwappableButton_C.Refresh Clickable Button Style
-// 0x0028 (0x0028 - 0x0000)
-struct w_SwappableButton_C_Refresh_Clickable_Button_Style final
-{
-public:
-	struct FSlateColor                            K2Node_MakeStruct_SlateColor;                      // 0x0000(0x0028)()
-};
-DUMPER7_ASSERTS_w_SwappableButton_C_Refresh_Clickable_Button_Style;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

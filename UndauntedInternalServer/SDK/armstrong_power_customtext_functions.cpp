@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 const class FText Uarmstrong_power_customtext_C::GenerateTextNative(const struct FCustomBlueprintTextParams& Params_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("armstrong_power_customtext_C", "GenerateTextNative");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GenerateTextNative", FnName));
 
 	Params::armstrong_power_customtext_C_GenerateTextNative Parms{};
 

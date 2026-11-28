@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_MusicSystem.BPI_MusicSystem_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_MusicSystem_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_MusicSystem_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void ToggleDebugMusicSystem(bool* Success);
 	void NotifyIntroCinematicStarted(bool* Success);

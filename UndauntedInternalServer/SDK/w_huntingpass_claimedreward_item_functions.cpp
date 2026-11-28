@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_huntingpass_claimedreward_item_C::ExecuteUbergraph_w_huntingpass_claimedreward_item(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_claimedreward_item_C", "ExecuteUbergraph_w_huntingpass_claimedreward_item");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_huntingpass_claimedreward_item_C", "ExecuteUbergraph_w_huntingpass_claimedreward_item", FuncInfo);
 
 	Params::w_huntingpass_claimedreward_item_C_ExecuteUbergraph_w_huntingpass_claimedreward_item Parms{};
 
@@ -41,10 +39,8 @@ void Uw_huntingpass_claimedreward_item_C::ExecuteUbergraph_w_huntingpass_claimed
 
 void Uw_huntingpass_claimedreward_item_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_claimedreward_item_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_huntingpass_claimedreward_item_C::Construct()
 
 void Uw_huntingpass_claimedreward_item_C::OnLoaded_7FDD8D4D4708E47D20D91D97698BA46A(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntingpass_claimedreward_item_C", "OnLoaded_7FDD8D4D4708E47D20D91D97698BA46A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_7FDD8D4D4708E47D20D91D97698BA46A", FnName));
 
 	Params::w_huntingpass_claimedreward_item_C_OnLoaded_7FDD8D4D4708E47D20D91D97698BA46A Parms{};
 

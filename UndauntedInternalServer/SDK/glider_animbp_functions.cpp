@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uglider_animbp_C::ExecuteUbergraph_glider_animbp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_animbp_C", "ExecuteUbergraph_glider_animbp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "glider_animbp_C", "ExecuteUbergraph_glider_animbp", FuncInfo);
 
 	Params::glider_animbp_C_ExecuteUbergraph_glider_animbp Parms{};
 
@@ -36,29 +34,13 @@ void Uglider_animbp_C::ExecuteUbergraph_glider_animbp(int32 EntryPoint)
 }
 
 
-// Function glider_animbp.glider_animbp_C.AnimNotify_OnEnteredLoop
-// (BlueprintCallable, BlueprintEvent)
+// Function glider_animbp.glider_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_glider_animbp_AnimGraphNode_TransitionResult_E8036B29445C710D84ADBFA597B2B08F
+// (BlueprintEvent)
 
-void Uglider_animbp_C::AnimNotify_OnEnteredLoop()
+void Uglider_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_glider_animbp_AnimGraphNode_TransitionResult_E8036B29445C710D84ADBFA597B2B08F()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_animbp_C", "AnimNotify_OnEnteredLoop");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function glider_animbp.glider_animbp_C.AnimNotify_OnTakeoff
-// (BlueprintCallable, BlueprintEvent)
-
-void Uglider_animbp_C::AnimNotify_OnTakeoff()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_animbp_C", "AnimNotify_OnTakeoff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_glider_animbp_AnimGraphNode_TransitionResult_E8036B29445C710D84ADBFA597B2B08F", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,30 +53,14 @@ void Uglider_animbp_C::AnimNotify_OnTakeoff()
 
 void Uglider_animbp_C::BlueprintUpdateAnimation(float DeltaTimeX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_animbp_C", "BlueprintUpdateAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintUpdateAnimation", FnName));
 
 	Params::glider_animbp_C_BlueprintUpdateAnimation Parms{};
 
 	Parms.DeltaTimeX = DeltaTimeX;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function glider_animbp.glider_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_glider_animbp_AnimGraphNode_TransitionResult_E8036B29445C710D84ADBFA597B2B08F
-// (BlueprintEvent)
-
-void Uglider_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_glider_animbp_AnimGraphNode_TransitionResult_E8036B29445C710D84ADBFA597B2B08F()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_glider_animbp_AnimGraphNode_TransitionResult_E8036B29445C710D84ADBFA597B2B08F");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -105,10 +71,8 @@ void Uglider_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_glider_animbp
 
 void Uglider_animbp_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("glider_animbp_C", "AnimGraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
 
 	Params::glider_animbp_C_AnimGraph Parms{};
 

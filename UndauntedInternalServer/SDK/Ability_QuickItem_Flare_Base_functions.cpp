@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UAbility_QuickItem_Flare_Base_C::ExecuteUbergraph_Ability_QuickItem_Flare_Base(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "ExecuteUbergraph_Ability_QuickItem_Flare_Base");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "Ability_QuickItem_Flare_Base_C", "ExecuteUbergraph_Ability_QuickItem_Flare_Base", FuncInfo);
 
 	Params::Ability_QuickItem_Flare_Base_C_ExecuteUbergraph_Ability_QuickItem_Flare_Base Parms{};
 
@@ -43,10 +41,8 @@ void UAbility_QuickItem_Flare_Base_C::ExecuteUbergraph_Ability_QuickItem_Flare_B
 
 void UAbility_QuickItem_Flare_Base_C::Setup_Flare_Rarity(const class FString& ItemId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "Setup Flare Rarity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Flare Rarity", FnName));
 
 	Params::Ability_QuickItem_Flare_Base_C_Setup_Flare_Rarity Parms{};
 
@@ -56,29 +52,13 @@ void UAbility_QuickItem_Flare_Base_C::Setup_Flare_Rarity(const class FString& It
 }
 
 
-// Function Ability_QuickItem_Flare_Base.Ability_QuickItem_Flare_Base_C.K2_ActivateAbility
-// (Event, Protected, BlueprintEvent)
-
-void UAbility_QuickItem_Flare_Base_C::K2_ActivateAbility()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "K2_ActivateAbility");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function Ability_QuickItem_Flare_Base.Ability_QuickItem_Flare_Base_C.SetParticleTemplates
 // (BlueprintCallable, BlueprintEvent)
 
 void UAbility_QuickItem_Flare_Base_C::SetParticleTemplates()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "SetParticleTemplates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetParticleTemplates", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +69,8 @@ void UAbility_QuickItem_Flare_Base_C::SetParticleTemplates()
 
 void UAbility_QuickItem_Flare_Base_C::LaunchFlare()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "LaunchFlare");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LaunchFlare", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +81,8 @@ void UAbility_QuickItem_Flare_Base_C::LaunchFlare()
 
 void UAbility_QuickItem_Flare_Base_C::OnCompleted_F0862342414A7EB5DE58A6A487B19E8E()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "OnCompleted_F0862342414A7EB5DE58A6A487B19E8E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCompleted_F0862342414A7EB5DE58A6A487B19E8E", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +93,8 @@ void UAbility_QuickItem_Flare_Base_C::OnCompleted_F0862342414A7EB5DE58A6A487B19E
 
 void UAbility_QuickItem_Flare_Base_C::OnBlendOut_F0862342414A7EB5DE58A6A487B19E8E()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "OnBlendOut_F0862342414A7EB5DE58A6A487B19E8E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBlendOut_F0862342414A7EB5DE58A6A487B19E8E", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +105,8 @@ void UAbility_QuickItem_Flare_Base_C::OnBlendOut_F0862342414A7EB5DE58A6A487B19E8
 
 void UAbility_QuickItem_Flare_Base_C::OnInterrupted_F0862342414A7EB5DE58A6A487B19E8E()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "OnInterrupted_F0862342414A7EB5DE58A6A487B19E8E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInterrupted_F0862342414A7EB5DE58A6A487B19E8E", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +117,8 @@ void UAbility_QuickItem_Flare_Base_C::OnInterrupted_F0862342414A7EB5DE58A6A487B1
 
 void UAbility_QuickItem_Flare_Base_C::OnCancelled_F0862342414A7EB5DE58A6A487B19E8E()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "OnCancelled_F0862342414A7EB5DE58A6A487B19E8E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCancelled_F0862342414A7EB5DE58A6A487B19E8E", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +129,8 @@ void UAbility_QuickItem_Flare_Base_C::OnCancelled_F0862342414A7EB5DE58A6A487B19E
 
 void UAbility_QuickItem_Flare_Base_C::OnFinish_9797F65948042F996A9663B1A16C2BC9()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "OnFinish_9797F65948042F996A9663B1A16C2BC9");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_9797F65948042F996A9663B1A16C2BC9", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -178,10 +146,8 @@ void UAbility_QuickItem_Flare_Base_C::OnFinish_9797F65948042F996A9663B1A16C2BC9(
 
 void UAbility_QuickItem_Flare_Base_C::LaunchFlareForPaperDoll(const class FString& ItemId, const struct FTransform& SpawnTransform, class APaperDoll* Paperdollinstance, class AActor** SpawnedFlare)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "LaunchFlareForPaperDoll");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LaunchFlareForPaperDoll", FnName));
 
 	Params::Ability_QuickItem_Flare_Base_C_LaunchFlareForPaperDoll Parms{};
 
@@ -193,6 +159,18 @@ void UAbility_QuickItem_Flare_Base_C::LaunchFlareForPaperDoll(const class FStrin
 
 	if (SpawnedFlare != nullptr)
 		*SpawnedFlare = Parms.SpawnedFlare;
+}
+
+
+// Function Ability_QuickItem_Flare_Base.Ability_QuickItem_Flare_Base_C.K2_ActivateAbility
+// (Event, Protected, BlueprintEvent)
+
+void UAbility_QuickItem_Flare_Base_C::K2_ActivateAbility()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -209,10 +187,8 @@ void UAbility_QuickItem_Flare_Base_C::LaunchFlareForPaperDoll(const class FStrin
 
 void UAbility_QuickItem_Flare_Base_C::CustomCanActivateAbility(class AActor* ActorInfoOwnerActor, class AActor* ActorInfoAvatarActor, class APlayerController* ActorInfoPlayerController, class UAbilitySystemComponent* ActorInfoAbilitySystemComponent, class UAnimInstance* ActorInfoAnimInstance, class UMovementComponent* ActorInfoMovementComponent, bool* CanUse) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Ability_QuickItem_Flare_Base_C", "CustomCanActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomCanActivateAbility", FnName));
 
 	Params::Ability_QuickItem_Flare_Base_C_CustomCanActivateAbility Parms{};
 

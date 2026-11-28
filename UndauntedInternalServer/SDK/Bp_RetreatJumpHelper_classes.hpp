@@ -24,14 +24,14 @@ public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0220(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 	class USplineComponent*                       PathSpline;                                        // 0x0228(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class ABp_RetreatJumpHelper_C*                JumpDestination;                                   // 0x0230(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         CollisionsToDisable;                               // 0x0238(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
-	TArray<class ABP_PatrolCenterPoint_C*>        ConnectedPatrolPoints;                             // 0x0248(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
+	TArray<class AActor*>                         CollisionsToDisable;                               // 0x0238(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
+	TArray<class ABP_PatrolCenterPoint_C*>        ConnectedPatrolPoints;                             // 0x0248(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 
 public:
 	void ExecuteUbergraph_Bp_RetreatJumpHelper(int32 EntryPoint);
-	void ShowLinks();
-	void ReceiveBeginPlay();
 	void GetPatrolPoint(class ABP_PatrolCenterPoint_C** PatrolPoint);
+	void ReceiveBeginPlay();
+	void ShowLinks();
 
 public:
 	static class UClass* StaticClass()

@@ -11,37 +11,37 @@
 #include "Basic.hpp"
 
 #include "Archon_structs.hpp"
+#include "weapon_part_base_bpc_classes.hpp"
 #include "Engine_structs.hpp"
 #include "LocalizationFramework_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "weapon_part_base_bpc_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass dp_base_part_bpc.dp_base_part_bpc_C
-// 0x00F8 (0x0ED0 - 0x0DD8)
+// 0x00F8 (0x0E90 - 0x0D98)
 class Udp_base_part_bpc_C final : public Uweapon_part_base_bpc_C
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame_dp_base_part_bpc_C;                 // 0x0DD8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	bool                                          Debug;                                             // 0x0DE0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_DE1[0x3];                                      // 0x0DE1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         MAX_PARTS;                                         // 0x0DE4(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UDataTable*                             WeaponPartsCatalog;                                // 0x0DE8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<TSoftObjectPtr<class USkeletalMesh>>   MeshesToLoad;                                      // 0x0DF0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<EWeaponPartType>                       WeaponParts;                                       // 0x0E00(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FEquippedWeaponPartData>        EquippedWeaponParts;                               // 0x0E10(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnInstance, RepNotify, HasGetValueTypeHash)
-	TArray<class USkeletalMesh*>                  WeaponMeshes;                                      // 0x0E20(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	int32                                         NumMeshes;                                         // 0x0E30(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_E34[0xC];                                      // 0x0E34(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FTransform                             LHandSheatheAttach;                                // 0x0E40(0x0030)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	struct FTransform                             RHandSheatheAttach;                                // 0x0E70(0x0030)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor)
-	struct FVector                                Offset;                                            // 0x0EA0(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_EAC[0x4];                                      // 0x0EAC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UTexture2D*                             AbilityXIcon;                                      // 0x0EB0(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UTexture2D*                             AbilityYIcon;                                      // 0x0EB8(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class USkeletalMesh*>                  WeaponMeshes_Secondary;                            // 0x0EC0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	struct FPointerToUberGraphFrame               UberGraphFrame_dp_base_part_bpc_C;                 // 0x0D98(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	bool                                          Debug;                                             // 0x0DA0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_DA1[0x3];                                      // 0x0DA1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         MAX_PARTS;                                         // 0x0DA4(0x0004)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UDataTable*                             WeaponPartsCatalog;                                // 0x0DA8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<TSoftObjectPtr<class USkeletalMesh>>   MeshesToLoad;                                      // 0x0DB0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<EWeaponPartType>                       WeaponParts;                                       // 0x0DC0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FEquippedWeaponPartData>        EquippedWeaponParts;                               // 0x0DD0(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, RepNotify)
+	TArray<class USkeletalMesh*>                  WeaponMeshes;                                      // 0x0DE0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	int32                                         NumMeshes;                                         // 0x0DF0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_DF4[0xC];                                      // 0x0DF4(0x000C)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FTransform                             LHandSheatheAttach;                                // 0x0E00(0x0030)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FTransform                             RHandSheatheAttach;                                // 0x0E30(0x0030)(Edit, BlueprintVisible, DisableEditOnInstance, IsPlainOldData, NoDestructor)
+	struct FVector                                Offset;                                            // 0x0E60(0x000C)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_E6C[0x4];                                      // 0x0E6C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UTexture2D*                             AbilityXIcon;                                      // 0x0E70(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UTexture2D*                             AbilityYIcon;                                      // 0x0E78(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TArray<class USkeletalMesh*>                  WeaponMeshes_Secondary;                            // 0x0E80(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void ExecuteUbergraph_dp_base_part_bpc(int32 EntryPoint);

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umission_timer_bpw_C::ExecuteUbergraph_mission_timer_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mission_timer_bpw_C", "ExecuteUbergraph_mission_timer_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mission_timer_bpw_C", "ExecuteUbergraph_mission_timer_bpw", FuncInfo);
 
 	Params::mission_timer_bpw_C_ExecuteUbergraph_mission_timer_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Umission_timer_bpw_C::ExecuteUbergraph_mission_timer_bpw(int32 EntryPoint)
 
 void Umission_timer_bpw_C::UpdateTimerData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mission_timer_bpw_C", "UpdateTimerData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTimerData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Umission_timer_bpw_C::UpdateTimerData()
 
 void Umission_timer_bpw_C::FadeOut()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mission_timer_bpw_C", "FadeOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FadeOut", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Umission_timer_bpw_C::FadeOut()
 
 void Umission_timer_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mission_timer_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Umission_timer_bpw_C::Construct()
 
 struct FSlateColor Umission_timer_bpw_C::Get_TimeRemaining_ColorAndOpacity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mission_timer_bpw_C", "Get_TimeRemaining_ColorAndOpacity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_TimeRemaining_ColorAndOpacity", FnName));
 
 	Params::mission_timer_bpw_C_Get_TimeRemaining_ColorAndOpacity Parms{};
 
@@ -105,10 +95,8 @@ struct FSlateColor Umission_timer_bpw_C::Get_TimeRemaining_ColorAndOpacity()
 
 struct FLinearColor Umission_timer_bpw_C::Get_TimeRemaining_ShadowColorAndOpacity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mission_timer_bpw_C", "Get_TimeRemaining_ShadowColorAndOpacity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_TimeRemaining_ShadowColorAndOpacity", FnName));
 
 	Params::mission_timer_bpw_C_Get_TimeRemaining_ShadowColorAndOpacity Parms{};
 
@@ -125,10 +113,8 @@ struct FLinearColor Umission_timer_bpw_C::Get_TimeRemaining_ShadowColorAndOpacit
 
 class FText Umission_timer_bpw_C::Get_TimeBox_Text()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mission_timer_bpw_C", "Get_TimeBox_Text");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_TimeBox_Text", FnName));
 
 	Params::mission_timer_bpw_C_Get_TimeBox_Text Parms{};
 

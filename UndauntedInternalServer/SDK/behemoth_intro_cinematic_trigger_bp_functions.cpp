@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abehemoth_intro_cinematic_trigger_bp_C::ExecuteUbergraph_behemoth_intro_cinematic_trigger_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_intro_cinematic_trigger_bp_C", "ExecuteUbergraph_behemoth_intro_cinematic_trigger_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "behemoth_intro_cinematic_trigger_bp_C", "ExecuteUbergraph_behemoth_intro_cinematic_trigger_bp", FuncInfo);
 
 	Params::behemoth_intro_cinematic_trigger_bp_C_ExecuteUbergraph_behemoth_intro_cinematic_trigger_bp Parms{};
 
@@ -43,10 +41,8 @@ void Abehemoth_intro_cinematic_trigger_bp_C::ExecuteUbergraph_behemoth_intro_cin
 
 void Abehemoth_intro_cinematic_trigger_bp_C::ReceiveActorBeginOverlap(class AActor* OtherActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_intro_cinematic_trigger_bp_C", "ReceiveActorBeginOverlap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveActorBeginOverlap", FnName));
 
 	Params::behemoth_intro_cinematic_trigger_bp_C_ReceiveActorBeginOverlap Parms{};
 
@@ -61,10 +57,8 @@ void Abehemoth_intro_cinematic_trigger_bp_C::ReceiveActorBeginOverlap(class AAct
 
 void Abehemoth_intro_cinematic_trigger_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_intro_cinematic_trigger_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Abehemoth_intro_cinematic_trigger_bp_C::ReceiveBeginPlay()
 
 void Abehemoth_intro_cinematic_trigger_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_intro_cinematic_trigger_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::behemoth_intro_cinematic_trigger_bp_C_ReceiveTick Parms{};
 
@@ -95,10 +87,8 @@ void Abehemoth_intro_cinematic_trigger_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Abehemoth_intro_cinematic_trigger_bp_C::CineComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_intro_cinematic_trigger_bp_C", "CineComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CineComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Abehemoth_intro_cinematic_trigger_bp_C::CineComplete()
 
 void Abehemoth_intro_cinematic_trigger_bp_C::OnLoaded_85526137426123A96780D6A2B6A48CFC(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_intro_cinematic_trigger_bp_C", "OnLoaded_85526137426123A96780D6A2B6A48CFC");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_85526137426123A96780D6A2B6A48CFC", FnName));
 
 	Params::behemoth_intro_cinematic_trigger_bp_C_OnLoaded_85526137426123A96780D6A2B6A48CFC Parms{};
 

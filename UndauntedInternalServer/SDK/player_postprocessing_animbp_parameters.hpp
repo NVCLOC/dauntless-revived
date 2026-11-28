@@ -119,7 +119,7 @@ DUMPER7_ASSERTS_player_postprocessing_animbp_C_SetCBladePullAttachTarget;
 struct player_postprocessing_animbp_C_SetCBladeEnablePullAim final
 {
 public:
-	bool                                          enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          Enable;                                            // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_player_postprocessing_animbp_C_SetCBladeEnablePullAim;
 

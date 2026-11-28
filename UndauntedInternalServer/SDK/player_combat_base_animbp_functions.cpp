@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_combat_base_animbp_C::ExecuteUbergraph_player_combat_base_animbp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "ExecuteUbergraph_player_combat_base_animbp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_combat_base_animbp_C", "ExecuteUbergraph_player_combat_base_animbp", FuncInfo);
 
 	Params::player_combat_base_animbp_C_ExecuteUbergraph_player_combat_base_animbp Parms{};
 
@@ -44,10 +42,8 @@ void Uplayer_combat_base_animbp_C::ExecuteUbergraph_player_combat_base_animbp(in
 
 void Uplayer_combat_base_animbp_C::SetCBladePullAttachTarget(class UPrimitiveComponent* AttachTarget, const struct FVector& ImpactPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "SetCBladePullAttachTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCBladePullAttachTarget", FnName));
 
 	Params::player_combat_base_animbp_C_SetCBladePullAttachTarget Parms{};
 
@@ -61,18 +57,16 @@ void Uplayer_combat_base_animbp_C::SetCBladePullAttachTarget(class UPrimitiveCom
 // Function player_combat_base_animbp.player_combat_base_animbp_C.SetCBladeEnablePullAim
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Uplayer_combat_base_animbp_C::SetCBladeEnablePullAim(bool enable)
+void Uplayer_combat_base_animbp_C::SetCBladeEnablePullAim(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "SetCBladeEnablePullAim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCBladeEnablePullAim", FnName));
 
 	Params::player_combat_base_animbp_C_SetCBladeEnablePullAim Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -85,10 +79,8 @@ void Uplayer_combat_base_animbp_C::SetCBladeEnablePullAim(bool enable)
 
 void Uplayer_combat_base_animbp_C::SetCBladePullAimTarget(class UPrimitiveComponent* AimTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "SetCBladePullAimTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCBladePullAimTarget", FnName));
 
 	Params::player_combat_base_animbp_C_SetCBladePullAimTarget Parms{};
 
@@ -105,10 +97,8 @@ void Uplayer_combat_base_animbp_C::SetCBladePullAimTarget(class UPrimitiveCompon
 
 void Uplayer_combat_base_animbp_C::SetCBladePullAimRotation(const struct FRotator& Rotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "SetCBladePullAimRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCBladePullAimRotation", FnName));
 
 	Params::player_combat_base_animbp_C_SetCBladePullAimRotation Parms{};
 
@@ -128,10 +118,8 @@ void Uplayer_combat_base_animbp_C::SetCBladePullAimRotation(const struct FRotato
 
 void Uplayer_combat_base_animbp_C::SetSecondaryMotion(bool SkirtHeavyAlpha, bool SkirtLightAlpha, bool TabardAdjustAlpha, bool UseShoulderPad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "SetSecondaryMotion");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSecondaryMotion", FnName));
 
 	Params::player_combat_base_animbp_C_SetSecondaryMotion Parms{};
 
@@ -151,10 +139,8 @@ void Uplayer_combat_base_animbp_C::SetSecondaryMotion(bool SkirtHeavyAlpha, bool
 
 void Uplayer_combat_base_animbp_C::SetIsClient(bool IsClient)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "SetIsClient");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsClient", FnName));
 
 	Params::player_combat_base_animbp_C_SetIsClient Parms{};
 
@@ -169,10 +155,8 @@ void Uplayer_combat_base_animbp_C::SetIsClient(bool IsClient)
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_LookAt_4463EB30461048620C4512BE60A7E45D()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_LookAt_4463EB30461048620C4512BE60A7E45D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_LookAt_4463EB30461048620C4512BE60A7E45D", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -183,10 +167,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_LookAt_4DDA8FA34248E297DF48F59BAD7996B0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_LookAt_4DDA8FA34248E297DF48F59BAD7996B0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_LookAt_4DDA8FA34248E297DF48F59BAD7996B0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -197,10 +179,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_LookAt_6C7B3E8B4D5CFECC0CB0089536DDD371()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_LookAt_6C7B3E8B4D5CFECC0CB0089536DDD371");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_LookAt_6C7B3E8B4D5CFECC0CB0089536DDD371", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -211,10 +191,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_BDC197E646A18C5445AEEC8F0F2ABD80()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_BDC197E646A18C5445AEEC8F0F2ABD80");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_BDC197E646A18C5445AEEC8F0F2ABD80", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -227,10 +205,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::CheckHipAttachState(Edp_weapon_attach_states_enum AttachState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "CheckHipAttachState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckHipAttachState", FnName));
 
 	Params::player_combat_base_animbp_C_CheckHipAttachState Parms{};
 
@@ -247,10 +223,8 @@ void Uplayer_combat_base_animbp_C::CheckHipAttachState(Edp_weapon_attach_states_
 
 void Uplayer_combat_base_animbp_C::CheckSlowCharging(bool SlowChargingState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "CheckSlowCharging");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckSlowCharging", FnName));
 
 	Params::player_combat_base_animbp_C_CheckSlowCharging Parms{};
 
@@ -267,10 +241,8 @@ void Uplayer_combat_base_animbp_C::CheckSlowCharging(bool SlowChargingState)
 
 void Uplayer_combat_base_animbp_C::CheckJumpType(Ejump_type_enum NewJumpType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "CheckJumpType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckJumpType", FnName));
 
 	Params::player_combat_base_animbp_C_CheckJumpType Parms{};
 
@@ -287,10 +259,8 @@ void Uplayer_combat_base_animbp_C::CheckJumpType(Ejump_type_enum NewJumpType)
 
 void Uplayer_combat_base_animbp_C::CheckWeaponSheatheState(EWeaponSheatheState SheathState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "CheckWeaponSheatheState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckWeaponSheatheState", FnName));
 
 	Params::player_combat_base_animbp_C_CheckWeaponSheatheState Parms{};
 
@@ -305,10 +275,8 @@ void Uplayer_combat_base_animbp_C::CheckWeaponSheatheState(EWeaponSheatheState S
 
 void Uplayer_combat_base_animbp_C::CheckStrafing()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "CheckStrafing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckStrafing", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -319,10 +287,8 @@ void Uplayer_combat_base_animbp_C::CheckStrafing()
 
 void Uplayer_combat_base_animbp_C::CheckCinematicState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "CheckCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckCinematicState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -333,10 +299,8 @@ void Uplayer_combat_base_animbp_C::CheckCinematicState()
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_B0890AF54FA36ABC9E9238A0E70ACF78()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_B0890AF54FA36ABC9E9238A0E70ACF78");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_B0890AF54FA36ABC9E9238A0E70ACF78", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -347,10 +311,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_7A563BD3448108D52D1B79B5ADA548CE()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_7A563BD3448108D52D1B79B5ADA548CE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_7A563BD3448108D52D1B79B5ADA548CE", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -361,10 +323,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_035A364649714CAF7A3D1C86B7E18E36()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_035A364649714CAF7A3D1C86B7E18E36");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_035A364649714CAF7A3D1C86B7E18E36", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -375,10 +335,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_47EE4A7841EFA794B617D19E37FEC311()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_47EE4A7841EFA794B617D19E37FEC311");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_47EE4A7841EFA794B617D19E37FEC311", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -389,10 +347,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_347FE11D43A905F59C4116BD9A416CF7()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_347FE11D43A905F59C4116BD9A416CF7");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_347FE11D43A905F59C4116BD9A416CF7", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -403,10 +359,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_6C5907434629317894D0169D41CF94D2()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_6C5907434629317894D0169D41CF94D2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_6C5907434629317894D0169D41CF94D2", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -417,10 +371,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D77C80E740F6D3BB218E40B71A63944B()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D77C80E740F6D3BB218E40B71A63944B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D77C80E740F6D3BB218E40B71A63944B", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -431,10 +383,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::Reset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Reset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Reset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -445,10 +395,8 @@ void Uplayer_combat_base_animbp_C::Reset()
 
 void Uplayer_combat_base_animbp_C::UpdateHandIKOffsets()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "UpdateHandIKOffsets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHandIKOffsets", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -462,10 +410,8 @@ void Uplayer_combat_base_animbp_C::UpdateHandIKOffsets()
 
 void Uplayer_combat_base_animbp_C::Montage_End(class UAnimMontage* Montage, bool bInterrupted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Montage_End");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Montage_End", FnName));
 
 	Params::player_combat_base_animbp_C_Montage_End Parms{};
 
@@ -483,10 +429,8 @@ void Uplayer_combat_base_animbp_C::Montage_End(class UAnimMontage* Montage, bool
 
 void Uplayer_combat_base_animbp_C::Montage_Start(class UAnimMontage* Montage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Montage_Start");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Montage_Start", FnName));
 
 	Params::player_combat_base_animbp_C_Montage_Start Parms{};
 
@@ -501,10 +445,20 @@ void Uplayer_combat_base_animbp_C::Montage_Start(class UAnimMontage* Montage)
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_9C093D3D4328CA9FFFB695A2CE303070()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_9C093D3D4328CA9FFFB695A2CE303070", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_9C093D3D4328CA9FFFB695A2CE303070");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1CABED98402C36B5584FEC9E8368AAC8
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1CABED98402C36B5584FEC9E8368AAC8()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1CABED98402C36B5584FEC9E8368AAC8", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -518,10 +472,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::OnLayeredStateChanged(EPlayerStatesLayered NewState, EPlayerStatesLayered PreviousState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "OnLayeredStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLayeredStateChanged", FnName));
 
 	Params::player_combat_base_animbp_C_OnLayeredStateChanged Parms{};
 
@@ -529,20 +481,6 @@ void Uplayer_combat_base_animbp_C::OnLayeredStateChanged(EPlayerStatesLayered Ne
 	Parms.PreviousState = PreviousState;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1CABED98402C36B5584FEC9E8368AAC8
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1CABED98402C36B5584FEC9E8368AAC8()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1CABED98402C36B5584FEC9E8368AAC8");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -554,10 +492,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::OnCurrentLocomotionStateChanged(EArchonLocomotionState NewState, EArchonLocomotionState PreviousState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "OnCurrentLocomotionStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCurrentLocomotionStateChanged", FnName));
 
 	Params::player_combat_base_animbp_C_OnCurrentLocomotionStateChanged Parms{};
 
@@ -576,10 +512,8 @@ void Uplayer_combat_base_animbp_C::OnCurrentLocomotionStateChanged(EArchonLocomo
 
 void Uplayer_combat_base_animbp_C::OnDesiredLocoStateChanged(EArchonLocomotionState NewState, EArchonLocomotionState PreviousState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "OnDesiredLocoStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDesiredLocoStateChanged", FnName));
 
 	Params::player_combat_base_animbp_C_OnDesiredLocoStateChanged Parms{};
 
@@ -598,10 +532,8 @@ void Uplayer_combat_base_animbp_C::OnDesiredLocoStateChanged(EArchonLocomotionSt
 
 void Uplayer_combat_base_animbp_C::OnPlayerStateDefaultChanged(EPlayerStatesDefault NewPlayerState, EPlayerStatesDefault PreviousPlayerState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "OnPlayerStateDefaultChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerStateDefaultChanged", FnName));
 
 	Params::player_combat_base_animbp_C_OnPlayerStateDefaultChanged Parms{};
 
@@ -617,10 +549,8 @@ void Uplayer_combat_base_animbp_C::OnPlayerStateDefaultChanged(EPlayerStatesDefa
 
 void Uplayer_combat_base_animbp_C::BlueprintInitializeAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "BlueprintInitializeAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintInitializeAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -631,10 +561,8 @@ void Uplayer_combat_base_animbp_C::BlueprintInitializeAnimation()
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_B46BFB684B3C264F7818919788C6B227()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_B46BFB684B3C264F7818919788C6B227");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_B46BFB684B3C264F7818919788C6B227", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -647,10 +575,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::BlueprintPreUpdateAnimation(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "BlueprintPreUpdateAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintPreUpdateAnimation", FnName));
 
 	Params::player_combat_base_animbp_C_BlueprintPreUpdateAnimation Parms{};
 
@@ -665,10 +591,8 @@ void Uplayer_combat_base_animbp_C::BlueprintPreUpdateAnimation(float DeltaSecond
 
 void Uplayer_combat_base_animbp_C::ProcessDecisionStop()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "ProcessDecisionStop");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcessDecisionStop", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -679,10 +603,8 @@ void Uplayer_combat_base_animbp_C::ProcessDecisionStop()
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D53987664B84E72DF36E15816DCE59DB()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D53987664B84E72DF36E15816DCE59DB");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D53987664B84E72DF36E15816DCE59DB", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -693,10 +615,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_FCBC3B144B5AA850147BCC83D544FC87()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_FCBC3B144B5AA850147BCC83D544FC87");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_FCBC3B144B5AA850147BCC83D544FC87", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -707,10 +627,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_35423A77400D10334857468CBC5B2746()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_35423A77400D10334857468CBC5B2746");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_35423A77400D10334857468CBC5B2746", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -721,10 +639,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_AF861FAB451B3750060EB08D9C93D400()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_AF861FAB451B3750060EB08D9C93D400");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_AF861FAB451B3750060EB08D9C93D400", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -735,10 +651,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_31EE7A904E89FEF9E53781AC9692072F()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_31EE7A904E89FEF9E53781AC9692072F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_31EE7A904E89FEF9E53781AC9692072F", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -749,10 +663,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_F1A138894C7D0AB8FA848781A0DD5BC5()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_F1A138894C7D0AB8FA848781A0DD5BC5");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_F1A138894C7D0AB8FA848781A0DD5BC5", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -763,24 +675,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::AnimNotify_jump_land_end()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "AnimNotify_jump_land_end");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.AnimNotify_Debris_Small_IH
-// (BlueprintCallable, BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::AnimNotify_Debris_Small_IH()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "AnimNotify_Debris_Small_IH");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_jump_land_end", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -791,10 +687,20 @@ void Uplayer_combat_base_animbp_C::AnimNotify_Debris_Small_IH()
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3079EDFC4AA8D41DC837DBA14E5F40BF()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3079EDFC4AA8D41DC837DBA14E5F40BF", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3079EDFC4AA8D41DC837DBA14E5F40BF");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.AnimNotify_Debris_Small_IH
+// (BlueprintCallable, BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::AnimNotify_Debris_Small_IH()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Debris_Small_IH", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -807,10 +713,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::Pause_Montage(float Length_of_Pause)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Pause Montage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Pause Montage", FnName));
 
 	Params::player_combat_base_animbp_C_Pause_Montage Parms{};
 
@@ -825,10 +729,8 @@ void Uplayer_combat_base_animbp_C::Pause_Montage(float Length_of_Pause)
 
 void Uplayer_combat_base_animbp_C::AnimNotify_ProcessAttackBuffer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "AnimNotify_ProcessAttackBuffer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_ProcessAttackBuffer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -839,10 +741,8 @@ void Uplayer_combat_base_animbp_C::AnimNotify_ProcessAttackBuffer()
 
 void Uplayer_combat_base_animbp_C::AnimNotify_DecisionStop()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "AnimNotify_DecisionStop");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_DecisionStop", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -855,10 +755,8 @@ void Uplayer_combat_base_animbp_C::AnimNotify_DecisionStop()
 
 void Uplayer_combat_base_animbp_C::BlueprintUpdateAnimation(float DeltaTimeX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "BlueprintUpdateAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintUpdateAnimation", FnName));
 
 	Params::player_combat_base_animbp_C_BlueprintUpdateAnimation Parms{};
 
@@ -873,10 +771,8 @@ void Uplayer_combat_base_animbp_C::BlueprintUpdateAnimation(float DeltaTimeX)
 
 void Uplayer_combat_base_animbp_C::AnimNotify_SelectRandomIdleIndex()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "AnimNotify_SelectRandomIdleIndex");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_SelectRandomIdleIndex", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -889,10 +785,8 @@ void Uplayer_combat_base_animbp_C::AnimNotify_SelectRandomIdleIndex()
 
 void Uplayer_combat_base_animbp_C::EnableAiming(const struct Fplayer_aim_request& AimRequest_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EnableAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableAiming", FnName));
 
 	Params::player_combat_base_animbp_C_EnableAiming Parms{};
 
@@ -907,10 +801,8 @@ void Uplayer_combat_base_animbp_C::EnableAiming(const struct Fplayer_aim_request
 
 void Uplayer_combat_base_animbp_C::DisableAiming()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "DisableAiming");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableAiming", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -923,10 +815,8 @@ void Uplayer_combat_base_animbp_C::DisableAiming()
 
 void Uplayer_combat_base_animbp_C::UpdateAimOffsetTarget(const struct FVector& Target)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "UpdateAimOffsetTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateAimOffsetTarget", FnName));
 
 	Params::player_combat_base_animbp_C_UpdateAimOffsetTarget Parms{};
 
@@ -943,10 +833,8 @@ void Uplayer_combat_base_animbp_C::UpdateAimOffsetTarget(const struct FVector& T
 
 void Uplayer_combat_base_animbp_C::SetWeaponOnBack(bool OnBack)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "SetWeaponOnBack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWeaponOnBack", FnName));
 
 	Params::player_combat_base_animbp_C_SetWeaponOnBack Parms{};
 
@@ -961,10 +849,8 @@ void Uplayer_combat_base_animbp_C::SetWeaponOnBack(bool OnBack)
 
 void Uplayer_combat_base_animbp_C::EndLocoToIdleAnim()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EndLocoToIdleAnim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndLocoToIdleAnim", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -975,10 +861,8 @@ void Uplayer_combat_base_animbp_C::EndLocoToIdleAnim()
 
 void Uplayer_combat_base_animbp_C::StartLocoToIdleAnim()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "StartLocoToIdleAnim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartLocoToIdleAnim", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -989,10 +873,8 @@ void Uplayer_combat_base_animbp_C::StartLocoToIdleAnim()
 
 void Uplayer_combat_base_animbp_C::UpdateLocoToIdle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "UpdateLocoToIdle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateLocoToIdle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1003,10 +885,8 @@ void Uplayer_combat_base_animbp_C::UpdateLocoToIdle()
 
 void Uplayer_combat_base_animbp_C::UpdateStrafeGraph()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "UpdateStrafeGraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateStrafeGraph", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1017,10 +897,8 @@ void Uplayer_combat_base_animbp_C::UpdateStrafeGraph()
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_47271C154D18A790454001A9AA043E5C()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_47271C154D18A790454001A9AA043E5C");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_47271C154D18A790454001A9AA043E5C", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1031,10 +909,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_7C9DC2A5424809C237EB6D8FAE04CDCE()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_7C9DC2A5424809C237EB6D8FAE04CDCE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_7C9DC2A5424809C237EB6D8FAE04CDCE", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1045,10 +921,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_7C6585BA4928F24F844583AFDD4EEFFB()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_7C6585BA4928F24F844583AFDD4EEFFB");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_7C6585BA4928F24F844583AFDD4EEFFB", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1059,10 +933,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_F2330B734B36A7E33B54FBBD70085542()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_F2330B734B36A7E33B54FBBD70085542");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_F2330B734B36A7E33B54FBBD70085542", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1073,10 +945,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4DD351B04A4F2391FFAB98ACB31BF659()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4DD351B04A4F2391FFAB98ACB31BF659");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4DD351B04A4F2391FFAB98ACB31BF659", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1087,10 +957,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_F32D24DF445737AFCFA3088299454E1C()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_F32D24DF445737AFCFA3088299454E1C");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_F32D24DF445737AFCFA3088299454E1C", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1101,10 +969,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_A40EBC4346F63A448F89DFA99459EAAC()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_A40EBC4346F63A448F89DFA99459EAAC");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_A40EBC4346F63A448F89DFA99459EAAC", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1115,10 +981,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_39D504DE40524C49B6738B852D5A438A()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_39D504DE40524C49B6738B852D5A438A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_39D504DE40524C49B6738B852D5A438A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1129,10 +993,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TwoWayBlend_43EB61BD4CA02247ECA498A6F1C71BC6()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TwoWayBlend_43EB61BD4CA02247ECA498A6F1C71BC6");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TwoWayBlend_43EB61BD4CA02247ECA498A6F1C71BC6", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1143,10 +1005,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_ModifyBone_8B7F361D4699EEDAAE90E7A2B2DE3356()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_ModifyBone_8B7F361D4699EEDAAE90E7A2B2DE3356");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_ModifyBone_8B7F361D4699EEDAAE90E7A2B2DE3356", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1157,10 +1017,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_ModifyBone_6BA966074104694EA716E6991303811D()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_ModifyBone_6BA966074104694EA716E6991303811D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_ModifyBone_6BA966074104694EA716E6991303811D", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1171,10 +1029,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_ModifyBone_6416B93A41E07B4D128402B2C1FA691D()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_ModifyBone_6416B93A41E07B4D128402B2C1FA691D");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_ModifyBone_6416B93A41E07B4D128402B2C1FA691D", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1185,10 +1041,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_SequencePlayer_6EAA77DB4056DCC8520347AF3A412D48()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_SequencePlayer_6EAA77DB4056DCC8520347AF3A412D48");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_SequencePlayer_6EAA77DB4056DCC8520347AF3A412D48", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1199,10 +1053,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_SequencePlayer_2820A1294A043EE57DC44597F83EE30A()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_SequencePlayer_2820A1294A043EE57DC44597F83EE30A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_SequencePlayer_2820A1294A043EE57DC44597F83EE30A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1213,10 +1065,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_SequencePlayer_BBE035D14A2D177876F7FB90B809ABF1()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_SequencePlayer_BBE035D14A2D177876F7FB90B809ABF1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_SequencePlayer_BBE035D14A2D177876F7FB90B809ABF1", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1227,10 +1077,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_59390AA84968FF65790154AC14DDBD4E()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_59390AA84968FF65790154AC14DDBD4E");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_59390AA84968FF65790154AC14DDBD4E", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1241,10 +1089,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_95DA18974DBD553482E818936EFF82AD()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_95DA18974DBD553482E818936EFF82AD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_95DA18974DBD553482E818936EFF82AD", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1255,10 +1101,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_9CC8FFD94D9FEDB9C77AA7A554079CCF()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_9CC8FFD94D9FEDB9C77AA7A554079CCF");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_9CC8FFD94D9FEDB9C77AA7A554079CCF", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1269,10 +1113,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_0E8B5ED7482E28F5053A539A32E39B5C()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_0E8B5ED7482E28F5053A539A32E39B5C");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_0E8B5ED7482E28F5053A539A32E39B5C", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1283,248 +1125,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_88D143BC4D593C263A58499AFC555D37()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_88D143BC4D593C263A58499AFC555D37");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_39A38E2D4D201AA87A9DE3AB23E577A5
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_39A38E2D4D201AA87A9DE3AB23E577A5()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_39A38E2D4D201AA87A9DE3AB23E577A5");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3B6AB3E54896A9068A686F870BF526C5
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3B6AB3E54896A9068A686F870BF526C5()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3B6AB3E54896A9068A686F870BF526C5");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_52C468F148A516A7C9E56580DA3A663F
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_52C468F148A516A7C9E56580DA3A663F()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_52C468F148A516A7C9E56580DA3A663F");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4AFA079A453F0A760DEBBDB81157B255
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4AFA079A453F0A760DEBBDB81157B255()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4AFA079A453F0A760DEBBDB81157B255");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_94C9776442EFCF93DD30538392F328E7
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_94C9776442EFCF93DD30538392F328E7()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_94C9776442EFCF93DD30538392F328E7");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D5EE57446804E509821709C6B4C0668
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D5EE57446804E509821709C6B4C0668()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D5EE57446804E509821709C6B4C0668");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1207A2AD420093930D183DA0B3C15BCF
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1207A2AD420093930D183DA0B3C15BCF()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1207A2AD420093930D183DA0B3C15BCF");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_EBF184964A87230F788AD3A14C2E72B0
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_EBF184964A87230F788AD3A14C2E72B0()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_EBF184964A87230F788AD3A14C2E72B0");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D54BED24C13A3D88391C99603204D50
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D54BED24C13A3D88391C99603204D50()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D54BED24C13A3D88391C99603204D50");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_562B38AF4FB23DF753F57C923272BF87
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_562B38AF4FB23DF753F57C923272BF87()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_562B38AF4FB23DF753F57C923272BF87");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_0B49C1AB465CBF7D815B73AC9AB9730D
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_0B49C1AB465CBF7D815B73AC9AB9730D()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_0B49C1AB465CBF7D815B73AC9AB9730D");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_6633444C4BE46A0394C78E96BF2A386F
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_6633444C4BE46A0394C78E96BF2A386F()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_6633444C4BE46A0394C78E96BF2A386F");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_A63BAB694C29C17FE2F8D9A20B0F16FD
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_A63BAB694C29C17FE2F8D9A20B0F16FD()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_A63BAB694C29C17FE2F8D9A20B0F16FD");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_79BCADC846A1CEEF76B1798FDE00A7E8
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_79BCADC846A1CEEF76B1798FDE00A7E8()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_79BCADC846A1CEEF76B1798FDE00A7E8");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_BC5EA1A44483FBA144C43CB1B5925028
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_BC5EA1A44483FBA144C43CB1B5925028()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_BC5EA1A44483FBA144C43CB1B5925028");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3C07E0CF41ED43A4E03C20AD305306EB
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3C07E0CF41ED43A4E03C20AD305306EB()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3C07E0CF41ED43A4E03C20AD305306EB");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D8CFA7AD41E6D96D46BDF8A014BAF64A
-// (BlueprintEvent)
-
-void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D8CFA7AD41E6D96D46BDF8A014BAF64A()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D8CFA7AD41E6D96D46BDF8A014BAF64A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_88D143BC4D593C263A58499AFC555D37", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1535,10 +1137,212 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4AB115E1429C5719F9CA10B2335D1358()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4AB115E1429C5719F9CA10B2335D1358", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4AB115E1429C5719F9CA10B2335D1358");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_39A38E2D4D201AA87A9DE3AB23E577A5
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_39A38E2D4D201AA87A9DE3AB23E577A5()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_39A38E2D4D201AA87A9DE3AB23E577A5", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_94C9776442EFCF93DD30538392F328E7
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_94C9776442EFCF93DD30538392F328E7()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_94C9776442EFCF93DD30538392F328E7", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3B6AB3E54896A9068A686F870BF526C5
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3B6AB3E54896A9068A686F870BF526C5()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3B6AB3E54896A9068A686F870BF526C5", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_52C468F148A516A7C9E56580DA3A663F
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_52C468F148A516A7C9E56580DA3A663F()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_52C468F148A516A7C9E56580DA3A663F", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4AFA079A453F0A760DEBBDB81157B255
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4AFA079A453F0A760DEBBDB81157B255()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_4AFA079A453F0A760DEBBDB81157B255", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D5EE57446804E509821709C6B4C0668
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D5EE57446804E509821709C6B4C0668()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D5EE57446804E509821709C6B4C0668", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1207A2AD420093930D183DA0B3C15BCF
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1207A2AD420093930D183DA0B3C15BCF()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_1207A2AD420093930D183DA0B3C15BCF", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_EBF184964A87230F788AD3A14C2E72B0
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_EBF184964A87230F788AD3A14C2E72B0()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_EBF184964A87230F788AD3A14C2E72B0", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D54BED24C13A3D88391C99603204D50
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D54BED24C13A3D88391C99603204D50()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_8D54BED24C13A3D88391C99603204D50", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_562B38AF4FB23DF753F57C923272BF87
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_562B38AF4FB23DF753F57C923272BF87()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_562B38AF4FB23DF753F57C923272BF87", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_0B49C1AB465CBF7D815B73AC9AB9730D
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_0B49C1AB465CBF7D815B73AC9AB9730D()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_0B49C1AB465CBF7D815B73AC9AB9730D", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_A63BAB694C29C17FE2F8D9A20B0F16FD
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_A63BAB694C29C17FE2F8D9A20B0F16FD()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_A63BAB694C29C17FE2F8D9A20B0F16FD", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_6633444C4BE46A0394C78E96BF2A386F
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_6633444C4BE46A0394C78E96BF2A386F()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_6633444C4BE46A0394C78E96BF2A386F", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_79BCADC846A1CEEF76B1798FDE00A7E8
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_79BCADC846A1CEEF76B1798FDE00A7E8()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_79BCADC846A1CEEF76B1798FDE00A7E8", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_BC5EA1A44483FBA144C43CB1B5925028
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_BC5EA1A44483FBA144C43CB1B5925028()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_BC5EA1A44483FBA144C43CB1B5925028", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3C07E0CF41ED43A4E03C20AD305306EB
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3C07E0CF41ED43A4E03C20AD305306EB()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_3C07E0CF41ED43A4E03C20AD305306EB", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function player_combat_base_animbp.player_combat_base_animbp_C.EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D8CFA7AD41E6D96D46BDF8A014BAF64A
+// (BlueprintEvent)
+
+void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D8CFA7AD41E6D96D46BDF8A014BAF64A()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_player_combat_base_animbp_AnimGraphNode_TransitionResult_D8CFA7AD41E6D96D46BDF8A014BAF64A", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1549,10 +1353,8 @@ void Uplayer_combat_base_animbp_C::EvaluateGraphExposedInputs_ExecuteUbergraph_p
 
 void Uplayer_combat_base_animbp_C::Evaluate_Weapon_Type()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Evaluate Weapon Type");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate Weapon Type", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1563,10 +1365,8 @@ void Uplayer_combat_base_animbp_C::Evaluate_Weapon_Type()
 
 void Uplayer_combat_base_animbp_C::UpdateWeaponAttachment()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "UpdateWeaponAttachment");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWeaponAttachment", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1579,10 +1379,8 @@ void Uplayer_combat_base_animbp_C::UpdateWeaponAttachment()
 
 void Uplayer_combat_base_animbp_C::Debris(class FName Socket)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Debris");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Debris", FnName));
 
 	Params::player_combat_base_animbp_C_Debris Parms{};
 
@@ -1599,10 +1397,8 @@ void Uplayer_combat_base_animbp_C::Debris(class FName Socket)
 
 void Uplayer_combat_base_animbp_C::Can_Play_Additive_Animation(bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Can Play Additive Animation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Can Play Additive Animation", FnName));
 
 	Params::player_combat_base_animbp_C_Can_Play_Additive_Animation Parms{};
 
@@ -1618,10 +1414,8 @@ void Uplayer_combat_base_animbp_C::Can_Play_Additive_Animation(bool* Result)
 
 void Uplayer_combat_base_animbp_C::UpdateIKToggle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "UpdateIKToggle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateIKToggle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1632,10 +1426,8 @@ void Uplayer_combat_base_animbp_C::UpdateIKToggle()
 
 void Uplayer_combat_base_animbp_C::DrawDebugLoco()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "DrawDebugLoco");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawDebugLoco", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1650,10 +1442,8 @@ void Uplayer_combat_base_animbp_C::DrawDebugLoco()
 
 void Uplayer_combat_base_animbp_C::Calculate_Loco_to_Idle_Animation_Position(class UAnimSequenceBase* Animation, float Animation_Position_In, float* Animation_Position_Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Calculate Loco to Idle Animation Position");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Calculate Loco to Idle Animation Position", FnName));
 
 	Params::player_combat_base_animbp_C_Calculate_Loco_to_Idle_Animation_Position Parms{};
 
@@ -1668,14 +1458,12 @@ void Uplayer_combat_base_animbp_C::Calculate_Loco_to_Idle_Animation_Position(cla
 
 
 // Function player_combat_base_animbp.player_combat_base_animbp_C.UpdateLookAt
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uplayer_combat_base_animbp_C::UpdateLookAt()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "UpdateLookAt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateLookAt", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1689,10 +1477,8 @@ void Uplayer_combat_base_animbp_C::UpdateLookAt()
 
 void Uplayer_combat_base_animbp_C::CheckTutorialParameters(bool* TutorialGameplay, bool* TutorialCinematic)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "CheckTutorialParameters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckTutorialParameters", FnName));
 
 	Params::player_combat_base_animbp_C_CheckTutorialParameters Parms{};
 
@@ -1709,18 +1495,16 @@ void Uplayer_combat_base_animbp_C::CheckTutorialParameters(bool* TutorialGamepla
 // Function player_combat_base_animbp.player_combat_base_animbp_C.DebugStrafe
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void Uplayer_combat_base_animbp_C::DebugStrafe(bool enable)
+void Uplayer_combat_base_animbp_C::DebugStrafe(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "DebugStrafe");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugStrafe", FnName));
 
 	Params::player_combat_base_animbp_C_DebugStrafe Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -1730,15 +1514,13 @@ void Uplayer_combat_base_animbp_C::DebugStrafe(bool enable)
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // float                                   Angle                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<float>&                          TestAngles                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<float>&                          TestAngles                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // int32*                                  Array_Index                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uplayer_combat_base_animbp_C::GetIndexFromAngle(float Angle, TArray<float>& TestAngles, int32* Array_Index)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "GetIndexFromAngle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIndexFromAngle", FnName));
 
 	Params::player_combat_base_animbp_C_GetIndexFromAngle Parms{};
 
@@ -1755,16 +1537,14 @@ void Uplayer_combat_base_animbp_C::GetIndexFromAngle(float Angle, TArray<float>&
 
 
 // Function player_combat_base_animbp.player_combat_base_animbp_C.DrawDebugStrafeCircle
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // float                                   Radius                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uplayer_combat_base_animbp_C::DrawDebugStrafeCircle(float Radius)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "DrawDebugStrafeCircle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DrawDebugStrafeCircle", FnName));
 
 	Params::player_combat_base_animbp_C_DrawDebugStrafeCircle Parms{};
 
@@ -1775,16 +1555,14 @@ void Uplayer_combat_base_animbp_C::DrawDebugStrafeCircle(float Radius)
 
 
 // Function player_combat_base_animbp.player_combat_base_animbp_C.GetAtmosphereSpawner
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class Aatmosphere_spawner_bp_C**        Atmosphere_Spawner                                     (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uplayer_combat_base_animbp_C::GetAtmosphereSpawner(class Aatmosphere_spawner_bp_C** Atmosphere_Spawner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "GetAtmosphereSpawner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAtmosphereSpawner", FnName));
 
 	Params::player_combat_base_animbp_C_GetAtmosphereSpawner Parms{};
 
@@ -1808,10 +1586,8 @@ void Uplayer_combat_base_animbp_C::GetAtmosphereSpawner(class Aatmosphere_spawne
 
 void Uplayer_combat_base_animbp_C::CalculateAimOffset(const struct FVector& AimTarget, class AArchonCharacter* Character, float CurrentPitch, float CurrentYaw, float Smoothing, float* Pitch, float* Yaw)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "CalculateAimOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateAimOffset", FnName));
 
 	Params::player_combat_base_animbp_C_CalculateAimOffset Parms{};
 
@@ -1839,10 +1615,8 @@ void Uplayer_combat_base_animbp_C::CalculateAimOffset(const struct FVector& AimT
 
 float Uplayer_combat_base_animbp_C::CalculateTurnRate(const struct FRotator& PreviousRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "CalculateTurnRate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateTurnRate", FnName));
 
 	Params::player_combat_base_animbp_C_CalculateTurnRate Parms{};
 
@@ -1859,10 +1633,8 @@ float Uplayer_combat_base_animbp_C::CalculateTurnRate(const struct FRotator& Pre
 
 void Uplayer_combat_base_animbp_C::Cache_MontageBlend()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Cache MontageBlend");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cache MontageBlend", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1873,10 +1645,8 @@ void Uplayer_combat_base_animbp_C::Cache_MontageBlend()
 
 void Uplayer_combat_base_animbp_C::Cache_Mask_Out_Upper_Body()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Cache Mask Out Upper Body");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cache Mask Out Upper Body", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1887,10 +1657,8 @@ void Uplayer_combat_base_animbp_C::Cache_Mask_Out_Upper_Body()
 
 void Uplayer_combat_base_animbp_C::Cache_Aim_Request_And_Offset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Cache Aim Request And Offset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cache Aim Request And Offset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1901,10 +1669,8 @@ void Uplayer_combat_base_animbp_C::Cache_Aim_Request_And_Offset()
 
 void Uplayer_combat_base_animbp_C::Cache_Frame_Functions()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Cache Frame Functions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cache Frame Functions", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1915,10 +1681,8 @@ void Uplayer_combat_base_animbp_C::Cache_Frame_Functions()
 
 void Uplayer_combat_base_animbp_C::Cache_Speed_Additive_Blend_Weight()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Cache Speed Additive Blend Weight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cache Speed Additive Blend Weight", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1929,10 +1693,8 @@ void Uplayer_combat_base_animbp_C::Cache_Speed_Additive_Blend_Weight()
 
 void Uplayer_combat_base_animbp_C::Cache_Slow_Charging_and_Moving()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Cache Slow Charging and Moving");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cache Slow Charging and Moving", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1943,10 +1705,8 @@ void Uplayer_combat_base_animbp_C::Cache_Slow_Charging_and_Moving()
 
 void Uplayer_combat_base_animbp_C::Cache_DP_IK_Alpha()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Cache DP IK Alpha");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cache DP IK Alpha", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1957,10 +1717,8 @@ void Uplayer_combat_base_animbp_C::Cache_DP_IK_Alpha()
 
 void Uplayer_combat_base_animbp_C::Cache_Hammer_Clip_Offset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "Cache Hammer Clip Offset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cache Hammer Clip Offset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1971,10 +1729,8 @@ void Uplayer_combat_base_animbp_C::Cache_Hammer_Clip_Offset()
 
 void Uplayer_combat_base_animbp_C::InitializeStateVariables()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "InitializeStateVariables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeStateVariables", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1990,10 +1746,8 @@ void Uplayer_combat_base_animbp_C::InitializeStateVariables()
 
 struct FVector Uplayer_combat_base_animbp_C::RetargetingForFemaleSkin(class FName ItemRoot_0, class FName AttachRoot, float RetargetRatio)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "RetargetingForFemaleSkin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RetargetingForFemaleSkin", FnName));
 
 	Params::player_combat_base_animbp_C_RetargetingForFemaleSkin Parms{};
 
@@ -2014,10 +1768,8 @@ struct FVector Uplayer_combat_base_animbp_C::RetargetingForFemaleSkin(class FNam
 
 void Uplayer_combat_base_animbp_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_combat_base_animbp_C", "AnimGraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
 
 	Params::player_combat_base_animbp_C_AnimGraph Parms{};
 

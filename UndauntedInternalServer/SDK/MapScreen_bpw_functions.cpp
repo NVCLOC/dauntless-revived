@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UMapScreen_bpw_C::ExecuteUbergraph_MapScreen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MapScreen_bpw_C", "ExecuteUbergraph_MapScreen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "MapScreen_bpw_C", "ExecuteUbergraph_MapScreen_bpw", FuncInfo);
 
 	Params::MapScreen_bpw_C_ExecuteUbergraph_MapScreen_bpw Parms{};
 
@@ -36,29 +34,13 @@ void UMapScreen_bpw_C::ExecuteUbergraph_MapScreen_bpw(int32 EntryPoint)
 }
 
 
-// Function MapScreen_bpw.MapScreen_bpw_C.OnScreenHideBeginEvent
-// (Event, Protected, BlueprintEvent)
-
-void UMapScreen_bpw_C::OnScreenHideBeginEvent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MapScreen_bpw_C", "OnScreenHideBeginEvent");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function MapScreen_bpw.MapScreen_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void UMapScreen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MapScreen_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +51,44 @@ void UMapScreen_bpw_C::Construct()
 
 void UMapScreen_bpw_C::OnHuntStart()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHuntStart", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("MapScreen_bpw_C", "OnHuntStart");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function MapScreen_bpw.MapScreen_bpw_C.OnMenuBack
+// (Event, Protected, BlueprintEvent)
+
+void UMapScreen_bpw_C::OnMenuBack()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMenuBack", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function MapScreen_bpw.MapScreen_bpw_C.OnScreenHideBeginEvent
+// (Event, Protected, BlueprintEvent)
+
+void UMapScreen_bpw_C::OnScreenHideBeginEvent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function MapScreen_bpw.MapScreen_bpw_C.OnStartHuntVisible
+// (Event, Protected, BlueprintEvent)
+
+void UMapScreen_bpw_C::OnStartHuntVisible()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStartHuntVisible", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,44 +101,14 @@ void UMapScreen_bpw_C::OnHuntStart()
 
 void UMapScreen_bpw_C::OnViewPortResizedEvent(const struct FIntPoint& Size)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MapScreen_bpw_C", "OnViewPortResizedEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewPortResizedEvent", FnName));
 
 	Params::MapScreen_bpw_C_OnViewPortResizedEvent Parms{};
 
 	Parms.Size = std::move(Size);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function MapScreen_bpw.MapScreen_bpw_C.OnStartHuntVisible
-// (Event, Protected, BlueprintEvent)
-
-void UMapScreen_bpw_C::OnStartHuntVisible()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MapScreen_bpw_C", "OnStartHuntVisible");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function MapScreen_bpw.MapScreen_bpw_C.OnMenuBack
-// (Event, Protected, BlueprintEvent)
-
-void UMapScreen_bpw_C::OnMenuBack()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MapScreen_bpw_C", "OnMenuBack");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

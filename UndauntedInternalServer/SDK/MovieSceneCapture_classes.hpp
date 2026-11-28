@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
+#include "ImageWriteQueue_structs.hpp"
 #include "MovieSceneCapture_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "CoreUObject_classes.hpp"
-#include "ImageWriteQueue_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -47,70 +47,6 @@ public:
 };
 DUMPER7_ASSERTS_UMovieSceneCaptureProtocolBase;
 
-// Class MovieSceneCapture.MovieSceneAudioCaptureProtocolBase
-// 0x0000 (0x0058 - 0x0058)
-class UMovieSceneAudioCaptureProtocolBase : public UMovieSceneCaptureProtocolBase
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("MovieSceneAudioCaptureProtocolBase")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"MovieSceneAudioCaptureProtocolBase")
-	}
-	static class UMovieSceneAudioCaptureProtocolBase* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMovieSceneAudioCaptureProtocolBase>();
-	}
-};
-DUMPER7_ASSERTS_UMovieSceneAudioCaptureProtocolBase;
-
-// Class MovieSceneCapture.NullAudioCaptureProtocol
-// 0x0000 (0x0058 - 0x0058)
-class UNullAudioCaptureProtocol final : public UMovieSceneAudioCaptureProtocolBase
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("NullAudioCaptureProtocol")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"NullAudioCaptureProtocol")
-	}
-	static class UNullAudioCaptureProtocol* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UNullAudioCaptureProtocol>();
-	}
-};
-DUMPER7_ASSERTS_UNullAudioCaptureProtocol;
-
-// Class MovieSceneCapture.MasterAudioSubmixCaptureProtocol
-// 0x0038 (0x0090 - 0x0058)
-class UMasterAudioSubmixCaptureProtocol final : public UMovieSceneAudioCaptureProtocolBase
-{
-public:
-	class FString                                 Filename;                                          // 0x0058(0x0010)(Edit, BlueprintVisible, ZeroConstructor, Config, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_68[0x28];                                      // 0x0068(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("MasterAudioSubmixCaptureProtocol")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"MasterAudioSubmixCaptureProtocol")
-	}
-	static class UMasterAudioSubmixCaptureProtocol* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMasterAudioSubmixCaptureProtocol>();
-	}
-};
-DUMPER7_ASSERTS_UMasterAudioSubmixCaptureProtocol;
-
 // Class MovieSceneCapture.MovieSceneImageCaptureProtocolBase
 // 0x0000 (0x0058 - 0x0058)
 class UMovieSceneImageCaptureProtocolBase : public UMovieSceneCaptureProtocolBase
@@ -130,39 +66,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UMovieSceneImageCaptureProtocolBase;
-
-// Class MovieSceneCapture.CompositionGraphCaptureProtocol
-// 0x0068 (0x00C0 - 0x0058)
-class UCompositionGraphCaptureProtocol final : public UMovieSceneImageCaptureProtocolBase
-{
-public:
-	struct FCompositionGraphCapturePasses         IncludeRenderPasses;                               // 0x0058(0x0010)(Edit, BlueprintVisible, Config, NativeAccessSpecifierPublic)
-	bool                                          bCaptureFramesInHDR;                               // 0x0068(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_69[0x3];                                       // 0x0069(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         HDRCompressionQuality;                             // 0x006C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	EHDRCaptureGamut                              CaptureGamut;                                      // 0x0070(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_71[0x7];                                       // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSoftObjectPath                        PostProcessingMaterial;                            // 0x0078(0x0018)(Edit, BlueprintVisible, ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bDisableScreenPercentage;                          // 0x0090(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_91[0x7];                                       // 0x0091(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UMaterialInterface*                     PostProcessingMaterialPtr;                         // 0x0098(0x0008)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_A0[0x20];                                      // 0x00A0(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("CompositionGraphCaptureProtocol")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"CompositionGraphCaptureProtocol")
-	}
-	static class UCompositionGraphCaptureProtocol* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UCompositionGraphCaptureProtocol>();
-	}
-};
-DUMPER7_ASSERTS_UCompositionGraphCaptureProtocol;
 
 // Class MovieSceneCapture.FrameGrabberProtocol
 // 0x0010 (0x0068 - 0x0058)
@@ -210,6 +113,70 @@ public:
 };
 DUMPER7_ASSERTS_UImageSequenceProtocol;
 
+// Class MovieSceneCapture.MovieSceneAudioCaptureProtocolBase
+// 0x0000 (0x0058 - 0x0058)
+class UMovieSceneAudioCaptureProtocolBase : public UMovieSceneCaptureProtocolBase
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("MovieSceneAudioCaptureProtocolBase")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"MovieSceneAudioCaptureProtocolBase")
+	}
+	static class UMovieSceneAudioCaptureProtocolBase* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UMovieSceneAudioCaptureProtocolBase>();
+	}
+};
+DUMPER7_ASSERTS_UMovieSceneAudioCaptureProtocolBase;
+
+// Class MovieSceneCapture.NullAudioCaptureProtocol
+// 0x0000 (0x0058 - 0x0058)
+class UNullAudioCaptureProtocol final : public UMovieSceneAudioCaptureProtocolBase
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("NullAudioCaptureProtocol")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"NullAudioCaptureProtocol")
+	}
+	static class UNullAudioCaptureProtocol* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UNullAudioCaptureProtocol>();
+	}
+};
+DUMPER7_ASSERTS_UNullAudioCaptureProtocol;
+
+// Class MovieSceneCapture.MasterAudioSubmixCaptureProtocol
+// 0x0038 (0x0090 - 0x0058)
+class UMasterAudioSubmixCaptureProtocol final : public UMovieSceneAudioCaptureProtocolBase
+{
+public:
+	class FString                                 FileName;                                          // 0x0058(0x0010)(Edit, BlueprintVisible, ZeroConstructor, Config, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_68[0x28];                                      // 0x0068(0x0028)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("MasterAudioSubmixCaptureProtocol")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"MasterAudioSubmixCaptureProtocol")
+	}
+	static class UMasterAudioSubmixCaptureProtocol* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UMasterAudioSubmixCaptureProtocol>();
+	}
+};
+DUMPER7_ASSERTS_UMasterAudioSubmixCaptureProtocol;
+
 // Class MovieSceneCapture.CompressedImageSequenceProtocol
 // 0x0008 (0x00E0 - 0x00D8)
 class UCompressedImageSequenceProtocol : public UImageSequenceProtocol
@@ -233,6 +200,59 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UCompressedImageSequenceProtocol;
+
+// Class MovieSceneCapture.ImageSequenceProtocol_JPG
+// 0x0000 (0x00E0 - 0x00E0)
+class UImageSequenceProtocol_JPG final : public UCompressedImageSequenceProtocol
+{
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("ImageSequenceProtocol_JPG")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"ImageSequenceProtocol_JPG")
+	}
+	static class UImageSequenceProtocol_JPG* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UImageSequenceProtocol_JPG>();
+	}
+};
+DUMPER7_ASSERTS_UImageSequenceProtocol_JPG;
+
+// Class MovieSceneCapture.CompositionGraphCaptureProtocol
+// 0x0068 (0x00C0 - 0x0058)
+class UCompositionGraphCaptureProtocol final : public UMovieSceneImageCaptureProtocolBase
+{
+public:
+	struct FCompositionGraphCapturePasses         IncludeRenderPasses;                               // 0x0058(0x0010)(Edit, BlueprintVisible, Config, NativeAccessSpecifierPublic)
+	bool                                          bCaptureFramesInHDR;                               // 0x0068(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_69[0x3];                                       // 0x0069(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         HDRCompressionQuality;                             // 0x006C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	EHDRCaptureGamut                              CaptureGamut;                                      // 0x0070(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_71[0x7];                                       // 0x0071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSoftObjectPath                        PostProcessingMaterial;                            // 0x0078(0x0018)(Edit, BlueprintVisible, ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	bool                                          bDisableScreenPercentage;                          // 0x0090(0x0001)(Edit, BlueprintVisible, ZeroConstructor, Config, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_91[0x7];                                       // 0x0091(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UMaterialInterface*                     PostProcessingMaterialPtr;                         // 0x0098(0x0008)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_A0[0x20];                                      // 0x00A0(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("CompositionGraphCaptureProtocol")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"CompositionGraphCaptureProtocol")
+	}
+	static class UCompositionGraphCaptureProtocol* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<UCompositionGraphCaptureProtocol>();
+	}
+};
+DUMPER7_ASSERTS_UCompositionGraphCaptureProtocol;
 
 // Class MovieSceneCapture.ImageSequenceProtocol_BMP
 // 0x0000 (0x00D8 - 0x00D8)
@@ -274,26 +294,6 @@ public:
 };
 DUMPER7_ASSERTS_UImageSequenceProtocol_PNG;
 
-// Class MovieSceneCapture.ImageSequenceProtocol_JPG
-// 0x0000 (0x00E0 - 0x00E0)
-class UImageSequenceProtocol_JPG final : public UCompressedImageSequenceProtocol
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("ImageSequenceProtocol_JPG")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"ImageSequenceProtocol_JPG")
-	}
-	static class UImageSequenceProtocol_JPG* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UImageSequenceProtocol_JPG>();
-	}
-};
-DUMPER7_ASSERTS_UImageSequenceProtocol_JPG;
-
 // Class MovieSceneCapture.ImageSequenceProtocol_EXR
 // 0x0010 (0x00E8 - 0x00D8)
 class UImageSequenceProtocol_EXR final : public UImageSequenceProtocol
@@ -320,9 +320,12 @@ public:
 DUMPER7_ASSERTS_UImageSequenceProtocol_EXR;
 
 // Class MovieSceneCapture.MovieSceneCaptureInterface
-// 0x0000 (0x0000 - 0x0000)
-class IMovieSceneCaptureInterface final
+// 0x0008 (0x0008 - 0x0000)
+class IMovieSceneCaptureInterface
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	static class UClass* StaticClass()
 	{
@@ -350,10 +353,10 @@ DUMPER7_ASSERTS_IMovieSceneCaptureInterface;
 
 // Class MovieSceneCapture.MovieSceneCapture
 // 0x01F8 (0x0220 - 0x0028)
-class UMovieSceneCapture : public UObject
+class UMovieSceneCapture : public UObject, public IMovieSceneCaptureInterface
 {
 public:
-	uint8                                         Pad_28[0x10];                                      // 0x0028(0x0010)(Fixing Size After Last Property [ Dumper-7 ])
+	uint8                                         Pad_30[0x8];                                       // 0x0030(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FSoftClassPath                         ImageCaptureProtocolType;                          // 0x0038(0x0018)(Edit, ZeroConstructor, Config, NoClear, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FSoftClassPath                         AudioCaptureProtocolType;                          // 0x0050(0x0018)(Edit, ZeroConstructor, Config, NoClear, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class UMovieSceneImageCaptureProtocolBase*    ImageCaptureProtocol;                              // 0x0068(0x0008)(Edit, ExportObject, ZeroConstructor, Transient, EditConst, InstancedReference, IsPlainOldData, NoDestructor, PersistentInstance, HasGetValueTypeHash, NativeAccessSpecifierPublic)

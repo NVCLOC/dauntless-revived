@@ -63,45 +63,24 @@ enum class EInputDevices : uint16
 };
 
 // Enum InteractiveToolsFramework.ETransformGizmoSubElements
-// NumValues: 0x001A
-enum class ETransformGizmoSubElements : uint32
+// NumValues: 0x000F
+enum class ETransformGizmoSubElements : uint16
 {
 	None                                     = 0,
-	TranslateAxisX                           = 2,
-	TranslateAxisY                           = 4,
-	TranslateAxisZ                           = 8,
-	TranslateAllAxes                         = 14,
-	TranslatePlaneXY                         = 16,
-	TranslatePlaneXZ                         = 32,
-	TranslatePlaneYZ                         = 64,
-	TranslateAllPlanes                       = 112,
-	RotateAxisX                              = 128,
-	RotateAxisY                              = 256,
-	RotateAxisZ                              = 512,
-	RotateAllAxes                            = 896,
-	ScaleAxisX                               = 1024,
-	ScaleAxisY                               = 2048,
-	ScaleAxisZ                               = 4096,
-	ScaleAllAxes                             = 7168,
-	ScalePlaneYZ                             = 8192,
-	ScalePlaneXZ                             = 16384,
-	ScalePlaneXY                             = 32768,
-	ScaleAllPlanes                           = 57344,
-	ScaleUniform                             = 65536,
-	StandardTranslateRotate                  = 1022,
-	TranslateRotateUniformScale              = 66558,
-	FullTranslateRotateScale                 = 131070,
-	ETransformGizmoSubElements_MAX           = 131071,
-};
-
-// Enum InteractiveToolsFramework.EToolChangeTrackingMode
-// NumValues: 0x0004
-enum class EToolChangeTrackingMode : uint8
-{
-	NoChangeTracking                         = 1,
-	UndoToExit                               = 2,
-	FullUndoRedo                             = 3,
-	EToolChangeTrackingMode_MAX              = 4,
+	TranslateAxisX                           = 1,
+	TranslateAxisY                           = 2,
+	TranslateAxisZ                           = 4,
+	TranslateAllAxes                         = 7,
+	TranslatePlaneXY                         = 8,
+	TranslatePlaneXZ                         = 16,
+	TranslatePlaneYZ                         = 32,
+	TranslateAllPlanes                       = 56,
+	RotateAxisX                              = 64,
+	RotateAxisY                              = 128,
+	RotateAxisZ                              = 256,
+	RotateAllAxes                            = 448,
+	StanedardTranslateRotate                 = 511,
+	ETransformGizmoSubElements_MAX           = 512,
 };
 
 // Enum InteractiveToolsFramework.EToolSide
@@ -139,7 +118,7 @@ enum class EToolMessageLevel : uint8
 
 // Enum InteractiveToolsFramework.EToolContextCoordinateSystem
 // NumValues: 0x0003
-enum class EToolContextCoordinateSystem : uint32
+enum class EToolContextCoordinateSystem : uint8
 {
 	World                                    = 0,
 	Local                                    = 1,
@@ -155,15 +134,14 @@ enum class EStandardToolContextMaterials : uint8
 };
 
 // Enum InteractiveToolsFramework.ESceneSnapQueryTargetType
-// NumValues: 0x0006
+// NumValues: 0x0005
 enum class ESceneSnapQueryTargetType : uint8
 {
 	None                                     = 0,
 	MeshVertex                               = 1,
 	MeshEdge                                 = 2,
-	Grid                                     = 4,
-	All                                      = 7,
-	ESceneSnapQueryTargetType_MAX            = 8,
+	All                                      = 3,
+	ESceneSnapQueryTargetType_MAX            = 4,
 };
 
 // Enum InteractiveToolsFramework.ESceneSnapQueryType
@@ -173,15 +151,6 @@ enum class ESceneSnapQueryType : uint8
 	Position                                 = 1,
 	ESceneSnapQueryType_MAX                  = 2,
 };
-
-// ScriptStruct InteractiveToolsFramework.BrushStampData
-// 0x00B8 (0x00B8 - 0x0000)
-struct alignas(0x04) FBrushStampData final
-{
-public:
-	uint8                                         Pad_0[0xB8];                                       // 0x0000(0x00B8)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FBrushStampData;
 
 // ScriptStruct InteractiveToolsFramework.BehaviorInfo
 // 0x0020 (0x0020 - 0x0000)

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UDamageText_C::ExecuteUbergraph_DamageText(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("DamageText_C", "ExecuteUbergraph_DamageText");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "DamageText_C", "ExecuteUbergraph_DamageText", FuncInfo);
 
 	Params::DamageText_C_ExecuteUbergraph_DamageText Parms{};
 
@@ -41,10 +39,8 @@ void UDamageText_C::ExecuteUbergraph_DamageText(int32 EntryPoint)
 
 void UDamageText_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("DamageText_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

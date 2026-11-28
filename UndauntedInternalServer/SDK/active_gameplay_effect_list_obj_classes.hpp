@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 class Uactive_gameplay_effect_list_obj_C final : public UObject
 {
 public:
-	TArray<struct FActiveGameplayEffectHandle>    GameplayEffectHandles;                             // 0x0028(0x0010)(Edit, BlueprintVisible, ExposeOnSpawn, HasGetValueTypeHash)
+	TArray<struct FActiveGameplayEffectHandle>    GameplayEffectHandles;                             // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, ExposeOnSpawn)
 
 public:
 	static class UClass* StaticClass()

@@ -23,14 +23,30 @@ SDK_NAMESPACE_START
 
 void Ulockoncam_input_bpc_C::ExecuteUbergraph_lockoncam_input_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lockoncam_input_bpc_C", "ExecuteUbergraph_lockoncam_input_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "lockoncam_input_bpc_C", "ExecuteUbergraph_lockoncam_input_bpc", FuncInfo);
 
 	Params::lockoncam_input_bpc_C_ExecuteUbergraph_lockoncam_input_bpc Parms{};
 
 	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function lockoncam_input_bpc.lockoncam_input_bpc_C.HandleResetCameraPressed
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const struct FKey&                      Key                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+
+void Ulockoncam_input_bpc_C::HandleResetCameraPressed(const struct FKey& Key)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleResetCameraPressed", FnName));
+
+	Params::lockoncam_input_bpc_C_HandleResetCameraPressed Parms{};
+
+	Parms.Key = std::move(Key);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -43,10 +59,8 @@ void Ulockoncam_input_bpc_C::ExecuteUbergraph_lockoncam_input_bpc(int32 EntryPoi
 
 void Ulockoncam_input_bpc_C::HandleToggleSheathePressed(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lockoncam_input_bpc_C", "HandleToggleSheathePressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleToggleSheathePressed", FnName));
 
 	Params::lockoncam_input_bpc_C_HandleToggleSheathePressed Parms{};
 
@@ -55,26 +69,6 @@ void Ulockoncam_input_bpc_C::HandleToggleSheathePressed(struct FKey& Key)
 	UObject::ProcessEvent(Func, &Parms);
 
 	Key = std::move(Parms.Key);
-}
-
-
-// Function lockoncam_input_bpc.lockoncam_input_bpc_C.HandleResetCameraPressed
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const struct FKey&                      Key                                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-
-void Ulockoncam_input_bpc_C::HandleResetCameraPressed(const struct FKey& Key)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("lockoncam_input_bpc_C", "HandleResetCameraPressed");
-
-	Params::lockoncam_input_bpc_C_HandleResetCameraPressed Parms{};
-
-	Parms.Key = std::move(Key);
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 

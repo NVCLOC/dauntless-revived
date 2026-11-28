@@ -10,32 +10,32 @@
 
 #include "Basic.hpp"
 
-#include "Struct_ElementToParticleSystem_structs.hpp"
-#include "reticle_type_structs.hpp"
-#include "ui_combo_attack_info_structs.hpp"
 #include "ui_comboArray_structs.hpp"
-#include "ui_combo_attacktype_structs.hpp"
 #include "ui_weapon_attack_info_structs.hpp"
-#include "Archon_structs.hpp"
+#include "LocalizationFramework_structs.hpp"
+#include "ui_combo_attacktype_structs.hpp"
+#include "ui_combo_attack_info_structs.hpp"
+#include "reticle_type_structs.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_structs.hpp"
 #include "GameplayTags_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "LocalizationFramework_structs.hpp"
-#include "Struct_ElementToVector_structs.hpp"
 #include "loco_animset_str_structs.hpp"
 #include "actions_animset_str_structs.hpp"
-#include "GameplayAbilities_structs.hpp"
 #include "Struct_TagToSpecialEffects_structs.hpp"
+#include "GameplayAbilities_structs.hpp"
+#include "Struct_ElementToParticleSystem_structs.hpp"
+#include "vfx_state_id_struct_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "Struct_TagToHitEffects_structs.hpp"
-#include "vfx_state_id_struct_structs.hpp"
+#include "Struct_ElementToVector_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function BP_BaseArchonWeapon.BP_BaseArchonWeapon_C.ExecuteUbergraph_BP_BaseArchonWeapon
-// 0x1C10 (0x1C10 - 0x0000)
+// 0x1BD0 (0x1BD0 - 0x0000)
 struct BP_BaseArchonWeapon_C_ExecuteUbergraph_BP_BaseArchonWeapon final
 {
 public:
@@ -197,7 +197,7 @@ public:
 	bool                                          CallFunc_IsValid_ReturnValue_4;                    // 0x07A4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValid_ReturnValue_5;                    // 0x07A5(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_7A6[0x2];                                      // 0x07A6(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x07A8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x07A8(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsValid_ReturnValue_6;                    // 0x07B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValidClass_ReturnValue;                 // 0x07B9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_7BA[0x2];                                      // 0x07BA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
@@ -211,7 +211,7 @@ public:
 	bool                                          CallFunc_BooleanOR_ReturnValue;                    // 0x07ED(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x07EE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_7EF[0x1];                                      // 0x07EF(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x07F0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x07F0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	int32                                         Temp_int_Array_Index_Variable_6;                   // 0x0800(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_804[0x4];                                      // 0x0804(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGameplayTagContainer                  CallFunc_MakeGameplayTagContainerFromArray_ReturnValue; // 0x0808(0x0020)()
@@ -282,164 +282,164 @@ public:
 	class UArchonInventoryItem_Weapon*            CallFunc_GetWeapon_ReturnValue;                    // 0x0A38(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue_13;                   // 0x0A40(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_A41[0x7];                                      // 0x0A41(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FEquippedWeaponPartData>        CallFunc_GetEquippedItemParts_ReturnValue;         // 0x0A48(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
-	struct FPlayFabWeaponPartCatalogTableData     K2Node_CustomEvent_WeaponPartData;                 // 0x0A58(0x05D8)()
-	class FString                                 K2Node_CustomEvent_WeaponPartID;                   // 0x1030(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x1040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValidSoftClassReference_ReturnValue;    // 0x1044(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1045[0x3];                                     // 0x1045(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Conv_SoftClassReferenceToString_ReturnValue; // 0x1048(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x1058(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class UClass*                                 CallFunc_LoadAssetClassSynchronously_ReturnValue;  // 0x1068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UClass*                                 K2Node_ClassDynamicCast_AsActor_Component;         // 0x1070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_ClassDynamicCast_bSuccess;                  // 0x1078(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsServer_ReturnValue;                     // 0x1079(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_107A[0x6];                                     // 0x107A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class UActorComponent*                        CallFunc_SpawnChildComponentOnActor_ReturnValue;   // 0x1080(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class Uweapon_part_base_bpc_C*                K2Node_DynamicCast_AsWeapon_Part_Base_Bpc;         // 0x1088(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_8;                     // 0x1090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1091[0x7];                                     // 0x1091(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_GetClassDisplayName_ReturnValue;          // 0x1098(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x10A8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_2;              // 0x10B8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_3;              // 0x10C8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_4;              // 0x10D8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_5;              // 0x10E8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class UActorComponent*                        CallFunc_GetComponentByClass_ReturnValue_1;        // 0x10F8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_14;                   // 0x1100(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1101[0x3];                                     // 0x1101(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Array_Add_ReturnValue_1;                  // 0x1104(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Array_Index_Variable_9;                   // 0x1108(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_110C[0x4];                                     // 0x110C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class Uweapon_part_base_bpc_C*                CallFunc_Array_Get_Item_3;                         // 0x1110(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class Uweapon_part_base_bpc_C*                CallFunc_Array_Get_Item_4;                         // 0x1118(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class Udp_base_part_bpc_C*                    K2Node_DynamicCast_AsDp_Base_Part_Bpc;             // 0x1120(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_9;                     // 0x1128(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1129[0x7];                                     // 0x1129(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x1130(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_6;              // 0x1140(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_3;               // 0x1150(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_2;                // 0x1154(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1155[0x3];                                     // 0x1155(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 CallFunc_GetOwner_ReturnValue_3;                   // 0x1158(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 CallFunc_GetOwner_ReturnValue_4;                   // 0x1160(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_15;                   // 0x1168(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1169[0x7];                                     // 0x1169(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TScriptInterface<class Iplayer_interface_C>   K2Node_DynamicCast_AsPlayer_Interface;             // 0x1170(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          K2Node_DynamicCast_bSuccess_10;                    // 0x1180(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue_16;                   // 0x1181(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1182[0x6];                                     // 0x1182(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class Uvfx_bpc_C*                             CallFunc_GetComponentByClass_ReturnValue_2;        // 0x1188(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class Uplayer_eventdispatcher_bpc_C*          CallFunc_GetComponentByClass_ReturnValue_3;        // 0x1190(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 CallFunc_GetOwner_ReturnValue_5;                   // 0x1198(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_17;                   // 0x11A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_11A1[0x7];                                     // 0x11A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class AArchonCharacter*                       K2Node_DynamicCast_AsArchon_Character_1;           // 0x11A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_11;                    // 0x11B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue_18;                   // 0x11B1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_11B2[0x6];                                     // 0x11B2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TScriptInterface<class Ibpi_damageevent_modifier_C> CallFunc_RegisterToModifyOutgoingWeaponDamagePreMitigation_DamageEventModifier_CastInput; // 0x11B8(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	class AActor*                                 CallFunc_GetOwner_ReturnValue_6;                   // 0x11C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class AArchonCharacter*                       K2Node_DynamicCast_AsArchon_Character_2;           // 0x11D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_12;                    // 0x11D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_11D9[0x7];                                     // 0x11D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FEquippedWeaponPartData                CallFunc_Array_Get_Item_5;                         // 0x11E0(0x0018)()
-	int32                                         CallFunc_Array_Length_ReturnValue_4;               // 0x11F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_11FC[0x4];                                     // 0x11FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_7;              // 0x1200(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_3;                // 0x1210(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1211[0x7];                                     // 0x1211(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_8;              // 0x1218(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x1228(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_9;              // 0x1230(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	struct FPlayFabWeaponPartCatalogTableData     CallFunc_GetDataTableRowFromName_OutRow_1;         // 0x1240(0x05D8)()
-	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue_1;    // 0x1818(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsServer_ReturnValue_1;                   // 0x1819(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_HasAuthority_ReturnValue;                 // 0x181A(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_181B[0x1];                                     // 0x181B(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         K2Node_Event_PreviousChargeLevel;                  // 0x181C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         K2Node_Event_NewChargeLevel;                       // 0x1820(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1824[0x4];                                     // 0x1824(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 CallFunc_GetOwner_ReturnValue_7;                   // 0x1828(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          Temp_bool_True_if_break_was_hit_Variable_1;        // 0x1830(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1831[0x7];                                     // 0x1831(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APaperDoll*                             K2Node_DynamicCast_AsPaper_Doll;                   // 0x1838(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_13;                    // 0x1840(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Not_PreBool_ReturnValue_1;                // 0x1841(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_BooleanAND_ReturnValue_2;                 // 0x1842(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1843[0x5];                                     // 0x1843(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
-	class AArchonCharacter*                       K2Node_DynamicCast_AsArchon_Character_3;           // 0x1848(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_14;                    // 0x1850(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1851[0x7];                                     // 0x1851(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TScriptInterface<class Ibpi_damageevent_modifier_C> CallFunc_UnregisterToModifyOutgoingWeaponDamagePreMitigation_Modifier_CastInput; // 0x1858(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	EArchonElementType                            K2Node_Event_AoeElementType;                       // 0x1868(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_1869[0x7];                                     // 0x1869(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class UParticleSystem*                        CallFunc_Map_Find_Value;                           // 0x1870(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x1878(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Get_TransmogClass_Return;                 // 0x1879(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_187A[0x6];                                     // 0x187A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FSoftClassPath                         CallFunc_Get_TransmogClass_Class;                  // 0x1880(0x0018)(ZeroConstructor, HasGetValueTypeHash)
-	TSoftClassPtr<class UClass>                   CallFunc_Conv_SoftClassPathToSoftClassRef_ReturnValue; // 0x1898(0x0028)(HasGetValueTypeHash)
-	TArray<struct FEquippedWeaponPartData>        CallFunc_GetEquippedWeaponParts_ReturnValue;       // 0x18C0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
-	class AActor*                                 CallFunc_GetOwner_ReturnValue_8;                   // 0x18D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class APaperDoll*                             K2Node_DynamicCast_AsPaper_Doll_1;                 // 0x18D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          K2Node_DynamicCast_bSuccess_15;                    // 0x18E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_18E1[0x7];                                     // 0x18E1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class Uarmour_part_custom_function_bp_C*      CallFunc_SpawnObject_ReturnValue;                  // 0x18E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         Temp_int_Loop_Counter_Variable_9;                  // 0x18F0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_4;                // 0x18F4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_18F5[0x3];                                     // 0x18F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue_9;                 // 0x18F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsValid_ReturnValue_19;                   // 0x18FC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_18FD[0x3];                                     // 0x18FD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class UClass*                                 Temp_class_Variable;                               // 0x1900(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsInCity_ReturnValue;                     // 0x1908(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1909[0x7];                                     // 0x1909(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class AActor*                                 CallFunc_GetOwner_ReturnValue_9;                   // 0x1910(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class AActor*                                 CallFunc_GetOwner_ReturnValue_10;                  // 0x1918(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class UArchonInputComponent*                  CallFunc_AddWeaponInput_Output;                    // 0x1920(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_IsFeatureEnabled_ReturnValue;             // 0x1928(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_1929[0x7];                                     // 0x1929(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class Uweapon_part_base_bpc_C*                CallFunc_Array_Get_Item_6;                         // 0x1930(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_5;               // 0x1938(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_5;                // 0x193C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue_20;                   // 0x193D(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          K2Node_CustomEvent_MeshesSuccessfullyLoaded;       // 0x193E(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          K2Node_CustomEvent_MaterialsSuccessfullyLoaded;    // 0x193F(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	TArray<class USkeletalMeshComponent*>         CallFunc_Map_Values_Values;                        // 0x1940(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	TArray<class USkeletalMeshComponent*>         CallFunc_Map_Values_Values_1;                      // 0x1950(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item_7;                         // 0x1960(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item_8;                         // 0x1968(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_6;               // 0x1970(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_7;               // 0x1974(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_6;                // 0x1978(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_7;                // 0x1979(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_197A[0x6];                                     // 0x197A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class USkeletalMeshComponent*>         CallFunc_Map_Values_Values_2;                      // 0x1980(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
-	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item_9;                         // 0x1990(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_GetObjectName_ReturnValue;                // 0x1998(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_10;             // 0x19A8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	int32                                         CallFunc_Array_Length_ReturnValue_8;               // 0x19B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_8;                // 0x19BC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_19BD[0x3];                                     // 0x19BD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_GetObjectName_ReturnValue_1;              // 0x19C0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FString                                 CallFunc_Concat_StrStr_ReturnValue_11;             // 0x19D0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<EWeaponRole>                           CallFunc_Map_Keys_Keys;                            // 0x19E0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	EWeaponRole                                   CallFunc_Array_Get_Item_10;                        // 0x19F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	uint8                                         Pad_19F1[0x3];                                     // 0x19F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Array_Length_ReturnValue_9;               // 0x19F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class USkeletalMeshComponent*                 CallFunc_Map_Find_Value_1;                         // 0x19F8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Map_Find_ReturnValue_1;                   // 0x1A00(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Less_IntInt_ReturnValue_9;                // 0x1A01(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_HasWeaponMeshForRole_ReturnValue;         // 0x1A02(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	EWeaponSheatheState                           K2Node_CustomEvent_SheathState;                    // 0x1A03(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TDelegate<void(TSubclassOf<class UObject> Loaded)> K2Node_CreateDelegate_OutputDelegate_4;       // 0x1A04(0x0010)(ZeroConstructor, NoDestructor)
-	TDelegate<void(EWeaponSheatheState SheathState)> K2Node_CreateDelegate_OutputDelegate_5;         // 0x1A14(0x0010)(ZeroConstructor, NoDestructor)
-	uint8                                         Pad_1A24[0x4];                                     // 0x1A24(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class FString                                 CallFunc_GetItemId_ReturnValue;                    // 0x1A28(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	class FName                                   CallFunc_Conv_StringToName_ReturnValue_1;          // 0x1A38(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FWeaponPowerTableData                  CallFunc_LookupPowerTableRow_OutPowerTableData;    // 0x1A40(0x01C8)()
-	bool                                          CallFunc_LookupPowerTableRow_ReturnValue;          // 0x1C08(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	TArray<struct FEquippedWeaponPartData>        CallFunc_GetEquippedItemParts_ReturnValue;         // 0x0A48(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
+	struct FPlayFabWeaponPartCatalogTableData     K2Node_CustomEvent_WeaponPartData;                 // 0x0A58(0x05B8)()
+	class FString                                 K2Node_CustomEvent_WeaponPartID;                   // 0x1010(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_2;               // 0x1020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValidSoftClassReference_ReturnValue;    // 0x1024(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1025[0x3];                                     // 0x1025(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_Conv_SoftClassReferenceToString_ReturnValue; // 0x1028(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x1038(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class UClass*                                 CallFunc_LoadAssetClassSynchronously_ReturnValue;  // 0x1048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UClass*                                 K2Node_ClassDynamicCast_AsActor_Component;         // 0x1050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_ClassDynamicCast_bSuccess;                  // 0x1058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsServer_ReturnValue;                     // 0x1059(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_105A[0x6];                                     // 0x105A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class UActorComponent*                        CallFunc_SpawnChildComponentOnActor_ReturnValue;   // 0x1060(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class Uweapon_part_base_bpc_C*                K2Node_DynamicCast_AsWeapon_Part_Base_Bpc;         // 0x1068(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_8;                     // 0x1070(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1071[0x7];                                     // 0x1071(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_GetClassDisplayName_ReturnValue;          // 0x1078(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x1088(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_2;              // 0x1098(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_3;              // 0x10A8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_4;              // 0x10B8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_5;              // 0x10C8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class UActorComponent*                        CallFunc_GetComponentByClass_ReturnValue_1;        // 0x10D8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_14;                   // 0x10E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_10E1[0x3];                                     // 0x10E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Array_Add_ReturnValue_1;                  // 0x10E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Array_Index_Variable_9;                   // 0x10E8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_10EC[0x4];                                     // 0x10EC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class Uweapon_part_base_bpc_C*                CallFunc_Array_Get_Item_3;                         // 0x10F0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class Uweapon_part_base_bpc_C*                CallFunc_Array_Get_Item_4;                         // 0x10F8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class Udp_base_part_bpc_C*                    K2Node_DynamicCast_AsDp_Base_Part_Bpc;             // 0x1100(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_9;                     // 0x1108(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1109[0x7];                                     // 0x1109(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x1110(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_6;              // 0x1120(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_3;               // 0x1130(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_2;                // 0x1134(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1135[0x3];                                     // 0x1135(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 CallFunc_GetOwner_ReturnValue_3;                   // 0x1138(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 CallFunc_GetOwner_ReturnValue_4;                   // 0x1140(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_15;                   // 0x1148(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1149[0x7];                                     // 0x1149(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TScriptInterface<class Iplayer_interface_C>   K2Node_DynamicCast_AsPlayer_Interface;             // 0x1150(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          K2Node_DynamicCast_bSuccess_10;                    // 0x1160(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue_16;                   // 0x1161(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1162[0x6];                                     // 0x1162(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class Uvfx_bpc_C*                             CallFunc_GetComponentByClass_ReturnValue_2;        // 0x1168(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class Uplayer_eventdispatcher_bpc_C*          CallFunc_GetComponentByClass_ReturnValue_3;        // 0x1170(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 CallFunc_GetOwner_ReturnValue_5;                   // 0x1178(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_17;                   // 0x1180(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1181[0x7];                                     // 0x1181(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class AArchonCharacter*                       K2Node_DynamicCast_AsArchon_Character_1;           // 0x1188(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_11;                    // 0x1190(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue_18;                   // 0x1191(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1192[0x6];                                     // 0x1192(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	TScriptInterface<class Ibpi_damageevent_modifier_C> CallFunc_RegisterToModifyOutgoingWeaponDamagePreMitigation_DamageEventModifier_CastInput; // 0x1198(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	class AActor*                                 CallFunc_GetOwner_ReturnValue_6;                   // 0x11A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AArchonCharacter*                       K2Node_DynamicCast_AsArchon_Character_2;           // 0x11B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_12;                    // 0x11B8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_11B9[0x7];                                     // 0x11B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FEquippedWeaponPartData                CallFunc_Array_Get_Item_5;                         // 0x11C0(0x0018)()
+	int32                                         CallFunc_Array_Length_ReturnValue_4;               // 0x11D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_11DC[0x4];                                     // 0x11DC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_7;              // 0x11E0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_3;                // 0x11F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_11F1[0x7];                                     // 0x11F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_8;              // 0x11F8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x1208(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_9;              // 0x1210(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	struct FPlayFabWeaponPartCatalogTableData     CallFunc_GetDataTableRowFromName_OutRow_1;         // 0x1220(0x05B8)()
+	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue_1;    // 0x17D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsServer_ReturnValue_1;                   // 0x17D9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_HasAuthority_ReturnValue;                 // 0x17DA(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_17DB[0x1];                                     // 0x17DB(0x0001)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         K2Node_Event_PreviousChargeLevel;                  // 0x17DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         K2Node_Event_NewChargeLevel;                       // 0x17E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_17E4[0x4];                                     // 0x17E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 CallFunc_GetOwner_ReturnValue_7;                   // 0x17E8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          Temp_bool_True_if_break_was_hit_Variable_1;        // 0x17F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_17F1[0x7];                                     // 0x17F1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APaperDoll*                             K2Node_DynamicCast_AsPaper_Doll;                   // 0x17F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_13;                    // 0x1800(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Not_PreBool_ReturnValue_1;                // 0x1801(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_BooleanAND_ReturnValue_2;                 // 0x1802(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1803[0x5];                                     // 0x1803(0x0005)(Fixing Size After Last Property [ Dumper-7 ])
+	class AArchonCharacter*                       K2Node_DynamicCast_AsArchon_Character_3;           // 0x1808(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_14;                    // 0x1810(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_1811[0x7];                                     // 0x1811(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	TScriptInterface<class Ibpi_damageevent_modifier_C> CallFunc_UnregisterToModifyOutgoingWeaponDamagePreMitigation_Modifier_CastInput; // 0x1818(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	EArchonElementType                            K2Node_Event_AoeElementType;                       // 0x1828(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_1829[0x7];                                     // 0x1829(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class UParticleSystem*                        CallFunc_Map_Find_Value;                           // 0x1830(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x1838(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Get_TransmogClass_Return;                 // 0x1839(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_183A[0x6];                                     // 0x183A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	struct FSoftClassPath                         CallFunc_Get_TransmogClass_Class;                  // 0x1840(0x0018)(ZeroConstructor, HasGetValueTypeHash)
+	TSoftClassPtr<class UClass>                   CallFunc_Conv_SoftClassPathToSoftClassRef_ReturnValue; // 0x1858(0x0028)(HasGetValueTypeHash)
+	TArray<struct FEquippedWeaponPartData>        CallFunc_GetEquippedWeaponParts_ReturnValue;       // 0x1880(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
+	class AActor*                                 CallFunc_GetOwner_ReturnValue_8;                   // 0x1890(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class APaperDoll*                             K2Node_DynamicCast_AsPaper_Doll_1;                 // 0x1898(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          K2Node_DynamicCast_bSuccess_15;                    // 0x18A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_18A1[0x7];                                     // 0x18A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class Uarmour_part_custom_function_bp_C*      CallFunc_SpawnObject_ReturnValue;                  // 0x18A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         Temp_int_Loop_Counter_Variable_9;                  // 0x18B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_4;                // 0x18B4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_18B5[0x3];                                     // 0x18B5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue_9;                 // 0x18B8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsValid_ReturnValue_19;                   // 0x18BC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_18BD[0x3];                                     // 0x18BD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class UClass*                                 Temp_class_Variable;                               // 0x18C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsInCity_ReturnValue;                     // 0x18C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_18C9[0x7];                                     // 0x18C9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class AActor*                                 CallFunc_GetOwner_ReturnValue_9;                   // 0x18D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class AActor*                                 CallFunc_GetOwner_ReturnValue_10;                  // 0x18D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UArchonInputComponent*                  CallFunc_AddWeaponInput_Output;                    // 0x18E0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_IsFeatureEnabled_ReturnValue;             // 0x18E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_18E9[0x7];                                     // 0x18E9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class Uweapon_part_base_bpc_C*                CallFunc_Array_Get_Item_6;                         // 0x18F0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_5;               // 0x18F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_5;                // 0x18FC(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue_20;                   // 0x18FD(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          K2Node_CustomEvent_MeshesSuccessfullyLoaded;       // 0x18FE(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          K2Node_CustomEvent_MaterialsSuccessfullyLoaded;    // 0x18FF(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	TArray<class USkeletalMeshComponent*>         CallFunc_Map_Values_Values;                        // 0x1900(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	TArray<class USkeletalMeshComponent*>         CallFunc_Map_Values_Values_1;                      // 0x1910(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item_7;                         // 0x1920(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item_8;                         // 0x1928(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_6;               // 0x1930(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_7;               // 0x1934(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_6;                // 0x1938(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_7;                // 0x1939(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_193A[0x6];                                     // 0x193A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	TArray<class USkeletalMeshComponent*>         CallFunc_Map_Values_Values_2;                      // 0x1940(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
+	class USkeletalMeshComponent*                 CallFunc_Array_Get_Item_9;                         // 0x1950(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_GetObjectName_ReturnValue;                // 0x1958(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_10;             // 0x1968(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	int32                                         CallFunc_Array_Length_ReturnValue_8;               // 0x1978(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_8;                // 0x197C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_197D[0x3];                                     // 0x197D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_GetObjectName_ReturnValue_1;              // 0x1980(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FString                                 CallFunc_Concat_StrStr_ReturnValue_11;             // 0x1990(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	TArray<EWeaponRole>                           CallFunc_Map_Keys_Keys;                            // 0x19A0(0x0010)(ZeroConstructor, ReferenceParm)
+	EWeaponRole                                   CallFunc_Array_Get_Item_10;                        // 0x19B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	uint8                                         Pad_19B1[0x3];                                     // 0x19B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Array_Length_ReturnValue_9;               // 0x19B4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class USkeletalMeshComponent*                 CallFunc_Map_Find_Value_1;                         // 0x19B8(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Map_Find_ReturnValue_1;                   // 0x19C0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Less_IntInt_ReturnValue_9;                // 0x19C1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_HasWeaponMeshForRole_ReturnValue;         // 0x19C2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	EWeaponSheatheState                           K2Node_CustomEvent_SheathState;                    // 0x19C3(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TDelegate<void(TSubclassOf<class UObject> Loaded)> K2Node_CreateDelegate_OutputDelegate_4;       // 0x19C4(0x0010)(ZeroConstructor, NoDestructor)
+	TDelegate<void(EWeaponSheatheState SheathState)> K2Node_CreateDelegate_OutputDelegate_5;         // 0x19D4(0x0010)(ZeroConstructor, NoDestructor)
+	uint8                                         Pad_19E4[0x4];                                     // 0x19E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class FString                                 CallFunc_GetItemId_ReturnValue;                    // 0x19E8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
+	class FName                                   CallFunc_Conv_StringToName_ReturnValue_1;          // 0x19F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FWeaponPowerTableData                  CallFunc_LookupPowerTableRow_OutPowerTableData;    // 0x1A00(0x01C8)()
+	bool                                          CallFunc_LookupPowerTableRow_ReturnValue;          // 0x1BC8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_ExecuteUbergraph_BP_BaseArchonWeapon;
 
@@ -490,12 +490,12 @@ public:
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_OnChargeLevelChanged;
 
 // Function BP_BaseArchonWeapon.BP_BaseArchonWeapon_C.SpawnAndAddComponents
-// 0x05E8 (0x05E8 - 0x0000)
+// 0x05C8 (0x05C8 - 0x0000)
 struct BP_BaseArchonWeapon_C_SpawnAndAddComponents final
 {
 public:
-	struct FPlayFabWeaponPartCatalogTableData     WeaponPartData;                                    // 0x0000(0x05D8)(BlueprintVisible, BlueprintReadOnly, Parm)
-	class FString                                 WeaponPartID;                                      // 0x05D8(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+	struct FPlayFabWeaponPartCatalogTableData     WeaponPartData;                                    // 0x0000(0x05B8)(BlueprintVisible, BlueprintReadOnly, Parm)
+	class FString                                 WeaponPartID;                                      // 0x05B8(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_SpawnAndAddComponents;
 
@@ -679,9 +679,9 @@ struct BP_BaseArchonWeapon_C_Get_Hit_Effects_For_Tags final
 {
 public:
 	struct FGameplayTagContainer                  SourceTags;                                        // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm)
-	TArray<struct FStruct_TagToHitEffects>        Effects;                                           // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FStruct_TagToHitEffects>        Particle_Systems;                                  // 0x0030(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FStruct_TagToHitEffects>        ReturnArray;                                       // 0x0040(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FStruct_TagToHitEffects>        Effects;                                           // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<struct FStruct_TagToHitEffects>        Particle_Systems;                                  // 0x0030(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FStruct_TagToHitEffects>        ReturnArray;                                       // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class UParticleSystem*                        ReturnVarParticle;                                 // 0x0050(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAkAudioEvent*                          ReturnVarAudio;                                    // 0x0058(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0060(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -803,7 +803,7 @@ public:
 	int32                                         CallFunc_SetRTPCValue_ReturnValue_5;               // 0x0228(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x022C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_22D[0x3];                                      // 0x022D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FGameplayTag>                   CallFunc_BreakGameplayTagContainer_GameplayTags;   // 0x0230(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   CallFunc_BreakGameplayTagContainer_GameplayTags;   // 0x0230(0x0010)(ZeroConstructor, ReferenceParm)
 	class FName                                   CallFunc_ExtractSwitchFromTags_ReturnValue;        // 0x0240(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_ExtractSwitchFromTags_ReturnValue_1;      // 0x0248(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0250(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -924,7 +924,7 @@ DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_GetHitPauseDuration;
 struct BP_BaseArchonWeapon_C_ExtractSwitchFromTags final
 {
 public:
-	TArray<struct FGameplayTag>                   Array;                                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   Array;                                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	struct FGameplayTagContainer                  TagContainer;                                      // 0x0010(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm)
 	class FName                                   ReturnValue;                                       // 0x0030(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_ExtractSwitchFromTags_Native_ReturnValue; // 0x0038(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1035,8 +1035,8 @@ struct BP_BaseArchonWeapon_C_GetSpecialEffectsForTags final
 {
 public:
 	struct FGameplayTagContainer                  SourceTags;                                        // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm)
-	TArray<struct FStruct_TagToSpecialEffects>    Effects;                                           // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FStruct_TagToSpecialEffects>    Particle_Systems;                                  // 0x0030(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct FStruct_TagToSpecialEffects>    Effects;                                           // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<struct FStruct_TagToSpecialEffects>    Particle_Systems;                                  // 0x0030(0x0010)(Parm, OutParm, ZeroConstructor)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1122,11 +1122,11 @@ DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_OnSheatheStateChanged;
 struct BP_BaseArchonWeapon_C_UpdateWeaponPartIDs final
 {
 public:
-	TArray<struct FEquippedWeaponPartData>        EquippedParts;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FEquippedWeaponPartData>        EquippedParts;                                     // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 CallFunc_GetOwner_ReturnValue;                     // 0x0018(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FEquippedWeaponPartData>        CallFunc_GetEquippedWeaponParts_ReturnValue;       // 0x0020(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FEquippedWeaponPartData>        CallFunc_GetEquippedWeaponParts_ReturnValue;       // 0x0020(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class APaperDoll*                             K2Node_DynamicCast_AsPaper_Doll;                   // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_39[0x7];                                       // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -1150,7 +1150,7 @@ public:
 	uint8                                         Pad_A1[0x7];                                       // 0x00A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetItemId_ReturnValue;                    // 0x00A8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class UArchonInventoryItem*                   CallFunc_GetItemFromItemId_ReturnValue;            // 0x00B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FEquippedWeaponPartData>        CallFunc_GetEquippedItemParts_ReturnValue;         // 0x00C0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FEquippedWeaponPartData>        CallFunc_GetEquippedItemParts_ReturnValue;         // 0x00C0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_UpdateWeaponPartIDs;
 
@@ -1185,7 +1185,7 @@ public:
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_UpdateWeaponPartChargeStarted;
 
 // Function BP_BaseArchonWeapon.BP_BaseArchonWeapon_C.Get TransmogClass
-// 0x0390 (0x0390 - 0x0000)
+// 0x0380 (0x0380 - 0x0000)
 struct BP_BaseArchonWeapon_C_Get_TransmogClass final
 {
 public:
@@ -1199,8 +1199,8 @@ public:
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Not_PreBool_ReturnValue;                  // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_49[0x7];                                       // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0050(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0388(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0050(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0378(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_Get_TransmogClass;
 
@@ -1215,14 +1215,14 @@ public:
 	uint8                                         Pad_D[0x3];                                        // 0x000D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<EWeaponRole>                           CallFunc_GetActiveSubMeshRoles_ReturnValue;        // 0x0018(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<EWeaponRole>                           CallFunc_GetActiveSubMeshRoles_ReturnValue;        // 0x0018(0x0010)(ZeroConstructor, ReferenceParm)
 	EWeaponRole                                   CallFunc_Array_Get_Item;                           // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UPhysicsAsset*                          CallFunc_Map_Find_Value;                           // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Map_Find_ReturnValue;                     // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_39[0x7];                                       // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<EWeaponRole, class USkeletalMeshComponent*> CallFunc_GetRoleSubmeshMap_ReturnValue;         // 0x0040(0x0050)(ContainsInstancedReference)
+	TMap<EWeaponRole, class USkeletalMeshComponent*> CallFunc_GetRoleSubmeshMap_ReturnValue;         // 0x0040(0x0050)(ZeroConstructor, ContainsInstancedReference)
 	bool                                          CallFunc_IsFeatureEnabled_ReturnValue;             // 0x0090(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_91[0x7];                                       // 0x0091(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class USkeletalMeshComponent*                 CallFunc_Map_Find_Value_1;                         // 0x0098(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1269,7 +1269,7 @@ DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_RunCustomOnUnequipFunction;
 struct BP_BaseArchonWeapon_C_AddWeaponInputList final
 {
 public:
-	TArray<class UClass*>                         InputComponentClass;                               // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UClass*>                         InputComponentClass;                               // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                BindingsOwner;                                     // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsDedicatedServer_ReturnValue;            // 0x001C(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -1404,13 +1404,13 @@ struct BP_BaseArchonWeapon_C_ApplyTransmogFromClass final
 {
 public:
 	class UClass*                                 ClassName;                                         // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<EWeaponRole, TSoftObjectPtr<class USkeletalMesh>> Temp_byte_Variable;                       // 0x0008(0x0050)()
+	TMap<EWeaponRole, TSoftObjectPtr<class USkeletalMesh>> Temp_byte_Variable;                       // 0x0008(0x0050)(ZeroConstructor)
 	class UClass*                                 K2Node_ClassDynamicCast_AsBP_Base_Archon_Weapon;   // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_ClassDynamicCast_bSuccess;                  // 0x0060(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsValidClass_ReturnValue;                 // 0x0061(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_62[0x6];                                       // 0x0062(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<TSoftObjectPtr<class UMaterialInstanceConstant>> Temp_softobject_Variable;                // 0x0068(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TMap<EWeaponRole, struct FWeaponOverrideMaterialData> Temp_byte_Variable_1;                      // 0x0078(0x0050)()
+	TArray<TSoftObjectPtr<class UMaterialInstanceConstant>> Temp_softobject_Variable;                // 0x0068(0x0010)(ZeroConstructor, ReferenceParm)
+	TMap<EWeaponRole, struct FWeaponOverrideMaterialData> Temp_byte_Variable_1;                      // 0x0078(0x0050)(ZeroConstructor)
 };
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_ApplyTransmogFromClass;
 
@@ -1441,7 +1441,7 @@ DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_GetLocoAnimset;
 struct BP_BaseArchonWeapon_C_GetIntroAnimations final
 {
 public:
-	TArray<class UAnimSequenceBase*>              IntroAnimations;                                   // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<class UAnimSequenceBase*>              IntroAnimations;                                   // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_GetIntroAnimations;
 
@@ -1553,7 +1553,7 @@ public:
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_GetHammerClipOffset;
 
 // Function BP_BaseArchonWeapon.BP_BaseArchonWeapon_C.GetWeaponPartByType
-// 0x0630 (0x0630 - 0x0000)
+// 0x0610 (0x0610 - 0x0000)
 struct BP_BaseArchonWeapon_C_GetWeaponPartByType final
 {
 public:
@@ -1572,9 +1572,9 @@ public:
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_39[0x7];                                       // 0x0039(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetWeaponPartData_WeaponPartID;           // 0x0040(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	struct FPlayFabWeaponPartCatalogTableData     CallFunc_GetWeaponPartData_WeaponPartData;         // 0x0050(0x05D8)()
-	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0628(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0629(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FPlayFabWeaponPartCatalogTableData     CallFunc_GetWeaponPartData_WeaponPartData;         // 0x0050(0x05B8)()
+	bool                                          CallFunc_EqualEqual_ByteByte_ReturnValue;          // 0x0608(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_IsValid_ReturnValue_1;                    // 0x0609(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_GetWeaponPartByType;
 
@@ -1713,8 +1713,8 @@ DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_GetComboAttackInfo;
 struct BP_BaseArchonWeapon_C_GetComboMoveInfo final
 {
 public:
-	TArray<struct Fui_comboArray>                 ComboMoves;                                        // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct Fui_comboArray>                 LComboMoveInfo;                                    // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fui_comboArray>                 ComboMoves;                                        // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct Fui_comboArray>                 LComboMoveInfo;                                    // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_BP_BaseArchonWeapon_C_GetComboMoveInfo;
 

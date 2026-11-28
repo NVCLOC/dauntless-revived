@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 class FString Uregister_zero_health_n_C::GetNotifyName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("register_zero_health_n_C", "GetNotifyName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNotifyName", FnName));
 
 	Params::register_zero_health_n_C_GetNotifyName Parms{};
 
@@ -45,10 +43,8 @@ class FString Uregister_zero_health_n_C::GetNotifyName() const
 
 bool Uregister_zero_health_n_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("register_zero_health_n_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::register_zero_health_n_C_Received_Notify Parms{};
 
@@ -69,10 +65,8 @@ bool Uregister_zero_health_n_C::Received_Notify(class USkeletalMeshComponent* Me
 
 void Uregister_zero_health_n_C::DoesActorHaveZeroHealth(const class AActor* Actor, bool* bReturnValue) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("register_zero_health_n_C", "DoesActorHaveZeroHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoesActorHaveZeroHealth", FnName));
 
 	Params::register_zero_health_n_C_DoesActorHaveZeroHealth Parms{};
 

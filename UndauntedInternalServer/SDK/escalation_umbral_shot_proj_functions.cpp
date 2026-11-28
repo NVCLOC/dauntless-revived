@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aescalation_umbral_shot_proj_C::ExecuteUbergraph_escalation_umbral_shot_proj(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "ExecuteUbergraph_escalation_umbral_shot_proj");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_umbral_shot_proj_C", "ExecuteUbergraph_escalation_umbral_shot_proj", FuncInfo);
 
 	Params::escalation_umbral_shot_proj_C_ExecuteUbergraph_escalation_umbral_shot_proj Parms{};
 
@@ -43,10 +41,8 @@ void Aescalation_umbral_shot_proj_C::ExecuteUbergraph_escalation_umbral_shot_pro
 
 void Aescalation_umbral_shot_proj_C::SpawnWeaponImpactVFX(const struct FVector& Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "SpawnWeaponImpactVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnWeaponImpactVFX", FnName));
 
 	Params::escalation_umbral_shot_proj_C_SpawnWeaponImpactVFX Parms{};
 
@@ -61,10 +57,8 @@ void Aescalation_umbral_shot_proj_C::SpawnWeaponImpactVFX(const struct FVector& 
 
 void Aescalation_umbral_shot_proj_C::ActivateDeath()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "ActivateDeath");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateDeath", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Aescalation_umbral_shot_proj_C::ActivateDeath()
 
 void Aescalation_umbral_shot_proj_C::ActivateTelegraph()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "ActivateTelegraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateTelegraph", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Aescalation_umbral_shot_proj_C::ActivateTelegraph()
 
 void Aescalation_umbral_shot_proj_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -108,10 +98,8 @@ void Aescalation_umbral_shot_proj_C::ReceiveBeginPlay()
 
 void Aescalation_umbral_shot_proj_C::ReceivedArchonAbilityDamage(float DamageReceived, class AController* InstigatedBy, class AActor* DamageCauser, const struct FArchonAbilityDamageInfo& DamageInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "ReceivedArchonAbilityDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedArchonAbilityDamage", FnName));
 
 	Params::escalation_umbral_shot_proj_C_ReceivedArchonAbilityDamage Parms{};
 
@@ -132,10 +120,8 @@ void Aescalation_umbral_shot_proj_C::ReceivedArchonAbilityDamage(float DamageRec
 
 void Aescalation_umbral_shot_proj_C::MultiSetVelAndRot(const struct FVector& vel, const struct FRotator& Rot)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "MultiSetVelAndRot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MultiSetVelAndRot", FnName));
 
 	Params::escalation_umbral_shot_proj_C_MultiSetVelAndRot Parms{};
 
@@ -154,10 +140,8 @@ void Aescalation_umbral_shot_proj_C::MultiSetVelAndRot(const struct FVector& vel
 
 void Aescalation_umbral_shot_proj_C::GameplayCue_Combat_OnDamageReceived(EGameplayCueEvent EventType, const struct FGameplayCueParameters& Parameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "GameplayCue.Combat.OnDamageReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameplayCue.Combat.OnDamageReceived", FnName));
 
 	Params::escalation_umbral_shot_proj_C_GameplayCue_Combat_OnDamageReceived Parms{};
 
@@ -176,10 +160,8 @@ void Aescalation_umbral_shot_proj_C::GameplayCue_Combat_OnDamageReceived(EGamepl
 
 void Aescalation_umbral_shot_proj_C::ProjectileExploded(const struct FVector& ExplosionLocation, EProjectileExplodeType ExplodeType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "ProjectileExploded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProjectileExploded", FnName));
 
 	Params::escalation_umbral_shot_proj_C_ProjectileExploded Parms{};
 
@@ -199,10 +181,8 @@ void Aescalation_umbral_shot_proj_C::ProjectileExploded(const struct FVector& Ex
 
 void Aescalation_umbral_shot_proj_C::OverrideVFX(const struct FVector& Location, const struct FRotator& Rotation, class AActor* Owner_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "OverrideVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverrideVFX", FnName));
 
 	Params::escalation_umbral_shot_proj_C_OverrideVFX Parms{};
 
@@ -219,10 +199,8 @@ void Aescalation_umbral_shot_proj_C::OverrideVFX(const struct FVector& Location,
 
 void Aescalation_umbral_shot_proj_C::Timeline_1__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "Timeline_1__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -233,10 +211,8 @@ void Aescalation_umbral_shot_proj_C::Timeline_1__UpdateFunc()
 
 void Aescalation_umbral_shot_proj_C::Timeline_1__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "Timeline_1__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -247,10 +223,8 @@ void Aescalation_umbral_shot_proj_C::Timeline_1__FinishedFunc()
 
 void Aescalation_umbral_shot_proj_C::Timeline_0__NewTrack_1__EventFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "Timeline_0__NewTrack_1__EventFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__NewTrack_1__EventFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -261,10 +235,8 @@ void Aescalation_umbral_shot_proj_C::Timeline_0__NewTrack_1__EventFunc()
 
 void Aescalation_umbral_shot_proj_C::Timeline_0__UpdateFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -275,10 +247,8 @@ void Aescalation_umbral_shot_proj_C::Timeline_0__UpdateFunc()
 
 void Aescalation_umbral_shot_proj_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "Timeline_0__FinishedFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -292,10 +262,8 @@ void Aescalation_umbral_shot_proj_C::Timeline_0__FinishedFunc()
 
 void Aescalation_umbral_shot_proj_C::GetTarget(class AActor* AttackingActor, class AActor** TargetActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "GetTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTarget", FnName));
 
 	Params::escalation_umbral_shot_proj_C_GetTarget Parms{};
 
@@ -315,10 +283,8 @@ void Aescalation_umbral_shot_proj_C::GetTarget(class AActor* AttackingActor, cla
 
 void Aescalation_umbral_shot_proj_C::LaunchProjectile(const struct FVector& Target)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_umbral_shot_proj_C", "LaunchProjectile");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LaunchProjectile", FnName));
 
 	Params::escalation_umbral_shot_proj_C_LaunchProjectile Parms{};
 

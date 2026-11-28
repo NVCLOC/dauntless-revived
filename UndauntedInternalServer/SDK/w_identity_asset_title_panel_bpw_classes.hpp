@@ -10,26 +10,26 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_identity_asset_title_panel_bpw.w_identity_asset_title_panel_bpw_C
-// 0x0008 (0x0700 - 0x06F8)
+// 0x0008 (0x0480 - 0x0478)
 class Uw_identity_asset_title_panel_bpw_C final : public UIdentityAssetPanel
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x06F8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0478(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_w_identity_asset_title_panel_bpw(int32 EntryPoint);
-	void OnPurchaseItem();
-	void OnPurchaseButtonVisible();
-	void OnApplyButtonVisible();
 	void OnApplied();
+	void OnApplyButtonVisible();
+	void OnPurchaseButtonVisible();
+	void OnPurchaseItem();
 
 public:
 	static class UClass* StaticClass()

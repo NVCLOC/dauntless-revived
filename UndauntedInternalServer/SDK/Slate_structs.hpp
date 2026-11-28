@@ -46,15 +46,6 @@ enum class EVirtualKeyboardDismissAction : uint8
 	EVirtualKeyboardDismissAction_MAX        = 3,
 };
 
-// Enum Slate.EVirtualKeyboardTrigger
-// NumValues: 0x0003
-enum class EVirtualKeyboardTrigger : uint8
-{
-	OnFocusByPointer                         = 0,
-	OnAllFocusEvents                         = 1,
-	EVirtualKeyboardTrigger_MAX              = 2,
-};
-
 // Enum Slate.ETextWrappingPolicy
 // NumValues: 0x0003
 enum class ETextWrappingPolicy : uint8
@@ -103,17 +94,16 @@ enum class EMultiBlockType : uint8
 };
 
 // Enum Slate.EMultiBoxType
-// NumValues: 0x0008
+// NumValues: 0x0007
 enum class EMultiBoxType : uint8
 {
 	MenuBar                                  = 0,
 	ToolBar                                  = 1,
 	VerticalToolBar                          = 2,
-	UniformToolBar                           = 3,
-	Menu                                     = 4,
-	ButtonRow                                = 5,
-	ToolMenuBar                              = 6,
-	EMultiBoxType_MAX                        = 7,
+	Menu                                     = 3,
+	ButtonRow                                = 4,
+	ToolMenuBar                              = 5,
+	EMultiBoxType_MAX                        = 6,
 };
 
 // Enum Slate.EProgressBarFillType
@@ -160,16 +150,6 @@ enum class EDescendantScrollBehavior : uint8
 	Explicit                                 = 0,
 	AllowEscape                              = 1,
 	EDescendantScrollBehavior_MAX            = 2,
-};
-
-// Enum Slate.EScrollWhenFocusChanges
-// NumValues: 0x0004
-enum class EScrollWhenFocusChanges : uint8
-{
-	NoScroll                                 = 0,
-	InstantScroll                            = 1,
-	AnimatedScroll                           = 2,
-	EScrollWhenFocusChanges_MAX              = 3,
 };
 
 // Enum Slate.EDescendantScrollDestination
@@ -229,15 +209,6 @@ enum class EUserInterfaceActionType : uint8
 	EUserInterfaceActionType_MAX             = 6,
 };
 
-// ScriptStruct Slate.CustomizedToolMenuNameArray
-// 0x0010 (0x0010 - 0x0000)
-struct FCustomizedToolMenuNameArray final
-{
-public:
-	TArray<class FName>                           Names;                                             // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FCustomizedToolMenuNameArray;
-
 // ScriptStruct Slate.VirtualKeyboardOptions
 // 0x0001 (0x0001 - 0x0000)
 struct FVirtualKeyboardOptions final
@@ -261,15 +232,6 @@ public:
 };
 DUMPER7_ASSERTS_FInputChord;
 
-// ScriptStruct Slate.CustomizedToolMenuEntry
-// 0x0004 (0x0004 - 0x0000)
-struct FCustomizedToolMenuEntry final
-{
-public:
-	ECustomizedToolMenuVisibility                 Visibility;                                        // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FCustomizedToolMenuEntry;
-
 // ScriptStruct Slate.CustomizedToolMenuSection
 // 0x0004 (0x0004 - 0x0000)
 struct FCustomizedToolMenuSection final
@@ -278,20 +240,6 @@ public:
 	ECustomizedToolMenuVisibility                 Visibility;                                        // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FCustomizedToolMenuSection;
-
-// ScriptStruct Slate.CustomizedToolMenu
-// 0x01E8 (0x01E8 - 0x0000)
-struct FCustomizedToolMenu final
-{
-public:
-	class FName                                   Name;                                              // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TMap<class FName, struct FCustomizedToolMenuEntry> Entries;                                      // 0x0008(0x0050)(NativeAccessSpecifierPublic)
-	TMap<class FName, struct FCustomizedToolMenuSection> Sections;                                   // 0x0058(0x0050)(NativeAccessSpecifierPublic)
-	TMap<class FName, struct FCustomizedToolMenuNameArray> EntryOrder;                               // 0x00A8(0x0050)(NativeAccessSpecifierPublic)
-	TArray<class FName>                           SectionOrder;                                      // 0x00F8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_108[0xE0];                                     // 0x0108(0x00E0)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FCustomizedToolMenu;
 
 // ScriptStruct Slate.Anchors
 // 0x0010 (0x0010 - 0x0000)
@@ -302,5 +250,36 @@ public:
 	struct FVector2D                              Maximum;                                           // 0x0008(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FAnchors;
+
+// ScriptStruct Slate.CustomizedToolMenuEntry
+// 0x0004 (0x0004 - 0x0000)
+struct FCustomizedToolMenuEntry final
+{
+public:
+	ECustomizedToolMenuVisibility                 Visibility;                                        // 0x0000(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FCustomizedToolMenuEntry;
+
+// ScriptStruct Slate.CustomizedToolMenuNameArray
+// 0x0010 (0x0010 - 0x0000)
+struct FCustomizedToolMenuNameArray final
+{
+public:
+	TArray<class FName>                           Names;                                             // 0x0000(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FCustomizedToolMenuNameArray;
+
+// ScriptStruct Slate.CustomizedToolMenu
+// 0x0108 (0x0108 - 0x0000)
+struct FCustomizedToolMenu final
+{
+public:
+	class FName                                   Name;                                              // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TMap<class FName, struct FCustomizedToolMenuEntry> Entries;                                      // 0x0008(0x0050)(ZeroConstructor, NativeAccessSpecifierPublic)
+	TMap<class FName, struct FCustomizedToolMenuSection> Sections;                                   // 0x0058(0x0050)(ZeroConstructor, NativeAccessSpecifierPublic)
+	TMap<class FName, struct FCustomizedToolMenuNameArray> EntryOrder;                               // 0x00A8(0x0050)(ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<class FName>                           SectionOrder;                                      // 0x00F8(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FCustomizedToolMenu;
 
 SDK_NAMESPACE_END

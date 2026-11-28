@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abase_jump_warp_buff_C::ExecuteUbergraph_base_jump_warp_buff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_jump_warp_buff_C", "ExecuteUbergraph_base_jump_warp_buff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "base_jump_warp_buff_C", "ExecuteUbergraph_base_jump_warp_buff", FuncInfo);
 
 	Params::base_jump_warp_buff_C_ExecuteUbergraph_base_jump_warp_buff Parms{};
 
@@ -41,10 +39,8 @@ void Abase_jump_warp_buff_C::ExecuteUbergraph_base_jump_warp_buff(int32 EntryPoi
 
 void Abase_jump_warp_buff_C::OnRemoved()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_jump_warp_buff_C", "OnRemoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRemoved", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Abase_jump_warp_buff_C::OnRemoved()
 
 void Abase_jump_warp_buff_C::OnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_jump_warp_buff_C", "OnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -74,10 +68,8 @@ void Abase_jump_warp_buff_C::OnAdded()
 
 void Abase_jump_warp_buff_C::AuthInitialize(const struct FVector& Target, float MaxHeight, float Gravity, class UCapsuleComponent* CapsuleCollision)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_jump_warp_buff_C", "AuthInitialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthInitialize", FnName));
 
 	Params::base_jump_warp_buff_C_AuthInitialize Parms{};
 

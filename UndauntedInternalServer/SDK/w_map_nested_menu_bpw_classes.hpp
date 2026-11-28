@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_map_nested_menu_bpw.w_map_nested_menu_bpw_C
-// 0x0000 (0x03E8 - 0x03E8)
+// 0x0000 (0x03E0 - 0x03E0)
 class Uw_map_nested_menu_bpw_C final : public UMapNestedMenuWidget
 {
 public:

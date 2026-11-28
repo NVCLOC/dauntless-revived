@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iattachpoint_bpi_C::GetAttachPointTransform(struct FTransform* AttachPointTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("attachpoint_bpi_C", "GetAttachPointTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetAttachPointTransform", FnName));
 
 	Params::attachpoint_bpi_C_GetAttachPointTransform Parms{};
 

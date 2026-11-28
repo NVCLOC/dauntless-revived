@@ -12,8 +12,8 @@
 
 #include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
-#include "Ability_QuickItem_Base_classes.hpp"
 #include "CoreUObject_structs.hpp"
+#include "Ability_QuickItem_Base_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -55,7 +55,6 @@ public:
 public:
 	void ExecuteUbergraph_Ability_QuickItem_Flare_Base(int32 EntryPoint);
 	void Setup_Flare_Rarity(const class FString& ItemId);
-	void K2_ActivateAbility();
 	void SetParticleTemplates();
 	void LaunchFlare();
 	void OnCompleted_F0862342414A7EB5DE58A6A487B19E8E();
@@ -64,6 +63,7 @@ public:
 	void OnCancelled_F0862342414A7EB5DE58A6A487B19E8E();
 	void OnFinish_9797F65948042F996A9663B1A16C2BC9();
 	void LaunchFlareForPaperDoll(const class FString& ItemId, const struct FTransform& SpawnTransform, class APaperDoll* Paperdollinstance, class AActor** SpawnedFlare);
+	void K2_ActivateAbility();
 
 	void CustomCanActivateAbility(class AActor* ActorInfoOwnerActor, class AActor* ActorInfoAvatarActor, class APlayerController* ActorInfoPlayerController, class UAbilitySystemComponent* ActorInfoAbilitySystemComponent, class UAnimInstance* ActorInfoAnimInstance, class UMovementComponent* ActorInfoMovementComponent, bool* CanUse) const;
 

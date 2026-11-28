@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abehemoth_shock_debuff_C::ExecuteUbergraph_behemoth_shock_debuff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_shock_debuff_C", "ExecuteUbergraph_behemoth_shock_debuff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "behemoth_shock_debuff_C", "ExecuteUbergraph_behemoth_shock_debuff", FuncInfo);
 
 	Params::behemoth_shock_debuff_C_ExecuteUbergraph_behemoth_shock_debuff Parms{};
 
@@ -36,43 +34,25 @@ void Abehemoth_shock_debuff_C::ExecuteUbergraph_behemoth_shock_debuff(int32 Entr
 }
 
 
-// Function behemoth_shock_debuff.behemoth_shock_debuff_C.ReceiveDestroyed
-// (Event, Public, BlueprintEvent)
-
-void Abehemoth_shock_debuff_C::ReceiveDestroyed()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_shock_debuff_C", "ReceiveDestroyed");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function behemoth_shock_debuff.behemoth_shock_debuff_C.OnRemoved
-// (BlueprintAuthorityOnly, Event, Public, BlueprintEvent)
-
-void Abehemoth_shock_debuff_C::OnRemoved()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_shock_debuff_C", "OnRemoved");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function behemoth_shock_debuff.behemoth_shock_debuff_C.MulticastOnAdded
 // (Event, Public, BlueprintEvent)
 
 void Abehemoth_shock_debuff_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_shock_debuff_C", "MulticastOnAdded");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function behemoth_shock_debuff.behemoth_shock_debuff_C.ReceiveDestroyed
+// (Event, Public, BlueprintEvent)
+
+void Abehemoth_shock_debuff_C::ReceiveDestroyed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +63,20 @@ void Abehemoth_shock_debuff_C::MulticastOnAdded()
 
 void Abehemoth_shock_debuff_C::OnAdded()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdded", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_shock_debuff_C", "OnAdded");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function behemoth_shock_debuff.behemoth_shock_debuff_C.OnRemoved
+// (BlueprintAuthorityOnly, Event, Public, BlueprintEvent)
+
+void Abehemoth_shock_debuff_C::OnRemoved()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRemoved", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

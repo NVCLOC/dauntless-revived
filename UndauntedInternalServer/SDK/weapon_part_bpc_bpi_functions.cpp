@@ -23,14 +23,12 @@ SDK_NAMESPACE_START
 // class USkeletalMeshComponent*           ParentSkeletalMeshComponent                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class USkeletalMeshComponent*           RootWeaponMesh                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool                                    InCombat                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// const TArray<class UPoseableMeshComponent*>&PartMeshComponents                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+// const TArray<class UPoseableMeshComponent*>&PartMeshComponents                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 
 void Iweapon_part_bpc_bpi_C::ExternalUpdateMeshes(float DeltaTime, class USkeletalMeshComponent* ParentSkeletalMeshComponent, class USkeletalMeshComponent* RootWeaponMesh, bool InCombat, const TArray<class UPoseableMeshComponent*>& PartMeshComponents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_part_bpc_bpi_C", "ExternalUpdateMeshes");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ExternalUpdateMeshes", FnName));
 
 	Params::weapon_part_bpc_bpi_C_ExternalUpdateMeshes Parms{};
 
@@ -47,14 +45,12 @@ void Iweapon_part_bpc_bpi_C::ExternalUpdateMeshes(float DeltaTime, class USkelet
 // Function weapon_part_bpc_bpi.weapon_part_bpc_bpi_C.LoadMeshAssets
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FEquippedWeaponPartData>&EquippedWeaponParts                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FEquippedWeaponPartData>&EquippedWeaponParts                                    (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Iweapon_part_bpc_bpi_C::LoadMeshAssets(const TArray<struct FEquippedWeaponPartData>& EquippedWeaponParts)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_part_bpc_bpi_C", "LoadMeshAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"LoadMeshAssets", FnName));
 
 	Params::weapon_part_bpc_bpi_C_LoadMeshAssets Parms{};
 
@@ -67,14 +63,12 @@ void Iweapon_part_bpc_bpi_C::LoadMeshAssets(const TArray<struct FEquippedWeaponP
 // Function weapon_part_bpc_bpi.weapon_part_bpc_bpi_C.LoadMeshAssetsByStringArray
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<class FString>&            Parts                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class FString>&            Parts                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Iweapon_part_bpc_bpi_C::LoadMeshAssetsByStringArray(const TArray<class FString>& Parts)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_part_bpc_bpi_C", "LoadMeshAssetsByStringArray");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"LoadMeshAssetsByStringArray", FnName));
 
 	Params::weapon_part_bpc_bpi_C_LoadMeshAssetsByStringArray Parms{};
 

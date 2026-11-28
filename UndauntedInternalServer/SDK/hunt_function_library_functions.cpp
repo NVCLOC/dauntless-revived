@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Uhunt_function_library_C::IsHeroicHunt(const class FString& MatchmakerHuntID, class UObject* __WorldContext, bool* IsHeroic)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("hunt_function_library_C", "IsHeroicHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "hunt_function_library_C", "IsHeroicHunt", FuncInfo);
 
 	Params::hunt_function_library_C_IsHeroicHunt Parms{};
 
@@ -51,10 +49,8 @@ void Uhunt_function_library_C::IsHeroicHunt(const class FString& MatchmakerHuntI
 
 void Uhunt_function_library_C::GetHuntRegionData(const class FString& MatchmakerHuntID, class UObject* __WorldContext, struct FHunt_Region* RegionData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("hunt_function_library_C", "GetHuntRegionData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "hunt_function_library_C", "GetHuntRegionData", FuncInfo);
 
 	Params::hunt_function_library_C_GetHuntRegionData Parms{};
 
@@ -73,14 +69,12 @@ void Uhunt_function_library_C::GetHuntRegionData(const class FString& Matchmaker
 // Parameters:
 // const class FString&                    PlayerHuntId                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FMatchmakerHuntTableData>*MatchmakerHuntsData                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FMatchmakerHuntTableData>*MatchmakerHuntsData                                    (Parm, OutParm, ZeroConstructor)
 
 void Uhunt_function_library_C::GetMatchmakerHuntDataFromPlayerHunt(const class FString& PlayerHuntId, class UObject* __WorldContext, TArray<struct FMatchmakerHuntTableData>* MatchmakerHuntsData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("hunt_function_library_C", "GetMatchmakerHuntDataFromPlayerHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "hunt_function_library_C", "GetMatchmakerHuntDataFromPlayerHunt", FuncInfo);
 
 	Params::hunt_function_library_C_GetMatchmakerHuntDataFromPlayerHunt Parms{};
 
@@ -103,10 +97,8 @@ void Uhunt_function_library_C::GetMatchmakerHuntDataFromPlayerHunt(const class F
 
 void Uhunt_function_library_C::GetFirstMatchmakerHuntDataFromPlayerHunt(const class FString& PlayerHuntId, class UObject* __WorldContext, struct FMatchmakerHuntTableData* MatchmakerHuntData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("hunt_function_library_C", "GetFirstMatchmakerHuntDataFromPlayerHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "hunt_function_library_C", "GetFirstMatchmakerHuntDataFromPlayerHunt", FuncInfo);
 
 	Params::hunt_function_library_C_GetFirstMatchmakerHuntDataFromPlayerHunt Parms{};
 
@@ -130,10 +122,8 @@ void Uhunt_function_library_C::GetFirstMatchmakerHuntDataFromPlayerHunt(const cl
 
 void Uhunt_function_library_C::GetAverageBehemothPowerForHunt(const class FString& PlayerHuntId, const class FString& MatchmakerHuntID, class UObject* __WorldContext, float* AveragePower)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("hunt_function_library_C", "GetAverageBehemothPowerForHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "hunt_function_library_C", "GetAverageBehemothPowerForHunt", FuncInfo);
 
 	Params::hunt_function_library_C_GetAverageBehemothPowerForHunt Parms{};
 
@@ -158,10 +148,8 @@ void Uhunt_function_library_C::GetAverageBehemothPowerForHunt(const class FStrin
 
 void Uhunt_function_library_C::GetAverageThreatRatingForHunt(const class FString& PlayerHuntId, const class FString& MatchmakerHuntID, class UObject* __WorldContext, int32* AverageThreat)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("hunt_function_library_C", "GetAverageThreatRatingForHunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "hunt_function_library_C", "GetAverageThreatRatingForHunt", FuncInfo);
 
 	Params::hunt_function_library_C_GetAverageThreatRatingForHunt Parms{};
 
@@ -186,10 +174,8 @@ void Uhunt_function_library_C::GetAverageThreatRatingForHunt(const class FString
 
 void Uhunt_function_library_C::GetMatchmakerDataFromHuntID(class FName MatchmakerHuntID, class UObject* __WorldContext, bool* Found, struct FMatchmakerHuntTableData* MatchmakerHuntData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("hunt_function_library_C", "GetMatchmakerDataFromHuntID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "hunt_function_library_C", "GetMatchmakerDataFromHuntID", FuncInfo);
 
 	Params::hunt_function_library_C_GetMatchmakerDataFromHuntID Parms{};
 
@@ -215,10 +201,8 @@ void Uhunt_function_library_C::GetMatchmakerDataFromHuntID(class FName Matchmake
 
 void Uhunt_function_library_C::Is_Adventure_Hunt(bool ResultIfNoMatchmakerHunt, class UObject* __WorldContext, bool* IsAdventureHunt)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("hunt_function_library_C", "Is Adventure Hunt");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "hunt_function_library_C", "Is Adventure Hunt", FuncInfo);
 
 	Params::hunt_function_library_C_Is_Adventure_Hunt Parms{};
 
@@ -241,10 +225,8 @@ void Uhunt_function_library_C::Is_Adventure_Hunt(bool ResultIfNoMatchmakerHunt, 
 
 void Uhunt_function_library_C::GetCurrentIslandSpec(class UObject* __WorldContext, bool* FoundSpec, struct FIslandDirectorSpec* IslandDirectorSpec)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("hunt_function_library_C", "GetCurrentIslandSpec");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "hunt_function_library_C", "GetCurrentIslandSpec", FuncInfo);
 
 	Params::hunt_function_library_C_GetCurrentIslandSpec Parms{};
 

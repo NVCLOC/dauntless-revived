@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "PlaneBounds_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "PlaneBounds_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "bait_struct_structs.hpp"
 #include "skyfish_species_enum_structs.hpp"
 
@@ -33,7 +33,7 @@ public:
 	class AActor*                                 PreviousViewTargetRef;                             // 0x0180(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          IsSkyfishing;                                      // 0x0188(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_189[0x7];                                      // 0x0189(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class Askyfish_bp_C*>                  CurrentSkyfishes;                                  // 0x0190(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnTemplate, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class Askyfish_bp_C*>                  CurrentSkyfishes;                                  // 0x0190(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance)
 	float                                         SkyfishSpawnDepth;                                 // 0x01A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector2D                              KiteAcceleration;                                  // 0x01A4(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector2D                              KiteVelocity;                                      // 0x01AC(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

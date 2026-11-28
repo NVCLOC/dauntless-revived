@@ -21,9 +21,9 @@ SDK_PARAM_NAMESPACE_START
 struct quest_event_audio_bp_C_OnProcessLocalizationDetailed final
 {
 public:
-	TArray<struct FDialogText>                    StringsToLoc;                                      // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FDialogText>                    LocLines;                                          // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FDialogText>                    K2Node_MakeArray_Array;                            // 0x0020(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FDialogText>                    StringsToLoc;                                      // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FDialogText>                    LocLines;                                          // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FDialogText>                    K2Node_MakeArray_Array;                            // 0x0020(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_quest_event_audio_bp_C_OnProcessLocalizationDetailed;
 

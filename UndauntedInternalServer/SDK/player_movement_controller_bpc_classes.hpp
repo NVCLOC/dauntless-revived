@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "EPlayerStatesDefault_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "EPlayerStatesDefault_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -23,7 +23,7 @@ class Uplayer_movement_controller_bpc_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TMap<EPlayerStatesDefault, float>             MinDeflectionAnglesByPlayerState;                  // 0x00B8(0x0050)(Edit, BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance)
+	TMap<EPlayerStatesDefault, float>             MinDeflectionAnglesByPlayerState;                  // 0x00B8(0x0050)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, DisableEditOnInstance)
 	class UArchonCharacterMovementComponent*      CachedMovement_Component;                          // 0x0108(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         DefaultMinDeflectionAngle;                         // 0x0110(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

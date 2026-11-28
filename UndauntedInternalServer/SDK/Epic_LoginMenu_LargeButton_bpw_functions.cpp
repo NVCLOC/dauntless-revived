@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UEpic_LoginMenu_LargeButton_bpw_C::ExecuteUbergraph_Epic_LoginMenu_LargeButton_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "ExecuteUbergraph_Epic_LoginMenu_LargeButton_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "Epic_LoginMenu_LargeButton_bpw_C", "ExecuteUbergraph_Epic_LoginMenu_LargeButton_bpw", FuncInfo);
 
 	Params::Epic_LoginMenu_LargeButton_bpw_C_ExecuteUbergraph_Epic_LoginMenu_LargeButton_bpw Parms{};
 
@@ -41,10 +39,8 @@ void UEpic_LoginMenu_LargeButton_bpw_C::ExecuteUbergraph_Epic_LoginMenu_LargeBut
 
 void UEpic_LoginMenu_LargeButton_bpw_C::Destruct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "Destruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void UEpic_LoginMenu_LargeButton_bpw_C::Destruct()
 
 void UEpic_LoginMenu_LargeButton_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void UEpic_LoginMenu_LargeButton_bpw_C::Construct()
 
 void UEpic_LoginMenu_LargeButton_bpw_C::HandleInputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "HandleInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleInputSwap", FnName));
 
 	Params::Epic_LoginMenu_LargeButton_bpw_C_HandleInputSwap Parms{};
 
@@ -89,10 +81,8 @@ void UEpic_LoginMenu_LargeButton_bpw_C::HandleInputSwap(const bool UsingGamepad)
 
 void UEpic_LoginMenu_LargeButton_bpw_C::BndEvt__ButtonWidget_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "BndEvt__ButtonWidget_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ButtonWidget_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void UEpic_LoginMenu_LargeButton_bpw_C::BndEvt__ButtonWidget_K2Node_ComponentBou
 
 void UEpic_LoginMenu_LargeButton_bpw_C::BndEvt__ButtonWidget_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "BndEvt__ButtonWidget_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ButtonWidget_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -119,10 +107,8 @@ void UEpic_LoginMenu_LargeButton_bpw_C::BndEvt__ButtonWidget_K2Node_ComponentBou
 
 void UEpic_LoginMenu_LargeButton_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::Epic_LoginMenu_LargeButton_bpw_C_PreConstruct Parms{};
 
@@ -137,10 +123,8 @@ void UEpic_LoginMenu_LargeButton_bpw_C::PreConstruct(bool IsDesignTime)
 
 void UEpic_LoginMenu_LargeButton_bpw_C::BndEvt__ButtonWidget_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "BndEvt__ButtonWidget_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ButtonWidget_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +137,8 @@ void UEpic_LoginMenu_LargeButton_bpw_C::BndEvt__ButtonWidget_K2Node_ComponentBou
 
 void UEpic_LoginMenu_LargeButton_bpw_C::RefreshGamepadInputKey(bool bIsUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "RefreshGamepadInputKey");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshGamepadInputKey", FnName));
 
 	Params::Epic_LoginMenu_LargeButton_bpw_C_RefreshGamepadInputKey Parms{};
 
@@ -175,10 +157,8 @@ void UEpic_LoginMenu_LargeButton_bpw_C::RefreshGamepadInputKey(bool bIsUsingGame
 
 struct FEventReply UEpic_LoginMenu_LargeButton_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::Epic_LoginMenu_LargeButton_bpw_C_OnFocusReceived Parms{};
 
@@ -198,10 +178,8 @@ struct FEventReply UEpic_LoginMenu_LargeButton_bpw_C::OnFocusReceived(const stru
 
 void UEpic_LoginMenu_LargeButton_bpw_C::SetEnabled(bool bIsEnabled_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Epic_LoginMenu_LargeButton_bpw_C", "SetEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEnabled", FnName));
 
 	Params::Epic_LoginMenu_LargeButton_bpw_C_SetEnabled Parms{};
 

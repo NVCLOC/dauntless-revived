@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
+#include "badge_display_info_structs.hpp"
 #include "rankings_enum_structs.hpp"
 #include "Archon_structs.hpp"
-#include "badge_display_info_structs.hpp"
-#include "badge_infos_structs.hpp"
 #include "player_highlight_info_structs.hpp"
-#include "badge_elite_status_structs.hpp"
+#include "badge_infos_structs.hpp"
 #include "badge_score_data_structs.hpp"
+#include "badge_elite_status_structs.hpp"
 #include "badge_compare_structs.hpp"
 
 
@@ -28,12 +28,12 @@ SDK_PARAM_NAMESPACE_START
 struct end_of_hunt_function_library_C_GetBadgeDisplayInfoForPlayer final
 {
 public:
-	TArray<struct Fbadge_infos>                   BadgeInfos;                                        // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fbadge_infos>                   BadgeInfos;                                        // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	int32                                         MaxBadgesToDisplay;                                // 0x0010(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerState*                           SelectedPlayerState;                               // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fbadge_display_info>            BadgeDisplayInfo;                                  // 0x0028(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct Fbadge_display_info>            BadgeDisplayInfo;                                  // 0x0028(0x0010)(Parm, OutParm, ZeroConstructor)
 	float                                         TotalBadgeImpressivenessScore;                     // 0x0038(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_3C[0x4];                                       // 0x003C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UClass*                                 BestBadgeClass;                                    // 0x0040(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -43,7 +43,7 @@ public:
 	class UClass*                                 L_BestBadgeClass;                                  // 0x0050(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         L_TotalImpressiveness;                             // 0x0058(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         L_Index;                                           // 0x005C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fbadge_display_info>            LocalBadgeDisplayInfo;                             // 0x0060(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbadge_display_info>            LocalBadgeDisplayInfo;                             // 0x0060(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0070(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0074(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0078(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -57,7 +57,7 @@ public:
 	uint8                                         Pad_8D[0x3];                                       // 0x008D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0090(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable_2;                   // 0x0094(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fbadge_infos                           CallFunc_Array_Get_Item;                           // 0x0098(0x0018)(HasGetValueTypeHash)
+	struct Fbadge_infos                           CallFunc_Array_Get_Item;                           // 0x0098(0x0018)(ZeroConstructor, HasGetValueTypeHash)
 	struct Fbadge_score_data                      CallFunc_Array_Get_Item_1;                         // 0x00B0(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x00C0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x00C4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -94,7 +94,7 @@ DUMPER7_ASSERTS_end_of_hunt_function_library_C_GetBadgeDisplayInfoForPlayer;
 struct end_of_hunt_function_library_C_CalculateMoth final
 {
 public:
-	TArray<struct Fplayer_highlight_info>         PlayerScorePairs;                                  // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fplayer_highlight_info>         PlayerScorePairs;                                  // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	float                                         RandomVariance;                                    // 0x0010(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -133,13 +133,13 @@ DUMPER7_ASSERTS_end_of_hunt_function_library_C_CalculateMoth;
 struct end_of_hunt_function_library_C_CalculateBestMothBadge final
 {
 public:
-	TArray<struct Fbadge_display_info>            SortedBadgeDisplayInfos;                           // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fbadge_display_info>            SortedBadgeDisplayInfos;                           // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         BestIndex;                                         // 0x0018(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ElitesExist;                                       // 0x001C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1D[0x3];                                       // 0x001D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<int32>                                 PotentialBadges2;                                  // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<int32>                                 PotentialBadges;                                   // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<int32>                                 PotentialBadges2;                                  // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<int32>                                 PotentialBadges;                                   // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -202,18 +202,18 @@ DUMPER7_ASSERTS_end_of_hunt_function_library_C_GetRankForScore;
 struct end_of_hunt_function_library_C_CalculateBoostedRewards final
 {
 public:
-	TArray<struct FHunt_BoostedRewardEntry>       ConditionalBoostedRewards;                         // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FHunt_BoostedRewardEntry>       ConditionalBoostedRewards;                         // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class AArchonPlayerController*                PlayerController;                                  // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FPlayFabCatalogItemQuantity>    ItemsToRemoveFromInventory;                        // 0x0020(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FPlayFabCatalogItemQuantity>    RewardItems;                                       // 0x0030(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FPlayFabCatalogItemQuantity>    L_FoundRequiredItems;                              // 0x0040(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FPlayFabCatalogItemQuantity>    ItemsToRemoveFromInventory;                        // 0x0020(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FPlayFabCatalogItemQuantity>    RewardItems;                                       // 0x0030(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FPlayFabCatalogItemQuantity>    L_FoundRequiredItems;                              // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class AArchonInventory*                       L_Inventory;                                       // 0x0050(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FPlayFabCatalogItemQuantity            L_ItemToAdd;                                       // 0x0058(0x0018)(Edit, BlueprintVisible)
 	float                                         L_RewardScale;                                     // 0x0070(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_74[0x4];                                       // 0x0074(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FPlayFabCatalogItemQuantity>    L_ItemsToRemove;                                   // 0x0078(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FPlayFabCatalogItemQuantity>    L_ItemsToAdd;                                      // 0x0088(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FPlayFabCatalogItemQuantity>    L_ItemsToRemove;                                   // 0x0078(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FPlayFabCatalogItemQuantity>    L_ItemsToAdd;                                      // 0x0088(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0098(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_GetTotalPatrolBoostCount_ReturnValue;     // 0x009C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x00A0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -254,7 +254,7 @@ public:
 	uint8                                         Pad_17E[0x2];                                      // 0x017E(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_3;                 // 0x0180(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_184[0x4];                                      // 0x0184(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FPlayFabCatalogItemQuantity>    CallFunc_GetPatrolChestBonusRewards_Rewards;       // 0x0188(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FPlayFabCatalogItemQuantity>    CallFunc_GetPatrolChestBonusRewards_Rewards;       // 0x0188(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_GetPatrolChestBonusRewards_ReturnValue;   // 0x0198(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_199[0x7];                                      // 0x0199(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPlayFabCatalogItemQuantity            CallFunc_Array_Get_Item_3;                         // 0x01A0(0x0018)()

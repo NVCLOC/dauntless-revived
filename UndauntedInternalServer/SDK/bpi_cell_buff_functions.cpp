@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ibpi_cell_buff_C::SetMagnitudeFromCell(float NewMagnitude)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_cell_buff_C", "SetMagnitudeFromCell");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetMagnitudeFromCell", FnName));
 
 	Params::bpi_cell_buff_C_SetMagnitudeFromCell Parms{};
 
@@ -43,10 +41,8 @@ void Ibpi_cell_buff_C::SetMagnitudeFromCell(float NewMagnitude)
 
 void Ibpi_cell_buff_C::SetRankFromCell(int32 NewRank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("bpi_cell_buff_C", "SetRankFromCell");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetRankFromCell", FnName));
 
 	Params::bpi_cell_buff_C_SetRankFromCell Parms{};
 

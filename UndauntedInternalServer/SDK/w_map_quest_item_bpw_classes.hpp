@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_map_quest_item_bpw.w_map_quest_item_bpw_C
-// 0x0000 (0x02F8 - 0x02F8)
+// 0x0000 (0x02F0 - 0x02F0)
 class Uw_map_quest_item_bpw_C final : public UMapQuestItemWidget
 {
 public:

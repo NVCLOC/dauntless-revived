@@ -10,9 +10,20 @@
 
 #include "Basic.hpp"
 
+#include "CoreUObject_structs.hpp"
+
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
+
+// Function ClothingSystemRuntimeNv.ClothingSimulationInteractorNv.EnableGravityOverride
+// 0x000C (0x000C - 0x0000)
+struct ClothingSimulationInteractorNv_EnableGravityOverride final
+{
+public:
+	struct FVector                                InVector;                                          // 0x0000(0x000C)(ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_ClothingSimulationInteractorNv_EnableGravityOverride;
 
 // Function ClothingSystemRuntimeNv.ClothingSimulationInteractorNv.SetAnimDriveDamperStiffness
 // 0x0004 (0x0004 - 0x0000)
@@ -22,6 +33,15 @@ public:
 	float                                         InStiffness;                                       // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_ClothingSimulationInteractorNv_SetAnimDriveDamperStiffness;
+
+// Function ClothingSystemRuntimeNv.ClothingSimulationInteractorNv.SetAnimDriveSpringStiffness
+// 0x0004 (0x0004 - 0x0000)
+struct ClothingSimulationInteractorNv_SetAnimDriveSpringStiffness final
+{
+public:
+	float                                         InStiffness;                                       // 0x0000(0x0004)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_ClothingSimulationInteractorNv_SetAnimDriveSpringStiffness;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

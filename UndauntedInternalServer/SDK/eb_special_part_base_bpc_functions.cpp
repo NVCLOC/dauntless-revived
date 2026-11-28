@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ueb_special_part_base_bpc_C::ExecuteUbergraph_eb_special_part_base_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_special_part_base_bpc_C", "ExecuteUbergraph_eb_special_part_base_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "eb_special_part_base_bpc_C", "ExecuteUbergraph_eb_special_part_base_bpc", FuncInfo);
 
 	Params::eb_special_part_base_bpc_C_ExecuteUbergraph_eb_special_part_base_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Ueb_special_part_base_bpc_C::ExecuteUbergraph_eb_special_part_base_bpc(int3
 
 void Ueb_special_part_base_bpc_C::OnWeaponPartEquipped()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_special_part_base_bpc_C", "OnWeaponPartEquipped");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWeaponPartEquipped", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Ueb_special_part_base_bpc_C::OnWeaponPartEquipped()
 
 void Ueb_special_part_base_bpc_C::OnComboNextMove(const struct FWeaponComboData& WeaponComboData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_special_part_base_bpc_C", "OnComboNextMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboNextMove", FnName));
 
 	Params::eb_special_part_base_bpc_C_OnComboNextMove Parms{};
 
@@ -77,10 +71,8 @@ void Ueb_special_part_base_bpc_C::OnComboNextMove(const struct FWeaponComboData&
 
 void Ueb_special_part_base_bpc_C::IsSpecialActive(bool* Active) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_special_part_base_bpc_C", "IsSpecialActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsSpecialActive", FnName));
 
 	Params::eb_special_part_base_bpc_C_IsSpecialActive Parms{};
 

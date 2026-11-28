@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
-#include "base_debuff_classes.hpp"
-#include "GameplayTags_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
+#include "base_debuff_classes.hpp"
+#include "Engine_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "GameplayTags_structs.hpp"
 #include "AkAudio_structs.hpp"
 
 
@@ -50,13 +50,14 @@ public:
 	class Ufloating_combat_text_bpc_C*            OwnerCombatTextComponent;                          // 0x0678(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ApplyBlazeMaterial;                                // 0x0680(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_681[0x7];                                      // 0x0681(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FGameplayTag>                   ExtraDamageTags;                                   // 0x0688(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   ExtraDamageTags;                                   // 0x0688(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	void ExecuteUbergraph_dot_base_debuff(int32 EntryPoint);
 	void TriggerCombatText(float DamageAmount);
 	void MulticastOnAdded();
 	void AuthDoDamage();
+	void ReceiveDestroyed();
 	void ReceiveTick(float DeltaSeconds);
 	void UpdateEffectTime(float Duration);
 	void StartPersistentAudio();
@@ -64,7 +65,6 @@ public:
 	void StartPersistentVFX();
 	void StopPersistentVFX();
 	void OnAdded();
-	void ReceiveDestroyed();
 
 public:
 	static class UClass* StaticClass()

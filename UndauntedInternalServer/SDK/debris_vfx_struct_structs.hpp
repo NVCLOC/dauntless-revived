@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 struct Fdebris_vfx_struct final
 {
 public:
-	TArray<struct Fdebris_vfx_intensity_emitter_struct> vfx_asset_32_A8424F344C7A86702A76D4B8AD97704B; // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fdebris_vfx_intensity_emitter_struct> vfx_asset_32_A8424F344C7A86702A76D4B8AD97704B; // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fdebris_vfx_struct;
 

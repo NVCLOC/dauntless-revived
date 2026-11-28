@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UHealthStamina_bpw_C::ExecuteUbergraph_HealthStamina_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HealthStamina_bpw_C", "ExecuteUbergraph_HealthStamina_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "HealthStamina_bpw_C", "ExecuteUbergraph_HealthStamina_bpw", FuncInfo);
 
 	Params::HealthStamina_bpw_C_ExecuteUbergraph_HealthStamina_bpw Parms{};
 
@@ -43,10 +41,8 @@ void UHealthStamina_bpw_C::ExecuteUbergraph_HealthStamina_bpw(int32 EntryPoint)
 
 void UHealthStamina_bpw_C::OnShieldStaminaStateChanged(float CurrentShield)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HealthStamina_bpw_C", "OnShieldStaminaStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShieldStaminaStateChanged", FnName));
 
 	Params::HealthStamina_bpw_C_OnShieldStaminaStateChanged Parms{};
 
@@ -63,10 +59,8 @@ void UHealthStamina_bpw_C::OnShieldStaminaStateChanged(float CurrentShield)
 
 void UHealthStamina_bpw_C::OnShieldStateChanged(float CurrentShield)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HealthStamina_bpw_C", "OnShieldStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShieldStateChanged", FnName));
 
 	Params::HealthStamina_bpw_C_OnShieldStateChanged Parms{};
 
@@ -81,10 +75,8 @@ void UHealthStamina_bpw_C::OnShieldStateChanged(float CurrentShield)
 
 void UHealthStamina_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HealthStamina_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

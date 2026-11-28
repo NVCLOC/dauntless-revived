@@ -40,15 +40,14 @@ public:
 };
 DUMPER7_ASSERTS_w_loadout_assign_gear_weapon_tabs_C_ExecuteUbergraph_w_loadout_assign_gear_weapon_tabs;
 
-// Function w_loadout_assign_gear_weapon_tabs.w_loadout_assign_gear_weapon_tabs_C.UpdateButtonHints
-// 0x0050 (0x0050 - 0x0000)
-struct w_loadout_assign_gear_weapon_tabs_C_UpdateButtonHints final
+// Function w_loadout_assign_gear_weapon_tabs.w_loadout_assign_gear_weapon_tabs_C.OnLoaded_A058EA6248D678A919D5DF91172B33B1
+// 0x0008 (0x0008 - 0x0000)
+struct w_loadout_assign_gear_weapon_tabs_C_OnLoaded_A058EA6248D678A919D5DF91172B33B1 final
 {
 public:
-	TSoftObjectPtr<class UTexture2D>              PreviousButton;                                    // 0x0000(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-	TSoftObjectPtr<class UTexture2D>              NextButton;                                        // 0x0028(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_w_loadout_assign_gear_weapon_tabs_C_UpdateButtonHints;
+DUMPER7_ASSERTS_w_loadout_assign_gear_weapon_tabs_C_OnLoaded_A058EA6248D678A919D5DF91172B33B1;
 
 // Function w_loadout_assign_gear_weapon_tabs.w_loadout_assign_gear_weapon_tabs_C.OnLoaded_A058EA6248D678A919D5DF91A44D5CAE
 // 0x0008 (0x0008 - 0x0000)
@@ -59,14 +58,15 @@ public:
 };
 DUMPER7_ASSERTS_w_loadout_assign_gear_weapon_tabs_C_OnLoaded_A058EA6248D678A919D5DF91A44D5CAE;
 
-// Function w_loadout_assign_gear_weapon_tabs.w_loadout_assign_gear_weapon_tabs_C.OnLoaded_A058EA6248D678A919D5DF91172B33B1
-// 0x0008 (0x0008 - 0x0000)
-struct w_loadout_assign_gear_weapon_tabs_C_OnLoaded_A058EA6248D678A919D5DF91172B33B1 final
+// Function w_loadout_assign_gear_weapon_tabs.w_loadout_assign_gear_weapon_tabs_C.UpdateButtonHints
+// 0x0050 (0x0050 - 0x0000)
+struct w_loadout_assign_gear_weapon_tabs_C_UpdateButtonHints final
 {
 public:
-	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	TSoftObjectPtr<class UTexture2D>              PreviousButton;                                    // 0x0000(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+	TSoftObjectPtr<class UTexture2D>              NextButton;                                        // 0x0028(0x0028)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_w_loadout_assign_gear_weapon_tabs_C_OnLoaded_A058EA6248D678A919D5DF91172B33B1;
+DUMPER7_ASSERTS_w_loadout_assign_gear_weapon_tabs_C_UpdateButtonHints;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

@@ -11,11 +11,11 @@
 #include "Basic.hpp"
 
 #include "Archon_structs.hpp"
-#include "Engine_structs.hpp"
-#include "LocalizationFramework_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "morphtargetname_value_struct_structs.hpp"
+#include "Engine_structs.hpp"
 #include "npc_facemorph_enum_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "LocalizationFramework_structs.hpp"
 #include "umg_spawn_interaction_bp_classes.hpp"
 
 
@@ -52,7 +52,7 @@ public:
 	int32                                         Armor_Legs_SecondaryColor;                         // 0x03DC(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Armor_Legs_TertiaryColor;                          // 0x03E0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_3E4[0x4];                                      // 0x03E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInstanceDynamic*>       DynamicMaterials;                                  // 0x03E8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       DynamicMaterials;                                  // 0x03E8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	EArmourDyeSurfaceType                         Armour_Arms_PrimarySurface;                        // 0x03F8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EArmourDyeSurfaceType                         Armour_Arms_SecondarySurface;                      // 0x03F9(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EArmourDyeSurfaceType                         Armour_Arms_TertiarySurface;                       // 0x03FA(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -63,7 +63,7 @@ public:
 	EArmourDyeSurfaceType                         Armour_Legs_SecondarySurface;                      // 0x03FF(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EArmourDyeSurfaceType                         Armour_Legs_TertiarySurface;                       // 0x0400(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_401[0x7];                                      // 0x0401(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInstanceDynamic*>       DynamicSkinMaterials;                              // 0x0408(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       DynamicSkinMaterials;                              // 0x0408(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	bool                                          HasCustomHeadMorph;                                // 0x0418(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	Enpc_facemorph_enum                           FaceMorphPresets;                                  // 0x0419(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_41A[0x2];                                      // 0x041A(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
@@ -73,7 +73,7 @@ public:
 	struct FLinearColor                           HairColour;                                        // 0x044C(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FLinearColor                           BrowColour;                                        // 0x045C(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_46C[0x4];                                      // 0x046C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fmorphtargetname_value_struct>  HeadMorphArray;                                    // 0x0470(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fmorphtargetname_value_struct>  HeadMorphArray;                                    // 0x0470(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FLinearColor                           BeardColour;                                       // 0x0480(0x0010)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UTexture2D*                             chest_cutmask_override;                            // 0x0490(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UTexture2D*                             legs_cutmask_override;                             // 0x0498(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntpass_reminder_popup_C::ExecuteUbergraph_huntpass_reminder_popup(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_reminder_popup_C", "ExecuteUbergraph_huntpass_reminder_popup");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_reminder_popup_C", "ExecuteUbergraph_huntpass_reminder_popup", FuncInfo);
 
 	Params::huntpass_reminder_popup_C_ExecuteUbergraph_huntpass_reminder_popup Parms{};
 
@@ -43,10 +41,8 @@ void Uhuntpass_reminder_popup_C::ExecuteUbergraph_huntpass_reminder_popup(int32 
 
 void Uhuntpass_reminder_popup_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_reminder_popup_C", "OnAnimationFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationFinished", FnName));
 
 	Params::huntpass_reminder_popup_C_OnAnimationFinished Parms{};
 
@@ -61,10 +57,8 @@ void Uhuntpass_reminder_popup_C::OnAnimationFinished(const class UWidgetAnimatio
 
 void Uhuntpass_reminder_popup_C::TriggerDisplayPopup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_reminder_popup_C", "TriggerDisplayPopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerDisplayPopup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

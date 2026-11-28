@@ -18,7 +18,7 @@ SDK_NAMESPACE_START
 struct FNiagaraCompileHash final
 {
 public:
-	TArray<uint8>                                 DataHash;                                          // 0x0000(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<uint8>                                 DataHash;                                          // 0x0000(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 };
 DUMPER7_ASSERTS_FNiagaraCompileHash;
 

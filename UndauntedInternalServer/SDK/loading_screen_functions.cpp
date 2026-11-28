@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uloading_screen_C::ExecuteUbergraph_loading_screen(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loading_screen_C", "ExecuteUbergraph_loading_screen");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "loading_screen_C", "ExecuteUbergraph_loading_screen", FuncInfo);
 
 	Params::loading_screen_C_ExecuteUbergraph_loading_screen Parms{};
 
@@ -41,10 +39,8 @@ void Uloading_screen_C::ExecuteUbergraph_loading_screen(int32 EntryPoint)
 
 void Uloading_screen_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("loading_screen_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_button_toggle_patrol_chest_C::ExecuteUbergraph_w_button_toggle_patrol_chest(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_toggle_patrol_chest_C", "ExecuteUbergraph_w_button_toggle_patrol_chest");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_button_toggle_patrol_chest_C", "ExecuteUbergraph_w_button_toggle_patrol_chest", FuncInfo);
 
 	Params::w_button_toggle_patrol_chest_C_ExecuteUbergraph_w_button_toggle_patrol_chest Parms{};
 
@@ -43,10 +41,8 @@ void Uw_button_toggle_patrol_chest_C::ExecuteUbergraph_w_button_toggle_patrol_ch
 
 void Uw_button_toggle_patrol_chest_C::OnToggled(bool bToggledOn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_toggle_patrol_chest_C", "OnToggled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnToggled", FnName));
 
 	Params::w_button_toggle_patrol_chest_C_OnToggled Parms{};
 
@@ -61,10 +57,8 @@ void Uw_button_toggle_patrol_chest_C::OnToggled(bool bToggledOn)
 
 void Uw_button_toggle_patrol_chest_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_toggle_patrol_chest_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uw_button_toggle_patrol_chest_C::BndEvt__ActualButton_K2Node_ComponentBound
 
 void Uw_button_toggle_patrol_chest_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_toggle_patrol_chest_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uw_button_toggle_patrol_chest_C::BndEvt__ActualButton_K2Node_ComponentBound
 
 void Uw_button_toggle_patrol_chest_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_toggle_patrol_chest_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::w_button_toggle_patrol_chest_C_OnInputSwap Parms{};
 
@@ -111,10 +101,8 @@ void Uw_button_toggle_patrol_chest_C::OnInputSwap(const bool bUsingGamepad)
 
 void Uw_button_toggle_patrol_chest_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_button_toggle_patrol_chest_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_button_toggle_patrol_chest_C_PreConstruct Parms{};
 

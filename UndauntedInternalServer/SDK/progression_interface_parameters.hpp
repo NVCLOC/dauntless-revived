@@ -40,8 +40,8 @@ DUMPER7_ASSERTS_progression_interface_C_RequestPendingRewards;
 struct progression_interface_C_GetObjectivesProgressedDuringHunt final
 {
 public:
-	TArray<struct FQuestObjectiveChangedEvent>    HuntQuestsProgressed;                              // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FChallengeObjectiveModifiedEvent> HuntChallengesProgressed;                        // 0x0010(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct FQuestObjectiveChangedEvent>    HuntQuestsProgressed;                              // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FChallengeObjectiveModifiedEvent> HuntChallengesProgressed;                        // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_progression_interface_C_GetObjectivesProgressedDuringHunt;
 

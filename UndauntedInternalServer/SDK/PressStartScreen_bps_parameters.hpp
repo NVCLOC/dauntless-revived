@@ -53,6 +53,15 @@ public:
 };
 DUMPER7_ASSERTS_PressStartScreen_bps_C_PreConstruct;
 
+// Function PressStartScreen_bps.PressStartScreen_bps_C.GetDefaultFocusedWidget
+// 0x0008 (0x0008 - 0x0000)
+struct PressStartScreen_bps_C_GetDefaultFocusedWidget final
+{
+public:
+	class UWidget*                                ReturnValue;                                       // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_PressStartScreen_bps_C_GetDefaultFocusedWidget;
+
 // Function PressStartScreen_bps.PressStartScreen_bps_C.Internal_OnDismissRequested
 // 0x0004 (0x0004 - 0x0000)
 struct PressStartScreen_bps_C_Internal_OnDismissRequested final
@@ -74,15 +83,6 @@ public:
 	struct FEventReply                            CallFunc_SetUserFocus_ReturnValue;                 // 0x01B0(0x00B8)()
 };
 DUMPER7_ASSERTS_PressStartScreen_bps_C_OnFocusReceived;
-
-// Function PressStartScreen_bps.PressStartScreen_bps_C.GetDefaultFocusedWidget
-// 0x0008 (0x0008 - 0x0000)
-struct PressStartScreen_bps_C_GetDefaultFocusedWidget final
-{
-public:
-	class UWidget*                                ReturnValue;                                       // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_PressStartScreen_bps_C_GetDefaultFocusedWidget;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

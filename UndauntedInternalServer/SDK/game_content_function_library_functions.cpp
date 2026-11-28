@@ -27,10 +27,8 @@ SDK_NAMESPACE_START
 
 void Ugame_content_function_library_C::Chosen_Encounter_Content_to_Game_Content_Spec(struct FChosenEncounterContent& EncounterContent, int32 OverrideContentLevel, const struct FDataTableRowHandle& TuningPresetRow, class UObject* __WorldContext, class UGameModeContentSpecification** CreatedSpec)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("game_content_function_library_C", "Chosen Encounter Content to Game Content Spec");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "game_content_function_library_C", "Chosen Encounter Content to Game Content Spec", FuncInfo);
 
 	Params::game_content_function_library_C_Chosen_Encounter_Content_to_Game_Content_Spec Parms{};
 
@@ -60,10 +58,8 @@ void Ugame_content_function_library_C::Chosen_Encounter_Content_to_Game_Content_
 
 void Ugame_content_function_library_C::GeneratedEncounterToMultiBehemothSpec(struct FGeneratedEncounter& GeneratedEncounter, class UObject* __WorldContext1, int32 OverrideContentLevel, const struct FDataTableRowHandle& TuningPresetRow, class UObject* __WorldContext, class Umulti_behemoth_content_spec_C** MultiBehemothSpec)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("game_content_function_library_C", "GeneratedEncounterToMultiBehemothSpec");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "game_content_function_library_C", "GeneratedEncounterToMultiBehemothSpec", FuncInfo);
 
 	Params::game_content_function_library_C_GeneratedEncounterToMultiBehemothSpec Parms{};
 
@@ -83,7 +79,7 @@ void Ugame_content_function_library_C::GeneratedEncounterToMultiBehemothSpec(str
 
 
 // Function game_content_function_library.game_content_function_library_C.GetFirstParentMatchingQuery
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UPhxBaseGameContent*              ContentToSearchParentsOf                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct FGameplayTagQuery&         TagQuery                                               (BlueprintVisible, BlueprintReadOnly, Parm)
@@ -94,10 +90,8 @@ void Ugame_content_function_library_C::GeneratedEncounterToMultiBehemothSpec(str
 
 void Ugame_content_function_library_C::GetFirstParentMatchingQuery(class UPhxBaseGameContent* ContentToSearchParentsOf, const struct FGameplayTagQuery& TagQuery, bool RequireParentHasOwnedGameplayActors, bool RequireParentHasParticipants, class UObject* __WorldContext, class UPhxBaseCompositeGameContent** MatchingParentContent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("game_content_function_library_C", "GetFirstParentMatchingQuery");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "game_content_function_library_C", "GetFirstParentMatchingQuery", FuncInfo);
 
 	Params::game_content_function_library_C_GetFirstParentMatchingQuery Parms{};
 
@@ -127,10 +121,8 @@ void Ugame_content_function_library_C::GetFirstParentMatchingQuery(class UPhxBas
 
 void Ugame_content_function_library_C::ConstructBeamRequest(const struct FDataTableRowHandle& BeamRequestTemplate, class UClass* BeamClass, class FName DamageRow, class AActor* OptionalTargetActor, class UObject* __WorldContext, bool* Succeeded, struct Fbeam_request* BeamRequest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("game_content_function_library_C", "ConstructBeamRequest");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "game_content_function_library_C", "ConstructBeamRequest", FuncInfo);
 
 	Params::game_content_function_library_C_ConstructBeamRequest Parms{};
 
@@ -151,19 +143,17 @@ void Ugame_content_function_library_C::ConstructBeamRequest(const struct FDataTa
 
 
 // Function game_content_function_library.game_content_function_library_C.FilterOutEmptyContentLocations
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AActor*>&                  ContentLocations                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<EGameContentState>&              RequireOneOfTheseContentStates                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class AActor*>&                  ContentLocations                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<EGameContentState>&              RequireOneOfTheseContentStates                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AActor*>*                  ContentLocationsWithContentInThem                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AActor*>*                  ContentLocationsWithContentInThem                      (Parm, OutParm, ZeroConstructor)
 
 void Ugame_content_function_library_C::FilterOutEmptyContentLocations(TArray<class AActor*>& ContentLocations, TArray<EGameContentState>& RequireOneOfTheseContentStates, class UObject* __WorldContext, TArray<class AActor*>* ContentLocationsWithContentInThem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("game_content_function_library_C", "FilterOutEmptyContentLocations");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "game_content_function_library_C", "FilterOutEmptyContentLocations", FuncInfo);
 
 	Params::game_content_function_library_C_FilterOutEmptyContentLocations Parms{};
 
@@ -182,18 +172,16 @@ void Ugame_content_function_library_C::FilterOutEmptyContentLocations(TArray<cla
 
 
 // Function game_content_function_library.game_content_function_library_C.GetAllContentInHierarchyRecursive
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UPhxBaseGameContent*              ContentToCheck                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPhxBaseGameContent*>*     ChildGameContents                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UPhxBaseGameContent*>*     ChildGameContents                                      (Parm, OutParm, ZeroConstructor)
 
 void Ugame_content_function_library_C::GetAllContentInHierarchyRecursive(class UPhxBaseGameContent* ContentToCheck, class UObject* __WorldContext, TArray<class UPhxBaseGameContent*>* ChildGameContents)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("game_content_function_library_C", "GetAllContentInHierarchyRecursive");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "game_content_function_library_C", "GetAllContentInHierarchyRecursive", FuncInfo);
 
 	Params::game_content_function_library_C_GetAllContentInHierarchyRecursive Parms{};
 
@@ -208,20 +196,18 @@ void Ugame_content_function_library_C::GetAllContentInHierarchyRecursive(class U
 
 
 // Function game_content_function_library.game_content_function_library_C.GetAllContentImplementingInterface
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UPhxBaseGameContent*              ParentContent                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UClass*                           Interface                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<EGameContentState>&              RequireOneOfTheseStates                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<EGameContentState>&              RequireOneOfTheseStates                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPhxBaseGameContent*>*     ChildContentImplementingInterface                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UPhxBaseGameContent*>*     ChildContentImplementingInterface                      (Parm, OutParm, ZeroConstructor)
 
 void Ugame_content_function_library_C::GetAllContentImplementingInterface(class UPhxBaseGameContent* ParentContent, class UClass* Interface, TArray<EGameContentState>& RequireOneOfTheseStates, class UObject* __WorldContext, TArray<class UPhxBaseGameContent*>* ChildContentImplementingInterface)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("game_content_function_library_C", "GetAllContentImplementingInterface");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "game_content_function_library_C", "GetAllContentImplementingInterface", FuncInfo);
 
 	Params::game_content_function_library_C_GetAllContentImplementingInterface Parms{};
 
@@ -240,19 +226,17 @@ void Ugame_content_function_library_C::GetAllContentImplementingInterface(class 
 
 
 // Function game_content_function_library.game_content_function_library_C.GetGameContentsInStates
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UPhxBaseGameContent*>&     GameContents                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<EGameContentState>&              AllowedContentStates                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UPhxBaseGameContent*>&     GameContents                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<EGameContentState>&              AllowedContentStates                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UPhxBaseGameContent*>*     ContentsMatchingStates                                 (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UPhxBaseGameContent*>*     ContentsMatchingStates                                 (Parm, OutParm, ZeroConstructor)
 
 void Ugame_content_function_library_C::GetGameContentsInStates(TArray<class UPhxBaseGameContent*>& GameContents, TArray<EGameContentState>& AllowedContentStates, class UObject* __WorldContext, TArray<class UPhxBaseGameContent*>* ContentsMatchingStates)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("game_content_function_library_C", "GetGameContentsInStates");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "game_content_function_library_C", "GetGameContentsInStates", FuncInfo);
 
 	Params::game_content_function_library_C_GetGameContentsInStates Parms{};
 

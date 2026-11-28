@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "LocalizationFramework_structs.hpp"
-#include "npc_ui_struct_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
-#include "city_interactive_npc_bp_classes.hpp"
+#include "Archon_structs.hpp"
+#include "LocalizationFramework_structs.hpp"
 #include "EquipmentVendor_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "E_aspect_mode_structs.hpp"
+#include "npc_ui_struct_structs.hpp"
+#include "city_interactive_npc_bp_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -63,20 +63,20 @@ public:
 	uint8                                         Pad_601[0x7];                                      // 0x0601(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UAnimMontage*                           InCameraEntryMontage;                              // 0x0608(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAnimMontage*                           InCameraIdleMontage;                               // 0x0610(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UAnimMontage*>                   InCameraRandomTicksMontages;                       // 0x0618(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UAnimMontage*>                   InCameraRandomTicksMontages;                       // 0x0618(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FTimerHandle                           TransitionTimer;                                   // 0x0628(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
 	class FText                                   OverrideQuestButtonLabel;                          // 0x0630(0x0018)(Edit, BlueprintVisible)
 	class UClass*                                 OverrideQuestButtonUI;                             // 0x0648(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AActor*                                 NPCViewTarget;                                     // 0x0650(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UDataTable*>                     CraftedItemCatalogList;                            // 0x0658(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Fnpc_ui_struct>                 NPCInteractionWidgets;                             // 0x0668(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UDataTable*>                     CraftedItemCatalogList;                            // 0x0658(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct Fnpc_ui_struct>                 NPCInteractionWidgets;                             // 0x0668(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class FName                                   ProgressTrackName;                                 // 0x0678(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UClass*>                         NPCConditionalMarkers;                             // 0x0680(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UClass*>                         NPCConditionalMarkers;                             // 0x0680(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FScreenAccessRequirement               NPCConditionalMarkerRequirements;                  // 0x0690(0x0058)(Edit, BlueprintVisible)
-	TArray<struct FScreenAccessButton>            NPC_ConditionalScreens;                            // 0x06E8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FScreenAccessButton>            NPC_ConditionalScreens;                            // 0x06E8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FRotator                               NPC_CameraRotation;                                // 0x06F8(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
 	struct FVector                                NPC_Camera_Location;                               // 0x0704(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
-	TArray<class Uconditional_marker_C*>          NPCConditionalMarkerEvaluators;                    // 0x0710(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class Uconditional_marker_C*>          NPCConditionalMarkerEvaluators;                    // 0x0710(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UClass*                                 PreviousMarker;                                    // 0x0720(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          bHasAcceptedQuests;                                // 0x0728(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
 	bool                                          bDidAcceptedQuestMarkerChange;                     // 0x0729(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
@@ -98,10 +98,8 @@ public:
 	void UpdateCameraForAspect();
 	void OnConditionalMarkerEvaluated();
 	void Setup_Conditional_Markers();
-	void OnUserCompletedInteraction(class UArchonInteractionUserComponent* User);
 	void K2_OnBecomeViewTarget(class APlayerController* PC);
 	void ReceiveGameplayStart();
-	void ReceiveBeginPlay();
 	void StateTrigger();
 	void OnMenuClosed();
 	void ExecutePayload(class APawn* SuccessfulInteractor);
@@ -140,6 +138,8 @@ public:
 	void GetProgressTrackName(class FName* TrackName);
 	void HasItemsToCraft(bool* IsUnlocked);
 	void Get_Crafting_Location_Transform(struct FTransform* Transform);
+	void OnUserCompletedInteraction(class UArchonInteractionUserComponent* User);
+	void ReceiveBeginPlay();
 	void UserConstructionScript();
 
 	class UMarkerComponent* GetMarkerComponent() const;

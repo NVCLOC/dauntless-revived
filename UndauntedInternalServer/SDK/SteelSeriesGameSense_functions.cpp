@@ -311,7 +311,7 @@ struct FSSGS_ColorRange USSGS_ColorEffectSpecificationRanges::MakeGradientColorR
 // Function SteelSeriesGameSense.SSGS_ColorEffectSpecificationRanges.MakeRangeColorEffect
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
-// const TArray<struct FSSGS_ColorRange>&  V                                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FSSGS_ColorRange>&  V                                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class USSGS_ColorEffectSpecificationRanges*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class USSGS_ColorEffectSpecificationRanges* USSGS_ColorEffectSpecificationRanges::MakeRangeColorEffect(const TArray<struct FSSGS_ColorRange>& V)
@@ -1074,7 +1074,7 @@ const struct FSSGS_IlluminationDeviceZone USSGS_IlluminationDeviceZoneFactory::m
 // Function SteelSeriesGameSense.SSGS_IlluminationDeviceZoneFactory.make_rgbperkeyzones_custom
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
-// const TArray<uint8>&                    V                                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<uint8>&                    V                                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FSSGS_IlluminationDeviceZoneReturnValue                                            (ConstParm, Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 
 const struct FSSGS_IlluminationDeviceZone USSGS_IlluminationDeviceZoneFactory::make_rgbperkeyzones_custom(const TArray<uint8>& V)
@@ -1505,7 +1505,7 @@ class USSGS_ImageDataTexture2D* USSGS_ImageDataTexture2D::MakeImageDataFromTextu
 // Function SteelSeriesGameSense.SSGS_ImageDataArray.MakeImageDataFromArray
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
-// const TArray<uint8>&                    packedBinaryImage                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<uint8>&                    packedBinaryImage                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class USSGS_ImageDataArray*             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class USSGS_ImageDataArray* USSGS_ImageDataArray::MakeImageDataFromArray(const TArray<uint8>& packedBinaryImage)
@@ -1533,7 +1533,7 @@ class USSGS_ImageDataArray* USSGS_ImageDataArray::MakeImageDataFromArray(const T
 // Function SteelSeriesGameSense.SSGS_FrameObject.MakeFrameObject
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
-// const TArray<struct FSSGS_KeyValuePair>&properties_0                                           (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FSSGS_KeyValuePair>&properties_0                                           (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class USSGS_FrameObject*                ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class USSGS_FrameObject* USSGS_FrameObject::MakeFrameObject(const TArray<struct FSSGS_KeyValuePair>& properties_0)
@@ -1592,7 +1592,7 @@ struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyBool(const class FStrin
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
 // const class FString&                    Name_0                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<bool>&                     Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<bool>&                     Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FSSGS_KeyValuePair               ReturnValue                                            (Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 
 struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyBoolArray(const class FString& Name_0, const TArray<bool>& Value)
@@ -1652,7 +1652,7 @@ struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyByte(const class FStrin
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
 // const class FString&                    Name_0                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<uint8>&                    Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<uint8>&                    Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FSSGS_KeyValuePair               ReturnValue                                            (Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 
 struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyByteArray(const class FString& Name_0, const TArray<uint8>& Value)
@@ -1712,7 +1712,7 @@ struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyFloat(const class FStri
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
 // const class FString&                    Name_0                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<float>&                    Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<float>&                    Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FSSGS_KeyValuePair               ReturnValue                                            (Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 
 struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyFloatArray(const class FString& Name_0, const TArray<float>& Value)
@@ -1772,7 +1772,7 @@ struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyInt(const class FString
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
 // const class FString&                    Name_0                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<int32>&                    Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<int32>&                    Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FSSGS_KeyValuePair               ReturnValue                                            (Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 
 struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyIntArray(const class FString& Name_0, const TArray<int32>& Value)
@@ -1802,7 +1802,7 @@ struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyIntArray(const class FS
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
 // const class FString&                    Name_0                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<struct FSSGS_KeyValuePair>&objectProperties                                       (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FSSGS_KeyValuePair>&objectProperties                                       (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FSSGS_KeyValuePair               ReturnValue                                            (Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 
 struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyObject(const class FString& Name_0, const TArray<struct FSSGS_KeyValuePair>& objectProperties)
@@ -1832,7 +1832,7 @@ struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyObject(const class FStr
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
 // const class FString&                    Name_0                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<struct FSSGS_PropertyContainer>&Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FSSGS_PropertyContainer>&Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FSSGS_KeyValuePair               ReturnValue                                            (Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 
 struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyObjectArray(const class FString& Name_0, const TArray<struct FSSGS_PropertyContainer>& Value)
@@ -1892,7 +1892,7 @@ struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyString(const class FStr
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
 // const class FString&                    Name_0                                                 (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<class FString>&            Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<class FString>&            Value                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // struct FSSGS_KeyValuePair               ReturnValue                                            (Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 
 struct FSSGS_KeyValuePair USSGS_FrameObject::MakePropertyStringArray(const class FString& Name_0, const TArray<class FString>& Value)
@@ -5114,7 +5114,7 @@ const struct FSSGS_PredefinedTactilePattern USSGS_PredefinedTactilePatternFactor
 // Function SteelSeriesGameSense.SSGS_RateSpecification.MakeRangedRate
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
-// const TArray<struct FSSGS_FrequencyRepeatLimitPair>&V                                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FSSGS_FrequencyRepeatLimitPair>&V                                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class USSGS_RateSpecification*          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class USSGS_RateSpecification* USSGS_RateSpecification::MakeRangedRate(const TArray<struct FSSGS_FrequencyRepeatLimitPair>& V)
@@ -5350,7 +5350,7 @@ struct FSSGS_FrameData USSGS_ScreenDataSpecification::MakeImageFrameData(class U
 // Function SteelSeriesGameSense.SSGS_ScreenDataSpecification.MakeMultiLineFrameData
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
-// const TArray<struct FSSGS_LineData>&    lines                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FSSGS_LineData>&    lines                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FSSGS_FrameModifiers&      frameModifiers                                         (Parm, NativeAccessSpecifierPublic)
 // ESSGS_EventIconId                       icon_id                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // struct FSSGS_FrameData                  ReturnValue                                            (Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
@@ -5472,7 +5472,7 @@ struct FSSGS_LineData USSGS_ScreenDataSpecification::MakeTextLineData(const stru
 // Function SteelSeriesGameSense.SSGS_ScreenDataSpecificationRanges.MakeScreenDataRanges
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
-// const TArray<struct FSSGS_FrameDataRange>&datas_0                                                (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FSSGS_FrameDataRange>&datas_0                                                (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class USSGS_ScreenDataSpecificationRanges*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class USSGS_ScreenDataSpecificationRanges* USSGS_ScreenDataSpecificationRanges::MakeScreenDataRanges(const TArray<struct FSSGS_FrameDataRange>& datas_0)
@@ -5500,7 +5500,7 @@ class USSGS_ScreenDataSpecificationRanges* USSGS_ScreenDataSpecificationRanges::
 // Function SteelSeriesGameSense.SSGS_ScreenDataSpecificationStatic.MakeStaticScreenData
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
-// const TArray<struct FSSGS_FrameData>&   datas_0                                                (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FSSGS_FrameData>&   datas_0                                                (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class USSGS_ScreenDataSpecificationStatic*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class USSGS_ScreenDataSpecificationStatic* USSGS_ScreenDataSpecificationStatic::MakeStaticScreenData(const TArray<struct FSSGS_FrameData>& datas_0)
@@ -5528,7 +5528,7 @@ class USSGS_ScreenDataSpecificationStatic* USSGS_ScreenDataSpecificationStatic::
 // Function SteelSeriesGameSense.SSGS_TactilePatternSpecificationRanges.MakeRangedTactilePattern
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
-// const TArray<struct FSSGS_TactilePatternRange>&Ranges                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FSSGS_TactilePatternRange>&Ranges                                                 (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class USSGS_TactilePatternSpecificationRanges*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class USSGS_TactilePatternSpecificationRanges* USSGS_TactilePatternSpecificationRanges::MakeRangedTactilePattern(const TArray<struct FSSGS_TactilePatternRange>& Ranges)
@@ -5556,7 +5556,7 @@ class USSGS_TactilePatternSpecificationRanges* USSGS_TactilePatternSpecification
 // Function SteelSeriesGameSense.SSGS_TactilePatternSpecificationStatic.MakeStaticEmptyPattern
 // (Final, Native, Static, Public, BlueprintCallable, BlueprintPure)
 // Parameters:
-// TArray<struct FSSGS_TactilePatternStatic>ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FSSGS_TactilePatternStatic>ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 
 TArray<struct FSSGS_TactilePatternStatic> USSGS_TactilePatternSpecificationStatic::MakeStaticEmptyPattern()
 {
@@ -5581,7 +5581,7 @@ TArray<struct FSSGS_TactilePatternStatic> USSGS_TactilePatternSpecificationStati
 // Function SteelSeriesGameSense.SSGS_TactilePatternSpecificationStatic.MakeStaticTactilePattern
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable, BlueprintPure)
 // Parameters:
-// const TArray<struct FSSGS_TactilePatternStatic>&pattern                                                (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FSSGS_TactilePatternStatic>&pattern                                                (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // class USSGS_TactilePatternSpecificationStatic*ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 class USSGS_TactilePatternSpecificationStatic* USSGS_TactilePatternSpecificationStatic::MakeStaticTactilePattern(const TArray<struct FSSGS_TactilePatternStatic>& pattern)

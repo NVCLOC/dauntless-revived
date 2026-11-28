@@ -29,7 +29,7 @@ public:
 	TDelegate<void(EAkResult Result)>             K2Node_CreateDelegate_OutputDelegate;              // 0x0034(0x0010)(ZeroConstructor, NoDestructor)
 	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue;              // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FButtonLegendHint>              K2Node_Event_ButtonHints;                          // 0x0050(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FButtonLegendHint>              K2Node_Event_ButtonHints;                          // 0x0050(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue;          // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue_1;        // 0x0068(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue_2;        // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -59,7 +59,7 @@ DUMPER7_ASSERTS_appearance_screen_bpw_C_PlayMusic;
 struct appearance_screen_bpw_C_OnButtonLegendUpdate final
 {
 public:
-	TArray<struct FButtonLegendHint>              ButtonHints;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FButtonLegendHint>              ButtonHints;                                       // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_appearance_screen_bpw_C_OnButtonLegendUpdate;
 

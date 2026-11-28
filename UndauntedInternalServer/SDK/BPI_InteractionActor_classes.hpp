@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_InteractionActor.BPI_InteractionActor_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_InteractionActor_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_InteractionActor_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void CanUserStartInteraction_(class UArchonInteractionUserComponent* User, bool* CanUse);
 	void SetInteractionAvailability(bool Active, bool* Out);

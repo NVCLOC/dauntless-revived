@@ -40,11 +40,11 @@ DUMPER7_ASSERTS_enum_lookup_table_C_GetDataForEnum;
 struct enum_lookup_table_C_GenerateDataFromClassList final
 {
 public:
-	TArray<class UClass*>                         LookupTableClassList;                              // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fobject_lookup_table_struct>    ConstructedDataSet;                                // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UClass*>                         LookupTableClassList;                              // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<struct Fobject_lookup_table_struct>    ConstructedDataSet;                                // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         LocalFoundIndex;                                   // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fobject_lookup_table_struct>    LocalData;                                         // 0x0028(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fobject_lookup_table_struct>    LocalData;                                         // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x003C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -76,7 +76,7 @@ public:
 	int32                                         CallFunc_Array_Length_ReturnValue_3;               // 0x00A8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_AC[0x4];                                       // 0x00AC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class Uenum_lookup_table_C*                   CallFunc_SpawnObject_ReturnValue;                  // 0x00B0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fobject_lookup_table_struct>    CallFunc_GenerateData_DataEntries;                 // 0x00B8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fobject_lookup_table_struct>    CallFunc_GenerateData_DataEntries;                 // 0x00B8(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_enum_lookup_table_C_GenerateDataFromClassList;
 
@@ -85,11 +85,11 @@ DUMPER7_ASSERTS_enum_lookup_table_C_GenerateDataFromClassList;
 struct enum_lookup_table_C_GenerateData final
 {
 public:
-	TArray<struct Fobject_lookup_table_struct>    DataEntries;                                       // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct Fobject_lookup_table_struct>    DataEntries;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 	bool                                          CallFunc_IsShipping_ReturnValue;                   // 0x0010(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0018(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct Fobject_lookup_table_struct>    K2Node_MakeArray_Array;                            // 0x0028(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fobject_lookup_table_struct>    K2Node_MakeArray_Array;                            // 0x0028(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x0038(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x0048(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_2;              // 0x0058(0x0010)(ZeroConstructor, HasGetValueTypeHash)

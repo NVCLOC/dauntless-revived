@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "AnimGraphRuntime_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "CoreUObject_structs.hpp"
+#include "AnimGraphRuntime_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -25,12 +25,12 @@ class Ucine_camera_animbp_C final : public UAnimInstance
 public:
 	uint8                                         Pad_278[0x8];                                      // 0x0278(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0280(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FAnimNode_Root                         AnimGraphNode_Root;                                // 0x0288(0x0030)()
-	struct FAnimNode_Slot                         AnimGraphNode_Slot;                                // 0x02B8(0x0048)()
-	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;               // 0x0300(0x0020)()
-	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone;                          // 0x0320(0x0108)()
-	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace;               // 0x0428(0x0020)()
-	struct FAnimNode_RefPose                      AnimGraphNode_LocalRefPose;                        // 0x0448(0x0018)()
+	struct FAnimNode_Root                         AnimGraphNode_Root_A60D36FE4A5BD77979376F929FBCF4BB; // 0x0288(0x0030)()
+	struct FAnimNode_Slot                         AnimGraphNode_Slot_BFEE1472457A71914D9011B5D3C8651C; // 0x02B8(0x0048)()
+	struct FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_C837709845D22DB97EFD1ABE655B49B8; // 0x0300(0x0020)()
+	struct FAnimNode_ModifyBone                   AnimGraphNode_ModifyBone_13F333D24F8D0EBC179AB2AE88C2728B; // 0x0320(0x0108)()
+	struct FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_AAD836AE4394817243A726801F9A3D21; // 0x0428(0x0020)()
+	struct FAnimNode_RefPose                      AnimGraphNode_LocalRefPose_9412DFF841BA0DD3D8095DB9D5DC8F6E; // 0x0448(0x0018)()
 	struct FRotator                               WorldRotationOffset;                               // 0x0460(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
 	float                                         WorldOverrideWeight;                               // 0x046C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          OverrideTransform;                                 // 0x0470(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -41,8 +41,8 @@ public:
 public:
 	void ExecuteUbergraph_cine_camera_animbp(int32 EntryPoint);
 	void BlueprintUpdateAnimation(float DeltaTimeX);
-	void EvaluateGraphExposedInputs_ExecuteUbergraph_cine_camera_animbp_AnimGraphNode_ModifyBone_13F333D24F8D0EBC179AB2AE88C2728B();
 	void AnimGraph(struct FPoseLink* AnimGraph_0);
+	void EvaluateGraphExposedInputs_ExecuteUbergraph_cine_camera_animbp_AnimGraphNode_ModifyBone_13F333D24F8D0EBC179AB2AE88C2728B();
 
 public:
 	static class UClass* StaticClass()

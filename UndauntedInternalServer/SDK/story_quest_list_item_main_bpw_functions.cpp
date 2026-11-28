@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ustory_quest_list_item_main_bpw_C::ExecuteUbergraph_story_quest_list_item_main_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("story_quest_list_item_main_bpw_C", "ExecuteUbergraph_story_quest_list_item_main_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "story_quest_list_item_main_bpw_C", "ExecuteUbergraph_story_quest_list_item_main_bpw", FuncInfo);
 
 	Params::story_quest_list_item_main_bpw_C_ExecuteUbergraph_story_quest_list_item_main_bpw Parms{};
 
@@ -36,43 +34,13 @@ void Ustory_quest_list_item_main_bpw_C::ExecuteUbergraph_story_quest_list_item_m
 }
 
 
-// Function story_quest_list_item_main_bpw.story_quest_list_item_main_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature
+// Function story_quest_list_item_main_bpw.story_quest_list_item_main_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Ustory_quest_list_item_main_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
+void Ustory_quest_list_item_main_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("story_quest_list_item_main_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function story_quest_list_item_main_bpw.story_quest_list_item_main_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Ustory_quest_list_item_main_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("story_quest_list_item_main_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function story_quest_list_item_main_bpw.story_quest_list_item_main_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Ustory_quest_list_item_main_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("story_quest_list_item_main_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,24 +51,44 @@ void Ustory_quest_list_item_main_bpw_C::BndEvt__ActualButton_K2Node_ComponentBou
 
 void Ustory_quest_list_item_main_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("story_quest_list_item_main_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function story_quest_list_item_main_bpw.story_quest_list_item_main_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
+// Function story_quest_list_item_main_bpw.story_quest_list_item_main_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Ustory_quest_list_item_main_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
+void Ustory_quest_list_item_main_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("story_quest_list_item_main_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function story_quest_list_item_main_bpw.story_quest_list_item_main_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Ustory_quest_list_item_main_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function story_quest_list_item_main_bpw.story_quest_list_item_main_bpw_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Ustory_quest_list_item_main_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

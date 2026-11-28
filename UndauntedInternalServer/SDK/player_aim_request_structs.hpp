@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "Engine_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "player_aim_type_enum_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -31,11 +31,11 @@ public:
 	class UParticleSystem*                        EndPointIndicator_20_16A9B120438A252D61454EA0555D2E8E; // 0x0018(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	Eplayer_aim_type_enum                         AimType_27_AF4C5D114387CE77747D7BB2AAB365A6;       // 0x0020(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_21[0x7];                                       // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<EObjectTypeQuery>                      ObjectsToHit_31_C133382347A025C929CC888C0A3B2E98;  // 0x0028(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<class UClass*>                         TestComplexCollisionClasses_36_C21F763C4257C73A287F24BB9FC6D8E1; // 0x0038(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<EObjectTypeQuery>                      ObjectsToHit_31_C133382347A025C929CC888C0A3B2E98;  // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<class UClass*>                         TestComplexCollisionClasses_36_C21F763C4257C73A287F24BB9FC6D8E1; // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          EnableAimOffset_41_55260B8B4F7F8B42641840AA69818D97; // 0x0048(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_49[0x7];                                       // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<class FString, float>                    LookAtAlphaOverride_46_41A47AD2469E0184C3DBBE840E316F70; // 0x0050(0x0050)(Edit, BlueprintVisible)
+	TMap<class FString, float>                    LookAtAlphaOverride_46_41A47AD2469E0184C3DBBE840E316F70; // 0x0050(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         AimCameraDistance_52_BD66017245EA4AF9C27208A9A902896D; // 0x00A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                AimCameraOffset_54_6D73A029412C6B3932E32FBCED7457D3; // 0x00A4(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         AimCameraFOV_56_43DAA79843ED1F582091AC8E015222D6;  // 0x00B0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

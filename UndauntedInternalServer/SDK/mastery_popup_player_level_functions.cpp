@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umastery_popup_player_level_C::ExecuteUbergraph_mastery_popup_player_level(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_player_level_C", "ExecuteUbergraph_mastery_popup_player_level");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mastery_popup_player_level_C", "ExecuteUbergraph_mastery_popup_player_level", FuncInfo);
 
 	Params::mastery_popup_player_level_C_ExecuteUbergraph_mastery_popup_player_level Parms{};
 
@@ -43,10 +41,8 @@ void Umastery_popup_player_level_C::ExecuteUbergraph_mastery_popup_player_level(
 
 void Umastery_popup_player_level_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_player_level_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::mastery_popup_player_level_C_PreConstruct Parms{};
 
@@ -64,10 +60,8 @@ void Umastery_popup_player_level_C::PreConstruct(bool IsDesignTime)
 
 void Umastery_popup_player_level_C::ActivatePopup(class FName Track, int32 Rank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_player_level_C", "ActivatePopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePopup", FnName));
 
 	Params::mastery_popup_player_level_C_ActivatePopup Parms{};
 
@@ -85,10 +79,8 @@ void Umastery_popup_player_level_C::ActivatePopup(class FName Track, int32 Rank)
 
 void Umastery_popup_player_level_C::OnLoaded_6E8AD5094D63C2E21402F6B9993CBA30(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_player_level_C", "OnLoaded_6E8AD5094D63C2E21402F6B9993CBA30");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_6E8AD5094D63C2E21402F6B9993CBA30", FnName));
 
 	Params::mastery_popup_player_level_C_OnLoaded_6E8AD5094D63C2E21402F6B9993CBA30 Parms{};
 

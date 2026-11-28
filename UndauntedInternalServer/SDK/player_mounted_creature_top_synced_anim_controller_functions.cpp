@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_mounted_creature_top_synced_anim_controller_C::ExecuteUbergraph_player_mounted_creature_top_synced_anim_controller(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounted_creature_top_synced_anim_controller_C", "ExecuteUbergraph_player_mounted_creature_top_synced_anim_controller");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_mounted_creature_top_synced_anim_controller_C", "ExecuteUbergraph_player_mounted_creature_top_synced_anim_controller", FuncInfo);
 
 	Params::player_mounted_creature_top_synced_anim_controller_C_ExecuteUbergraph_player_mounted_creature_top_synced_anim_controller Parms{};
 
@@ -41,10 +39,8 @@ void Uplayer_mounted_creature_top_synced_anim_controller_C::ExecuteUbergraph_pla
 
 void Uplayer_mounted_creature_top_synced_anim_controller_C::ReceiveOnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounted_creature_top_synced_anim_controller_C", "ReceiveOnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uplayer_mounted_creature_top_synced_anim_controller_C::ReceiveOnFinished()
 
 void Uplayer_mounted_creature_top_synced_anim_controller_C::ReceiveOnTick(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounted_creature_top_synced_anim_controller_C", "ReceiveOnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnTick", FnName));
 
 	Params::player_mounted_creature_top_synced_anim_controller_C_ReceiveOnTick Parms{};
 
@@ -75,10 +69,8 @@ void Uplayer_mounted_creature_top_synced_anim_controller_C::ReceiveOnTick(float 
 
 void Uplayer_mounted_creature_top_synced_anim_controller_C::ReceiveOnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounted_creature_top_synced_anim_controller_C", "ReceiveOnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uplayer_mounted_creature_top_synced_anim_controller_C::ReceiveOnStarted()
 
 struct FPhxSyncedAnimInstanceSelection Uplayer_mounted_creature_top_synced_anim_controller_C::Authority_SelectAnimationBlueprint()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounted_creature_top_synced_anim_controller_C", "Authority_SelectAnimationBlueprint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectAnimationBlueprint", FnName));
 
 	Params::player_mounted_creature_top_synced_anim_controller_C_Authority_SelectAnimationBlueprint Parms{};
 
@@ -112,10 +102,8 @@ struct FPhxSyncedAnimInstanceSelection Uplayer_mounted_creature_top_synced_anim_
 
 void Uplayer_mounted_creature_top_synced_anim_controller_C::SelectAnimStateOverrides(class AArchonWeapon* Weapon, class UAnimStateSet** AnimStateOverrides)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounted_creature_top_synced_anim_controller_C", "SelectAnimStateOverrides");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectAnimStateOverrides", FnName));
 
 	Params::player_mounted_creature_top_synced_anim_controller_C_SelectAnimStateOverrides Parms{};
 

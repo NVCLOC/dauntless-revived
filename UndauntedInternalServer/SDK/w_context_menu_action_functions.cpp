@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_context_menu_action_C::ExecuteUbergraph_w_context_menu_action(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_C", "ExecuteUbergraph_w_context_menu_action");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_context_menu_action_C", "ExecuteUbergraph_w_context_menu_action", FuncInfo);
 
 	Params::w_context_menu_action_C_ExecuteUbergraph_w_context_menu_action Parms{};
 
@@ -43,10 +41,8 @@ void Uw_context_menu_action_C::ExecuteUbergraph_w_context_menu_action(int32 Entr
 
 void Uw_context_menu_action_C::Update_Progress(float Progress)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_C", "Update Progress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Progress", FnName));
 
 	Params::w_context_menu_action_C_Update_Progress Parms{};
 
@@ -61,10 +57,8 @@ void Uw_context_menu_action_C::Update_Progress(float Progress)
 
 void Uw_context_menu_action_C::UnSelected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_C", "UnSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnSelected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uw_context_menu_action_C::UnSelected()
 
 void Uw_context_menu_action_C::Selected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_C", "Selected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Selected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uw_context_menu_action_C::Selected()
 
 void Uw_context_menu_action_C::Handle_Action()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_C", "Handle Action");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Handle Action", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -106,10 +96,8 @@ void Uw_context_menu_action_C::Handle_Action()
 
 void Uw_context_menu_action_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_context_menu_action_C_Tick Parms{};
 

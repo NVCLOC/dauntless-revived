@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Ucamera_helper_function_library_C::ConvertFovHorzToVert(float HorzFov, class UObject* __WorldContext, float* VertFov)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("camera_helper_function_library_C", "ConvertFovHorzToVert");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "camera_helper_function_library_C", "ConvertFovHorzToVert", FuncInfo);
 
 	Params::camera_helper_function_library_C_ConvertFovHorzToVert Parms{};
 
@@ -51,10 +49,8 @@ void Ucamera_helper_function_library_C::ConvertFovHorzToVert(float HorzFov, clas
 
 void Ucamera_helper_function_library_C::ConvertFovVertToHorz(float VertFov, class UObject* __WorldContext, float* HorzFov)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("camera_helper_function_library_C", "ConvertFovVertToHorz");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "camera_helper_function_library_C", "ConvertFovVertToHorz", FuncInfo);
 
 	Params::camera_helper_function_library_C_ConvertFovVertToHorz Parms{};
 

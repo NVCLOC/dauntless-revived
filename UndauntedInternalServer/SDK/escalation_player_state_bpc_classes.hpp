@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
 #include "escalation_presentation_state_enum_structs.hpp"
+#include "Archon_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -24,7 +24,7 @@ class Uescalation_player_state_bpc_C final : public UEscalationPlayerStateCompon
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<struct FEscalationBuff>                BuffChoices;                                       // 0x00C0(0x0010)(Edit, BlueprintVisible, Net, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FEscalationBuff>                BuffChoices;                                       // 0x00C0(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance)
 	struct FEscalationBuff                        Buff;                                              // 0x00D0(0x00D8)(Edit, BlueprintVisible, DisableEditOnInstance)
 	Eescalation_presentation_state_enum           PresentationState;                                 // 0x01A8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1A9[0x7];                                      // 0x01A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -64,7 +64,7 @@ public:
 	void Tutorial_Gather();
 	void Tutorial_Buff();
 	void TryPlayEndGameDialog();
-	void PrintDebugDialog(bool enable, class FName InName);
+	void PrintDebugDialog(bool Enable, class FName InName);
 	bool IsCurrentBehemothCapstone();
 
 	void DoesCurrentEncounterIncludeContent(class FName ContentName, EEncounterDifficultyOptionType ContentType, bool* bReturnValue) const;

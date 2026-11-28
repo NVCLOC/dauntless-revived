@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UXPBoost_IconWidget_C::ExecuteUbergraph_XPBoost_IconWidget(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("XPBoost_IconWidget_C", "ExecuteUbergraph_XPBoost_IconWidget");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "XPBoost_IconWidget_C", "ExecuteUbergraph_XPBoost_IconWidget", FuncInfo);
 
 	Params::XPBoost_IconWidget_C_ExecuteUbergraph_XPBoost_IconWidget Parms{};
 
@@ -41,10 +39,8 @@ void UXPBoost_IconWidget_C::ExecuteUbergraph_XPBoost_IconWidget(int32 EntryPoint
 
 void UXPBoost_IconWidget_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("XPBoost_IconWidget_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

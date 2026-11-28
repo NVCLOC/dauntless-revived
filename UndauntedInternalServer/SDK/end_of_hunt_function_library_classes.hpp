@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "badge_elite_status_structs.hpp"
 #include "Engine_classes.hpp"
 #include "rankings_enum_structs.hpp"
-#include "badge_elite_status_structs.hpp"
 #include "badge_compare_structs.hpp"
 
 

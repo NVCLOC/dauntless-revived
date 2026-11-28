@@ -27,8 +27,8 @@ public:
 	uint8                                         Pad_35[0x3];                                       // 0x0035(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                ForwardVector;                                     // 0x0038(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<ECollisionChannel>                     CollisionChannelsToIgnore;                         // 0x0048(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<EObjectTypeQuery>                      CollisonQueryTypesToDetect;                        // 0x0058(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<ECollisionChannel>                     CollisionChannelsToIgnore;                         // 0x0048(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<EObjectTypeQuery>                      CollisonQueryTypesToDetect;                        // 0x0058(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	bool Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const;

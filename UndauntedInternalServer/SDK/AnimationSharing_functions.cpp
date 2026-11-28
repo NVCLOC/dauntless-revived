@@ -19,7 +19,7 @@ SDK_NAMESPACE_START
 // Function AnimationSharing.AnimSharingStateInstance.GetInstancedActors
 // (Final, Native, Protected, HasOutParams, BlueprintCallable)
 // Parameters:
-// TArray<class AActor*>*                  Actors                                                 (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<class AActor*>*                  Actors                                                 (Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void UAnimSharingStateInstance::GetInstancedActors(TArray<class AActor*>* Actors)
 {
@@ -159,10 +159,8 @@ void UAnimationSharingManager::RegisterActorWithSkeletonBP(class AActor* InActor
 
 class UEnum* UAnimationSharingStateProcessor::GetAnimationStateEnum()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AnimationSharingStateProcessor", "GetAnimationStateEnum");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAnimationStateEnum", FnName));
 
 	Params::AnimationSharingStateProcessor_GetAnimationStateEnum Parms{};
 
@@ -188,10 +186,8 @@ class UEnum* UAnimationSharingStateProcessor::GetAnimationStateEnum()
 
 void UAnimationSharingStateProcessor::ProcessActorState(int32* OutState, class AActor* InActor, uint8 CurrentState, uint8 OnDemandState, bool* bShouldProcess)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AnimationSharingStateProcessor", "ProcessActorState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcessActorState", FnName));
 
 	Params::AnimationSharingStateProcessor_ProcessActorState Parms{};
 

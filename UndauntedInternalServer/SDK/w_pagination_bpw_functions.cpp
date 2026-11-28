@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_pagination_bpw_C::ExecuteUbergraph_w_pagination_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "ExecuteUbergraph_w_pagination_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_pagination_bpw_C", "ExecuteUbergraph_w_pagination_bpw", FuncInfo);
 
 	Params::w_pagination_bpw_C_ExecuteUbergraph_w_pagination_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_pagination_bpw_C::ExecuteUbergraph_w_pagination_bpw(int32 EntryPoint)
 
 void Uw_pagination_bpw_C::BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_pagination_bpw_C::BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_3_On
 
 void Uw_pagination_bpw_C::BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_pagination_bpw_C::BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_2_On
 
 void Uw_pagination_bpw_C::BndEvt__RightNextButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "BndEvt__RightNextButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__RightNextButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_pagination_bpw_C::BndEvt__RightNextButton_K2Node_ComponentBoundEvent_1_O
 
 void Uw_pagination_bpw_C::BndEvt__RightNextButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "BndEvt__RightNextButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__RightNextButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Uw_pagination_bpw_C::BndEvt__RightNextButton_K2Node_ComponentBoundEvent_0_O
 
 void Uw_pagination_bpw_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_pagination_bpw_C_Input_Swap Parms{};
 
@@ -119,10 +107,8 @@ void Uw_pagination_bpw_C::Input_Swap(bool Using_Gamepad)
 
 void Uw_pagination_bpw_C::OnSideButtonErrorClicked(bool bLeftButton)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "OnSideButtonErrorClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSideButtonErrorClicked", FnName));
 
 	Params::w_pagination_bpw_C_OnSideButtonErrorClicked Parms{};
 
@@ -139,10 +125,8 @@ void Uw_pagination_bpw_C::OnSideButtonErrorClicked(bool bLeftButton)
 
 void Uw_pagination_bpw_C::OnSideButtonClicked(bool bLeftButton)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "OnSideButtonClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSideButtonClicked", FnName));
 
 	Params::w_pagination_bpw_C_OnSideButtonClicked Parms{};
 
@@ -159,10 +143,8 @@ void Uw_pagination_bpw_C::OnSideButtonClicked(bool bLeftButton)
 
 void Uw_pagination_bpw_C::OnPageButtonsClicked(int32 PageIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "OnPageButtonsClicked");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPageButtonsClicked", FnName));
 
 	Params::w_pagination_bpw_C_OnPageButtonsClicked Parms{};
 
@@ -177,10 +159,8 @@ void Uw_pagination_bpw_C::OnPageButtonsClicked(int32 PageIndex)
 
 void Uw_pagination_bpw_C::OnUpdateSideButtons()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "OnUpdateSideButtons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateSideButtons", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,10 +171,8 @@ void Uw_pagination_bpw_C::OnUpdateSideButtons()
 
 void Uw_pagination_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -207,10 +185,8 @@ void Uw_pagination_bpw_C::Construct()
 
 void Uw_pagination_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_pagination_bpw_C_PreConstruct Parms{};
 
@@ -227,10 +203,8 @@ void Uw_pagination_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_pagination_bpw_C::OnLoaded_0870FA6E4F05EAA4C3A06388C3C806CD(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "OnLoaded_0870FA6E4F05EAA4C3A06388C3C806CD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_0870FA6E4F05EAA4C3A06388C3C806CD", FnName));
 
 	Params::w_pagination_bpw_C_OnLoaded_0870FA6E4F05EAA4C3A06388C3C806CD Parms{};
 
@@ -247,10 +221,8 @@ void Uw_pagination_bpw_C::OnLoaded_0870FA6E4F05EAA4C3A06388C3C806CD(class UObjec
 
 void Uw_pagination_bpw_C::OnLoaded_A88B1B29402E04EFD9899CB9E5D163B9(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pagination_bpw_C", "OnLoaded_A88B1B29402E04EFD9899CB9E5D163B9");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A88B1B29402E04EFD9899CB9E5D163B9", FnName));
 
 	Params::w_pagination_bpw_C_OnLoaded_A88B1B29402E04EFD9899CB9E5D163B9 Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_reward_item_schematic_C::ExecuteUbergraph_w_reward_item_schematic(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_schematic_C", "ExecuteUbergraph_w_reward_item_schematic");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_reward_item_schematic_C", "ExecuteUbergraph_w_reward_item_schematic", FuncInfo);
 
 	Params::w_reward_item_schematic_C_ExecuteUbergraph_w_reward_item_schematic Parms{};
 
@@ -41,10 +39,8 @@ void Uw_reward_item_schematic_C::ExecuteUbergraph_w_reward_item_schematic(int32 
 
 void Uw_reward_item_schematic_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_schematic_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_reward_item_schematic_C::Construct()
 
 void Uw_reward_item_schematic_C::LoadIcon(TSoftObjectPtr<class UTexture2D> IconSoftReference)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_schematic_C", "LoadIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadIcon", FnName));
 
 	Params::w_reward_item_schematic_C_LoadIcon Parms{};
 
@@ -77,10 +71,8 @@ void Uw_reward_item_schematic_C::LoadIcon(TSoftObjectPtr<class UTexture2D> IconS
 
 void Uw_reward_item_schematic_C::OnLoaded_F24843164C6D9248EB96969965E06310(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_reward_item_schematic_C", "OnLoaded_F24843164C6D9248EB96969965E06310");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_F24843164C6D9248EB96969965E06310", FnName));
 
 	Params::w_reward_item_schematic_C_OnLoaded_F24843164C6D9248EB96969965E06310 Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uai_rule_maintain_distance_C::ExecuteUbergraph_ai_rule_maintain_distance(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_rule_maintain_distance_C", "ExecuteUbergraph_ai_rule_maintain_distance");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ai_rule_maintain_distance_C", "ExecuteUbergraph_ai_rule_maintain_distance", FuncInfo);
 
 	Params::ai_rule_maintain_distance_C_ExecuteUbergraph_ai_rule_maintain_distance Parms{};
 
@@ -39,15 +37,13 @@ void Uai_rule_maintain_distance_C::ExecuteUbergraph_ai_rule_maintain_distance(in
 // Function ai_rule_maintain_distance.ai_rule_maintain_distance_C.EvaluateRule
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const struct Fai_agent_group&           AgentGroup                                             (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+// const struct Fai_agent_group&           AgentGroup                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // class Uai_coordination_manager_bpc_C*   AiManager                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uai_rule_maintain_distance_C::EvaluateRule(const struct Fai_agent_group& AgentGroup, class Uai_coordination_manager_bpc_C* AiManager)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ai_rule_maintain_distance_C", "EvaluateRule");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateRule", FnName));
 
 	Params::ai_rule_maintain_distance_C_EvaluateRule Parms{};
 

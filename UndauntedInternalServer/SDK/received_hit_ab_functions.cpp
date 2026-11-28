@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ureceived_hit_ab_C::ExecuteUbergraph_received_hit_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "ExecuteUbergraph_received_hit_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "received_hit_ab_C", "ExecuteUbergraph_received_hit_ab", FuncInfo);
 
 	Params::received_hit_ab_C_ExecuteUbergraph_received_hit_ab Parms{};
 
@@ -43,10 +41,8 @@ void Ureceived_hit_ab_C::ExecuteUbergraph_received_hit_ab(int32 EntryPoint)
 
 void Ureceived_hit_ab_C::K2_OnEndAbility(bool bWasCancelled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "K2_OnEndAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEndAbility", FnName));
 
 	Params::received_hit_ab_C_K2_OnEndAbility Parms{};
 
@@ -63,10 +59,8 @@ void Ureceived_hit_ab_C::K2_OnEndAbility(bool bWasCancelled)
 
 void Ureceived_hit_ab_C::K2_ActivateAbilityFromEvent(const struct FGameplayEventData& EventData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "K2_ActivateAbilityFromEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbilityFromEvent", FnName));
 
 	Params::received_hit_ab_C_K2_ActivateAbilityFromEvent Parms{};
 
@@ -83,10 +77,8 @@ void Ureceived_hit_ab_C::K2_ActivateAbilityFromEvent(const struct FGameplayEvent
 
 void Ureceived_hit_ab_C::EventReceived_F1B488374F30BC49802437A8CB3B8074(const struct FGameplayEventData& Payload)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "EventReceived_F1B488374F30BC49802437A8CB3B8074");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventReceived_F1B488374F30BC49802437A8CB3B8074", FnName));
 
 	Params::received_hit_ab_C_EventReceived_F1B488374F30BC49802437A8CB3B8074 Parms{};
 
@@ -101,10 +93,8 @@ void Ureceived_hit_ab_C::EventReceived_F1B488374F30BC49802437A8CB3B8074(const st
 
 void Ureceived_hit_ab_C::OnFinish_3AECE750475E4A3DF74836BFB5825EBA()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "OnFinish_3AECE750475E4A3DF74836BFB5825EBA");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_3AECE750475E4A3DF74836BFB5825EBA", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +107,8 @@ void Ureceived_hit_ab_C::OnFinish_3AECE750475E4A3DF74836BFB5825EBA()
 
 void Ureceived_hit_ab_C::EventReceived_A2F2479E4E0B4EA6483AC9B3E4C8A33C(const struct FGameplayEventData& Payload)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "EventReceived_A2F2479E4E0B4EA6483AC9B3E4C8A33C");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventReceived_A2F2479E4E0B4EA6483AC9B3E4C8A33C", FnName));
 
 	Params::received_hit_ab_C_EventReceived_A2F2479E4E0B4EA6483AC9B3E4C8A33C Parms{};
 
@@ -138,10 +126,8 @@ void Ureceived_hit_ab_C::EventReceived_A2F2479E4E0B4EA6483AC9B3E4C8A33C(const st
 
 void Ureceived_hit_ab_C::GetHitRotation(const struct FGameplayEffectContextHandle& EffectContext_0, struct FRotator* HitRotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "GetHitRotation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHitRotation", FnName));
 
 	Params::received_hit_ab_C_GetHitRotation Parms{};
 
@@ -162,10 +148,8 @@ void Ureceived_hit_ab_C::GetHitRotation(const struct FGameplayEffectContextHandl
 
 void Ureceived_hit_ab_C::GetFacingDirection(const struct FGameplayEffectContextHandle& EffectContext_0, bool* FaceAttacker)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "GetFacingDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFacingDirection", FnName));
 
 	Params::received_hit_ab_C_GetFacingDirection Parms{};
 
@@ -188,10 +172,8 @@ void Ureceived_hit_ab_C::GetFacingDirection(const struct FGameplayEffectContextH
 
 void Ureceived_hit_ab_C::GetJumpForceData(const struct FGameplayTagContainer& TagContainer, float* Distance, float* Height, float* Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "GetJumpForceData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetJumpForceData", FnName));
 
 	Params::received_hit_ab_C_GetJumpForceData Parms{};
 
@@ -218,10 +200,8 @@ void Ureceived_hit_ab_C::GetJumpForceData(const struct FGameplayTagContainer& Ta
 
 void Ureceived_hit_ab_C::GetDirectionalAnimation(const struct Fstagger_montage_data_str& StaggerStruct, class UAnimMontage** Montage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "GetDirectionalAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDirectionalAnimation", FnName));
 
 	Params::received_hit_ab_C_GetDirectionalAnimation Parms{};
 
@@ -242,10 +222,8 @@ void Ureceived_hit_ab_C::GetDirectionalAnimation(const struct Fstagger_montage_d
 
 void Ureceived_hit_ab_C::GetOptimalityScale(const struct FGameplayTagContainer& TagContainer, float* OptimalityScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "GetOptimalityScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetOptimalityScale", FnName));
 
 	Params::received_hit_ab_C_GetOptimalityScale Parms{};
 
@@ -265,10 +243,8 @@ void Ureceived_hit_ab_C::GetOptimalityScale(const struct FGameplayTagContainer& 
 
 struct FVector Ureceived_hit_ab_C::GetModifiedSpaceWarpScale()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "GetModifiedSpaceWarpScale");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetModifiedSpaceWarpScale", FnName));
 
 	Params::received_hit_ab_C_GetModifiedSpaceWarpScale Parms{};
 
@@ -286,10 +262,8 @@ struct FVector Ureceived_hit_ab_C::GetModifiedSpaceWarpScale()
 
 void Ureceived_hit_ab_C::GetHitDirection(const struct FGameplayEffectContextHandle& EffectContext_0, struct FVector* HitDirection)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "GetHitDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHitDirection", FnName));
 
 	Params::received_hit_ab_C_GetHitDirection Parms{};
 
@@ -311,10 +285,8 @@ void Ureceived_hit_ab_C::GetHitDirection(const struct FGameplayEffectContextHand
 
 void Ureceived_hit_ab_C::ShouldUseEndAbilityFailsafe(class AActor* InstigatorActor, const struct FGameplayTagContainer& InstigatorTags, bool* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "ShouldUseEndAbilityFailsafe");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldUseEndAbilityFailsafe", FnName));
 
 	Params::received_hit_ab_C_ShouldUseEndAbilityFailsafe Parms{};
 
@@ -336,10 +308,8 @@ void Ureceived_hit_ab_C::ShouldUseEndAbilityFailsafe(class AActor* InstigatorAct
 
 void Ureceived_hit_ab_C::FlipYawForRootMotion(const struct FRotator& Rotation, struct FRotator* FlippedRotation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("received_hit_ab_C", "FlipYawForRootMotion");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FlipYawForRootMotion", FnName));
 
 	Params::received_hit_ab_C_FlipYawForRootMotion Parms{};
 

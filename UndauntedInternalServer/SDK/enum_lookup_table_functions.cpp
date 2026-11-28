@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void Uenum_lookup_table_C::GetDataForEnum(uint8 Enum, class Ubase_lookup_data_wrapper_C** Data)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("enum_lookup_table_C", "GetDataForEnum");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDataForEnum", FnName));
 
 	Params::enum_lookup_table_C_GetDataForEnum Parms{};
 
@@ -41,16 +39,14 @@ void Uenum_lookup_table_C::GetDataForEnum(uint8 Enum, class Ubase_lookup_data_wr
 
 
 // Function enum_lookup_table.enum_lookup_table_C.GenerateDataFromClassList
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UClass*>&                  LookupTableClassList                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UClass*>&                  LookupTableClassList                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uenum_lookup_table_C::GenerateDataFromClassList(TArray<class UClass*>& LookupTableClassList)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("enum_lookup_table_C", "GenerateDataFromClassList");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GenerateDataFromClassList", FnName));
 
 	Params::enum_lookup_table_C_GenerateDataFromClassList Parms{};
 
@@ -63,16 +59,14 @@ void Uenum_lookup_table_C::GenerateDataFromClassList(TArray<class UClass*>& Look
 
 
 // Function enum_lookup_table.enum_lookup_table_C.GenerateData
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// TArray<struct Fobject_lookup_table_struct>*DataEntries                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fobject_lookup_table_struct>*DataEntries                                            (Parm, OutParm, ZeroConstructor)
 
 void Uenum_lookup_table_C::GenerateData(TArray<struct Fobject_lookup_table_struct>* DataEntries) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("enum_lookup_table_C", "GenerateData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GenerateData", FnName));
 
 	Params::enum_lookup_table_C_GenerateData Parms{};
 

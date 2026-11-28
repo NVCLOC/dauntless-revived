@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "CinematicPlayerState_structs.hpp"
+#include "jump_type_enum_structs.hpp"
 #include "Enum_FootstepSockets_structs.hpp"
 #include "LocalizationFramework_structs.hpp"
 #include "CoreUObject_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "jump_type_enum_structs.hpp"
+#include "Archon_structs.hpp"
+#include "CinematicPlayerState_structs.hpp"
 #include "AkAudio_structs.hpp"
 
 

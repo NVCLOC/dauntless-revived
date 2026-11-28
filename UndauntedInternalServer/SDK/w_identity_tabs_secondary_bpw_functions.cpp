@@ -23,14 +23,48 @@ SDK_NAMESPACE_START
 
 void Uw_identity_tabs_secondary_bpw_C::ExecuteUbergraph_w_identity_tabs_secondary_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_tabs_secondary_bpw_C", "ExecuteUbergraph_w_identity_tabs_secondary_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_identity_tabs_secondary_bpw_C", "ExecuteUbergraph_w_identity_tabs_secondary_bpw", FuncInfo);
 
 	Params::w_identity_tabs_secondary_bpw_C_ExecuteUbergraph_w_identity_tabs_secondary_bpw Parms{};
 
 	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_identity_tabs_secondary_bpw.w_identity_tabs_secondary_bpw_C.OnLoaded_267A00A8405FB467C655939B68F82EF6
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uw_identity_tabs_secondary_bpw_C::OnLoaded_267A00A8405FB467C655939B68F82EF6(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B68F82EF6", FnName));
+
+	Params::w_identity_tabs_secondary_bpw_C_OnLoaded_267A00A8405FB467C655939B68F82EF6 Parms{};
+
+	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_identity_tabs_secondary_bpw.w_identity_tabs_secondary_bpw_C.OnLoaded_267A00A8405FB467C655939B71BC0D0E
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uw_identity_tabs_secondary_bpw_C::OnLoaded_267A00A8405FB467C655939B71BC0D0E(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B71BC0D0E", FnName));
+
+	Params::w_identity_tabs_secondary_bpw_C_OnLoaded_267A00A8405FB467C655939B71BC0D0E Parms{};
+
+	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -44,55 +78,13 @@ void Uw_identity_tabs_secondary_bpw_C::ExecuteUbergraph_w_identity_tabs_secondar
 
 void Uw_identity_tabs_secondary_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_tabs_secondary_bpw_C", "UpdateButtonHints");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateButtonHints", FnName));
 
 	Params::w_identity_tabs_secondary_bpw_C_UpdateButtonHints Parms{};
 
 	Parms.PreviousButton = PreviousButton;
 	Parms.NextButton = NextButton;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_identity_tabs_secondary_bpw.w_identity_tabs_secondary_bpw_C.OnLoaded_267A00A8405FB467C655939B71BC0D0E
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uw_identity_tabs_secondary_bpw_C::OnLoaded_267A00A8405FB467C655939B71BC0D0E(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_tabs_secondary_bpw_C", "OnLoaded_267A00A8405FB467C655939B71BC0D0E");
-
-	Params::w_identity_tabs_secondary_bpw_C_OnLoaded_267A00A8405FB467C655939B71BC0D0E Parms{};
-
-	Parms.Loaded = Loaded;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_identity_tabs_secondary_bpw.w_identity_tabs_secondary_bpw_C.OnLoaded_267A00A8405FB467C655939B68F82EF6
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uw_identity_tabs_secondary_bpw_C::OnLoaded_267A00A8405FB467C655939B68F82EF6(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_tabs_secondary_bpw_C", "OnLoaded_267A00A8405FB467C655939B68F82EF6");
-
-	Params::w_identity_tabs_secondary_bpw_C_OnLoaded_267A00A8405FB467C655939B68F82EF6 Parms{};
-
-	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

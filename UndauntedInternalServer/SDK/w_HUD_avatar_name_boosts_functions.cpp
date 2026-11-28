@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_HUD_avatar_name_boosts_C::ExecuteUbergraph_w_HUD_avatar_name_boosts(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HUD_avatar_name_boosts_C", "ExecuteUbergraph_w_HUD_avatar_name_boosts");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_HUD_avatar_name_boosts_C", "ExecuteUbergraph_w_HUD_avatar_name_boosts", FuncInfo);
 
 	Params::w_HUD_avatar_name_boosts_C_ExecuteUbergraph_w_HUD_avatar_name_boosts Parms{};
 
@@ -43,10 +41,8 @@ void Uw_HUD_avatar_name_boosts_C::ExecuteUbergraph_w_HUD_avatar_name_boosts(int3
 
 void Uw_HUD_avatar_name_boosts_C::ProgressGranted(const struct FProgressGrant& Grant)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HUD_avatar_name_boosts_C", "ProgressGranted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProgressGranted", FnName));
 
 	Params::w_HUD_avatar_name_boosts_C_ProgressGranted Parms{};
 
@@ -61,10 +57,8 @@ void Uw_HUD_avatar_name_boosts_C::ProgressGranted(const struct FProgressGrant& G
 
 void Uw_HUD_avatar_name_boosts_C::SetupGuildName()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HUD_avatar_name_boosts_C", "SetupGuildName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupGuildName", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uw_HUD_avatar_name_boosts_C::SetupGuildName()
 
 void Uw_HUD_avatar_name_boosts_C::UpdateTitleDisplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HUD_avatar_name_boosts_C", "UpdateTitleDisplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTitleDisplay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uw_HUD_avatar_name_boosts_C::UpdateTitleDisplay()
 
 void Uw_HUD_avatar_name_boosts_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HUD_avatar_name_boosts_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Uw_HUD_avatar_name_boosts_C::Construct()
 
 class FText Uw_HUD_avatar_name_boosts_C::GetPlayerLevel_Text()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HUD_avatar_name_boosts_C", "GetPlayerLevel_Text");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerLevel_Text", FnName));
 
 	Params::w_HUD_avatar_name_boosts_C_GetPlayerLevel_Text Parms{};
 
@@ -125,10 +113,8 @@ class FText Uw_HUD_avatar_name_boosts_C::GetPlayerLevel_Text()
 
 void Uw_HUD_avatar_name_boosts_C::GetPartyClient(class AArchonPartyClient** Party_Client_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HUD_avatar_name_boosts_C", "GetPartyClient");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPartyClient", FnName));
 
 	Params::w_HUD_avatar_name_boosts_C_GetPartyClient Parms{};
 
@@ -146,10 +132,8 @@ void Uw_HUD_avatar_name_boosts_C::GetPartyClient(class AArchonPartyClient** Part
 
 void Uw_HUD_avatar_name_boosts_C::UpdatePlayerLevel(const struct FProgressGrant& GrantItem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HUD_avatar_name_boosts_C", "UpdatePlayerLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePlayerLevel", FnName));
 
 	Params::w_HUD_avatar_name_boosts_C_UpdatePlayerLevel Parms{};
 
@@ -164,10 +148,8 @@ void Uw_HUD_avatar_name_boosts_C::UpdatePlayerLevel(const struct FProgressGrant&
 
 void Uw_HUD_avatar_name_boosts_C::OffsetWeaponProgressBar()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HUD_avatar_name_boosts_C", "OffsetWeaponProgressBar");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OffsetWeaponProgressBar", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_huntboard_behemoth_info_C::ExecuteUbergraph_w_huntboard_behemoth_info(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntboard_behemoth_info_C", "ExecuteUbergraph_w_huntboard_behemoth_info");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_huntboard_behemoth_info_C", "ExecuteUbergraph_w_huntboard_behemoth_info", FuncInfo);
 
 	Params::w_huntboard_behemoth_info_C_ExecuteUbergraph_w_huntboard_behemoth_info Parms{};
 
@@ -41,10 +39,8 @@ void Uw_huntboard_behemoth_info_C::ExecuteUbergraph_w_huntboard_behemoth_info(in
 
 void Uw_huntboard_behemoth_info_C::Set_No_Icon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntboard_behemoth_info_C", "Set No Icon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set No Icon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_huntboard_behemoth_info_C::Set_No_Icon()
 
 void Uw_huntboard_behemoth_info_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntboard_behemoth_info_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_huntboard_behemoth_info_C::Construct()
 
 void Uw_huntboard_behemoth_info_C::OnLoaded_38E17DB346B9A9C109DE31AB8C9731FE(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntboard_behemoth_info_C", "OnLoaded_38E17DB346B9A9C109DE31AB8C9731FE");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_38E17DB346B9A9C109DE31AB8C9731FE", FnName));
 
 	Params::w_huntboard_behemoth_info_C_OnLoaded_38E17DB346B9A9C109DE31AB8C9731FE Parms{};
 
@@ -89,10 +81,8 @@ void Uw_huntboard_behemoth_info_C::OnLoaded_38E17DB346B9A9C109DE31AB8C9731FE(cla
 
 void Uw_huntboard_behemoth_info_C::Setup_Match_Details()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntboard_behemoth_info_C", "Setup Match Details");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Match Details", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uexperience_level_C::ExecuteUbergraph_experience_level(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("experience_level_C", "ExecuteUbergraph_experience_level");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "experience_level_C", "ExecuteUbergraph_experience_level", FuncInfo);
 
 	Params::experience_level_C_ExecuteUbergraph_experience_level Parms{};
 
@@ -44,10 +42,8 @@ void Uexperience_level_C::ExecuteUbergraph_experience_level(int32 EntryPoint)
 
 void Uexperience_level_C::ActivatePopup(EExperienceType ExperienceType, int32 Rank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("experience_level_C", "ActivatePopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePopup", FnName));
 
 	Params::experience_level_C_ActivatePopup Parms{};
 
@@ -65,10 +61,8 @@ void Uexperience_level_C::ActivatePopup(EExperienceType ExperienceType, int32 Ra
 
 void Uexperience_level_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("experience_level_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::experience_level_C_PreConstruct Parms{};
 
@@ -85,10 +79,8 @@ void Uexperience_level_C::PreConstruct(bool IsDesignTime)
 
 void Uexperience_level_C::OnLoaded_FB4FD379496FF833EBAEAFB0E166427A(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("experience_level_C", "OnLoaded_FB4FD379496FF833EBAEAFB0E166427A");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_FB4FD379496FF833EBAEAFB0E166427A", FnName));
 
 	Params::experience_level_C_OnLoaded_FB4FD379496FF833EBAEAFB0E166427A Parms{};
 

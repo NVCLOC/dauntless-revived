@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass social_panel_header_item_bpw.social_panel_header_item_bpw_C
-// 0x0008 (0x0748 - 0x0740)
+// 0x0008 (0x0740 - 0x0738)
 class Usocial_panel_header_item_bpw_C final : public USocialPanelPlayerDisplay
 {
 public:
-	class UNamedSlot*                             additional_player_info_slot;                       // 0x0740(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UNamedSlot*                             additional_player_info_slot;                       // 0x0738(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	struct FEventReply OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent);

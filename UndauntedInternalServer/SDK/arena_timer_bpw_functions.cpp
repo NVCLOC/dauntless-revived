@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uarena_timer_bpw_C::ExecuteUbergraph_arena_timer_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "ExecuteUbergraph_arena_timer_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "arena_timer_bpw_C", "ExecuteUbergraph_arena_timer_bpw", FuncInfo);
 
 	Params::arena_timer_bpw_C_ExecuteUbergraph_arena_timer_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uarena_timer_bpw_C::ExecuteUbergraph_arena_timer_bpw(int32 EntryPoint)
 
 void Uarena_timer_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uarena_timer_bpw_C::Construct()
 
 void Uarena_timer_bpw_C::OnAchievedBestTime()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "OnAchievedBestTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAchievedBestTime", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uarena_timer_bpw_C::OnAchievedBestTime()
 
 void Uarena_timer_bpw_C::OnLostBestTime()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "OnLostBestTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLostBestTime", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -86,10 +78,8 @@ void Uarena_timer_bpw_C::OnLostBestTime()
 
 void Uarena_timer_bpw_C::OnPreviousBestTrialReceived(bool bSuccess, bool bEntryFound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "OnPreviousBestTrialReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreviousBestTrialReceived", FnName));
 
 	Params::arena_timer_bpw_C_OnPreviousBestTrialReceived Parms{};
 
@@ -105,10 +95,8 @@ void Uarena_timer_bpw_C::OnPreviousBestTrialReceived(bool bSuccess, bool bEntryF
 
 void Uarena_timer_bpw_C::UpdateStarMeters()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "UpdateStarMeters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateStarMeters", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -122,10 +110,8 @@ void Uarena_timer_bpw_C::UpdateStarMeters()
 
 void Uarena_timer_bpw_C::StateChanged(EArenaGameModeState OldState, EArenaGameModeState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "StateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StateChanged", FnName));
 
 	Params::arena_timer_bpw_C_StateChanged Parms{};
 
@@ -144,10 +130,8 @@ void Uarena_timer_bpw_C::StateChanged(EArenaGameModeState OldState, EArenaGameMo
 
 void Uarena_timer_bpw_C::RankChanged(EArenaRank OldRank, EArenaRank NewRank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "RankChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RankChanged", FnName));
 
 	Params::arena_timer_bpw_C_RankChanged Parms{};
 
@@ -165,10 +149,8 @@ void Uarena_timer_bpw_C::RankChanged(EArenaRank OldRank, EArenaRank NewRank)
 
 void Uarena_timer_bpw_C::PartBrokenIndicator(float TimeReduction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "PartBrokenIndicator");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PartBrokenIndicator", FnName));
 
 	Params::arena_timer_bpw_C_PartBrokenIndicator Parms{};
 
@@ -186,10 +168,8 @@ void Uarena_timer_bpw_C::PartBrokenIndicator(float TimeReduction)
 
 void Uarena_timer_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::arena_timer_bpw_C_Tick Parms{};
 
@@ -207,10 +187,8 @@ void Uarena_timer_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaT
 
 class FText Uarena_timer_bpw_C::Get_TimerValue_Text_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "Get_TimerValue_Text_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_TimerValue_Text_0", FnName));
 
 	Params::arena_timer_bpw_C_Get_TimerValue_Text_0 Parms{};
 
@@ -228,10 +206,8 @@ class FText Uarena_timer_bpw_C::Get_TimerValue_Text_0()
 
 void Uarena_timer_bpw_C::OnStateChanged(EArenaGameModeState OldState, EArenaGameModeState NewState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "OnStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStateChanged", FnName));
 
 	Params::arena_timer_bpw_C_OnStateChanged Parms{};
 
@@ -250,10 +226,8 @@ void Uarena_timer_bpw_C::OnStateChanged(EArenaGameModeState OldState, EArenaGame
 
 void Uarena_timer_bpw_C::OnRankChanged(EArenaRank OldRank, EArenaRank NewRank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_timer_bpw_C", "OnRankChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRankChanged", FnName));
 
 	Params::arena_timer_bpw_C_OnRankChanged Parms{};
 

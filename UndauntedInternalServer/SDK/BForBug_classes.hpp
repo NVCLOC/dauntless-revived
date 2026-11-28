@@ -22,9 +22,9 @@ SDK_NAMESPACE_START
 class UBForBugSettings final : public UObject
 {
 public:
-	TArray<class FString>                         LogFiles;                                          // 0x0028(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class FString>                         UserEnvironmentLookup;                             // 0x0038(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FKey>                           ControllerChord;                                   // 0x0048(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class FString>                         LogFiles;                                          // 0x0028(0x0010)(ZeroConstructor, Config, NativeAccessSpecifierPublic)
+	TArray<class FString>                         UserEnvironmentLookup;                             // 0x0038(0x0010)(ZeroConstructor, Config, NativeAccessSpecifierPublic)
+	TArray<struct FKey>                           ControllerChord;                                   // 0x0048(0x0010)(ZeroConstructor, Config, NativeAccessSpecifierPublic)
 	class FString                                 BForBugUrl;                                        // 0x0058(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 BForBugCredentials;                                // 0x0068(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	class FString                                 Product;                                           // 0x0078(0x0010)(ZeroConstructor, Config, HasGetValueTypeHash, NativeAccessSpecifierPublic)
@@ -71,9 +71,12 @@ public:
 DUMPER7_ASSERTS_UBForBugStatics;
 
 // Class BForBug.BugDataInterface
-// 0x0000 (0x0000 - 0x0000)
-class IBugDataInterface final
+// 0x0008 (0x0008 - 0x0000)
+class IBugDataInterface
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	bool GetBugAttachmentTextBlueprint(class FString* OutAttachmentName, class FString* OutAttachmentBody);
 	bool GetBugSummaryInfoBlueprint(class FString* OutPrefix, class FString* OutData);

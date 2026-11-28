@@ -15,6 +15,17 @@
 
 SDK_NAMESPACE_START
 
+// ScriptStruct ReplicationGraph.AlwaysRelevantActorInfo
+// 0x0018 (0x0018 - 0x0000)
+struct FAlwaysRelevantActorInfo final
+{
+public:
+	class UNetConnection*                         Connection;                                        // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class AActor*                                 LastViewer;                                        // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class AActor*                                 LastViewTarget;                                    // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FAlwaysRelevantActorInfo;
+
 // ScriptStruct ReplicationGraph.ConnectionAlwaysRelevantNodePair
 // 0x0010 (0x0010 - 0x0000)
 struct FConnectionAlwaysRelevantNodePair final
@@ -26,13 +37,13 @@ public:
 DUMPER7_ASSERTS_FConnectionAlwaysRelevantNodePair;
 
 // ScriptStruct ReplicationGraph.LastLocationGatherInfo
-// 0x0020 (0x0020 - 0x0000)
+// 0x0018 (0x0018 - 0x0000)
 struct FLastLocationGatherInfo final
 {
 public:
 	class UNetConnection*                         Connection;                                        // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	struct FVector                                LastLocation;                                      // 0x0008(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FVector                                LastOutOfRangeLocationCheck;                       // 0x0014(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_14[0x4];                                       // 0x0014(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FLastLocationGatherInfo;
 
@@ -46,16 +57,5 @@ public:
 	uint8                                         Pad_10[0x8];                                       // 0x0010(0x0008)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FTearOffActorInfo;
-
-// ScriptStruct ReplicationGraph.AlwaysRelevantActorInfo
-// 0x0018 (0x0018 - 0x0000)
-struct FAlwaysRelevantActorInfo final
-{
-public:
-	class UNetConnection*                         Connection;                                        // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class AActor*                                 LastViewer;                                        // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class AActor*                                 LastViewTarget;                                    // 0x0010(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FAlwaysRelevantActorInfo;
 
 SDK_NAMESPACE_END

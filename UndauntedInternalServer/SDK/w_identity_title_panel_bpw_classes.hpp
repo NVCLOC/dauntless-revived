@@ -10,18 +10,18 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_identity_title_panel_bpw.w_identity_title_panel_bpw_C
-// 0x0008 (0x05E0 - 0x05D8)
+// 0x0008 (0x05B8 - 0x05B0)
 class Uw_identity_title_panel_bpw_C final : public UIdentityTitlePanel
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x05D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x05B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_w_identity_title_panel_bpw(int32 EntryPoint);

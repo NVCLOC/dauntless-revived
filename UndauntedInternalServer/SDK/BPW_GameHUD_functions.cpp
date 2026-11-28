@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UBPW_GameHUD_C::ExecuteUbergraph_BPW_GameHUD(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "ExecuteUbergraph_BPW_GameHUD");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPW_GameHUD_C", "ExecuteUbergraph_BPW_GameHUD", FuncInfo);
 
 	Params::BPW_GameHUD_C_ExecuteUbergraph_BPW_GameHUD Parms{};
 
@@ -43,10 +41,8 @@ void UBPW_GameHUD_C::ExecuteUbergraph_BPW_GameHUD(int32 EntryPoint)
 
 void UBPW_GameHUD_C::Reinit_Weapon_UI(bool IsOnPaperdoll)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "Reinit Weapon UI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Reinit Weapon UI", FnName));
 
 	Params::BPW_GameHUD_C_Reinit_Weapon_UI Parms{};
 
@@ -63,10 +59,8 @@ void UBPW_GameHUD_C::Reinit_Weapon_UI(bool IsOnPaperdoll)
 
 void UBPW_GameHUD_C::OnPlayerEncounterFound(const class FText& ContentFoundDisplayname)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "OnPlayerEncounterFound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerEncounterFound", FnName));
 
 	Params::BPW_GameHUD_C_OnPlayerEncounterFound Parms{};
 
@@ -81,10 +75,8 @@ void UBPW_GameHUD_C::OnPlayerEncounterFound(const class FText& ContentFoundDispl
 
 void UBPW_GameHUD_C::RemoveConsumableUI()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "RemoveConsumableUI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveConsumableUI", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void UBPW_GameHUD_C::RemoveConsumableUI()
 
 void UBPW_GameHUD_C::RequestQuickSlotMeterRender(bool bRenderEveryFrame)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "RequestQuickSlotMeterRender");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestQuickSlotMeterRender", FnName));
 
 	Params::BPW_GameHUD_C_RequestQuickSlotMeterRender Parms{};
 
@@ -117,10 +107,8 @@ void UBPW_GameHUD_C::RequestQuickSlotMeterRender(bool bRenderEveryFrame)
 
 void UBPW_GameHUD_C::RequestWeaponMeterRender(bool bRenderEveryFrame)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "RequestWeaponMeterRender");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestWeaponMeterRender", FnName));
 
 	Params::BPW_GameHUD_C_RequestWeaponMeterRender Parms{};
 
@@ -137,10 +125,8 @@ void UBPW_GameHUD_C::RequestWeaponMeterRender(bool bRenderEveryFrame)
 
 void UBPW_GameHUD_C::HandleUseQuickSlotFailed(ELoadoutQuickItemSlot QuickslotIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "HandleUseQuickSlotFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleUseQuickSlotFailed", FnName));
 
 	Params::BPW_GameHUD_C_HandleUseQuickSlotFailed Parms{};
 
@@ -155,10 +141,8 @@ void UBPW_GameHUD_C::HandleUseQuickSlotFailed(ELoadoutQuickItemSlot QuickslotInd
 
 void UBPW_GameHUD_C::RefreshPlayerDeets()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "RefreshPlayerDeets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshPlayerDeets", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -169,10 +153,8 @@ void UBPW_GameHUD_C::RefreshPlayerDeets()
 
 void UBPW_GameHUD_C::Refresh_Watermark()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "Refresh Watermark");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Watermark", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -183,10 +165,8 @@ void UBPW_GameHUD_C::Refresh_Watermark()
 
 void UBPW_GameHUD_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -199,10 +179,8 @@ void UBPW_GameHUD_C::Construct()
 
 void UBPW_GameHUD_C::Set_Static_Hud_Visibility(bool Visible_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "Set Static Hud Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Static Hud Visibility", FnName));
 
 	Params::BPW_GameHUD_C_Set_Static_Hud_Visibility Parms{};
 
@@ -220,10 +198,8 @@ void UBPW_GameHUD_C::Set_Static_Hud_Visibility(bool Visible_)
 
 void UBPW_GameHUD_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::BPW_GameHUD_C_Tick Parms{};
 
@@ -242,10 +218,8 @@ void UBPW_GameHUD_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 
 void UBPW_GameHUD_C::Add_Announcement_Widget(class UUserWidget* Announcement_Widget, float DisplayTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "Add Announcement Widget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Add Announcement Widget", FnName));
 
 	Params::BPW_GameHUD_C_Add_Announcement_Widget Parms{};
 
@@ -263,10 +237,8 @@ void UBPW_GameHUD_C::Add_Announcement_Widget(class UUserWidget* Announcement_Wid
 
 void UBPW_GameHUD_C::Display_Self_Death_Notification(int32 Value_Remaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "Display Self Death Notification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Display Self Death Notification", FnName));
 
 	Params::BPW_GameHUD_C_Display_Self_Death_Notification Parms{};
 
@@ -284,10 +256,8 @@ void UBPW_GameHUD_C::Display_Self_Death_Notification(int32 Value_Remaining)
 
 void UBPW_GameHUD_C::Display_Ally_Death_Notification(const class FString& Player_Name, int32 Value_Remaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "Display Ally Death Notification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Display Ally Death Notification", FnName));
 
 	Params::BPW_GameHUD_C_Display_Ally_Death_Notification Parms{};
 
@@ -303,10 +273,8 @@ void UBPW_GameHUD_C::Display_Ally_Death_Notification(const class FString& Player
 
 void UBPW_GameHUD_C::Clear_Weapon_UI()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "Clear Weapon UI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Clear Weapon UI", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -320,10 +288,8 @@ void UBPW_GameHUD_C::Clear_Weapon_UI()
 
 void UBPW_GameHUD_C::Reset_Weapon_UI(bool IsOnPaperdoll, bool* Initialization_Successful)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "Reset Weapon UI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Reset Weapon UI", FnName));
 
 	Params::BPW_GameHUD_C_Reset_Weapon_UI Parms{};
 
@@ -341,10 +307,8 @@ void UBPW_GameHUD_C::Reset_Weapon_UI(bool IsOnPaperdoll, bool* Initialization_Su
 
 void UBPW_GameHUD_C::RefreshBoosts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "RefreshBoosts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshBoosts", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -357,10 +321,8 @@ void UBPW_GameHUD_C::RefreshBoosts()
 
 void UBPW_GameHUD_C::AddCustomItemNotification(const struct Fpickup_notification_item_number_struct& ItemData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "AddCustomItemNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddCustomItemNotification", FnName));
 
 	Params::BPW_GameHUD_C_AddCustomItemNotification Parms{};
 
@@ -377,10 +339,8 @@ void UBPW_GameHUD_C::AddCustomItemNotification(const struct Fpickup_notification
 
 void UBPW_GameHUD_C::GetPickupNotificationQueue(class Upickup_notification_queue_bpw_C** PickupQueue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "GetPickupNotificationQueue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPickupNotificationQueue", FnName));
 
 	Params::BPW_GameHUD_C_GetPickupNotificationQueue Parms{};
 
@@ -398,10 +358,8 @@ void UBPW_GameHUD_C::GetPickupNotificationQueue(class Upickup_notification_queue
 
 bool UBPW_GameHUD_C::ShouldShowTrainingGroundUI()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameHUD_C", "ShouldShowTrainingGroundUI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldShowTrainingGroundUI", FnName));
 
 	Params::BPW_GameHUD_C_ShouldShowTrainingGroundUI Parms{};
 

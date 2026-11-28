@@ -23,34 +23,12 @@ SDK_NAMESPACE_START
 
 void Uw_Credits_Founders_C::ExecuteUbergraph_w_Credits_Founders(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Credits_Founders_C", "ExecuteUbergraph_w_Credits_Founders");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_Credits_Founders_C", "ExecuteUbergraph_w_Credits_Founders", FuncInfo);
 
 	Params::w_Credits_Founders_C_ExecuteUbergraph_w_Credits_Founders Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_Credits_Founders.w_Credits_Founders_C.Founder Names Ready
-// (HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// const class FText&                      Founders                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-
-void Uw_Credits_Founders_C::Founder_Names_Ready(const class FText& Founders)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Credits_Founders_C", "Founder Names Ready");
-
-	Params::w_Credits_Founders_C_Founder_Names_Ready Parms{};
-
-	Parms.Founders = std::move(Founders);
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -61,12 +39,28 @@ void Uw_Credits_Founders_C::Founder_Names_Ready(const class FText& Founders)
 
 void Uw_Credits_Founders_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_Credits_Founders_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_Credits_Founders.w_Credits_Founders_C.Founder Names Ready
+// (HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// const class FText&                      Founders                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void Uw_Credits_Founders_C::Founder_Names_Ready(const class FText& Founders)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Founder Names Ready", FnName));
+
+	Params::w_Credits_Founders_C_Founder_Names_Ready Parms{};
+
+	Parms.Founders = std::move(Founders);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

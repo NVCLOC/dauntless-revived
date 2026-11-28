@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UEndOfHunt_SlayerLevel_C::ExecuteUbergraph_EndOfHunt_SlayerLevel(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_SlayerLevel_C", "ExecuteUbergraph_EndOfHunt_SlayerLevel");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "EndOfHunt_SlayerLevel_C", "ExecuteUbergraph_EndOfHunt_SlayerLevel", FuncInfo);
 
 	Params::EndOfHunt_SlayerLevel_C_ExecuteUbergraph_EndOfHunt_SlayerLevel Parms{};
 
@@ -43,10 +41,8 @@ void UEndOfHunt_SlayerLevel_C::ExecuteUbergraph_EndOfHunt_SlayerLevel(int32 Entr
 
 void UEndOfHunt_SlayerLevel_C::BoostStatBars(float BoostAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_SlayerLevel_C", "BoostStatBars");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BoostStatBars", FnName));
 
 	Params::EndOfHunt_SlayerLevel_C_BoostStatBars Parms{};
 
@@ -61,10 +57,8 @@ void UEndOfHunt_SlayerLevel_C::BoostStatBars(float BoostAmount)
 
 void UEndOfHunt_SlayerLevel_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_SlayerLevel_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

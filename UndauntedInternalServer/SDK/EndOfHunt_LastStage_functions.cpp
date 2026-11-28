@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UEndOfHunt_LastStage_C::ExecuteUbergraph_EndOfHunt_LastStage(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "ExecuteUbergraph_EndOfHunt_LastStage");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "EndOfHunt_LastStage_C", "ExecuteUbergraph_EndOfHunt_LastStage", FuncInfo);
 
 	Params::EndOfHunt_LastStage_C_ExecuteUbergraph_EndOfHunt_LastStage Parms{};
 
@@ -43,10 +41,8 @@ void UEndOfHunt_LastStage_C::ExecuteUbergraph_EndOfHunt_LastStage(int32 EntryPoi
 
 void UEndOfHunt_LastStage_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::EndOfHunt_LastStage_C_PreConstruct Parms{};
 
@@ -61,10 +57,8 @@ void UEndOfHunt_LastStage_C::PreConstruct(bool IsDesignTime)
 
 void UEndOfHunt_LastStage_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void UEndOfHunt_LastStage_C::OnScreenHideBeginEvent()
 
 void UEndOfHunt_LastStage_C::OnFadeInComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "OnFadeInComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFadeInComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -92,10 +84,8 @@ void UEndOfHunt_LastStage_C::OnFadeInComplete()
 
 void UEndOfHunt_LastStage_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::EndOfHunt_LastStage_C_Tick Parms{};
 
@@ -111,10 +101,8 @@ void UEndOfHunt_LastStage_C::Tick(const struct FGeometry& MyGeometry, float InDe
 
 void UEndOfHunt_LastStage_C::PopulateDailyLoot()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "PopulateDailyLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateDailyLoot", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void UEndOfHunt_LastStage_C::PopulateDailyLoot()
 
 void UEndOfHunt_LastStage_C::CheckReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "CheckReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void UEndOfHunt_LastStage_C::CheckReady()
 
 void UEndOfHunt_LastStage_C::Populate_Revive_Table()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "Populate Revive Table");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Populate Revive Table", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -155,10 +139,8 @@ void UEndOfHunt_LastStage_C::Populate_Revive_Table()
 
 void UEndOfHunt_LastStage_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::EndOfHunt_LastStage_C_InputSwap Parms{};
 
@@ -173,10 +155,8 @@ void UEndOfHunt_LastStage_C::InputSwap(const bool UsingGamepad)
 
 void UEndOfHunt_LastStage_C::Return_To_City()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "Return To City");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Return To City", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -187,10 +167,8 @@ void UEndOfHunt_LastStage_C::Return_To_City()
 
 void UEndOfHunt_LastStage_C::Populate_Masteries_Table()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "Populate Masteries Table");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Populate Masteries Table", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +179,8 @@ void UEndOfHunt_LastStage_C::Populate_Masteries_Table()
 
 void UEndOfHunt_LastStage_C::Setup_Behemoth_Info()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "Setup Behemoth Info");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup Behemoth Info", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,10 +191,8 @@ void UEndOfHunt_LastStage_C::Setup_Behemoth_Info()
 
 void UEndOfHunt_LastStage_C::Populate_Quest_List_Table()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "Populate Quest List Table");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Populate Quest List Table", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -229,10 +203,8 @@ void UEndOfHunt_LastStage_C::Populate_Quest_List_Table()
 
 void UEndOfHunt_LastStage_C::ContinuePressed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "ContinuePressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ContinuePressed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -243,10 +215,8 @@ void UEndOfHunt_LastStage_C::ContinuePressed()
 
 void UEndOfHunt_LastStage_C::PopulateHuntRewards()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "PopulateHuntRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateHuntRewards", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -257,10 +227,8 @@ void UEndOfHunt_LastStage_C::PopulateHuntRewards()
 
 void UEndOfHunt_LastStage_C::Populate_Break_parts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "Populate Break parts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Populate Break parts", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -271,10 +239,8 @@ void UEndOfHunt_LastStage_C::Populate_Break_parts()
 
 void UEndOfHunt_LastStage_C::SetupXPBars()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "SetupXPBars");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupXPBars", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -285,10 +251,8 @@ void UEndOfHunt_LastStage_C::SetupXPBars()
 
 void UEndOfHunt_LastStage_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -302,10 +266,8 @@ void UEndOfHunt_LastStage_C::Construct()
 
 void UEndOfHunt_LastStage_C::SetDisplayStatusMessage(bool bRetry, bool bVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "SetDisplayStatusMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDisplayStatusMessage", FnName));
 
 	Params::EndOfHunt_LastStage_C_SetDisplayStatusMessage Parms{};
 
@@ -321,10 +283,8 @@ void UEndOfHunt_LastStage_C::SetDisplayStatusMessage(bool bRetry, bool bVisible)
 
 void UEndOfHunt_LastStage_C::HideTheLeaveButton()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "HideTheLeaveButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideTheLeaveButton", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -335,10 +295,8 @@ void UEndOfHunt_LastStage_C::HideTheLeaveButton()
 
 void UEndOfHunt_LastStage_C::HideTheRetryButton()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "HideTheRetryButton");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideTheRetryButton", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -349,10 +307,8 @@ void UEndOfHunt_LastStage_C::HideTheRetryButton()
 
 void UEndOfHunt_LastStage_C::OnPlayerWantsToLeaveUpdate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "OnPlayerWantsToLeaveUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerWantsToLeaveUpdate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -366,10 +322,8 @@ void UEndOfHunt_LastStage_C::OnPlayerWantsToLeaveUpdate()
 
 void UEndOfHunt_LastStage_C::UpdateRetryOverlayTimerEvent(int32 TimeRemaining, bool bTimedOutWaiting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "UpdateRetryOverlayTimerEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateRetryOverlayTimerEvent", FnName));
 
 	Params::EndOfHunt_LastStage_C_UpdateRetryOverlayTimerEvent Parms{};
 
@@ -387,10 +341,8 @@ void UEndOfHunt_LastStage_C::UpdateRetryOverlayTimerEvent(int32 TimeRemaining, b
 
 void UEndOfHunt_LastStage_C::SetInstructions(bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "SetInstructions");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInstructions", FnName));
 
 	Params::EndOfHunt_LastStage_C_SetInstructions Parms{};
 
@@ -405,10 +357,8 @@ void UEndOfHunt_LastStage_C::SetInstructions(bool bUsingGamepad)
 
 void UEndOfHunt_LastStage_C::HideRetryButtonsAndRetryMatchUIRefresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "HideRetryButtonsAndRetryMatchUIRefresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideRetryButtonsAndRetryMatchUIRefresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -422,10 +372,8 @@ void UEndOfHunt_LastStage_C::HideRetryButtonsAndRetryMatchUIRefresh()
 
 void UEndOfHunt_LastStage_C::OnEvaluateAndExecuteUserRetryMatch(bool bExecutingRetry, bool bReturnToCity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "OnEvaluateAndExecuteUserRetryMatch");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEvaluateAndExecuteUserRetryMatch", FnName));
 
 	Params::EndOfHunt_LastStage_C_OnEvaluateAndExecuteUserRetryMatch Parms{};
 
@@ -443,10 +391,8 @@ void UEndOfHunt_LastStage_C::OnEvaluateAndExecuteUserRetryMatch(bool bExecutingR
 
 void UEndOfHunt_LastStage_C::RequestPendingRewards(class UCanvasPanel* DisplayPanel)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "RequestPendingRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestPendingRewards", FnName));
 
 	Params::EndOfHunt_LastStage_C_RequestPendingRewards Parms{};
 
@@ -464,10 +410,8 @@ void UEndOfHunt_LastStage_C::RequestPendingRewards(class UCanvasPanel* DisplayPa
 
 void UEndOfHunt_LastStage_C::SetRankInTrack(class FName Track, int32 Rank)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "SetRankInTrack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRankInTrack", FnName));
 
 	Params::EndOfHunt_LastStage_C_SetRankInTrack Parms{};
 
@@ -485,10 +429,8 @@ void UEndOfHunt_LastStage_C::SetRankInTrack(class FName Track, int32 Rank)
 
 void UEndOfHunt_LastStage_C::OnLoaded_551440ED41CF6C6DF2C67EA0C7B7D03F(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "OnLoaded_551440ED41CF6C6DF2C67EA0C7B7D03F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_551440ED41CF6C6DF2C67EA0C7B7D03F", FnName));
 
 	Params::EndOfHunt_LastStage_C_OnLoaded_551440ED41CF6C6DF2C67EA0C7B7D03F Parms{};
 
@@ -507,10 +449,8 @@ void UEndOfHunt_LastStage_C::OnLoaded_551440ED41CF6C6DF2C67EA0C7B7D03F(class UOb
 
 struct FEventReply UEndOfHunt_LastStage_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::EndOfHunt_LastStage_C_OnFocusReceived Parms{};
 
@@ -532,10 +472,8 @@ struct FEventReply UEndOfHunt_LastStage_C::OnFocusReceived(const struct FGeometr
 
 struct FEventReply UEndOfHunt_LastStage_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::EndOfHunt_LastStage_C_OnKeyDown Parms{};
 
@@ -557,10 +495,8 @@ struct FEventReply UEndOfHunt_LastStage_C::OnKeyDown(const struct FGeometry& MyG
 
 struct FEventReply UEndOfHunt_LastStage_C::OnAnalogValueChanged(const struct FGeometry& MyGeometry, const struct FAnalogInputEvent& InAnalogInputEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "OnAnalogValueChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnalogValueChanged", FnName));
 
 	Params::EndOfHunt_LastStage_C_OnAnalogValueChanged Parms{};
 
@@ -578,10 +514,8 @@ struct FEventReply UEndOfHunt_LastStage_C::OnAnalogValueChanged(const struct FGe
 
 void UEndOfHunt_LastStage_C::SendProgressTelemetry()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "SendProgressTelemetry");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SendProgressTelemetry", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -591,14 +525,12 @@ void UEndOfHunt_LastStage_C::SendProgressTelemetry()
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32                                   Rank                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FOnlineProgressionTrackRequirement>&Requirements                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FOnlineProgressionTrackRequirement>&Requirements                                           (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void UEndOfHunt_LastStage_C::FindXPRequirementForRank(int32 Rank, TArray<struct FOnlineProgressionTrackRequirement>& Requirements)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "FindXPRequirementForRank");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindXPRequirementForRank", FnName));
 
 	Params::EndOfHunt_LastStage_C_FindXPRequirementForRank Parms{};
 
@@ -616,10 +548,8 @@ void UEndOfHunt_LastStage_C::FindXPRequirementForRank(int32 Rank, TArray<struct 
 
 void UEndOfHunt_LastStage_C::HideEmptySections()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "HideEmptySections");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideEmptySections", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -634,10 +564,8 @@ void UEndOfHunt_LastStage_C::HideEmptySections()
 
 struct FEventReply UEndOfHunt_LastStage_C::OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "OnKeyUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyUp", FnName));
 
 	Params::EndOfHunt_LastStage_C_OnKeyUp Parms{};
 
@@ -658,10 +586,8 @@ struct FEventReply UEndOfHunt_LastStage_C::OnKeyUp(const struct FGeometry& MyGeo
 
 float UEndOfHunt_LastStage_C::GetScrollBarMaxOffset(class UWidget* ScrollBarWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "GetScrollBarMaxOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetScrollBarMaxOffset", FnName));
 
 	Params::EndOfHunt_LastStage_C_GetScrollBarMaxOffset Parms{};
 
@@ -680,10 +606,8 @@ float UEndOfHunt_LastStage_C::GetScrollBarMaxOffset(class UWidget* ScrollBarWidg
 
 void UEndOfHunt_LastStage_C::SetGamepadInputVisibility(bool IsUsingGamepad_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "SetGamepadInputVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGamepadInputVisibility", FnName));
 
 	Params::EndOfHunt_LastStage_C_SetGamepadInputVisibility Parms{};
 
@@ -698,10 +622,8 @@ void UEndOfHunt_LastStage_C::SetGamepadInputVisibility(bool IsUsingGamepad_0)
 
 void UEndOfHunt_LastStage_C::UpdateForTrialsMode()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "UpdateForTrialsMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateForTrialsMode", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -717,10 +639,8 @@ void UEndOfHunt_LastStage_C::UpdateForTrialsMode()
 
 void UEndOfHunt_LastStage_C::UpdateMasteryProgressBar(class Uprogress_bar_bpw_C* ProgressBar, struct FPlayerProgress& CurrentProgress, struct FPlayerProgress& StartingProgress, int32 BarMaxValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "UpdateMasteryProgressBar");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMasteryProgressBar", FnName));
 
 	Params::EndOfHunt_LastStage_C_UpdateMasteryProgressBar Parms{};
 
@@ -739,15 +659,13 @@ void UEndOfHunt_LastStage_C::UpdateMasteryProgressBar(class Uprogress_bar_bpw_C*
 // Function EndOfHunt_LastStage.EndOfHunt_LastStage_C.GetObjectivesProgressedDuringHunt
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FQuestObjectiveChangedEvent>*HuntQuestsProgressed                                   (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FChallengeObjectiveModifiedEvent>*HuntChallengesProgressed                               (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FQuestObjectiveChangedEvent>*HuntQuestsProgressed                                   (Parm, OutParm, ZeroConstructor)
+// TArray<struct FChallengeObjectiveModifiedEvent>*HuntChallengesProgressed                               (Parm, OutParm, ZeroConstructor)
 
 void UEndOfHunt_LastStage_C::GetObjectivesProgressedDuringHunt(TArray<struct FQuestObjectiveChangedEvent>* HuntQuestsProgressed, TArray<struct FChallengeObjectiveModifiedEvent>* HuntChallengesProgressed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "GetObjectivesProgressedDuringHunt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetObjectivesProgressedDuringHunt", FnName));
 
 	Params::EndOfHunt_LastStage_C_GetObjectivesProgressedDuringHunt Parms{};
 
@@ -769,10 +687,8 @@ void UEndOfHunt_LastStage_C::GetObjectivesProgressedDuringHunt(TArray<struct FQu
 
 void UEndOfHunt_LastStage_C::GetRankInTrack(class FName Track, int32* Rank) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EndOfHunt_LastStage_C", "GetRankInTrack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRankInTrack", FnName));
 
 	Params::EndOfHunt_LastStage_C_GetRankInTrack Parms{};
 

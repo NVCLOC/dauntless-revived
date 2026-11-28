@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Uskyfishing_library_C::GetScreenPointFromVector(class APlayerController* InPlayerController, const struct FVector& InVector, class UObject* __WorldContext, struct FVector2D* OutPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("skyfishing_library_C", "GetScreenPointFromVector");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "skyfishing_library_C", "GetScreenPointFromVector", FuncInfo);
 
 	Params::skyfishing_library_C_GetScreenPointFromVector Parms{};
 
@@ -55,10 +53,8 @@ void Uskyfishing_library_C::GetScreenPointFromVector(class APlayerController* In
 
 void Uskyfishing_library_C::GetVectorFromScreenPoint(class APlayerController* InPlayerControllerRef, const struct FVector2D& InPoint, float InDistanceFromNearPlane, class UObject* __WorldContext, struct FVector* OutVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("skyfishing_library_C", "GetVectorFromScreenPoint");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "skyfishing_library_C", "GetVectorFromScreenPoint", FuncInfo);
 
 	Params::skyfishing_library_C_GetVectorFromScreenPoint Parms{};
 
@@ -84,10 +80,8 @@ void Uskyfishing_library_C::GetVectorFromScreenPoint(class APlayerController* In
 
 void Uskyfishing_library_C::GetVectorFromPlaneBoundsAndPoint(const struct FPlaneBounds& InPlaneBounds, const struct FVector2D& InPoint, class UObject* __WorldContext, struct FVector* OutVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("skyfishing_library_C", "GetVectorFromPlaneBoundsAndPoint");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "skyfishing_library_C", "GetVectorFromPlaneBoundsAndPoint", FuncInfo);
 
 	Params::skyfishing_library_C_GetVectorFromPlaneBoundsAndPoint Parms{};
 

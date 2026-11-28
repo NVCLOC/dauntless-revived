@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_combo_sheet_Entry_large_C::ExecuteUbergraph_w_combo_sheet_Entry_large(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_sheet_Entry_large_C", "ExecuteUbergraph_w_combo_sheet_Entry_large");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_combo_sheet_Entry_large_C", "ExecuteUbergraph_w_combo_sheet_Entry_large", FuncInfo);
 
 	Params::w_combo_sheet_Entry_large_C_ExecuteUbergraph_w_combo_sheet_Entry_large Parms{};
 
@@ -41,10 +39,8 @@ void Uw_combo_sheet_Entry_large_C::ExecuteUbergraph_w_combo_sheet_Entry_large(in
 
 void Uw_combo_sheet_Entry_large_C::UpdateKeys()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_sheet_Entry_large_C", "UpdateKeys");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateKeys", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_combo_sheet_Entry_large_C::UpdateKeys()
 
 void Uw_combo_sheet_Entry_large_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_sheet_Entry_large_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_combo_sheet_Entry_large_C_PreConstruct Parms{};
 
@@ -75,10 +69,8 @@ void Uw_combo_sheet_Entry_large_C::PreConstruct(bool IsDesignTime)
 
 void Uw_combo_sheet_Entry_large_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_combo_sheet_Entry_large_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

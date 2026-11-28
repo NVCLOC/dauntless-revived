@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_compass_marker_C::ExecuteUbergraph_w_compass_marker(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_compass_marker_C", "ExecuteUbergraph_w_compass_marker");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_compass_marker_C", "ExecuteUbergraph_w_compass_marker", FuncInfo);
 
 	Params::w_compass_marker_C_ExecuteUbergraph_w_compass_marker Parms{};
 
@@ -41,10 +39,8 @@ void Uw_compass_marker_C::ExecuteUbergraph_w_compass_marker(int32 EntryPoint)
 
 void Uw_compass_marker_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_compass_marker_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

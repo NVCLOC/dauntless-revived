@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_HoverIndicator_C::ExecuteUbergraph_w_HoverIndicator(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HoverIndicator_C", "ExecuteUbergraph_w_HoverIndicator");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_HoverIndicator_C", "ExecuteUbergraph_w_HoverIndicator", FuncInfo);
 
 	Params::w_HoverIndicator_C_ExecuteUbergraph_w_HoverIndicator Parms{};
 
@@ -43,10 +41,8 @@ void Uw_HoverIndicator_C::ExecuteUbergraph_w_HoverIndicator(int32 EntryPoint)
 
 void Uw_HoverIndicator_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HoverIndicator_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_HoverIndicator_C_Input_Swap Parms{};
 
@@ -56,15 +52,13 @@ void Uw_HoverIndicator_C::Input_Swap(bool Using_Gamepad)
 }
 
 
-// Function w_HoverIndicator.w_HoverIndicator_C.Refresh Material
-// (BlueprintCallable, BlueprintEvent)
+// Function w_HoverIndicator.w_HoverIndicator_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
-void Uw_HoverIndicator_C::Refresh_Material()
+void Uw_HoverIndicator_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HoverIndicator_C", "Refresh Material");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,24 +69,20 @@ void Uw_HoverIndicator_C::Refresh_Material()
 
 void Uw_HoverIndicator_C::OnSynchronizeProperties()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HoverIndicator_C", "OnSynchronizeProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSynchronizeProperties", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_HoverIndicator.w_HoverIndicator_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+// Function w_HoverIndicator.w_HoverIndicator_C.Refresh Material
+// (BlueprintCallable, BlueprintEvent)
 
-void Uw_HoverIndicator_C::Construct()
+void Uw_HoverIndicator_C::Refresh_Material()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_HoverIndicator_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Material", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

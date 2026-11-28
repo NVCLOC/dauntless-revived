@@ -10,10 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "CoreUObject_classes.hpp"
 #include "ClothingSystemRuntimeInterface_structs.hpp"
 #include "ClothingSystemRuntimeInterface_classes.hpp"
-#include "CoreUObject_classes.hpp"
-#include "ClothingSystemRuntimeCommon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -38,66 +37,20 @@ public:
 };
 DUMPER7_ASSERTS_UClothingAssetCustomData;
 
-// Class ClothingSystemRuntimeCommon.ClothConfigCommon
-// 0x0000 (0x0028 - 0x0028)
-class UClothConfigCommon : public UClothConfigBase
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("ClothConfigCommon")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"ClothConfigCommon")
-	}
-	static class UClothConfigCommon* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UClothConfigCommon>();
-	}
-};
-DUMPER7_ASSERTS_UClothConfigCommon;
-
-// Class ClothingSystemRuntimeCommon.ClothSharedConfigCommon
-// 0x0000 (0x0028 - 0x0028)
-class UClothSharedConfigCommon : public UClothConfigCommon
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("ClothSharedConfigCommon")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"ClothSharedConfigCommon")
-	}
-	static class UClothSharedConfigCommon* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UClothSharedConfigCommon>();
-	}
-};
-DUMPER7_ASSERTS_UClothSharedConfigCommon;
-
 // Class ClothingSystemRuntimeCommon.ClothingAssetCommon
-// 0x01A8 (0x01F0 - 0x0048)
-class UClothingAssetCommon final : public UClothingAssetBase
+// 0x0060 (0x00A8 - 0x0048)
+class UClothingAssetCommon : public UClothingAssetBase
 {
 public:
 	class UPhysicsAsset*                          PhysicsAsset;                                      // 0x0048(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TMap<class FName, class UClothConfigBase*>    ClothConfigs;                                      // 0x0050(0x0050)(Edit, BlueprintVisible, ExportObject, BlueprintReadOnly, EditFixedSize, EditConst, ContainsInstancedReference, NativeAccessSpecifierPublic)
-	class UClothConfigBase*                       ClothSharedSimConfig;                              // 0x00A0(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UClothConfigBase*                       ClothSimConfig;                                    // 0x00A8(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class UClothConfigBase*                       ChaosClothSimConfig;                               // 0x00B0(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UClothLODDataCommon_Legacy*>     ClothLODData;                                      // 0x00B8(0x0010)(ZeroConstructor, Deprecated, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<struct FClothLODDataCommon>            LODData;                                           // 0x00C8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<int32>                                 LodMap;                                            // 0x00D8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class FName>                           UsedBoneNames;                                     // 0x00E8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<int32>                                 UsedBoneIndices;                                   // 0x00F8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	int32                                         ReferenceBoneIndex;                                // 0x0108(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_10C[0x4];                                      // 0x010C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	class UClothingAssetCustomData*               CustomData;                                        // 0x0110(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FClothConfig_Legacy                    ClothConfig;                                       // 0x0118(0x00D4)(Deprecated, NoDestructor, NativeAccessSpecifierPublic)
-	uint8                                         Pad_1EC[0x4];                                      // 0x01EC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	class UClothConfigBase*                       ClothSimConfig;                                    // 0x0050(0x0008)(Edit, ExportObject, ZeroConstructor, InstancedReference, NoClear, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UClothLODDataBase*>              ClothLODData;                                      // 0x0058(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<int32>                                 LodMap;                                            // 0x0068(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<class FName>                           UsedBoneNames;                                     // 0x0078(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+	TArray<int32>                                 UsedBoneIndices;                                   // 0x0088(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
+	int32                                         ReferenceBoneIndex;                                // 0x0098(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_9C[0x4];                                       // 0x009C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
+	class UClothingAssetCustomData*               CustomData;                                        // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
 public:
 	static class UClass* StaticClass()
@@ -115,30 +68,29 @@ public:
 };
 DUMPER7_ASSERTS_UClothingAssetCommon;
 
-// Class ClothingSystemRuntimeCommon.ClothLODDataCommon_Legacy
-// 0x0160 (0x0188 - 0x0028)
-class UClothLODDataCommon_Legacy final : public UObject
+// Class ClothingSystemRuntimeCommon.ClothLODDataBase
+// 0x0068 (0x0090 - 0x0028)
+class UClothLODDataBase : public UObject
 {
 public:
-	class UClothPhysicalMeshDataBase_Legacy*      PhysicalMeshData;                                  // 0x0028(0x0008)(ZeroConstructor, Deprecated, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	struct FClothPhysicalMeshData                 ClothPhysicalMeshData;                             // 0x0030(0x00F8)(NativeAccessSpecifierPublic)
-	struct FClothCollisionData                    CollisionData;                                     // 0x0128(0x0040)(NativeAccessSpecifierPublic)
-	uint8                                         Pad_168[0x20];                                     // 0x0168(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	class UClothPhysicalMeshDataBase*             PhysicalMeshData;                                  // 0x0028(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	struct FClothCollisionData                    CollisionData;                                     // 0x0030(0x0040)(Edit, NativeAccessSpecifierPublic)
+	uint8                                         Pad_70[0x20];                                      // 0x0070(0x0020)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	static class UClass* StaticClass()
 	{
-		STATIC_CLASS_IMPL("ClothLODDataCommon_Legacy")
+		STATIC_CLASS_IMPL("ClothLODDataBase")
 	}
 	static const class FName& StaticName()
 	{
-		STATIC_NAME_IMPL(L"ClothLODDataCommon_Legacy")
+		STATIC_NAME_IMPL(L"ClothLODDataBase")
 	}
-	static class UClothLODDataCommon_Legacy* GetDefaultObj()
+	static class UClothLODDataBase* GetDefaultObj()
 	{
-		return GetDefaultObjImpl<UClothLODDataCommon_Legacy>();
+		return GetDefaultObjImpl<UClothLODDataBase>();
 	}
 };
-DUMPER7_ASSERTS_UClothLODDataCommon_Legacy;
+DUMPER7_ASSERTS_UClothLODDataBase;
 
 SDK_NAMESPACE_END

@@ -11,8 +11,8 @@
 #include "Basic.hpp"
 
 #include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "Engine_structs.hpp"
 #include "SlateCore_structs.hpp"
 
 
@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function w_EndOfHunt_BreakItem_bpw.w_EndOfHunt_BreakItem_bpw_C.ExecuteUbergraph_w_EndOfHunt_BreakItem_bpw
-// 0x0550 (0x0550 - 0x0000)
+// 0x0540 (0x0540 - 0x0000)
 struct w_EndOfHunt_BreakItem_bpw_C_ExecuteUbergraph_w_EndOfHunt_BreakItem_bpw final
 {
 public:
@@ -29,7 +29,7 @@ public:
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0008(0x0040)(HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_49[0x7];                                       // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0050(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0050(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0060(0x0018)()
 	class UObject*                                Temp_object_Variable;                              // 0x0078(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UTexture2D*                             K2Node_DynamicCast_AsTexture_2D;                   // 0x0080(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -52,12 +52,12 @@ public:
 	TDelegate<void(class UObject* Loaded)>        K2Node_CreateDelegate_OutputDelegate;              // 0x0140(0x0010)(ZeroConstructor, NoDestructor)
 	struct FSlateBrush                            K2Node_MakeStruct_SlateBrush;                      // 0x0150(0x0088)()
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x01D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x01E0(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0518(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          Temp_bool_Variable;                                // 0x0519(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_51A[0x6];                                      // 0x051A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	class FText                                   K2Node_Select_Default;                             // 0x0520(0x0018)()
-	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0538(0x0018)()
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x01E0(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0508(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          Temp_bool_Variable;                                // 0x0509(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_50A[0x6];                                      // 0x050A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
+	class FText                                   K2Node_Select_Default;                             // 0x0510(0x0018)()
+	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0528(0x0018)()
 };
 DUMPER7_ASSERTS_w_EndOfHunt_BreakItem_bpw_C_ExecuteUbergraph_w_EndOfHunt_BreakItem_bpw;
 
@@ -102,17 +102,17 @@ public:
 DUMPER7_ASSERTS_w_EndOfHunt_BreakItem_bpw_C_GetToolTipText_0;
 
 // Function w_EndOfHunt_BreakItem_bpw.w_EndOfHunt_BreakItem_bpw_C.GetToolTipWidget_0
-// 0x0360 (0x0360 - 0x0000)
+// 0x0350 (0x0350 - 0x0000)
 struct w_EndOfHunt_BreakItem_bpw_C_GetToolTipWidget_0 final
 {
 public:
 	class UWidget*                                ReturnValue;                                       // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x0008(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0010(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0348(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_349[0x7];                                      // 0x0349(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue;              // 0x0350(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	class Uw_CraftingItem_tooltip_bpw_C*          CallFunc_Create_ReturnValue;                       // 0x0358(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0010(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0338(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_339[0x7];                                      // 0x0339(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
+	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue;              // 0x0340(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class Uw_CraftingItem_tooltip_bpw_C*          CallFunc_Create_ReturnValue;                       // 0x0348(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_w_EndOfHunt_BreakItem_bpw_C_GetToolTipWidget_0;
 

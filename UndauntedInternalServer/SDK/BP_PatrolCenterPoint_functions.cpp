@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABP_PatrolCenterPoint_C::ExecuteUbergraph_BP_PatrolCenterPoint(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "ExecuteUbergraph_BP_PatrolCenterPoint");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_PatrolCenterPoint_C", "ExecuteUbergraph_BP_PatrolCenterPoint", FuncInfo);
 
 	Params::BP_PatrolCenterPoint_C_ExecuteUbergraph_BP_PatrolCenterPoint Parms{};
 
@@ -43,10 +41,8 @@ void ABP_PatrolCenterPoint_C::ExecuteUbergraph_BP_PatrolCenterPoint(int32 EntryP
 
 void ABP_PatrolCenterPoint_C::SetBehemothHasUsed(bool HasBehemothUsed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "SetBehemothHasUsed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBehemothHasUsed", FnName));
 
 	Params::BP_PatrolCenterPoint_C_SetBehemothHasUsed Parms{};
 
@@ -61,10 +57,8 @@ void ABP_PatrolCenterPoint_C::SetBehemothHasUsed(bool HasBehemothUsed)
 
 void ABP_PatrolCenterPoint_C::ShowLinks()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "ShowLinks");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowLinks", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void ABP_PatrolCenterPoint_C::ShowLinks()
 
 void ABP_PatrolCenterPoint_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -92,10 +84,8 @@ void ABP_PatrolCenterPoint_C::ReceiveBeginPlay()
 
 void ABP_PatrolCenterPoint_C::EQSActorSpawned(class AActor* Actor, const struct FGuid& Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "EQSActorSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EQSActorSpawned", FnName));
 
 	Params::BP_PatrolCenterPoint_C_EQSActorSpawned Parms{};
 
@@ -115,10 +105,8 @@ void ABP_PatrolCenterPoint_C::EQSActorSpawned(class AActor* Actor, const struct 
 
 void ABP_PatrolCenterPoint_C::EQSProjectileSpawned(class Aprojectile_base_bp_C* Projectile, const struct FVector& ProjectileTarget, const struct FGuid& Guid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "EQSProjectileSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EQSProjectileSpawned", FnName));
 
 	Params::BP_PatrolCenterPoint_C_EQSProjectileSpawned Parms{};
 
@@ -131,14 +119,12 @@ void ABP_PatrolCenterPoint_C::EQSProjectileSpawned(class Aprojectile_base_bp_C* 
 
 
 // Function BP_PatrolCenterPoint.BP_PatrolCenterPoint_C.UserConstructionScript
-// (Event, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, BlueprintCallable, BlueprintEvent)
 
 void ABP_PatrolCenterPoint_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -151,10 +137,8 @@ void ABP_PatrolCenterPoint_C::UserConstructionScript()
 
 void ABP_PatrolCenterPoint_C::GetRetreatJump(class ABp_RetreatJumpHelper_C** JumpPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "GetRetreatJump");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRetreatJump", FnName));
 
 	Params::BP_PatrolCenterPoint_C_GetRetreatJump Parms{};
 
@@ -172,10 +156,8 @@ void ABP_PatrolCenterPoint_C::GetRetreatJump(class ABp_RetreatJumpHelper_C** Jum
 
 void ABP_PatrolCenterPoint_C::GetBehemothHasUsed(bool* HasBehemothUsed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "GetBehemothHasUsed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothHasUsed", FnName));
 
 	Params::BP_PatrolCenterPoint_C_GetBehemothHasUsed Parms{};
 
@@ -195,10 +177,8 @@ void ABP_PatrolCenterPoint_C::GetBehemothHasUsed(bool* HasBehemothUsed)
 
 void ABP_PatrolCenterPoint_C::ModifyEQSGameplayData(const struct Feqs_spawn_query& EQSSpawnQuery, struct Feqs_spawn_query* NewEQSSpawnQuery, bool* ModifiedData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "ModifyEQSGameplayData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyEQSGameplayData", FnName));
 
 	Params::BP_PatrolCenterPoint_C_ModifyEQSGameplayData Parms{};
 
@@ -226,10 +206,8 @@ void ABP_PatrolCenterPoint_C::ModifyEQSGameplayData(const struct Feqs_spawn_quer
 
 void ABP_PatrolCenterPoint_C::ModifyEQSGameplaySpawnPosPostCalc(const struct Feqs_spawn_query& EQSSpawnQuery, const struct FVector& StartPosition, const struct FVector& FinalTargetPosition, class AActor* PossiblyNullTargetActor, struct FVector* NewPosition, bool* ModifiedPosition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "ModifyEQSGameplaySpawnPosPostCalc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyEQSGameplaySpawnPosPostCalc", FnName));
 
 	Params::BP_PatrolCenterPoint_C_ModifyEQSGameplaySpawnPosPostCalc Parms{};
 
@@ -260,10 +238,8 @@ void ABP_PatrolCenterPoint_C::ModifyEQSGameplaySpawnPosPostCalc(const struct Feq
 
 void ABP_PatrolCenterPoint_C::ModifyEQSGameplaySpawnPosPreCalc(const struct Feqs_spawn_query& EQSSpawnQuery, const struct FVector& InitialStartPosition, const struct FVector& InitialTargetPosition, class AActor* PossiblyNullTargetActor, struct FVector* NewStartPosition, bool* ModifiedPosition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_PatrolCenterPoint_C", "ModifyEQSGameplaySpawnPosPreCalc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyEQSGameplaySpawnPosPreCalc", FnName));
 
 	Params::BP_PatrolCenterPoint_C_ModifyEQSGameplaySpawnPosPreCalc Parms{};
 

@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
+#include "CoreUObject_structs.hpp"
+#include "approach_location_structs.hpp"
 #include "ticket_modifier_structs.hpp"
 #include "GameplayTags_structs.hpp"
-#include "CoreUObject_structs.hpp"
-#include "Engine_structs.hpp"
-#include "approach_location_structs.hpp"
 #include "ticket_data_structs.hpp"
+#include "Engine_structs.hpp"
 #include "ticket_requester_info_structs.hpp"
 
 
@@ -131,8 +131,8 @@ public:
 	struct FTimerHandle                           CallFunc_K2_SetTimerDelegate_ReturnValue;          // 0x0338(0x0008)(NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Min_ReturnValue;                          // 0x0340(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_344[0x4];                                      // 0x0344(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fapproach_location>             K2Node_CustomEvent_Locations;                      // 0x0348(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fticket_data>                   K2Node_CustomEvent_TicketData;                     // 0x0358(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fapproach_location>             K2Node_CustomEvent_Locations;                      // 0x0348(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct Fticket_data>                   K2Node_CustomEvent_TicketData;                     // 0x0358(0x0010)(ZeroConstructor, ReferenceParm)
 	struct Fticket_data                           K2Node_SetFieldsInStruct_StructOut;                // 0x0368(0x0050)(HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_ticket_dispatcher_bpc_C_ExecuteUbergraph_ticket_dispatcher_bpc;
@@ -142,8 +142,8 @@ DUMPER7_ASSERTS_ticket_dispatcher_bpc_C_ExecuteUbergraph_ticket_dispatcher_bpc;
 struct ticket_dispatcher_bpc_C_BroadcastDebug final
 {
 public:
-	TArray<struct Fapproach_location>             Locations_0;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<struct Fticket_data>                   TicketData_0;                                      // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fapproach_location>             Locations_0;                                       // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<struct Fticket_data>                   TicketData_0;                                      // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_ticket_dispatcher_bpc_C_BroadcastDebug;
 
@@ -212,7 +212,7 @@ public:
 	float                                         PreferredDistance;                                 // 0x000C(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                PreferredLocation;                                 // 0x0010(0x000C)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         BestIndex;                                         // 0x001C(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<int32>                                 L_Indexes;                                         // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<int32>                                 L_Indexes;                                         // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         L_Dist;                                            // 0x0030(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         L_BestIndex;                                       // 0x0034(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         L_BestDistSqr;                                     // 0x0038(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -220,7 +220,7 @@ public:
 	class APawn*                                  K2Node_DynamicCast_AsPawn;                         // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_49[0x7];                                       // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<int32>                                 CallFunc_GetFreeLocations_FreeIndexes;             // 0x0050(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<int32>                                 CallFunc_GetFreeLocations_FreeIndexes;             // 0x0050(0x0010)(ZeroConstructor, ReferenceParm)
 	class AController*                            CallFunc_GetController_ReturnValue;                // 0x0060(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x006C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -389,8 +389,8 @@ public:
 	bool                                          IncludeLocationsOccupiedBySelf;                    // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 RequestingAgent;                                   // 0x0008(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<int32>                                 FreeIndexes;                                       // 0x0010(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<int32>                                 L_FreeIndexes;                                     // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<int32>                                 FreeIndexes;                                       // 0x0010(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<int32>                                 L_FreeIndexes;                                     // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0034(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0038(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -417,7 +417,7 @@ public:
 	bool                                          TicketAvailable;                                   // 0x0028(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<int32>                                 CallFunc_GetTicketsWithTags_TicketIndexes;         // 0x0030(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<int32>                                 CallFunc_GetTicketsWithTags_TicketIndexes;         // 0x0030(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Get_Item;                           // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_GetTicketData_Found;                      // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -517,8 +517,8 @@ struct ticket_dispatcher_bpc_C_GetTicketsWithTags final
 {
 public:
 	struct FGameplayTagContainer                  RequiredTags;                                      // 0x0000(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm)
-	TArray<int32>                                 TicketIndexes;                                     // 0x0020(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<int32>                                 L_TicketIndexes;                                   // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<int32>                                 TicketIndexes;                                     // 0x0020(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<int32>                                 L_TicketIndexes;                                   // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -584,7 +584,7 @@ public:
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fticket_modifier>               CallFunc_Map_Values_Values;                        // 0x0018(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fticket_modifier>               CallFunc_Map_Values_Values;                        // 0x0018(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct Fticket_modifier                       CallFunc_Array_Get_Item;                           // 0x0030(0x0030)(HasGetValueTypeHash)
@@ -672,8 +672,8 @@ public:
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0028(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_29[0x3];                                       // 0x0029(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FVector                                CallFunc_K2_GetActorLocation_ReturnValue;          // 0x002C(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class AActor*>                         K2Node_MakeArray_Array;                            // 0x0038(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<class AActor*>                         CallFunc_SphereOverlapActors_OutActors;            // 0x0048(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         K2Node_MakeArray_Array;                            // 0x0038(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
+	TArray<class AActor*>                         CallFunc_SphereOverlapActors_OutActors;            // 0x0048(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_SphereOverlapActors_ReturnValue;          // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_59[0x7];                                       // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct Fapproach_location                     CallFunc_Array_Get_Item;                           // 0x0060(0x0020)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

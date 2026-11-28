@@ -11,10 +11,10 @@
 #include "Basic.hpp"
 
 #include "lootroll_info_structs.hpp"
-#include "loot_roll_source_structs.hpp"
-#include "GameplayTags_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "Archon_structs.hpp"
+#include "loot_roll_source_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "GameplayTags_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -428,7 +428,7 @@ DUMPER7_ASSERTS_player_state_bp_C_AuthModifyBonusLoot;
 struct player_state_bp_C_GetBonusRollInfo final
 {
 public:
-	TArray<struct Flootroll_info>                 LootRollInfo;                                      // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct Flootroll_info>                 LootRollInfo;                                      // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_player_state_bp_C_GetBonusRollInfo;
 

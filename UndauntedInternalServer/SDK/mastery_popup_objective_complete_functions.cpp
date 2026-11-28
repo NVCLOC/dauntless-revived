@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umastery_popup_objective_complete_C::ExecuteUbergraph_mastery_popup_objective_complete(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_objective_complete_C", "ExecuteUbergraph_mastery_popup_objective_complete");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mastery_popup_objective_complete_C", "ExecuteUbergraph_mastery_popup_objective_complete", FuncInfo);
 
 	Params::mastery_popup_objective_complete_C_ExecuteUbergraph_mastery_popup_objective_complete Parms{};
 
@@ -43,10 +41,8 @@ void Umastery_popup_objective_complete_C::ExecuteUbergraph_mastery_popup_objecti
 
 void Umastery_popup_objective_complete_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_objective_complete_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::mastery_popup_objective_complete_C_PreConstruct Parms{};
 
@@ -64,10 +60,8 @@ void Umastery_popup_objective_complete_C::PreConstruct(bool IsDesignTime)
 
 void Umastery_popup_objective_complete_C::ActivatePopup(const class FString& MasteryCardId, const class FString& ObjectiveId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_popup_objective_complete_C", "ActivatePopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivatePopup", FnName));
 
 	Params::mastery_popup_objective_complete_C_ActivatePopup Parms{};
 

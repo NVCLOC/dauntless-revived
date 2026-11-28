@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uinvulnerabilty_ab_C::ExecuteUbergraph_invulnerabilty_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("invulnerabilty_ab_C", "ExecuteUbergraph_invulnerabilty_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "invulnerabilty_ab_C", "ExecuteUbergraph_invulnerabilty_ab", FuncInfo);
 
 	Params::invulnerabilty_ab_C_ExecuteUbergraph_invulnerabilty_ab Parms{};
 
@@ -43,10 +41,8 @@ void Uinvulnerabilty_ab_C::ExecuteUbergraph_invulnerabilty_ab(int32 EntryPoint)
 
 void Uinvulnerabilty_ab_C::K2_ActivateAbilityFromEvent(const struct FGameplayEventData& EventData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("invulnerabilty_ab_C", "K2_ActivateAbilityFromEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbilityFromEvent", FnName));
 
 	Params::invulnerabilty_ab_C_K2_ActivateAbilityFromEvent Parms{};
 

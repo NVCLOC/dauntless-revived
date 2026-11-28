@@ -12,8 +12,8 @@
 
 #include "Struct_ElementToVector_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
-#include "Struct_ElementToAKEvent_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "Struct_ElementToAKEvent_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -156,7 +156,7 @@ struct dp_empowered_state_buff_C_MaterialEffects final
 public:
 	float                                         MaterialRamp;                                      // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0008(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           CallFunc_GetDataTableRowNames_OutRowNames;         // 0x0008(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Conv_ByteToInt_ReturnValue;               // 0x0018(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   CallFunc_Array_Get_Item;                           // 0x001C(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FStruct_ElementToVector                CallFunc_GetDataTableRowFromName_OutRow;           // 0x0024(0x0010)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)

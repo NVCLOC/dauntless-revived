@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "Archon_structs.hpp"
 #include "AkAudio_structs.hpp"
 #include "UMG_structs.hpp"
-#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -105,15 +105,6 @@ public:
 };
 DUMPER7_ASSERTS_w_levles_pagination_bpw_C_OnSideButtonClicked;
 
-// Function w_levles_pagination_bpw.w_levles_pagination_bpw_C.OnPageButtonsClicked
-// 0x0004 (0x0004 - 0x0000)
-struct w_levles_pagination_bpw_C_OnPageButtonsClicked final
-{
-public:
-	int32                                         PageIndex;                                         // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_w_levles_pagination_bpw_C_OnPageButtonsClicked;
-
 // Function w_levles_pagination_bpw.w_levles_pagination_bpw_C.OnLoaded_177349104423B005F78948ABE372D047
 // 0x0008 (0x0008 - 0x0000)
 struct w_levles_pagination_bpw_C_OnLoaded_177349104423B005F78948ABE372D047 final
@@ -131,6 +122,15 @@ public:
 	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_w_levles_pagination_bpw_C_OnLoaded_81519C0343FE58277D20EEB5FF4E48D0;
+
+// Function w_levles_pagination_bpw.w_levles_pagination_bpw_C.OnPageButtonsClicked
+// 0x0004 (0x0004 - 0x0000)
+struct w_levles_pagination_bpw_C_OnPageButtonsClicked final
+{
+public:
+	int32                                         PageIndex;                                         // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_w_levles_pagination_bpw_C_OnPageButtonsClicked;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

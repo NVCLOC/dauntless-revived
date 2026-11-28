@@ -18,10 +18,10 @@ SDK_NAMESPACE_START
 struct Fah_arms_settings_struct final
 {
 public:
-	TMap<float, float>                            LeftArm_ChestShrinkDepth_112_7DBFEC854308F8C7308358A11E5E48F1; // 0x0000(0x0050)(Edit, BlueprintVisible)
-	TMap<float, float>                            LeftArm_ChestShrinkHeight_117_4362FFB14E886B9FC31803AD34ED96DB; // 0x0050(0x0050)(Edit, BlueprintVisible)
-	TMap<float, float>                            RightArm_ChestShrinkDepth_118_35ED3EFB402D4657A24389BC58AB9FB7; // 0x00A0(0x0050)(Edit, BlueprintVisible)
-	TMap<float, float>                            RightArm_ChestShrinkHeight_119_F04225984F1DA310314668A532F8B7D3; // 0x00F0(0x0050)(Edit, BlueprintVisible)
+	TMap<float, float>                            LeftArm_ChestShrinkDepth_112_7DBFEC854308F8C7308358A11E5E48F1; // 0x0000(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
+	TMap<float, float>                            LeftArm_ChestShrinkHeight_117_4362FFB14E886B9FC31803AD34ED96DB; // 0x0050(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
+	TMap<float, float>                            RightArm_ChestShrinkDepth_118_35ED3EFB402D4657A24389BC58AB9FB7; // 0x00A0(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
+	TMap<float, float>                            RightArm_ChestShrinkHeight_119_F04225984F1DA310314668A532F8B7D3; // 0x00F0(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fah_arms_settings_struct;
 

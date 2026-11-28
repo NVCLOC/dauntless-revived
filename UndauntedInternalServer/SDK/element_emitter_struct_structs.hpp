@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "emitter_options_array_struct_structs.hpp"
 #include "Archon_structs.hpp"
+#include "emitter_options_array_struct_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -23,7 +23,7 @@ struct Felement_emitter_struct final
 public:
 	bool                                          ClientOnly_36_DA7AAA3C41B2F22770E5ED805626225B;    // 0x0000(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<EArchonElementType, struct Femitter_options_array_struct> Elements_34_A3C8E04F48E0659FF1B273A45487B9A0; // 0x0008(0x0050)(Edit, BlueprintVisible)
+	TMap<EArchonElementType, struct Femitter_options_array_struct> Elements_34_A3C8E04F48E0659FF1B273A45487B9A0; // 0x0008(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Felement_emitter_struct;
 

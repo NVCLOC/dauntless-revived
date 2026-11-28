@@ -61,7 +61,7 @@ public:
 	bool                                          K2Node_CustomEvent_Success;                        // 0x02A8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_2A9[0x7];                                      // 0x02A9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 K2Node_CustomEvent_Track;                          // 0x02B0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct FRewardInfo>                    K2Node_CustomEvent_Rewards;                        // 0x02C0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FRewardInfo>                    K2Node_CustomEvent_Rewards;                        // 0x02C0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_1;            // 0x02D0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonPlayerController*                K2Node_DynamicCast_AsArchon_Player_Controller_1;   // 0x02D8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess_2;                     // 0x02E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -107,7 +107,7 @@ public:
 	bool                                          Success;                                           // 0x0000(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_1[0x7];                                        // 0x0001(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 Track;                                             // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct FRewardInfo>                    Rewards;                                           // 0x0018(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FRewardInfo>                    Rewards;                                           // 0x0018(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_BPW_GameCityHUD_C_ProgressRewardsClaimed;
 

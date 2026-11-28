@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_archoninputkey_bpw.w_archoninputkey_bpw_C
-// 0x0008 (0x03F8 - 0x03F0)
+// 0x0008 (0x03F0 - 0x03E8)
 class Uw_archoninputkey_bpw_C final : public UArchonInputKey
 {
 public:
-	class UImage*                                 Backpiece;                                         // 0x03F0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UImage*                                 Backpiece;                                         // 0x03E8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

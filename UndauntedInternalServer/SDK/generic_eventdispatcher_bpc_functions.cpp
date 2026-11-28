@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ugeneric_eventdispatcher_bpc_C::SetGenericConditionResult(const struct FGameplayTag& GenericConditionCheckResult_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("generic_eventdispatcher_bpc_C", "SetGenericConditionResult");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGenericConditionResult", FnName));
 
 	Params::generic_eventdispatcher_bpc_C_SetGenericConditionResult Parms{};
 
@@ -41,10 +39,8 @@ void Ugeneric_eventdispatcher_bpc_C::SetGenericConditionResult(const struct FGam
 
 void Ugeneric_eventdispatcher_bpc_C::ResetGenericConditionResult()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("generic_eventdispatcher_bpc_C", "ResetGenericConditionResult");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetGenericConditionResult", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Ugeneric_eventdispatcher_bpc_C::ResetGenericConditionResult()
 
 void Ugeneric_eventdispatcher_bpc_C::CheckGenericCondition(const struct FGameplayTag& FunctionCheckToPerform, struct FGameplayTag* Result)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("generic_eventdispatcher_bpc_C", "CheckGenericCondition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckGenericCondition", FnName));
 
 	Params::generic_eventdispatcher_bpc_C_CheckGenericCondition Parms{};
 

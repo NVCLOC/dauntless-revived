@@ -10,17 +10,17 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "CoreUObject_classes.hpp"
 #include "AIModule_structs.hpp"
 #include "AIModule_classes.hpp"
 #include "PhoenixGameplayCore_structs.hpp"
 #include "PhoenixAnimationCore_structs.hpp"
 #include "PhoenixAnimationCore_classes.hpp"
-#include "Engine_structs.hpp"
-#include "Engine_classes.hpp"
 #include "PhoenixGameplayBase_structs.hpp"
 #include "PhoenixGameplayBase_classes.hpp"
+#include "Engine_structs.hpp"
+#include "Engine_classes.hpp"
+#include "CoreUObject_structs.hpp"
+#include "CoreUObject_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -116,7 +116,7 @@ DUMPER7_ASSERTS_UPhxBaseGameplayAction;
 class UPhxBaseCompositeGameplayAction : public UPhxBaseGameplayAction
 {
 public:
-	TArray<class UPhxBaseGameplayActionChooser*>  GameplayActions;                                   // 0x00D0(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<class UPhxBaseGameplayActionChooser*>  GameplayActions;                                   // 0x00D0(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
 	class UPhxBaseGameplayAction*                 CurrentAction;                                     // 0x00E0(0x0008)(BlueprintVisible, BlueprintReadOnly, Net, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	int32                                         CurrentActionIndex;                                // 0x00E8(0x0004)(BlueprintVisible, BlueprintReadOnly, Net, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	uint8                                         Pad_EC[0x4];                                       // 0x00EC(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
@@ -304,7 +304,7 @@ DUMPER7_ASSERTS_UBTTask_PhxPlaySyncedAnimationWithActor;
 class UPhxSetRootCollisionResponseToChannelNotifyState final : public UAnimNotifyState
 {
 public:
-	TArray<struct FPhxCollisionChannelResponseOverride> CollisionChannels;                           // 0x0030(0x0010)(Edit, BlueprintReadOnly, ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxCollisionChannelResponseOverride> CollisionChannels;                           // 0x0030(0x0010)(Edit, BlueprintReadOnly, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 
 public:
 	static class UClass* StaticClass()
@@ -349,9 +349,12 @@ public:
 DUMPER7_ASSERTS_UBTTask_PhxPlaySyncedAnimationWithWorld;
 
 // Class PhoenixGameplayCore.PhxSyncedAnimationInterface
-// 0x0000 (0x0000 - 0x0000)
-class IPhxSyncedAnimationInterface final
+// 0x0008 (0x0008 - 0x0000)
+class IPhxSyncedAnimationInterface
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	static class UClass* StaticClass()
 	{
@@ -400,12 +403,43 @@ public:
 };
 DUMPER7_ASSERTS_UBTTask_PhxWaitForSyncedAnimationCompletion;
 
-// Class PhoenixGameplayCore.PhxBaseSyncedAnimationGameplayAction
-// 0x0028 (0x00F8 - 0x00D0)
-class UPhxBaseSyncedAnimationGameplayAction : public UPhxBaseGameplayAction
+// Class PhoenixGameplayCore.PhxComboableGameplayActionInterface
+// 0x0008 (0x0008 - 0x0000)
+class IPhxComboableGameplayActionInterface
 {
 public:
-	uint8                                         Pad_D0[0x8];                                       // 0x00D0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("PhxComboableGameplayActionInterface")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"PhxComboableGameplayActionInterface")
+	}
+	static class IPhxComboableGameplayActionInterface* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<IPhxComboableGameplayActionInterface>();
+	}
+
+	class UObject* AsUObject()
+	{
+		return reinterpret_cast<UObject*>(this);
+	}
+	const class UObject* AsUObject() const
+	{
+		return reinterpret_cast<const UObject*>(this);
+	}
+};
+DUMPER7_ASSERTS_IPhxComboableGameplayActionInterface;
+
+// Class PhoenixGameplayCore.PhxBaseSyncedAnimationGameplayAction
+// 0x0028 (0x00F8 - 0x00D0)
+class UPhxBaseSyncedAnimationGameplayAction : public UPhxBaseGameplayAction, public IPhxComboableGameplayActionInterface
+{
+public:
 	TSubclassOf<class UPhxBaseSyncedAnimationControllerTask> ControllerClass;                        // 0x00D8(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	TWeakObjectPtr<class UPhxSyncedAnimationComponent> OwnerSyncedAnimationComponentPtr;             // 0x00E0(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, Protected, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	class UPhxBaseSyncedAnimationTask*            OwnerSyncedAnimationTask;                          // 0x00E8(0x0008)(Net, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
@@ -478,8 +512,8 @@ public:
 	float                                         DefaultActorLifeSpan;                              // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bExecutedOverallocationDelegate;                   // 0x00E4(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	uint8                                         Pad_E5[0x3];                                       // 0x00E5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Allocated;                                         // 0x00E8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TArray<class AActor*>                         Free;                                              // 0x00F8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class AActor*>                         Allocated;                                         // 0x00E8(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
+	TArray<class AActor*>                         Free;                                              // 0x00F8(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	struct FPhxActorPoolDebugInfo                 DebugInfo;                                         // 0x0108(0x0008)(Net, Transient, NoDestructor, NativeAccessSpecifierPrivate)
 
 public:
@@ -775,19 +809,51 @@ public:
 };
 DUMPER7_ASSERTS_UPhxBaseMoveAndDoAlignmentWindowNotifyState;
 
-// Class PhoenixGameplayCore.PhxCharacterBase
-// 0x00A0 (0x0560 - 0x04C0)
-#pragma pack(push, 0x1)
-class SDK_ALIGN(0x10) APhxCharacterBase : public ACharacter
+// Class PhoenixGameplayCore.PhxGameplayActionInterface
+// 0x0008 (0x0008 - 0x0000)
+class IPhxGameplayActionInterface
 {
 public:
-	uint8                                         Pad_4B8[0x28];                                     // 0x04B8(0x0028)(Fixing Size After Last Property [ Dumper-7 ])
-	class AController*                            PreviousController;                                // 0x04E0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TWeakObjectPtr<class UPhxGameplayActionComponent> GameplayActionComponentPtr;                    // 0x04E8(0x0008)(ExportObject, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TWeakObjectPtr<class UPhxAlignmentComponent>  AlignmentComponentPtr;                             // 0x04F0(0x0008)(ExportObject, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TWeakObjectPtr<class UPhxSyncedAnimationComponent> SyncedAnimationComponentPtr;                  // 0x04F8(0x0008)(ExportObject, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TWeakObjectPtr<class UPhxGameplayPropertyOverrideComponent> GameplayPropertyOverrideComponentPtr; // 0x0500(0x0008)(ExportObject, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	uint8                                         Pad_508[0x50];                                     // 0x0508(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
+public:
+	static class UClass* StaticClass()
+	{
+		STATIC_CLASS_IMPL("PhxGameplayActionInterface")
+	}
+	static const class FName& StaticName()
+	{
+		STATIC_NAME_IMPL(L"PhxGameplayActionInterface")
+	}
+	static class IPhxGameplayActionInterface* GetDefaultObj()
+	{
+		return GetDefaultObjImpl<IPhxGameplayActionInterface>();
+	}
+
+	class UObject* AsUObject()
+	{
+		return reinterpret_cast<UObject*>(this);
+	}
+	const class UObject* AsUObject() const
+	{
+		return reinterpret_cast<const UObject*>(this);
+	}
+};
+DUMPER7_ASSERTS_IPhxGameplayActionInterface;
+
+// Class PhoenixGameplayCore.PhxCharacterBase
+// 0x00A0 (0x06E0 - 0x0640)
+#pragma pack(push, 0x1)
+class SDK_ALIGN(0x10) APhxCharacterBase : public ACharacter, public IPhxGameplayActionInterface, public IPhxSyncedAnimationInterface
+{
+public:
+	uint8                                         Pad_648[0x18];                                     // 0x0648(0x0018)(Fixing Size After Last Property [ Dumper-7 ])
+	class AController*                            PreviousController;                                // 0x0660(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TWeakObjectPtr<class UPhxGameplayActionComponent> GameplayActionComponentPtr;                    // 0x0668(0x0008)(ExportObject, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TWeakObjectPtr<class UPhxAlignmentComponent>  AlignmentComponentPtr;                             // 0x0670(0x0008)(ExportObject, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TWeakObjectPtr<class UPhxSyncedAnimationComponent> SyncedAnimationComponentPtr;                  // 0x0678(0x0008)(ExportObject, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TWeakObjectPtr<class UPhxGameplayPropertyOverrideComponent> GameplayPropertyOverrideComponentPtr; // 0x0680(0x0008)(ExportObject, ZeroConstructor, Transient, InstancedReference, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	uint8                                         Pad_688[0x50];                                     // 0x0688(0x0050)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	bool AddCollisionResponseOverrideWithoutHandle(class UPrimitiveComponent* PrimitiveComponent, ECollisionChannel CollisionChannel, ECollisionResponse NewCollisionResponse, EGameplayPropertyOverridePriority Priority);
@@ -816,44 +882,14 @@ public:
 #pragma pack(pop)
 DUMPER7_ASSERTS_APhxCharacterBase;
 
-// Class PhoenixGameplayCore.PhxComboableGameplayActionInterface
-// 0x0000 (0x0000 - 0x0000)
-class IPhxComboableGameplayActionInterface final
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("PhxComboableGameplayActionInterface")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"PhxComboableGameplayActionInterface")
-	}
-	static class IPhxComboableGameplayActionInterface* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<IPhxComboableGameplayActionInterface>();
-	}
-
-	class UObject* AsUObject()
-	{
-		return reinterpret_cast<UObject*>(this);
-	}
-	const class UObject* AsUObject() const
-	{
-		return reinterpret_cast<const UObject*>(this);
-	}
-};
-DUMPER7_ASSERTS_IPhxComboableGameplayActionInterface;
-
 // Class PhoenixGameplayCore.PhxComboGameplayAction
 // 0x0030 (0x0120 - 0x00F0)
-class UPhxComboGameplayAction : public UPhxBaseCompositeGameplayAction
+class UPhxComboGameplayAction : public UPhxBaseCompositeGameplayAction, public IPhxComboableGameplayActionInterface
 {
 public:
-	uint8                                         Pad_F0[0x8];                                       // 0x00F0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	bool                                          bEnableComboPoseMatching;                          // 0x00F8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	uint8                                         Pad_F9[0x7];                                       // 0x00F9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UPhxBaseGameplayAction*>         QueuedComboActions;                                // 0x0100(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class UPhxBaseGameplayAction*>         QueuedComboActions;                                // 0x0100(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
 	bool                                          bIsComboExitTransitionWindowOpen;                  // 0x0110(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	uint8                                         Pad_111[0x3];                                      // 0x0111(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         ComboExitTransitionWindowCloseTime;                // 0x0114(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
@@ -1050,7 +1086,7 @@ class UPhxGameplayActionComponent final : public UPhxBaseGameplayTaskComponent
 {
 public:
 	class UPhxGameplayActionSet*                  ActionSet;                                         // 0x0150(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TArray<class UPhxBaseGameplayActionActorData*> GameplayActionData;                               // 0x0158(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<class UPhxBaseGameplayActionActorData*> GameplayActionData;                               // 0x0158(0x0010)(Edit, ExportObject, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
 	uint8                                         Pad_168[0x18];                                     // 0x0168(0x0018)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
@@ -1082,35 +1118,6 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UPhxGameplayActionComponent;
-
-// Class PhoenixGameplayCore.PhxGameplayActionInterface
-// 0x0000 (0x0000 - 0x0000)
-class IPhxGameplayActionInterface final
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("PhxGameplayActionInterface")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"PhxGameplayActionInterface")
-	}
-	static class IPhxGameplayActionInterface* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<IPhxGameplayActionInterface>();
-	}
-
-	class UObject* AsUObject()
-	{
-		return reinterpret_cast<UObject*>(this);
-	}
-	const class UObject* AsUObject() const
-	{
-		return reinterpret_cast<const UObject*>(this);
-	}
-};
-DUMPER7_ASSERTS_IPhxGameplayActionInterface;
 
 // Class PhoenixGameplayCore.PhxGameplayActionSetKey
 // 0x0000 (0x0030 - 0x0030)
@@ -1161,7 +1168,7 @@ class UPhxGameplayActionSet final : public UDataAsset
 {
 public:
 	class UPhxGameplayActionSet*                  ParentSet;                                         // 0x0030(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	TArray<struct FPhxGameplayActionSetEntry>     Actions;                                           // 0x0038(0x0010)(Edit, ZeroConstructor, ContainsInstancedReference, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxGameplayActionSetEntry>     Actions;                                           // 0x0038(0x0010)(Edit, ZeroConstructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
 
 public:
 	static class UClass* StaticClass()
@@ -1245,9 +1252,9 @@ public:
 	class ULevelStreamingDynamic*                 StreamingLevel;                                    // 0x0248(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	bool                                          bShouldBeLoaded;                                   // 0x0250(0x0001)(Net, ZeroConstructor, IsPlainOldData, RepNotify, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	uint8                                         Pad_251[0x7];                                      // 0x0251(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FPhxLevelInstanceLoadingParticipant> LoadingParticipants;                          // 0x0258(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TArray<TWeakObjectPtr<class APhxBaseLevelInstancePortal>> OwnedPortals;                          // 0x0268(0x0010)(ZeroConstructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
-	TArray<TWeakObjectPtr<class APhxBaseLevelInstancePortal>> ExternalPortals;                       // 0x0278(0x0010)(ZeroConstructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<struct FPhxLevelInstanceLoadingParticipant> LoadingParticipants;                          // 0x0258(0x0010)(ZeroConstructor, NativeAccessSpecifierPrivate)
+	TArray<TWeakObjectPtr<class APhxBaseLevelInstancePortal>> OwnedPortals;                          // 0x0268(0x0010)(ZeroConstructor, UObjectWrapper, NativeAccessSpecifierPrivate)
+	TArray<TWeakObjectPtr<class APhxBaseLevelInstancePortal>> ExternalPortals;                       // 0x0278(0x0010)(ZeroConstructor, UObjectWrapper, NativeAccessSpecifierPrivate)
 
 public:
 	bool Authority_LoadLevelInstance();
@@ -1306,10 +1313,9 @@ DUMPER7_ASSERTS_APhxLevelInstanceBoxVolumePortal;
 
 // Class PhoenixGameplayCore.PhxMontageGameplayAction
 // 0x0030 (0x0100 - 0x00D0)
-class UPhxMontageGameplayAction : public UPhxBaseGameplayAction
+class UPhxMontageGameplayAction : public UPhxBaseGameplayAction, public IPhxComboableGameplayActionInterface
 {
 public:
-	uint8                                         Pad_D0[0x8];                                       // 0x00D0(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPhxAnimMontageSelection               MontageSelection;                                  // 0x00D8(0x0018)(BlueprintVisible, BlueprintReadOnly, Net, NoDestructor, Protected, NativeAccessSpecifierProtected)
 	TWeakObjectPtr<class UAnimInstance>           AnimInstancePtr;                                   // 0x00F0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	int32                                         MontageInstanceId;                                 // 0x00F8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
@@ -1421,7 +1427,7 @@ public:
 	struct FPhxMoveAndDoTarget                    SelectedTarget;                                    // 0x0168(0x0048)(BlueprintVisible, BlueprintReadOnly, Net, NoDestructor, ContainsInstancedReference, Protected, NativeAccessSpecifierProtected)
 	struct FTransform                             SelectedActionAlignmentTransformCS;                // 0x01B0(0x0030)(Transient, IsPlainOldData, NoDestructor, NativeAccessSpecifierPrivate)
 	struct FPhxRelativeAlignmentPoint             CurrentTargetMovementPoint;                        // 0x01E0(0x0040)(Transient, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
-	TArray<struct FPhxMoveAndDoMovementPathWaypoint> CurrentMovementPath;                            // 0x0220(0x0010)(ZeroConstructor, Transient, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<struct FPhxMoveAndDoMovementPathWaypoint> CurrentMovementPath;                            // 0x0220(0x0010)(ZeroConstructor, Transient, NativeAccessSpecifierPrivate)
 	int32                                         CurrentMovementWaypointIndex;                      // 0x0230(0x0004)(ZeroConstructor, Transient, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
 	uint8                                         Pad_234[0x4];                                      // 0x0234(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FPhxRelativeAlignmentPoint             CurrentMovementWaypointStartAlignmentPoint;        // 0x0238(0x0040)(Transient, NoDestructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
@@ -1493,7 +1499,7 @@ DUMPER7_ASSERTS_UPhxInstancedMoveAndDoGameplayAction;
 class UPhxMoveAndDoGameplayActionActorData final : public UPhxComboGameplayActionActorData
 {
 public:
-	TArray<struct FPhxMoveAndDoMovementMontage>   MovementMontages;                                  // 0x0040(0x0010)(Edit, ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxMoveAndDoMovementMontage>   MovementMontages;                                  // 0x0040(0x0010)(Edit, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 	float                                         MovementPathWaypointAcceptanceRadius;              // 0x0050(0x0004)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bAddAgentRadiusToAcceptanceRadius;                 // 0x0054(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	uint8                                         Pad_55[0x3];                                       // 0x0055(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -1633,7 +1639,7 @@ public:
 	class UBehaviorTree*                          DefaultBehaviorTree;                               // 0x00B0(0x0008)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	bool                                          bRunDefaultBehaviorTreeOnStart;                    // 0x00B8(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
 	uint8                                         Pad_B9[0x7];                                       // 0x00B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FPhxPawnDynamicBehaviorTreeInfo> DynamicBehaviors;                                 // 0x00C0(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	TArray<struct FPhxPawnDynamicBehaviorTreeInfo> DynamicBehaviors;                                 // 0x00C0(0x0010)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, Protected, NativeAccessSpecifierProtected)
 
 public:
 	bool Authority_RunBehaviorTree(class UBehaviorTree* BehaviorTree);
@@ -1658,9 +1664,12 @@ public:
 DUMPER7_ASSERTS_UPhxPawnBehaviorComponent;
 
 // Class PhoenixGameplayCore.PhxPoolable
-// 0x0000 (0x0000 - 0x0000)
-class IPhxPoolable final
+// 0x0008 (0x0008 - 0x0000)
+class IPhxPoolable
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void BeginPlayFromPool();
 	void EndPlayFromPool(EEndPlayReason EndPlayReason);

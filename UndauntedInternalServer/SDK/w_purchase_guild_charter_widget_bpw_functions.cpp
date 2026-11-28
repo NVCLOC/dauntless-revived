@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_purchase_guild_charter_widget_bpw_C::ExecuteUbergraph_w_purchase_guild_charter_widget_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_guild_charter_widget_bpw_C", "ExecuteUbergraph_w_purchase_guild_charter_widget_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_purchase_guild_charter_widget_bpw_C", "ExecuteUbergraph_w_purchase_guild_charter_widget_bpw", FuncInfo);
 
 	Params::w_purchase_guild_charter_widget_bpw_C_ExecuteUbergraph_w_purchase_guild_charter_widget_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_purchase_guild_charter_widget_bpw_C::ExecuteUbergraph_w_purchase_guild_c
 
 void Uw_purchase_guild_charter_widget_bpw_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_guild_charter_widget_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_purchase_guild_charter_widget_bpw_C_InputSwap Parms{};
 
@@ -61,10 +57,8 @@ void Uw_purchase_guild_charter_widget_bpw_C::InputSwap(const bool UsingGamepad)
 
 void Uw_purchase_guild_charter_widget_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_guild_charter_widget_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -78,10 +72,8 @@ void Uw_purchase_guild_charter_widget_bpw_C::Construct()
 
 void Uw_purchase_guild_charter_widget_bpw_C::OnCreateGuildValidationResponse(bool Success, EGuildRequestError GuildRequestError)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_guild_charter_widget_bpw_C", "OnCreateGuildValidationResponse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCreateGuildValidationResponse", FnName));
 
 	Params::w_purchase_guild_charter_widget_bpw_C_OnCreateGuildValidationResponse Parms{};
 
@@ -99,10 +91,8 @@ void Uw_purchase_guild_charter_widget_bpw_C::OnCreateGuildValidationResponse(boo
 
 class UWidget* Uw_purchase_guild_charter_widget_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_purchase_guild_charter_widget_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_purchase_guild_charter_widget_bpw_C_GetDefaultFocusedWidget Parms{};
 

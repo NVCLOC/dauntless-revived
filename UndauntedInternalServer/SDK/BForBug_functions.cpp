@@ -19,7 +19,7 @@ SDK_NAMESPACE_START
 // Function BForBug.BForBugStatics.GatherAllBugData
 // (Final, Native, Static, Private, BlueprintCallable)
 // Parameters:
-// TArray<struct FBugData>                 ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FBugData>                 ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 
 TArray<struct FBugData> UBForBugStatics::GatherAllBugData()
 {
@@ -122,10 +122,8 @@ bool UBForBugStatics::GetBugSummaryInfo(TScriptInterface<class IBugDataInterface
 
 bool IBugDataInterface::GetBugAttachmentTextBlueprint(class FString* OutAttachmentName, class FString* OutAttachmentBody)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BugDataInterface", "GetBugAttachmentTextBlueprint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBugAttachmentTextBlueprint", FnName));
 
 	Params::BugDataInterface_GetBugAttachmentTextBlueprint Parms{};
 
@@ -150,10 +148,8 @@ bool IBugDataInterface::GetBugAttachmentTextBlueprint(class FString* OutAttachme
 
 bool IBugDataInterface::GetBugSummaryInfoBlueprint(class FString* OutPrefix, class FString* OutData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BugDataInterface", "GetBugSummaryInfoBlueprint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBugSummaryInfoBlueprint", FnName));
 
 	Params::BugDataInterface_GetBugSummaryInfoBlueprint Parms{};
 

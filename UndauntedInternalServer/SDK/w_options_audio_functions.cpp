@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_audio_C::ExecuteUbergraph_w_options_audio(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_audio_C", "ExecuteUbergraph_w_options_audio");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_audio_C", "ExecuteUbergraph_w_options_audio", FuncInfo);
 
 	Params::w_options_audio_C_ExecuteUbergraph_w_options_audio Parms{};
 
@@ -43,10 +41,8 @@ void Uw_options_audio_C::ExecuteUbergraph_w_options_audio(int32 EntryPoint)
 
 void Uw_options_audio_C::OnCategorySwitched(class UWidget* FocusedCategoryWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_audio_C", "OnCategorySwitched");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCategorySwitched", FnName));
 
 	Params::w_options_audio_C_OnCategorySwitched Parms{};
 
@@ -63,10 +59,8 @@ void Uw_options_audio_C::OnCategorySwitched(class UWidget* FocusedCategoryWidget
 
 void Uw_options_audio_C::OnAdvancedVoiceChatChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_audio_C", "OnAdvancedVoiceChatChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdvancedVoiceChatChanged", FnName));
 
 	Params::w_options_audio_C_OnAdvancedVoiceChatChanged Parms{};
 
@@ -83,10 +77,8 @@ void Uw_options_audio_C::OnAdvancedVoiceChatChanged(bool Value)
 
 void Uw_options_audio_C::OnAdvancedHeadphoneModeChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_audio_C", "OnAdvancedHeadphoneModeChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdvancedHeadphoneModeChanged", FnName));
 
 	Params::w_options_audio_C_OnAdvancedHeadphoneModeChanged Parms{};
 
@@ -103,10 +95,8 @@ void Uw_options_audio_C::OnAdvancedHeadphoneModeChanged(bool Value)
 
 void Uw_options_audio_C::OnAdvancedGameFocusMuteChanged(bool Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_audio_C", "OnAdvancedGameFocusMuteChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdvancedGameFocusMuteChanged", FnName));
 
 	Params::w_options_audio_C_OnAdvancedGameFocusMuteChanged Parms{};
 

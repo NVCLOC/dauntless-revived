@@ -23,30 +23,14 @@ SDK_NAMESPACE_START
 
 void Uw_map_reward_item_bpw_C::ExecuteUbergraph_w_map_reward_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_reward_item_bpw_C", "ExecuteUbergraph_w_map_reward_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_map_reward_item_bpw_C", "ExecuteUbergraph_w_map_reward_item_bpw", FuncInfo);
 
 	Params::w_map_reward_item_bpw_C_ExecuteUbergraph_w_map_reward_item_bpw Parms{};
 
 	Parms.EntryPoint = EntryPoint;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_map_reward_item_bpw.w_map_reward_item_bpw_C.OnViewModelUpdated
-// (Event, Protected, BlueprintEvent)
-
-void Uw_map_reward_item_bpw_C::OnViewModelUpdated()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_reward_item_bpw_C", "OnViewModelUpdated");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -57,16 +41,26 @@ void Uw_map_reward_item_bpw_C::OnViewModelUpdated()
 
 void Uw_map_reward_item_bpw_C::OnLoaded_267A00A8405FB467C655939BE9CC3FF1(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_reward_item_bpw_C", "OnLoaded_267A00A8405FB467C655939BE9CC3FF1");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939BE9CC3FF1", FnName));
 
 	Params::w_map_reward_item_bpw_C_OnLoaded_267A00A8405FB467C655939BE9CC3FF1 Parms{};
 
 	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_map_reward_item_bpw.w_map_reward_item_bpw_C.OnViewModelUpdated
+// (Event, Protected, BlueprintEvent)
+
+void Uw_map_reward_item_bpw_C::OnViewModelUpdated()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewModelUpdated", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

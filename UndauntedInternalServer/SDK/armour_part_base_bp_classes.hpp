@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "ah_arms_settings_struct_structs.hpp"
 #include "tier_armour_data_structs.hpp"
-#include "armour_hiding_properties_structs.hpp"
 #include "Engine_structs.hpp"
+#include "armour_hiding_properties_structs.hpp"
+#include "ah_arms_settings_struct_structs.hpp"
+#include "LocalizationFramework_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "CoreUObject_structs.hpp"
-#include "LocalizationFramework_structs.hpp"
 #include "ah_arms_body_types_struct_structs.hpp"
 #include "ah_helm_body_types_struct_structs.hpp"
 #include "ah_legs_body_types_struct_structs.hpp"
@@ -38,13 +38,13 @@ public:
 	class USkeletalMeshComponent*                 AttachedMesh;                                      // 0x0510(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class USkeletalMeshComponent*                 part;                                              // 0x0518(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 	class USceneComponent*                        DefaultSceneRoot;                                  // 0x0520(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       Dynamic_Instance_Materials;                        // 0x0528(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       Dynamic_Instance_Materials;                        // 0x0528(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          Debug_Tint;                                        // 0x0538(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_539[0x7];                                      // 0x0539(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FLinearColor>                   Tint_Colors;                                       // 0x0540(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FLinearColor>                   Tint_Colors;                                       // 0x0540(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	uint8                                         Debug_Color;                                       // 0x0550(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_551[0x7];                                      // 0x0551(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<TSoftObjectPtr<class UAkAudioBank>, class FName> AudioCharacterArmourMap;                   // 0x0558(0x0050)(Edit, BlueprintVisible)
+	TMap<TSoftObjectPtr<class UAkAudioBank>, class FName> AudioCharacterArmourMap;                   // 0x0558(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	TSoftObjectPtr<class UAkAudioBank>            Armour_Soundbank;                                  // 0x05A8(0x0028)(Edit, BlueprintVisible, Transient, HasGetValueTypeHash)
 	class UAkAudioBank*                           Local_Armour_Soundbank;                            // 0x05D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, Transient, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TSoftObjectPtr<class USkeletalMesh>           Local_Skeletal_Mesh;                               // 0x05D8(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
@@ -52,7 +52,7 @@ public:
 	bool                                          hasMorphTargets;                                   // 0x0608(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          HasAssetLoaded;                                    // 0x0609(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_60A[0x6];                                      // 0x060A(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Ftier_armour_data>              TierData;                                          // 0x0610(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Ftier_armour_data>              TierData;                                          // 0x0610(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          HasHeavySkirt;                                     // 0x0620(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          HasLightSkirt;                                     // 0x0621(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          HasTabard;                                         // 0x0622(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -68,17 +68,17 @@ public:
 	class UClass*                                 LCustomFunction;                                   // 0x0840(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UMaterialInstanceDynamic*               LMaterialInstances;                                // 0x0848(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FTimerHandle                           OwnershipTestTimer;                                // 0x0850(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
-	TArray<TSoftObjectPtr<class UMaterialInstanceConstant>> ArmourMaterials;                         // 0x0858(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<TSoftObjectPtr<class UMaterialInstanceConstant>> ArmourMaterials;                         // 0x0858(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct Farmour_hiding_properties              LArmourHidingProperties;                           // 0x0868(0x01A8)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TMap<EArmorType, EArmorType>                  LArmourHidingMap;                                  // 0x0A10(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<EArmorType, EArmorType>                  LArmourHidingMap;                                  // 0x0A10(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct FArchonAppearanceData                  CachedAppearanceData;                              // 0x0A60(0x0040)(Edit, BlueprintVisible)
 	ECharacterBodyType                            CachedBodyType;                                    // 0x0AA0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_AA1[0x7];                                      // 0x0AA1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UMaterialInstanceDynamic*>       LArmourHidingMaterialsToWorkOn;                    // 0x0AA8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<class UMaterialInstanceDynamic*>       LTattooMaterials;                                  // 0x0AB8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<class UMaterialInstanceDynamic*>       LArmourHidingMaterialsToWorkOn;                    // 0x0AA8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<class UMaterialInstanceDynamic*>       LTattooMaterials;                                  // 0x0AB8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class Aarmour_part_base_bp_C*                 LArmourHidingDriven;                               // 0x0AC8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Aarmour_part_base_bp_C*                 LArmourHidingDriver;                               // 0x0AD0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<EArmorType, EArmorType>                  LSkinHidingMap;                                    // 0x0AD8(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<EArmorType, EArmorType>                  LSkinHidingMap;                                    // 0x0AD8(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UTexture2D*                             LCachedArmsCutmask;                                // 0x0B28(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TSoftObjectPtr<class UTexture2D>              TattooDiffuse;                                     // 0x0B30(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	TSoftObjectPtr<class UTexture2D>              TattooNormalMap;                                   // 0x0B58(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
@@ -106,23 +106,23 @@ public:
 	uint8                                         Pad_BDC[0x4];                                      // 0x0BDC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct Fah_arms_settings_struct               LArmsHidingTableData;                              // 0x0BE0(0x0140)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	struct Fah_arms_settings_struct               LLegsHidingTableData;                              // 0x0D20(0x0140)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct Fah_arms_body_types_struct>     LArmsBodyTypeTableData;                            // 0x0E60(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct Fah_helm_body_types_struct>     LHelmBodyTypeTableData;                            // 0x0E70(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct Fah_legs_body_types_struct>     LLegsBodyTypeTableData;                            // 0x0E80(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fah_arms_body_types_struct>     LArmsBodyTypeTableData;                            // 0x0E60(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct Fah_helm_body_types_struct>     LHelmBodyTypeTableData;                            // 0x0E70(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct Fah_legs_body_types_struct>     LLegsBodyTypeTableData;                            // 0x0E80(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	struct FChestSleeveShrinkSettings             LArmsTestTableData;                                // 0x0E90(0x00A0)(Edit, BlueprintVisible, DisableEditOnInstance)
-	TArray<struct Fah_arms_chest_settings_struct> LArmsChestSettings;                                // 0x0F30(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fah_arms_chest_settings_struct> LArmsChestSettings;                                // 0x0F30(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class Uvfx_bpc_C*                             OwnerVfxBpc;                                       // 0x0F40(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<ECharacterBodyType, TSoftObjectPtr<class USkeletalMesh>> AttachedMeshes;                    // 0x0F48(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<ECharacterBodyType, TSoftObjectPtr<class USkeletalMesh>> AttachedMeshes;                    // 0x0F48(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class FName                                   MeshAttachmentSocket;                              // 0x0F98(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TSoftObjectPtr<class USkeletalMesh>           LAttachedMesh;                                     // 0x0FA0(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	TSoftObjectPtr<class UStaticMesh>             LAttachedMeshCapsule;                              // 0x0FC8(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	bool                                          IsTransmog;                                        // 0x0FF0(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_FF1[0x7];                                      // 0x0FF1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	TSoftObjectPtr<class USkeletalMesh>           LHatMesh;                                          // 0x0FF8(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TMap<ECharacterBodyType, TSoftObjectPtr<class UStaticMesh>> AttachedMeshCapsules;                // 0x1020(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<ECharacterBodyType, TSoftObjectPtr<class UStaticMesh>> AttachedMeshCapsules;                // 0x1020(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class FName                                   MeshAttachmentCapsuleSocket;                       // 0x1070(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FArmourHidingSettings                  ArmourHidingSettings;                              // 0x1078(0x00A8)(Edit, BlueprintVisible, DisableEditOnInstance)
-	TArray<struct FInteractionsSettings>          ArmourHidingInteractions;                          // 0x1120(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FInteractionsSettings>          ArmourHidingInteractions;                          // 0x1120(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	TSoftClassPtr<class UClass>                   CustomFunctionSoft;                                // 0x1130(0x0028)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
 	class FName                                   ArmourFoley;                                       // 0x1158(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 

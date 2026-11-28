@@ -16,12 +16,12 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_map_nested_menu_root_panel_bpw.w_map_nested_menu_root_panel_bpw_C
-// 0x0010 (0x03E8 - 0x03D8)
+// 0x0010 (0x03E0 - 0x03D0)
 class Uw_map_nested_menu_root_panel_bpw_C final : public UMapNestedMenuPanel
 {
 public:
-	class Uw_map_menu_root_item_bpw_C*            w_map_menu_root_item_bpw_C_0;                      // 0x03D8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Uw_map_menu_root_item_bpw_C*            w_map_menu_root_item_bpw_C_1;                      // 0x03E0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uw_map_menu_root_item_bpw_C*            w_map_menu_root_item_bpw_C_0;                      // 0x03D0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Uw_map_menu_root_item_bpw_C*            w_map_menu_root_item_bpw_C_1;                      // 0x03D8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

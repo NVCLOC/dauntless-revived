@@ -17,11 +17,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass max_danger_averted_bpw.max_danger_averted_bpw_C
-// 0x0008 (0x02E0 - 0x02D8)
+// 0x0008 (0x02D8 - 0x02D0)
 class Umax_danger_averted_bpw_C final : public UUserWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x02D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_max_danger_averted_bpw(int32 EntryPoint);

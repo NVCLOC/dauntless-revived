@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void UEQContext_TempLootDropSourceActor_C::ProvideSingleLocation(class UObject* QuerierObject, class AActor* QuerierActor, struct FVector* ResultingLocation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EQContext_TempLootDropSourceActor_C", "ProvideSingleLocation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProvideSingleLocation", FnName));
 
 	Params::EQContext_TempLootDropSourceActor_C_ProvideSingleLocation Parms{};
 
@@ -51,10 +49,8 @@ void UEQContext_TempLootDropSourceActor_C::ProvideSingleLocation(class UObject* 
 
 void UEQContext_TempLootDropSourceActor_C::ProvideSingleActor(class UObject* QuerierObject, class AActor* QuerierActor, class AActor** ResultingActor) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EQContext_TempLootDropSourceActor_C", "ProvideSingleActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProvideSingleActor", FnName));
 
 	Params::EQContext_TempLootDropSourceActor_C_ProvideSingleActor Parms{};
 
@@ -76,10 +72,8 @@ void UEQContext_TempLootDropSourceActor_C::ProvideSingleActor(class UObject* Que
 
 void UEQContext_TempLootDropSourceActor_C::GetTempActor(class UBlackboardComponent* BlackboardComponent, class AActor** TempActor) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("EQContext_TempLootDropSourceActor_C", "GetTempActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTempActor", FnName));
 
 	Params::EQContext_TempLootDropSourceActor_C_GetTempActor Parms{};
 

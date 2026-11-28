@@ -22,14 +22,12 @@ SDK_NAMESPACE_START
 // class FName                             LootID                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // int32                                   Amount                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   OverrideChance                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>&                    ExcludedBehemoths                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class FName>&                    ExcludedBehemoths                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Ubpgm_loot_override_bpc_C::OverrideAllBreakPartLoot(class FName LootID, int32 Amount, float OverrideChance, TArray<class FName>& ExcludedBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpgm_loot_override_bpc_C", "OverrideAllBreakPartLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverrideAllBreakPartLoot", FnName));
 
 	Params::bpgm_loot_override_bpc_C_OverrideAllBreakPartLoot Parms{};
 
@@ -53,10 +51,8 @@ void Ubpgm_loot_override_bpc_C::OverrideAllBreakPartLoot(class FName LootID, int
 
 void Ubpgm_loot_override_bpc_C::OverrideSpecificBreakPartLoot(const Ebehemoth_bodypart_type& BehemothBodyPartType, const class FName& LootID, int32 Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpgm_loot_override_bpc_C", "OverrideSpecificBreakPartLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverrideSpecificBreakPartLoot", FnName));
 
 	Params::bpgm_loot_override_bpc_C_OverrideSpecificBreakPartLoot Parms{};
 
@@ -73,10 +69,8 @@ void Ubpgm_loot_override_bpc_C::OverrideSpecificBreakPartLoot(const Ebehemoth_bo
 
 void Ubpgm_loot_override_bpc_C::ClearAllBreakPartOverrides()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpgm_loot_override_bpc_C", "ClearAllBreakPartOverrides");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearAllBreakPartOverrides", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +83,8 @@ void Ubpgm_loot_override_bpc_C::ClearAllBreakPartOverrides()
 
 void Ubpgm_loot_override_bpc_C::ClearSpecificBreakPartLoot(Ebehemoth_bodypart_type BodyPartType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpgm_loot_override_bpc_C", "ClearSpecificBreakPartLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearSpecificBreakPartLoot", FnName));
 
 	Params::bpgm_loot_override_bpc_C_ClearSpecificBreakPartLoot Parms{};
 
@@ -112,10 +104,8 @@ void Ubpgm_loot_override_bpc_C::ClearSpecificBreakPartLoot(Ebehemoth_bodypart_ty
 
 void Ubpgm_loot_override_bpc_C::GetBreakPartLootOverrideForPart(Ebehemoth_bodypart_type BodyPartType, bool* OverrideExists, class FName* OverrideLootID, int32* Amount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpgm_loot_override_bpc_C", "GetBreakPartLootOverrideForPart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBreakPartLootOverrideForPart", FnName));
 
 	Params::bpgm_loot_override_bpc_C_GetBreakPartLootOverrideForPart Parms{};
 
@@ -145,10 +135,8 @@ void Ubpgm_loot_override_bpc_C::GetBreakPartLootOverrideForPart(Ebehemoth_bodypa
 
 void Ubpgm_loot_override_bpc_C::RollGlobalOverrideForBehemothBreak(class FName BehemothName, Ebehemoth_bodypart_type BodyPart, class FName* OverrideLootID, int32* Amount, bool* IsOverriding)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bpgm_loot_override_bpc_C", "RollGlobalOverrideForBehemothBreak");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RollGlobalOverrideForBehemothBreak", FnName));
 
 	Params::bpgm_loot_override_bpc_C_RollGlobalOverrideForBehemothBreak Parms{};
 

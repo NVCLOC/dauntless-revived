@@ -11,13 +11,13 @@
 #include "Basic.hpp"
 
 #include "SlateCore_structs.hpp"
-#include "AkAudio_structs.hpp"
 #include "Slate_structs.hpp"
 #include "progression_award_structs.hpp"
 #include "Engine_structs.hpp"
-#include "Archon_structs.hpp"
-#include "progression_rank_table_row_structs.hpp"
 #include "progression_event_structs.hpp"
+#include "AkAudio_structs.hpp"
+#include "progression_rank_table_row_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -61,7 +61,7 @@ public:
 	struct Fprogression_rank_table_row            CallFunc_GetDataTableRowFromName_Generic_OutRow;   // 0x00A8(0x0058)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_Generic_ReturnValue; // 0x0100(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_101[0x7];                                      // 0x0101(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FString>                         K2Node_CustomEvent_PatronBoostPlayers;             // 0x0108(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         K2Node_CustomEvent_PatronBoostPlayers;             // 0x0108(0x0010)(ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Array_Get_Item_1;                         // 0x0118(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0128(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_12C[0x4];                                      // 0x012C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
@@ -92,8 +92,8 @@ public:
 	int32                                         CallFunc_FTrunc_ReturnValue_1;                     // 0x026C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_2;            // 0x0270(0x0040)(HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_3;            // 0x02B0(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x02F0(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0300(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x02F0(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x0300(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0310(0x0018)()
 	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0328(0x0018)()
 	TDelegate<void(TArray<class FString>& PatronBoostPlayers)> K2Node_CreateDelegate_OutputDelegate; // 0x0340(0x0010)(ZeroConstructor, NoDestructor)
@@ -105,7 +105,7 @@ DUMPER7_ASSERTS_progression_award_bpw_C_ExecuteUbergraph_progression_award_bpw;
 struct progression_award_bpw_C_ReceivedPatronBoostPlayers final
 {
 public:
-	TArray<class FString>                         PatronBoostPlayers;                                // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FString>                         PatronBoostPlayers;                                // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_progression_award_bpw_C_ReceivedPatronBoostPlayers;
 
@@ -151,7 +151,7 @@ DUMPER7_ASSERTS_progression_award_bpw_C_Set_Rank_Number;
 struct progression_award_bpw_C_Setup_Events final
 {
 public:
-	struct Fprogression_award                     Grant_0;                                           // 0x0000(0x0038)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	struct Fprogression_award                     Grant_0;                                           // 0x0000(0x0038)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	float                                         Duration;                                          // 0x0038(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Total_Duration;                                    // 0x003C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Temp_bool_Variable;                                // 0x0040(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

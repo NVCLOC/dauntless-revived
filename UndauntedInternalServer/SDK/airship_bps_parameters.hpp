@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
-#include "HuntActivityType_structs.hpp"
 #include "GameplayTags_structs.hpp"
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "HuntActivityType_structs.hpp"
 #include "InputCore_structs.hpp"
 #include "SlateCore_structs.hpp"
 #include "UMG_structs.hpp"
+#include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
 
 
@@ -53,13 +53,13 @@ public:
 	uint8                                         Pad_A1[0x7];                                       // 0x00A1(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class APlayerController*                      CallFunc_GetPlayerController_ReturnValue_3;        // 0x00A8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Udynamic_cinematic_component_bp_C*      K2Node_CustomEvent_Cinematic;                      // 0x00B0(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class Aisland_arrival_cinematic_trigger_bp_C*> CallFunc_GetAllActorsOfClass_OutActors;    // 0x00B8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class Aisland_arrival_cinematic_trigger_bp_C*> CallFunc_GetAllActorsOfClass_OutActors;    // 0x00B8(0x0010)(ZeroConstructor, ReferenceParm)
 	class Aisland_arrival_cinematic_trigger_bp_C* CallFunc_Array_Get_Item;                           // 0x00C8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	TDelegate<void()>                             K2Node_CreateDelegate_OutputDelegate_1;            // 0x00D0(0x0010)(ZeroConstructor, NoDestructor)
 	bool                                          CallFunc_Array_IsValidIndex_ReturnValue;           // 0x00E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_Event_bCinematicShutdown;                   // 0x00E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_E2[0x6];                                       // 0x00E2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class Aisland_arrival_cinematic_trigger_bp_C*> CallFunc_GetAllActorsOfClass_OutActors_1;  // 0x00E8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class Aisland_arrival_cinematic_trigger_bp_C*> CallFunc_GetAllActorsOfClass_OutActors_1;  // 0x00E8(0x0010)(ZeroConstructor, ReferenceParm)
 	class Aisland_arrival_cinematic_trigger_bp_C* CallFunc_Array_Get_Item_1;                         // 0x00F8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Array_IsValidIndex_ReturnValue_1;         // 0x0100(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_IsFeatureEnabled_ReturnValue;             // 0x0101(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

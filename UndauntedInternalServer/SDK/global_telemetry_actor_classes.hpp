@@ -10,10 +10,10 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
 #include "rankings_enum_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START

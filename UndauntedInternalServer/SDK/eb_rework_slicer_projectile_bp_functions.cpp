@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aeb_rework_slicer_projectile_bp_C::ExecuteUbergraph_eb_rework_slicer_projectile_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_rework_slicer_projectile_bp_C", "ExecuteUbergraph_eb_rework_slicer_projectile_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "eb_rework_slicer_projectile_bp_C", "ExecuteUbergraph_eb_rework_slicer_projectile_bp", FuncInfo);
 
 	Params::eb_rework_slicer_projectile_bp_C_ExecuteUbergraph_eb_rework_slicer_projectile_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aeb_rework_slicer_projectile_bp_C::ExecuteUbergraph_eb_rework_slicer_projec
 
 void Aeb_rework_slicer_projectile_bp_C::FailsafeDeactivateParticle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_rework_slicer_projectile_bp_C", "FailsafeDeactivateParticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FailsafeDeactivateParticle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Aeb_rework_slicer_projectile_bp_C::FailsafeDeactivateParticle()
 
 void Aeb_rework_slicer_projectile_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_rework_slicer_projectile_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::eb_rework_slicer_projectile_bp_C_ReceiveTick Parms{};
 
@@ -78,10 +72,8 @@ void Aeb_rework_slicer_projectile_bp_C::ReceiveTick(float DeltaSeconds)
 
 void Aeb_rework_slicer_projectile_bp_C::ProjectileExploded(const struct FVector& ExplosionLocation, EProjectileExplodeType ExplodeType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_rework_slicer_projectile_bp_C", "ProjectileExploded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProjectileExploded", FnName));
 
 	Params::eb_rework_slicer_projectile_bp_C_ProjectileExploded Parms{};
 
@@ -97,38 +89,8 @@ void Aeb_rework_slicer_projectile_bp_C::ProjectileExploded(const struct FVector&
 
 void Aeb_rework_slicer_projectile_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_rework_slicer_projectile_bp_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function eb_rework_slicer_projectile_bp.eb_rework_slicer_projectile_bp_C.Timeline_0__NewTrack_0__EventFunc
-// (BlueprintEvent)
-
-void Aeb_rework_slicer_projectile_bp_C::Timeline_0__NewTrack_0__EventFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_rework_slicer_projectile_bp_C", "Timeline_0__NewTrack_0__EventFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function eb_rework_slicer_projectile_bp.eb_rework_slicer_projectile_bp_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
-
-void Aeb_rework_slicer_projectile_bp_C::Timeline_0__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_rework_slicer_projectile_bp_C", "Timeline_0__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +101,32 @@ void Aeb_rework_slicer_projectile_bp_C::Timeline_0__UpdateFunc()
 
 void Aeb_rework_slicer_projectile_bp_C::Timeline_0__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_rework_slicer_projectile_bp_C", "Timeline_0__FinishedFunc");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function eb_rework_slicer_projectile_bp.eb_rework_slicer_projectile_bp_C.Timeline_0__NewTrack_0__EventFunc
+// (BlueprintEvent)
+
+void Aeb_rework_slicer_projectile_bp_C::Timeline_0__NewTrack_0__EventFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__NewTrack_0__EventFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function eb_rework_slicer_projectile_bp.eb_rework_slicer_projectile_bp_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void Aeb_rework_slicer_projectile_bp_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

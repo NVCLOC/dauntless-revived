@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Upopup_bpw_C::ExecuteUbergraph_popup_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "ExecuteUbergraph_popup_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "popup_bpw_C", "ExecuteUbergraph_popup_bpw", FuncInfo);
 
 	Params::popup_bpw_C_ExecuteUbergraph_popup_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Upopup_bpw_C::ExecuteUbergraph_popup_bpw(int32 EntryPoint)
 
 void Upopup_bpw_C::On_Popup_Refreshed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "On Popup Refreshed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Popup Refreshed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Upopup_bpw_C::On_Popup_Refreshed()
 
 void Upopup_bpw_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::popup_bpw_C_OnInputSwap Parms{};
 
@@ -77,10 +71,8 @@ void Upopup_bpw_C::OnInputSwap(const bool bUsingGamepad)
 
 void Upopup_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::popup_bpw_C_PreConstruct Parms{};
 
@@ -95,10 +87,8 @@ void Upopup_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Upopup_bpw_C::Remove_Popup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Remove Popup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Remove Popup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void Upopup_bpw_C::Remove_Popup()
 
 void Upopup_bpw_C::BndEvt__CloseButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "BndEvt__CloseButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__CloseButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void Upopup_bpw_C::BndEvt__CloseButton_K2Node_ComponentBoundEvent_0_OnButtonHove
 
 void Upopup_bpw_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "OnAnimationFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationFinished", FnName));
 
 	Params::popup_bpw_C_OnAnimationFinished Parms{};
 
@@ -145,10 +131,8 @@ void Upopup_bpw_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
 
 void Upopup_bpw_C::Close_Popup(int32 UserIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Close Popup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close Popup", FnName));
 
 	Params::popup_bpw_C_Close_Popup Parms{};
 
@@ -163,10 +147,8 @@ void Upopup_bpw_C::Close_Popup(int32 UserIndex)
 
 void Upopup_bpw_C::BndEvt__Button_104_K2Node_ComponentBoundEvent_512_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "BndEvt__Button_104_K2Node_ComponentBoundEvent_512_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_104_K2Node_ComponentBoundEvent_512_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -177,10 +159,8 @@ void Upopup_bpw_C::BndEvt__Button_104_K2Node_ComponentBoundEvent_512_OnButtonCli
 
 void Upopup_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -193,10 +173,8 @@ void Upopup_bpw_C::Construct()
 
 ESlateVisibility Upopup_bpw_C::Get_Spinner_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Get Spinner Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Spinner Visibility", FnName));
 
 	Params::popup_bpw_C_Get_Spinner_Visibility Parms{};
 
@@ -215,10 +193,8 @@ ESlateVisibility Upopup_bpw_C::Get_Spinner_Visibility()
 
 struct FEventReply Upopup_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::popup_bpw_C_OnKeyDown Parms{};
 
@@ -238,10 +214,8 @@ struct FEventReply Upopup_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, c
 
 ESlateVisibility Upopup_bpw_C::Get_Button_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Get Button Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Button Visibility", FnName));
 
 	Params::popup_bpw_C_Get_Button_Visibility Parms{};
 
@@ -260,10 +234,8 @@ ESlateVisibility Upopup_bpw_C::Get_Button_Visibility()
 
 void Upopup_bpw_C::Show_Simple_Popup(const class FText& Message_0, bool Show_Spinner, bool Close_Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Show Simple Popup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Simple Popup", FnName));
 
 	Params::popup_bpw_C_Show_Simple_Popup Parms{};
 
@@ -283,10 +255,8 @@ void Upopup_bpw_C::Show_Simple_Popup(const class FText& Message_0, bool Show_Spi
 
 void Upopup_bpw_C::Visible_for_Gamepad(bool bIsGamepad, ESlateVisibility* Visibility_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Visible for Gamepad");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Visible for Gamepad", FnName));
 
 	Params::popup_bpw_C_Visible_for_Gamepad Parms{};
 
@@ -307,10 +277,8 @@ void Upopup_bpw_C::Visible_for_Gamepad(bool bIsGamepad, ESlateVisibility* Visibi
 
 void Upopup_bpw_C::Visible_for_Mouse(bool bIsGamepad, ESlateVisibility* Visibility_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Visible for Mouse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Visible for Mouse", FnName));
 
 	Params::popup_bpw_C_Visible_for_Mouse Parms{};
 
@@ -328,10 +296,8 @@ void Upopup_bpw_C::Visible_for_Mouse(bool bIsGamepad, ESlateVisibility* Visibili
 
 void Upopup_bpw_C::Refresh_Dimmer_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Refresh Dimmer Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Dimmer Visibility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -344,10 +310,8 @@ void Upopup_bpw_C::Refresh_Dimmer_Visibility()
 
 class UWidget* Upopup_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::popup_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -362,10 +326,8 @@ class UWidget* Upopup_bpw_C::GetDefaultFocusedWidget()
 
 void Upopup_bpw_C::Refresh_Spinner_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Refresh Spinner Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Spinner Visibility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -376,10 +338,8 @@ void Upopup_bpw_C::Refresh_Spinner_Visibility()
 
 void Upopup_bpw_C::Refresh_Buttons_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_bpw_C", "Refresh Buttons Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Buttons Visibility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

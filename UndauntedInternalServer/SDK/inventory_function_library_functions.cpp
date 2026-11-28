@@ -28,10 +28,8 @@ SDK_NAMESPACE_START
 
 void Uinventory_function_library_C::GetEquippedItemForSlot(EItemGroupType SlotKind, class UObject* __WorldContext, bool* IsAnItemEquipped_, class FString* ItemId, class FString* InstanceID, class UArchonInventoryItem** Item)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetEquippedItemForSlot");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetEquippedItemForSlot", FuncInfo);
 
 	Params::inventory_function_library_C_GetEquippedItemForSlot Parms{};
 
@@ -64,10 +62,8 @@ void Uinventory_function_library_C::GetEquippedItemForSlot(EItemGroupType SlotKi
 
 void Uinventory_function_library_C::IsItemEquipped(const class FString& InstanceID, class UObject* __WorldContext, bool* IsItemEquipped_0, EItemGroupType* SlotKind)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "IsItemEquipped");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "IsItemEquipped", FuncInfo);
 
 	Params::inventory_function_library_C_IsItemEquipped Parms{};
 
@@ -94,10 +90,8 @@ void Uinventory_function_library_C::IsItemEquipped(const class FString& Instance
 
 void Uinventory_function_library_C::GetItemIDFromInstanceID(const class FString& InstanceID, class UObject* __WorldContext, bool* ItemIDFound, class FString* ItemId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetItemIDFromInstanceID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetItemIDFromInstanceID", FuncInfo);
 
 	Params::inventory_function_library_C_GetItemIDFromInstanceID Parms{};
 
@@ -115,20 +109,18 @@ void Uinventory_function_library_C::GetItemIDFromInstanceID(const class FString&
 
 
 // Function inventory_function_library.inventory_function_library_C.MergeSort
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UObject*>&                 List                                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UObject*>&                 List                                                   (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // Esort_type                              SortType                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Esort_direction                         SortDirection                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UObject*>*                 SortedList                                             (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UObject*>*                 SortedList                                             (Parm, OutParm, ZeroConstructor)
 
 void Uinventory_function_library_C::MergeSort(TArray<class UObject*>& List, Esort_type SortType, Esort_direction SortDirection, class UObject* __WorldContext, TArray<class UObject*>* SortedList)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "MergeSort");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "MergeSort", FuncInfo);
 
 	Params::inventory_function_library_C_MergeSort Parms{};
 
@@ -147,21 +139,19 @@ void Uinventory_function_library_C::MergeSort(TArray<class UObject*>& List, Esor
 
 
 // Function inventory_function_library.inventory_function_library_C.Merge
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UObject*>&                 Array1                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<class UObject*>&                 Array2                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class UObject*>&                 Array1                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<class UObject*>&                 Array2                                                 (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // Esort_type                              SortType                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Esort_direction                         SortDirection                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UObject*>*                 MergedList                                             (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UObject*>*                 MergedList                                             (Parm, OutParm, ZeroConstructor)
 
 void Uinventory_function_library_C::Merge(TArray<class UObject*>& Array1, TArray<class UObject*>& Array2, Esort_type SortType, Esort_direction SortDirection, class UObject* __WorldContext, TArray<class UObject*>* MergedList)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "Merge");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "Merge", FuncInfo);
 
 	Params::inventory_function_library_C_Merge Parms{};
 
@@ -191,10 +181,8 @@ void Uinventory_function_library_C::Merge(TArray<class UObject*>& Array1, TArray
 
 void Uinventory_function_library_C::ArmorSlotTypeToItemKind(Earmor_slot_enum ArmorSlot, class UObject* Context_Object, class UObject* __WorldContext, EItemGroupType* ItemKind)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "ArmorSlotTypeToItemKind");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "ArmorSlotTypeToItemKind", FuncInfo);
 
 	Params::inventory_function_library_C_ArmorSlotTypeToItemKind Parms{};
 
@@ -218,15 +206,13 @@ void Uinventory_function_library_C::ArmorSlotTypeToItemKind(Earmor_slot_enum Arm
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   ItemHasPowerOrResistanceStat                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // float*                                  GlobalPower                                            (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Felement_float_pair>*     ElementalPowers                                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>*     ElementalPowers                                        (Parm, OutParm, ZeroConstructor)
 // float*                                  TotalPower                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uinventory_function_library_C::GetItemPowerLevel(const class FString& InstanceID, const class FString& ItemId, class UObject* WorldContextObject, class UObject* __WorldContext, bool* ItemHasPowerOrResistanceStat, float* GlobalPower, TArray<struct Felement_float_pair>* ElementalPowers, float* TotalPower)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetItemPowerLevel");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetItemPowerLevel", FuncInfo);
 
 	Params::inventory_function_library_C_GetItemPowerLevel Parms{};
 
@@ -260,10 +246,8 @@ void Uinventory_function_library_C::GetItemPowerLevel(const class FString& Insta
 
 void Uinventory_function_library_C::CanPlayerViewCraftableItem(struct FPlayFabCraftedCatalogTableData& CraftedItemCatalogData, class UObject* __WorldContext, bool* IsViewable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "CanPlayerViewCraftableItem");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "CanPlayerViewCraftableItem", FuncInfo);
 
 	Params::inventory_function_library_C_CanPlayerViewCraftableItem Parms{};
 
@@ -286,14 +270,12 @@ void Uinventory_function_library_C::CanPlayerViewCraftableItem(struct FPlayFabCr
 // class AArchonPlayerController*          PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   QuestRequirementsMet                                   (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// TArray<class FName>*                    QuestsThatFailed                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    QuestsThatFailed                                       (Parm, OutParm, ZeroConstructor)
 
 void Uinventory_function_library_C::CheckQuestRequirements(class UEquipmentItem* EquipmentItem, class AArchonPlayerController* PlayerController, class UObject* __WorldContext, bool* QuestRequirementsMet, TArray<class FName>* QuestsThatFailed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "CheckQuestRequirements");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "CheckQuestRequirements", FuncInfo);
 
 	Params::inventory_function_library_C_CheckQuestRequirements Parms{};
 
@@ -317,14 +299,12 @@ void Uinventory_function_library_C::CheckQuestRequirements(class UEquipmentItem*
 // class FName                             Bundle                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          WorldContextObject                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FPlayFabCatalogItemQuantity>*ItemsWithQuantity                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FPlayFabCatalogItemQuantity>*ItemsWithQuantity                                      (Parm, OutParm, ZeroConstructor)
 
 void Uinventory_function_library_C::GetAllItemsWithQuanityFromBundle(class FName Bundle, class UObject* WorldContextObject, class UObject* __WorldContext, TArray<struct FPlayFabCatalogItemQuantity>* ItemsWithQuantity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetAllItemsWithQuanityFromBundle");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetAllItemsWithQuanityFromBundle", FuncInfo);
 
 	Params::inventory_function_library_C_GetAllItemsWithQuanityFromBundle Parms{};
 
@@ -342,16 +322,14 @@ void Uinventory_function_library_C::GetAllItemsWithQuanityFromBundle(class FName
 // Function inventory_function_library.inventory_function_library_C.GetTotalElementalPower
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Felement_float_pair>&     ElementalArray                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct Felement_float_pair>&     ElementalArray                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  TotalElementalPower                                    (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uinventory_function_library_C::GetTotalElementalPower(TArray<struct Felement_float_pair>& ElementalArray, class UObject* __WorldContext, float* TotalElementalPower)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetTotalElementalPower");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetTotalElementalPower", FuncInfo);
 
 	Params::inventory_function_library_C_GetTotalElementalPower Parms{};
 
@@ -368,19 +346,17 @@ void Uinventory_function_library_C::GetTotalElementalPower(TArray<struct Felemen
 
 
 // Function inventory_function_library.inventory_function_library_C.MergeArchonLootArrays
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FArchonLoot>&             LootArrayToBeAppendedTo                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct FArchonLoot>&             LootArrayToAppend                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FArchonLoot>&             LootArrayToBeAppendedTo                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct FArchonLoot>&             LootArrayToAppend                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FArchonLoot>*             MergedArray                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FArchonLoot>*             MergedArray                                            (Parm, OutParm, ZeroConstructor)
 
 void Uinventory_function_library_C::MergeArchonLootArrays(TArray<struct FArchonLoot>& LootArrayToBeAppendedTo, TArray<struct FArchonLoot>& LootArrayToAppend, class UObject* __WorldContext, TArray<struct FArchonLoot>* MergedArray)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "MergeArchonLootArrays");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "MergeArchonLootArrays", FuncInfo);
 
 	Params::inventory_function_library_C_MergeArchonLootArrays Parms{};
 
@@ -401,16 +377,14 @@ void Uinventory_function_library_C::MergeArchonLootArrays(TArray<struct FArchonL
 // Function inventory_function_library.inventory_function_library_C.MergeAddPlayfabItemsWithQuantity
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FPlayFabCatalogItemQuantity>&ArrayToBeAppendedTo                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FPlayFabCatalogItemQuantity>&ArrayToBeAppendedTo                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // struct FPlayFabCatalogItemQuantity&     ItemToAppendOrCombine                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uinventory_function_library_C::MergeAddPlayfabItemsWithQuantity(TArray<struct FPlayFabCatalogItemQuantity>& ArrayToBeAppendedTo, struct FPlayFabCatalogItemQuantity& ItemToAppendOrCombine, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "MergeAddPlayfabItemsWithQuantity");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "MergeAddPlayfabItemsWithQuantity", FuncInfo);
 
 	Params::inventory_function_library_C_MergeAddPlayfabItemsWithQuantity Parms{};
 
@@ -435,10 +409,8 @@ void Uinventory_function_library_C::MergeAddPlayfabItemsWithQuantity(TArray<stru
 
 void Uinventory_function_library_C::PFQuanitityToGiveLootInfo(struct FPlayFabCatalogItemQuantity& PlayFabItemQuantity, const class FString& Source, class UObject* __WorldContext, struct FGiveItemInfo* GiveItemInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "PFQuanitityToGiveLootInfo");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "PFQuanitityToGiveLootInfo", FuncInfo);
 
 	Params::inventory_function_library_C_PFQuanitityToGiveLootInfo Parms{};
 
@@ -458,16 +430,14 @@ void Uinventory_function_library_C::PFQuanitityToGiveLootInfo(struct FPlayFabCat
 // Function inventory_function_library.inventory_function_library_C.MergeGiveItemInfos
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FGiveItemInfo>&           GIveItemInfoArray                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FGiveItemInfo>&           GIveItemInfoArray                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // struct FGiveItemInfo&                   NewItem                                                (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uinventory_function_library_C::MergeGiveItemInfos(TArray<struct FGiveItemInfo>& GIveItemInfoArray, struct FGiveItemInfo& NewItem, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "MergeGiveItemInfos");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "MergeGiveItemInfos", FuncInfo);
 
 	Params::inventory_function_library_C_MergeGiveItemInfos Parms{};
 
@@ -491,10 +461,8 @@ void Uinventory_function_library_C::MergeGiveItemInfos(TArray<struct FGiveItemIn
 
 void Uinventory_function_library_C::LootRollSourceEnumToName(Eloot_roll_source LootRollSource, class UObject* __WorldContext, class FName* Name_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "LootRollSourceEnumToName");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "LootRollSourceEnumToName", FuncInfo);
 
 	Params::inventory_function_library_C_LootRollSourceEnumToName Parms{};
 
@@ -511,17 +479,15 @@ void Uinventory_function_library_C::LootRollSourceEnumToName(Eloot_roll_source L
 // Function inventory_function_library.inventory_function_library_C.PlayFabQuantityArrayToGiveLootArray
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FPlayFabCatalogItemQuantity>&Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FPlayFabCatalogItemQuantity>&Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // const class FString&                    Source                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FGiveItemInfo>*           GiveItemInfos                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FGiveItemInfo>*           GiveItemInfos                                          (Parm, OutParm, ZeroConstructor)
 
 void Uinventory_function_library_C::PlayFabQuantityArrayToGiveLootArray(TArray<struct FPlayFabCatalogItemQuantity>& Array, const class FString& Source, class UObject* __WorldContext, TArray<struct FGiveItemInfo>* GiveItemInfos)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "PlayFabQuantityArrayToGiveLootArray");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "PlayFabQuantityArrayToGiveLootArray", FuncInfo);
 
 	Params::inventory_function_library_C_PlayFabQuantityArrayToGiveLootArray Parms{};
 
@@ -548,10 +514,8 @@ void Uinventory_function_library_C::PlayFabQuantityArrayToGiveLootArray(TArray<s
 
 void Uinventory_function_library_C::ItemKindToArmorSlotType(EItemGroupType Kind, class UObject* __WorldContext, bool* ValidArmorSlot, Earmor_slot_enum* ArmorSlotType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "ItemKindToArmorSlotType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "ItemKindToArmorSlotType", FuncInfo);
 
 	Params::inventory_function_library_C_ItemKindToArmorSlotType Parms{};
 
@@ -577,10 +541,8 @@ void Uinventory_function_library_C::ItemKindToArmorSlotType(EItemGroupType Kind,
 
 void Uinventory_function_library_C::GetGearTypeFromItemKind(EItemGroupType ItemKind, class UObject* __WorldContext, Egear_type* GearType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetGearTypeFromItemKind");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetGearTypeFromItemKind", FuncInfo);
 
 	Params::inventory_function_library_C_GetGearTypeFromItemKind Parms{};
 
@@ -604,10 +566,8 @@ void Uinventory_function_library_C::GetGearTypeFromItemKind(EItemGroupType ItemK
 
 void Uinventory_function_library_C::QuickItemSlotToItemKind(EQuickItemSlot QuickItemSlot, class UObject* Context_Object, class UObject* __WorldContext, EItemGroupType* ItemKind)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "QuickItemSlotToItemKind");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "QuickItemSlotToItemKind", FuncInfo);
 
 	Params::inventory_function_library_C_QuickItemSlotToItemKind Parms{};
 
@@ -632,10 +592,8 @@ void Uinventory_function_library_C::QuickItemSlotToItemKind(EQuickItemSlot Quick
 
 void Uinventory_function_library_C::GetFirstInstanceIDOfItemID(const class FString& ItemId, class AArchonPlayerController* Controller, class UObject* __WorldContext, class FString* FirstInstanceID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetFirstInstanceIDOfItemID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetFirstInstanceIDOfItemID", FuncInfo);
 
 	Params::inventory_function_library_C_GetFirstInstanceIDOfItemID Parms{};
 
@@ -660,10 +618,8 @@ void Uinventory_function_library_C::GetFirstInstanceIDOfItemID(const class FStri
 
 void Uinventory_function_library_C::ItemKindToQuickItemSlot(EItemGroupType Kind, class UObject* __WorldContext, bool* ValidArmorSlot, EQuickItemSlot* ArmorSlotType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "ItemKindToQuickItemSlot");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "ItemKindToQuickItemSlot", FuncInfo);
 
 	Params::inventory_function_library_C_ItemKindToQuickItemSlot Parms{};
 
@@ -689,10 +645,8 @@ void Uinventory_function_library_C::ItemKindToQuickItemSlot(EItemGroupType Kind,
 
 void Uinventory_function_library_C::GetItemKind(const class FString& ItemId, class UObject* __WorldContext, EItemGroupType* ItemKind)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetItemKind");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetItemKind", FuncInfo);
 
 	Params::inventory_function_library_C_GetItemKind Parms{};
 
@@ -716,10 +670,8 @@ void Uinventory_function_library_C::GetItemKind(const class FString& ItemId, cla
 
 void Uinventory_function_library_C::WeaponTypeToItemKind(EWeaponType WeaponType, class UObject* Context_Object, class UObject* __WorldContext, EItemGroupType* ItemKind)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "WeaponTypeToItemKind");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "WeaponTypeToItemKind", FuncInfo);
 
 	Params::inventory_function_library_C_WeaponTypeToItemKind Parms{};
 
@@ -742,10 +694,8 @@ void Uinventory_function_library_C::WeaponTypeToItemKind(EWeaponType WeaponType,
 
 void Uinventory_function_library_C::GetLocalLoadout(class UObject* __WorldContext, class AArchonLoadout** LocalLoadout)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetLocalLoadout");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetLocalLoadout", FuncInfo);
 
 	Params::inventory_function_library_C_GetLocalLoadout Parms{};
 
@@ -766,10 +716,8 @@ void Uinventory_function_library_C::GetLocalLoadout(class UObject* __WorldContex
 
 void Uinventory_function_library_C::GetLocalInventory(class UObject* __WorldContext, class AArchonInventory** LocalInventory)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetLocalInventory");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetLocalInventory", FuncInfo);
 
 	Params::inventory_function_library_C_GetLocalInventory Parms{};
 
@@ -792,10 +740,8 @@ void Uinventory_function_library_C::GetLocalInventory(class UObject* __WorldCont
 
 class FString Uinventory_function_library_C::GetTransmogID(const class FString& ItemInstanceID, const class FString& ItemId, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetTransmogID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetTransmogID", FuncInfo);
 
 	Params::inventory_function_library_C_GetTransmogID Parms{};
 
@@ -819,10 +765,8 @@ class FString Uinventory_function_library_C::GetTransmogID(const class FString& 
 
 void Uinventory_function_library_C::ItemKindToArmorType(EItemGroupType Kind, class UObject* __WorldContext, bool* ValidArmorType, EArmorType* ArmorType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "ItemKindToArmorType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "ItemKindToArmorType", FuncInfo);
 
 	Params::inventory_function_library_C_ItemKindToArmorType Parms{};
 
@@ -848,10 +792,8 @@ void Uinventory_function_library_C::ItemKindToArmorType(EItemGroupType Kind, cla
 
 void Uinventory_function_library_C::GetRestrictedPhoenixOrangeDye(class UObject* __WorldContext, class FString* ItemId, class FName* DyeInfoRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetRestrictedPhoenixOrangeDye");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetRestrictedPhoenixOrangeDye", FuncInfo);
 
 	Params::inventory_function_library_C_GetRestrictedPhoenixOrangeDye Parms{};
 
@@ -875,10 +817,8 @@ void Uinventory_function_library_C::GetRestrictedPhoenixOrangeDye(class UObject*
 
 void Uinventory_function_library_C::GetPlatinumTotal(class UObject* __WorldContext, int32* Total)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("inventory_function_library_C", "GetPlatinumTotal");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "inventory_function_library_C", "GetPlatinumTotal", FuncInfo);
 
 	Params::inventory_function_library_C_GetPlatinumTotal Parms{};
 

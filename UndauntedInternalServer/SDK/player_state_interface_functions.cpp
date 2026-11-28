@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void Iplayer_state_interface_C::IncrementStaggerCount(class AActor* Behemoth, bool WasInterrupt)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "IncrementStaggerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IncrementStaggerCount", FnName));
 
 	Params::player_state_interface_C_IncrementStaggerCount Parms{};
 
@@ -45,10 +43,8 @@ void Iplayer_state_interface_C::IncrementStaggerCount(class AActor* Behemoth, bo
 
 void Iplayer_state_interface_C::SetInCity_Deprecated(bool InCity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "SetInCity-Deprecated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetInCity-Deprecated", FnName));
 
 	Params::player_state_interface_C_SetInCity_Deprecated Parms{};
 
@@ -66,10 +62,8 @@ void Iplayer_state_interface_C::SetInCity_Deprecated(bool InCity)
 
 void Iplayer_state_interface_C::IncrementPartBreakCount(class AActor* Behemoth, class AMonsterPartActor* MonsterPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "IncrementPartBreakCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IncrementPartBreakCount", FnName));
 
 	Params::player_state_interface_C_IncrementPartBreakCount Parms{};
 
@@ -88,10 +82,8 @@ void Iplayer_state_interface_C::IncrementPartBreakCount(class AActor* Behemoth, 
 
 void Iplayer_state_interface_C::IncrementInterruptCount(class AActor* Behemoth, const struct FGameplayTagContainer& InstigatingAttackDamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "IncrementInterruptCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IncrementInterruptCount", FnName));
 
 	Params::player_state_interface_C_IncrementInterruptCount Parms{};
 
@@ -109,10 +101,8 @@ void Iplayer_state_interface_C::IncrementInterruptCount(class AActor* Behemoth, 
 
 void Iplayer_state_interface_C::SetInAirship(bool InAirship)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "SetInAirship");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetInAirship", FnName));
 
 	Params::player_state_interface_C_SetInAirship Parms{};
 
@@ -129,10 +119,8 @@ void Iplayer_state_interface_C::SetInAirship(bool InAirship)
 
 void Iplayer_state_interface_C::GetEndOfGameRankingValue(float* RankingValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "GetEndOfGameRankingValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetEndOfGameRankingValue", FnName));
 
 	Params::player_state_interface_C_GetEndOfGameRankingValue Parms{};
 
@@ -152,10 +140,8 @@ void Iplayer_state_interface_C::GetEndOfGameRankingValue(float* RankingValue)
 
 void Iplayer_state_interface_C::AuthModifyBonusLoot(int32 NumToAdd, Eloot_roll_source Source, int32* NewAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "AuthModifyBonusLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthModifyBonusLoot", FnName));
 
 	Params::player_state_interface_C_AuthModifyBonusLoot Parms{};
 
@@ -176,10 +162,8 @@ void Iplayer_state_interface_C::AuthModifyBonusLoot(int32 NumToAdd, Eloot_roll_s
 
 void Iplayer_state_interface_C::AuthClearBonusLoot(Eloot_roll_source ClearOnlyFromThisSource)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "AuthClearBonusLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthClearBonusLoot", FnName));
 
 	Params::player_state_interface_C_AuthClearBonusLoot Parms{};
 
@@ -198,10 +182,8 @@ void Iplayer_state_interface_C::AuthClearBonusLoot(Eloot_roll_source ClearOnlyFr
 
 void Iplayer_state_interface_C::GetBonusLootRolls(Eloot_roll_source OnlyThisSource, int32* NumLootRolls, int32* LootEntryIndex_IfFound_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "GetBonusLootRolls");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBonusLootRolls", FnName));
 
 	Params::player_state_interface_C_GetBonusLootRolls Parms{};
 
@@ -220,14 +202,12 @@ void Iplayer_state_interface_C::GetBonusLootRolls(Eloot_roll_source OnlyThisSour
 // Function player_state_interface.player_state_interface_C.GetBonusRollInfo
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct Flootroll_info>*          LootRollInfo                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Flootroll_info>*          LootRollInfo                                           (Parm, OutParm, ZeroConstructor)
 
 void Iplayer_state_interface_C::GetBonusRollInfo(TArray<struct Flootroll_info>* LootRollInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "GetBonusRollInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetBonusRollInfo", FnName));
 
 	Params::player_state_interface_C_GetBonusRollInfo Parms{};
 
@@ -245,10 +225,8 @@ void Iplayer_state_interface_C::GetBonusRollInfo(TArray<struct Flootroll_info>* 
 
 void Iplayer_state_interface_C::AuthModifyInjuryCount(int32 Delta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "AuthModifyInjuryCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AuthModifyInjuryCount", FnName));
 
 	Params::player_state_interface_C_AuthModifyInjuryCount Parms{};
 
@@ -265,10 +243,8 @@ void Iplayer_state_interface_C::AuthModifyInjuryCount(int32 Delta)
 
 void Iplayer_state_interface_C::GetInjuryCount(int32* PlayerInjuryCount) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_state_interface_C", "GetInjuryCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetInjuryCount", FnName));
 
 	Params::player_state_interface_C_GetInjuryCount Parms{};
 

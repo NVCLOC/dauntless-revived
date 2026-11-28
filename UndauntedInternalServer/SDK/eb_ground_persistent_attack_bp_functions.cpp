@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aeb_ground_persistent_attack_bp_C::ExecuteUbergraph_eb_ground_persistent_attack_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_attack_bp_C", "ExecuteUbergraph_eb_ground_persistent_attack_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "eb_ground_persistent_attack_bp_C", "ExecuteUbergraph_eb_ground_persistent_attack_bp", FuncInfo);
 
 	Params::eb_ground_persistent_attack_bp_C_ExecuteUbergraph_eb_ground_persistent_attack_bp Parms{};
 
@@ -41,10 +39,8 @@ void Aeb_ground_persistent_attack_bp_C::ExecuteUbergraph_eb_ground_persistent_at
 
 void Aeb_ground_persistent_attack_bp_C::RemoveVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_attack_bp_C", "RemoveVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Aeb_ground_persistent_attack_bp_C::RemoveVFX()
 
 void Aeb_ground_persistent_attack_bp_C::ActivateVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_attack_bp_C", "ActivateVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Aeb_ground_persistent_attack_bp_C::ActivateVFX()
 
 void Aeb_ground_persistent_attack_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_attack_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Aeb_ground_persistent_attack_bp_C::ReceiveBeginPlay()
 
 void Aeb_ground_persistent_attack_bp_C::ReceiveDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_attack_bp_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Aeb_ground_persistent_attack_bp_C::ReceiveDestroyed()
 
 void Aeb_ground_persistent_attack_bp_C::DestroyMesh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_attack_bp_C", "DestroyMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyMesh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Aeb_ground_persistent_attack_bp_C::DestroyMesh()
 
 void Aeb_ground_persistent_attack_bp_C::DealDamage()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_attack_bp_C", "DealDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DealDamage", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +111,8 @@ void Aeb_ground_persistent_attack_bp_C::DealDamage()
 
 void Aeb_ground_persistent_attack_bp_C::SetAudioLocal()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_attack_bp_C", "SetAudioLocal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAudioLocal", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +123,8 @@ void Aeb_ground_persistent_attack_bp_C::SetAudioLocal()
 
 void Aeb_ground_persistent_attack_bp_C::AudioStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_attack_bp_C", "AudioStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AudioStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -155,10 +137,8 @@ void Aeb_ground_persistent_attack_bp_C::AudioStart()
 
 void Aeb_ground_persistent_attack_bp_C::AudioBurst(class AActor* Actor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eb_ground_persistent_attack_bp_C", "AudioBurst");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AudioBurst", FnName));
 
 	Params::eb_ground_persistent_attack_bp_C_AudioBurst Parms{};
 

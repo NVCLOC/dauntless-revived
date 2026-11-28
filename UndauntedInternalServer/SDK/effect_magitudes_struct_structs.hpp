@@ -21,7 +21,7 @@ struct Feffect_magitudes_struct final
 {
 public:
 	class UClass*                                 Effect_2_B4400E9340C09F3822279D8194947967;         // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fname_float_struct>             Magnitudes_6_93CD348F4DB63CD3C60A90B7555B6EFB;     // 0x0008(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fname_float_struct>             Magnitudes_6_93CD348F4DB63CD3C60A90B7555B6EFB;     // 0x0008(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Feffect_magitudes_struct;
 

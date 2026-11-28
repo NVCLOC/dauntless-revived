@@ -17,14 +17,14 @@ SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function event_heal_ab.event_heal_ab_C.ExecuteUbergraph_event_heal_ab
-// 0x0100 (0x0100 - 0x0000)
+// 0x00F8 (0x00F8 - 0x0000)
 struct event_heal_ab_C_ExecuteUbergraph_event_heal_ab final
 {
 public:
 	int32                                         EntryPoint;                                        // 0x0000(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4[0x4];                                        // 0x0004(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FGameplayEventData                     K2Node_Event_EventData;                            // 0x0008(0x00B0)(ConstParm)
-	struct FGameplayAbilityActorInfo              CallFunc_GetActorInfo_ReturnValue;                 // 0x00B8(0x0048)(ContainsInstancedReference)
+	struct FGameplayAbilityActorInfo              CallFunc_GetActorInfo_ReturnValue;                 // 0x00B8(0x0040)(ContainsInstancedReference)
 };
 DUMPER7_ASSERTS_event_heal_ab_C_ExecuteUbergraph_event_heal_ab;
 

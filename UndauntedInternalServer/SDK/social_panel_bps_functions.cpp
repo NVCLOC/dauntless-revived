@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Usocial_panel_bps_C::ExecuteUbergraph_social_panel_bps(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_bps_C", "ExecuteUbergraph_social_panel_bps");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "social_panel_bps_C", "ExecuteUbergraph_social_panel_bps", FuncInfo);
 
 	Params::social_panel_bps_C_ExecuteUbergraph_social_panel_bps Parms{};
 
@@ -43,10 +41,8 @@ void Usocial_panel_bps_C::ExecuteUbergraph_social_panel_bps(int32 EntryPoint)
 
 void Usocial_panel_bps_C::BndEvt__SocialTabsWidget_K2Node_ComponentBoundEvent_0_OnTabSelected__DelegateSignature(const int32 TabIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_bps_C", "BndEvt__SocialTabsWidget_K2Node_ComponentBoundEvent_0_OnTabSelected__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__SocialTabsWidget_K2Node_ComponentBoundEvent_0_OnTabSelected__DelegateSignature", FnName));
 
 	Params::social_panel_bps_C_BndEvt__SocialTabsWidget_K2Node_ComponentBoundEvent_0_OnTabSelected__DelegateSignature Parms{};
 
@@ -61,10 +57,8 @@ void Usocial_panel_bps_C::BndEvt__SocialTabsWidget_K2Node_ComponentBoundEvent_0_
 
 void Usocial_panel_bps_C::OnTryChatInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_bps_C", "OnTryChatInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTryChatInput", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Usocial_panel_bps_C::OnTryChatInput()
 
 void Usocial_panel_bps_C::OnSelfMuteButtonClickedEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_bps_C", "OnSelfMuteButtonClickedEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSelfMuteButtonClickedEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Usocial_panel_bps_C::OnSelfMuteButtonClickedEvent()
 
 void Usocial_panel_bps_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_bps_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Usocial_panel_bps_C::OnScreenHideBeginEvent()
 
 void Usocial_panel_bps_C::OnSocialPanelClosedEvent(Eui_character_screen_mode Previous_Screen)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_bps_C", "OnSocialPanelClosedEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSocialPanelClosedEvent", FnName));
 
 	Params::social_panel_bps_C_OnSocialPanelClosedEvent Parms{};
 
@@ -123,10 +111,8 @@ void Usocial_panel_bps_C::OnSocialPanelClosedEvent(Eui_character_screen_mode Pre
 
 void Usocial_panel_bps_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_bps_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UMoveList_BasicItem_bpw_C::ExecuteUbergraph_MoveList_BasicItem_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_BasicItem_bpw_C", "ExecuteUbergraph_MoveList_BasicItem_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "MoveList_BasicItem_bpw_C", "ExecuteUbergraph_MoveList_BasicItem_bpw", FuncInfo);
 
 	Params::MoveList_BasicItem_bpw_C_ExecuteUbergraph_MoveList_BasicItem_bpw Parms{};
 
@@ -36,15 +34,13 @@ void UMoveList_BasicItem_bpw_C::ExecuteUbergraph_MoveList_BasicItem_bpw(int32 En
 }
 
 
-// Function MoveList_BasicItem_bpw.MoveList_BasicItem_bpw_C.BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
+// Function MoveList_BasicItem_bpw.MoveList_BasicItem_bpw_C.BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature
 // (BlueprintEvent)
 
-void UMoveList_BasicItem_bpw_C::BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
+void UMoveList_BasicItem_bpw_C::BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_BasicItem_bpw_C", "BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,24 +51,20 @@ void UMoveList_BasicItem_bpw_C::BndEvt__ElementButtonComponent_K2Node_ComponentB
 
 void UMoveList_BasicItem_bpw_C::BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_BasicItem_bpw_C", "BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function MoveList_BasicItem_bpw.MoveList_BasicItem_bpw_C.BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature
+// Function MoveList_BasicItem_bpw.MoveList_BasicItem_bpw_C.BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void UMoveList_BasicItem_bpw_C::BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature()
+void UMoveList_BasicItem_bpw_C::BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("MoveList_BasicItem_bpw_C", "BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_1_OnButtonPressedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ElementButtonComponent_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

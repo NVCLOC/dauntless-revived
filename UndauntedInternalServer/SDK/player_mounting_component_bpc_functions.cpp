@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_mounting_component_bpc_C::ExecuteUbergraph_player_mounting_component_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ExecuteUbergraph_player_mounting_component_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_mounting_component_bpc_C", "ExecuteUbergraph_player_mounting_component_bpc", FuncInfo);
 
 	Params::player_mounting_component_bpc_C_ExecuteUbergraph_player_mounting_component_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uplayer_mounting_component_bpc_C::ExecuteUbergraph_player_mounting_componen
 
 void Uplayer_mounting_component_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::player_mounting_component_bpc_C_ReceiveTick Parms{};
 
@@ -61,10 +57,8 @@ void Uplayer_mounting_component_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uplayer_mounting_component_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uplayer_mounting_component_bpc_C::ReceiveBeginPlay()
 
 void Uplayer_mounting_component_bpc_C::ReceivedOnEnterLaunchedState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ReceivedOnEnterLaunchedState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedOnEnterLaunchedState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uplayer_mounting_component_bpc_C::ReceivedOnEnterLaunchedState()
 
 void Uplayer_mounting_component_bpc_C::ReceivedOnExitNoneState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ReceivedOnExitNoneState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedOnExitNoneState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uplayer_mounting_component_bpc_C::ReceivedOnExitNoneState()
 
 void Uplayer_mounting_component_bpc_C::ReceivedOnEnterNoneState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ReceivedOnEnterNoneState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedOnEnterNoneState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Uplayer_mounting_component_bpc_C::ReceivedOnEnterNoneState()
 
 void Uplayer_mounting_component_bpc_C::ReceivedOnExitMountedState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ReceivedOnExitMountedState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedOnExitMountedState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +117,8 @@ void Uplayer_mounting_component_bpc_C::ReceivedOnExitMountedState()
 
 void Uplayer_mounting_component_bpc_C::ReceivedOnEnterMountedState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ReceivedOnEnterMountedState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedOnEnterMountedState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +129,8 @@ void Uplayer_mounting_component_bpc_C::ReceivedOnEnterMountedState()
 
 void Uplayer_mounting_component_bpc_C::ReceivedOnExitAimingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ReceivedOnExitAimingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedOnExitAimingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,10 +141,8 @@ void Uplayer_mounting_component_bpc_C::ReceivedOnExitAimingState()
 
 void Uplayer_mounting_component_bpc_C::ReceivedOnEnterAimingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ReceivedOnEnterAimingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedOnEnterAimingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -177,10 +157,8 @@ void Uplayer_mounting_component_bpc_C::ReceivedOnEnterAimingState()
 
 void Uplayer_mounting_component_bpc_C::OnAimedInputAction(class FName InputAction, const struct FKeyEvent& KeyEvent, EInputEvent InputEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "OnAimedInputAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAimedInputAction", FnName));
 
 	Params::player_mounting_component_bpc_C_OnAimedInputAction Parms{};
 
@@ -197,10 +175,8 @@ void Uplayer_mounting_component_bpc_C::OnAimedInputAction(class FName InputActio
 
 void Uplayer_mounting_component_bpc_C::Internal_BeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "Internal_BeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_BeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -213,10 +189,8 @@ void Uplayer_mounting_component_bpc_C::Internal_BeginPlay()
 
 void Uplayer_mounting_component_bpc_C::Internal_TickComponent(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "Internal_TickComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_TickComponent", FnName));
 
 	Params::player_mounting_component_bpc_C_Internal_TickComponent Parms{};
 
@@ -231,10 +205,8 @@ void Uplayer_mounting_component_bpc_C::Internal_TickComponent(float DeltaTime)
 
 void Uplayer_mounting_component_bpc_C::Internal_TickAimingState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "Internal_TickAimingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_TickAimingState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -245,10 +217,8 @@ void Uplayer_mounting_component_bpc_C::Internal_TickAimingState()
 
 void Uplayer_mounting_component_bpc_C::ClearMountableSocketEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ClearMountableSocketEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearMountableSocketEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -262,10 +232,8 @@ void Uplayer_mounting_component_bpc_C::ClearMountableSocketEffects()
 
 void Uplayer_mounting_component_bpc_C::SetMountableSocketEffect(const struct FArchonMountableTarget& MountableTarget, bool bIsHighlighted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "SetMountableSocketEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMountableSocketEffect", FnName));
 
 	Params::player_mounting_component_bpc_C_SetMountableSocketEffect Parms{};
 
@@ -283,10 +251,8 @@ void Uplayer_mounting_component_bpc_C::SetMountableSocketEffect(const struct FAr
 
 void Uplayer_mounting_component_bpc_C::RemoveMountableSocketEffect(const struct FArchonMountableTarget& MountableTarget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "RemoveMountableSocketEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveMountableSocketEffect", FnName));
 
 	Params::player_mounting_component_bpc_C_RemoveMountableSocketEffect Parms{};
 
@@ -301,10 +267,8 @@ void Uplayer_mounting_component_bpc_C::RemoveMountableSocketEffect(const struct 
 
 void Uplayer_mounting_component_bpc_C::ClearPrimaryLanternEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ClearPrimaryLanternEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearPrimaryLanternEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -317,10 +281,8 @@ void Uplayer_mounting_component_bpc_C::ClearPrimaryLanternEffects()
 
 void Uplayer_mounting_component_bpc_C::SetPrimaryLanternEffect(bool bIsHighlighted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "SetPrimaryLanternEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPrimaryLanternEffect", FnName));
 
 	Params::player_mounting_component_bpc_C_SetPrimaryLanternEffect Parms{};
 
@@ -337,10 +299,8 @@ void Uplayer_mounting_component_bpc_C::SetPrimaryLanternEffect(bool bIsHighlight
 
 void Uplayer_mounting_component_bpc_C::EnableAimingInputHandling(bool bEnable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "EnableAimingInputHandling");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableAimingInputHandling", FnName));
 
 	Params::player_mounting_component_bpc_C_EnableAimingInputHandling Parms{};
 
@@ -355,10 +315,8 @@ void Uplayer_mounting_component_bpc_C::EnableAimingInputHandling(bool bEnable)
 
 void Uplayer_mounting_component_bpc_C::ClearAttachmentBeamEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ClearAttachmentBeamEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearAttachmentBeamEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -371,10 +329,8 @@ void Uplayer_mounting_component_bpc_C::ClearAttachmentBeamEffects()
 
 void Uplayer_mounting_component_bpc_C::SetAttachmentBeamEffect(bool bIsTightened)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "SetAttachmentBeamEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAttachmentBeamEffect", FnName));
 
 	Params::player_mounting_component_bpc_C_SetAttachmentBeamEffect Parms{};
 
@@ -389,10 +345,8 @@ void Uplayer_mounting_component_bpc_C::SetAttachmentBeamEffect(bool bIsTightened
 
 void Uplayer_mounting_component_bpc_C::Internal_TickMountedState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "Internal_TickMountedState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_TickMountedState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -403,10 +357,8 @@ void Uplayer_mounting_component_bpc_C::Internal_TickMountedState()
 
 void Uplayer_mounting_component_bpc_C::ClearAttachmentButtonWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "ClearAttachmentButtonWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearAttachmentButtonWidget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -420,10 +372,8 @@ void Uplayer_mounting_component_bpc_C::ClearAttachmentButtonWidget()
 
 void Uplayer_mounting_component_bpc_C::SetAttachmentButtonWidget(const struct FArchonMountableTarget& Target_0, float VerticalOffset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "SetAttachmentButtonWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAttachmentButtonWidget", FnName));
 
 	Params::player_mounting_component_bpc_C_SetAttachmentButtonWidget Parms{};
 
@@ -439,10 +389,8 @@ void Uplayer_mounting_component_bpc_C::SetAttachmentButtonWidget(const struct FA
 
 void Uplayer_mounting_component_bpc_C::Internal_CacheExternalReferences()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "Internal_CacheExternalReferences");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_CacheExternalReferences", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -453,10 +401,8 @@ void Uplayer_mounting_component_bpc_C::Internal_CacheExternalReferences()
 
 void Uplayer_mounting_component_bpc_C::InitiateMounting()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "InitiateMounting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitiateMounting", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -471,10 +417,8 @@ void Uplayer_mounting_component_bpc_C::InitiateMounting()
 
 void Uplayer_mounting_component_bpc_C::GetReticleData(bool* ValidHit, Ereticle_type* ReticleType, float* AlphaToApply)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "GetReticleData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetReticleData", FnName));
 
 	Params::player_mounting_component_bpc_C_GetReticleData Parms{};
 
@@ -498,10 +442,8 @@ void Uplayer_mounting_component_bpc_C::GetReticleData(bool* ValidHit, Ereticle_t
 
 void Uplayer_mounting_component_bpc_C::IsReticleVisible(bool* IsVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "IsReticleVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsReticleVisible", FnName));
 
 	Params::player_mounting_component_bpc_C_IsReticleVisible Parms{};
 
@@ -519,10 +461,8 @@ void Uplayer_mounting_component_bpc_C::IsReticleVisible(bool* IsVisible)
 
 void Uplayer_mounting_component_bpc_C::HasReticle(bool* HasReticle_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "HasReticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasReticle", FnName));
 
 	Params::player_mounting_component_bpc_C_HasReticle Parms{};
 
@@ -540,10 +480,8 @@ void Uplayer_mounting_component_bpc_C::HasReticle(bool* HasReticle_0)
 
 void Uplayer_mounting_component_bpc_C::HasDesiredCameraSettings(bool* NewParam) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "HasDesiredCameraSettings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasDesiredCameraSettings", FnName));
 
 	Params::player_mounting_component_bpc_C_HasDesiredCameraSettings Parms{};
 
@@ -563,17 +501,15 @@ void Uplayer_mounting_component_bpc_C::HasDesiredCameraSettings(bool* NewParam) 
 // const struct FVector&                   DefaultCameraTargetOffset                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   DefaultCameraLagSpeed                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  CameraDistance                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float*                                  CameraFoV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float*                                  CameraFOV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         CameraOffset                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         CameraTargetOffset                                     (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  CameraLagSpeed                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uplayer_mounting_component_bpc_C::GetDesiredCameraSettings(float DefaultCameraDistance, float DefaultCameraFOV, const struct FVector& DefaultCameraOffset, const struct FVector& DefaultCameraTargetOffset, float DefaultCameraLagSpeed, float* CameraDistance, float* CameraFoV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed) const
+void Uplayer_mounting_component_bpc_C::GetDesiredCameraSettings(float DefaultCameraDistance, float DefaultCameraFOV, const struct FVector& DefaultCameraOffset, const struct FVector& DefaultCameraTargetOffset, float DefaultCameraLagSpeed, float* CameraDistance, float* CameraFOV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_mounting_component_bpc_C", "GetDesiredCameraSettings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDesiredCameraSettings", FnName));
 
 	Params::player_mounting_component_bpc_C_GetDesiredCameraSettings Parms{};
 
@@ -588,8 +524,8 @@ void Uplayer_mounting_component_bpc_C::GetDesiredCameraSettings(float DefaultCam
 	if (CameraDistance != nullptr)
 		*CameraDistance = Parms.CameraDistance;
 
-	if (CameraFoV != nullptr)
-		*CameraFoV = Parms.CameraFoV;
+	if (CameraFOV != nullptr)
+		*CameraFOV = Parms.CameraFOV;
 
 	if (CameraOffset != nullptr)
 		*CameraOffset = std::move(Parms.CameraOffset);

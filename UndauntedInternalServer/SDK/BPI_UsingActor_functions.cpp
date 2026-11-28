@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 void IBPI_UsingActor_C::OnCompleteUse(bool Successful_, class UAnimMontage* InteractionMontage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_UsingActor_C", "OnCompleteUse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OnCompleteUse", FnName));
 
 	Params::BPI_UsingActor_C_OnCompleteUse Parms{};
 
@@ -45,10 +43,8 @@ void IBPI_UsingActor_C::OnCompleteUse(bool Successful_, class UAnimMontage* Inte
 
 void IBPI_UsingActor_C::OnStartUse(class UAnimMontage* Using_Montage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_UsingActor_C", "OnStartUse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OnStartUse", FnName));
 
 	Params::BPI_UsingActor_C_OnStartUse Parms{};
 
@@ -67,10 +63,8 @@ void IBPI_UsingActor_C::OnStartUse(class UAnimMontage* Using_Montage)
 
 void IBPI_UsingActor_C::OnConsumeUseCost(EUsableObjectResourceCostTypes Resource_Type, int32 Resource_Cost, bool* Successful_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_UsingActor_C", "OnConsumeUseCost");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OnConsumeUseCost", FnName));
 
 	Params::BPI_UsingActor_C_OnConsumeUseCost Parms{};
 
@@ -92,10 +86,8 @@ void IBPI_UsingActor_C::OnConsumeUseCost(EUsableObjectResourceCostTypes Resource
 
 void IBPI_UsingActor_C::StartInteracting(class AActor* InteractiveActor, bool* Interacting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_UsingActor_C", "StartInteracting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StartInteracting", FnName));
 
 	Params::BPI_UsingActor_C_StartInteracting Parms{};
 

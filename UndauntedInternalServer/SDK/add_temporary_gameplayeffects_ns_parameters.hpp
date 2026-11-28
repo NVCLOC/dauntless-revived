@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "GameplayAbilities_structs.hpp"
 #include "effect_magitudes_struct_structs.hpp"
+#include "GameplayAbilities_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -27,7 +27,7 @@ public:
 	float                                         TotalDuration;                                     // 0x0010(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          ReturnValue;                                       // 0x0014(0x0001)(Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_15[0x3];                                       // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Feffect_magitudes_struct>       L_Mag;                                             // 0x0018(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Feffect_magitudes_struct>       L_Mag;                                             // 0x0018(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class Uactive_gameplay_effect_list_obj_C*     CallFunc_SpawnObject_ReturnValue;                  // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UAnimInstance*                          CallFunc_GetAnimInstance_ReturnValue;              // 0x0030(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsServer_ReturnValue;                     // 0x0038(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -38,7 +38,7 @@ public:
 	class AActor*                                 CallFunc_GetOwner_ReturnValue;                     // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0058(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_59[0x7];                                       // 0x0059(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FActiveGameplayEffectHandle>    CallFunc_ApplyGameplayEffects_AppliedSpecs;        // 0x0060(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FActiveGameplayEffectHandle>    CallFunc_ApplyGameplayEffects_AppliedSpecs;        // 0x0060(0x0010)(ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_add_temporary_gameplayeffects_ns_C_Received_NotifyBegin;
 

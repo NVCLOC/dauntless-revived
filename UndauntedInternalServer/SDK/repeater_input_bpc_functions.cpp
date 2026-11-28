@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Urepeater_input_bpc_C::ExecuteUbergraph_repeater_input_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("repeater_input_bpc_C", "ExecuteUbergraph_repeater_input_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "repeater_input_bpc_C", "ExecuteUbergraph_repeater_input_bpc", FuncInfo);
 
 	Params::repeater_input_bpc_C_ExecuteUbergraph_repeater_input_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Urepeater_input_bpc_C::ExecuteUbergraph_repeater_input_bpc(int32 EntryPoint
 
 void Urepeater_input_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("repeater_input_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Urepeater_input_bpc_C::ReceiveBeginPlay()
 
 void Urepeater_input_bpc_C::HandlePrimaryShootPress(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("repeater_input_bpc_C", "HandlePrimaryShootPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePrimaryShootPress", FnName));
 
 	Params::repeater_input_bpc_C_HandlePrimaryShootPress Parms{};
 
@@ -79,10 +73,8 @@ void Urepeater_input_bpc_C::HandlePrimaryShootPress(struct FKey& Key)
 
 void Urepeater_input_bpc_C::HandlePrimaryShootRelease(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("repeater_input_bpc_C", "HandlePrimaryShootRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePrimaryShootRelease", FnName));
 
 	Params::repeater_input_bpc_C_HandlePrimaryShootRelease Parms{};
 
@@ -101,10 +93,8 @@ void Urepeater_input_bpc_C::HandlePrimaryShootRelease(struct FKey& Key)
 
 void Urepeater_input_bpc_C::HandleReloadPress(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("repeater_input_bpc_C", "HandleReloadPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleReloadPress", FnName));
 
 	Params::repeater_input_bpc_C_HandleReloadPress Parms{};
 
@@ -123,10 +113,8 @@ void Urepeater_input_bpc_C::HandleReloadPress(struct FKey& Key)
 
 void Urepeater_input_bpc_C::HandleReloadRelease(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("repeater_input_bpc_C", "HandleReloadRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleReloadRelease", FnName));
 
 	Params::repeater_input_bpc_C_HandleReloadRelease Parms{};
 
@@ -145,10 +133,8 @@ void Urepeater_input_bpc_C::HandleReloadRelease(struct FKey& Key)
 
 void Urepeater_input_bpc_C::HandleSprintPress(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("repeater_input_bpc_C", "HandleSprintPress");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleSprintPress", FnName));
 
 	Params::repeater_input_bpc_C_HandleSprintPress Parms{};
 
@@ -167,10 +153,8 @@ void Urepeater_input_bpc_C::HandleSprintPress(struct FKey& Key)
 
 void Urepeater_input_bpc_C::HandleSprintRelease(struct FKey& Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("repeater_input_bpc_C", "HandleSprintRelease");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleSprintRelease", FnName));
 
 	Params::repeater_input_bpc_C_HandleSprintRelease Parms{};
 

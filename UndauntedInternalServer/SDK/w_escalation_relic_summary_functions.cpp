@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_escalation_relic_summary_C::ExecuteUbergraph_w_escalation_relic_summary(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_summary_C", "ExecuteUbergraph_w_escalation_relic_summary");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_escalation_relic_summary_C", "ExecuteUbergraph_w_escalation_relic_summary", FuncInfo);
 
 	Params::w_escalation_relic_summary_C_ExecuteUbergraph_w_escalation_relic_summary Parms{};
 
@@ -43,10 +41,8 @@ void Uw_escalation_relic_summary_C::ExecuteUbergraph_w_escalation_relic_summary(
 
 void Uw_escalation_relic_summary_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_summary_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_escalation_relic_summary_C_PreConstruct Parms{};
 

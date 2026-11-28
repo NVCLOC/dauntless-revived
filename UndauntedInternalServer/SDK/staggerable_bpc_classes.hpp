@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
-#include "stagger_armor_data_structs.hpp"
+#include "final_stagger_stage_strategy_structs.hpp"
+#include "stagger_stage_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "CoreUObject_structs.hpp"
-#include "stagger_stage_structs.hpp"
-#include "final_stagger_stage_strategy_structs.hpp"
 #include "stagger_telemetry_data_structs.hpp"
+#include "CoreUObject_structs.hpp"
+#include "stagger_armor_data_structs.hpp"
 #include "stagger_type_structs.hpp"
 
 
@@ -28,7 +28,7 @@ class Ustaggerable_bpc_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<struct Fstagger_stage>                 StaggerData;                                       // 0x00B8(0x0010)(Edit, BlueprintVisible, Net, HasGetValueTypeHash)
+	TArray<struct Fstagger_stage>                 StaggerData;                                       // 0x00B8(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor)
 	float                                         PerPlayerScaling;                                  // 0x00C8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CurrentStaggerHealth;                              // 0x00CC(0x0004)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CurrentStaggerStage;                               // 0x00D0(0x0004)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -39,13 +39,13 @@ public:
 	float                                         CurrentStaggerMaxHealth;                           // 0x00D8(0x0004)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          Debug1HitStagger;                                  // 0x00DC(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_DD[0x3];                                       // 0x00DD(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct Fstagger_telemetry_data>        StaggerTelemetryData;                              // 0x00E0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fstagger_telemetry_data>        StaggerTelemetryData;                              // 0x00E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	float                                         StaggerArmorDuration;                              // 0x00F0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CloseToStaggerEffectsActive;                       // 0x00F4(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, RepNotify, NoDestructor)
 	uint8                                         Pad_F5[0x3];                                       // 0x00F5(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class UParticleSystemComponent*               AlmostStaggeredVFX;                                // 0x00F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fstagger_stage>                 BaseStaggerData;                                   // 0x0100(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct Fstagger_armor_data>            StaggerArmorStack;                                 // 0x0110(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fstagger_stage>                 BaseStaggerData;                                   // 0x0100(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct Fstagger_armor_data>            StaggerArmorStack;                                 // 0x0110(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	int32                                         L_armorIndex;                                      // 0x0120(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         ArmorScalingFactor;                                // 0x0124(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TotalArmorValueForUI;                              // 0x0128(0x0004)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

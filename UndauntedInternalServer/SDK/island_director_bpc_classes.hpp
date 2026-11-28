@@ -10,32 +10,28 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass island_director_bpc.island_director_bpc_C
-// 0x0030 (0x02C8 - 0x0298)
+// 0x0018 (0x0258 - 0x0240)
 class Uisland_director_bpc_C final : public UIslandDirectorComponent
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0298(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FTimerHandle                           DebugPrintTimer;                                   // 0x02A0(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
-	int32                                         L_NumObjectives;                                   // 0x02A8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FGameContentProgressData               L_ProgressData;                                    // 0x02AC(0x000C)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor)
-	int32                                         NewVar_0;                                          // 0x02B8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FGameContentProgressData               L_Progress_Data;                                   // 0x02BC(0x000C)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0240(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FTimerHandle                           DebugPrintTimer;                                   // 0x0248(0x0008)(Edit, BlueprintVisible, DisableEditOnInstance, NoDestructor, HasGetValueTypeHash)
+	int32                                         L_NumObjectives;                                   // 0x0250(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void ExecuteUbergraph_island_director_bpc(int32 EntryPoint);
-	void OnPublicEventStageFinished(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag, class FName RootContentName);
-	void OnPublicEventStageProgressed(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag, class FName RootContentName);
-	void OnPublicEventStageStarted(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag, int32 Objectives_Count, class FName RootContentName);
-	void OnPublicEventFinished(class FName Public_Event_Name, class FName RootContentName);
-	void OnPublicEventStarted(class FName Public_Event_Name, class FName RootContentName);
+	void OnPublicEventStageFinished(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag);
+	void OnPublicEventStageProgressed(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag);
+	void OnPublicEventStageStarted(class FName Public_Event_Name, const struct FGameplayTag& Stage_Tag, int32 Objectives_Count);
+	void OnPublicEventFinished(class FName Public_Event_Name);
+	void OnPublicEventStarted(class FName Public_Event_Name);
 	void OnGameContentFinished_Event(class UPhxBaseGameContent* GameContent);
 	void OnGameContentStarted_Event(class UPhxBaseGameContent* GameContent);
 	void ReceiveBeginPlay();

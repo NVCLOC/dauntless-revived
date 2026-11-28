@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ICinematicPlayerInterface_C::SetClientCinematicState(ECinematicPlayerState CinematicState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("CinematicPlayerInterface_C", "SetClientCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetClientCinematicState", FnName));
 
 	Params::CinematicPlayerInterface_C_SetClientCinematicState Parms{};
 
@@ -41,10 +39,8 @@ void ICinematicPlayerInterface_C::SetClientCinematicState(ECinematicPlayerState 
 
 void ICinematicPlayerInterface_C::SetCinematicMaterials()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("CinematicPlayerInterface_C", "SetCinematicMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCinematicMaterials", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }

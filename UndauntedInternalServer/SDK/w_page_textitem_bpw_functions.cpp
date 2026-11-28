@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_page_textitem_bpw_C::ExecuteUbergraph_w_page_textitem_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_page_textitem_bpw_C", "ExecuteUbergraph_w_page_textitem_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_page_textitem_bpw_C", "ExecuteUbergraph_w_page_textitem_bpw", FuncInfo);
 
 	Params::w_page_textitem_bpw_C_ExecuteUbergraph_w_page_textitem_bpw Parms{};
 
@@ -36,71 +34,13 @@ void Uw_page_textitem_bpw_C::ExecuteUbergraph_w_page_textitem_bpw(int32 EntryPoi
 }
 
 
-// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonClickedEvent__DelegateSignature
+// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonClickedEvent__DelegateSignature()
+void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_page_textitem_bpw_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonClickedEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_page_textitem_bpw_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_page_textitem_bpw_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonSelectEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonSelectEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_page_textitem_bpw_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonSelectEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonSelectEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonSelectEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_page_textitem_bpw_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonSelectEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,24 +51,68 @@ void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnB
 
 void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_page_textitem_bpw_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
+// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonSelectEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
+void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonSelectEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonSelectEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_page_textitem_bpw_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonSelectEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonSelectEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_3_OnButtonSelectEvent__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_page_textitem_bpw.w_page_textitem_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonClickedEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonClickedEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_6_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +123,8 @@ void Uw_page_textitem_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnB
 
 void Uw_page_textitem_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_page_textitem_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

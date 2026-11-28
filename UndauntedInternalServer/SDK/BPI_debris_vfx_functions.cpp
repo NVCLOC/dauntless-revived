@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void IBPI_debris_vfx_C::UpdateDebrisState(const struct FVector& Location, const struct FRotator& Rotation, class UObject* Data)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_debris_vfx_C", "UpdateDebrisState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateDebrisState", FnName));
 
 	Params::BPI_debris_vfx_C_UpdateDebrisState Parms{};
 
@@ -48,10 +46,8 @@ void IBPI_debris_vfx_C::UpdateDebrisState(const struct FVector& Location, const 
 
 void IBPI_debris_vfx_C::AddDebrisState(const class UAnimNotifyState* CallerEvent, const struct Fvfx_state_id_struct& StateId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_debris_vfx_C", "AddDebrisState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddDebrisState", FnName));
 
 	Params::BPI_debris_vfx_C_AddDebrisState Parms{};
 
@@ -70,10 +66,8 @@ void IBPI_debris_vfx_C::AddDebrisState(const class UAnimNotifyState* CallerEvent
 
 void IBPI_debris_vfx_C::DestroyDebrisState(class UObject* Data, float LifeTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_debris_vfx_C", "DestroyDebrisState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DestroyDebrisState", FnName));
 
 	Params::BPI_debris_vfx_C_DestroyDebrisState Parms{};
 

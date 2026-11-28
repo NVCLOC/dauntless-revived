@@ -33,8 +33,8 @@ public:
 	void ExecuteUbergraph_vfx_banner_plant_s06b_academy_02_bp(int32 EntryPoint);
 	void ReceiveTick(float DeltaSeconds);
 	void ReceiveBeginPlay();
-	void Timeline_0__UpdateFunc();
 	void Timeline_0__FinishedFunc();
+	void Timeline_0__UpdateFunc();
 
 public:
 	static class UClass* StaticClass()

@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function arena_gamestate_bpc.arena_gamestate_bpc_C.ExecuteUbergraph_arena_gamestate_bpc
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uarena_gamestate_bpc_C::ExecuteUbergraph_arena_gamestate_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_gamestate_bpc_C", "ExecuteUbergraph_arena_gamestate_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "arena_gamestate_bpc_C", "ExecuteUbergraph_arena_gamestate_bpc", FuncInfo);
 
 	Params::arena_gamestate_bpc_C_ExecuteUbergraph_arena_gamestate_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uarena_gamestate_bpc_C::ExecuteUbergraph_arena_gamestate_bpc(int32 EntryPoi
 
 void Uarena_gamestate_bpc_C::ReduceTimeForPartBreak_PartCompare(class Umonsterpart_bpc_C* PartChanged)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_gamestate_bpc_C", "ReduceTimeForPartBreak_PartCompare");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReduceTimeForPartBreak_PartCompare", FnName));
 
 	Params::arena_gamestate_bpc_C_ReduceTimeForPartBreak_PartCompare Parms{};
 
@@ -63,10 +59,8 @@ void Uarena_gamestate_bpc_C::ReduceTimeForPartBreak_PartCompare(class Umonsterpa
 
 void Uarena_gamestate_bpc_C::ReduceTimeForPartBreak(class AActor* Behemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_gamestate_bpc_C", "ReduceTimeForPartBreak");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReduceTimeForPartBreak", FnName));
 
 	Params::arena_gamestate_bpc_C_ReduceTimeForPartBreak Parms{};
 
@@ -81,10 +75,8 @@ void Uarena_gamestate_bpc_C::ReduceTimeForPartBreak(class AActor* Behemoth)
 
 void Uarena_gamestate_bpc_C::SetupTimerAndBreakNotifies()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_gamestate_bpc_C", "SetupTimerAndBreakNotifies");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupTimerAndBreakNotifies", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -98,10 +90,8 @@ void Uarena_gamestate_bpc_C::SetupTimerAndBreakNotifies()
 
 void Uarena_gamestate_bpc_C::DebugToClient(const class FString& Message, float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_gamestate_bpc_C", "DebugToClient");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugToClient", FnName));
 
 	Params::arena_gamestate_bpc_C_DebugToClient Parms{};
 
@@ -119,10 +109,8 @@ void Uarena_gamestate_bpc_C::DebugToClient(const class FString& Message, float D
 
 void Uarena_gamestate_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_gamestate_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::arena_gamestate_bpc_C_ReceiveTick Parms{};
 
@@ -137,10 +125,8 @@ void Uarena_gamestate_bpc_C::ReceiveTick(float DeltaSeconds)
 
 void Uarena_gamestate_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("arena_gamestate_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

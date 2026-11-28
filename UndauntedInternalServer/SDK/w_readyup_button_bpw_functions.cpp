@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_readyup_button_bpw_C::ExecuteUbergraph_w_readyup_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "ExecuteUbergraph_w_readyup_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_readyup_button_bpw_C", "ExecuteUbergraph_w_readyup_button_bpw", FuncInfo);
 
 	Params::w_readyup_button_bpw_C_ExecuteUbergraph_w_readyup_button_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_readyup_button_bpw_C::ExecuteUbergraph_w_readyup_button_bpw(int32 EntryP
 
 void Uw_readyup_button_bpw_C::BndEvt__Clicker_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "BndEvt__Clicker_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Clicker_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_readyup_button_bpw_C::BndEvt__Clicker_K2Node_ComponentBoundEvent_0_OnBut
 
 void Uw_readyup_button_bpw_C::BndEvt__Clicker_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "BndEvt__Clicker_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Clicker_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_readyup_button_bpw_C::BndEvt__Clicker_K2Node_ComponentBoundEvent_2_OnBut
 
 void Uw_readyup_button_bpw_C::Refresh_Material()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "Refresh Material");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Material", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_readyup_button_bpw_C::Refresh_Material()
 
 void Uw_readyup_button_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -100,10 +90,8 @@ void Uw_readyup_button_bpw_C::Construct()
 
 void Uw_readyup_button_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_readyup_button_bpw_C_Tick Parms{};
 
@@ -119,10 +107,8 @@ void Uw_readyup_button_bpw_C::Tick(const struct FGeometry& MyGeometry, float InD
 
 void Uw_readyup_button_bpw_C::ReadyUpStateChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "ReadyUpStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReadyUpStateChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -133,10 +119,8 @@ void Uw_readyup_button_bpw_C::ReadyUpStateChanged()
 
 void Uw_readyup_button_bpw_C::GameKey_Pressed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "GameKey Pressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameKey Pressed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -147,10 +131,8 @@ void Uw_readyup_button_bpw_C::GameKey_Pressed()
 
 void Uw_readyup_button_bpw_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -161,10 +143,8 @@ void Uw_readyup_button_bpw_C::Refresh()
 
 void Uw_readyup_button_bpw_C::OnSynchronizeProperties()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "OnSynchronizeProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSynchronizeProperties", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -177,10 +157,8 @@ void Uw_readyup_button_bpw_C::OnSynchronizeProperties()
 
 void Uw_readyup_button_bpw_C::Input_Swap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_readyup_button_bpw_C_Input_Swap Parms{};
 
@@ -195,10 +173,8 @@ void Uw_readyup_button_bpw_C::Input_Swap(bool Using_Gamepad)
 
 void Uw_readyup_button_bpw_C::Hide_Hover()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "Hide Hover");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Hover", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -209,10 +185,8 @@ void Uw_readyup_button_bpw_C::Hide_Hover()
 
 void Uw_readyup_button_bpw_C::Show_Hover()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "Show Hover");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Hover", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -227,10 +201,8 @@ void Uw_readyup_button_bpw_C::Show_Hover()
 
 struct FEventReply Uw_readyup_button_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_readyup_button_bpw_C_OnFocusReceived Parms{};
 
@@ -250,10 +222,8 @@ struct FEventReply Uw_readyup_button_bpw_C::OnFocusReceived(const struct FGeomet
 
 ESlateVisibility Uw_readyup_button_bpw_C::ButtonVisibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "ButtonVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ButtonVisibility", FnName));
 
 	Params::w_readyup_button_bpw_C_ButtonVisibility Parms{};
 
@@ -270,10 +240,8 @@ ESlateVisibility Uw_readyup_button_bpw_C::ButtonVisibility()
 
 ESlateVisibility Uw_readyup_button_bpw_C::GamepadVisibilty()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "GamepadVisibilty");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GamepadVisibilty", FnName));
 
 	Params::w_readyup_button_bpw_C_GamepadVisibilty Parms{};
 
@@ -290,10 +258,8 @@ ESlateVisibility Uw_readyup_button_bpw_C::GamepadVisibilty()
 
 struct FLinearColor Uw_readyup_button_bpw_C::GamepadSetAlpha()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "GamepadSetAlpha");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GamepadSetAlpha", FnName));
 
 	Params::w_readyup_button_bpw_C_GamepadSetAlpha Parms{};
 
@@ -312,10 +278,8 @@ struct FLinearColor Uw_readyup_button_bpw_C::GamepadSetAlpha()
 
 struct FEventReply Uw_readyup_button_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_readyup_button_bpw_C_OnKeyDown Parms{};
 
@@ -335,10 +299,8 @@ struct FEventReply Uw_readyup_button_bpw_C::OnKeyDown(const struct FGeometry& My
 
 void Uw_readyup_button_bpw_C::SetReadyupState(ELobbyReadyState NewReadyState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_readyup_button_bpw_C", "SetReadyupState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetReadyupState", FnName));
 
 	Params::w_readyup_button_bpw_C_SetReadyupState Parms{};
 

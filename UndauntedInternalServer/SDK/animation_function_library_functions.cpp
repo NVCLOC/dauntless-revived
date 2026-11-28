@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Uanimation_function_library_C::GetSpeedAlongDesiredDirectionVector(class APawn* Target, class UObject* __WorldContext, float* Speed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("animation_function_library_C", "GetSpeedAlongDesiredDirectionVector");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "animation_function_library_C", "GetSpeedAlongDesiredDirectionVector", FuncInfo);
 
 	Params::animation_function_library_C_GetSpeedAlongDesiredDirectionVector Parms{};
 
@@ -46,17 +44,15 @@ void Uanimation_function_library_C::GetSpeedAlongDesiredDirectionVector(class AP
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonCharacter*                 ArchonCharacter                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TMap<class UAnimMontage*, class UAnimMontage*>&MontageOverrides                                       (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<class UAnimMontage*, class UAnimMontage*>&MontageOverrides                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // class UObject*                          OverrideSource                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FGuid*                           OverrideID                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uanimation_function_library_C::AddMontageOverrides(class AArchonCharacter* ArchonCharacter, const TMap<class UAnimMontage*, class UAnimMontage*>& MontageOverrides, class UObject* OverrideSource, class UObject* __WorldContext, struct FGuid* OverrideID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("animation_function_library_C", "AddMontageOverrides");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "animation_function_library_C", "AddMontageOverrides", FuncInfo);
 
 	Params::animation_function_library_C_AddMontageOverrides Parms{};
 
@@ -82,10 +78,8 @@ void Uanimation_function_library_C::AddMontageOverrides(class AArchonCharacter* 
 
 void Uanimation_function_library_C::RemoveMontageOverrides(class AArchonCharacter* ArchonCharacter, const struct FGuid& OverrideID, class UObject* OverrideSource, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("animation_function_library_C", "RemoveMontageOverrides");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "animation_function_library_C", "RemoveMontageOverrides", FuncInfo);
 
 	Params::animation_function_library_C_RemoveMontageOverrides Parms{};
 
@@ -109,10 +103,8 @@ void Uanimation_function_library_C::RemoveMontageOverrides(class AArchonCharacte
 
 void Uanimation_function_library_C::AddAnimStateOverrides(class AArchonWeapon*& Weapon, class UAnimStateSet* AnimStateSet, class UObject* OverrideSource, class UObject* __WorldContext, struct FGuid* OverrideID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("animation_function_library_C", "AddAnimStateOverrides");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "animation_function_library_C", "AddAnimStateOverrides", FuncInfo);
 
 	Params::animation_function_library_C_AddAnimStateOverrides Parms{};
 
@@ -140,10 +132,8 @@ void Uanimation_function_library_C::AddAnimStateOverrides(class AArchonWeapon*& 
 
 void Uanimation_function_library_C::RemoveAnimStateOverrides(class AArchonWeapon* Weapon, const struct FGuid& OverrideID, class UObject* OverrideSource, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("animation_function_library_C", "RemoveAnimStateOverrides");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "animation_function_library_C", "RemoveAnimStateOverrides", FuncInfo);
 
 	Params::animation_function_library_C_RemoveAnimStateOverrides Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uairship_countdown_bpw_C::ExecuteUbergraph_airship_countdown_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_countdown_bpw_C", "ExecuteUbergraph_airship_countdown_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "airship_countdown_bpw_C", "ExecuteUbergraph_airship_countdown_bpw", FuncInfo);
 
 	Params::airship_countdown_bpw_C_ExecuteUbergraph_airship_countdown_bpw Parms{};
 
@@ -36,29 +34,25 @@ void Uairship_countdown_bpw_C::ExecuteUbergraph_airship_countdown_bpw(int32 Entr
 }
 
 
-// Function airship_countdown_bpw.airship_countdown_bpw_C.FadeOut
-// (Event, Public, BlueprintEvent)
-
-void Uairship_countdown_bpw_C::FadeOut()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_countdown_bpw_C", "FadeOut");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function airship_countdown_bpw.airship_countdown_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uairship_countdown_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("airship_countdown_bpw_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function airship_countdown_bpw.airship_countdown_bpw_C.FadeOut
+// (Event, Public, BlueprintEvent)
+
+void Uairship_countdown_bpw_C::FadeOut()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FadeOut", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

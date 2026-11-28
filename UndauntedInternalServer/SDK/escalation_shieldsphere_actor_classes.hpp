@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "base_gameobject_bp_classes.hpp"
 #include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
-#include "base_gameobject_bp_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -37,11 +37,11 @@ public:
 public:
 	void ExecuteUbergraph_escalation_shieldsphere_actor(int32 EntryPoint);
 	void ReceivePointDamage(float Damage, const class UDamageType* DamageType, const struct FVector& HitLocation, const struct FVector& HitNormal, class UPrimitiveComponent* HitComponent, class FName BoneName, const struct FVector& ShotFromDirection, class AController* InstigatedBy, class AActor* DamageCauser, const struct FHitResult& HitInfo);
-	void PositionAndFireVFX(class AActor* Target, class AActor* Instagator);
 	void DestroyedByPlayer();
+	void DestroyVFXMulti();
+	void PositionAndFireVFX(class AActor* Target, class AActor* Instagator);
 	void ReceiveBeginPlay();
 	void Timeout();
-	void DestroyVFXMulti();
 
 public:
 	static class UClass* StaticClass()

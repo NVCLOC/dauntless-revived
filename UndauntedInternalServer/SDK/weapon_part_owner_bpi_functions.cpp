@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Iweapon_part_owner_bpi_C::MeshLoadedCallback(EWeaponPartType part, class USkeletalMesh* Mesh, EWeaponRole WeaponRole)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_part_owner_bpi_C", "MeshLoadedCallback");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"MeshLoadedCallback", FnName));
 
 	Params::weapon_part_owner_bpi_C_MeshLoadedCallback Parms{};
 
@@ -43,15 +41,13 @@ void Iweapon_part_owner_bpi_C::MeshLoadedCallback(EWeaponPartType part, class US
 // Function weapon_part_owner_bpi.weapon_part_owner_bpi_C.TriggerWeaponPartFX
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fweapon_part_emitter_struct>&Fx                                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fweapon_part_emitter_struct>&Fx                                                     (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    Replicate                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Iweapon_part_owner_bpi_C::TriggerWeaponPartFX(const TArray<struct Fweapon_part_emitter_struct>& Fx, bool Replicate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_part_owner_bpi_C", "TriggerWeaponPartFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TriggerWeaponPartFX", FnName));
 
 	Params::weapon_part_owner_bpi_C_TriggerWeaponPartFX Parms{};
 
@@ -65,15 +61,13 @@ void Iweapon_part_owner_bpi_C::TriggerWeaponPartFX(const TArray<struct Fweapon_p
 // Function weapon_part_owner_bpi.weapon_part_owner_bpi_C.TriggerWeaponPartAudioStart
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fweapon_part_audio_struct>&Audio                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fweapon_part_audio_struct>&Audio                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    Replicate                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Iweapon_part_owner_bpi_C::TriggerWeaponPartAudioStart(const TArray<struct Fweapon_part_audio_struct>& Audio, bool Replicate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_part_owner_bpi_C", "TriggerWeaponPartAudioStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TriggerWeaponPartAudioStart", FnName));
 
 	Params::weapon_part_owner_bpi_C_TriggerWeaponPartAudioStart Parms{};
 
@@ -87,15 +81,13 @@ void Iweapon_part_owner_bpi_C::TriggerWeaponPartAudioStart(const TArray<struct F
 // Function weapon_part_owner_bpi.weapon_part_owner_bpi_C.TriggerWeaponPartAudioEnd
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fweapon_part_audio_struct>&Audio                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fweapon_part_audio_struct>&Audio                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // bool                                    Replicate                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Iweapon_part_owner_bpi_C::TriggerWeaponPartAudioEnd(const TArray<struct Fweapon_part_audio_struct>& Audio, bool Replicate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("weapon_part_owner_bpi_C", "TriggerWeaponPartAudioEnd");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TriggerWeaponPartAudioEnd", FnName));
 
 	Params::weapon_part_owner_bpi_C_TriggerWeaponPartAudioEnd Parms{};
 

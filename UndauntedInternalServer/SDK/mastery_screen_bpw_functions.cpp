@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umastery_screen_bpw_C::ExecuteUbergraph_mastery_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "ExecuteUbergraph_mastery_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mastery_screen_bpw_C", "ExecuteUbergraph_mastery_screen_bpw", FuncInfo);
 
 	Params::mastery_screen_bpw_C_ExecuteUbergraph_mastery_screen_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Umastery_screen_bpw_C::ExecuteUbergraph_mastery_screen_bpw(int32 EntryPoint
 
 void Umastery_screen_bpw_C::OnShowMasteryTutorial()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "OnShowMasteryTutorial");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowMasteryTutorial", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Umastery_screen_bpw_C::OnShowMasteryTutorial()
 
 void Umastery_screen_bpw_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Umastery_screen_bpw_C::OnScreenHideBeginEvent()
 
 void Umastery_screen_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::mastery_screen_bpw_C_PreConstruct Parms{};
 
@@ -89,32 +81,28 @@ void Umastery_screen_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Umastery_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function mastery_screen_bpw.mastery_screen_bpw_C.OnObjectivesPanelUpdated
-// (Event, Protected, HasOutParams, BlueprintEvent)
+// Function mastery_screen_bpw.mastery_screen_bpw_C.GetDefaultFocusedWidget
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const struct FMasteryCategoryItemViewModel&ItemDetail                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// class UWidget*                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Umastery_screen_bpw_C::OnObjectivesPanelUpdated(const struct FMasteryCategoryItemViewModel& ItemDetail)
+class UWidget* Umastery_screen_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "OnObjectivesPanelUpdated");
-
-	Params::mastery_screen_bpw_C_OnObjectivesPanelUpdated Parms{};
-
-	Parms.ItemDetail = std::move(ItemDetail);
+	Params::mastery_screen_bpw_C_GetDefaultFocusedWidget Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
+
+	return Parms.ReturnValue;
 }
 
 
@@ -125,10 +113,8 @@ void Umastery_screen_bpw_C::OnObjectivesPanelUpdated(const struct FMasteryCatego
 
 void Umastery_screen_bpw_C::OnLoaded_317A1DF3453DB5C5C31DAAA0E974D6E6(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "OnLoaded_317A1DF3453DB5C5C31DAAA0E974D6E6");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_317A1DF3453DB5C5C31DAAA0E974D6E6", FnName));
 
 	Params::mastery_screen_bpw_C_OnLoaded_317A1DF3453DB5C5C31DAAA0E974D6E6 Parms{};
 
@@ -145,32 +131,10 @@ void Umastery_screen_bpw_C::OnLoaded_317A1DF3453DB5C5C31DAAA0E974D6E6(class UObj
 
 void Umastery_screen_bpw_C::OnLoaded_3578BD424596876AD53FF490E0B08B49(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "OnLoaded_3578BD424596876AD53FF490E0B08B49");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_3578BD424596876AD53FF490E0B08B49", FnName));
 
 	Params::mastery_screen_bpw_C_OnLoaded_3578BD424596876AD53FF490E0B08B49 Parms{};
-
-	Parms.Loaded = Loaded;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function mastery_screen_bpw.mastery_screen_bpw_C.OnLoaded_F2BC5B554E94647FD8B791A0C994A04C
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Umastery_screen_bpw_C::OnLoaded_F2BC5B554E94647FD8B791A0C994A04C(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "OnLoaded_F2BC5B554E94647FD8B791A0C994A04C");
-
-	Params::mastery_screen_bpw_C_OnLoaded_F2BC5B554E94647FD8B791A0C994A04C Parms{};
 
 	Parms.Loaded = Loaded;
 
@@ -185,10 +149,8 @@ void Umastery_screen_bpw_C::OnLoaded_F2BC5B554E94647FD8B791A0C994A04C(class UObj
 
 void Umastery_screen_bpw_C::OnLoaded_44A791A646B9DA2A1081CF8F93BA799C(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "OnLoaded_44A791A646B9DA2A1081CF8F93BA799C");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_44A791A646B9DA2A1081CF8F93BA799C", FnName));
 
 	Params::mastery_screen_bpw_C_OnLoaded_44A791A646B9DA2A1081CF8F93BA799C Parms{};
 
@@ -205,10 +167,8 @@ void Umastery_screen_bpw_C::OnLoaded_44A791A646B9DA2A1081CF8F93BA799C(class UObj
 
 void Umastery_screen_bpw_C::OnLoaded_8F37508F40C1BA882FD283B7E109FD70(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "OnLoaded_8F37508F40C1BA882FD283B7E109FD70");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_8F37508F40C1BA882FD283B7E109FD70", FnName));
 
 	Params::mastery_screen_bpw_C_OnLoaded_8F37508F40C1BA882FD283B7E109FD70 Parms{};
 
@@ -218,23 +178,39 @@ void Umastery_screen_bpw_C::OnLoaded_8F37508F40C1BA882FD283B7E109FD70(class UObj
 }
 
 
-// Function mastery_screen_bpw.mastery_screen_bpw_C.GetDefaultFocusedWidget
-// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Function mastery_screen_bpw.mastery_screen_bpw_C.OnLoaded_F2BC5B554E94647FD8B791A0C994A04C
+// (BlueprintCallable, BlueprintEvent)
 // Parameters:
-// class UWidget*                          ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-class UWidget* Umastery_screen_bpw_C::GetDefaultFocusedWidget()
+void Umastery_screen_bpw_C::OnLoaded_F2BC5B554E94647FD8B791A0C994A04C(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_F2BC5B554E94647FD8B791A0C994A04C", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("mastery_screen_bpw_C", "GetDefaultFocusedWidget");
+	Params::mastery_screen_bpw_C_OnLoaded_F2BC5B554E94647FD8B791A0C994A04C Parms{};
 
-	Params::mastery_screen_bpw_C_GetDefaultFocusedWidget Parms{};
+	Parms.Loaded = Loaded;
 
 	UObject::ProcessEvent(Func, &Parms);
+}
 
-	return Parms.ReturnValue;
+
+// Function mastery_screen_bpw.mastery_screen_bpw_C.OnObjectivesPanelUpdated
+// (Event, Protected, HasOutParams, BlueprintEvent)
+// Parameters:
+// const struct FMasteryCategoryItemViewModel&ItemDetail                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+
+void Umastery_screen_bpw_C::OnObjectivesPanelUpdated(const struct FMasteryCategoryItemViewModel& ItemDetail)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnObjectivesPanelUpdated", FnName));
+
+	Params::mastery_screen_bpw_C_OnObjectivesPanelUpdated Parms{};
+
+	Parms.ItemDetail = std::move(ItemDetail);
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

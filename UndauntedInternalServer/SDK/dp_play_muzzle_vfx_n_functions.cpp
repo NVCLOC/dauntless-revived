@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool Udp_play_muzzle_vfx_n_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_play_muzzle_vfx_n_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::dp_play_muzzle_vfx_n_C_Received_Notify Parms{};
 
@@ -48,10 +46,8 @@ bool Udp_play_muzzle_vfx_n_C::Received_Notify(class USkeletalMeshComponent* Mesh
 
 class FString Udp_play_muzzle_vfx_n_C::GetNotifyName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dp_play_muzzle_vfx_n_C", "GetNotifyName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNotifyName", FnName));
 
 	Params::dp_play_muzzle_vfx_n_C_GetNotifyName Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_message_slate_image_C::ExecuteUbergraph_w_message_slate_image(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_image_C", "ExecuteUbergraph_w_message_slate_image");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_message_slate_image_C", "ExecuteUbergraph_w_message_slate_image", FuncInfo);
 
 	Params::w_message_slate_image_C_ExecuteUbergraph_w_message_slate_image Parms{};
 
@@ -43,10 +41,8 @@ void Uw_message_slate_image_C::ExecuteUbergraph_w_message_slate_image(int32 Entr
 
 void Uw_message_slate_image_C::Load_Figure_Texture(TSoftObjectPtr<class UTexture2D> Asset)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_image_C", "Load Figure Texture");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Load Figure Texture", FnName));
 
 	Params::w_message_slate_image_C_Load_Figure_Texture Parms{};
 
@@ -63,10 +59,8 @@ void Uw_message_slate_image_C::Load_Figure_Texture(TSoftObjectPtr<class UTexture
 
 void Uw_message_slate_image_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_image_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_message_slate_image_C_PreConstruct Parms{};
 
@@ -83,10 +77,8 @@ void Uw_message_slate_image_C::PreConstruct(bool IsDesignTime)
 
 void Uw_message_slate_image_C::OnLoaded_AF4C559147F4052D6325CCB2F73A1630(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_message_slate_image_C", "OnLoaded_AF4C559147F4052D6325CCB2F73A1630");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_AF4C559147F4052D6325CCB2F73A1630", FnName));
 
 	Params::w_message_slate_image_C_OnLoaded_AF4C559147F4052D6325CCB2F73A1630 Parms{};
 

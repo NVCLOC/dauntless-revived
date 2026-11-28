@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "ai_agent_group_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "coordination_message_structs.hpp"
-#include "ai_agent_group_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -29,7 +29,7 @@ public:
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x000C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0010(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable_1;                   // 0x0014(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fai_agent_group                        K2Node_Event_AgentGroup;                           // 0x0018(0x0050)(HasGetValueTypeHash)
+	struct Fai_agent_group                        K2Node_Event_AgentGroup;                           // 0x0018(0x0050)(ZeroConstructor, HasGetValueTypeHash)
 	class Uai_coordination_manager_bpc_C*         K2Node_Event_AiManager;                            // 0x0068(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct Fcoordination_message                  K2Node_MakeStruct_coordination_message;            // 0x0070(0x0020)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct Fcoordination_message                  K2Node_MakeStruct_coordination_message_1;          // 0x0090(0x0020)(IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -78,7 +78,7 @@ DUMPER7_ASSERTS_ai_rule_maintain_distance_C_ExecuteUbergraph_ai_rule_maintain_di
 struct ai_rule_maintain_distance_C_EvaluateRule final
 {
 public:
-	struct Fai_agent_group                        AgentGroup;                                        // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	struct Fai_agent_group                        AgentGroup;                                        // 0x0000(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class Uai_coordination_manager_bpc_C*         AiManager;                                         // 0x0050(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_ai_rule_maintain_distance_C_EvaluateRule;

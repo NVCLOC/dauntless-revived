@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABPH_ArchonHUD_C::ExecuteUbergraph_BPH_ArchonHUD(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ExecuteUbergraph_BPH_ArchonHUD");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPH_ArchonHUD_C", "ExecuteUbergraph_BPH_ArchonHUD", FuncInfo);
 
 	Params::BPH_ArchonHUD_C_ExecuteUbergraph_BPH_ArchonHUD Parms{};
 
@@ -41,10 +39,8 @@ void ABPH_ArchonHUD_C::ExecuteUbergraph_BPH_ArchonHUD(int32 EntryPoint)
 
 void ABPH_ArchonHUD_C::OnHUDVisibilityChanged()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "OnHUDVisibilityChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHUDVisibilityChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void ABPH_ArchonHUD_C::OnHUDVisibilityChanged()
 
 void ABPH_ArchonHUD_C::ToggleDebugHUDWidgetsBP()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ToggleDebugHUDWidgetsBP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleDebugHUDWidgetsBP", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void ABPH_ArchonHUD_C::ToggleDebugHUDWidgetsBP()
 
 void ABPH_ArchonHUD_C::OnHuntPassScreenClosed(Eui_character_screen_mode Previous_Screen)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "OnHuntPassScreenClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHuntPassScreenClosed", FnName));
 
 	Params::BPH_ArchonHUD_C_OnHuntPassScreenClosed Parms{};
 
@@ -92,10 +84,8 @@ void ABPH_ArchonHUD_C::OnHuntPassScreenClosed(Eui_character_screen_mode Previous
 
 void ABPH_ArchonHUD_C::ShowPartyMenu(const bool bShow, const bool bForce)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowPartyMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowPartyMenu", FnName));
 
 	Params::BPH_ArchonHUD_C_ShowPartyMenu Parms{};
 
@@ -113,10 +103,8 @@ void ABPH_ArchonHUD_C::ShowPartyMenu(const bool bShow, const bool bForce)
 
 void ABPH_ArchonHUD_C::ShowMasteryScreen(const bool bShow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowMasteryScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowMasteryScreen", FnName));
 
 	Params::BPH_ArchonHUD_C_ShowMasteryScreen Parms{};
 
@@ -133,10 +121,8 @@ void ABPH_ArchonHUD_C::ShowMasteryScreen(const bool bShow)
 
 void ABPH_ArchonHUD_C::ShowMapScreen(const bool bShow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowMapScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowMapScreen", FnName));
 
 	Params::BPH_ArchonHUD_C_ShowMapScreen Parms{};
 
@@ -153,10 +139,8 @@ void ABPH_ArchonHUD_C::ShowMapScreen(const bool bShow)
 
 void ABPH_ArchonHUD_C::ShowIdentityScreen(const bool bShow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowIdentityScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowIdentityScreen", FnName));
 
 	Params::BPH_ArchonHUD_C_ShowIdentityScreen Parms{};
 
@@ -173,10 +157,8 @@ void ABPH_ArchonHUD_C::ShowIdentityScreen(const bool bShow)
 
 void ABPH_ArchonHUD_C::ShowJournalScreen(const bool bShow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowJournalScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowJournalScreen", FnName));
 
 	Params::BPH_ArchonHUD_C_ShowJournalScreen Parms{};
 
@@ -193,10 +175,8 @@ void ABPH_ArchonHUD_C::ShowJournalScreen(const bool bShow)
 
 void ABPH_ArchonHUD_C::ShowControlsOverlay(const bool bShow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowControlsOverlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowControlsOverlay", FnName));
 
 	Params::BPH_ArchonHUD_C_ShowControlsOverlay Parms{};
 
@@ -213,10 +193,8 @@ void ABPH_ArchonHUD_C::ShowControlsOverlay(const bool bShow)
 
 void ABPH_ArchonHUD_C::ShowMainMenuScreen(const bool bShow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowMainMenuScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowMainMenuScreen", FnName));
 
 	Params::BPH_ArchonHUD_C_ShowMainMenuScreen Parms{};
 
@@ -233,10 +211,8 @@ void ABPH_ArchonHUD_C::ShowMainMenuScreen(const bool bShow)
 
 void ABPH_ArchonHUD_C::DisplaySelfDeathNotification(const int32 ValueRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "DisplaySelfDeathNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisplaySelfDeathNotification", FnName));
 
 	Params::BPH_ArchonHUD_C_DisplaySelfDeathNotification Parms{};
 
@@ -254,10 +230,8 @@ void ABPH_ArchonHUD_C::DisplaySelfDeathNotification(const int32 ValueRemaining)
 
 void ABPH_ArchonHUD_C::DisplayAllyDeathNotification(const class FString& AllyName, const int32 ValueRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "DisplayAllyDeathNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisplayAllyDeathNotification", FnName));
 
 	Params::BPH_ArchonHUD_C_DisplayAllyDeathNotification Parms{};
 
@@ -273,10 +247,8 @@ void ABPH_ArchonHUD_C::DisplayAllyDeathNotification(const class FString& AllyNam
 
 void ABPH_ArchonHUD_C::OnHuntEnded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "OnHuntEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHuntEnded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -287,10 +259,8 @@ void ABPH_ArchonHUD_C::OnHuntEnded()
 
 void ABPH_ArchonHUD_C::HoldTimeExpired()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "HoldTimeExpired");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HoldTimeExpired", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -301,10 +271,8 @@ void ABPH_ArchonHUD_C::HoldTimeExpired()
 
 void ABPH_ArchonHUD_C::HideEscalationSummary()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "HideEscalationSummary");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideEscalationSummary", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -315,10 +283,8 @@ void ABPH_ArchonHUD_C::HideEscalationSummary()
 
 void ABPH_ArchonHUD_C::ShowEscalationSummary()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowEscalationSummary");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowEscalationSummary", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -329,10 +295,8 @@ void ABPH_ArchonHUD_C::ShowEscalationSummary()
 
 void ABPH_ArchonHUD_C::HideEscalationAnnounce()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "HideEscalationAnnounce");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideEscalationAnnounce", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -343,10 +307,8 @@ void ABPH_ArchonHUD_C::HideEscalationAnnounce()
 
 void ABPH_ArchonHUD_C::ShowEscalationAnnounce()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowEscalationAnnounce");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowEscalationAnnounce", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -359,10 +321,8 @@ void ABPH_ArchonHUD_C::ShowEscalationAnnounce()
 
 void ABPH_ArchonHUD_C::OnSocialPanelClosed(Eui_character_screen_mode Previous_Screen)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "OnSocialPanelClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSocialPanelClosed", FnName));
 
 	Params::BPH_ArchonHUD_C_OnSocialPanelClosed Parms{};
 
@@ -379,10 +339,8 @@ void ABPH_ArchonHUD_C::OnSocialPanelClosed(Eui_character_screen_mode Previous_Sc
 
 void ABPH_ArchonHUD_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::BPH_ArchonHUD_C_ReceiveEndPlay Parms{};
 
@@ -400,10 +358,8 @@ void ABPH_ArchonHUD_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void ABPH_ArchonHUD_C::HandleSocialPanelInput(const struct FKeyEvent& KeyEvent, bool bIsPressed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "HandleSocialPanelInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleSocialPanelInput", FnName));
 
 	Params::BPH_ArchonHUD_C_HandleSocialPanelInput Parms{};
 
@@ -419,10 +375,8 @@ void ABPH_ArchonHUD_C::HandleSocialPanelInput(const struct FKeyEvent& KeyEvent, 
 
 void ABPH_ArchonHUD_C::RefreshGlobalUIWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "RefreshGlobalUIWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshGlobalUIWidget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -435,10 +389,8 @@ void ABPH_ArchonHUD_C::RefreshGlobalUIWidget()
 
 void ABPH_ArchonHUD_C::SetGlobalVoipMembersDisplay(bool bDisplay)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "SetGlobalVoipMembersDisplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGlobalVoipMembersDisplay", FnName));
 
 	Params::BPH_ArchonHUD_C_SetGlobalVoipMembersDisplay Parms{};
 
@@ -455,10 +407,8 @@ void ABPH_ArchonHUD_C::SetGlobalVoipMembersDisplay(bool bDisplay)
 
 void ABPH_ArchonHUD_C::Show_Menu_Icons(bool Show)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Show Menu Icons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Menu Icons", FnName));
 
 	Params::BPH_ArchonHUD_C_Show_Menu_Icons Parms{};
 
@@ -473,10 +423,8 @@ void ABPH_ArchonHUD_C::Show_Menu_Icons(bool Show)
 
 void ABPH_ArchonHUD_C::Progression_HUD_Ready()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Progression HUD Ready");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Progression HUD Ready", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -487,10 +435,8 @@ void ABPH_ArchonHUD_C::Progression_HUD_Ready()
 
 void ABPH_ArchonHUD_C::ShowChatWindow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowChatWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowChatWindow", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -503,10 +449,8 @@ void ABPH_ArchonHUD_C::ShowChatWindow()
 
 void ABPH_ArchonHUD_C::HideChatWindow(bool bDisableInput)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "HideChatWindow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideChatWindow", FnName));
 
 	Params::BPH_ArchonHUD_C_HideChatWindow Parms{};
 
@@ -523,10 +467,8 @@ void ABPH_ArchonHUD_C::HideChatWindow(bool bDisableInput)
 
 void ABPH_ArchonHUD_C::AddGamemodeNotification(const struct Fgamemode_notify_data& GamemodeNotifyData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "AddGamemodeNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddGamemodeNotification", FnName));
 
 	Params::BPH_ArchonHUD_C_AddGamemodeNotification Parms{};
 
@@ -543,10 +485,8 @@ void ABPH_ArchonHUD_C::AddGamemodeNotification(const struct Fgamemode_notify_dat
 
 void ABPH_ArchonHUD_C::QuickSlotUseFailed(ELoadoutQuickItemSlot QuickslotIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "QuickSlotUseFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QuickSlotUseFailed", FnName));
 
 	Params::BPH_ArchonHUD_C_QuickSlotUseFailed Parms{};
 
@@ -561,10 +501,8 @@ void ABPH_ArchonHUD_C::QuickSlotUseFailed(ELoadoutQuickItemSlot QuickslotIndex)
 
 void ABPH_ArchonHUD_C::UpdatePlayerHUDDetails()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "UpdatePlayerHUDDetails");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdatePlayerHUDDetails", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -575,10 +513,8 @@ void ABPH_ArchonHUD_C::UpdatePlayerHUDDetails()
 
 void ABPH_ArchonHUD_C::UpdateBoosts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "UpdateBoosts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBoosts", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -589,10 +525,8 @@ void ABPH_ArchonHUD_C::UpdateBoosts()
 
 void ABPH_ArchonHUD_C::Hide_Mission_Timer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Hide Mission Timer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide Mission Timer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -603,10 +537,8 @@ void ABPH_ArchonHUD_C::Hide_Mission_Timer()
 
 void ABPH_ArchonHUD_C::Show_Mission_Timer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Show Mission Timer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Mission Timer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -617,10 +549,8 @@ void ABPH_ArchonHUD_C::Show_Mission_Timer()
 
 void ABPH_ArchonHUD_C::Player_HUD_Ready()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Player HUD Ready");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Player HUD Ready", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -631,10 +561,8 @@ void ABPH_ArchonHUD_C::Player_HUD_Ready()
 
 void ABPH_ArchonHUD_C::UpdateQuickbar()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "UpdateQuickbar");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateQuickbar", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -645,10 +573,8 @@ void ABPH_ArchonHUD_C::UpdateQuickbar()
 
 void ABPH_ArchonHUD_C::ReceiveGameplayStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ReceiveGameplayStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveGameplayStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -659,10 +585,8 @@ void ABPH_ArchonHUD_C::ReceiveGameplayStart()
 
 void ABPH_ArchonHUD_C::Refresh_HUD_Widget_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Refresh HUD Widget Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh HUD Widget Visibility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -675,10 +599,8 @@ void ABPH_ArchonHUD_C::Refresh_HUD_Widget_Visibility()
 
 void ABPH_ArchonHUD_C::Show_HUD(bool Game_Input)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Show HUD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show HUD", FnName));
 
 	Params::BPH_ArchonHUD_C_Show_HUD Parms{};
 
@@ -693,10 +615,8 @@ void ABPH_ArchonHUD_C::Show_HUD(bool Game_Input)
 
 void ABPH_ArchonHUD_C::Hide_HUD()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Hide HUD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Hide HUD", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -707,10 +627,8 @@ void ABPH_ArchonHUD_C::Hide_HUD()
 
 void ABPH_ArchonHUD_C::Toggle_HUD_Visibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Toggle HUD Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Toggle HUD Visibility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -724,10 +642,8 @@ void ABPH_ArchonHUD_C::Toggle_HUD_Visibility()
 
 void ABPH_ArchonHUD_C::K2_OnPlayerTalkingStateChanged(int32 TalkingPlayerId, bool bIsTalking)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "K2_OnPlayerTalkingStateChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnPlayerTalkingStateChanged", FnName));
 
 	Params::BPH_ArchonHUD_C_K2_OnPlayerTalkingStateChanged Parms{};
 
@@ -745,10 +661,8 @@ void ABPH_ArchonHUD_C::K2_OnPlayerTalkingStateChanged(int32 TalkingPlayerId, boo
 
 void ABPH_ArchonHUD_C::Set_HUD_Visibility(bool Visibility)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Set HUD Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set HUD Visibility", FnName));
 
 	Params::BPH_ArchonHUD_C_Set_HUD_Visibility Parms{};
 
@@ -766,10 +680,8 @@ void ABPH_ArchonHUD_C::Set_HUD_Visibility(bool Visibility)
 
 void ABPH_ArchonHUD_C::ReceiveDrawHUD(int32 SizeX, int32 SizeY)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ReceiveDrawHUD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDrawHUD", FnName));
 
 	Params::BPH_ArchonHUD_C_ReceiveDrawHUD Parms{};
 
@@ -785,10 +697,8 @@ void ABPH_ArchonHUD_C::ReceiveDrawHUD(int32 SizeX, int32 SizeY)
 
 void ABPH_ArchonHUD_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -801,10 +711,8 @@ void ABPH_ArchonHUD_C::ReceiveBeginPlay()
 
 void ABPH_ArchonHUD_C::Close_Chat_Window(bool bOnlyIfNotFocusable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Close Chat Window");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close Chat Window", FnName));
 
 	Params::BPH_ArchonHUD_C_Close_Chat_Window Parms{};
 
@@ -819,10 +727,8 @@ void ABPH_ArchonHUD_C::Close_Chat_Window(bool bOnlyIfNotFocusable)
 
 void ABPH_ArchonHUD_C::CloseSocialPanel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "CloseSocialPanel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseSocialPanel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -835,10 +741,8 @@ void ABPH_ArchonHUD_C::CloseSocialPanel()
 
 void ABPH_ArchonHUD_C::SetupChatToWhisperToUser(const class FString& PlayerName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "SetupChatToWhisperToUser");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupChatToWhisperToUser", FnName));
 
 	Params::BPH_ArchonHUD_C_SetupChatToWhisperToUser Parms{};
 
@@ -853,10 +757,8 @@ void ABPH_ArchonHUD_C::SetupChatToWhisperToUser(const class FString& PlayerName)
 
 void ABPH_ArchonHUD_C::On_Stuck_Command()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "On Stuck Command");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Stuck Command", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -867,10 +769,8 @@ void ABPH_ArchonHUD_C::On_Stuck_Command()
 
 void ABPH_ArchonHUD_C::On_Help_Command()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "On Help Command");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Help Command", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -881,10 +781,8 @@ void ABPH_ArchonHUD_C::On_Help_Command()
 
 void ABPH_ArchonHUD_C::On_Friends_Command()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "On Friends Command");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Friends Command", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -897,10 +795,8 @@ void ABPH_ArchonHUD_C::On_Friends_Command()
 
 void ABPH_ArchonHUD_C::Chat_Input(bool InputMode_Gameplay)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Chat Input");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Chat Input", FnName));
 
 	Params::BPH_ArchonHUD_C_Chat_Input Parms{};
 
@@ -917,10 +813,8 @@ void ABPH_ArchonHUD_C::Chat_Input(bool InputMode_Gameplay)
 
 void ABPH_ArchonHUD_C::Handle_Command(const class FString& Command)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Handle Command");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Handle Command", FnName));
 
 	Params::BPH_ArchonHUD_C_Handle_Command Parms{};
 
@@ -937,10 +831,8 @@ void ABPH_ArchonHUD_C::Handle_Command(const class FString& Command)
 
 void ABPH_ArchonHUD_C::AddCustomItemNotification(const struct Fpickup_notification_item_number_struct& ItemData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "AddCustomItemNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddCustomItemNotification", FnName));
 
 	Params::BPH_ArchonHUD_C_AddCustomItemNotification Parms{};
 
@@ -953,14 +845,12 @@ void ABPH_ArchonHUD_C::AddCustomItemNotification(const struct Fpickup_notificati
 // Function BPH_ArchonHUD.BPH_ArchonHUD_C.QueueNextProgressionAward
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fprogression_award>&ProgressionAwards                                      (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fprogression_award>&ProgressionAwards                                      (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void ABPH_ArchonHUD_C::QueueNextProgressionAward(const TArray<struct Fprogression_award>& ProgressionAwards)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "QueueNextProgressionAward");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QueueNextProgressionAward", FnName));
 
 	Params::BPH_ArchonHUD_C_QueueNextProgressionAward Parms{};
 
@@ -973,14 +863,12 @@ void ABPH_ArchonHUD_C::QueueNextProgressionAward(const TArray<struct Fprogressio
 // Function BPH_ArchonHUD.BPH_ArchonHUD_C.Show Core Progression Widget
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const struct Fprogression_award&        Grant                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const struct Fprogression_award&        Grant                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
 
 void ABPH_ArchonHUD_C::Show_Core_Progression_Widget(const struct Fprogression_award& Grant)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Show Core Progression Widget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Core Progression Widget", FnName));
 
 	Params::BPH_ArchonHUD_C_Show_Core_Progression_Widget Parms{};
 
@@ -993,14 +881,12 @@ void ABPH_ArchonHUD_C::Show_Core_Progression_Widget(const struct Fprogression_aw
 // Function BPH_ArchonHUD.BPH_ArchonHUD_C.Show Rank Progression Widget
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const struct Fprogression_award&        Grant                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const struct Fprogression_award&        Grant                                                  (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
 
 void ABPH_ArchonHUD_C::Show_Rank_Progression_Widget(const struct Fprogression_award& Grant)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Show Rank Progression Widget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Rank Progression Widget", FnName));
 
 	Params::BPH_ArchonHUD_C_Show_Rank_Progression_Widget Parms{};
 
@@ -1015,10 +901,8 @@ void ABPH_ArchonHUD_C::Show_Rank_Progression_Widget(const struct Fprogression_aw
 
 void ABPH_ArchonHUD_C::Handle_Next_Progression_Award()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Handle Next Progression Award");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Handle Next Progression Award", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1027,15 +911,13 @@ void ABPH_ArchonHUD_C::Handle_Next_Progression_Award()
 // Function BPH_ArchonHUD.BPH_ArchonHUD_C.Progression Awarded
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct Fprogression_award>&Grants                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct Fprogression_award>&Grants                                                 (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UCanvasPanel*                     ContainerWidget                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABPH_ArchonHUD_C::Progression_Awarded(const TArray<struct Fprogression_award>& Grants, class UCanvasPanel* ContainerWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Progression Awarded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Progression Awarded", FnName));
 
 	Params::BPH_ArchonHUD_C_Progression_Awarded Parms{};
 
@@ -1051,10 +933,8 @@ void ABPH_ArchonHUD_C::Progression_Awarded(const TArray<struct Fprogression_awar
 
 void ABPH_ArchonHUD_C::Progression_Award_Finished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Progression Award Finished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Progression Award Finished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1067,10 +947,8 @@ void ABPH_ArchonHUD_C::Progression_Award_Finished()
 
 void ABPH_ArchonHUD_C::GameplayStart_Quest_Event(class UQuestEventData* Event)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "GameplayStart Quest Event");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GameplayStart Quest Event", FnName));
 
 	Params::BPH_ArchonHUD_C_GameplayStart_Quest_Event Parms{};
 
@@ -1087,10 +965,8 @@ void ABPH_ArchonHUD_C::GameplayStart_Quest_Event(class UQuestEventData* Event)
 
 void ABPH_ArchonHUD_C::ShowEndHuntScreenBP(const struct FEndHuntOverview& HuntOverview)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowEndHuntScreenBP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowEndHuntScreenBP", FnName));
 
 	Params::BPH_ArchonHUD_C_ShowEndHuntScreenBP Parms{};
 
@@ -1105,10 +981,8 @@ void ABPH_ArchonHUD_C::ShowEndHuntScreenBP(const struct FEndHuntOverview& HuntOv
 
 void ABPH_ArchonHUD_C::Trigger_MOTD()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Trigger MOTD");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Trigger MOTD", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1119,10 +993,8 @@ void ABPH_ArchonHUD_C::Trigger_MOTD()
 
 void ABPH_ArchonHUD_C::QuestTrackerPrevious()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "QuestTrackerPrevious");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QuestTrackerPrevious", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1133,10 +1005,8 @@ void ABPH_ArchonHUD_C::QuestTrackerPrevious()
 
 void ABPH_ArchonHUD_C::QuestTrackerNext()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "QuestTrackerNext");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QuestTrackerNext", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1149,10 +1019,8 @@ void ABPH_ArchonHUD_C::QuestTrackerNext()
 
 void ABPH_ArchonHUD_C::AddTutorialPopup(class UWidget* Tutorial)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "AddTutorialPopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddTutorialPopup", FnName));
 
 	Params::BPH_ArchonHUD_C_AddTutorialPopup Parms{};
 
@@ -1167,10 +1035,8 @@ void ABPH_ArchonHUD_C::AddTutorialPopup(class UWidget* Tutorial)
 
 void ABPH_ArchonHUD_C::HideStore()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "HideStore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideStore", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1187,10 +1053,8 @@ void ABPH_ArchonHUD_C::HideStore()
 
 void ABPH_ArchonHUD_C::Show_Store(const class FString& Path, const class FString& Source, bool ReturntoGameplay_OnClose, const class FString& SourceItem, const class FString& PlatAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Show Store");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Store", FnName));
 
 	Params::BPH_ArchonHUD_C_Show_Store Parms{};
 
@@ -1209,10 +1073,8 @@ void ABPH_ArchonHUD_C::Show_Store(const class FString& Path, const class FString
 
 void ABPH_ArchonHUD_C::Restore_Game_Input()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Restore Game Input");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Restore Game Input", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1223,10 +1085,8 @@ void ABPH_ArchonHUD_C::Restore_Game_Input()
 
 void ABPH_ArchonHUD_C::ReturnFocusfromUI()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ReturnFocusfromUI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReturnFocusfromUI", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1237,10 +1097,8 @@ void ABPH_ArchonHUD_C::ReturnFocusfromUI()
 
 void ABPH_ArchonHUD_C::Create_Compass_Widgets()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Create Compass Widgets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Create Compass Widgets", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1253,10 +1111,8 @@ void ABPH_ArchonHUD_C::Create_Compass_Widgets()
 
 void ABPH_ArchonHUD_C::Return_to_Game(Eui_character_screen_mode Previous_Screen)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Return to Game");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Return to Game", FnName));
 
 	Params::BPH_ArchonHUD_C_Return_to_Game Parms{};
 
@@ -1267,17 +1123,15 @@ void ABPH_ArchonHUD_C::Return_to_Game(Eui_character_screen_mode Previous_Screen)
 
 
 // Function BPH_ArchonHUD.BPH_ArchonHUD_C.Handle Chat Command
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const class FString&                    SourceString                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // bool*                                   Did_Handle                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void ABPH_ArchonHUD_C::Handle_Chat_Command(const class FString& SourceString, bool* Did_Handle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Handle Chat Command");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Handle Chat Command", FnName));
 
 	Params::BPH_ArchonHUD_C_Handle_Chat_Command Parms{};
 
@@ -1298,10 +1152,8 @@ void ABPH_ArchonHUD_C::Handle_Chat_Command(const class FString& SourceString, bo
 
 void ABPH_ArchonHUD_C::Add_Progress_Widget_to_Panel(class UCanvasPanel* Panel, class UWidget* Content)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Add Progress Widget to Panel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Add Progress Widget to Panel", FnName));
 
 	Params::BPH_ArchonHUD_C_Add_Progress_Widget_to_Panel Parms{};
 
@@ -1322,10 +1174,8 @@ void ABPH_ArchonHUD_C::Add_Progress_Widget_to_Panel(class UCanvasPanel* Panel, c
 
 void ABPH_ArchonHUD_C::GetEndOfMatchMode(bool bHuntSuccess, bool bIsTutorial, bool bIsDemo, EndOfMatch_GameType* Mode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "GetEndOfMatchMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetEndOfMatchMode", FnName));
 
 	Params::BPH_ArchonHUD_C_GetEndOfMatchMode Parms{};
 
@@ -1341,17 +1191,15 @@ void ABPH_ArchonHUD_C::GetEndOfMatchMode(bool bHuntSuccess, bool bIsTutorial, bo
 
 
 // Function BPH_ArchonHUD.BPH_ArchonHUD_C.BuildPlayerScores
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FEndHuntPlayerScore>&     EndHuntPlayerScores                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct Fplayer_score_info>*      BP_PlayerScores                                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FEndHuntPlayerScore>&     EndHuntPlayerScores                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct Fplayer_score_info>*      BP_PlayerScores                                        (Parm, OutParm, ZeroConstructor)
 
 void ABPH_ArchonHUD_C::BuildPlayerScores(TArray<struct FEndHuntPlayerScore>& EndHuntPlayerScores, TArray<struct Fplayer_score_info>* BP_PlayerScores)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "BuildPlayerScores");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BuildPlayerScores", FnName));
 
 	Params::BPH_ArchonHUD_C_BuildPlayerScores Parms{};
 
@@ -1374,10 +1222,8 @@ void ABPH_ArchonHUD_C::BuildPlayerScores(TArray<struct FEndHuntPlayerScore>& End
 
 class UArchonScreen* ABPH_ArchonHUD_C::ShowHuntPassScreen(const bool bShow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "ShowHuntPassScreen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowHuntPassScreen", FnName));
 
 	Params::BPH_ArchonHUD_C_ShowHuntPassScreen Parms{};
 
@@ -1396,10 +1242,8 @@ class UArchonScreen* ABPH_ArchonHUD_C::ShowHuntPassScreen(const bool bShow)
 
 void ABPH_ArchonHUD_C::OnAirshipStateUpdate(class AArchonGameState* ArchonGameState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "OnAirshipStateUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAirshipStateUpdate", FnName));
 
 	Params::BPH_ArchonHUD_C_OnAirshipStateUpdate Parms{};
 
@@ -1414,10 +1258,8 @@ void ABPH_ArchonHUD_C::OnAirshipStateUpdate(class AArchonGameState* ArchonGameSt
 
 void ABPH_ArchonHUD_C::HandleAirshipUIClosed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "HandleAirshipUIClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleAirshipUIClosed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1431,10 +1273,8 @@ void ABPH_ArchonHUD_C::HandleAirshipUIClosed()
 
 void ABPH_ArchonHUD_C::Try_Chat_Input(bool FromGameplay, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "Try Chat Input");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Try Chat Input", FnName));
 
 	Params::BPH_ArchonHUD_C_Try_Chat_Input Parms{};
 
@@ -1454,10 +1294,8 @@ void ABPH_ArchonHUD_C::Try_Chat_Input(bool FromGameplay, bool* Success)
 
 void ABPH_ArchonHUD_C::GetPaperdollScene(class UActorComponent** PaperDollScene)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "GetPaperdollScene");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPaperdollScene", FnName));
 
 	Params::BPH_ArchonHUD_C_GetPaperdollScene Parms{};
 
@@ -1475,10 +1313,8 @@ void ABPH_ArchonHUD_C::GetPaperdollScene(class UActorComponent** PaperDollScene)
 
 void ABPH_ArchonHUD_C::GetHUDVisibility(ESlateVisibility* Visibility)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPH_ArchonHUD_C", "GetHUDVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHUDVisibility", FnName));
 
 	Params::BPH_ArchonHUD_C_GetHUDVisibility Parms{};
 

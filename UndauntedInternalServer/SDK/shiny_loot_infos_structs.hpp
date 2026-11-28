@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 struct Fshiny_loot_infos final
 {
 public:
-	TArray<struct Fshiny_loot_info>               IndividualShinyLootInfos_17_96073A6046B749BB8D066593AEEE4226; // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fshiny_loot_info>               IndividualShinyLootInfos_17_96073A6046B749BB8D066593AEEE4226; // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fshiny_loot_infos;
 

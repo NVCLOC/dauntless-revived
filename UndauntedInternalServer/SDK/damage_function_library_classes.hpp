@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_classes.hpp"
+#include "Archon_structs.hpp"
 #include "percent_health_type_structs.hpp"
 
 

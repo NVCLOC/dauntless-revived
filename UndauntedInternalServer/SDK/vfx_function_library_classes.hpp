@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "EElementalTypes_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_classes.hpp"
+#include "Archon_structs.hpp"
+#include "EElementalTypes_structs.hpp"
 
 
 SDK_NAMESPACE_START

@@ -28,10 +28,8 @@ SDK_NAMESPACE_START
 
 void Uvfx_and_sound_bpfl_C::Debris_VFX_and_Sound_Trigger(class USkeletalMeshComponent* Skeletal_Mesh, class FName Socket_Name, const struct FVector& Velocity_Vector, bool Is_High, class AActor* Actor, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_and_sound_bpfl_C", "Debris VFX and Sound Trigger");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_and_sound_bpfl_C", "Debris VFX and Sound Trigger", FuncInfo);
 
 	Params::vfx_and_sound_bpfl_C_Debris_VFX_and_Sound_Trigger Parms{};
 
@@ -58,10 +56,8 @@ void Uvfx_and_sound_bpfl_C::Debris_VFX_and_Sound_Trigger(class USkeletalMeshComp
 
 void Uvfx_and_sound_bpfl_C::GetWeaponHitLocationAndDirection(const struct FGameplayTagContainer& Tags, class AArchonCharacter* Attacker, const struct FHitResult& HitInfo, class UObject* __WorldContext, struct FVector* Location, struct FRotator* Rotation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_and_sound_bpfl_C", "GetWeaponHitLocationAndDirection");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_and_sound_bpfl_C", "GetWeaponHitLocationAndDirection", FuncInfo);
 
 	Params::vfx_and_sound_bpfl_C_GetWeaponHitLocationAndDirection Parms{};
 
@@ -83,17 +79,15 @@ void Uvfx_and_sound_bpfl_C::GetWeaponHitLocationAndDirection(const struct FGamep
 // Function vfx_and_sound_bpfl.vfx_and_sound_bpfl_C.ExtractSwitchFromTags
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FGameplayTag>&            Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FGameplayTag>&            Array                                                  (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // const struct FGameplayTagContainer&     Tag_Container                                          (BlueprintVisible, BlueprintReadOnly, Parm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName                             ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 class FName Uvfx_and_sound_bpfl_C::ExtractSwitchFromTags(TArray<struct FGameplayTag>& Array, const struct FGameplayTagContainer& Tag_Container, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_and_sound_bpfl_C", "ExtractSwitchFromTags");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_and_sound_bpfl_C", "ExtractSwitchFromTags", FuncInfo);
 
 	Params::vfx_and_sound_bpfl_C_ExtractSwitchFromTags Parms{};
 
@@ -120,10 +114,8 @@ class FName Uvfx_and_sound_bpfl_C::ExtractSwitchFromTags(TArray<struct FGameplay
 
 void Uvfx_and_sound_bpfl_C::GetDebrisData(EPhysicalSurface SurfaceType, class UObject* __WorldContext, struct Fdebris_vfx_struct* FoundVFX, bool* HasFound, class FName* SurfaceName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_and_sound_bpfl_C", "GetDebrisData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_and_sound_bpfl_C", "GetDebrisData", FuncInfo);
 
 	Params::vfx_and_sound_bpfl_C_GetDebrisData Parms{};
 
@@ -157,10 +149,8 @@ void Uvfx_and_sound_bpfl_C::GetDebrisData(EPhysicalSurface SurfaceType, class UO
 
 void Uvfx_and_sound_bpfl_C::SpawnGroundDebris(const struct FVector& StaticLocation, const struct FRotator& CustomRotation, int32 DebrisIntensity, bool SpawnDecal, bool TriggerAudio_, float AudioVolume, float AudioDelay, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_and_sound_bpfl_C", "SpawnGroundDebris");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_and_sound_bpfl_C", "SpawnGroundDebris", FuncInfo);
 
 	Params::vfx_and_sound_bpfl_C_SpawnGroundDebris Parms{};
 

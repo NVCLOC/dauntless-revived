@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntpass_prestige_store_itemdetail_bpw_C::ExecuteUbergraph_huntpass_prestige_store_itemdetail_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_itemdetail_bpw_C", "ExecuteUbergraph_huntpass_prestige_store_itemdetail_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_prestige_store_itemdetail_bpw_C", "ExecuteUbergraph_huntpass_prestige_store_itemdetail_bpw", FuncInfo);
 
 	Params::huntpass_prestige_store_itemdetail_bpw_C_ExecuteUbergraph_huntpass_prestige_store_itemdetail_bpw Parms{};
 
@@ -43,30 +41,14 @@ void Uhuntpass_prestige_store_itemdetail_bpw_C::ExecuteUbergraph_huntpass_presti
 
 void Uhuntpass_prestige_store_itemdetail_bpw_C::BndEvt__PurchaseButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature(class UArchonUserButton* Button)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_itemdetail_bpw_C", "BndEvt__PurchaseButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PurchaseButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature", FnName));
 
 	Params::huntpass_prestige_store_itemdetail_bpw_C_BndEvt__PurchaseButton_K2Node_ComponentBoundEvent_0_OnArchonUserButtonAction__DelegateSignature Parms{};
 
 	Parms.Button = Button;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function huntpass_prestige_store_itemdetail_bpw.huntpass_prestige_store_itemdetail_bpw_C.OnUpdatedViewModel
-// (Event, Protected, BlueprintEvent)
-
-void Uhuntpass_prestige_store_itemdetail_bpw_C::OnUpdatedViewModel()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_itemdetail_bpw_C", "OnUpdatedViewModel");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -77,10 +59,8 @@ void Uhuntpass_prestige_store_itemdetail_bpw_C::OnUpdatedViewModel()
 
 class UWidget* Uhuntpass_prestige_store_itemdetail_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_itemdetail_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::huntpass_prestige_store_itemdetail_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -99,10 +79,8 @@ class UWidget* Uhuntpass_prestige_store_itemdetail_bpw_C::GetDefaultFocusedWidge
 
 struct FEventReply Uhuntpass_prestige_store_itemdetail_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_itemdetail_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::huntpass_prestige_store_itemdetail_bpw_C_OnFocusReceived Parms{};
 
@@ -112,6 +90,18 @@ struct FEventReply Uhuntpass_prestige_store_itemdetail_bpw_C::OnFocusReceived(co
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function huntpass_prestige_store_itemdetail_bpw.huntpass_prestige_store_itemdetail_bpw_C.OnUpdatedViewModel
+// (Event, Protected, BlueprintEvent)
+
+void Uhuntpass_prestige_store_itemdetail_bpw_C::OnUpdatedViewModel()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedViewModel", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UHuntPassRewardsClaimed_bpw_C::ExecuteUbergraph_HuntPassRewardsClaimed_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HuntPassRewardsClaimed_bpw_C", "ExecuteUbergraph_HuntPassRewardsClaimed_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "HuntPassRewardsClaimed_bpw_C", "ExecuteUbergraph_HuntPassRewardsClaimed_bpw", FuncInfo);
 
 	Params::HuntPassRewardsClaimed_bpw_C_ExecuteUbergraph_HuntPassRewardsClaimed_bpw Parms{};
 
@@ -43,10 +41,8 @@ void UHuntPassRewardsClaimed_bpw_C::ExecuteUbergraph_HuntPassRewardsClaimed_bpw(
 
 void UHuntPassRewardsClaimed_bpw_C::OnAnimationFinished(const class UWidgetAnimation* Animation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HuntPassRewardsClaimed_bpw_C", "OnAnimationFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationFinished", FnName));
 
 	Params::HuntPassRewardsClaimed_bpw_C_OnAnimationFinished Parms{};
 
@@ -63,10 +59,8 @@ void UHuntPassRewardsClaimed_bpw_C::OnAnimationFinished(const class UWidgetAnima
 
 void UHuntPassRewardsClaimed_bpw_C::TriggerDisplayPopup(const class FString& TrackId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HuntPassRewardsClaimed_bpw_C", "TriggerDisplayPopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerDisplayPopup", FnName));
 
 	Params::HuntPassRewardsClaimed_bpw_C_TriggerDisplayPopup Parms{};
 

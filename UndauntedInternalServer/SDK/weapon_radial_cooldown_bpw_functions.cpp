@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uweapon_radial_cooldown_bpw_C::ExecuteUbergraph_weapon_radial_cooldown_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_radial_cooldown_bpw_C", "ExecuteUbergraph_weapon_radial_cooldown_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "weapon_radial_cooldown_bpw_C", "ExecuteUbergraph_weapon_radial_cooldown_bpw", FuncInfo);
 
 	Params::weapon_radial_cooldown_bpw_C_ExecuteUbergraph_weapon_radial_cooldown_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uweapon_radial_cooldown_bpw_C::ExecuteUbergraph_weapon_radial_cooldown_bpw(
 
 void Uweapon_radial_cooldown_bpw_C::SetCooldownElementsVisible(bool bVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_radial_cooldown_bpw_C", "SetCooldownElementsVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCooldownElementsVisible", FnName));
 
 	Params::weapon_radial_cooldown_bpw_C_SetCooldownElementsVisible Parms{};
 
@@ -61,10 +57,8 @@ void Uweapon_radial_cooldown_bpw_C::SetCooldownElementsVisible(bool bVisible)
 
 void Uweapon_radial_cooldown_bpw_C::PlayAbilityOffAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_radial_cooldown_bpw_C", "PlayAbilityOffAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayAbilityOffAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uweapon_radial_cooldown_bpw_C::PlayAbilityOffAnimation()
 
 void Uweapon_radial_cooldown_bpw_C::PlayAbilityOnAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_radial_cooldown_bpw_C", "PlayAbilityOnAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayAbilityOnAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uweapon_radial_cooldown_bpw_C::PlayAbilityOnAnimation()
 
 void Uweapon_radial_cooldown_bpw_C::PlayEmpoweredOffAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_radial_cooldown_bpw_C", "PlayEmpoweredOffAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEmpoweredOffAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uweapon_radial_cooldown_bpw_C::PlayEmpoweredOffAnimation()
 
 void Uweapon_radial_cooldown_bpw_C::PlayEmpoweredOnAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_radial_cooldown_bpw_C", "PlayEmpoweredOnAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEmpoweredOnAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

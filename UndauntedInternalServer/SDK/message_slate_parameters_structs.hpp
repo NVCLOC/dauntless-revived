@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "message_slate_image_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -28,11 +28,11 @@ public:
 	class FText                                   DisplayName_32_94B9E792420170609519AC93CD0969F9;   // 0x0038(0x0018)(Edit, BlueprintVisible)
 	class FText                                   PrimaryCopy_6_4A1B22D14D010154717EC59BDB5826FF;    // 0x0050(0x0018)(Edit, BlueprintVisible)
 	class FText                                   SecondaryCopy_8_91E0A70F479E03A0EC06B38545F54DF5;  // 0x0068(0x0018)(Edit, BlueprintVisible)
-	TArray<struct Fmessage_slate_image>           Images_12_82D9B0B845E3B7F7AD0F789FBC615EAB;        // 0x0080(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fmessage_slate_image>           Images_12_82D9B0B845E3B7F7AD0F789FBC615EAB;        // 0x0080(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	TSoftObjectPtr<class UTexture2D>              Background_16_A1E926244085A06A4ED7F39B95E14078;    // 0x0090(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	ETutorialGroup                                JournalTutorialGroup_46_45996B854657F5A944CFBBA49B4381DC; // 0x00B8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_B9[0x7];                                       // 0x00B9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           JournalUnlockCondition_40_DB870F6244A7FFD3CC7D508E68D14859; // 0x00C0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FName>                           JournalUnlockCondition_40_DB870F6244A7FFD3CC7D508E68D14859; // 0x00C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	TSoftObjectPtr<class UTexture2D>              JournalPreviewTexture_43_00F0DF2E4185B90286A063883A689988; // 0x00D0(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_Fmessage_slate_parameters;

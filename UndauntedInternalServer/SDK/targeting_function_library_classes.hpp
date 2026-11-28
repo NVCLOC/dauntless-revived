@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
+#include "find_near_behemoth_strategy_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
-#include "find_near_behemoth_strategy_structs.hpp"
 
 
 SDK_NAMESPACE_START

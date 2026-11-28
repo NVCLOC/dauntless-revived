@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_elementguide_bpw_C::ExecuteUbergraph_w_elementguide_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_elementguide_bpw_C", "ExecuteUbergraph_w_elementguide_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_elementguide_bpw_C", "ExecuteUbergraph_w_elementguide_bpw", FuncInfo);
 
 	Params::w_elementguide_bpw_C_ExecuteUbergraph_w_elementguide_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_elementguide_bpw_C::ExecuteUbergraph_w_elementguide_bpw(int32 EntryPoint
 
 void Uw_elementguide_bpw_C::OnGetElementGuideDataFromBehemoth(const class FString& BehemothNameIn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_elementguide_bpw_C", "OnGetElementGuideDataFromBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGetElementGuideDataFromBehemoth", FnName));
 
 	Params::w_elementguide_bpw_C_OnGetElementGuideDataFromBehemoth Parms{};
 
@@ -64,10 +60,8 @@ void Uw_elementguide_bpw_C::OnGetElementGuideDataFromBehemoth(const class FStrin
 
 void Uw_elementguide_bpw_C::OnGetElementGuideData(const class FName& PlayerHuntId, const class FName& MatchmakerHuntID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_elementguide_bpw_C", "OnGetElementGuideData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGetElementGuideData", FnName));
 
 	Params::w_elementguide_bpw_C_OnGetElementGuideData Parms{};
 
@@ -85,10 +79,8 @@ void Uw_elementguide_bpw_C::OnGetElementGuideData(const class FName& PlayerHuntI
 
 void Uw_elementguide_bpw_C::OnLoaded_C50F4011462B1FDDBAEBA08F1DDF286F(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_elementguide_bpw_C", "OnLoaded_C50F4011462B1FDDBAEBA08F1DDF286F");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_C50F4011462B1FDDBAEBA08F1DDF286F", FnName));
 
 	Params::w_elementguide_bpw_C_OnLoaded_C50F4011462B1FDDBAEBA08F1DDF286F Parms{};
 
@@ -105,10 +97,8 @@ void Uw_elementguide_bpw_C::OnLoaded_C50F4011462B1FDDBAEBA08F1DDF286F(class UObj
 
 void Uw_elementguide_bpw_C::OnLoaded_C50F4011462B1FDDBAEBA08FE3D82DAF(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_elementguide_bpw_C", "OnLoaded_C50F4011462B1FDDBAEBA08FE3D82DAF");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_C50F4011462B1FDDBAEBA08FE3D82DAF", FnName));
 
 	Params::w_elementguide_bpw_C_OnLoaded_C50F4011462B1FDDBAEBA08FE3D82DAF Parms{};
 
@@ -123,10 +113,8 @@ void Uw_elementguide_bpw_C::OnLoaded_C50F4011462B1FDDBAEBA08FE3D82DAF(class UObj
 
 void Uw_elementguide_bpw_C::Clear_Texture_References()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_elementguide_bpw_C", "Clear Texture References");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Clear Texture References", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -142,10 +130,8 @@ void Uw_elementguide_bpw_C::Clear_Texture_References()
 
 void Uw_elementguide_bpw_C::GetBehemothData(class FName PlayerHuntId, class FName MatchmakerHuntID, const class FString& BehemothName, struct Fbehemoth_metadata* BehemothData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_elementguide_bpw_C", "GetBehemothData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothData", FnName));
 
 	Params::w_elementguide_bpw_C_GetBehemothData Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Utime_limit_gc_C::ExecuteUbergraph_time_limit_gc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("time_limit_gc_C", "ExecuteUbergraph_time_limit_gc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "time_limit_gc_C", "ExecuteUbergraph_time_limit_gc", FuncInfo);
 
 	Params::time_limit_gc_C_ExecuteUbergraph_time_limit_gc Parms{};
 
@@ -41,10 +39,8 @@ void Utime_limit_gc_C::ExecuteUbergraph_time_limit_gc(int32 EntryPoint)
 
 void Utime_limit_gc_C::Timeout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("time_limit_gc_C", "Timeout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Utime_limit_gc_C::Timeout()
 
 void Utime_limit_gc_C::HandleBeginContent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("time_limit_gc_C", "HandleBeginContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleBeginContent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Utime_limit_gc_C::HandleBeginContent()
 
 void Utime_limit_gc_C::HandleCleanupContent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("time_limit_gc_C", "HandleCleanupContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleCleanupContent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Utime_limit_gc_C::HandleCleanupContent()
 
 void Utime_limit_gc_C::HandleLoadingContent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("time_limit_gc_C", "HandleLoadingContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleLoadingContent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Utime_limit_gc_C::HandleLoadingContent()
 
 class FString Utime_limit_gc_C::GetDebugString() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("time_limit_gc_C", "GetDebugString");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDebugString", FnName));
 
 	Params::time_limit_gc_C_GetDebugString Parms{};
 

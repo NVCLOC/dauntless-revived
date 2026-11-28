@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass weapon_part_owner_bpi.weapon_part_owner_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Iweapon_part_owner_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Iweapon_part_owner_bpi_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void MeshLoadedCallback(EWeaponPartType part, class USkeletalMesh* Mesh, EWeaponRole WeaponRole);
 	void TriggerWeaponPartFX(const TArray<struct Fweapon_part_emitter_struct>& Fx, bool Replicate);

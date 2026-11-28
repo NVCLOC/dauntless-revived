@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IBPI_PausableMontage_C::Pause_Montage(float Length_of_Pause)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_PausableMontage_C", "Pause Montage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Pause Montage", FnName));
 
 	Params::BPI_PausableMontage_C_Pause_Montage Parms{};
 

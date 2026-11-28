@@ -21,14 +21,12 @@ SDK_NAMESPACE_START
 // Parameters:
 // class FName                             BaitID                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>*                    PotentialBehemoths                                     (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    PotentialBehemoths                                     (Parm, OutParm, ZeroConstructor)
 
 void Ubait_function_library_C::GetPotentialBehemothsForBait(class FName BaitID, class UObject* __WorldContext, TArray<class FName>* PotentialBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bait_function_library_C", "GetPotentialBehemothsForBait");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bait_function_library_C", "GetPotentialBehemothsForBait", FuncInfo);
 
 	Params::bait_function_library_C_GetPotentialBehemothsForBait Parms{};
 
@@ -52,10 +50,8 @@ void Ubait_function_library_C::GetPotentialBehemothsForBait(class FName BaitID, 
 
 void Ubait_function_library_C::GetBaitFromID(class FName RowName, class UObject* __WorldContext, bool* Found, struct FBaitCatalogTableData* BaitCatalogInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bait_function_library_C", "GetBaitFromID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bait_function_library_C", "GetBaitFromID", FuncInfo);
 
 	Params::bait_function_library_C_GetBaitFromID Parms{};
 
@@ -77,14 +73,12 @@ void Ubait_function_library_C::GetBaitFromID(class FName RowName, class UObject*
 // Parameters:
 // EArchonElementType                      Element                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>*                    BehemothsWithElement                                   (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    BehemothsWithElement                                   (Parm, OutParm, ZeroConstructor)
 
 void Ubait_function_library_C::GetBehemothsByElement(EArchonElementType Element, class UObject* __WorldContext, TArray<class FName>* BehemothsWithElement)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bait_function_library_C", "GetBehemothsByElement");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bait_function_library_C", "GetBehemothsByElement", FuncInfo);
 
 	Params::bait_function_library_C_GetBehemothsByElement Parms{};
 
@@ -103,14 +97,12 @@ void Ubait_function_library_C::GetBehemothsByElement(EArchonElementType Element,
 // Parameters:
 // class FName                             BaitID                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>*                    PotentialModifiers                                     (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    PotentialModifiers                                     (Parm, OutParm, ZeroConstructor)
 
 void Ubait_function_library_C::GetPotentialModifiersForBait(class FName BaitID, class UObject* __WorldContext, TArray<class FName>* PotentialModifiers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bait_function_library_C", "GetPotentialModifiersForBait");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bait_function_library_C", "GetPotentialModifiersForBait", FuncInfo);
 
 	Params::bait_function_library_C_GetPotentialModifiersForBait Parms{};
 
@@ -128,16 +120,14 @@ void Ubait_function_library_C::GetPotentialModifiersForBait(class FName BaitID, 
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const struct FGameplayTagQuery&         Query                                                  (BlueprintVisible, BlueprintReadOnly, Parm)
-// TArray<class FName>&                    ModifiersToQuery                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class FName>&                    ModifiersToQuery                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>*                    FilteredMods                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    FilteredMods                                           (Parm, OutParm, ZeroConstructor)
 
 void Ubait_function_library_C::GetModifiersMatchingTagQuery(const struct FGameplayTagQuery& Query, TArray<class FName>& ModifiersToQuery, class UObject* __WorldContext, TArray<class FName>* FilteredMods)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bait_function_library_C", "GetModifiersMatchingTagQuery");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bait_function_library_C", "GetModifiersMatchingTagQuery", FuncInfo);
 
 	Params::bait_function_library_C_GetModifiersMatchingTagQuery Parms{};
 
@@ -160,14 +150,12 @@ void Ubait_function_library_C::GetModifiersMatchingTagQuery(const struct FGamepl
 // class FName                             BaitID                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   Succeeded                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
-// struct Fbehemoth_spawn_data*            BehemothSpawnData                                      (Parm, OutParm, HasGetValueTypeHash)
+// struct Fbehemoth_spawn_data*            BehemothSpawnData                                      (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
 
 void Ubait_function_library_C::GenerateBehemothDataFromBait(class FName BaitID, class UObject* __WorldContext, bool* Succeeded, struct Fbehemoth_spawn_data* BehemothSpawnData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bait_function_library_C", "GenerateBehemothDataFromBait");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bait_function_library_C", "GenerateBehemothDataFromBait", FuncInfo);
 
 	Params::bait_function_library_C_GenerateBehemothDataFromBait Parms{};
 
@@ -185,7 +173,7 @@ void Ubait_function_library_C::GenerateBehemothDataFromBait(class FName BaitID, 
 
 
 // Function bait_function_library.bait_function_library_C.PickBehemothFromBait
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class FName                             BaitID                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -193,10 +181,8 @@ void Ubait_function_library_C::GenerateBehemothDataFromBait(class FName BaitID, 
 
 void Ubait_function_library_C::PickBehemothFromBait(class FName BaitID, class UObject* __WorldContext, class FName* BehemothName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bait_function_library_C", "PickBehemothFromBait");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bait_function_library_C", "PickBehemothFromBait", FuncInfo);
 
 	Params::bait_function_library_C_PickBehemothFromBait Parms{};
 
@@ -216,14 +202,12 @@ void Ubait_function_library_C::PickBehemothFromBait(class FName BaitID, class UO
 // class FName                             BaitID                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName                             BehemothName                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>*                    ModifierNames                                          (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    ModifierNames                                          (Parm, OutParm, ZeroConstructor)
 
 void Ubait_function_library_C::PickModifiersForBait(class FName BaitID, class FName BehemothName, class UObject* __WorldContext, TArray<class FName>* ModifierNames)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bait_function_library_C", "PickModifiersForBait");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bait_function_library_C", "PickModifiersForBait", FuncInfo);
 
 	Params::bait_function_library_C_PickModifiersForBait Parms{};
 
@@ -248,10 +232,8 @@ void Ubait_function_library_C::PickModifiersForBait(class FName BaitID, class FN
 
 void Ubait_function_library_C::CanApplyModifierToBehemoth(class FName Modifier, class FName BehemothName, class UObject* __WorldContext, bool* CanAdd)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bait_function_library_C", "CanApplyModifierToBehemoth");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bait_function_library_C", "CanApplyModifierToBehemoth", FuncInfo);
 
 	Params::bait_function_library_C_CanApplyModifierToBehemoth Parms{};
 
@@ -276,10 +258,8 @@ void Ubait_function_library_C::CanApplyModifierToBehemoth(class FName Modifier, 
 
 void Ubait_function_library_C::GetModifierFromID(class FName ModifierID, class UObject* __WorldContext, bool* Found, struct FHuntModifierTableRow* ModifierInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("bait_function_library_C", "GetModifierFromID");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "bait_function_library_C", "GetModifierFromID", FuncInfo);
 
 	Params::bait_function_library_C_GetModifierFromID Parms{};
 

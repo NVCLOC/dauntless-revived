@@ -10,14 +10,14 @@
 
 #include "Basic.hpp"
 
-#include "badge_wrapper_thx_unreal_structs.hpp"
-#include "Archon_structs.hpp"
-#include "loot_condition_type_structs.hpp"
-#include "player_highlight_info_structs.hpp"
 #include "CoreUObject_structs.hpp"
+#include "loot_condition_type_structs.hpp"
+#include "Archon_structs.hpp"
+#include "player_score_wrapper_structs.hpp"
 #include "CinematicPlayerState_structs.hpp"
 #include "EndOfMatch_GameType_structs.hpp"
-#include "player_score_wrapper_structs.hpp"
+#include "badge_wrapper_thx_unreal_structs.hpp"
+#include "player_highlight_info_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -74,12 +74,12 @@ public:
 	uint8                                         Pad_15[0x3];                                       // 0x0015(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class AArchonBehemoth*                        Behemoth_01;                                       // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonBehemoth*                        Behemoth_02;                                       // 0x0020(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fbadge_wrapper_thx_unreal              BadgeInfoWrapper;                                  // 0x0028(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+	struct Fbadge_wrapper_thx_unreal              BadgeInfoWrapper;                                  // 0x0028(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	struct Fplayer_highlight_info                 MoTHData;                                          // 0x0038(0x0020)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         TeamScore;                                         // 0x0058(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_5C[0x4];                                       // 0x005C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Fplayer_score_wrapper                  PlayerScores;                                      // 0x0060(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-	TArray<struct FArchonLoot>                    Loot;                                              // 0x0070(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	struct Fplayer_score_wrapper                  PlayerScores;                                      // 0x0060(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+	TArray<struct FArchonLoot>                    Loot;                                              // 0x0070(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_player_controller_interface_C_EndMission;
 

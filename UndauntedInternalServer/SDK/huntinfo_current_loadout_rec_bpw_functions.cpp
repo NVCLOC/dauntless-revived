@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntinfo_current_loadout_rec_bpw_C::ExecuteUbergraph_huntinfo_current_loadout_rec_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntinfo_current_loadout_rec_bpw_C", "ExecuteUbergraph_huntinfo_current_loadout_rec_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntinfo_current_loadout_rec_bpw_C", "ExecuteUbergraph_huntinfo_current_loadout_rec_bpw", FuncInfo);
 
 	Params::huntinfo_current_loadout_rec_bpw_C_ExecuteUbergraph_huntinfo_current_loadout_rec_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uhuntinfo_current_loadout_rec_bpw_C::ExecuteUbergraph_huntinfo_current_load
 
 void Uhuntinfo_current_loadout_rec_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntinfo_current_loadout_rec_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -59,10 +55,8 @@ void Uhuntinfo_current_loadout_rec_bpw_C::Construct()
 
 void Uhuntinfo_current_loadout_rec_bpw_C::UpdateRecommendedStats(const class FString& PlayerHuntId, const class FString& MatchmakerHuntID, class UPlayerLoadoutViewModel* PlayerLoadout)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntinfo_current_loadout_rec_bpw_C", "UpdateRecommendedStats");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateRecommendedStats", FnName));
 
 	Params::huntinfo_current_loadout_rec_bpw_C_UpdateRecommendedStats Parms{};
 
@@ -85,10 +79,8 @@ void Uhuntinfo_current_loadout_rec_bpw_C::UpdateRecommendedStats(const class FSt
 
 void Uhuntinfo_current_loadout_rec_bpw_C::GetBehemothElement(const class FString& PlayerHuntId, const class FString& MatchmakerHuntID, float* DeltaPower, EArchonElementType* BehemothWeakness, EArchonElementType* BehemothResistance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntinfo_current_loadout_rec_bpw_C", "GetBehemothElement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothElement", FnName));
 
 	Params::huntinfo_current_loadout_rec_bpw_C_GetBehemothElement Parms{};
 
@@ -117,10 +109,8 @@ void Uhuntinfo_current_loadout_rec_bpw_C::GetBehemothElement(const class FString
 
 void Uhuntinfo_current_loadout_rec_bpw_C::CalculateDeltaArmorResistance(const class FString& PlayerHuntId, const class FString& MatchmakerHuntID, float* Delta_Resistance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntinfo_current_loadout_rec_bpw_C", "CalculateDeltaArmorResistance");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateDeltaArmorResistance", FnName));
 
 	Params::huntinfo_current_loadout_rec_bpw_C_CalculateDeltaArmorResistance Parms{};
 
@@ -143,10 +133,8 @@ void Uhuntinfo_current_loadout_rec_bpw_C::CalculateDeltaArmorResistance(const cl
 
 void Uhuntinfo_current_loadout_rec_bpw_C::GetElementalWeakness(class UArchonInventoryItem_Armour* Armor_Item, EArchonElementType Element_Type, float* Elemental_Weakness)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntinfo_current_loadout_rec_bpw_C", "GetElementalWeakness");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetElementalWeakness", FnName));
 
 	Params::huntinfo_current_loadout_rec_bpw_C_GetElementalWeakness Parms{};
 
@@ -167,10 +155,8 @@ void Uhuntinfo_current_loadout_rec_bpw_C::GetElementalWeakness(class UArchonInve
 
 void Uhuntinfo_current_loadout_rec_bpw_C::ToggleLoadoutStatsVisibility(bool IsLoadoutReady)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntinfo_current_loadout_rec_bpw_C", "ToggleLoadoutStatsVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ToggleLoadoutStatsVisibility", FnName));
 
 	Params::huntinfo_current_loadout_rec_bpw_C_ToggleLoadoutStatsVisibility Parms{};
 

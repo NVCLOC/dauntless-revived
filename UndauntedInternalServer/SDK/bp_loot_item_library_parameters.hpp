@@ -10,51 +10,51 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "behemoth_metadata_structs.hpp"
-#include "threat_level_data_structs.hpp"
-#include "GameplayTags_structs.hpp"
-#include "data_table_row_and_quantity_structs.hpp"
-#include "tagged_item_and_progress_rewards_structs.hpp"
-#include "OnlineSubsystemPhoenix_structs.hpp"
-#include "behemoth_states_enum_structs.hpp"
 #include "player_loot_instance_structs.hpp"
+#include "GameplayTags_structs.hpp"
+#include "threat_level_data_structs.hpp"
+#include "tagged_item_and_progress_rewards_structs.hpp"
+#include "data_table_row_and_quantity_structs.hpp"
+#include "OnlineSubsystemPhoenix_structs.hpp"
 #include "conditional_loot_structs.hpp"
 #include "conditional_break_data_structs.hpp"
-#include "behemoth_bodypart_type_structs.hpp"
 #include "tag_float_struct_structs.hpp"
+#include "behemoth_bodypart_type_structs.hpp"
 #include "condition_requirement_type_structs.hpp"
+#include "behemoth_states_enum_structs.hpp"
+#include "Engine_structs.hpp"
 
 
 SDK_NAMESPACE_START
 SDK_PARAM_NAMESPACE_START
 
 // Function bp_loot_item_library.bp_loot_item_library_C.SetLootItemDetails
-// 0x0468 (0x0468 - 0x0000)
+// 0x0458 (0x0458 - 0x0000)
 struct bp_loot_item_library_C_SetLootItemDetails final
 {
 public:
-	TArray<struct FArchonLoot>                    InLoot;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FArchonLoot>                    InLoot;                                            // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	const class UObject*                          WorldContextObject;                                // 0x0010(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FArchonLoot>                    Loot;                                              // 0x0020(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FArchonLoot>                    Results;                                           // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FArchonLoot>                    Loot;                                              // 0x0020(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FArchonLoot>                    Results;                                           // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0040(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x0048(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FArchonLoot                            CallFunc_Array_Get_Item;                           // 0x0050(0x0060)()
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x00B0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_B4[0x4];                                       // 0x00B4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x00B8(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x03F0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3F1[0x3];                                      // 0x03F1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x03F4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x03F8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3F9[0x3];                                      // 0x03F9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x03FC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct FArchonLoot                            K2Node_MakeStruct_ArchonLoot;                      // 0x0400(0x0060)()
-	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0460(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x00B8(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x03E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3E1[0x3];                                      // 0x03E1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x03E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x03E8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3E9[0x3];                                      // 0x03E9(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x03EC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FArchonLoot                            K2Node_MakeStruct_ArchonLoot;                      // 0x03F0(0x0060)()
+	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0450(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_bp_loot_item_library_C_SetLootItemDetails;
 
@@ -264,7 +264,7 @@ public:
 DUMPER7_ASSERTS_bp_loot_item_library_C_PassesGenericLootCondition;
 
 // Function bp_loot_item_library.bp_loot_item_library_C.GetShinyCategoryForItem
-// 0x0370 (0x0370 - 0x0000)
+// 0x0360 (0x0360 - 0x0000)
 struct bp_loot_item_library_C_GetShinyCategoryForItem final
 {
 public:
@@ -273,8 +273,8 @@ public:
 	class FName                                   ShinyDropCategory;                                 // 0x0010(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x0018(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0020(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0030(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0368(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0030(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0358(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_bp_loot_item_library_C_GetShinyCategoryForItem;
 
@@ -284,13 +284,13 @@ struct bp_loot_item_library_C_FindIndexOfPlayerInLootInstanceArray final
 {
 public:
 	class APlayerState*                           PlayerState;                                       // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fplayer_loot_instance>          LootInstanceArray;                                 // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct Fplayer_loot_instance>          LootInstanceArray;                                 // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Index_0;                                           // 0x0020(0x0004)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x002C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	struct Fplayer_loot_instance                  CallFunc_Array_Get_Item;                           // 0x0030(0x0020)(HasGetValueTypeHash)
+	struct Fplayer_loot_instance                  CallFunc_Array_Get_Item;                           // 0x0030(0x0020)(ZeroConstructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_EqualEqual_ObjectObject_ReturnValue;      // 0x0051(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_52[0x2];                                       // 0x0052(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
@@ -299,11 +299,11 @@ public:
 DUMPER7_ASSERTS_bp_loot_item_library_C_FindIndexOfPlayerInLootInstanceArray;
 
 // Function bp_loot_item_library.bp_loot_item_library_C.GetMaxRarityOfItems
-// 0x03E8 (0x03E8 - 0x0000)
+// 0x03D8 (0x03D8 - 0x0000)
 struct bp_loot_item_library_C_GetMaxRarityOfItems final
 {
 public:
-	TArray<struct FGiveItemInfo>                  ItemInfos;                                         // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGiveItemInfo>                  ItemInfos;                                         // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	EItemRarityLevelType                          MaxRarity;                                         // 0x0018(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CreateShinyEvenIfLowRarity;                        // 0x0019(0x0001)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -317,20 +317,20 @@ public:
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x003C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FGiveItemInfo                          CallFunc_Array_Get_Item;                           // 0x0040(0x0050)()
 	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0090(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x00A0(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x03D8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Array_Contains_ReturnValue;               // 0x03D9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3DA[0x2];                                      // 0x03DA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x03DC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	bool                                          CallFunc_Greater_ByteByte_ReturnValue;             // 0x03E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x03E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	uint8                                         Pad_3E2[0x2];                                      // 0x03E2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x03E4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x00A0(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x03C8(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Array_Contains_ReturnValue;               // 0x03C9(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3CA[0x2];                                      // 0x03CA(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x03CC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	bool                                          CallFunc_Greater_ByteByte_ReturnValue;             // 0x03D0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x03D1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	uint8                                         Pad_3D2[0x2];                                      // 0x03D2(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
+	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x03D4(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_bp_loot_item_library_C_GetMaxRarityOfItems;
 
 // Function bp_loot_item_library.bp_loot_item_library_C.GetItemRarity
-// 0x0370 (0x0370 - 0x0000)
+// 0x0360 (0x0360 - 0x0000)
 struct bp_loot_item_library_C_GetItemRarity final
 {
 public:
@@ -340,8 +340,8 @@ public:
 	uint8                                         Pad_11[0x7];                                       // 0x0011(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class UArchonCatalog*                         CallFunc_GetArchonCatalog_ReturnValue;             // 0x0018(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x0020(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0030(0x0338)()
-	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0368(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
+	struct FArchonCatalogItem                     CallFunc_GetCatalogItem_OutCatalogItem;            // 0x0030(0x0328)()
+	bool                                          CallFunc_GetCatalogItem_ReturnValue;               // 0x0358(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 };
 DUMPER7_ASSERTS_bp_loot_item_library_C_GetItemRarity;
 
@@ -350,12 +350,12 @@ DUMPER7_ASSERTS_bp_loot_item_library_C_GetItemRarity;
 struct bp_loot_item_library_C_UnpackPlayfabItemsWithQuantity final
 {
 public:
-	TArray<struct FPlayFabCatalogItemQuantity>    ItemsWithQuantity;                                 // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FPlayFabCatalogItemQuantity>    ItemsWithQuantity;                                 // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class AArchonInventory*                       Inventory;                                         // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FPlayFabCatalogItemQuantity>    UnpackedItemsWithQuantity;                         // 0x0020(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FGiveItemInfo>                  L_GiveItemInfos;                                   // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct FPlayFabCatalogItemQuantity>    L_UnpackedItems;                                   // 0x0040(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FPlayFabCatalogItemQuantity>    UnpackedItemsWithQuantity;                         // 0x0020(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FGiveItemInfo>                  L_GiveItemInfos;                                   // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct FPlayFabCatalogItemQuantity>    L_UnpackedItems;                                   // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0050(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0058(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -372,11 +372,11 @@ public:
 	struct FPlayFabCatalogItemQuantity            K2Node_MakeStruct_PlayFabCatalogItemQuantity;      // 0x00F0(0x0018)()
 	int32                                         Temp_int_Loop_Counter_Variable_1;                  // 0x0108(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_10C[0x4];                                      // 0x010C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FGiveItemInfo>                  CallFunc_UnpackItems_ReturnValue;                  // 0x0110(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGiveItemInfo>                  CallFunc_UnpackItems_ReturnValue;                  // 0x0110(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_Less_IntInt_ReturnValue_1;                // 0x0120(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_121[0x3];                                      // 0x0121(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         CallFunc_Add_IntInt_ReturnValue_1;                 // 0x0124(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FGiveItemSource>                K2Node_MakeArray_Array;                            // 0x0128(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGiveItemSource>                K2Node_MakeArray_Array;                            // 0x0128(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FGiveItemInfo                          K2Node_MakeStruct_GiveItemInfo;                    // 0x0138(0x0050)()
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x0188(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Add_ReturnValue_1;                  // 0x018C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -424,10 +424,10 @@ public:
 	class FName                                   MetadataTableName;                                 // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 PlayerHuntId;                                      // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0018(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fdata_table_row_and_quantity>   ItemRewards;                                       // 0x0020(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FProgressTrackRank>             ProgressionRewards;                                // 0x0030(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<struct FProgressTrackRank>             L_ProgressionRewards;                              // 0x0040(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Fdata_table_row_and_quantity>   L_ItemRewards;                                     // 0x0050(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fdata_table_row_and_quantity>   ItemRewards;                                       // 0x0020(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FProgressTrackRank>             ProgressionRewards;                                // 0x0030(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<struct FProgressTrackRank>             L_ProgressionRewards;                              // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct Fdata_table_row_and_quantity>   L_ItemRewards;                                     // 0x0050(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct Fbehemoth_metadata                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x0060(0x0200)(HasGetValueTypeHash)
 	bool                                          CallFunc_GetDataTableRowFromName_ReturnValue;      // 0x0260(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_261[0x3];                                      // 0x0261(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -446,7 +446,7 @@ public:
 	bool                                          CallFunc_Less_IntInt_ReturnValue;                  // 0x0304(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_EqualEqual_GameplayTag_ReturnValue;       // 0x0305(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_306[0x2];                                      // 0x0306(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x0308(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x0308(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FGameplayTagContainer                  CallFunc_MakeGameplayTagContainerFromArray_ReturnValue; // 0x0318(0x0020)()
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue_1;          // 0x0338(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FPlayerHuntTableData                   CallFunc_GetDataTableRowFromName_OutRow_2;         // 0x0340(0x0208)()
@@ -466,12 +466,12 @@ public:
 	int32                                         BehemothPower;                                     // 0x0008(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UObject*                                __WorldContext;                                    // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FPlayFabCatalogItemQuantity>    LootArray;                                         // 0x0018(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct FPlayFabCatalogItemQuantity>    LootArray;                                         // 0x0018(0x0010)(Parm, OutParm, ZeroConstructor)
 	float                                         L_StarScale;                                       // 0x0028(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   L_IslandReward;                                    // 0x002C(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FName                                   L_BehemothReward;                                  // 0x0034(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         L_TotalRewardAmount;                               // 0x003C(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FPlayFabCatalogItemQuantity>    L_LootArray;                                       // 0x0040(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FPlayFabCatalogItemQuantity>    L_LootArray;                                       // 0x0040(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	bool                                          CallFunc_GetCurrentIslandSpec_FoundSpec;           // 0x0050(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FIslandDirectorSpec                    CallFunc_GetCurrentIslandSpec_IslandDirectorSpec;  // 0x0058(0x0070)(ContainsInstancedReference)

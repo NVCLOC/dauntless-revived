@@ -23,36 +23,12 @@ SDK_NAMESPACE_START
 
 void Uhunt_panel_tabs_bpw_C::ExecuteUbergraph_hunt_panel_tabs_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_panel_tabs_bpw_C", "ExecuteUbergraph_hunt_panel_tabs_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "hunt_panel_tabs_bpw_C", "ExecuteUbergraph_hunt_panel_tabs_bpw", FuncInfo);
 
 	Params::hunt_panel_tabs_bpw_C_ExecuteUbergraph_hunt_panel_tabs_bpw Parms{};
 
 	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function hunt_panel_tabs_bpw.hunt_panel_tabs_bpw_C.UpdateButtonHints
-// (Event, Protected, HasOutParams, BlueprintEvent)
-// Parameters:
-// const TSoftObjectPtr<class UTexture2D>& PreviousButton                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-// const TSoftObjectPtr<class UTexture2D>& NextButton                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
-
-void Uhunt_panel_tabs_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_panel_tabs_bpw_C", "UpdateButtonHints");
-
-	Params::hunt_panel_tabs_bpw_C_UpdateButtonHints Parms{};
-
-	Parms.PreviousButton = PreviousButton;
-	Parms.NextButton = NextButton;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -63,10 +39,8 @@ void Uhunt_panel_tabs_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UTextu
 
 void Uhunt_panel_tabs_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_panel_tabs_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -79,10 +53,8 @@ void Uhunt_panel_tabs_bpw_C::Construct()
 
 void Uhunt_panel_tabs_bpw_C::OnLoaded_A058EA6248D678A919D5DF9113441625(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_panel_tabs_bpw_C", "OnLoaded_A058EA6248D678A919D5DF9113441625");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF9113441625", FnName));
 
 	Params::hunt_panel_tabs_bpw_C_OnLoaded_A058EA6248D678A919D5DF9113441625 Parms{};
 
@@ -99,14 +71,32 @@ void Uhunt_panel_tabs_bpw_C::OnLoaded_A058EA6248D678A919D5DF9113441625(class UOb
 
 void Uhunt_panel_tabs_bpw_C::OnLoaded_A058EA6248D678A919D5DF91BD988965(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hunt_panel_tabs_bpw_C", "OnLoaded_A058EA6248D678A919D5DF91BD988965");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_A058EA6248D678A919D5DF91BD988965", FnName));
 
 	Params::hunt_panel_tabs_bpw_C_OnLoaded_A058EA6248D678A919D5DF91BD988965 Parms{};
 
 	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function hunt_panel_tabs_bpw.hunt_panel_tabs_bpw_C.UpdateButtonHints
+// (Event, Protected, HasOutParams, BlueprintEvent)
+// Parameters:
+// const TSoftObjectPtr<class UTexture2D>& PreviousButton                                         (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+// const TSoftObjectPtr<class UTexture2D>& NextButton                                             (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, UObjectWrapper, HasGetValueTypeHash)
+
+void Uhunt_panel_tabs_bpw_C::UpdateButtonHints(const TSoftObjectPtr<class UTexture2D>& PreviousButton, const TSoftObjectPtr<class UTexture2D>& NextButton)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateButtonHints", FnName));
+
+	Params::hunt_panel_tabs_bpw_C_UpdateButtonHints Parms{};
+
+	Parms.PreviousButton = PreviousButton;
+	Parms.NextButton = NextButton;
 
 	UObject::ProcessEvent(Func, &Parms);
 }

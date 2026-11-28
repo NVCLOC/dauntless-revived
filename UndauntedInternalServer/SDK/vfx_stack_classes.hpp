@@ -10,9 +10,9 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_classes.hpp"
-#include "vfx_struct_structs.hpp"
 #include "vfx_states_structs.hpp"
+#include "vfx_struct_structs.hpp"
+#include "CoreUObject_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -22,7 +22,7 @@ SDK_NAMESPACE_START
 class Uvfx_stack_C final : public UObject
 {
 public:
-	TArray<struct Fvfx_struct>                    ActiveVFX;                                         // 0x0028(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fvfx_struct>                    ActiveVFX;                                         // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void Add(const struct Fvfx_struct& VFX);

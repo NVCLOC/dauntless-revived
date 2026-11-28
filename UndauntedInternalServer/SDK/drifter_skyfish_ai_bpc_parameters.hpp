@@ -50,6 +50,15 @@ public:
 };
 DUMPER7_ASSERTS_drifter_skyfish_ai_bpc_C_ReceiveTick;
 
+// Function drifter_skyfish_ai_bpc.drifter_skyfish_ai_bpc_C.GetCurrentVelocity
+// 0x0008 (0x0008 - 0x0000)
+struct drifter_skyfish_ai_bpc_C_GetCurrentVelocity final
+{
+public:
+	struct FVector2D                              OutCurrentVelocity;                                // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_drifter_skyfish_ai_bpc_C_GetCurrentVelocity;
+
 // Function drifter_skyfish_ai_bpc.drifter_skyfish_ai_bpc_C.GetSourceName
 // 0x0020 (0x0020 - 0x0000)
 struct drifter_skyfish_ai_bpc_C_GetSourceName final
@@ -59,15 +68,6 @@ public:
 	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0010(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_drifter_skyfish_ai_bpc_C_GetSourceName;
-
-// Function drifter_skyfish_ai_bpc.drifter_skyfish_ai_bpc_C.GetCurrentVelocity
-// 0x0008 (0x0008 - 0x0000)
-struct drifter_skyfish_ai_bpc_C_GetCurrentVelocity final
-{
-public:
-	struct FVector2D                              OutCurrentVelocity;                                // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_drifter_skyfish_ai_bpc_C_GetCurrentVelocity;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

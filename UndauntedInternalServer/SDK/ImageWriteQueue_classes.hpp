@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 class UImageWriteBlueprintLibrary final : public UBlueprintFunctionLibrary
 {
 public:
-	static void ExportToDisk(class UTexture* Texture, const class FString& Filename, const struct FImageWriteOptions& Options);
+	static void ExportToDisk(class UTexture* Texture, const class FString& FileName, const struct FImageWriteOptions& Options);
 
 public:
 	static class UClass* StaticClass()

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Upickup_notification_item_bpw_C::ExecuteUbergraph_pickup_notification_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "ExecuteUbergraph_pickup_notification_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "pickup_notification_item_bpw_C", "ExecuteUbergraph_pickup_notification_item_bpw", FuncInfo);
 
 	Params::pickup_notification_item_bpw_C_ExecuteUbergraph_pickup_notification_item_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Upickup_notification_item_bpw_C::ExecuteUbergraph_pickup_notification_item_
 
 void Upickup_notification_item_bpw_C::OnTimeOut()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "OnTimeOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTimeOut", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Upickup_notification_item_bpw_C::OnTimeOut()
 
 void Upickup_notification_item_bpw_C::LoadIcon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "LoadIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadIcon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Upickup_notification_item_bpw_C::LoadIcon()
 
 void Upickup_notification_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Upickup_notification_item_bpw_C::Construct()
 
 void Upickup_notification_item_bpw_C::OnLoaded_267A00A8405FB467C655939BD8A06C34(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "OnLoaded_267A00A8405FB467C655939BD8A06C34");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939BD8A06C34", FnName));
 
 	Params::pickup_notification_item_bpw_C_OnLoaded_267A00A8405FB467C655939BD8A06C34 Parms{};
 
@@ -105,10 +95,8 @@ void Upickup_notification_item_bpw_C::OnLoaded_267A00A8405FB467C655939BD8A06C34(
 
 struct FSlateColor Upickup_notification_item_bpw_C::GetTextColor()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "GetTextColor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTextColor", FnName));
 
 	Params::pickup_notification_item_bpw_C_GetTextColor Parms{};
 
@@ -125,10 +113,8 @@ struct FSlateColor Upickup_notification_item_bpw_C::GetTextColor()
 
 struct FLinearColor Upickup_notification_item_bpw_C::GetBorderColor()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "GetBorderColor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBorderColor", FnName));
 
 	Params::pickup_notification_item_bpw_C_GetBorderColor Parms{};
 
@@ -145,10 +131,8 @@ struct FLinearColor Upickup_notification_item_bpw_C::GetBorderColor()
 
 struct FSlateColor Upickup_notification_item_bpw_C::GetTextNumberColor()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "GetTextNumberColor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTextNumberColor", FnName));
 
 	Params::pickup_notification_item_bpw_C_GetTextNumberColor Parms{};
 
@@ -165,10 +149,8 @@ struct FSlateColor Upickup_notification_item_bpw_C::GetTextNumberColor()
 
 void Upickup_notification_item_bpw_C::UpdateTextOpacity(class UTextBlock* Text_Field)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "UpdateTextOpacity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTextOpacity", FnName));
 
 	Params::pickup_notification_item_bpw_C_UpdateTextOpacity Parms{};
 
@@ -185,10 +167,8 @@ void Upickup_notification_item_bpw_C::UpdateTextOpacity(class UTextBlock* Text_F
 
 struct FSlateColor Upickup_notification_item_bpw_C::GetBackgroundColor()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "GetBackgroundColor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBackgroundColor", FnName));
 
 	Params::pickup_notification_item_bpw_C_GetBackgroundColor Parms{};
 
@@ -206,10 +186,8 @@ struct FSlateColor Upickup_notification_item_bpw_C::GetBackgroundColor()
 
 void Upickup_notification_item_bpw_C::GetTransitionColor(const struct FLinearColor& Base_Color, struct FLinearColor* TransitionColor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "GetTransitionColor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTransitionColor", FnName));
 
 	Params::pickup_notification_item_bpw_C_GetTransitionColor Parms{};
 
@@ -229,10 +207,8 @@ void Upickup_notification_item_bpw_C::GetTransitionColor(const struct FLinearCol
 
 struct FLinearColor Upickup_notification_item_bpw_C::GetShadowColor()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "GetShadowColor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetShadowColor", FnName));
 
 	Params::pickup_notification_item_bpw_C_GetShadowColor Parms{};
 
@@ -249,10 +225,8 @@ struct FLinearColor Upickup_notification_item_bpw_C::GetShadowColor()
 
 class FText Upickup_notification_item_bpw_C::GetItemCount()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "GetItemCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetItemCount", FnName));
 
 	Params::pickup_notification_item_bpw_C_GetItemCount Parms{};
 
@@ -269,10 +243,8 @@ class FText Upickup_notification_item_bpw_C::GetItemCount()
 
 void Upickup_notification_item_bpw_C::GetItemIcon(TSoftObjectPtr<class UTexture2D>* Icon)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("pickup_notification_item_bpw_C", "GetItemIcon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetItemIcon", FnName));
 
 	Params::pickup_notification_item_bpw_C_GetItemIcon Parms{};
 

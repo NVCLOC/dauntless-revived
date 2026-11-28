@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_npc_interact_accept_quest_bpw_C::ExecuteUbergraph_w_npc_interact_accept_quest_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_accept_quest_bpw_C", "ExecuteUbergraph_w_npc_interact_accept_quest_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_npc_interact_accept_quest_bpw_C", "ExecuteUbergraph_w_npc_interact_accept_quest_bpw", FuncInfo);
 
 	Params::w_npc_interact_accept_quest_bpw_C_ExecuteUbergraph_w_npc_interact_accept_quest_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_npc_interact_accept_quest_bpw_C::ExecuteUbergraph_w_npc_interact_accept_
 
 void Uw_npc_interact_accept_quest_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_accept_quest_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_npc_interact_accept_quest_bpw_C::Construct()
 
 void Uw_npc_interact_accept_quest_bpw_C::CheckQuestStatus()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_accept_quest_bpw_C", "CheckQuestStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckQuestStatus", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_npc_interact_accept_quest_bpw_C::CheckQuestStatus()
 
 void Uw_npc_interact_accept_quest_bpw_C::AcceptQuest()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_accept_quest_bpw_C", "AcceptQuest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AcceptQuest", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_npc_interact_accept_quest_bpw_C::AcceptQuest()
 
 void Uw_npc_interact_accept_quest_bpw_C::CloseMenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_accept_quest_bpw_C", "CloseMenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CloseMenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Uw_npc_interact_accept_quest_bpw_C::CloseMenu()
 
 void Uw_npc_interact_accept_quest_bpw_C::DeclineQuest()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_accept_quest_bpw_C", "DeclineQuest");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeclineQuest", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void Uw_npc_interact_accept_quest_bpw_C::DeclineQuest()
 
 class UWidget* Uw_npc_interact_accept_quest_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_accept_quest_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_npc_interact_accept_quest_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -135,10 +121,8 @@ class UWidget* Uw_npc_interact_accept_quest_bpw_C::GetDefaultFocusedWidget()
 
 struct FEventReply Uw_npc_interact_accept_quest_bpw_C::OnKeyDown(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_accept_quest_bpw_C", "OnKeyDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyDown", FnName));
 
 	Params::w_npc_interact_accept_quest_bpw_C_OnKeyDown Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uoptions_screen_bpw_C::ExecuteUbergraph_options_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_screen_bpw_C", "ExecuteUbergraph_options_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "options_screen_bpw_C", "ExecuteUbergraph_options_screen_bpw", FuncInfo);
 
 	Params::options_screen_bpw_C_ExecuteUbergraph_options_screen_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uoptions_screen_bpw_C::ExecuteUbergraph_options_screen_bpw(int32 EntryPoint
 
 void Uoptions_screen_bpw_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_screen_bpw_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uoptions_screen_bpw_C::OnScreenHideBeginEvent()
 
 void Uoptions_screen_bpw_C::OnResetCategory()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_screen_bpw_C", "OnResetCategory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResetCategory", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uoptions_screen_bpw_C::OnResetCategory()
 
 void Uoptions_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_screen_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uoptions_screen_bpw_C::Construct()
 
 void Uoptions_screen_bpw_C::OnCloseToS()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_screen_bpw_C", "OnCloseToS");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCloseToS", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Uoptions_screen_bpw_C::OnCloseToS()
 
 void Uoptions_screen_bpw_C::OnOpenToS()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_screen_bpw_C", "OnOpenToS");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOpenToS", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void Uoptions_screen_bpw_C::OnOpenToS()
 
 class UWidget* Uoptions_screen_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("options_screen_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::options_screen_bpw_C_GetDefaultFocusedWidget Parms{};
 

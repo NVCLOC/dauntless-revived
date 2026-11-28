@@ -215,14 +215,12 @@ ECharacterGender UCharacterGenderStatic::ParseGender(const class FString& InGend
 // Function LocalizationFramework.DialogLocalizationAsset.CollectLinesToTranslateBlueprint
 // (Event, Public, HasOutParams, BlueprintEvent, Const)
 // Parameters:
-// TArray<struct FDialogTextForTranslation>&ToTranslate                                            (Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<struct FDialogTextForTranslation>&ToTranslate                                            (Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 
 void IDialogLocalizationAsset::CollectLinesToTranslateBlueprint(TArray<struct FDialogTextForTranslation>& ToTranslate) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("DialogLocalizationAsset", "CollectLinesToTranslateBlueprint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CollectLinesToTranslateBlueprint", FnName));
 
 	Params::DialogLocalizationAsset_CollectLinesToTranslateBlueprint Parms{};
 
@@ -263,14 +261,12 @@ void UDialogLocalizationAssetLibrary::RegisterClassForLocalization(class UObject
 // (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const class UObject*                    TargetObject                                           (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TMap<class FString, class FString>*     LocalizationContext                                    (Parm, OutParm, NativeAccessSpecifierPublic)
+// TMap<class FString, class FString>*     LocalizationContext                                    (Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void IDialogLocalizationContextCollector::CollectContextBlueprint(const class UObject* TargetObject, TMap<class FString, class FString>* LocalizationContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("DialogLocalizationContextCollector", "CollectContextBlueprint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CollectContextBlueprint", FnName));
 
 	Params::DialogLocalizationContextCollector_CollectContextBlueprint Parms{};
 
@@ -287,7 +283,7 @@ void IDialogLocalizationContextCollector::CollectContextBlueprint(const class UO
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // const class UObject*                    Object                                                 (ConstParm, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TMap<class FString, class FString>*     LocalizationContext                                    (Parm, OutParm, NativeAccessSpecifierPublic)
+// TMap<class FString, class FString>*     LocalizationContext                                    (Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void UDialogLocalizationContextCollectorStatic::CollectContextFrom(const class UObject* Object, TMap<class FString, class FString>* LocalizationContext)
 {

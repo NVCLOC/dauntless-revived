@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iskyfish_velocity_source_interface_C::GetCurrentVelocity(struct FVector2D* OutCurrentVelocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("skyfish_velocity_source_interface_C", "GetCurrentVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentVelocity", FnName));
 
 	Params::skyfish_velocity_source_interface_C_GetCurrentVelocity Parms{};
 
@@ -44,10 +42,8 @@ void Iskyfish_velocity_source_interface_C::GetCurrentVelocity(struct FVector2D* 
 
 void Iskyfish_velocity_source_interface_C::GetSourceName(class FString* OutText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("skyfish_velocity_source_interface_C", "GetSourceName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSourceName", FnName));
 
 	Params::skyfish_velocity_source_interface_C_GetSourceName Parms{};
 

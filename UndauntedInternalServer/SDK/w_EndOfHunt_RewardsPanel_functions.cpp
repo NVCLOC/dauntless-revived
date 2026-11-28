@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_EndOfHunt_RewardsPanel_C::ExecuteUbergraph_w_EndOfHunt_RewardsPanel(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "ExecuteUbergraph_w_EndOfHunt_RewardsPanel");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_EndOfHunt_RewardsPanel_C", "ExecuteUbergraph_w_EndOfHunt_RewardsPanel", FuncInfo);
 
 	Params::w_EndOfHunt_RewardsPanel_C_ExecuteUbergraph_w_EndOfHunt_RewardsPanel Parms{};
 
@@ -41,10 +39,8 @@ void Uw_EndOfHunt_RewardsPanel_C::ExecuteUbergraph_w_EndOfHunt_RewardsPanel(int3
 
 void Uw_EndOfHunt_RewardsPanel_C::HuntFailure_HideUnusedElements()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "HuntFailure_HideUnusedElements");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HuntFailure_HideUnusedElements", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_EndOfHunt_RewardsPanel_C::HuntFailure_HideUnusedElements()
 
 void Uw_EndOfHunt_RewardsPanel_C::TriggerCoreXP()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "TriggerCoreXP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerCoreXP", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_EndOfHunt_RewardsPanel_C::TriggerCoreXP()
 
 void Uw_EndOfHunt_RewardsPanel_C::GrantCore()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "GrantCore");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GrantCore", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_EndOfHunt_RewardsPanel_C::GrantCore()
 
 void Uw_EndOfHunt_RewardsPanel_C::TransitionToBehemothStuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "TransitionToBehemothStuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TransitionToBehemothStuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Uw_EndOfHunt_RewardsPanel_C::TransitionToBehemothStuff()
 
 void Uw_EndOfHunt_RewardsPanel_C::Stage1b___Behemoth_Stuff()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Stage1b - Behemoth Stuff");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stage1b - Behemoth Stuff", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Uw_EndOfHunt_RewardsPanel_C::Stage1b___Behemoth_Stuff()
 
 void Uw_EndOfHunt_RewardsPanel_C::Play_Stage1A___Gathered()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Play Stage1A - Gathered");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play Stage1A - Gathered", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +111,8 @@ void Uw_EndOfHunt_RewardsPanel_C::Play_Stage1A___Gathered()
 
 void Uw_EndOfHunt_RewardsPanel_C::PlayeExitAnim()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "PlayeExitAnim");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayeExitAnim", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +123,8 @@ void Uw_EndOfHunt_RewardsPanel_C::PlayeExitAnim()
 
 void Uw_EndOfHunt_RewardsPanel_C::Animate_Core_Rewards()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Animate Core Rewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Animate Core Rewards", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +135,8 @@ void Uw_EndOfHunt_RewardsPanel_C::Animate_Core_Rewards()
 
 void Uw_EndOfHunt_RewardsPanel_C::Animate_Break_Parts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Animate Break Parts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Animate Break Parts", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +147,8 @@ void Uw_EndOfHunt_RewardsPanel_C::Animate_Break_Parts()
 
 void Uw_EndOfHunt_RewardsPanel_C::OrganizeLoot()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "OrganizeLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OrganizeLoot", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -181,10 +159,8 @@ void Uw_EndOfHunt_RewardsPanel_C::OrganizeLoot()
 
 void Uw_EndOfHunt_RewardsPanel_C::AnimateGatherables()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "AnimateGatherables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimateGatherables", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -195,24 +171,20 @@ void Uw_EndOfHunt_RewardsPanel_C::AnimateGatherables()
 
 void Uw_EndOfHunt_RewardsPanel_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function w_EndOfHunt_RewardsPanel.w_EndOfHunt_RewardsPanel_C.Gathered_MakeGridArrays
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uw_EndOfHunt_RewardsPanel_C::Gathered_MakeGridArrays()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Gathered_MakeGridArrays");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Gathered_MakeGridArrays", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -223,24 +195,20 @@ void Uw_EndOfHunt_RewardsPanel_C::Gathered_MakeGridArrays()
 
 void Uw_EndOfHunt_RewardsPanel_C::Gathered_LoadGridData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Gathered_LoadGridData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Gathered_LoadGridData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function w_EndOfHunt_RewardsPanel.w_EndOfHunt_RewardsPanel_C.Breakparts_MakeGridArrays
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void Uw_EndOfHunt_RewardsPanel_C::Breakparts_MakeGridArrays()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Breakparts_MakeGridArrays");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Breakparts_MakeGridArrays", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -251,10 +219,8 @@ void Uw_EndOfHunt_RewardsPanel_C::Breakparts_MakeGridArrays()
 
 void Uw_EndOfHunt_RewardsPanel_C::Breakparts_LoadGridData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Breakparts_LoadGridData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Breakparts_LoadGridData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -267,10 +233,8 @@ void Uw_EndOfHunt_RewardsPanel_C::Breakparts_LoadGridData()
 
 class FText Uw_EndOfHunt_RewardsPanel_C::Get_aethCore_txt_CoreStackCount_Text_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Get_aethCore_txt_CoreStackCount_Text_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_aethCore_txt_CoreStackCount_Text_0", FnName));
 
 	Params::w_EndOfHunt_RewardsPanel_C_Get_aethCore_txt_CoreStackCount_Text_0 Parms{};
 
@@ -287,10 +251,8 @@ class FText Uw_EndOfHunt_RewardsPanel_C::Get_aethCore_txt_CoreStackCount_Text_0(
 
 class FText Uw_EndOfHunt_RewardsPanel_C::Get_styleCore_txt_StackCount_Text_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Get_styleCore_txt_StackCount_Text_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_styleCore_txt_StackCount_Text_0", FnName));
 
 	Params::w_EndOfHunt_RewardsPanel_C_Get_styleCore_txt_StackCount_Text_0 Parms{};
 
@@ -308,10 +270,8 @@ class FText Uw_EndOfHunt_RewardsPanel_C::Get_styleCore_txt_StackCount_Text_0()
 
 void Uw_EndOfHunt_RewardsPanel_C::HandleCoreXP(int32 EarnedXP, const class FString& InputPin)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "HandleCoreXP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleCoreXP", FnName));
 
 	Params::w_EndOfHunt_RewardsPanel_C_HandleCoreXP Parms{};
 
@@ -329,10 +289,8 @@ void Uw_EndOfHunt_RewardsPanel_C::HandleCoreXP(int32 EarnedXP, const class FStri
 
 class FText Uw_EndOfHunt_RewardsPanel_C::GetText_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "GetText_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetText_0", FnName));
 
 	Params::w_EndOfHunt_RewardsPanel_C_GetText_0 Parms{};
 
@@ -347,10 +305,8 @@ class FText Uw_EndOfHunt_RewardsPanel_C::GetText_0()
 
 void Uw_EndOfHunt_RewardsPanel_C::CountCoreXP_Up()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "CountCoreXP_Up");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CountCoreXP_Up", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -363,10 +319,8 @@ void Uw_EndOfHunt_RewardsPanel_C::CountCoreXP_Up()
 
 float Uw_EndOfHunt_RewardsPanel_C::Get_ProgressBar_CoreXP_Percent_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_EndOfHunt_RewardsPanel_C", "Get_ProgressBar_CoreXP_Percent_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get_ProgressBar_CoreXP_Percent_0", FnName));
 
 	Params::w_EndOfHunt_RewardsPanel_C_Get_ProgressBar_CoreXP_Percent_0 Parms{};
 

@@ -16,26 +16,6 @@
 
 SDK_NAMESPACE_START
 
-// Function eblade_postprocess_animbp_new.eblade_postprocess_animbp_new_C.ExecuteUbergraph_eblade_postprocess_animbp_new
-// (Final, UbergraphFunction)
-// Parameters:
-// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Ueblade_postprocess_animbp_new_C::ExecuteUbergraph_eblade_postprocess_animbp_new(int32 EntryPoint)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eblade_postprocess_animbp_new_C", "ExecuteUbergraph_eblade_postprocess_animbp_new");
-
-	Params::eblade_postprocess_animbp_new_C_ExecuteUbergraph_eblade_postprocess_animbp_new Parms{};
-
-	Parms.EntryPoint = EntryPoint;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function eblade_postprocess_animbp_new.eblade_postprocess_animbp_new_C.AnimGraph
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
@@ -44,10 +24,8 @@ void Ueblade_postprocess_animbp_new_C::ExecuteUbergraph_eblade_postprocess_animb
 
 void Ueblade_postprocess_animbp_new_C::AnimGraph(const struct FPoseLink& InPose, struct FPoseLink* AnimGraph_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("eblade_postprocess_animbp_new_C", "AnimGraph");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimGraph", FnName));
 
 	Params::eblade_postprocess_animbp_new_C_AnimGraph Parms{};
 
@@ -57,6 +35,24 @@ void Ueblade_postprocess_animbp_new_C::AnimGraph(const struct FPoseLink& InPose,
 
 	if (AnimGraph_0 != nullptr)
 		*AnimGraph_0 = std::move(Parms.AnimGraph_0);
+}
+
+
+// Function eblade_postprocess_animbp_new.eblade_postprocess_animbp_new_C.ExecuteUbergraph_eblade_postprocess_animbp_new
+// (Final, UbergraphFunction)
+// Parameters:
+// int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Ueblade_postprocess_animbp_new_C::ExecuteUbergraph_eblade_postprocess_animbp_new(int32 EntryPoint)
+{
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "eblade_postprocess_animbp_new_C", "ExecuteUbergraph_eblade_postprocess_animbp_new", FuncInfo);
+
+	Params::eblade_postprocess_animbp_new_C_ExecuteUbergraph_eblade_postprocess_animbp_new Parms{};
+
+	Parms.EntryPoint = EntryPoint;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 

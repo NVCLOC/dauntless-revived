@@ -10,24 +10,24 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 #include "AkAudio_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_options_keybinding.w_options_keybinding_C
-// 0x0008 (0x0438 - 0x0430)
+// 0x0008 (0x0430 - 0x0428)
 class Uw_options_keybinding_C final : public UOptionsKeyBindingWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0430(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0428(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_w_options_keybinding(int32 EntryPoint);
-	void OnViewModelUpdate();
 	void BndEvt__RowButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature();
+	void OnViewModelUpdate();
 
 public:
 	static class UClass* StaticClass()

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_voip_confirmation_popup_bpw_C::ExecuteUbergraph_w_voip_confirmation_popup_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_voip_confirmation_popup_bpw_C", "ExecuteUbergraph_w_voip_confirmation_popup_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_voip_confirmation_popup_bpw_C", "ExecuteUbergraph_w_voip_confirmation_popup_bpw", FuncInfo);
 
 	Params::w_voip_confirmation_popup_bpw_C_ExecuteUbergraph_w_voip_confirmation_popup_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_voip_confirmation_popup_bpw_C::ExecuteUbergraph_w_voip_confirmation_popu
 
 void Uw_voip_confirmation_popup_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_voip_confirmation_popup_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_voip_confirmation_popup_bpw_C_PreConstruct Parms{};
 
@@ -63,10 +59,8 @@ void Uw_voip_confirmation_popup_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_voip_confirmation_popup_bpw_C::SetFooterText(bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_voip_confirmation_popup_bpw_C", "SetFooterText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFooterText", FnName));
 
 	Params::w_voip_confirmation_popup_bpw_C_SetFooterText Parms{};
 
@@ -83,10 +77,8 @@ void Uw_voip_confirmation_popup_bpw_C::SetFooterText(bool bUsingGamepad)
 
 void Uw_voip_confirmation_popup_bpw_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_voip_confirmation_popup_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::w_voip_confirmation_popup_bpw_C_OnInputSwap Parms{};
 
@@ -96,29 +88,25 @@ void Uw_voip_confirmation_popup_bpw_C::OnInputSwap(const bool bUsingGamepad)
 }
 
 
-// Function w_voip_confirmation_popup_bpw.w_voip_confirmation_popup_bpw_C.OnDismissPressed
-// (Event, Protected, BlueprintEvent)
-
-void Uw_voip_confirmation_popup_bpw_C::OnDismissPressed()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_voip_confirmation_popup_bpw_C", "OnDismissPressed");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_voip_confirmation_popup_bpw.w_voip_confirmation_popup_bpw_C.OnConfirmPressed
 // (Event, Protected, BlueprintEvent)
 
 void Uw_voip_confirmation_popup_bpw_C::OnConfirmPressed()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnConfirmPressed", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_voip_confirmation_popup_bpw_C", "OnConfirmPressed");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_voip_confirmation_popup_bpw.w_voip_confirmation_popup_bpw_C.OnDismissPressed
+// (Event, Protected, BlueprintEvent)
+
+void Uw_voip_confirmation_popup_bpw_C::OnDismissPressed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDismissPressed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

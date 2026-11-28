@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uglobal_loading_dispatcher_C::ExecuteUbergraph_global_loading_dispatcher(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_loading_dispatcher_C", "ExecuteUbergraph_global_loading_dispatcher");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "global_loading_dispatcher_C", "ExecuteUbergraph_global_loading_dispatcher", FuncInfo);
 
 	Params::global_loading_dispatcher_C_ExecuteUbergraph_global_loading_dispatcher Parms{};
 
@@ -41,10 +39,8 @@ void Uglobal_loading_dispatcher_C::ExecuteUbergraph_global_loading_dispatcher(in
 
 void Uglobal_loading_dispatcher_C::OnReset()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_loading_dispatcher_C", "OnReset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReset", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uglobal_loading_dispatcher_C::OnReset()
 
 void Uglobal_loading_dispatcher_C::IsLoadingScreenClosed(bool* Return_Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_loading_dispatcher_C", "IsLoadingScreenClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLoadingScreenClosed", FnName));
 
 	Params::global_loading_dispatcher_C_IsLoadingScreenClosed Parms{};
 
@@ -76,10 +70,8 @@ void Uglobal_loading_dispatcher_C::IsLoadingScreenClosed(bool* Return_Value)
 
 void Uglobal_loading_dispatcher_C::LoadingScreenClosed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_loading_dispatcher_C", "LoadingScreenClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LoadingScreenClosed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

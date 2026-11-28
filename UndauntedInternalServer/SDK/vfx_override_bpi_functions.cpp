@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Ivfx_override_bpi_C::OverrideVFX(const struct FVector& Location, const struct FRotator& Rotation, class AActor* Owner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("vfx_override_bpi_C", "OverrideVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OverrideVFX", FnName));
 
 	Params::vfx_override_bpi_C_OverrideVFX Parms{};
 

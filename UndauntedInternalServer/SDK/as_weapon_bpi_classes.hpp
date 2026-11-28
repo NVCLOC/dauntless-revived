@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass as_weapon_bpi.as_weapon_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Ias_weapon_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Ias_weapon_bpi_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetAetherStrikersMesh(class USceneComponent** AetherStrikersMesh);
 	void GetComboColor(struct FLinearColor* ComboColor);

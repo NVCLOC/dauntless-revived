@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Urevive_ab_C::ExecuteUbergraph_revive_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("revive_ab_C", "ExecuteUbergraph_revive_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "revive_ab_C", "ExecuteUbergraph_revive_ab", FuncInfo);
 
 	Params::revive_ab_C_ExecuteUbergraph_revive_ab Parms{};
 
@@ -43,10 +41,8 @@ void Urevive_ab_C::ExecuteUbergraph_revive_ab(int32 EntryPoint)
 
 void Urevive_ab_C::K2_ActivateAbilityFromEvent(const struct FGameplayEventData& EventData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("revive_ab_C", "K2_ActivateAbilityFromEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbilityFromEvent", FnName));
 
 	Params::revive_ab_C_K2_ActivateAbilityFromEvent Parms{};
 
@@ -56,57 +52,13 @@ void Urevive_ab_C::K2_ActivateAbilityFromEvent(const struct FGameplayEventData& 
 }
 
 
-// Function revive_ab.revive_ab_C.OnFinish_969C43114E8C915EEEFFD984680F13EA
-// (BlueprintCallable, BlueprintEvent)
-
-void Urevive_ab_C::OnFinish_969C43114E8C915EEEFFD984680F13EA()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("revive_ab_C", "OnFinish_969C43114E8C915EEEFFD984680F13EA");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function revive_ab.revive_ab_C.OnCompleted_C226FCD64D92176DC81B569C6C08C69B
-// (BlueprintCallable, BlueprintEvent)
-
-void Urevive_ab_C::OnCompleted_C226FCD64D92176DC81B569C6C08C69B()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("revive_ab_C", "OnCompleted_C226FCD64D92176DC81B569C6C08C69B");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function revive_ab.revive_ab_C.OnBlendOut_C226FCD64D92176DC81B569C6C08C69B
 // (BlueprintCallable, BlueprintEvent)
 
 void Urevive_ab_C::OnBlendOut_C226FCD64D92176DC81B569C6C08C69B()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("revive_ab_C", "OnBlendOut_C226FCD64D92176DC81B569C6C08C69B");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function revive_ab.revive_ab_C.OnInterrupted_C226FCD64D92176DC81B569C6C08C69B
-// (BlueprintCallable, BlueprintEvent)
-
-void Urevive_ab_C::OnInterrupted_C226FCD64D92176DC81B569C6C08C69B()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("revive_ab_C", "OnInterrupted_C226FCD64D92176DC81B569C6C08C69B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBlendOut_C226FCD64D92176DC81B569C6C08C69B", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +69,44 @@ void Urevive_ab_C::OnInterrupted_C226FCD64D92176DC81B569C6C08C69B()
 
 void Urevive_ab_C::OnCancelled_C226FCD64D92176DC81B569C6C08C69B()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCancelled_C226FCD64D92176DC81B569C6C08C69B", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("revive_ab_C", "OnCancelled_C226FCD64D92176DC81B569C6C08C69B");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function revive_ab.revive_ab_C.OnCompleted_C226FCD64D92176DC81B569C6C08C69B
+// (BlueprintCallable, BlueprintEvent)
+
+void Urevive_ab_C::OnCompleted_C226FCD64D92176DC81B569C6C08C69B()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCompleted_C226FCD64D92176DC81B569C6C08C69B", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function revive_ab.revive_ab_C.OnFinish_969C43114E8C915EEEFFD984680F13EA
+// (BlueprintCallable, BlueprintEvent)
+
+void Urevive_ab_C::OnFinish_969C43114E8C915EEEFFD984680F13EA()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_969C43114E8C915EEEFFD984680F13EA", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function revive_ab.revive_ab_C.OnInterrupted_C226FCD64D92176DC81B569C6C08C69B
+// (BlueprintCallable, BlueprintEvent)
+
+void Urevive_ab_C::OnInterrupted_C226FCD64D92176DC81B569C6C08C69B()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInterrupted_C226FCD64D92176DC81B569C6C08C69B", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -20,10 +20,8 @@ SDK_NAMESPACE_START
 
 void Ibanner_bpi_C::DisableBannerVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("banner_bpi_C", "DisableBannerVFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DisableBannerVFX", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }

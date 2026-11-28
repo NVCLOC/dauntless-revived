@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Inpc_animation_interface_C::SetIsEntering(bool IsEntering)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("npc_animation_interface_C", "SetIsEntering");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetIsEntering", FnName));
 
 	Params::npc_animation_interface_C_SetIsEntering Parms{};
 
@@ -43,10 +41,8 @@ void Inpc_animation_interface_C::SetIsEntering(bool IsEntering)
 
 void Inpc_animation_interface_C::SetIsInteracting(bool IsInteracting_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("npc_animation_interface_C", "SetIsInteracting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetIsInteracting", FnName));
 
 	Params::npc_animation_interface_C_SetIsInteracting Parms{};
 
@@ -63,10 +59,8 @@ void Inpc_animation_interface_C::SetIsInteracting(bool IsInteracting_)
 
 void Inpc_animation_interface_C::SetReadyToTransition(bool ReadyToTransition_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("npc_animation_interface_C", "SetReadyToTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetReadyToTransition", FnName));
 
 	Params::npc_animation_interface_C_SetReadyToTransition Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_pulse_C::ExecuteUbergraph_w_pulse(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pulse_C", "ExecuteUbergraph_w_pulse");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_pulse_C", "ExecuteUbergraph_w_pulse", FuncInfo);
 
 	Params::w_pulse_C_ExecuteUbergraph_w_pulse Parms{};
 
@@ -41,10 +39,8 @@ void Uw_pulse_C::ExecuteUbergraph_w_pulse(int32 EntryPoint)
 
 void Uw_pulse_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_pulse_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

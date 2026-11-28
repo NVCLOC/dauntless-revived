@@ -16,13 +16,12 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass huntpass_progressbar_bpw.huntpass_progressbar_bpw_C
-// 0x0018 (0x0510 - 0x04F8)
+// 0x0010 (0x0500 - 0x04F0)
 class Uhuntpass_progressbar_bpw_C final : public UHuntPassProgressWidget
 {
 public:
-	class UProgressBar*                           GainedXPBar;                                       // 0x04F8(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UTextBlock*                             PlayerLevel;                                       // 0x0500(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class UTextBlock*                             UserProgressAmount;                                // 0x0508(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             PlayerLevel;                                       // 0x04F0(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             UserProgressAmount;                                // 0x04F8(0x0008)(ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

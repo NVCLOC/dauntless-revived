@@ -35,7 +35,7 @@ public:
 	TDelegate<void(float Alpha)>                  K2Node_CreateDelegate_OutputDelegate;              // 0x0040(0x0010)(ZeroConstructor, NoDestructor)
 	bool                                          CallFunc_IsOwnedByLocalClient_ReturnValue;         // 0x0050(0x0001)(ConstParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_51[0x7];                                       // 0x0051(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FVector2D>                      K2Node_Event_Destinations;                         // 0x0058(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FVector2D>                      K2Node_Event_Destinations;                         // 0x0058(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0068(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector2D                              CallFunc_Array_Get_Item;                           // 0x006C(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x0074(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -47,7 +47,7 @@ DUMPER7_ASSERTS_glider_skyfish_ai_bpc_C_ExecuteUbergraph_glider_skyfish_ai_bpc;
 struct glider_skyfish_ai_bpc_C_SetNewDestinations final
 {
 public:
-	TArray<struct FVector2D>                      Destinations;                                      // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FVector2D>                      Destinations;                                      // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 };
 DUMPER7_ASSERTS_glider_skyfish_ai_bpc_C_SetNewDestinations;
 
@@ -103,6 +103,15 @@ public:
 };
 DUMPER7_ASSERTS_glider_skyfish_ai_bpc_C_StartMovement;
 
+// Function glider_skyfish_ai_bpc.glider_skyfish_ai_bpc_C.GetCurrentVelocity
+// 0x0008 (0x0008 - 0x0000)
+struct glider_skyfish_ai_bpc_C_GetCurrentVelocity final
+{
+public:
+	struct FVector2D                              OutCurrentVelocity;                                // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+};
+DUMPER7_ASSERTS_glider_skyfish_ai_bpc_C_GetCurrentVelocity;
+
 // Function glider_skyfish_ai_bpc.glider_skyfish_ai_bpc_C.GetSourceName
 // 0x0020 (0x0020 - 0x0000)
 struct glider_skyfish_ai_bpc_C_GetSourceName final
@@ -112,15 +121,6 @@ public:
 	class FString                                 CallFunc_GetDisplayName_ReturnValue;               // 0x0010(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_glider_skyfish_ai_bpc_C_GetSourceName;
-
-// Function glider_skyfish_ai_bpc.glider_skyfish_ai_bpc_C.GetCurrentVelocity
-// 0x0008 (0x0008 - 0x0000)
-struct glider_skyfish_ai_bpc_C_GetCurrentVelocity final
-{
-public:
-	struct FVector2D                              OutCurrentVelocity;                                // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-};
-DUMPER7_ASSERTS_glider_skyfish_ai_bpc_C_GetCurrentVelocity;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

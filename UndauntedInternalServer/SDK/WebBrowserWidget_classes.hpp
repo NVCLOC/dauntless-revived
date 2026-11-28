@@ -17,15 +17,15 @@
 SDK_NAMESPACE_START
 
 // Class WebBrowserWidget.WebBrowser
-// 0x0058 (0x01C0 - 0x0168)
+// 0x0058 (0x01B8 - 0x0160)
 class UWebBrowser final : public UWidget
 {
 public:
-	TMulticastInlineDelegate<void(const class FText& Text)> OnUrlChanged;                            // 0x0168(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	TMulticastInlineDelegate<void(const class FString& URL, const class FString& frame)> OnBeforePopup; // 0x0178(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
-	class FString                                 InitialURL;                                        // 0x0188(0x0010)(Edit, ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	bool                                          bSupportsTransparency;                             // 0x0198(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
-	uint8                                         Pad_199[0x27];                                     // 0x0199(0x0027)(Fixing Struct Size After Last Property [ Dumper-7 ])
+	TMulticastInlineDelegate<void(const class FText& Text)> OnUrlChanged;                            // 0x0160(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	TMulticastInlineDelegate<void(const class FString& URL, const class FString& frame)> OnBeforePopup; // 0x0170(0x0010)(ZeroConstructor, InstancedReference, BlueprintAssignable, NativeAccessSpecifierPublic)
+	class FString                                 InitialURL;                                        // 0x0180(0x0010)(Edit, ZeroConstructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	bool                                          bSupportsTransparency;                             // 0x0190(0x0001)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, Protected, HasGetValueTypeHash, NativeAccessSpecifierProtected)
+	uint8                                         Pad_191[0x27];                                     // 0x0191(0x0027)(Fixing Struct Size After Last Property [ Dumper-7 ])
 
 public:
 	void ExecuteJavascript(const class FString& ScriptText);

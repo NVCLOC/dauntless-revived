@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aglobal_modifier_actor_bp_C::ExecuteUbergraph_global_modifier_actor_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_modifier_actor_bp_C", "ExecuteUbergraph_global_modifier_actor_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "global_modifier_actor_bp_C", "ExecuteUbergraph_global_modifier_actor_bp", FuncInfo);
 
 	Params::global_modifier_actor_bp_C_ExecuteUbergraph_global_modifier_actor_bp Parms{};
 
@@ -46,10 +44,8 @@ void Aglobal_modifier_actor_bp_C::ExecuteUbergraph_global_modifier_actor_bp(int3
 
 void Aglobal_modifier_actor_bp_C::GetDamageRow(class FName DamageKey, struct FDamageTableData* DamageRow, float* DamageScale, bool* RowFound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("global_modifier_actor_bp_C", "GetDamageRow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDamageRow", FnName));
 
 	Params::global_modifier_actor_bp_C_GetDamageRow Parms{};
 

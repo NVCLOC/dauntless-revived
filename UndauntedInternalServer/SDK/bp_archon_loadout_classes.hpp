@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass bp_archon_loadout.bp_archon_loadout_C
-// 0x0008 (0x0830 - 0x0828)
+// 0x0008 (0x07F8 - 0x07F0)
 class Abp_archon_loadout_C final : public AArchonLoadout
 {
 public:
-	class USceneComponent*                        DefaultSceneRoot;                                  // 0x0828(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
+	class USceneComponent*                        DefaultSceneRoot;                                  // 0x07F0(0x0008)(BlueprintVisible, ZeroConstructor, InstancedReference, IsPlainOldData, NonTransactional, NoDestructor, HasGetValueTypeHash)
 
 public:
 	void UserConstructionScript();

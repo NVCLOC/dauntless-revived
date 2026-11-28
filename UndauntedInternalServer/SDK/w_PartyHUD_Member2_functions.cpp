@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_PartyHUD_Member2_C::ExecuteUbergraph_w_PartyHUD_Member2(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_PartyHUD_Member2_C", "ExecuteUbergraph_w_PartyHUD_Member2");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_PartyHUD_Member2_C", "ExecuteUbergraph_w_PartyHUD_Member2", FuncInfo);
 
 	Params::w_PartyHUD_Member2_C_ExecuteUbergraph_w_PartyHUD_Member2 Parms{};
 
@@ -41,10 +39,8 @@ void Uw_PartyHUD_Member2_C::ExecuteUbergraph_w_PartyHUD_Member2(int32 EntryPoint
 
 void Uw_PartyHUD_Member2_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_PartyHUD_Member2_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_PartyHUD_Member2_C::Construct()
 
 void Uw_PartyHUD_Member2_C::From_Party_Member(struct FArchonPartyMember& PartyMember)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_PartyHUD_Member2_C", "From Party Member");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"From Party Member", FnName));
 
 	Params::w_PartyHUD_Member2_C_From_Party_Member Parms{};
 
@@ -79,10 +73,8 @@ void Uw_PartyHUD_Member2_C::From_Party_Member(struct FArchonPartyMember& PartyMe
 
 class AArchonPartyClient* Uw_PartyHUD_Member2_C::Get_Party_Client()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_PartyHUD_Member2_C", "Get Party Client");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Party Client", FnName));
 
 	Params::w_PartyHUD_Member2_C_Get_Party_Client Parms{};
 
@@ -99,10 +91,8 @@ class AArchonPartyClient* Uw_PartyHUD_Member2_C::Get_Party_Client()
 
 ESlateVisibility Uw_PartyHUD_Member2_C::GetVisibilityForVoipIcons()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_PartyHUD_Member2_C", "GetVisibilityForVoipIcons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVisibilityForVoipIcons", FnName));
 
 	Params::w_PartyHUD_Member2_C_GetVisibilityForVoipIcons Parms{};
 

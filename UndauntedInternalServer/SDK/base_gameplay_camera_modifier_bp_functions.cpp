@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Ubase_gameplay_camera_modifier_bp_C::BlueprintModifyRelativeCameraTransform(float DeltaTime, const struct FTransform& CurrentRelativeTransform, struct FTransform* NewRelativeTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameplay_camera_modifier_bp_C", "BlueprintModifyRelativeCameraTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintModifyRelativeCameraTransform", FnName));
 
 	Params::base_gameplay_camera_modifier_bp_C_BlueprintModifyRelativeCameraTransform Parms{};
 
@@ -49,10 +47,8 @@ void Ubase_gameplay_camera_modifier_bp_C::BlueprintModifyRelativeCameraTransform
 
 void Ubase_gameplay_camera_modifier_bp_C::GetAlphaChangeFraction(float* AlphaChangeFraction)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameplay_camera_modifier_bp_C", "GetAlphaChangeFraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAlphaChangeFraction", FnName));
 
 	Params::base_gameplay_camera_modifier_bp_C_GetAlphaChangeFraction Parms{};
 
@@ -72,10 +68,8 @@ void Ubase_gameplay_camera_modifier_bp_C::GetAlphaChangeFraction(float* AlphaCha
 
 void Ubase_gameplay_camera_modifier_bp_C::BlueprintModifyRelativeSpringArmLength(float DeltaTime, float RelativeSpringArmLength, float* NewRelativeSpringArmLength)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_gameplay_camera_modifier_bp_C", "BlueprintModifyRelativeSpringArmLength");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintModifyRelativeSpringArmLength", FnName));
 
 	Params::base_gameplay_camera_modifier_bp_C_BlueprintModifyRelativeSpringArmLength Parms{};
 

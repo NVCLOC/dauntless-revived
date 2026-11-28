@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UChat_MenuRoot_bpw_C::ExecuteUbergraph_Chat_MenuRoot_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "ExecuteUbergraph_Chat_MenuRoot_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "Chat_MenuRoot_bpw_C", "ExecuteUbergraph_Chat_MenuRoot_bpw", FuncInfo);
 
 	Params::Chat_MenuRoot_bpw_C_ExecuteUbergraph_Chat_MenuRoot_bpw Parms{};
 
@@ -43,10 +41,8 @@ void UChat_MenuRoot_bpw_C::ExecuteUbergraph_Chat_MenuRoot_bpw(int32 EntryPoint)
 
 void UChat_MenuRoot_bpw_C::OnChatModeChanged(const EClientChatMessageMode& ChatMode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "OnChatModeChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnChatModeChanged", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_OnChatModeChanged Parms{};
 
@@ -61,10 +57,8 @@ void UChat_MenuRoot_bpw_C::OnChatModeChanged(const EClientChatMessageMode& ChatM
 
 void UChat_MenuRoot_bpw_C::Close_Chat_Window()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Close Chat Window");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close Chat Window", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void UChat_MenuRoot_bpw_C::Close_Chat_Window()
 
 void UChat_MenuRoot_bpw_C::InputSwap(bool Using_Gamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_InputSwap Parms{};
 
@@ -95,10 +87,8 @@ void UChat_MenuRoot_bpw_C::InputSwap(bool Using_Gamepad)
 
 void UChat_MenuRoot_bpw_C::Fixup_Chat_Rooms()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Fixup Chat Rooms");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Fixup Chat Rooms", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void UChat_MenuRoot_bpw_C::Fixup_Chat_Rooms()
 
 void UChat_MenuRoot_bpw_C::On_Chat_SystemReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "On Chat SystemReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Chat SystemReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void UChat_MenuRoot_bpw_C::On_Chat_SystemReady()
 
 void UChat_MenuRoot_bpw_C::OnKeyMappingUpdate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "OnKeyMappingUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyMappingUpdate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void UChat_MenuRoot_bpw_C::OnKeyMappingUpdate()
 
 void UChat_MenuRoot_bpw_C::Focus_to_Whisper_Mode(const class FString& Player_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Focus to Whisper Mode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Focus to Whisper Mode", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_Focus_to_Whisper_Mode Parms{};
 
@@ -155,14 +139,12 @@ void UChat_MenuRoot_bpw_C::Focus_to_Whisper_Mode(const class FString& Player_Nam
 // Function Chat_MenuRoot_bpw.Chat_MenuRoot_bpw_C.OnBroadcastMessagesUpdated
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FArchonBroadcastMessage>&Messages                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FArchonBroadcastMessage>&Messages                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void UChat_MenuRoot_bpw_C::OnBroadcastMessagesUpdated(const TArray<struct FArchonBroadcastMessage>& Messages)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "OnBroadcastMessagesUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBroadcastMessagesUpdated", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_OnBroadcastMessagesUpdated Parms{};
 
@@ -177,10 +159,8 @@ void UChat_MenuRoot_bpw_C::OnBroadcastMessagesUpdated(const TArray<struct FArcho
 
 void UChat_MenuRoot_bpw_C::Exit_Chat_Rooms()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Exit Chat Rooms");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Exit Chat Rooms", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,10 +171,8 @@ void UChat_MenuRoot_bpw_C::Exit_Chat_Rooms()
 
 void UChat_MenuRoot_bpw_C::Destruct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Destruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -208,10 +186,8 @@ void UChat_MenuRoot_bpw_C::Destruct()
 
 void UChat_MenuRoot_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_Tick Parms{};
 
@@ -229,10 +205,8 @@ void UChat_MenuRoot_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDelt
 
 void UChat_MenuRoot_bpw_C::Focus_Chat_Window(bool GameplayMode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Focus Chat Window");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Focus Chat Window", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_Focus_Chat_Window Parms{};
 
@@ -247,10 +221,8 @@ void UChat_MenuRoot_bpw_C::Focus_Chat_Window(bool GameplayMode)
 
 void UChat_MenuRoot_bpw_C::Escape_Chat_Window()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Escape Chat Window");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Escape Chat Window", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -261,10 +233,8 @@ void UChat_MenuRoot_bpw_C::Escape_Chat_Window()
 
 void UChat_MenuRoot_bpw_C::Join_Chat_Rooms()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Join Chat Rooms");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Join Chat Rooms", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -275,10 +245,8 @@ void UChat_MenuRoot_bpw_C::Join_Chat_Rooms()
 
 void UChat_MenuRoot_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -291,10 +259,8 @@ void UChat_MenuRoot_bpw_C::Construct()
 
 class FString UChat_MenuRoot_bpw_C::Get_Party_Chat_Channel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Get Party Chat Channel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Party Chat Channel", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_Get_Party_Chat_Channel Parms{};
 
@@ -311,10 +277,8 @@ class FString UChat_MenuRoot_bpw_C::Get_Party_Chat_Channel()
 
 void UChat_MenuRoot_bpw_C::Is_Chat_System_Ready(bool* Ready)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Is Chat System Ready");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Is Chat System Ready", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_Is_Chat_System_Ready Parms{};
 
@@ -333,10 +297,8 @@ void UChat_MenuRoot_bpw_C::Is_Chat_System_Ready(bool* Ready)
 
 bool UChat_MenuRoot_bpw_C::Should_Show_Message(struct FBPChatClientMessage& InMessage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Should Show Message");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Should Show Message", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_Should_Show_Message Parms{};
 
@@ -355,10 +317,8 @@ bool UChat_MenuRoot_bpw_C::Should_Show_Message(struct FBPChatClientMessage& InMe
 
 void UChat_MenuRoot_bpw_C::Scroll_to_End_Next_Frame()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Scroll to End Next Frame");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Scroll to End Next Frame", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -371,10 +331,8 @@ void UChat_MenuRoot_bpw_C::Scroll_to_End_Next_Frame()
 
 void UChat_MenuRoot_bpw_C::Set_Whisper_Reply_Player_Name(struct FBPChatClientMessage& InMessage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Set Whisper Reply Player Name");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Whisper Reply Player Name", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_Set_Whisper_Reply_Player_Name Parms{};
 
@@ -394,10 +352,8 @@ void UChat_MenuRoot_bpw_C::Set_Whisper_Reply_Player_Name(struct FBPChatClientMes
 
 bool UChat_MenuRoot_bpw_C::Is_Valid_Channel(const class FString& Room)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Is Valid Channel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Is Valid Channel", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_Is_Valid_Channel Parms{};
 
@@ -414,10 +370,8 @@ bool UChat_MenuRoot_bpw_C::Is_Valid_Channel(const class FString& Room)
 
 void UChat_MenuRoot_bpw_C::RefreshHintText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "RefreshHintText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshHintText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -430,10 +384,8 @@ void UChat_MenuRoot_bpw_C::RefreshHintText()
 
 bool UChat_MenuRoot_bpw_C::Can_Focus_Chat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "Can Focus Chat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Can Focus Chat", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_Can_Focus_Chat Parms{};
 
@@ -448,10 +400,8 @@ bool UChat_MenuRoot_bpw_C::Can_Focus_Chat()
 
 void UChat_MenuRoot_bpw_C::FixupMainChatRoom()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "FixupMainChatRoom");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FixupMainChatRoom", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -464,10 +414,8 @@ void UChat_MenuRoot_bpw_C::FixupMainChatRoom()
 
 void UChat_MenuRoot_bpw_C::ShowAllMessages(float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "ShowAllMessages");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowAllMessages", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_ShowAllMessages Parms{};
 
@@ -484,10 +432,8 @@ void UChat_MenuRoot_bpw_C::ShowAllMessages(float Duration)
 
 void UChat_MenuRoot_bpw_C::AddChatClientMessage(struct FBPChatClientMessage& InMessage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "AddChatClientMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddChatClientMessage", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_AddChatClientMessage Parms{};
 
@@ -507,10 +453,8 @@ void UChat_MenuRoot_bpw_C::AddChatClientMessage(struct FBPChatClientMessage& InM
 
 bool UChat_MenuRoot_bpw_C::IsPagebreakMessage(struct FBPChatClientMessage& InMessage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "IsPagebreakMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsPagebreakMessage", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_IsPagebreakMessage Parms{};
 
@@ -531,10 +475,8 @@ bool UChat_MenuRoot_bpw_C::IsPagebreakMessage(struct FBPChatClientMessage& InMes
 
 void UChat_MenuRoot_bpw_C::HideChatSystem(bool DisableChatInput)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "HideChatSystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideChatSystem", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_HideChatSystem Parms{};
 
@@ -549,10 +491,8 @@ void UChat_MenuRoot_bpw_C::HideChatSystem(bool DisableChatInput)
 
 void UChat_MenuRoot_bpw_C::ShowChatSystem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "ShowChatSystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowChatSystem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -565,10 +505,8 @@ void UChat_MenuRoot_bpw_C::ShowChatSystem()
 
 void UChat_MenuRoot_bpw_C::UpdateChatCallouts(bool ShowCallout)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "UpdateChatCallouts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateChatCallouts", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_UpdateChatCallouts Parms{};
 
@@ -586,10 +524,8 @@ void UChat_MenuRoot_bpw_C::UpdateChatCallouts(bool ShowCallout)
 
 bool UChat_MenuRoot_bpw_C::IsEmojiMessage(struct FBPChatClientMessage& InMessage)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "IsEmojiMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsEmojiMessage", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_IsEmojiMessage Parms{};
 
@@ -610,10 +546,8 @@ bool UChat_MenuRoot_bpw_C::IsEmojiMessage(struct FBPChatClientMessage& InMessage
 
 void UChat_MenuRoot_bpw_C::OnPaint(struct FPaintContext& Context) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("Chat_MenuRoot_bpw_C", "OnPaint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPaint", FnName));
 
 	Params::Chat_MenuRoot_bpw_C_OnPaint Parms{};
 

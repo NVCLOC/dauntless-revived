@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umultiple_options_generic_popup_bpw_C::ExecuteUbergraph_multiple_options_generic_popup_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("multiple_options_generic_popup_bpw_C", "ExecuteUbergraph_multiple_options_generic_popup_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "multiple_options_generic_popup_bpw_C", "ExecuteUbergraph_multiple_options_generic_popup_bpw", FuncInfo);
 
 	Params::multiple_options_generic_popup_bpw_C_ExecuteUbergraph_multiple_options_generic_popup_bpw Parms{};
 
@@ -36,29 +34,25 @@ void Umultiple_options_generic_popup_bpw_C::ExecuteUbergraph_multiple_options_ge
 }
 
 
-// Function multiple_options_generic_popup_bpw.multiple_options_generic_popup_bpw_C.OnScreenHideBeginEvent
-// (Event, Protected, BlueprintEvent)
-
-void Umultiple_options_generic_popup_bpw_C::OnScreenHideBeginEvent()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("multiple_options_generic_popup_bpw_C", "OnScreenHideBeginEvent");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function multiple_options_generic_popup_bpw.multiple_options_generic_popup_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Umultiple_options_generic_popup_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("multiple_options_generic_popup_bpw_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function multiple_options_generic_popup_bpw.multiple_options_generic_popup_bpw_C.OnScreenHideBeginEvent
+// (Event, Protected, BlueprintEvent)
+
+void Umultiple_options_generic_popup_bpw_C::OnScreenHideBeginEvent()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

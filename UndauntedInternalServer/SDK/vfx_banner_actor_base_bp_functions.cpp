@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Avfx_banner_actor_base_bp_C::ExecuteUbergraph_vfx_banner_actor_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_actor_base_bp_C", "ExecuteUbergraph_vfx_banner_actor_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "vfx_banner_actor_base_bp_C", "ExecuteUbergraph_vfx_banner_actor_base_bp", FuncInfo);
 
 	Params::vfx_banner_actor_base_bp_C_ExecuteUbergraph_vfx_banner_actor_base_bp Parms{};
 
@@ -44,10 +42,8 @@ void Avfx_banner_actor_base_bp_C::ExecuteUbergraph_vfx_banner_actor_base_bp(int3
 
 void Avfx_banner_actor_base_bp_C::OnOwnerEndPlay(class AActor* Actor, EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_actor_base_bp_C", "OnOwnerEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOwnerEndPlay", FnName));
 
 	Params::vfx_banner_actor_base_bp_C_OnOwnerEndPlay Parms{};
 
@@ -58,29 +54,25 @@ void Avfx_banner_actor_base_bp_C::OnOwnerEndPlay(class AActor* Actor, EEndPlayRe
 }
 
 
-// Function vfx_banner_actor_base_bp.vfx_banner_actor_base_bp_C.ReceiveBeginPlay
-// (Event, Protected, BlueprintEvent)
-
-void Avfx_banner_actor_base_bp_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_actor_base_bp_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function vfx_banner_actor_base_bp.vfx_banner_actor_base_bp_C.DisableBannerVFX
 // (Public, BlueprintCallable, BlueprintEvent)
 
 void Avfx_banner_actor_base_bp_C::DisableBannerVFX()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableBannerVFX", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_banner_actor_base_bp_C", "DisableBannerVFX");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function vfx_banner_actor_base_bp.vfx_banner_actor_base_bp_C.ReceiveBeginPlay
+// (Event, Protected, BlueprintEvent)
+
+void Avfx_banner_actor_base_bp_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

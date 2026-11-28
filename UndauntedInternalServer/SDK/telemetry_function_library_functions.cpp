@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Utelemetry_function_library_C::Get_Playfab_IDs(class AActor* Character_or_Controller, class UObject* __WorldContext, class FString* Player_ID, class FString* Character_ID)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "Get Playfab IDs");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "Get Playfab IDs", FuncInfo);
 
 	Params::telemetry_function_library_C_Get_Playfab_IDs Parms{};
 
@@ -47,18 +45,16 @@ void Utelemetry_function_library_C::Get_Playfab_IDs(class AActor* Character_or_C
 
 
 // Function telemetry_function_library.telemetry_function_library_C.Get All Archon Player Controllers
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UObject*                          World_Context_Object                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonPlayerController*>* Archon_Player_Controllers                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonPlayerController*>* Archon_Player_Controllers                              (Parm, OutParm, ZeroConstructor)
 
 void Utelemetry_function_library_C::Get_All_Archon_Player_Controllers(class UObject* World_Context_Object, class UObject* __WorldContext, TArray<class AArchonPlayerController*>* Archon_Player_Controllers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "Get All Archon Player Controllers");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "Get All Archon Player Controllers", FuncInfo);
 
 	Params::telemetry_function_library_C_Get_All_Archon_Player_Controllers Parms{};
 
@@ -80,10 +76,8 @@ void Utelemetry_function_library_C::Get_All_Archon_Player_Controllers(class UObj
 
 void Utelemetry_function_library_C::Behemoth_Spawn_Telemetry(class AArchonBehemoth* Inspected_Behemoth, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "Behemoth Spawn Telemetry");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "Behemoth Spawn Telemetry", FuncInfo);
 
 	Params::telemetry_function_library_C_Behemoth_Spawn_Telemetry Parms{};
 
@@ -107,10 +101,8 @@ void Utelemetry_function_library_C::Behemoth_Spawn_Telemetry(class AArchonBehemo
 
 void Utelemetry_function_library_C::Format_Vector_to_JSON(const struct FVector& Position_Vector, const class FString& Field_Name, const class FString& X_Name, const class FString& Y_Name, const class FString& Z_Name, class UObject* __WorldContext, struct FJsonBPObjectField* JSON_Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "Format Vector to JSON");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "Format Vector to JSON", FuncInfo);
 
 	Params::telemetry_function_library_C_Format_Vector_to_JSON Parms{};
 
@@ -137,10 +129,8 @@ void Utelemetry_function_library_C::Format_Vector_to_JSON(const struct FVector& 
 
 void Utelemetry_function_library_C::GetActorPowerJSONArray(class AActor* Actor, class UObject* __WorldContext, struct FJsonBPValue* JSON_Object_Body)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetActorPowerJSONArray");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetActorPowerJSONArray", FuncInfo);
 
 	Params::telemetry_function_library_C_GetActorPowerJSONArray Parms{};
 
@@ -163,10 +153,8 @@ void Utelemetry_function_library_C::GetActorPowerJSONArray(class AActor* Actor, 
 
 void Utelemetry_function_library_C::GetActorResistanceJSONArray(class AActor* Actor, class UObject* __WorldContext, struct FJsonBPValue* JSON_Object_Body)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetActorResistanceJSONArray");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetActorResistanceJSONArray", FuncInfo);
 
 	Params::telemetry_function_library_C_GetActorResistanceJSONArray Parms{};
 
@@ -189,10 +177,8 @@ void Utelemetry_function_library_C::GetActorResistanceJSONArray(class AActor* Ac
 
 void Utelemetry_function_library_C::GetActorPositionJSON(class AActor* Target, class UObject* __WorldContext, struct FJsonBPObjectField* JSON_Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetActorPositionJSON");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetActorPositionJSON", FuncInfo);
 
 	Params::telemetry_function_library_C_GetActorPositionJSON Parms{};
 
@@ -217,10 +203,8 @@ void Utelemetry_function_library_C::GetActorPositionJSON(class AActor* Target, c
 
 void Utelemetry_function_library_C::GetArmourItemJSON(const class FString& FieldName, class UArchonInventoryItem_Armour* ArmourItem, class AArchonArmor* Armour, class UObject* __WorldContext, struct FJsonBPObjectField* JSON_Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetArmourItemJSON");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetArmourItemJSON", FuncInfo);
 
 	Params::telemetry_function_library_C_GetArmourItemJSON Parms{};
 
@@ -246,10 +230,8 @@ void Utelemetry_function_library_C::GetArmourItemJSON(const class FString& Field
 
 void Utelemetry_function_library_C::GetLanternItemJSON(const class FString& FieldName, class UArchonInventoryItem_Lantern* LanternItem, class UObject* __WorldContext, struct FJsonBPObjectField* JSON_Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetLanternItemJSON");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetLanternItemJSON", FuncInfo);
 
 	Params::telemetry_function_library_C_GetLanternItemJSON Parms{};
 
@@ -275,10 +257,8 @@ void Utelemetry_function_library_C::GetLanternItemJSON(const class FString& Fiel
 
 void Utelemetry_function_library_C::GetWeaponItemJSON(const class FString& FieldName, class UArchonInventoryItem_Weapon* WeaponItem, class AArchonWeapon* Weapon, class UObject* __WorldContext, struct FJsonBPObjectField* JSON_Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetWeaponItemJSON");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetWeaponItemJSON", FuncInfo);
 
 	Params::telemetry_function_library_C_GetWeaponItemJSON Parms{};
 
@@ -298,17 +278,15 @@ void Utelemetry_function_library_C::GetWeaponItemJSON(const class FString& Field
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // const class FString&                    FieldName                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-// TArray<struct FCellExchangeSlotInfo>&   CellExchangeData                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FCellExchangeSlotInfo>&   CellExchangeData                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class AArchonInventory*                 Inventory                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FJsonBPObjectField*              JSON_Object                                            (Parm, OutParm)
 
 void Utelemetry_function_library_C::GetCellExchangeSlotsJSON(const class FString& FieldName, TArray<struct FCellExchangeSlotInfo>& CellExchangeData, class AArchonInventory* Inventory, class UObject* __WorldContext, struct FJsonBPObjectField* JSON_Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetCellExchangeSlotsJSON");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetCellExchangeSlotsJSON", FuncInfo);
 
 	Params::telemetry_function_library_C_GetCellExchangeSlotsJSON Parms{};
 
@@ -336,10 +314,8 @@ void Utelemetry_function_library_C::GetCellExchangeSlotsJSON(const class FString
 
 void Utelemetry_function_library_C::GetTransmogCountJSON(const class FString& FieldName, class AArchonInventory* Inventory, class UObject* __WorldContext, struct FJsonBPObjectField* JSON_Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetTransmogCountJSON");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetTransmogCountJSON", FuncInfo);
 
 	Params::telemetry_function_library_C_GetTransmogCountJSON Parms{};
 
@@ -362,10 +338,8 @@ void Utelemetry_function_library_C::GetTransmogCountJSON(const class FString& Fi
 
 void Utelemetry_function_library_C::GetEmptyPositionJSON(class UObject* __WorldContext, struct FJsonBPObjectField* JSON_Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetEmptyPositionJSON");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetEmptyPositionJSON", FuncInfo);
 
 	Params::telemetry_function_library_C_GetEmptyPositionJSON Parms{};
 
@@ -387,10 +361,8 @@ void Utelemetry_function_library_C::GetEmptyPositionJSON(class UObject* __WorldC
 
 struct FJsonBPValue Utelemetry_function_library_C::GetPositionJSON(const struct FVector& Position, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetPositionJSON");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetPositionJSON", FuncInfo);
 
 	Params::telemetry_function_library_C_GetPositionJSON Parms{};
 
@@ -413,10 +385,8 @@ struct FJsonBPValue Utelemetry_function_library_C::GetPositionJSON(const struct 
 
 void Utelemetry_function_library_C::GetVanityItemJSON(class AArchonLoadout* LOADOUT, const class FString& Field_Name, class UObject* __WorldContext, struct FJsonBPObjectField* JSON_Object)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("telemetry_function_library_C", "GetVanityItemJSON");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "telemetry_function_library_C", "GetVanityItemJSON", FuncInfo);
 
 	Params::telemetry_function_library_C_GetVanityItemJSON Parms{};
 

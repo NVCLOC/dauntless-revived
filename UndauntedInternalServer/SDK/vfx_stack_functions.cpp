@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uvfx_stack_C::Add(const struct Fvfx_struct& VFX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_stack_C", "Add");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Add", FnName));
 
 	Params::vfx_stack_C_Add Parms{};
 
@@ -43,10 +41,8 @@ void Uvfx_stack_C::Add(const struct Fvfx_struct& VFX)
 
 void Uvfx_stack_C::Remove(const struct Fvfx_struct& VFX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_stack_C", "Remove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Remove", FnName));
 
 	Params::vfx_stack_C_Remove Parms{};
 
@@ -64,10 +60,8 @@ void Uvfx_stack_C::Remove(const struct Fvfx_struct& VFX)
 
 void Uvfx_stack_C::GetHighestPriority(struct Fvfx_struct* vfx_data, bool* Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_stack_C", "GetHighestPriority");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHighestPriority", FnName));
 
 	Params::vfx_stack_C_GetHighestPriority Parms{};
 
@@ -89,10 +83,8 @@ void Uvfx_stack_C::GetHighestPriority(struct Fvfx_struct* vfx_data, bool* Found)
 
 void Uvfx_stack_C::ShowDebugInfo(float TickInterval, Evfx_states ActiveVFX_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_stack_C", "ShowDebugInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowDebugInfo", FnName));
 
 	Params::vfx_stack_C_ShowDebugInfo Parms{};
 
@@ -108,10 +100,8 @@ void Uvfx_stack_C::ShowDebugInfo(float TickInterval, Evfx_states ActiveVFX_0)
 
 void Uvfx_stack_C::RemoveAll()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("vfx_stack_C", "RemoveAll");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveAll", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

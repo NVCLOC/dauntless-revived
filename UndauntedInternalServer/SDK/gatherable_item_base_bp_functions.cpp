@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Agatherable_item_base_bp_C::ExecuteUbergraph_gatherable_item_base_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "ExecuteUbergraph_gatherable_item_base_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "gatherable_item_base_bp_C", "ExecuteUbergraph_gatherable_item_base_bp", FuncInfo);
 
 	Params::gatherable_item_base_bp_C_ExecuteUbergraph_gatherable_item_base_bp Parms{};
 
@@ -41,10 +39,8 @@ void Agatherable_item_base_bp_C::ExecuteUbergraph_gatherable_item_base_bp(int32 
 
 void Agatherable_item_base_bp_C::OnMeshSwap()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "OnMeshSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMeshSwap", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Agatherable_item_base_bp_C::OnMeshSwap()
 
 void Agatherable_item_base_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Agatherable_item_base_bp_C::ReceiveBeginPlay()
 
 void Agatherable_item_base_bp_C::SwapMesh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "SwapMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwapMesh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Agatherable_item_base_bp_C::SwapMesh()
 
 void Agatherable_item_base_bp_C::EventOnDisableHighlight()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "EventOnDisableHighlight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventOnDisableHighlight", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Agatherable_item_base_bp_C::EventOnDisableHighlight()
 
 void Agatherable_item_base_bp_C::EventOnEnableHighlight(float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "EventOnEnableHighlight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventOnEnableHighlight", FnName));
 
 	Params::gatherable_item_base_bp_C_EventOnEnableHighlight Parms{};
 
@@ -119,10 +107,8 @@ void Agatherable_item_base_bp_C::EventOnEnableHighlight(float Duration)
 
 void Agatherable_item_base_bp_C::OnUserCompletedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "OnUserCompletedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserCompletedInteraction", FnName));
 
 	Params::gatherable_item_base_bp_C_OnUserCompletedInteraction Parms{};
 
@@ -140,10 +126,8 @@ void Agatherable_item_base_bp_C::OnUserCompletedInteraction(class UArchonInterac
 
 void Agatherable_item_base_bp_C::SetMesh(TSoftObjectPtr<class UStaticMesh> Mesh, TSoftObjectPtr<class UParticleSystem> VFX)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "SetMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMesh", FnName));
 
 	Params::gatherable_item_base_bp_C_SetMesh Parms{};
 
@@ -164,10 +148,8 @@ void Agatherable_item_base_bp_C::SetMesh(TSoftObjectPtr<class UStaticMesh> Mesh,
 
 void Agatherable_item_base_bp_C::SpawnShinyLoot(class FName LootID, const struct Feqs_lobbed_projectile_data& ShinyInfo, class UEnvQuery* ShinyEQS, float LifeTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "SpawnShinyLoot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnShinyLoot", FnName));
 
 	Params::gatherable_item_base_bp_C_SpawnShinyLoot Parms{};
 
@@ -185,10 +167,8 @@ void Agatherable_item_base_bp_C::SpawnShinyLoot(class FName LootID, const struct
 
 void Agatherable_item_base_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +181,8 @@ void Agatherable_item_base_bp_C::UserConstructionScript()
 
 void Agatherable_item_base_bp_C::GiveGatherableRewards(class AArchonPlayerController* PlayerController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "GiveGatherableRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GiveGatherableRewards", FnName));
 
 	Params::gatherable_item_base_bp_C_GiveGatherableRewards Parms{};
 
@@ -215,7 +193,7 @@ void Agatherable_item_base_bp_C::GiveGatherableRewards(class AArchonPlayerContro
 
 
 // Function gatherable_item_base_bp.gatherable_item_base_bp_C.GetBonusItemAmount
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonPlayerController*          PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const class FString&                    ItemId                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
@@ -223,10 +201,8 @@ void Agatherable_item_base_bp_C::GiveGatherableRewards(class AArchonPlayerContro
 
 void Agatherable_item_base_bp_C::GetBonusItemAmount(class AArchonPlayerController* PlayerController, const class FString& ItemId, int32* NumBonusItems)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "GetBonusItemAmount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBonusItemAmount", FnName));
 
 	Params::gatherable_item_base_bp_C_GetBonusItemAmount Parms{};
 
@@ -248,10 +224,8 @@ void Agatherable_item_base_bp_C::GetBonusItemAmount(class AArchonPlayerControlle
 
 void Agatherable_item_base_bp_C::EnableHighlightForDuration(float Duration, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "EnableHighlightForDuration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableHighlightForDuration", FnName));
 
 	Params::gatherable_item_base_bp_C_EnableHighlightForDuration Parms{};
 
@@ -272,10 +246,8 @@ void Agatherable_item_base_bp_C::EnableHighlightForDuration(float Duration, bool
 
 void Agatherable_item_base_bp_C::SetGrantItemID(const class FString& GatherID, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "SetGrantItemID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGrantItemID", FnName));
 
 	Params::gatherable_item_base_bp_C_SetGrantItemID Parms{};
 
@@ -296,10 +268,8 @@ void Agatherable_item_base_bp_C::SetGrantItemID(const class FString& GatherID, b
 
 void Agatherable_item_base_bp_C::SetTrackingID(const struct FGuid& TrackingId, bool* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "SetTrackingID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTrackingID", FnName));
 
 	Params::gatherable_item_base_bp_C_SetTrackingID Parms{};
 
@@ -319,10 +289,8 @@ void Agatherable_item_base_bp_C::SetTrackingID(const struct FGuid& TrackingId, b
 
 void Agatherable_item_base_bp_C::GetTrackingID(struct FGuid* TrackingId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "GetTrackingID");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTrackingID", FnName));
 
 	Params::gatherable_item_base_bp_C_GetTrackingID Parms{};
 
@@ -341,10 +309,8 @@ void Agatherable_item_base_bp_C::GetTrackingID(struct FGuid* TrackingId)
 
 bool Agatherable_item_base_bp_C::SetGatherableVisible(bool IsVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("gatherable_item_base_bp_C", "SetGatherableVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGatherableVisible", FnName));
 
 	Params::gatherable_item_base_bp_C_SetGatherableVisible Parms{};
 

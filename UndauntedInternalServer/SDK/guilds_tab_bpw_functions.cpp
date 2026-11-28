@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uguilds_tab_bpw_C::ExecuteUbergraph_guilds_tab_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("guilds_tab_bpw_C", "ExecuteUbergraph_guilds_tab_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "guilds_tab_bpw_C", "ExecuteUbergraph_guilds_tab_bpw", FuncInfo);
 
 	Params::guilds_tab_bpw_C_ExecuteUbergraph_guilds_tab_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uguilds_tab_bpw_C::ExecuteUbergraph_guilds_tab_bpw(int32 EntryPoint)
 
 void Uguilds_tab_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("guilds_tab_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::guilds_tab_bpw_C_PreConstruct Parms{};
 

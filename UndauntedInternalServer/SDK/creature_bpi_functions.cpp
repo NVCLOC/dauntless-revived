@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Icreature_bpi_C::SetLocoState(Ebehemoth_loco_type LocoState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("creature_bpi_C", "SetLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetLocoState", FnName));
 
 	Params::creature_bpi_C_SetLocoState Parms{};
 
@@ -43,10 +41,8 @@ void Icreature_bpi_C::SetLocoState(Ebehemoth_loco_type LocoState)
 
 void Icreature_bpi_C::GetLocoState(Ebehemoth_loco_type* LocoState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("creature_bpi_C", "GetLocoState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetLocoState", FnName));
 
 	Params::creature_bpi_C_GetLocoState Parms{};
 

@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Uvfx_helpers_C::ActivateVFX(class UMeshComponent* Mesh, const struct Fvfx_struct& VFXData, Evfx_components Component, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_helpers_C", "ActivateVFX");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_helpers_C", "ActivateVFX", FuncInfo);
 
 	Params::vfx_helpers_C_ActivateVFX Parms{};
 
@@ -51,10 +49,8 @@ void Uvfx_helpers_C::ActivateVFX(class UMeshComponent* Mesh, const struct Fvfx_s
 
 void Uvfx_helpers_C::GetVFXData(Evfx_states VFX, class UObject* __WorldContext, struct Fvfx_struct* vfx_data)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_helpers_C", "GetVFXData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_helpers_C", "GetVFXData", FuncInfo);
 
 	Params::vfx_helpers_C_GetVFXData Parms{};
 
@@ -78,10 +74,8 @@ void Uvfx_helpers_C::GetVFXData(Evfx_states VFX, class UObject* __WorldContext, 
 
 void Uvfx_helpers_C::DeactivateVFX(Evfx_states VFX, class UMeshComponent* Mesh, Evfx_components Component, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_helpers_C", "DeactivateVFX");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_helpers_C", "DeactivateVFX", FuncInfo);
 
 	Params::vfx_helpers_C_DeactivateVFX Parms{};
 
@@ -95,22 +89,20 @@ void Uvfx_helpers_C::DeactivateVFX(Evfx_states VFX, class UMeshComponent* Mesh, 
 
 
 // Function vfx_helpers.vfx_helpers_C.SetParameters
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UMeshComponent*                   Mesh                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UMaterialInstance*                Material                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TMap<class FName, float>&         Scalars                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const TMap<class FName, class UCurveFloat*>&scalar_curve                                           (BlueprintVisible, BlueprintReadOnly, Parm)
-// const TMap<class FName, struct FVector>&Vectors                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
-// const TMap<class FName, class UTexture2D*>&Textures                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm)
+// const TMap<class FName, float>&         Scalars                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// const TMap<class FName, class UCurveFloat*>&scalar_curve                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
+// const TMap<class FName, struct FVector>&Vectors                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// const TMap<class FName, class UTexture2D*>&Textures                                               (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uvfx_helpers_C::SetParameters(class UMeshComponent* Mesh, class UMaterialInstance* Material, const TMap<class FName, float>& Scalars, const TMap<class FName, class UCurveFloat*>& scalar_curve, const TMap<class FName, struct FVector>& Vectors, const TMap<class FName, class UTexture2D*>& Textures, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_helpers_C", "SetParameters");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_helpers_C", "SetParameters", FuncInfo);
 
 	Params::vfx_helpers_C_SetParameters Parms{};
 
@@ -127,9 +119,9 @@ void Uvfx_helpers_C::SetParameters(class UMeshComponent* Mesh, class UMaterialIn
 
 
 // Function vfx_helpers.vfx_helpers_C.GetScalarIndex
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TMap<class FName, float>&         Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<class FName, float>&         Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // int32                                   Index_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName*                            Name_0                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -137,10 +129,8 @@ void Uvfx_helpers_C::SetParameters(class UMeshComponent* Mesh, class UMaterialIn
 
 void Uvfx_helpers_C::GetScalarIndex(const TMap<class FName, float>& Map, int32 Index_0, class UObject* __WorldContext, class FName* Name_0, float* Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_helpers_C", "GetScalarIndex");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_helpers_C", "GetScalarIndex", FuncInfo);
 
 	Params::vfx_helpers_C_GetScalarIndex Parms{};
 
@@ -159,9 +149,9 @@ void Uvfx_helpers_C::GetScalarIndex(const TMap<class FName, float>& Map, int32 I
 
 
 // Function vfx_helpers.vfx_helpers_C.GetVectorIndex
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TMap<class FName, struct FVector>&Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<class FName, struct FVector>&Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // int32                                   Index_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName*                            Name_0                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -169,10 +159,8 @@ void Uvfx_helpers_C::GetScalarIndex(const TMap<class FName, float>& Map, int32 I
 
 void Uvfx_helpers_C::GetVectorIndex(const TMap<class FName, struct FVector>& Map, int32 Index_0, class UObject* __WorldContext, class FName* Name_0, struct FVector* Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_helpers_C", "GetVectorIndex");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_helpers_C", "GetVectorIndex", FuncInfo);
 
 	Params::vfx_helpers_C_GetVectorIndex Parms{};
 
@@ -191,9 +179,9 @@ void Uvfx_helpers_C::GetVectorIndex(const TMap<class FName, struct FVector>& Map
 
 
 // Function vfx_helpers.vfx_helpers_C.GetTextureIndex
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TMap<class FName, class UTexture2D*>&Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<class FName, class UTexture2D*>&Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // int32                                   Index_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName*                            Name_0                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -201,10 +189,8 @@ void Uvfx_helpers_C::GetVectorIndex(const TMap<class FName, struct FVector>& Map
 
 void Uvfx_helpers_C::GetTextureIndex(const TMap<class FName, class UTexture2D*>& Map, int32 Index_0, class UObject* __WorldContext, class FName* Name_0, class UTexture2D** Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_helpers_C", "GetTextureIndex");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_helpers_C", "GetTextureIndex", FuncInfo);
 
 	Params::vfx_helpers_C_GetTextureIndex Parms{};
 
@@ -223,9 +209,9 @@ void Uvfx_helpers_C::GetTextureIndex(const TMap<class FName, class UTexture2D*>&
 
 
 // Function vfx_helpers.vfx_helpers_C.GetScalarCurveIndex
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TMap<class FName, class UCurveFloat*>&Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<class FName, class UCurveFloat*>&Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // int32                                   Index_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class FName*                            Name_0                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -233,10 +219,8 @@ void Uvfx_helpers_C::GetTextureIndex(const TMap<class FName, class UTexture2D*>&
 
 void Uvfx_helpers_C::GetScalarCurveIndex(const TMap<class FName, class UCurveFloat*>& Map, int32 Index_0, class UObject* __WorldContext, class FName* Name_0, class UCurveFloat** Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_helpers_C", "GetScalarCurveIndex");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_helpers_C", "GetScalarCurveIndex", FuncInfo);
 
 	Params::vfx_helpers_C_GetScalarCurveIndex Parms{};
 
@@ -255,21 +239,19 @@ void Uvfx_helpers_C::GetScalarCurveIndex(const TMap<class FName, class UCurveFlo
 
 
 // Function vfx_helpers.vfx_helpers_C.UpdateParameters
-// (Static, Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UMeshComponent*                   Mesh                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UPoseableMeshComponent*           Poseable_Mesh                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TMap<class FName, class UCurveFloat*>&scalar_curve                                           (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<class FName, class UCurveFloat*>&scalar_curve                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // float                                   Time                                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const struct Fvfx_struct&               VFXData                                                (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uvfx_helpers_C::UpdateParameters(class UMeshComponent* Mesh, class UPoseableMeshComponent* Poseable_Mesh, const TMap<class FName, class UCurveFloat*>& scalar_curve, float Time, const struct Fvfx_struct& VFXData, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_helpers_C", "UpdateParameters");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_helpers_C", "UpdateParameters", FuncInfo);
 
 	Params::vfx_helpers_C_UpdateParameters Parms{};
 
@@ -285,9 +267,9 @@ void Uvfx_helpers_C::UpdateParameters(class UMeshComponent* Mesh, class UPoseabl
 
 
 // Function vfx_helpers.vfx_helpers_C.GetComponentIndex
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TMap<Evfx_components, class UMaterialInstance*>&Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<Evfx_components, class UMaterialInstance*>&Map                                                    (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // int32                                   Index_0                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // Evfx_components*                        Name_0                                                 (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -295,10 +277,8 @@ void Uvfx_helpers_C::UpdateParameters(class UMeshComponent* Mesh, class UPoseabl
 
 void Uvfx_helpers_C::GetComponentIndex(const TMap<Evfx_components, class UMaterialInstance*>& Map, int32 Index_0, class UObject* __WorldContext, Evfx_components* Name_0, class UMaterialInstance** Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_helpers_C", "GetComponentIndex");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_helpers_C", "GetComponentIndex", FuncInfo);
 
 	Params::vfx_helpers_C_GetComponentIndex Parms{};
 

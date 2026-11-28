@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass bpi_cell_buff.bpi_cell_buff_C
-// 0x0000 (0x0000 - 0x0000)
-class Ibpi_cell_buff_C final
+// 0x0008 (0x0008 - 0x0000)
+class Ibpi_cell_buff_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void SetMagnitudeFromCell(float NewMagnitude);
 	void SetRankFromCell(int32 NewRank);

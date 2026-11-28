@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Umounting_attach_button_bpw_C::ExecuteUbergraph_mounting_attach_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mounting_attach_button_bpw_C", "ExecuteUbergraph_mounting_attach_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "mounting_attach_button_bpw_C", "ExecuteUbergraph_mounting_attach_button_bpw", FuncInfo);
 
 	Params::mounting_attach_button_bpw_C_ExecuteUbergraph_mounting_attach_button_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Umounting_attach_button_bpw_C::ExecuteUbergraph_mounting_attach_button_bpw(
 
 void Umounting_attach_button_bpw_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mounting_attach_button_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::mounting_attach_button_bpw_C_OnInputSwap Parms{};
 
@@ -61,10 +57,8 @@ void Umounting_attach_button_bpw_C::OnInputSwap(const bool bUsingGamepad)
 
 void Umounting_attach_button_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mounting_attach_button_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Umounting_attach_button_bpw_C::Construct()
 
 void Umounting_attach_button_bpw_C::SetIsAttachmentEnabled(bool bIsAttachmentEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("mounting_attach_button_bpw_C", "SetIsAttachmentEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsAttachmentEnabled", FnName));
 
 	Params::mounting_attach_button_bpw_C_SetIsAttachmentEnabled Parms{};
 

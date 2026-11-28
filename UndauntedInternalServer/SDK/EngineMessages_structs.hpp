@@ -15,6 +15,16 @@
 
 SDK_NAMESPACE_START
 
+// ScriptStruct EngineMessages.EngineServiceAuthGrant
+// 0x0020 (0x0020 - 0x0000)
+struct FEngineServiceAuthGrant final
+{
+public:
+	class FString                                 Username;                                          // 0x0000(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 UserToGrant;                                       // 0x0010(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FEngineServiceAuthGrant;
+
 // ScriptStruct EngineMessages.EngineServiceNotification
 // 0x0018 (0x0018 - 0x0000)
 struct FEngineServiceNotification final
@@ -24,6 +34,16 @@ public:
 	double                                        TimeSeconds;                                       // 0x0010(0x0008)(Edit, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_FEngineServiceNotification;
+
+// ScriptStruct EngineMessages.EngineServiceAuthDeny
+// 0x0020 (0x0020 - 0x0000)
+struct FEngineServiceAuthDeny final
+{
+public:
+	class FString                                 Username;                                          // 0x0000(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	class FString                                 UserToDeny;                                        // 0x0010(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+};
+DUMPER7_ASSERTS_FEngineServiceAuthDeny;
 
 // ScriptStruct EngineMessages.EngineServiceTerminate
 // 0x0010 (0x0010 - 0x0000)
@@ -44,25 +64,14 @@ public:
 };
 DUMPER7_ASSERTS_FEngineServiceExecuteCommand;
 
-// ScriptStruct EngineMessages.EngineServiceAuthGrant
-// 0x0020 (0x0020 - 0x0000)
-struct FEngineServiceAuthGrant final
+// ScriptStruct EngineMessages.EngineServicePing
+// 0x0001 (0x0001 - 0x0000)
+struct FEngineServicePing final
 {
 public:
-	class FString                                 Username;                                          // 0x0000(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 UserToGrant;                                       // 0x0010(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	uint8                                         Pad_0[0x1];                                        // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
-DUMPER7_ASSERTS_FEngineServiceAuthGrant;
-
-// ScriptStruct EngineMessages.EngineServiceAuthDeny
-// 0x0020 (0x0020 - 0x0000)
-struct FEngineServiceAuthDeny final
-{
-public:
-	class FString                                 Username;                                          // 0x0000(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	class FString                                 UserToDeny;                                        // 0x0010(0x0010)(Edit, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-};
-DUMPER7_ASSERTS_FEngineServiceAuthDeny;
+DUMPER7_ASSERTS_FEngineServicePing;
 
 // ScriptStruct EngineMessages.EngineServicePong
 // 0x0050 (0x0050 - 0x0000)
@@ -80,14 +89,5 @@ public:
 	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Struct Size After Last Property [ Dumper-7 ])
 };
 DUMPER7_ASSERTS_FEngineServicePong;
-
-// ScriptStruct EngineMessages.EngineServicePing
-// 0x0001 (0x0001 - 0x0000)
-struct FEngineServicePing final
-{
-public:
-	uint8                                         Pad_0[0x1];                                        // 0x0000(0x0001)(Fixing Struct Size After Last Property [ Dumper-7 ])
-};
-DUMPER7_ASSERTS_FEngineServicePing;
 
 SDK_NAMESPACE_END

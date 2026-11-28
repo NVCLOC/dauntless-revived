@@ -68,7 +68,7 @@ class UEditableMesh final : public UObject
 {
 public:
 	uint8                                         Pad_28[0x390];                                     // 0x0028(0x0390)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UEditableMeshAdapter*>           Adapters;                                          // 0x03B8(0x0010)(ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UEditableMeshAdapter*>           Adapters;                                          // 0x03B8(0x0010)(ZeroConstructor, NativeAccessSpecifierPublic)
 	uint8                                         Pad_3C8[0x8];                                      // 0x03C8(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         TextureCoordinateCount;                            // 0x03D0(0x0004)(BlueprintVisible, BlueprintReadOnly, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 	uint8                                         Pad_3D4[0x148];                                    // 0x03D4(0x0148)(Fixing Size After Last Property [ Dumper-7 ])

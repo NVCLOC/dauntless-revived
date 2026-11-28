@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Iplayer_outsource_safe_interface_C::SetLocalWeatherType(Eweather_type_enum NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("player_outsource_safe_interface_C", "SetLocalWeatherType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetLocalWeatherType", FnName));
 
 	Params::player_outsource_safe_interface_C_SetLocalWeatherType Parms{};
 

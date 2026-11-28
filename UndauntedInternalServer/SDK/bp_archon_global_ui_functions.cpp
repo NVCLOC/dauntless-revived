@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool Ubp_archon_global_ui_C::GetBehemothMetaDataBP(const class FName BehemothName, struct FBehemothMetaDataInfo* BehemothMetaDataInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bp_archon_global_ui_C", "GetBehemothMetaDataBP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothMetaDataBP", FnName));
 
 	Params::bp_archon_global_ui_C_GetBehemothMetaDataBP Parms{};
 

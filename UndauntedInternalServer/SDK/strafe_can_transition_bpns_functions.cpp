@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 bool Ustrafe_can_transition_bpns_C::Received_NotifyTick(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float FrameDeltaTime) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("strafe_can_transition_bpns_C", "Received_NotifyTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_NotifyTick", FnName));
 
 	Params::strafe_can_transition_bpns_C_Received_NotifyTick Parms{};
 

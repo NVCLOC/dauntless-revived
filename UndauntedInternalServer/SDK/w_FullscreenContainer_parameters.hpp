@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
+#include "Eui_bg_layout_structs.hpp"
 #include "CoreUObject_structs.hpp"
 #include "UMG_structs.hpp"
 #include "SlateCore_structs.hpp"
 #include "AkAudio_structs.hpp"
-#include "Eui_bg_layout_structs.hpp"
 
 
 SDK_NAMESPACE_START

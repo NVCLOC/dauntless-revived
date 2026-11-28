@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IBPI_interaction_owner_C::ExecutePayload(class APawn* SuccessfulInteractor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_interaction_owner_C", "ExecutePayload");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ExecutePayload", FnName));
 
 	Params::BPI_interaction_owner_C_ExecutePayload Parms{};
 
@@ -44,10 +42,8 @@ void IBPI_interaction_owner_C::ExecutePayload(class APawn* SuccessfulInteractor)
 
 void IBPI_interaction_owner_C::SetInteractionAvailabilty(bool Active_, bool* Active)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_interaction_owner_C", "SetInteractionAvailabilty");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetInteractionAvailabilty", FnName));
 
 	Params::BPI_interaction_owner_C_SetInteractionAvailabilty Parms{};
 
@@ -67,10 +63,8 @@ void IBPI_interaction_owner_C::SetInteractionAvailabilty(bool Active_, bool* Act
 
 void IBPI_interaction_owner_C::OnStartInteraction(class APawn* UsingPawn)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_interaction_owner_C", "OnStartInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OnStartInteraction", FnName));
 
 	Params::BPI_interaction_owner_C_OnStartInteraction Parms{};
 
@@ -89,10 +83,8 @@ void IBPI_interaction_owner_C::OnStartInteraction(class APawn* UsingPawn)
 
 void IBPI_interaction_owner_C::OnStopInteraction(bool Success, class APawn* UsingPawn, bool InteractionStillInProgress)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_interaction_owner_C", "OnStopInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OnStopInteraction", FnName));
 
 	Params::BPI_interaction_owner_C_OnStopInteraction Parms{};
 
@@ -112,10 +104,8 @@ void IBPI_interaction_owner_C::OnStopInteraction(bool Success, class APawn* Usin
 
 void IBPI_interaction_owner_C::CancelInteraction(class APawn* UsingPawn, bool* Cancelled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_interaction_owner_C", "CancelInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CancelInteraction", FnName));
 
 	Params::BPI_interaction_owner_C_CancelInteraction Parms{};
 
@@ -136,10 +126,8 @@ void IBPI_interaction_owner_C::CancelInteraction(class APawn* UsingPawn, bool* C
 
 void IBPI_interaction_owner_C::TestUsability(class APawn* Pawn, bool* Usable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_interaction_owner_C", "TestUsability");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"TestUsability", FnName));
 
 	Params::BPI_interaction_owner_C_TestUsability Parms{};
 
@@ -160,10 +148,8 @@ void IBPI_interaction_owner_C::TestUsability(class APawn* Pawn, bool* Usable)
 
 void IBPI_interaction_owner_C::Highlight(class APawn* Pawn, bool* Highlighted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_interaction_owner_C", "Highlight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Highlight", FnName));
 
 	Params::BPI_interaction_owner_C_Highlight Parms{};
 
@@ -184,10 +170,8 @@ void IBPI_interaction_owner_C::Highlight(class APawn* Pawn, bool* Highlighted)
 
 void IBPI_interaction_owner_C::Unhighlight(class APawn* Pawn, bool* Unhighlighted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_interaction_owner_C", "Unhighlight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Unhighlight", FnName));
 
 	Params::BPI_interaction_owner_C_Unhighlight Parms{};
 
@@ -208,10 +192,8 @@ void IBPI_interaction_owner_C::Unhighlight(class APawn* Pawn, bool* Unhighlighte
 
 void IBPI_interaction_owner_C::StartActorInteraction(class APawn* Pawn, bool* Started)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_interaction_owner_C", "StartActorInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StartActorInteraction", FnName));
 
 	Params::BPI_interaction_owner_C_StartActorInteraction Parms{};
 

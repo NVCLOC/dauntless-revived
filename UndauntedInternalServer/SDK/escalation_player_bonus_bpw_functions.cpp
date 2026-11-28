@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uescalation_player_bonus_bpw_C::ExecuteUbergraph_escalation_player_bonus_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_bonus_bpw_C", "ExecuteUbergraph_escalation_player_bonus_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_player_bonus_bpw_C", "ExecuteUbergraph_escalation_player_bonus_bpw", FuncInfo);
 
 	Params::escalation_player_bonus_bpw_C_ExecuteUbergraph_escalation_player_bonus_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uescalation_player_bonus_bpw_C::ExecuteUbergraph_escalation_player_bonus_bp
 
 void Uescalation_player_bonus_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_player_bonus_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

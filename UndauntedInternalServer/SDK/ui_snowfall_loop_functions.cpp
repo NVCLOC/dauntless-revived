@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uui_snowfall_loop_C::ExecuteUbergraph_ui_snowfall_loop(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ui_snowfall_loop_C", "ExecuteUbergraph_ui_snowfall_loop");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "ui_snowfall_loop_C", "ExecuteUbergraph_ui_snowfall_loop", FuncInfo);
 
 	Params::ui_snowfall_loop_C_ExecuteUbergraph_ui_snowfall_loop Parms{};
 
@@ -41,10 +39,8 @@ void Uui_snowfall_loop_C::ExecuteUbergraph_ui_snowfall_loop(int32 EntryPoint)
 
 void Uui_snowfall_loop_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("ui_snowfall_loop_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

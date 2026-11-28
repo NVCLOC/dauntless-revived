@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // AnimBlueprintGeneratedClass player_combat_eblade_rework_animbp.player_combat_eblade_rework_animbp_C
-// 0x0000 (0x8700 - 0x8700)
+// 0x0000 (0x8670 - 0x8670)
 class Uplayer_combat_eblade_rework_animbp_C final : public Uplayer_combat_base_animbp_C
 {
 public:

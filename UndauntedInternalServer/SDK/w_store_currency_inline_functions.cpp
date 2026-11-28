@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_store_currency_inline_C::ExecuteUbergraph_w_store_currency_inline(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_currency_inline_C", "ExecuteUbergraph_w_store_currency_inline");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_store_currency_inline_C", "ExecuteUbergraph_w_store_currency_inline", FuncInfo);
 
 	Params::w_store_currency_inline_C_ExecuteUbergraph_w_store_currency_inline Parms{};
 
@@ -41,10 +39,8 @@ void Uw_store_currency_inline_C::ExecuteUbergraph_w_store_currency_inline(int32 
 
 void Uw_store_currency_inline_C::Free_Offer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_currency_inline_C", "Free Offer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Free Offer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_store_currency_inline_C::Free_Offer()
 
 void Uw_store_currency_inline_C::Dust_Amount(int32 Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_currency_inline_C", "Dust Amount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Dust Amount", FnName));
 
 	Params::w_store_currency_inline_C_Dust_Amount Parms{};
 
@@ -78,10 +72,8 @@ void Uw_store_currency_inline_C::Dust_Amount(int32 Value)
 
 void Uw_store_currency_inline_C::Platinum_Amount(int32 Value, int32 OldValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_currency_inline_C", "Platinum Amount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Platinum Amount", FnName));
 
 	Params::w_store_currency_inline_C_Platinum_Amount Parms{};
 
@@ -97,10 +89,8 @@ void Uw_store_currency_inline_C::Platinum_Amount(int32 Value, int32 OldValue)
 
 void Uw_store_currency_inline_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_currency_inline_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -115,10 +105,8 @@ void Uw_store_currency_inline_C::Construct()
 
 void Uw_store_currency_inline_C::GetDiscountPercent(int32 Value, int32 OldValue, class FText* PriceOff)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_currency_inline_C", "GetDiscountPercent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDiscountPercent", FnName));
 
 	Params::w_store_currency_inline_C_GetDiscountPercent Parms{};
 

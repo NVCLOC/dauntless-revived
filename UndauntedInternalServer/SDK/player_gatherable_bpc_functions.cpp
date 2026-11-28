@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function player_gatherable_bpc.player_gatherable_bpc_C.ExecuteUbergraph_player_gatherable_bpc
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uplayer_gatherable_bpc_C::ExecuteUbergraph_player_gatherable_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gatherable_bpc_C", "ExecuteUbergraph_player_gatherable_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_gatherable_bpc_C", "ExecuteUbergraph_player_gatherable_bpc", FuncInfo);
 
 	Params::player_gatherable_bpc_C_ExecuteUbergraph_player_gatherable_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uplayer_gatherable_bpc_C::ExecuteUbergraph_player_gatherable_bpc(int32 Entr
 
 void Uplayer_gatherable_bpc_C::ClientOnGatherableSpawned(class AActor* Gatherable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gatherable_bpc_C", "ClientOnGatherableSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientOnGatherableSpawned", FnName));
 
 	Params::player_gatherable_bpc_C_ClientOnGatherableSpawned Parms{};
 
@@ -61,10 +57,8 @@ void Uplayer_gatherable_bpc_C::ClientOnGatherableSpawned(class AActor* Gatherabl
 
 void Uplayer_gatherable_bpc_C::OnRefreshGatherableStatus()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gatherable_bpc_C", "OnRefreshGatherableStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRefreshGatherableStatus", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Uplayer_gatherable_bpc_C::OnRefreshGatherableStatus()
 
 void Uplayer_gatherable_bpc_C::UpdateGatherableVisibility(class AActor* Gatherable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gatherable_bpc_C", "UpdateGatherableVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateGatherableVisibility", FnName));
 
 	Params::player_gatherable_bpc_C_UpdateGatherableVisibility Parms{};
 
@@ -91,16 +83,14 @@ void Uplayer_gatherable_bpc_C::UpdateGatherableVisibility(class AActor* Gatherab
 
 
 // Function player_gatherable_bpc.player_gatherable_bpc_C.FindSeasonalGatherables
-// (Event, Protected, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
+// (Event, Protected, HasOutParams, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
-// TArray<class FString>                   ReturnValue                                            (Parm, OutParm, ReturnParm, HasGetValueTypeHash)
+// TArray<class FString>                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm)
 
 TArray<class FString> Uplayer_gatherable_bpc_C::FindSeasonalGatherables() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_gatherable_bpc_C", "FindSeasonalGatherables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindSeasonalGatherables", FnName));
 
 	Params::player_gatherable_bpc_C_FindSeasonalGatherables Parms{};
 

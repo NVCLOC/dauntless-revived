@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Upopup_not_enough_tokens_bpw_C::ExecuteUbergraph_popup_not_enough_tokens_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_not_enough_tokens_bpw_C", "ExecuteUbergraph_popup_not_enough_tokens_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "popup_not_enough_tokens_bpw_C", "ExecuteUbergraph_popup_not_enough_tokens_bpw", FuncInfo);
 
 	Params::popup_not_enough_tokens_bpw_C_ExecuteUbergraph_popup_not_enough_tokens_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Upopup_not_enough_tokens_bpw_C::ExecuteUbergraph_popup_not_enough_tokens_bp
 
 void Upopup_not_enough_tokens_bpw_C::OnAddedToFocusPath(const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_not_enough_tokens_bpw_C", "OnAddedToFocusPath");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAddedToFocusPath", FnName));
 
 	Params::popup_not_enough_tokens_bpw_C_OnAddedToFocusPath Parms{};
 
@@ -63,10 +59,8 @@ void Upopup_not_enough_tokens_bpw_C::OnAddedToFocusPath(const struct FFocusEvent
 
 void Upopup_not_enough_tokens_bpw_C::OnStoreClosed(bool bWithPurchase)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_not_enough_tokens_bpw_C", "OnStoreClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStoreClosed", FnName));
 
 	Params::popup_not_enough_tokens_bpw_C_OnStoreClosed Parms{};
 
@@ -81,10 +75,8 @@ void Upopup_not_enough_tokens_bpw_C::OnStoreClosed(bool bWithPurchase)
 
 void Upopup_not_enough_tokens_bpw_C::BndEvt__button_store_K2Node_ComponentBoundEvent_0_ButtonClicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_not_enough_tokens_bpw_C", "BndEvt__button_store_K2Node_ComponentBoundEvent_0_ButtonClicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__button_store_K2Node_ComponentBoundEvent_0_ButtonClicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void Upopup_not_enough_tokens_bpw_C::BndEvt__button_store_K2Node_ComponentBoundE
 
 class UWidget* Upopup_not_enough_tokens_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_not_enough_tokens_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::popup_not_enough_tokens_bpw_C_GetDefaultFocusedWidget Parms{};
 

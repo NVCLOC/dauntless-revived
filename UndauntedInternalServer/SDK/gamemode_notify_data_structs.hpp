@@ -26,7 +26,7 @@ public:
 	class FName                                   BehemothName_2_B6276F064D96AE593E8AFD955CA11CAB;   // 0x0004(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 PlayerName_5_69BC69A949DCE8AD9089309AC105AB05;     // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
-	TArray<class FName>                           Modifiers_9_BF5E96764AF4B6B737A694A08136A053;      // 0x0020(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class FName>                           Modifiers_9_BF5E96764AF4B6B737A694A08136A053;      // 0x0020(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class FString                                 ItemID_16_033FFD1243D01F3D28E232B6B99212F7;        // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
 	class FText                                   Message_19_84E28E9F496AB67147E31F93158A6684;       // 0x0040(0x0018)(Edit, BlueprintVisible)
 	float                                         Duration_25_39C3A1C746FD1402E3A9FC9E96C2C61E;      // 0x0058(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

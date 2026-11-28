@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udrifter_skyfish_ai_bpc_C::ExecuteUbergraph_drifter_skyfish_ai_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("drifter_skyfish_ai_bpc_C", "ExecuteUbergraph_drifter_skyfish_ai_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "drifter_skyfish_ai_bpc_C", "ExecuteUbergraph_drifter_skyfish_ai_bpc", FuncInfo);
 
 	Params::drifter_skyfish_ai_bpc_C_ExecuteUbergraph_drifter_skyfish_ai_bpc Parms{};
 
@@ -43,51 +41,14 @@ void Udrifter_skyfish_ai_bpc_C::ExecuteUbergraph_drifter_skyfish_ai_bpc(int32 En
 
 void Udrifter_skyfish_ai_bpc_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("drifter_skyfish_ai_bpc_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::drifter_skyfish_ai_bpc_C_ReceiveTick Parms{};
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function drifter_skyfish_ai_bpc.drifter_skyfish_ai_bpc_C.ReceiveBeginPlay
-// (Event, Public, BlueprintEvent)
-
-void Udrifter_skyfish_ai_bpc_C::ReceiveBeginPlay()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("drifter_skyfish_ai_bpc_C", "ReceiveBeginPlay");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function drifter_skyfish_ai_bpc.drifter_skyfish_ai_bpc_C.GetSourceName
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class FString*                          OutText                                                (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
-
-void Udrifter_skyfish_ai_bpc_C::GetSourceName(class FString* OutText)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("drifter_skyfish_ai_bpc_C", "GetSourceName");
-
-	Params::drifter_skyfish_ai_bpc_C_GetSourceName Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (OutText != nullptr)
-		*OutText = std::move(Parms.OutText);
 }
 
 
@@ -98,10 +59,8 @@ void Udrifter_skyfish_ai_bpc_C::GetSourceName(class FString* OutText)
 
 void Udrifter_skyfish_ai_bpc_C::GetCurrentVelocity(struct FVector2D* OutCurrentVelocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("drifter_skyfish_ai_bpc_C", "GetCurrentVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentVelocity", FnName));
 
 	Params::drifter_skyfish_ai_bpc_C_GetCurrentVelocity Parms{};
 
@@ -109,6 +68,37 @@ void Udrifter_skyfish_ai_bpc_C::GetCurrentVelocity(struct FVector2D* OutCurrentV
 
 	if (OutCurrentVelocity != nullptr)
 		*OutCurrentVelocity = std::move(Parms.OutCurrentVelocity);
+}
+
+
+// Function drifter_skyfish_ai_bpc.drifter_skyfish_ai_bpc_C.GetSourceName
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class FString*                          OutText                                                (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
+
+void Udrifter_skyfish_ai_bpc_C::GetSourceName(class FString* OutText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSourceName", FnName));
+
+	Params::drifter_skyfish_ai_bpc_C_GetSourceName Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (OutText != nullptr)
+		*OutText = std::move(Parms.OutText);
+}
+
+
+// Function drifter_skyfish_ai_bpc.drifter_skyfish_ai_bpc_C.ReceiveBeginPlay
+// (Event, Public, BlueprintEvent)
+
+void Udrifter_skyfish_ai_bpc_C::ReceiveBeginPlay()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

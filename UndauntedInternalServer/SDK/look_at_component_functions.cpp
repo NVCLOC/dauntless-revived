@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ulook_at_component_C::ExecuteUbergraph_look_at_component(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "ExecuteUbergraph_look_at_component");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "look_at_component_C", "ExecuteUbergraph_look_at_component", FuncInfo);
 
 	Params::look_at_component_C_ExecuteUbergraph_look_at_component Parms{};
 
@@ -41,10 +39,8 @@ void Ulook_at_component_C::ExecuteUbergraph_look_at_component(int32 EntryPoint)
 
 void Ulook_at_component_C::DebugDraw()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "DebugDraw");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugDraw", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ulook_at_component_C::DebugDraw()
 
 void Ulook_at_component_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Ulook_at_component_C::ReceiveBeginPlay()
 
 void Ulook_at_component_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::look_at_component_C_ReceiveTick Parms{};
 
@@ -91,10 +83,8 @@ void Ulook_at_component_C::ReceiveTick(float DeltaSeconds)
 
 void Ulook_at_component_C::SetLookAtTargetDeprecated(const struct FVector& LookAtTarget_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "SetLookAtTargetDeprecated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLookAtTargetDeprecated", FnName));
 
 	Params::look_at_component_C_SetLookAtTargetDeprecated Parms{};
 
@@ -111,10 +101,8 @@ void Ulook_at_component_C::SetLookAtTargetDeprecated(const struct FVector& LookA
 
 void Ulook_at_component_C::GetLookAtTargetDeprecated(struct FVector* LookAtTarget_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "GetLookAtTargetDeprecated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLookAtTargetDeprecated", FnName));
 
 	Params::look_at_component_C_GetLookAtTargetDeprecated Parms{};
 
@@ -130,10 +118,8 @@ void Ulook_at_component_C::GetLookAtTargetDeprecated(struct FVector* LookAtTarge
 
 void Ulook_at_component_C::SetEnableDeprecated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "SetEnableDeprecated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEnableDeprecated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -144,10 +130,8 @@ void Ulook_at_component_C::SetEnableDeprecated()
 
 void Ulook_at_component_C::SetDisableDeprecated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "SetDisableDeprecated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDisableDeprecated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -158,10 +142,8 @@ void Ulook_at_component_C::SetDisableDeprecated()
 
 void Ulook_at_component_C::ClearLookAtTargetDeprecated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "ClearLookAtTargetDeprecated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearLookAtTargetDeprecated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -170,14 +152,12 @@ void Ulook_at_component_C::ClearLookAtTargetDeprecated()
 // Function look_at_component.look_at_component_C.OverridePerBoneAlpha
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TMap<class FString, float>&       CurrentLookAtPerBoneAlpha_0                            (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<class FString, float>&       CurrentLookAtPerBoneAlpha_0                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 
 void Ulook_at_component_C::OverridePerBoneAlpha(const TMap<class FString, float>& CurrentLookAtPerBoneAlpha_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "OverridePerBoneAlpha");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OverridePerBoneAlpha", FnName));
 
 	Params::look_at_component_C_OverridePerBoneAlpha Parms{};
 
@@ -192,10 +172,8 @@ void Ulook_at_component_C::OverridePerBoneAlpha(const TMap<class FString, float>
 
 void Ulook_at_component_C::ResetPerBoneAlphaDeprecated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("look_at_component_C", "ResetPerBoneAlphaDeprecated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetPerBoneAlphaDeprecated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

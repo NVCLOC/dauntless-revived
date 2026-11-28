@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ilantern_interface_C::GetDischargeStartedEffect(class UParticleSystem** Effect)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetDischargeStartedEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDischargeStartedEffect", FnName));
 
 	Params::lantern_interface_C_GetDischargeStartedEffect Parms{};
 
@@ -44,10 +42,8 @@ void Ilantern_interface_C::GetDischargeStartedEffect(class UParticleSystem** Eff
 
 void Ilantern_interface_C::GetDischargeLoopStartEffect(class UParticleSystem** Effect)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetDischargeLoopStartEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDischargeLoopStartEffect", FnName));
 
 	Params::lantern_interface_C_GetDischargeLoopStartEffect Parms{};
 
@@ -65,10 +61,8 @@ void Ilantern_interface_C::GetDischargeLoopStartEffect(class UParticleSystem** E
 
 void Ilantern_interface_C::GetDischargeStartedSound(class UAkAudioEventBase** Sound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetDischargeStartedSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDischargeStartedSound", FnName));
 
 	Params::lantern_interface_C_GetDischargeStartedSound Parms{};
 
@@ -86,10 +80,8 @@ void Ilantern_interface_C::GetDischargeStartedSound(class UAkAudioEventBase** So
 
 void Ilantern_interface_C::GetDischargeVO(class UAkAudioEventBase** Sound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetDischargeVO");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDischargeVO", FnName));
 
 	Params::lantern_interface_C_GetDischargeVO Parms{};
 
@@ -107,10 +99,8 @@ void Ilantern_interface_C::GetDischargeVO(class UAkAudioEventBase** Sound)
 
 void Ilantern_interface_C::GetDischargeLoopStartSound(class UAkAudioEventBase** Sound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetDischargeLoopStartSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDischargeLoopStartSound", FnName));
 
 	Params::lantern_interface_C_GetDischargeLoopStartSound Parms{};
 
@@ -128,10 +118,8 @@ void Ilantern_interface_C::GetDischargeLoopStartSound(class UAkAudioEventBase** 
 
 void Ilantern_interface_C::GetDischargeEndedEffect(class UParticleSystem** Effect)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetDischargeEndedEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDischargeEndedEffect", FnName));
 
 	Params::lantern_interface_C_GetDischargeEndedEffect Parms{};
 
@@ -149,10 +137,8 @@ void Ilantern_interface_C::GetDischargeEndedEffect(class UParticleSystem** Effec
 
 void Ilantern_interface_C::GetDischargeEndedSound(class UAkAudioEventBase** Sound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetDischargeEndedSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDischargeEndedSound", FnName));
 
 	Params::lantern_interface_C_GetDischargeEndedSound Parms{};
 
@@ -170,10 +156,8 @@ void Ilantern_interface_C::GetDischargeEndedSound(class UAkAudioEventBase** Soun
 
 void Ilantern_interface_C::GetDischargeLoopEndSound(class UAkAudioEventBase** Sound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetDischargeLoopEndSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDischargeLoopEndSound", FnName));
 
 	Params::lantern_interface_C_GetDischargeLoopEndSound Parms{};
 
@@ -191,10 +175,8 @@ void Ilantern_interface_C::GetDischargeLoopEndSound(class UAkAudioEventBase** So
 
 void Ilantern_interface_C::GetLanternMesh(class USkeletalMeshComponent** Mesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetLanternMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetLanternMesh", FnName));
 
 	Params::lantern_interface_C_GetLanternMesh Parms{};
 
@@ -212,10 +194,8 @@ void Ilantern_interface_C::GetLanternMesh(class USkeletalMeshComponent** Mesh)
 
 void Ilantern_interface_C::AddChargeInterface(float Charge)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "AddChargeInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddChargeInterface", FnName));
 
 	Params::lantern_interface_C_AddChargeInterface Parms{};
 
@@ -230,10 +210,8 @@ void Ilantern_interface_C::AddChargeInterface(float Charge)
 
 void Ilantern_interface_C::RegisterToModifyAddCharge()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "RegisterToModifyAddCharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"RegisterToModifyAddCharge", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -246,10 +224,8 @@ void Ilantern_interface_C::RegisterToModifyAddCharge()
 
 void Ilantern_interface_C::GetPrimaryChargePercentInterface(float* ChargePercent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetPrimaryChargePercentInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPrimaryChargePercentInterface", FnName));
 
 	Params::lantern_interface_C_GetPrimaryChargePercentInterface Parms{};
 
@@ -267,10 +243,8 @@ void Ilantern_interface_C::GetPrimaryChargePercentInterface(float* ChargePercent
 
 void Ilantern_interface_C::StartDischargeInterface(float DischargeDuration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "StartDischargeInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"StartDischargeInterface", FnName));
 
 	Params::lantern_interface_C_StartDischargeInterface Parms{};
 
@@ -287,10 +261,8 @@ void Ilantern_interface_C::StartDischargeInterface(float DischargeDuration)
 
 void Ilantern_interface_C::GetMaximumChargeInterface(float* MaximumCharge)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetMaximumChargeInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetMaximumChargeInterface", FnName));
 
 	Params::lantern_interface_C_GetMaximumChargeInterface Parms{};
 
@@ -306,10 +278,8 @@ void Ilantern_interface_C::GetMaximumChargeInterface(float* MaximumCharge)
 
 void Ilantern_interface_C::InstantDischargeSecondaryInterface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "InstantDischargeSecondaryInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"InstantDischargeSecondaryInterface", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -322,10 +292,8 @@ void Ilantern_interface_C::InstantDischargeSecondaryInterface()
 
 void Ilantern_interface_C::GetSingleChargeCostInterface(float* SingleChargeCost)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetSingleChargeCostInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSingleChargeCostInterface", FnName));
 
 	Params::lantern_interface_C_GetSingleChargeCostInterface Parms{};
 
@@ -343,10 +311,8 @@ void Ilantern_interface_C::GetSingleChargeCostInterface(float* SingleChargeCost)
 
 void Ilantern_interface_C::GetCurrentSecondaryChargeInterface(float* CurrentSecondaryCharge)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetCurrentSecondaryChargeInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCurrentSecondaryChargeInterface", FnName));
 
 	Params::lantern_interface_C_GetCurrentSecondaryChargeInterface Parms{};
 
@@ -362,10 +328,8 @@ void Ilantern_interface_C::GetCurrentSecondaryChargeInterface(float* CurrentSeco
 
 void Ilantern_interface_C::InstantDischargePrimaryInterface()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "InstantDischargePrimaryInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"InstantDischargePrimaryInterface", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -378,10 +342,8 @@ void Ilantern_interface_C::InstantDischargePrimaryInterface()
 
 void Ilantern_interface_C::GetDischargeVODelay(float* Delay)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("lantern_interface_C", "GetDischargeVODelay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetDischargeVODelay", FnName));
 
 	Params::lantern_interface_C_GetDischargeVODelay Parms{};
 

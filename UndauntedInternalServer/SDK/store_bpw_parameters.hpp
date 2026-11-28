@@ -73,7 +73,7 @@ public:
 	class FText                                   K2Node_Event_RequiredWeaponName;                   // 0x00F0(0x0018)(ConstParm)
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable_2; // 0x0108(0x0010)(ConstParm, ZeroConstructor, NoDestructor)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0118(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0158(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0158(0x0010)(ZeroConstructor, ReferenceParm)
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable_3; // 0x0168(0x0010)(ConstParm, ZeroConstructor, NoDestructor)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0178(0x0018)()
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable_4; // 0x0190(0x0010)(ConstParm, ZeroConstructor, NoDestructor)

@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Ubehemoth_loco_lookup_table_C::GetBehemothLocoData(Ebehemoth_loco_type LocoType, struct Fbehemoth_loco_info* ActionData, bool* FoundData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_loco_lookup_table_C", "GetBehemothLocoData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothLocoData", FnName));
 
 	Params::behemoth_loco_lookup_table_C_GetBehemothLocoData Parms{};
 
@@ -45,16 +43,14 @@ void Ubehemoth_loco_lookup_table_C::GetBehemothLocoData(Ebehemoth_loco_type Loco
 
 
 // Function behemoth_loco_lookup_table.behemoth_loco_lookup_table_C.GenerateData
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// TArray<struct Fobject_lookup_table_struct>*DataEntries                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fobject_lookup_table_struct>*DataEntries                                            (Parm, OutParm, ZeroConstructor)
 
 void Ubehemoth_loco_lookup_table_C::GenerateData(TArray<struct Fobject_lookup_table_struct>* DataEntries) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_loco_lookup_table_C", "GenerateData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GenerateData", FnName));
 
 	Params::behemoth_loco_lookup_table_C_GenerateData Parms{};
 

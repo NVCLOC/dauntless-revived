@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_movement_controller_bpc_C::ExecuteUbergraph_player_movement_controller_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_movement_controller_bpc_C", "ExecuteUbergraph_player_movement_controller_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_movement_controller_bpc_C", "ExecuteUbergraph_player_movement_controller_bpc", FuncInfo);
 
 	Params::player_movement_controller_bpc_C_ExecuteUbergraph_player_movement_controller_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uplayer_movement_controller_bpc_C::ExecuteUbergraph_player_movement_control
 
 void Uplayer_movement_controller_bpc_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_movement_controller_bpc_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::player_movement_controller_bpc_C_ReceiveEndPlay Parms{};
 
@@ -64,10 +60,8 @@ void Uplayer_movement_controller_bpc_C::ReceiveEndPlay(EEndPlayReason EndPlayRea
 
 void Uplayer_movement_controller_bpc_C::On_Player_State_Default_Changed(EPlayerStatesDefault NewPlayerState, EPlayerStatesDefault PreviousPlayerState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_movement_controller_bpc_C", "On Player State Default Changed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Player State Default Changed", FnName));
 
 	Params::player_movement_controller_bpc_C_On_Player_State_Default_Changed Parms{};
 
@@ -83,10 +77,8 @@ void Uplayer_movement_controller_bpc_C::On_Player_State_Default_Changed(EPlayerS
 
 void Uplayer_movement_controller_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_movement_controller_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

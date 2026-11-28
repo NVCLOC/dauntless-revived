@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubase_interactioncode_component_player_C::ExecuteUbergraph_base_interactioncode_component_player(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "ExecuteUbergraph_base_interactioncode_component_player");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "base_interactioncode_component_player_C", "ExecuteUbergraph_base_interactioncode_component_player", FuncInfo);
 
 	Params::base_interactioncode_component_player_C_ExecuteUbergraph_base_interactioncode_component_player Parms{};
 
@@ -43,10 +41,8 @@ void Ubase_interactioncode_component_player_C::ExecuteUbergraph_base_interaction
 
 void Ubase_interactioncode_component_player_C::UnhighlightInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "UnhighlightInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnhighlightInteraction", FnName));
 
 	Params::base_interactioncode_component_player_C_UnhighlightInteraction Parms{};
 
@@ -63,10 +59,8 @@ void Ubase_interactioncode_component_player_C::UnhighlightInteraction(class UArc
 
 void Ubase_interactioncode_component_player_C::HighlightInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "HighlightInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HighlightInteraction", FnName));
 
 	Params::base_interactioncode_component_player_C_HighlightInteraction Parms{};
 
@@ -84,10 +78,8 @@ void Ubase_interactioncode_component_player_C::HighlightInteraction(class UArcho
 
 void Ubase_interactioncode_component_player_C::SetRevivingState(bool IsReviving_0, class AActor* RevivingActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "SetRevivingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRevivingState", FnName));
 
 	Params::base_interactioncode_component_player_C_SetRevivingState Parms{};
 
@@ -105,10 +97,8 @@ void Ubase_interactioncode_component_player_C::SetRevivingState(bool IsReviving_
 
 void Ubase_interactioncode_component_player_C::UserCanceledInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "UserCanceledInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserCanceledInteraction", FnName));
 
 	Params::base_interactioncode_component_player_C_UserCanceledInteraction Parms{};
 
@@ -125,10 +115,8 @@ void Ubase_interactioncode_component_player_C::UserCanceledInteraction(class UAr
 
 void Ubase_interactioncode_component_player_C::UserStartedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "UserStartedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserStartedInteraction", FnName));
 
 	Params::base_interactioncode_component_player_C_UserStartedInteraction Parms{};
 
@@ -145,10 +133,8 @@ void Ubase_interactioncode_component_player_C::UserStartedInteraction(class UArc
 
 void Ubase_interactioncode_component_player_C::UserCompletedInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "UserCompletedInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserCompletedInteraction", FnName));
 
 	Params::base_interactioncode_component_player_C_UserCompletedInteraction Parms{};
 
@@ -163,10 +149,8 @@ void Ubase_interactioncode_component_player_C::UserCompletedInteraction(class UA
 
 void Ubase_interactioncode_component_player_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -180,10 +164,8 @@ void Ubase_interactioncode_component_player_C::ReceiveBeginPlay()
 
 bool Ubase_interactioncode_component_player_C::BlueprintCanUserStartInteraction(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "BlueprintCanUserStartInteraction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintCanUserStartInteraction", FnName));
 
 	Params::base_interactioncode_component_player_C_BlueprintCanUserStartInteraction Parms{};
 
@@ -202,10 +184,8 @@ bool Ubase_interactioncode_component_player_C::BlueprintCanUserStartInteraction(
 
 void Ubase_interactioncode_component_player_C::CancelFill(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "CancelFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelFill", FnName));
 
 	Params::base_interactioncode_component_player_C_CancelFill Parms{};
 
@@ -223,10 +203,8 @@ void Ubase_interactioncode_component_player_C::CancelFill(class UArchonInteracti
 
 float Ubase_interactioncode_component_player_C::GetInteractionDuration(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "GetInteractionDuration");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInteractionDuration", FnName));
 
 	Params::base_interactioncode_component_player_C_GetInteractionDuration Parms{};
 
@@ -246,10 +224,8 @@ float Ubase_interactioncode_component_player_C::GetInteractionDuration(class UAr
 
 class UAnimMontage* Ubase_interactioncode_component_player_C::GetPlayerInteractionMontage(class UArchonInteractionUserComponent* User)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "GetPlayerInteractionMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerInteractionMontage", FnName));
 
 	Params::base_interactioncode_component_player_C_GetPlayerInteractionMontage Parms{};
 
@@ -266,10 +242,8 @@ class UAnimMontage* Ubase_interactioncode_component_player_C::GetPlayerInteracti
 
 void Ubase_interactioncode_component_player_C::BleedOutStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "BleedOutStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BleedOutStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -280,10 +254,8 @@ void Ubase_interactioncode_component_player_C::BleedOutStarted()
 
 void Ubase_interactioncode_component_player_C::RevivedFromBleedOut()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_interactioncode_component_player_C", "RevivedFromBleedOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RevivedFromBleedOut", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

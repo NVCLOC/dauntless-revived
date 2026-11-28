@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_appearance_ancestry_panel_bpw_C::ExecuteUbergraph_w_appearance_ancestry_panel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_ancestry_panel_bpw_C", "ExecuteUbergraph_w_appearance_ancestry_panel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_appearance_ancestry_panel_bpw_C", "ExecuteUbergraph_w_appearance_ancestry_panel_bpw", FuncInfo);
 
 	Params::w_appearance_ancestry_panel_bpw_C_ExecuteUbergraph_w_appearance_ancestry_panel_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_appearance_ancestry_panel_bpw_C::ExecuteUbergraph_w_appearance_ancestry_
 
 void Uw_appearance_ancestry_panel_bpw_C::OnRandomized()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_appearance_ancestry_panel_bpw_C", "OnRandomized");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRandomized", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

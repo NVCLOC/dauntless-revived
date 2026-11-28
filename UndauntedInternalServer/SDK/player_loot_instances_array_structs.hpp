@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 struct Fplayer_loot_instances_array final
 {
 public:
-	TArray<struct Fplayer_loot_instance>          LootInstanceArray_3_176304044B57786C7A64E1922F09BF67; // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fplayer_loot_instance>          LootInstanceArray_3_176304044B57786C7A64E1922F09BF67; // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fplayer_loot_instances_array;
 

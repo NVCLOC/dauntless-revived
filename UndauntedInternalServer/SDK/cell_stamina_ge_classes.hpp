@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass cell_stamina_ge.cell_stamina_ge_C
-// 0x0000 (0x07B8 - 0x07B8)
+// 0x0000 (0x0770 - 0x0770)
 class Ucell_stamina_ge_C final : public UGameplayEffect
 {
 public:

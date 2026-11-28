@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abehemoth_terra_debuff_C::ExecuteUbergraph_behemoth_terra_debuff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_C", "ExecuteUbergraph_behemoth_terra_debuff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "behemoth_terra_debuff_C", "ExecuteUbergraph_behemoth_terra_debuff", FuncInfo);
 
 	Params::behemoth_terra_debuff_C_ExecuteUbergraph_behemoth_terra_debuff Parms{};
 
@@ -36,43 +34,13 @@ void Abehemoth_terra_debuff_C::ExecuteUbergraph_behemoth_terra_debuff(int32 Entr
 }
 
 
-// Function behemoth_terra_debuff.behemoth_terra_debuff_C.RemoveDebuffMaterial
-// (Net, NetReliable, NetMulticast, BlueprintCallable, BlueprintEvent)
-
-void Abehemoth_terra_debuff_C::RemoveDebuffMaterial()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_C", "RemoveDebuffMaterial");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function behemoth_terra_debuff.behemoth_terra_debuff_C.AddVFX
 // (BlueprintCallable, BlueprintEvent)
 
 void Abehemoth_terra_debuff_C::AddVFX()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_C", "AddVFX");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function behemoth_terra_debuff.behemoth_terra_debuff_C.OnRemoved
-// (BlueprintAuthorityOnly, Event, Public, BlueprintEvent)
-
-void Abehemoth_terra_debuff_C::OnRemoved()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_C", "OnRemoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddVFX", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +51,32 @@ void Abehemoth_terra_debuff_C::OnRemoved()
 
 void Abehemoth_terra_debuff_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("behemoth_terra_debuff_C", "MulticastOnAdded");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function behemoth_terra_debuff.behemoth_terra_debuff_C.RemoveDebuffMaterial
+// (Net, NetReliable, NetMulticast, BlueprintCallable, BlueprintEvent)
+
+void Abehemoth_terra_debuff_C::RemoveDebuffMaterial()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveDebuffMaterial", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function behemoth_terra_debuff.behemoth_terra_debuff_C.OnRemoved
+// (BlueprintAuthorityOnly, Event, Public, BlueprintEvent)
+
+void Abehemoth_terra_debuff_C::OnRemoved()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRemoved", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

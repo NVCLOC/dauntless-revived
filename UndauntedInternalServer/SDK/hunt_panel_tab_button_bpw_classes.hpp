@@ -16,11 +16,11 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass hunt_panel_tab_button_bpw.hunt_panel_tab_button_bpw_C
-// 0x0008 (0x04B0 - 0x04A8)
+// 0x0008 (0x04A8 - 0x04A0)
 class Uhunt_panel_tab_button_bpw_C final : public UArchonTabButton
 {
 public:
-	class UTextBlock*                             ButtonText;                                        // 0x04A8(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class UTextBlock*                             ButtonText;                                        // 0x04A0(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

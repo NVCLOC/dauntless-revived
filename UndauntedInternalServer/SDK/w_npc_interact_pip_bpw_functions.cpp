@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_npc_interact_pip_bpw_C::ExecuteUbergraph_w_npc_interact_pip_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_pip_bpw_C", "ExecuteUbergraph_w_npc_interact_pip_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_npc_interact_pip_bpw_C", "ExecuteUbergraph_w_npc_interact_pip_bpw", FuncInfo);
 
 	Params::w_npc_interact_pip_bpw_C_ExecuteUbergraph_w_npc_interact_pip_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_npc_interact_pip_bpw_C::ExecuteUbergraph_w_npc_interact_pip_bpw(int32 En
 
 void Uw_npc_interact_pip_bpw_C::SetPipState(bool Active)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_npc_interact_pip_bpw_C", "SetPipState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPipState", FnName));
 
 	Params::w_npc_interact_pip_bpw_C_SetPipState Parms{};
 

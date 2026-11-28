@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UHUD_banner_bpw_C::ExecuteUbergraph_HUD_banner_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HUD_banner_bpw_C", "ExecuteUbergraph_HUD_banner_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "HUD_banner_bpw_C", "ExecuteUbergraph_HUD_banner_bpw", FuncInfo);
 
 	Params::HUD_banner_bpw_C_ExecuteUbergraph_HUD_banner_bpw Parms{};
 
@@ -36,15 +34,25 @@ void UHUD_banner_bpw_C::ExecuteUbergraph_HUD_banner_bpw(int32 EntryPoint)
 }
 
 
+// Function HUD_banner_bpw.HUD_banner_bpw_C.Construct
+// (BlueprintCosmetic, Event, Public, BlueprintEvent)
+
+void UHUD_banner_bpw_C::Construct()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function HUD_banner_bpw.HUD_banner_bpw_C.OnDissmissNotification
 // (BlueprintCallable, BlueprintEvent)
 
 void UHUD_banner_bpw_C::OnDissmissNotification()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HUD_banner_bpw_C", "OnDissmissNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDissmissNotification", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,24 +63,8 @@ void UHUD_banner_bpw_C::OnDissmissNotification()
 
 void UHUD_banner_bpw_C::OnStartDismissTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HUD_banner_bpw_C", "OnStartDismissTimer");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function HUD_banner_bpw.HUD_banner_bpw_C.Construct
-// (BlueprintCosmetic, Event, Public, BlueprintEvent)
-
-void UHUD_banner_bpw_C::Construct()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("HUD_banner_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStartDismissTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

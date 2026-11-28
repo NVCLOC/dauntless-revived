@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UBPW_GameCityHUD_C::ExecuteUbergraph_BPW_GameCityHUD(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "ExecuteUbergraph_BPW_GameCityHUD");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPW_GameCityHUD_C", "ExecuteUbergraph_BPW_GameCityHUD", FuncInfo);
 
 	Params::BPW_GameCityHUD_C_ExecuteUbergraph_BPW_GameCityHUD Parms{};
 
@@ -43,10 +41,8 @@ void UBPW_GameCityHUD_C::ExecuteUbergraph_BPW_GameCityHUD(int32 EntryPoint)
 
 void UBPW_GameCityHUD_C::OnHuntXPMultiplierStateChange(bool bActive)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "OnHuntXPMultiplierStateChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHuntXPMultiplierStateChange", FnName));
 
 	Params::BPW_GameCityHUD_C_OnHuntXPMultiplierStateChange Parms{};
 
@@ -61,10 +57,8 @@ void UBPW_GameCityHUD_C::OnHuntXPMultiplierStateChange(bool bActive)
 
 void UBPW_GameCityHUD_C::Quest_Tracker_Previous()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "Quest Tracker Previous");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Quest Tracker Previous", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void UBPW_GameCityHUD_C::Quest_Tracker_Previous()
 
 void UBPW_GameCityHUD_C::Quest_Tracker_Next()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "Quest Tracker Next");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Quest Tracker Next", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,14 +81,12 @@ void UBPW_GameCityHUD_C::Quest_Tracker_Next()
 // Parameters:
 // bool                                    Success                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // const class FString&                    Track                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-// const TArray<struct FRewardInfo>&       Rewards                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FRewardInfo>&       Rewards                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void UBPW_GameCityHUD_C::ProgressRewardsClaimed(bool Success, const class FString& Track, const TArray<struct FRewardInfo>& Rewards)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "ProgressRewardsClaimed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProgressRewardsClaimed", FnName));
 
 	Params::BPW_GameCityHUD_C_ProgressRewardsClaimed Parms{};
 
@@ -113,10 +103,8 @@ void UBPW_GameCityHUD_C::ProgressRewardsClaimed(bool Success, const class FStrin
 
 void UBPW_GameCityHUD_C::Bind_Hunt_Pass_Events()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "Bind Hunt Pass Events");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Bind Hunt Pass Events", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -129,10 +117,8 @@ void UBPW_GameCityHUD_C::Bind_Hunt_Pass_Events()
 
 void UBPW_GameCityHUD_C::AddTutorialPopup(class UWidget* Tutorial)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "AddTutorialPopup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddTutorialPopup", FnName));
 
 	Params::BPW_GameCityHUD_C_AddTutorialPopup Parms{};
 
@@ -149,10 +135,8 @@ void UBPW_GameCityHUD_C::AddTutorialPopup(class UWidget* Tutorial)
 
 void UBPW_GameCityHUD_C::PrograssGranted(const struct FProgressGrant& Grant)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "PrograssGranted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrograssGranted", FnName));
 
 	Params::BPW_GameCityHUD_C_PrograssGranted Parms{};
 
@@ -169,10 +153,8 @@ void UBPW_GameCityHUD_C::PrograssGranted(const struct FProgressGrant& Grant)
 
 void UBPW_GameCityHUD_C::HandleUseQuickSlotFailed(ELoadoutQuickItemSlot QuickslotIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "HandleUseQuickSlotFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleUseQuickSlotFailed", FnName));
 
 	Params::BPW_GameCityHUD_C_HandleUseQuickSlotFailed Parms{};
 
@@ -187,10 +169,8 @@ void UBPW_GameCityHUD_C::HandleUseQuickSlotFailed(ELoadoutQuickItemSlot Quickslo
 
 void UBPW_GameCityHUD_C::RefreshPlayerDeets()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "RefreshPlayerDeets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshPlayerDeets", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +181,8 @@ void UBPW_GameCityHUD_C::RefreshPlayerDeets()
 
 void UBPW_GameCityHUD_C::RefreshBoosts()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "RefreshBoosts");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshBoosts", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,10 +193,8 @@ void UBPW_GameCityHUD_C::RefreshBoosts()
 
 void UBPW_GameCityHUD_C::UpdateCityQuickSlotBar()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "UpdateCityQuickSlotBar");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCityQuickSlotBar", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -229,10 +205,8 @@ void UBPW_GameCityHUD_C::UpdateCityQuickSlotBar()
 
 void UBPW_GameCityHUD_C::Refresh_Watermark_City()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "Refresh Watermark City");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Watermark City", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -243,10 +217,8 @@ void UBPW_GameCityHUD_C::Refresh_Watermark_City()
 
 void UBPW_GameCityHUD_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -257,10 +229,8 @@ void UBPW_GameCityHUD_C::Construct()
 
 void UBPW_GameCityHUD_C::OnQuestSystemReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "OnQuestSystemReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnQuestSystemReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -273,10 +243,8 @@ void UBPW_GameCityHUD_C::OnQuestSystemReady()
 
 void UBPW_GameCityHUD_C::Set_Static_Hud_Visibility(bool Visible_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "Set Static Hud Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set Static Hud Visibility", FnName));
 
 	Params::BPW_GameCityHUD_C_Set_Static_Hud_Visibility Parms{};
 
@@ -291,10 +259,8 @@ void UBPW_GameCityHUD_C::Set_Static_Hud_Visibility(bool Visible_)
 
 void UBPW_GameCityHUD_C::GetLastLogin()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "GetLastLogin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLastLogin", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -307,10 +273,8 @@ void UBPW_GameCityHUD_C::GetLastLogin()
 
 void UBPW_GameCityHUD_C::GetPickupNotificationQueue(class Upickup_notification_queue_bpw_C** PickupQueue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "GetPickupNotificationQueue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPickupNotificationQueue", FnName));
 
 	Params::BPW_GameCityHUD_C_GetPickupNotificationQueue Parms{};
 
@@ -329,10 +293,8 @@ void UBPW_GameCityHUD_C::GetPickupNotificationQueue(class Upickup_notification_q
 
 void UBPW_GameCityHUD_C::ShouldShowStinger(const class FString& MasteryCardId, bool* Show)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "ShouldShowStinger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldShowStinger", FnName));
 
 	Params::BPW_GameCityHUD_C_ShouldShowStinger Parms{};
 
@@ -350,10 +312,8 @@ void UBPW_GameCityHUD_C::ShouldShowStinger(const class FString& MasteryCardId, b
 
 void UBPW_GameCityHUD_C::RefreshHuntPassNotification()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "RefreshHuntPassNotification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshHuntPassNotification", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -366,10 +326,8 @@ void UBPW_GameCityHUD_C::RefreshHuntPassNotification()
 
 void UBPW_GameCityHUD_C::RefreshHuntXPMultiplier(bool Active)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPW_GameCityHUD_C", "RefreshHuntXPMultiplier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshHuntXPMultiplier", FnName));
 
 	Params::BPW_GameCityHUD_C_RefreshHuntXPMultiplier Parms{};
 

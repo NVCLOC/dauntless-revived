@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_identity_quickemoji_panel_radial_bpw_C::ExecuteUbergraph_w_identity_quickemoji_panel_radial_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickemoji_panel_radial_bpw_C", "ExecuteUbergraph_w_identity_quickemoji_panel_radial_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_identity_quickemoji_panel_radial_bpw_C", "ExecuteUbergraph_w_identity_quickemoji_panel_radial_bpw", FuncInfo);
 
 	Params::w_identity_quickemoji_panel_radial_bpw_C_ExecuteUbergraph_w_identity_quickemoji_panel_radial_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_identity_quickemoji_panel_radial_bpw_C::ExecuteUbergraph_w_identity_quic
 
 void Uw_identity_quickemoji_panel_radial_bpw_C::SelectQuickChat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickemoji_panel_radial_bpw_C", "SelectQuickChat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectQuickChat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_identity_quickemoji_panel_radial_bpw_C::SelectQuickChat()
 
 void Uw_identity_quickemoji_panel_radial_bpw_C::SelectRadialSlot()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickemoji_panel_radial_bpw_C", "SelectRadialSlot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectRadialSlot", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_identity_quickemoji_panel_radial_bpw_C::SelectRadialSlot()
 
 void Uw_identity_quickemoji_panel_radial_bpw_C::Input_Swap(const bool UsingGamepad_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickemoji_panel_radial_bpw_C", "Input Swap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Input Swap", FnName));
 
 	Params::w_identity_quickemoji_panel_radial_bpw_C_Input_Swap Parms{};
 
@@ -89,10 +81,8 @@ void Uw_identity_quickemoji_panel_radial_bpw_C::Input_Swap(const bool UsingGamep
 
 void Uw_identity_quickemoji_panel_radial_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickemoji_panel_radial_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Uw_identity_quickemoji_panel_radial_bpw_C::Construct()
 
 void Uw_identity_quickemoji_panel_radial_bpw_C::ShowHideGamePrompt()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_identity_quickemoji_panel_radial_bpw_C", "ShowHideGamePrompt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowHideGamePrompt", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

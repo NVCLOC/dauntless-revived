@@ -44,7 +44,7 @@ void UImgMediaSource::SetSequencePath(const class FString& Path)
 // Function ImgMedia.ImgMediaSource.GetProxies
 // (Final, Native, Public, HasOutParams, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
-// TArray<class FString>*                  OutProxies                                             (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<class FString>*                  OutProxies                                             (Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void UImgMediaSource::GetProxies(TArray<class FString>* OutProxies) const
 {

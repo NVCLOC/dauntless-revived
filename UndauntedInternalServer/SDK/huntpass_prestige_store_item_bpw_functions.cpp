@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntpass_prestige_store_item_bpw_C::ExecuteUbergraph_huntpass_prestige_store_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_item_bpw_C", "ExecuteUbergraph_huntpass_prestige_store_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_prestige_store_item_bpw_C", "ExecuteUbergraph_huntpass_prestige_store_item_bpw", FuncInfo);
 
 	Params::huntpass_prestige_store_item_bpw_C_ExecuteUbergraph_huntpass_prestige_store_item_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uhuntpass_prestige_store_item_bpw_C::ExecuteUbergraph_huntpass_prestige_sto
 
 void Uhuntpass_prestige_store_item_bpw_C::OnPlayPresentationAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_item_bpw_C", "OnPlayPresentationAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayPresentationAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uhuntpass_prestige_store_item_bpw_C::OnPlayPresentationAnimation()
 
 void Uhuntpass_prestige_store_item_bpw_C::OnUpdatedViewModel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_item_bpw_C", "OnUpdatedViewModel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedViewModel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uhuntpass_prestige_store_item_bpw_C::OnUpdatedViewModel()
 
 void Uhuntpass_prestige_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uhuntpass_prestige_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentB
 
 void Uhuntpass_prestige_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Uhuntpass_prestige_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentB
 
 void Uhuntpass_prestige_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Uhuntpass_prestige_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentB
 
 void Uhuntpass_prestige_store_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +113,8 @@ void Uhuntpass_prestige_store_item_bpw_C::Construct()
 
 void Uhuntpass_prestige_store_item_bpw_C::UpdateEliteOwns(bool OwnsElite)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_item_bpw_C", "UpdateEliteOwns");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateEliteOwns", FnName));
 
 	Params::huntpass_prestige_store_item_bpw_C_UpdateEliteOwns Parms{};
 
@@ -145,10 +129,8 @@ void Uhuntpass_prestige_store_item_bpw_C::UpdateEliteOwns(bool OwnsElite)
 
 void Uhuntpass_prestige_store_item_bpw_C::UpdateOwnedVisibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_prestige_store_item_bpw_C", "UpdateOwnedVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateOwnedVisibility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

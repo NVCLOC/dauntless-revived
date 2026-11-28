@@ -16,15 +16,15 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass mainmenu_nested_menu_panel_bpw.mainmenu_nested_menu_panel_bpw_C
-// 0x0028 (0x0398 - 0x0370)
+// 0x0028 (0x0390 - 0x0368)
 class Umainmenu_nested_menu_panel_bpw_C final : public UNestedMenuPanel
 {
 public:
-	class Umainmenu_item_primary_bpw_C*           mainmenu_item_primary_bpw;                         // 0x0370(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Umainmenu_item_primary_bpw_C*           mainmenu_item_primary_bpw_72;                      // 0x0378(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Umainmenu_item_primary_bpw_C*           mainmenu_item_primary_bpw_150;                     // 0x0380(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Umainmenu_item_secondary_bpw_C*         mainmenu_item_secondary_bpw;                       // 0x0388(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
-	class Umainmenu_item_secondary_bpw_C*         mainmenu_item_secondary_bpw_51;                    // 0x0390(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Umainmenu_item_primary_bpw_C*           mainmenu_item_primary_bpw;                         // 0x0368(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Umainmenu_item_primary_bpw_C*           mainmenu_item_primary_bpw_72;                      // 0x0370(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Umainmenu_item_primary_bpw_C*           mainmenu_item_primary_bpw_150;                     // 0x0378(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Umainmenu_item_secondary_bpw_C*         mainmenu_item_secondary_bpw;                       // 0x0380(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
+	class Umainmenu_item_secondary_bpw_C*         mainmenu_item_secondary_bpw_51;                    // 0x0388(0x0008)(BlueprintVisible, ExportObject, ZeroConstructor, InstancedReference, IsPlainOldData, RepSkip, NoDestructor, PersistentInstance, HasGetValueTypeHash)
 
 public:
 	static class UClass* StaticClass()

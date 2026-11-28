@@ -11,11 +11,11 @@
 #include "Basic.hpp"
 
 #include "InputCore_structs.hpp"
-#include "AkAudio_structs.hpp"
 #include "SlateCore_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "UMG_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -47,7 +47,7 @@ public:
 	int32                                         CallFunc_Get_Screen_Layer_ZOrder_1;                // 0x0054(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class APlayerController*                      CallFunc_GetOwningPlayer_ReturnValue_3;            // 0x0058(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Uw_npc_interact_dialogue_bpw_C*         CallFunc_Create_ReturnValue_1;                     // 0x0060(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UQuestEventData*>                CallFunc_GetEventsFor_ReturnValue;                 // 0x0068(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuestEventData*>                CallFunc_GetEventsFor_ReturnValue;                 // 0x0068(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FTimerHandle                           CallFunc_K2_SetTimer_ReturnValue_1;                // 0x0078(0x0008)(NoDestructor, HasGetValueTypeHash)
 	EQuestStatus                                  CallFunc_GetStatus_ReturnValue_1;                  // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_SwitchEnum_CmpSuccess;                      // 0x0081(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)

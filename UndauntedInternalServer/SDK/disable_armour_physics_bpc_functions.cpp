@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udisable_armour_physics_bpc_C::ExecuteUbergraph_disable_armour_physics_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("disable_armour_physics_bpc_C", "ExecuteUbergraph_disable_armour_physics_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "disable_armour_physics_bpc_C", "ExecuteUbergraph_disable_armour_physics_bpc", FuncInfo);
 
 	Params::disable_armour_physics_bpc_C_ExecuteUbergraph_disable_armour_physics_bpc Parms{};
 
@@ -41,10 +39,8 @@ void Udisable_armour_physics_bpc_C::ExecuteUbergraph_disable_armour_physics_bpc(
 
 void Udisable_armour_physics_bpc_C::Enable_Physics()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("disable_armour_physics_bpc_C", "Enable_Physics");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Enable_Physics", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Udisable_armour_physics_bpc_C::Enable_Physics()
 
 void Udisable_armour_physics_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("disable_armour_physics_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

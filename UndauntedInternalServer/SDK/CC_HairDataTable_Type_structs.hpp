@@ -21,7 +21,7 @@ struct FCC_HairDataTable_Type final
 {
 public:
 	class FText                                   SliderLabel_6_91D597394D15F311592A34AF973A31C3;    // 0x0000(0x0018)(Edit, BlueprintVisible)
-	TMap<ECharacterBodyType, TSoftObjectPtr<class USkeletalMesh>> BodyTypeData_30_65B9FF3448BE642D1D70ED98CEAA49C3; // 0x0018(0x0050)(Edit, BlueprintVisible)
+	TMap<ECharacterBodyType, TSoftObjectPtr<class USkeletalMesh>> BodyTypeData_30_65B9FF3448BE642D1D70ED98CEAA49C3; // 0x0018(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	TSoftObjectPtr<class UTexture2D>              UI_Icon_16_F9C1C1CC4CA2645F09E2A78F32E6063E;       // 0x0068(0x0028)(Edit, BlueprintVisible, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_FCC_HairDataTable_Type;

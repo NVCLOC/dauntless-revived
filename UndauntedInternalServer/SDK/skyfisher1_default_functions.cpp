@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uskyfisher1_default_C::ExecuteUbergraph_skyfisher1_default(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher1_default_C", "ExecuteUbergraph_skyfisher1_default");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "skyfisher1_default_C", "ExecuteUbergraph_skyfisher1_default", FuncInfo);
 
 	Params::skyfisher1_default_C_ExecuteUbergraph_skyfisher1_default Parms{};
 
@@ -43,10 +41,8 @@ void Uskyfisher1_default_C::ExecuteUbergraph_skyfisher1_default(int32 EntryPoint
 
 void Uskyfisher1_default_C::BP_OnEnter(const struct FOnEnterParams& EnterParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher1_default_C", "BP_OnEnter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEnter", FnName));
 
 	Params::skyfisher1_default_C_BP_OnEnter Parms{};
 
@@ -64,10 +60,8 @@ void Uskyfisher1_default_C::BP_OnEnter(const struct FOnEnterParams& EnterParams)
 
 class UArchonActivityStateNode* Uskyfisher1_default_C::BP_EvaluateTransitionToDestStates(const struct FOnTransitionParams& TransitionParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("skyfisher1_default_C", "BP_EvaluateTransitionToDestStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_EvaluateTransitionToDestStates", FnName));
 
 	Params::skyfisher1_default_C_BP_EvaluateTransitionToDestStates Parms{};
 

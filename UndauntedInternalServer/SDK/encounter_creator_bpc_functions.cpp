@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uencounter_creator_bpc_C::ExecuteUbergraph_encounter_creator_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "ExecuteUbergraph_encounter_creator_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "encounter_creator_bpc_C", "ExecuteUbergraph_encounter_creator_bpc", FuncInfo);
 
 	Params::encounter_creator_bpc_C_ExecuteUbergraph_encounter_creator_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uencounter_creator_bpc_C::ExecuteUbergraph_encounter_creator_bpc(int32 Entr
 
 void Uencounter_creator_bpc_C::AuthInitialize_BP(const struct FEncounterCreationParams& Params_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "AuthInitialize_BP");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthInitialize_BP", FnName));
 
 	Params::encounter_creator_bpc_C_AuthInitialize_BP Parms{};
 
@@ -61,10 +57,8 @@ void Uencounter_creator_bpc_C::AuthInitialize_BP(const struct FEncounterCreation
 
 void Uencounter_creator_bpc_C::TestGenerateEncounters()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "TestGenerateEncounters");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TestGenerateEncounters", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -73,14 +67,12 @@ void Uencounter_creator_bpc_C::TestGenerateEncounters()
 // Function encounter_creator_bpc.encounter_creator_bpc_C.DebugOutputToCSV
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FGeneratedEncounter>&     GeneratedEncounters                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FGeneratedEncounter>&     GeneratedEncounters                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uencounter_creator_bpc_C::DebugOutputToCSV(TArray<struct FGeneratedEncounter>& GeneratedEncounters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "DebugOutputToCSV");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugOutputToCSV", FnName));
 
 	Params::encounter_creator_bpc_C_DebugOutputToCSV Parms{};
 
@@ -99,10 +91,8 @@ void Uencounter_creator_bpc_C::DebugOutputToCSV(TArray<struct FGeneratedEncounte
 
 void Uencounter_creator_bpc_C::PrintBehemothSpec(struct FBehemothSpecification& Behemothspec)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "PrintBehemothSpec");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrintBehemothSpec", FnName));
 
 	Params::encounter_creator_bpc_C_PrintBehemothSpec Parms{};
 
@@ -117,14 +107,12 @@ void Uencounter_creator_bpc_C::PrintBehemothSpec(struct FBehemothSpecification& 
 // Function encounter_creator_bpc.encounter_creator_bpc_C.DebugOutputToCSV_Simple
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FGeneratedEncounter>&     GeneratedEncounters                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FGeneratedEncounter>&     GeneratedEncounters                                    (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uencounter_creator_bpc_C::DebugOutputToCSV_Simple(TArray<struct FGeneratedEncounter>& GeneratedEncounters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "DebugOutputToCSV_Simple");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugOutputToCSV_Simple", FnName));
 
 	Params::encounter_creator_bpc_C_DebugOutputToCSV_Simple Parms{};
 
@@ -145,10 +133,8 @@ void Uencounter_creator_bpc_C::DebugOutputToCSV_Simple(TArray<struct FGeneratedE
 
 void Uencounter_creator_bpc_C::GetArchetypeFromMetadataName(class FName MetadataName, bool* Succeded, class FString* Archetype)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "GetArchetypeFromMetadataName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetArchetypeFromMetadataName", FnName));
 
 	Params::encounter_creator_bpc_C_GetArchetypeFromMetadataName Parms{};
 
@@ -173,10 +159,8 @@ void Uencounter_creator_bpc_C::GetArchetypeFromMetadataName(class FName Metadata
 
 bool Uencounter_creator_bpc_C::CanContentBeUsedTogether(const struct FEncounterDifficultyOption& ContentItem1, const struct FEncounterDifficultyOption& ContentItem2)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "CanContentBeUsedTogether");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanContentBeUsedTogether", FnName));
 
 	Params::encounter_creator_bpc_C_CanContentBeUsedTogether Parms{};
 
@@ -198,10 +182,8 @@ bool Uencounter_creator_bpc_C::CanContentBeUsedTogether(const struct FEncounterD
 
 void Uencounter_creator_bpc_C::BehemothCombo(struct FEncounterDifficultyOption& Behemoth1, struct FEncounterDifficultyOption& Behemoth2, bool* CanBeUsedTogether)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "BehemothCombo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BehemothCombo", FnName));
 
 	Params::encounter_creator_bpc_C_BehemothCombo Parms{};
 
@@ -227,10 +209,8 @@ void Uencounter_creator_bpc_C::BehemothCombo(struct FEncounterDifficultyOption& 
 
 void Uencounter_creator_bpc_C::ModifierCombo(struct FEncounterDifficultyOption& Behemoth, struct FEncounterDifficultyOption& Modifier, bool* CanBeUsedTogether)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "ModifierCombo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifierCombo", FnName));
 
 	Params::encounter_creator_bpc_C_ModifierCombo Parms{};
 
@@ -256,10 +236,8 @@ void Uencounter_creator_bpc_C::ModifierCombo(struct FEncounterDifficultyOption& 
 
 bool Uencounter_creator_bpc_C::ModifierMatchesRequiredTags(const struct FEncounterModifier& EncounterModifier, const struct FEncounterDifficultyOption& Content)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "ModifierMatchesRequiredTags");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifierMatchesRequiredTags", FnName));
 
 	Params::encounter_creator_bpc_C_ModifierMatchesRequiredTags Parms{};
 
@@ -280,10 +258,8 @@ bool Uencounter_creator_bpc_C::ModifierMatchesRequiredTags(const struct FEncount
 
 void Uencounter_creator_bpc_C::GetAllPossibleTagsFromConditionalList(struct FEscalationConditionalTagsList& ConditionalList, struct FGameplayTagContainer* AllPossibleTagsThatCanPass)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "GetAllPossibleTagsFromConditionalList");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAllPossibleTagsFromConditionalList", FnName));
 
 	Params::encounter_creator_bpc_C_GetAllPossibleTagsFromConditionalList Parms{};
 
@@ -308,10 +284,8 @@ void Uencounter_creator_bpc_C::GetAllPossibleTagsFromConditionalList(struct FEsc
 
 bool Uencounter_creator_bpc_C::DoesContentMatchAnyTags(const class FName& ContentName, EEncounterDifficultyOptionType ContentType, const struct FGameplayTagContainer& Tags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "DoesContentMatchAnyTags");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoesContentMatchAnyTags", FnName));
 
 	Params::encounter_creator_bpc_C_DoesContentMatchAnyTags Parms{};
 
@@ -335,10 +309,8 @@ bool Uencounter_creator_bpc_C::DoesContentMatchAnyTags(const class FName& Conten
 
 void Uencounter_creator_bpc_C::GetBonusWeightingForContent(class FName ContentName, struct FEncounterCreationParams& EncounterCreationParams, EEncounterDifficultyOptionType ContentType, float* WeightingScale)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "GetBonusWeightingForContent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBonusWeightingForContent", FnName));
 
 	Params::encounter_creator_bpc_C_GetBonusWeightingForContent Parms{};
 
@@ -359,14 +331,12 @@ void Uencounter_creator_bpc_C::GetBonusWeightingForContent(class FName ContentNa
 // (BlueprintAuthorityOnly, Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, Const)
 // Parameters:
 // const struct FChosenEncounterContent&   Content                                                (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
-// TArray<struct FContentNameAndTypePair>  ReturnValue                                            (Parm, OutParm, ReturnParm, HasGetValueTypeHash)
+// TArray<struct FContentNameAndTypePair>  ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm)
 
 TArray<struct FContentNameAndTypePair> Uencounter_creator_bpc_C::AuthGetContentThatSharesWeighting(const struct FChosenEncounterContent& Content) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("encounter_creator_bpc_C", "AuthGetContentThatSharesWeighting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthGetContentThatSharesWeighting", FnName));
 
 	Params::encounter_creator_bpc_C_AuthGetContentThatSharesWeighting Parms{};
 

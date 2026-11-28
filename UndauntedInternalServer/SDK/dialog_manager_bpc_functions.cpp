@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Udialog_manager_bpc_C::ExecuteUbergraph_dialog_manager_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dialog_manager_bpc_C", "ExecuteUbergraph_dialog_manager_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "dialog_manager_bpc_C", "ExecuteUbergraph_dialog_manager_bpc", FuncInfo);
 
 	Params::dialog_manager_bpc_C_ExecuteUbergraph_dialog_manager_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Udialog_manager_bpc_C::ExecuteUbergraph_dialog_manager_bpc(int32 EntryPoint
 
 void Udialog_manager_bpc_C::OnDialogEnded(const struct FDialogInfo& Dialog)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dialog_manager_bpc_C", "OnDialogEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDialogEnded", FnName));
 
 	Params::dialog_manager_bpc_C_OnDialogEnded Parms{};
 
@@ -63,10 +59,8 @@ void Udialog_manager_bpc_C::OnDialogEnded(const struct FDialogInfo& Dialog)
 
 void Udialog_manager_bpc_C::OnDialogStarted(const struct FDialogInfo& Dialog)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dialog_manager_bpc_C", "OnDialogStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDialogStarted", FnName));
 
 	Params::dialog_manager_bpc_C_OnDialogStarted Parms{};
 
@@ -81,10 +75,8 @@ void Udialog_manager_bpc_C::OnDialogStarted(const struct FDialogInfo& Dialog)
 
 void Udialog_manager_bpc_C::ActivateDialogWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dialog_manager_bpc_C", "ActivateDialogWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateDialogWidget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Udialog_manager_bpc_C::ActivateDialogWidget()
 
 void Udialog_manager_bpc_C::DeactiveDialogWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dialog_manager_bpc_C", "DeactiveDialogWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactiveDialogWidget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Udialog_manager_bpc_C::DeactiveDialogWidget()
 
 bool Udialog_manager_bpc_C::AreSubtitlesEnabled()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("dialog_manager_bpc_C", "AreSubtitlesEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AreSubtitlesEnabled", FnName));
 
 	Params::dialog_manager_bpc_C_AreSubtitlesEnabled Parms{};
 

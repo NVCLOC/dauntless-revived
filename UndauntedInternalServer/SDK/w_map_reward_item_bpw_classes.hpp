@@ -10,23 +10,23 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_map_reward_item_bpw.w_map_reward_item_bpw_C
-// 0x0008 (0x0350 - 0x0348)
+// 0x0008 (0x0348 - 0x0340)
 class Uw_map_reward_item_bpw_C final : public UMapRewardItemWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0348(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0340(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_w_map_reward_item_bpw(int32 EntryPoint);
-	void OnViewModelUpdated();
 	void OnLoaded_267A00A8405FB467C655939BE9CC3FF1(class UObject* Loaded);
+	void OnViewModelUpdated();
 
 public:
 	static class UClass* StaticClass()

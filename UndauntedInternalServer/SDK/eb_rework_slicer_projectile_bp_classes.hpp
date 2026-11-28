@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
-#include "Struct_ElementToAKEvent_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "projectile_base_bp_classes.hpp"
+#include "CoreUObject_structs.hpp"
+#include "Archon_structs.hpp"
 #include "AkAudio_structs.hpp"
+#include "Struct_ElementToAKEvent_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -37,14 +37,14 @@ public:
 	struct FVector                                SpawnLocation;                                     // 0x0640(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn, HasGetValueTypeHash)
 	bool                                          ScaleWithDistance;                                 // 0x064C(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, ExposeOnSpawn)
 	uint8                                         Pad_64D[0x3];                                      // 0x064D(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<EArchonElementType, class UParticleSystem*> AoeElementToParticle;                           // 0x0650(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
-	TArray<struct FStruct_ElementToAKEvent>       AoeElementProjectile_Start;                        // 0x06A0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToAKEvent>       AoeElementProjectile_Stop;                         // 0x06B0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToAKEvent>       AoeElementProjectile_Explosion;                    // 0x06C0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TMap<EArchonElementType, class UParticleSystem*> AoeElementToParticle;                           // 0x0650(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FStruct_ElementToAKEvent>       AoeElementProjectile_Start;                        // 0x06A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FStruct_ElementToAKEvent>       AoeElementProjectile_Stop;                         // 0x06B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TArray<struct FStruct_ElementToAKEvent>       AoeElementProjectile_Explosion;                    // 0x06C0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class Adecal_and_particle_linetrace_bp_C*     GroundParticles;                                   // 0x06D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<EArchonElementType, class UParticleSystem*> ProjectileElementToParticle;                    // 0x06D8(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<EArchonElementType, class UParticleSystem*> ProjectileElementToParticle;                    // 0x06D8(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UParticleSystemComponent*               SecondaryElementalParticle;                        // 0x0728(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FStruct_ElementToAKEvent>       AoeElementProjectile_Empowered_Explosion;          // 0x0730(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct FStruct_ElementToAKEvent>       AoeElementProjectile_Empowered_Explosion;          // 0x0730(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void ExecuteUbergraph_eb_rework_slicer_projectile_bp(int32 EntryPoint);
@@ -52,9 +52,9 @@ public:
 	void ReceiveTick(float DeltaSeconds);
 	void ProjectileExploded(const struct FVector& ExplosionLocation, EProjectileExplodeType ExplodeType);
 	void ReceiveBeginPlay();
+	void Timeline_0__FinishedFunc();
 	void Timeline_0__NewTrack_0__EventFunc();
 	void Timeline_0__UpdateFunc();
-	void Timeline_0__FinishedFunc();
 
 public:
 	static class UClass* StaticClass()

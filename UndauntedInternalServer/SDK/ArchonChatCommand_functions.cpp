@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IArchonChatCommand_C::Handle_Command(const class FString& Command)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("ArchonChatCommand_C", "Handle Command");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Handle Command", FnName));
 
 	Params::ArchonChatCommand_C_Handle_Command Parms{};
 

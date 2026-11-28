@@ -38,14 +38,14 @@ public:
 };
 DUMPER7_ASSERTS_mastery_rewards_list_item_C_ExecuteUbergraph_mastery_rewards_list_item;
 
-// Function mastery_rewards_list_item.mastery_rewards_list_item_C.OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0
+// Function mastery_rewards_list_item.mastery_rewards_list_item_C.FocusReceived
 // 0x0008 (0x0008 - 0x0000)
-struct mastery_rewards_list_item_C_OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0 final
+struct mastery_rewards_list_item_C_FocusReceived final
 {
 public:
-	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UUMGSequencePlayer*                     CallFunc_PlayAnimation_ReturnValue;                // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_mastery_rewards_list_item_C_OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0;
+DUMPER7_ASSERTS_mastery_rewards_list_item_C_FocusReceived;
 
 // Function mastery_rewards_list_item.mastery_rewards_list_item_C.OnFocusReceived
 // 0x01B0 (0x01B0 - 0x0000)
@@ -59,14 +59,14 @@ public:
 };
 DUMPER7_ASSERTS_mastery_rewards_list_item_C_OnFocusReceived;
 
-// Function mastery_rewards_list_item.mastery_rewards_list_item_C.FocusReceived
+// Function mastery_rewards_list_item.mastery_rewards_list_item_C.OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0
 // 0x0008 (0x0008 - 0x0000)
-struct mastery_rewards_list_item_C_FocusReceived final
+struct mastery_rewards_list_item_C_OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0 final
 {
 public:
-	class UUMGSequencePlayer*                     CallFunc_PlayAnimation_ReturnValue;                // 0x0000(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+	class UObject*                                Loaded;                                            // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 };
-DUMPER7_ASSERTS_mastery_rewards_list_item_C_FocusReceived;
+DUMPER7_ASSERTS_mastery_rewards_list_item_C_OnLoaded_6F5B94714EEF8EDFC52D918182CDC0F0;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

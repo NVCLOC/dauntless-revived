@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_context_menu_action_quickchat_C::ExecuteUbergraph_w_context_menu_action_quickchat(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_quickchat_C", "ExecuteUbergraph_w_context_menu_action_quickchat");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_context_menu_action_quickchat_C", "ExecuteUbergraph_w_context_menu_action_quickchat", FuncInfo);
 
 	Params::w_context_menu_action_quickchat_C_ExecuteUbergraph_w_context_menu_action_quickchat Parms{};
 
@@ -43,10 +41,8 @@ void Uw_context_menu_action_quickchat_C::ExecuteUbergraph_w_context_menu_action_
 
 void Uw_context_menu_action_quickchat_C::UpdateSelectionTime(float Precent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_quickchat_C", "UpdateSelectionTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSelectionTime", FnName));
 
 	Params::w_context_menu_action_quickchat_C_UpdateSelectionTime Parms{};
 
@@ -61,10 +57,8 @@ void Uw_context_menu_action_quickchat_C::UpdateSelectionTime(float Precent)
 
 void Uw_context_menu_action_quickchat_C::Initialize()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_quickchat_C", "Initialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Initialize", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uw_context_menu_action_quickchat_C::Initialize()
 
 void Uw_context_menu_action_quickchat_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_quickchat_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Uw_context_menu_action_quickchat_C::Construct()
 
 void Uw_context_menu_action_quickchat_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_quickchat_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_context_menu_action_quickchat_C_PreConstruct Parms{};
 
@@ -112,10 +102,8 @@ void Uw_context_menu_action_quickchat_C::PreConstruct(bool IsDesignTime)
 
 struct FVector2D Uw_context_menu_action_quickchat_C::Get_Label_Position(float Angle_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_quickchat_C", "Get Label Position");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Label Position", FnName));
 
 	Params::w_context_menu_action_quickchat_C_Get_Label_Position Parms{};
 
@@ -135,10 +123,8 @@ struct FVector2D Uw_context_menu_action_quickchat_C::Get_Label_Position(float An
 
 void Uw_context_menu_action_quickchat_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_quickchat_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_context_menu_action_quickchat_C_Tick Parms{};
 
@@ -154,10 +140,8 @@ void Uw_context_menu_action_quickchat_C::Tick(const struct FGeometry& MyGeometry
 
 void Uw_context_menu_action_quickchat_C::Handle_Action()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_quickchat_C", "Handle Action");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Handle Action", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -168,10 +152,8 @@ void Uw_context_menu_action_quickchat_C::Handle_Action()
 
 void Uw_context_menu_action_quickchat_C::UnSelected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_quickchat_C", "UnSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnSelected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -182,10 +164,8 @@ void Uw_context_menu_action_quickchat_C::UnSelected()
 
 void Uw_context_menu_action_quickchat_C::Selected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_context_menu_action_quickchat_C", "Selected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Selected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

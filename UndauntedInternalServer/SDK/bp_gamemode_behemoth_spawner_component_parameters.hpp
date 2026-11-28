@@ -10,12 +10,12 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_structs.hpp"
-#include "threat_level_data_structs.hpp"
+#include "Engine_structs.hpp"
 #include "behemoth_tuning_data_structs.hpp"
+#include "threat_level_data_structs.hpp"
+#include "CoreUObject_structs.hpp"
 #include "behemoth_spawn_params_structs.hpp"
 #include "behemoth_metadata_structs.hpp"
-#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "behemoth_intro_cinematic_data_structs.hpp"
 
@@ -66,7 +66,7 @@ public:
 	int32                                         K2Node_Select_Default;                             // 0x00E0(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_E4[0x4];                                       // 0x00E4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x00E8(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0128(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x0128(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0138(0x0018)()
 	class FString                                 CallFunc_Conv_TextToString_ReturnValue;            // 0x0150(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 };
@@ -133,7 +133,7 @@ public:
 	struct Fbehemoth_intro_cinematic_data         CallFunc_GetBehemothIntroCinematicData_CinematicData; // 0x0138(0x0090)(HasGetValueTypeHash)
 	float                                         CallFunc_SelectFloat_ReturnValue;                  // 0x01C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_SelectFloat_ReturnValue_1;                // 0x01CC(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<TSoftClassPtr<class UClass>>           K2Node_MakeArray_Array;                            // 0x01D0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<TSoftClassPtr<class UClass>>           K2Node_MakeArray_Array;                            // 0x01D0(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_HasReference_ReturnValue;                 // 0x01E0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_ShouldShowBehemothIntros_ReturnValue;     // 0x01E1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_BooleanAND_ReturnValue;                   // 0x01E2(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -150,17 +150,17 @@ struct bp_gamemode_behemoth_spawner_component_C_SelectSpawnLocation final
 public:
 	class ABP_PatrolCenterPoint_C*                SelectedPatrolPoint_0;                             // 0x0000(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Abehemoth_cinematic_intro_marker_C*     SelectedCinematicMarker_0;                         // 0x0008(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class ABP_PatrolCenterPoint_C*>        LAllowedSpawnPoints;                               // 0x0010(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
+	TArray<class ABP_PatrolCenterPoint_C*>        LAllowedSpawnPoints;                               // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 	int32                                         LSelectedSpawnPointIndex;                          // 0x0020(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          LUsePreferedSpawnLocation;                         // 0x0024(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          LFoundSpawnPointForMarker;                         // 0x0025(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_26[0x2];                                       // 0x0026(0x0002)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class Abehemoth_cinematic_intro_marker_C*> LAvailableCinematicMarkers;                    // 0x0028(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
-	TArray<class ABP_PatrolCenterPoint_C*>        LAvailableSpawnPoints;                             // 0x0038(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
+	TArray<class Abehemoth_cinematic_intro_marker_C*> LAvailableCinematicMarkers;                    // 0x0028(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
+	TArray<class ABP_PatrolCenterPoint_C*>        LAvailableSpawnPoints;                             // 0x0038(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class UClass*                                 CallFunc_GetMarkerClassForMonster_CinematicMarkerClass; // 0x0050(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class Abehemoth_cinematic_intro_marker_C*> CallFunc_GetAllActorsOfClass_OutActors;        // 0x0058(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class Abehemoth_cinematic_intro_marker_C*> CallFunc_GetAllActorsOfClass_OutActors;        // 0x0058(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          CallFunc_IsValidClass_ReturnValue;                 // 0x0068(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_69[0x7];                                       // 0x0069(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class AActor*                                 CallFunc_Array_Get_Item;                           // 0x0070(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -177,7 +177,7 @@ public:
 	bool                                          CallFunc_Greater_IntInt_ReturnValue;               // 0x00A0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          CallFunc_Array_IsValidIndex_ReturnValue_1;         // 0x00A1(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_A2[0x6];                                       // 0x00A2(0x0006)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class ABP_PatrolCenterPoint_C*>        CallFunc_GetAllowedSpawnPoints_SpawnPoints;        // 0x00A8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class ABP_PatrolCenterPoint_C*>        CallFunc_GetAllowedSpawnPoints_SpawnPoints;        // 0x00A8(0x0010)(ZeroConstructor, ReferenceParm)
 	class ABP_PatrolCenterPoint_C*                CallFunc_SelectSpawnPointFromAvailableAndMarkers_SelectedPatrolPoint; // 0x00B8(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Abehemoth_cinematic_intro_marker_C*     CallFunc_SelectSpawnPointFromAvailableAndMarkers_SelectedCinematicMarker; // 0x00C0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x00C8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -205,19 +205,19 @@ public:
 	class AArchonBehemoth*                        Behemoth;                                          // 0x0050(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_58[0x8];                                       // 0x0058(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             SpawnTransform;                                    // 0x0060(0x0030)(Parm, OutParm, IsPlainOldData, NoDestructor)
-	TArray<struct Fbehemoth_tuning_data>          L_PresetsFromSpawnParams;                          // 0x0090(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
-	TArray<struct Fbehemoth_tuning_data>          L_BehemothTuningPresets;                           // 0x00A0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbehemoth_tuning_data>          L_PresetsFromSpawnParams;                          // 0x0090(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
+	TArray<struct Fbehemoth_tuning_data>          L_BehemothTuningPresets;                           // 0x00A0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct Fbehemoth_spawn_params                 L_SpawnParams;                                     // 0x00B0(0x0020)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	class UClass*                                 LChosenPreset;                                     // 0x00D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          L_OverrideFound;                                   // 0x00D8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_D9[0x7];                                       // 0x00D9(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 L_BehemothName;                                    // 0x00E0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
-	TArray<class UClass*>                         L_TuningPresets;                                   // 0x00F0(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<class UClass*>                         L_TuningPresets;                                   // 0x00F0(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct FTransform                             LSpawnTransform;                                   // 0x0100(0x0030)(Edit, BlueprintVisible, IsPlainOldData, NoDestructor)
 	class AArchonBehemoth*                        CallFunc_SpawnBehemothInternal_Behemoth;           // 0x0130(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_138[0x8];                                      // 0x0138(0x0008)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FTransform                             CallFunc_SpawnBehemothInternal_SpawnTransform;     // 0x0140(0x0030)(IsPlainOldData, NoDestructor)
-	TArray<class UClass*>                         K2Node_MakeArray_Array;                            // 0x0170(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UClass*>                         K2Node_MakeArray_Array;                            // 0x0170(0x0010)(ZeroConstructor, ReferenceParm)
 	TScriptInterface<class Ibehemoth_interface_C> K2Node_DynamicCast_AsBehemoth_Interface;           // 0x0180(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0190(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_191[0x7];                                      // 0x0191(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -252,7 +252,7 @@ public:
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x0268(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData;              // 0x0280(0x0040)(HasGetValueTypeHash)
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_1;          // 0x02C0(0x0018)()
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x02D8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_1;                          // 0x02D8(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_1;            // 0x02E8(0x0040)(HasGetValueTypeHash)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x0328(0x0018)()
 	struct FMatchmakerHuntTableData               CallFunc_GetMatchmakerHunt_HuntData;               // 0x0340(0x01C8)()
@@ -261,7 +261,7 @@ public:
 	class FString                                 CallFunc_Conv_TextToString_ReturnValue;            // 0x0510(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_2;            // 0x0520(0x0040)(HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x0560(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x0570(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_2;                          // 0x0570(0x0010)(ZeroConstructor, ReferenceParm)
 	class FName                                   CallFunc_Conv_StringToName_ReturnValue;            // 0x0580(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FText                                   CallFunc_Format_ReturnValue_1;                     // 0x0588(0x0018)()
 	struct Fthreat_level_data                     CallFunc_GetDataTableRowFromName_OutRow;           // 0x05A0(0x0040)(HasGetValueTypeHash)
@@ -297,7 +297,7 @@ public:
 	uint8                                         Pad_981[0x7];                                      // 0x0981(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue_2;          // 0x0988(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_3;            // 0x09A0(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_3;                          // 0x09E0(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array_3;                          // 0x09E0(0x0010)(ZeroConstructor, ReferenceParm)
 	struct FHunt_BehemothInfo                     CallFunc_Array_Get_Item;                           // 0x09F0(0x0040)()
 	class FText                                   CallFunc_Format_ReturnValue_2;                     // 0x0A30(0x0018)()
 	bool                                          CallFunc_TrySetBehemothPowerOverride_OverrideFound; // 0x0A48(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -342,7 +342,7 @@ public:
 	struct FVector                                NewLocation;                                       // 0x000C(0x000C)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                UpdatedLocation;                                   // 0x0018(0x000C)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_24[0x4];                                       // 0x0024(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0028(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AActor*>                         Temp_object_Variable;                              // 0x0028(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FVector                                CallFunc_RotateAngleAxis_ReturnValue;              // 0x0038(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_Add_FloatFloat_ReturnValue;               // 0x0044(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FVector                                CallFunc_Add_VectorVector_ReturnValue;             // 0x0048(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -402,7 +402,7 @@ public:
 	uint8                                         Pad_51[0x3];                                       // 0x0051(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	int32                                         OptionalPowerOverride;                             // 0x0054(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonBehemoth*                        Behemoth;                                          // 0x0058(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fbehemoth_tuning_data>          L_TuningPresets;                                   // 0x0060(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fbehemoth_tuning_data>          L_TuningPresets;                                   // 0x0060(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	struct Fthreat_level_data                     L_ChallengeLevelRow;                               // 0x0070(0x0040)(Edit, BlueprintVisible, HasGetValueTypeHash)
 	bool                                          CallFunc_IsShipping_ReturnValue;                   // 0x00B0(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_B1[0x3];                                       // 0x00B1(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
@@ -568,13 +568,13 @@ DUMPER7_ASSERTS_bp_gamemode_behemoth_spawner_component_C_SpawnBehemothAtChalleng
 struct bp_gamemode_behemoth_spawner_component_C_GetAllowedSpawnPoints final
 {
 public:
-	TArray<class ABP_PatrolCenterPoint_C*>        SpawnPoints;                                       // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class ABP_PatrolCenterPoint_C*>        LAllowedSpawnPoints;                               // 0x0010(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
+	TArray<class ABP_PatrolCenterPoint_C*>        SpawnPoints;                                       // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class ABP_PatrolCenterPoint_C*>        LAllowedSpawnPoints;                               // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class ABP_PatrolCenterPoint_C*>        CallFunc_GetAllActorsOfClass_OutActors;            // 0x0030(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class ABP_PatrolCenterPoint_C*>        CallFunc_GetAllActorsOfClass_OutActors;            // 0x0030(0x0010)(ZeroConstructor, ReferenceParm)
 	class ABP_PatrolCenterPoint_C*                CallFunc_Array_Get_Item;                           // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Array_Add_ReturnValue;                    // 0x004C(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -620,8 +620,8 @@ DUMPER7_ASSERTS_bp_gamemode_behemoth_spawner_component_C_Exploration_InitializeB
 struct bp_gamemode_behemoth_spawner_component_C_SelectSpawnPointFromAvailableAndMarkers final
 {
 public:
-	TArray<class ABP_PatrolCenterPoint_C*>        LAvailableSpawnPoints;                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<class Abehemoth_cinematic_intro_marker_C*> LAvailableCinematicMarkers;                    // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class ABP_PatrolCenterPoint_C*>        LAvailableSpawnPoints;                             // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<class Abehemoth_cinematic_intro_marker_C*> LAvailableCinematicMarkers;                    // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	bool                                          LUsePreferedSpawnLocation;                         // 0x0020(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_21[0x7];                                       // 0x0021(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class ABP_PatrolCenterPoint_C*                SelectedPatrolPoint_0;                             // 0x0028(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -650,7 +650,7 @@ DUMPER7_ASSERTS_bp_gamemode_behemoth_spawner_component_C_SelectSpawnPointFromAva
 struct bp_gamemode_behemoth_spawner_component_C_FindSpawnPointForCinematicMarker final
 {
 public:
-	TArray<class ABP_PatrolCenterPoint_C*>        LAllowedSpawnPoints;                               // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class ABP_PatrolCenterPoint_C*>        LAllowedSpawnPoints;                               // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class Abehemoth_cinematic_intro_marker_C*     CinematicMarker;                                   // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class ABP_PatrolCenterPoint_C*                FoundSpawnPoint;                                   // 0x0018(0x0008)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class ABP_PatrolCenterPoint_C*                LFoundSpawnPointForMarker;                         // 0x0020(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

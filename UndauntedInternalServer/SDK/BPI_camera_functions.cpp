@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void IBPI_camera_C::ToggleSprintCamera(bool On)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_camera_C", "ToggleSprintCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ToggleSprintCamera", FnName));
 
 	Params::BPI_camera_C_ToggleSprintCamera Parms{};
 
@@ -41,10 +39,8 @@ void IBPI_camera_C::ToggleSprintCamera(bool On)
 
 void IBPI_camera_C::EnableCameraInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_camera_C", "EnableCameraInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EnableCameraInput", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void IBPI_camera_C::EnableCameraInput()
 
 void IBPI_camera_C::DisableCameraInput()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_camera_C", "DisableCameraInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"DisableCameraInput", FnName));
 
 	AsUObject()->ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void IBPI_camera_C::DisableCameraInput()
 
 void IBPI_camera_C::SetCameraState(Eplayer_camera_state_enum CameraState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_camera_C", "SetCameraState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetCameraState", FnName));
 
 	Params::BPI_camera_C_SetCameraState Parms{};
 
@@ -91,10 +83,8 @@ void IBPI_camera_C::SetCameraState(Eplayer_camera_state_enum CameraState)
 
 void IBPI_camera_C::SetDesiredCameraValues(float DesiredCameraLagSpeed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("BPI_camera_C", "SetDesiredCameraValues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetDesiredCameraValues", FnName));
 
 	Params::BPI_camera_C_SetDesiredCameraValues Parms{};
 

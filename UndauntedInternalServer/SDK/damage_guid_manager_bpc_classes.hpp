@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 class Udamage_guid_manager_bpc_C final : public UActorComponent
 {
 public:
-	TArray<struct Fname_guid_pair>                ActiveGUIDs;                                       // 0x00B0(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<struct Fname_guid_pair>                ActiveGUIDs;                                       // 0x00B0(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 
 public:
 	void AuthCreateNewDamageGUID(class FName Identifier);

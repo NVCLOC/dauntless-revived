@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Engine_structs.hpp"
 #include "base_debuff_classes.hpp"
+#include "Engine_structs.hpp"
 #include "AkAudio_structs.hpp"
 
 
@@ -27,10 +27,10 @@ public:
 
 public:
 	void ExecuteUbergraph_behemoth_shock_debuff(int32 EntryPoint);
-	void ReceiveDestroyed();
-	void OnRemoved();
 	void MulticastOnAdded();
+	void ReceiveDestroyed();
 	void OnAdded();
+	void OnRemoved();
 
 public:
 	static class UClass* StaticClass()

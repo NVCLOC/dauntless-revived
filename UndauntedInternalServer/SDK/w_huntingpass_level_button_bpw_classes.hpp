@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_huntingpass_level_button_bpw.w_huntingpass_level_button_bpw_C
-// 0x0000 (0x0470 - 0x0470)
+// 0x0000 (0x0468 - 0x0468)
 class Uw_huntingpass_level_button_bpw_C final : public UArchonUserButton
 {
 public:

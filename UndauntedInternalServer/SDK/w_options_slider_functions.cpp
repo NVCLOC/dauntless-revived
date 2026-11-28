@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_options_slider_C::ExecuteUbergraph_w_options_slider(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "ExecuteUbergraph_w_options_slider");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_options_slider_C", "ExecuteUbergraph_w_options_slider", FuncInfo);
 
 	Params::w_options_slider_C_ExecuteUbergraph_w_options_slider Parms{};
 
@@ -41,10 +39,8 @@ void Uw_options_slider_C::ExecuteUbergraph_w_options_slider(int32 EntryPoint)
 
 void Uw_options_slider_C::BndEvt__RightNextButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "BndEvt__RightNextButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__RightNextButton_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_options_slider_C::BndEvt__RightNextButton_K2Node_ComponentBoundEvent_3_O
 
 void Uw_options_slider_C::BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_options_slider_C::BndEvt__LeftNextButton_K2Node_ComponentBoundEvent_2_On
 
 void Uw_options_slider_C::BndEvt__row_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "BndEvt__row_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__row_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -85,10 +77,8 @@ void Uw_options_slider_C::BndEvt__row_button_K2Node_ComponentBoundEvent_1_OnButt
 
 void Uw_options_slider_C::Update_Button_Hints_Visibility(bool bHasFocus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "Update Button Hints Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Button Hints Visibility", FnName));
 
 	Params::w_options_slider_C_Update_Button_Hints_Visibility Parms{};
 
@@ -105,10 +95,8 @@ void Uw_options_slider_C::Update_Button_Hints_Visibility(bool bHasFocus)
 
 void Uw_options_slider_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::w_options_slider_C_OnInputSwap Parms{};
 
@@ -123,10 +111,8 @@ void Uw_options_slider_C::OnInputSwap(const bool bUsingGamepad)
 
 void Uw_options_slider_C::BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void Uw_options_slider_C::BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButt
 
 void Uw_options_slider_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_options_slider_C_PreConstruct Parms{};
 
@@ -161,10 +145,8 @@ void Uw_options_slider_C::PreConstruct(bool IsDesignTime)
 
 void Uw_options_slider_C::OnManipulated(ESliderManipulationType Type, bool Changed, float Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "OnManipulated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnManipulated", FnName));
 
 	Params::w_options_slider_C_OnManipulated Parms{};
 
@@ -181,10 +163,8 @@ void Uw_options_slider_C::OnManipulated(ESliderManipulationType Type, bool Chang
 
 void Uw_options_slider_C::OnUpdateSideButtons()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "OnUpdateSideButtons");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateSideButtons", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -195,10 +175,8 @@ void Uw_options_slider_C::OnUpdateSideButtons()
 
 void Uw_options_slider_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -211,10 +189,8 @@ void Uw_options_slider_C::Construct()
 
 void Uw_options_slider_C::OnLoaded_F4F8A35A487FB7D03F83968C9BC7C155(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "OnLoaded_F4F8A35A487FB7D03F83968C9BC7C155");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_F4F8A35A487FB7D03F83968C9BC7C155", FnName));
 
 	Params::w_options_slider_C_OnLoaded_F4F8A35A487FB7D03F83968C9BC7C155 Parms{};
 
@@ -231,10 +207,8 @@ void Uw_options_slider_C::OnLoaded_F4F8A35A487FB7D03F83968C9BC7C155(class UObjec
 
 void Uw_options_slider_C::OnLoaded_F825AEA64B0A553766B943B1F41FB3EF(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "OnLoaded_F825AEA64B0A553766B943B1F41FB3EF");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_F825AEA64B0A553766B943B1F41FB3EF", FnName));
 
 	Params::w_options_slider_C_OnLoaded_F825AEA64B0A553766B943B1F41FB3EF Parms{};
 
@@ -253,10 +227,8 @@ void Uw_options_slider_C::OnLoaded_F825AEA64B0A553766B943B1F41FB3EF(class UObjec
 
 struct FEventReply Uw_options_slider_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_options_slider_C_OnFocusReceived Parms{};
 
@@ -276,10 +248,8 @@ struct FEventReply Uw_options_slider_C::OnFocusReceived(const struct FGeometry& 
 
 float Uw_options_slider_C::GetSliderIncrementValue() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "GetSliderIncrementValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSliderIncrementValue", FnName));
 
 	Params::w_options_slider_C_GetSliderIncrementValue Parms{};
 
@@ -296,10 +266,8 @@ float Uw_options_slider_C::GetSliderIncrementValue() const
 
 float Uw_options_slider_C::GetSliderDecrementValue() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_options_slider_C", "GetSliderDecrementValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSliderDecrementValue", FnName));
 
 	Params::w_options_slider_C_GetSliderDecrementValue Parms{};
 

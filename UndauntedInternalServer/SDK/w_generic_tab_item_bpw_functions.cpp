@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_generic_tab_item_bpw_C::ExecuteUbergraph_w_generic_tab_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_generic_tab_item_bpw_C", "ExecuteUbergraph_w_generic_tab_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_generic_tab_item_bpw_C", "ExecuteUbergraph_w_generic_tab_item_bpw", FuncInfo);
 
 	Params::w_generic_tab_item_bpw_C_ExecuteUbergraph_w_generic_tab_item_bpw Parms{};
 
@@ -36,15 +34,13 @@ void Uw_generic_tab_item_bpw_C::ExecuteUbergraph_w_generic_tab_item_bpw(int32 En
 }
 
 
-// Function w_generic_tab_item_bpw.w_generic_tab_item_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature
+// Function w_generic_tab_item_bpw.w_generic_tab_item_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_generic_tab_item_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
+void Uw_generic_tab_item_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_generic_tab_item_bpw_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,24 +51,20 @@ void Uw_generic_tab_item_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_2_
 
 void Uw_generic_tab_item_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_generic_tab_item_bpw_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_generic_tab_item_bpw.w_generic_tab_item_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
+// Function w_generic_tab_item_bpw.w_generic_tab_item_bpw_C.BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_generic_tab_item_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
+void Uw_generic_tab_item_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_generic_tab_item_bpw_C", "BndEvt__PageButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__PageButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_generic_tab_item_bpw_C::BndEvt__PageButton_K2Node_ComponentBoundEvent_0_
 
 void Uw_generic_tab_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_generic_tab_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

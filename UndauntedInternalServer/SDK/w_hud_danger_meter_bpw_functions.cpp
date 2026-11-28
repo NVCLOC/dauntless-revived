@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_hud_danger_meter_bpw_C::ExecuteUbergraph_w_hud_danger_meter_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_danger_meter_bpw_C", "ExecuteUbergraph_w_hud_danger_meter_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_hud_danger_meter_bpw_C", "ExecuteUbergraph_w_hud_danger_meter_bpw", FuncInfo);
 
 	Params::w_hud_danger_meter_bpw_C_ExecuteUbergraph_w_hud_danger_meter_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_hud_danger_meter_bpw_C::ExecuteUbergraph_w_hud_danger_meter_bpw(int32 En
 
 void Uw_hud_danger_meter_bpw_C::PollDangerMeterVisibility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_danger_meter_bpw_C", "PollDangerMeterVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PollDangerMeterVisibility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_hud_danger_meter_bpw_C::PollDangerMeterVisibility()
 
 void Uw_hud_danger_meter_bpw_C::TriggerDangerAnimTimeline()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_danger_meter_bpw_C", "TriggerDangerAnimTimeline");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerDangerAnimTimeline", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Uw_hud_danger_meter_bpw_C::TriggerDangerAnimTimeline()
 
 void Uw_hud_danger_meter_bpw_C::SetupStaticDangerDisplay(float InDanger)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_danger_meter_bpw_C", "SetupStaticDangerDisplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupStaticDangerDisplay", FnName));
 
 	Params::w_hud_danger_meter_bpw_C_SetupStaticDangerDisplay Parms{};
 
@@ -89,10 +81,8 @@ void Uw_hud_danger_meter_bpw_C::SetupStaticDangerDisplay(float InDanger)
 
 void Uw_hud_danger_meter_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_danger_meter_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -106,10 +96,8 @@ void Uw_hud_danger_meter_bpw_C::Construct()
 
 void Uw_hud_danger_meter_bpw_C::GetMissionDangerData(float* MissionDanagerCounter, float* MissionDanagerMax)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_hud_danger_meter_bpw_C", "GetMissionDangerData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMissionDangerData", FnName));
 
 	Params::w_hud_danger_meter_bpw_C_GetMissionDangerData Parms{};
 

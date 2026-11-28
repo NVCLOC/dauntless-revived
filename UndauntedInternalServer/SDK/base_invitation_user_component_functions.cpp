@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubase_invitation_user_component_C::ExecuteUbergraph_base_invitation_user_component(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_invitation_user_component_C", "ExecuteUbergraph_base_invitation_user_component");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "base_invitation_user_component_C", "ExecuteUbergraph_base_invitation_user_component", FuncInfo);
 
 	Params::base_invitation_user_component_C_ExecuteUbergraph_base_invitation_user_component Parms{};
 
@@ -41,10 +39,8 @@ void Ubase_invitation_user_component_C::ExecuteUbergraph_base_invitation_user_co
 
 void Ubase_invitation_user_component_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_invitation_user_component_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

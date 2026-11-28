@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -26,16 +26,16 @@ public:
 
 public:
 	void ExecuteUbergraph_skyfishing_input_bpc(int32 EntryPoint);
-	void SkyfishingKiteRightReleased();
-	void SkyfishingKiteLeftReleased();
-	void SkyfishingKiteDownReleased();
-	void SkyfishingKiteUpReleased();
-	void HandleMoveKiteRight();
-	void HandleMoveKiteLeft();
-	void HandleMoveKiteDown();
-	void HandleMoveKiteUp();
 	void HandleDodgePress();
 	void HandleInteractPress();
+	void HandleMoveKiteDown();
+	void HandleMoveKiteLeft();
+	void HandleMoveKiteRight();
+	void HandleMoveKiteUp();
+	void SkyfishingKiteDownReleased();
+	void SkyfishingKiteLeftReleased();
+	void SkyfishingKiteRightReleased();
+	void SkyfishingKiteUpReleased();
 
 public:
 	static class UClass* StaticClass()

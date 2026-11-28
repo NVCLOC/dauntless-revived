@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_can_use_quick_slot.BPI_can_use_quick_slot_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_can_use_quick_slot_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_can_use_quick_slot_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void CanUseQuickSlotItem(bool CanUseInBleedout, bool* CanUse);
 

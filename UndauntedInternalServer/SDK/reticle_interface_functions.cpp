@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ireticle_interface_C::HasReticle(bool* HasReticle_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("reticle_interface_C", "HasReticle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"HasReticle", FnName));
 
 	Params::reticle_interface_C_HasReticle Parms{};
 
@@ -44,10 +42,8 @@ void Ireticle_interface_C::HasReticle(bool* HasReticle_0)
 
 void Ireticle_interface_C::IsReticleVisible(bool* IsVisible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("reticle_interface_C", "IsReticleVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"IsReticleVisible", FnName));
 
 	Params::reticle_interface_C_IsReticleVisible Parms{};
 
@@ -67,10 +63,8 @@ void Ireticle_interface_C::IsReticleVisible(bool* IsVisible)
 
 void Ireticle_interface_C::GetReticleData(bool* ValidHit, Ereticle_type* ReticleType, float* AlphaToApply)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("reticle_interface_C", "GetReticleData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetReticleData", FnName));
 
 	Params::reticle_interface_C_GetReticleData Parms{};
 

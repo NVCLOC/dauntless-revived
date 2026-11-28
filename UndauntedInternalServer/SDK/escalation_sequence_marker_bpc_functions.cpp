@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function escalation_sequence_marker_bpc.escalation_sequence_marker_bpc_C.ExecuteUbergraph_escalation_sequence_marker_bpc
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uescalation_sequence_marker_bpc_C::ExecuteUbergraph_escalation_sequence_marker_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_sequence_marker_bpc_C", "ExecuteUbergraph_escalation_sequence_marker_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "escalation_sequence_marker_bpc_C", "ExecuteUbergraph_escalation_sequence_marker_bpc", FuncInfo);
 
 	Params::escalation_sequence_marker_bpc_C_ExecuteUbergraph_escalation_sequence_marker_bpc Parms{};
 
@@ -43,10 +41,8 @@ void Uescalation_sequence_marker_bpc_C::ExecuteUbergraph_escalation_sequence_mar
 
 void Uescalation_sequence_marker_bpc_C::ClientActivateAtmosphere(class AArchonCharacter* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_sequence_marker_bpc_C", "ClientActivateAtmosphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientActivateAtmosphere", FnName));
 
 	Params::escalation_sequence_marker_bpc_C_ClientActivateAtmosphere Parms{};
 
@@ -61,10 +57,8 @@ void Uescalation_sequence_marker_bpc_C::ClientActivateAtmosphere(class AArchonCh
 
 void Uescalation_sequence_marker_bpc_C::OnRep_next_marker()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_sequence_marker_bpc_C", "OnRep_next_marker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_next_marker", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uescalation_sequence_marker_bpc_C::OnRep_next_marker()
 
 void Uescalation_sequence_marker_bpc_C::OnRep_prev_marker()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("escalation_sequence_marker_bpc_C", "OnRep_prev_marker");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_prev_marker", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

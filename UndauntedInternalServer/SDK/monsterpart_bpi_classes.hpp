@@ -10,17 +10,20 @@
 
 #include "Basic.hpp"
 
-#include "CoreUObject_classes.hpp"
 #include "behemoth_part_type_structs.hpp"
+#include "CoreUObject_classes.hpp"
 #include "behemoth_bodypart_type_structs.hpp"
 
 
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass monsterpart_bpi.monsterpart_bpi_C
-// 0x0000 (0x0000 - 0x0000)
-class Imonsterpart_bpi_C final
+// 0x0008 (0x0008 - 0x0000)
+class Imonsterpart_bpi_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetBodyPartType(Ebehemoth_bodypart_type* BodyPartType);
 	void GetCurrentPartType(Ebehemoth_part_type* PartType);

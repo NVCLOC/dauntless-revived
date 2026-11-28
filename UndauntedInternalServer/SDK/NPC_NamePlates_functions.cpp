@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void UNPC_NamePlates_C::ExecuteUbergraph_NPC_NamePlates(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("NPC_NamePlates_C", "ExecuteUbergraph_NPC_NamePlates");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "NPC_NamePlates_C", "ExecuteUbergraph_NPC_NamePlates", FuncInfo);
 
 	Params::NPC_NamePlates_C_ExecuteUbergraph_NPC_NamePlates Parms{};
 
@@ -41,10 +39,8 @@ void UNPC_NamePlates_C::ExecuteUbergraph_NPC_NamePlates(int32 EntryPoint)
 
 void UNPC_NamePlates_C::UpdateOpacity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("NPC_NamePlates_C", "UpdateOpacity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateOpacity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void UNPC_NamePlates_C::UpdateOpacity()
 
 void UNPC_NamePlates_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("NPC_NamePlates_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::NPC_NamePlates_C_Tick Parms{};
 
@@ -77,10 +71,8 @@ void UNPC_NamePlates_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTi
 
 void UNPC_NamePlates_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("NPC_NamePlates_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,10 +85,8 @@ void UNPC_NamePlates_C::Construct()
 
 void UNPC_NamePlates_C::SetCalloutText(const class FText& CallOutText)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("NPC_NamePlates_C", "SetCalloutText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCalloutText", FnName));
 
 	Params::NPC_NamePlates_C_SetCalloutText Parms{};
 

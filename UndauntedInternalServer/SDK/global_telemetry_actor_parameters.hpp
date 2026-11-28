@@ -86,8 +86,8 @@ public:
 	class UArchonSpeaker*                         K2Node_CustomEvent_NPC_Identity_2;                 // 0x0358(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         K2Node_CustomEvent_Widget_Start_Time_2;            // 0x0360(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_364[0x4];                                      // 0x0364(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         K2Node_CustomEvent_Available_Quests;               // 0x0368(0x0010)(ReferenceParm, HasGetValueTypeHash)
-	TArray<class UQuest*>                         K2Node_CustomEvent_Redeemable_Quests;              // 0x0378(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         K2Node_CustomEvent_Available_Quests;               // 0x0368(0x0010)(ZeroConstructor, ReferenceParm)
+	TArray<class UQuest*>                         K2Node_CustomEvent_Redeemable_Quests;              // 0x0378(0x0010)(ZeroConstructor, ReferenceParm)
 	float                                         K2Node_CustomEvent_Current_Time_3;                 // 0x0388(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_38C[0x4];                                      // 0x038C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 K2Node_CustomEvent_Event_Name_3;                   // 0x0390(0x0010)(ZeroConstructor, HasGetValueTypeHash)
@@ -185,7 +185,7 @@ public:
 	class FString                                 K2Node_CustomEvent_RecipeID;                       // 0x0758(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 K2Node_CustomEvent_FailReason;                     // 0x0768(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	TScriptInterface<class Iplayer_controller_interface_C> K2Node_CustomEvent_PlayerControllerInterface; // 0x0778(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
-	TArray<class FName>                           K2Node_CustomEvent_HuntIDs;                        // 0x0788(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           K2Node_CustomEvent_HuntIDs;                        // 0x0788(0x0010)(ZeroConstructor, ReferenceParm)
 	bool                                          K2Node_CustomEvent_FindHuntsResult;                // 0x0798(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_799[0x3];                                      // 0x0799(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   K2Node_CustomEvent_TargetedBehemoth;               // 0x079C(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -405,7 +405,7 @@ struct global_telemetry_actor_C_ClientAutoplayerWentOnHuntEvent final
 {
 public:
 	TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface;                // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	TArray<class FName>                           HuntIds;                                           // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           HuntIds;                                           // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	bool                                          FindHuntsResult;                                   // 0x0020(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_21[0x3];                                       // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   TargetedBehemoth;                                  // 0x0024(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -676,8 +676,8 @@ public:
 	class UArchonSpeaker*                         NPC_Identity;                                      // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Widget_Start_Time;                                 // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         Available_Quests;                                  // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<class UQuest*>                         Redeemable_Quests;                                 // 0x0030(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         Available_Quests;                                  // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<class UQuest*>                         Redeemable_Quests;                                 // 0x0030(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	float                                         Current_Time;                                      // 0x0040(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 Event_Name;                                        // 0x0048(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
@@ -789,7 +789,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_4;      // 0x0230(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_5;      // 0x0250(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueFloat_ReturnValue_4;       // 0x0270(0x0010)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0280(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0280(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_6;      // 0x0290(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x02B0(0x0010)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueFloat_ReturnValue_5;       // 0x02C0(0x0010)()
@@ -797,7 +797,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_8;      // 0x02F0(0x0020)()
 	struct FVector                                CallFunc_GetActorForwardVector_ReturnValue;        // 0x0310(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_31C[0x4];                                      // 0x031C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x0320(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x0320(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	float                                         CallFunc_BreakVector_X_2;                          // 0x0330(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_BreakVector_Y_2;                          // 0x0334(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         CallFunc_BreakVector_Z_2;                          // 0x0338(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -811,7 +811,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_11;     // 0x03C0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_12;     // 0x03E0(0x0020)()
 	class AController*                            CallFunc_GetController_ReturnValue;                // 0x0400(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_2;                          // 0x0408(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_2;                          // 0x0408(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class AArchonPlayerController*                K2Node_DynamicCast_AsArchon_Player_Controller;     // 0x0418(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess_2;                     // 0x0420(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_421[0x7];                                      // 0x0421(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -835,7 +835,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_16;     // 0x0518(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_17;     // 0x0538(0x0020)()
 	class FString                                 CallFunc_GetCharacterId_ReturnValue;               // 0x0558(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_3;                          // 0x0568(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_3;                          // 0x0568(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_1;      // 0x0578(0x0010)()
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue_3;           // 0x0588(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_18;     // 0x0598(0x0020)()
@@ -850,7 +850,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueNull_ReturnValue_3;        // 0x0650(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_22;     // 0x0660(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_23;     // 0x0680(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_4;                          // 0x06A0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_4;                          // 0x06A0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonValueNull_ReturnValue_4;        // 0x06B0(0x0010)()
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue_4;           // 0x06C0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_24;     // 0x06D0(0x0020)()
@@ -883,7 +883,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00B8(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueInt_ReturnValue_1;         // 0x00D8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x00E8(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0108(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0108(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0118(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Controller_Match_Rated;
@@ -918,10 +918,10 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_4;      // 0x0140(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueFloat_ReturnValue_2;       // 0x0160(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_5;      // 0x0170(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0190(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0190(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01A0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_6;      // 0x01B0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x01D0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x01D0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue_1;           // 0x01E0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Server_Player_Unstuck;
@@ -959,10 +959,10 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_3;      // 0x0180(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_5;      // 0x0190(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_6;      // 0x01B0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01D0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01D0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01E0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_7;      // 0x01F0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x0210(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x0210(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue_1;           // 0x0220(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Server_Player_Edge_Recovery;
@@ -989,10 +989,10 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue;        // 0x0150(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_1;      // 0x0170(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0180(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01A0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01A0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01B0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x01C0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x01E0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x01E0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue_1;           // 0x01F0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Server_Player_Interaction_Event;
@@ -1015,7 +1015,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x0090(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x00A0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00C0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00E0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00E0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x00F0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Controller_Input_Type;
@@ -1049,7 +1049,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_3;      // 0x01C0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x01D0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x01F0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0210(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0210(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0220(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Bug_Report;
@@ -1078,7 +1078,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x01A8(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x01C8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x01D8(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01F8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01F8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0208(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Set_Dye_Colour;
@@ -1097,7 +1097,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_Get_Player_Info_velocity;                 // 0x00A0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_Get_Player_Info_camera;                   // 0x00C0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_Get_Player_Info_player_stats;             // 0x00E0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0100(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0100(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0110(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Exit_Game;
@@ -1111,8 +1111,8 @@ public:
 	class UArchonSpeaker*                         NPC_Identity;                                      // 0x0010(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         Widget_Start_Time;                                 // 0x0018(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_1C[0x4];                                       // 0x001C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class UQuest*>                         Available_Quests;                                  // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-	TArray<class UQuest*>                         Redeemable_Quests;                                 // 0x0030(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class UQuest*>                         Available_Quests;                                  // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+	TArray<class UQuest*>                         Redeemable_Quests;                                 // 0x0030(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	float                                         Current_Time;                                      // 0x0040(0x0004)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_44[0x4];                                       // 0x0044(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class FString                                 Event_Name;                                        // 0x0048(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
@@ -1141,7 +1141,7 @@ public:
 	class FString                                 CallFunc_Conv_TextToString_ReturnValue;            // 0x0248(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_1;      // 0x0258(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_5;      // 0x0268(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0288(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0288(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0298(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Quest_Board_Event;
@@ -1177,7 +1177,7 @@ public:
 	class FString                                 CallFunc_Conv_NameToString_ReturnValue;            // 0x01F8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x0208(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_4;      // 0x0218(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0238(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0238(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0248(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Quest_Button_Event;
@@ -1212,7 +1212,7 @@ public:
 	class FString                                 CallFunc_Conv_TextToString_ReturnValue;            // 0x01F0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x0200(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_4;      // 0x0210(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0230(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0230(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0240(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Thingsmith_Event;
@@ -1247,7 +1247,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue;        // 0x01C0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x01D0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_4;      // 0x01F0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0210(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0210(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0220(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Dialogue_Line_Event;
@@ -1279,7 +1279,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x0190(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue;        // 0x01B0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x01C0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01E0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01E0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01F0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Dialogue_End;
@@ -1311,7 +1311,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x0190(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueInt_ReturnValue;           // 0x01B0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x01C0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01E0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01E0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01F0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Dialogue_Choice;
@@ -1343,7 +1343,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x0190(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueFloat_ReturnValue_1;       // 0x01B0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x01C0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01E0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01E0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01F0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Controller_Matchmaking_Event;
@@ -1358,7 +1358,7 @@ public:
 	class AArchonPlayerState*                     LPlayerState;                                      // 0x0018(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonCharacter*                       LCharacter;                                        // 0x0020(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AArchonPlayerController*                LPlayerController;                                 // 0x0028(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FJsonBPObjectField>             Loadout_Array;                                     // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             Loadout_Array;                                     // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	class AArchonPlayerController*                K2Node_DynamicCast_AsArchon_Player_Controller;     // 0x0040(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_49[0x7];                                       // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
@@ -1387,12 +1387,12 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_6;      // 0x01A8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_5;      // 0x01B8(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_6;      // 0x01D8(0x0020)()
-	TArray<struct FLoadoutQuickItem>              CallFunc_GetQuickItems_ReturnValue;                // 0x01F8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FLoadoutQuickItem>              CallFunc_GetQuickItems_ReturnValue;                // 0x01F8(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue;                 // 0x0208(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_20C[0x4];                                      // 0x020C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class APawn*                                  CallFunc_K2_GetPawn_ReturnValue_1;                 // 0x0210(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class Ucell_manager_bpc_C*                    CallFunc_GetComponentByClass_ReturnValue;          // 0x0218(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FAppliedCellEffectCounter>      CallFunc_GetCurrentAppliedCellEffects_AppliedCellEffects; // 0x0220(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FAppliedCellEffectCounter>      CallFunc_GetCurrentAppliedCellEffects_AppliedCellEffects; // 0x0220(0x0010)(ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Array_Length_ReturnValue_1;               // 0x0230(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_234[0x4];                                      // 0x0234(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class AArchonWeapon*                          CallFunc_GetWeapon_ReturnValue_1;                  // 0x0238(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1429,9 +1429,9 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_8;      // 0x0328(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_9;      // 0x0348(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueInt_ReturnValue;           // 0x0368(0x0010)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0378(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0378(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_10;     // 0x0388(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x03A8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x03A8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x03B8(0x0010)()
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue_1;           // 0x03C8(0x0010)()
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x03D8(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1447,7 +1447,7 @@ public:
 	uint8                                         Pad_494[0x4];                                      // 0x0494(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_12;     // 0x0498(0x0020)()
 	class FString                                 CallFunc_Conv_IntToString_ReturnValue;             // 0x04B8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_2;                          // 0x04C8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_2;                          // 0x04C8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue;                // 0x04D8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue_2;           // 0x04E8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_13;     // 0x04F8(0x0020)()
@@ -1469,7 +1469,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_9;      // 0x0590(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_15;     // 0x05A0(0x0020)()
 	class FText                                   CallFunc_ProcessCellEffectDescription_ParsedDescription; // 0x05C0(0x0018)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_3;                          // 0x05D8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_3;                          // 0x05D8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class FString                                 CallFunc_Conv_TextToString_ReturnValue;            // 0x05E8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 CallFunc_Conv_TextToString_ReturnValue_1;          // 0x05F8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue_3;                 // 0x0608(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1520,11 +1520,11 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_5;      // 0x0198(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_6;      // 0x01B8(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_3;      // 0x01D8(0x0010)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01E8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01E8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_7;      // 0x01F8(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0218(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_8;      // 0x0228(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x0248(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array_1;                          // 0x0248(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue_1;           // 0x0258(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Event_Cool_Moment;
@@ -1592,7 +1592,7 @@ public:
 	class FString                                 CallFunc_GetEnumeratorUserFriendlyName_ReturnValue; // 0x0328(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_6;      // 0x0338(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_12;     // 0x0348(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0368(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0368(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0378(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Server_Match_Ended;
@@ -1620,7 +1620,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue;        // 0x0158(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0168(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x0188(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01A8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01A8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01B8(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Tutorial_End;
@@ -1640,7 +1640,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_1;      // 0x0050(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue;        // 0x0060(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0080(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00A0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00A0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x00B0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Autoplayer_Started_Quest_Progression;
@@ -1664,7 +1664,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0098(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x00B8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00C8(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00E8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00E8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x00F8(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Autoplayer_Accepted_Quest;
@@ -1703,7 +1703,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_4;      // 0x0190(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_5;      // 0x01A0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_6;      // 0x01C0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01E0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01E0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01F0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Autoplayer_Completed_Quest_Objective;
@@ -1727,7 +1727,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0098(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x00B8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00C8(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00E8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00E8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x00F8(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Autoplayer_Redeemed_Quest;
@@ -1738,7 +1738,7 @@ struct global_telemetry_actor_C_POST_Client_Autoplayer_Went_On_Hunt final
 {
 public:
 	TScriptInterface<class Iplayer_controller_interface_C> PlayerControllerInterface;                // 0x0000(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
-	TArray<class FName>                           HuntIds;                                           // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class FName>                           HuntIds;                                           // 0x0010(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	bool                                          FindHuntsResult;                                   // 0x0020(0x0001)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_21[0x3];                                       // 0x0021(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	class FName                                   TargetedBehemoth;                                  // 0x0024(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1772,7 +1772,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_3;      // 0x0180(0x0010)()
 	class FString                                 CallFunc_Concat_StrStr_ReturnValue_1;              // 0x0190(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_4;      // 0x01A0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01C0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01C0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01D0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Autoplayer_Went_On_Hunt;
@@ -1796,7 +1796,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0098(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x00B8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00C8(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00E8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00E8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x00F8(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Autoplayer_Failed_To_Find_Hunt;
@@ -1819,7 +1819,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x0090(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x00A0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00C0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00E0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00E0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x00F0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Autoplayer_Wants_To_Craft;
@@ -1845,7 +1845,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_3;      // 0x00D0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00E0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x0100(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0120(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0120(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0130(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Autoplayer_Failed_To_Craft;
@@ -1871,7 +1871,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00D0(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_3;      // 0x00F0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x0100(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0120(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0120(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0130(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Autoplayer_Successful_Craft;
@@ -1902,7 +1902,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x0110(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_3;      // 0x0130(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_4;      // 0x0140(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0160(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0160(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0170(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Autoplayer_Granted_Crafting_Ingredient;
@@ -1918,7 +1918,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_1;      // 0x0030(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue;        // 0x0040(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0060(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0080(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0080(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0090(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Character_Create_New;
@@ -1938,7 +1938,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0068(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueBool_ReturnValue;          // 0x0088(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x0098(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00B8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00B8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x00C8(0x0010)()
 	class FString                                 CallFunc_JsonToString_ReturnValue;                 // 0x00D8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 	class FText                                   CallFunc_Conv_StringToText_ReturnValue;            // 0x00E8(0x0018)()
@@ -1965,7 +1965,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue;        // 0x0118(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueFloat_ReturnValue_1;       // 0x0138(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0148(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0168(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0168(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0178(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Transmog_Interaction;
@@ -1997,7 +1997,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x01A0(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x01C0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x01D0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01F0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01F0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0200(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Transmog_Item;
@@ -2022,7 +2022,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x00D8(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x00F8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_4;      // 0x0108(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0128(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0128(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0138(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Character_Create_New_Finished;
@@ -2050,7 +2050,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueFloat_ReturnValue_1;       // 0x0158(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0168(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x0188(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01A8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01A8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01B8(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Character_Creator_Interaction;
@@ -2069,7 +2069,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0058(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueFloat_ReturnValue_1;       // 0x0078(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x0088(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00A8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00A8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x00B8(0x0010)()
 	class FString                                 CallFunc_JsonToString_ReturnValue;                 // 0x00C8(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 };
@@ -2096,7 +2096,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue;        // 0x0128(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue;        // 0x0148(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0158(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0178(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0178(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0188(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Cinematic_Start;
@@ -2125,7 +2125,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_1;      // 0x0168(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0178(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x0198(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01B8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01B8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01C8(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_POST_Client_Player_Cinematic_End;
@@ -2137,11 +2137,11 @@ struct global_telemetry_actor_C_HelperCaptureCellInfoFromInventoryToJson final
 public:
 	class UArchonInventoryItem_CellContainer*     CellContainer;                                     // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class FString                                 LogicalCellName;                                   // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	TArray<struct FJsonBPObjectField>             OutputJsonArray;                                   // 0x0018(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             OutputJsonArray;                                   // 0x0018(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	class UArchonLoadoutItemSlot*                 CallFunc_GetLoadoutItemSlot_ReturnValue;           // 0x0028(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0030(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_34[0x4];                                       // 0x0034(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<struct FEquippedCellData>              CallFunc_GetEquippedCells_ReturnValue;             // 0x0038(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FEquippedCellData>              CallFunc_GetEquippedCells_ReturnValue;             // 0x0038(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0048(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_4C[0x4];                                       // 0x004C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FEquippedCellData                      CallFunc_Array_Get_Item;                           // 0x0050(0x0018)()
@@ -2169,7 +2169,7 @@ public:
 	class FString                                 HuntID;                                            // 0x0020(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 Map;                                               // 0x0030(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	class FString                                 Atmosphere;                                        // 0x0040(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-	TArray<class AArchonBehemoth*>                SpawnedBehemoths;                                  // 0x0050(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<class AArchonBehemoth*>                SpawnedBehemoths;                                  // 0x0050(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 	float                                         LBehemoth2_Resistance;                             // 0x0060(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         LBehemoth2_Power;                                  // 0x0064(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         LBehemoth1_Resistance;                             // 0x0068(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -2214,7 +2214,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_6;      // 0x02A8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_9;      // 0x02B8(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_10;     // 0x02D8(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x02F8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x02F8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	class AArchonBehemoth*                        CallFunc_Array_Get_Item;                           // 0x0308(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0310(0x0010)()
 	class AArchonBehemoth*                        CallFunc_Array_Get_Item_1;                         // 0x0320(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -2243,7 +2243,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0050(0x0020)()
 	struct FJsonBPValue                           CallFunc_CreateJsonValueInt_ReturnValue_1;         // 0x0070(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x0080(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00A0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x00A0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x00B0(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_Emit_Intro_Cinematic_Client_Wait_Event;
@@ -2277,7 +2277,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x0158(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_5;      // 0x0168(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_6;      // 0x0188(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01A8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01A8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01B8(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_Emit_Quick_Item_Used_Event;
@@ -2317,7 +2317,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueFloat_ReturnValue_3;       // 0x01A8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_6;      // 0x01B8(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_7;      // 0x01D8(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01F8(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01F8(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0208(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_Emit_Quick_Item_Invalid_Access_Event;
@@ -2331,7 +2331,7 @@ public:
 	class FString                                 Lantern;                                           // 0x0008(0x0010)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue;        // 0x0018(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue;        // 0x0028(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0048(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0048(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0058(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_Emit_Lantern_Ability_Used_Event;
@@ -2357,7 +2357,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_1;      // 0x00D8(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00E8(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x0108(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0128(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0128(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0138(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_Emit_City_Quest_Marker_Visible;
@@ -2381,7 +2381,7 @@ public:
 	struct FJsonBPValue                           CallFunc_CreateJsonValueString_ReturnValue_2;      // 0x00B0(0x0010)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_2;      // 0x00C0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_3;      // 0x00E0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0100(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0100(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0110(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_Emit_Inline_Purchase_Event;
@@ -2420,7 +2420,7 @@ public:
 	struct FJsonBPObjectField                     CallFunc_GetArmourItemJSON_JSON_Object_1;          // 0x0190(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_GetArmourItemJSON_JSON_Object_2;          // 0x01B0(0x0020)()
 	struct FJsonBPObjectField                     CallFunc_GetArmourItemJSON_JSON_Object_3;          // 0x01D0(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01F0(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x01F0(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x0200(0x0010)()
 };
 DUMPER7_ASSERTS_global_telemetry_actor_C_Track_Player_Hunt_Inventory_Event;
@@ -2448,7 +2448,7 @@ public:
 	bool                                          CallFunc_IsValid_ReturnValue;                      // 0x0168(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_169[0x7];                                      // 0x0169(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	struct FJsonBPObjectField                     CallFunc_CreateJsonObjectField_ReturnValue_1;      // 0x0170(0x0020)()
-	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0190(0x0010)(ConstParm, ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FJsonBPObjectField>             K2Node_MakeArray_Array;                            // 0x0190(0x0010)(ConstParm, ZeroConstructor, ReferenceParm)
 	struct FJsonBPValue                           CallFunc_CreateJsonObject_ReturnValue;             // 0x01A0(0x0010)()
 	class FString                                 CallFunc_JsonToString_ReturnValue;                 // 0x01B0(0x0010)(ZeroConstructor, HasGetValueTypeHash)
 };

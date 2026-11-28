@@ -10,20 +10,20 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
 #include "SlateCore_structs.hpp"
+#include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_compass_marker.w_compass_marker_C
-// 0x0090 (0x0420 - 0x0390)
+// 0x0090 (0x0418 - 0x0388)
 class Uw_compass_marker_C final : public UHUDCompassMarker
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0390(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	struct FSlateBrush                            CompassBrush;                                      // 0x0398(0x0088)(Edit, BlueprintVisible, ExposeOnSpawn)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0388(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FSlateBrush                            CompassBrush;                                      // 0x0390(0x0088)(Edit, BlueprintVisible, ExposeOnSpawn)
 
 public:
 	void ExecuteUbergraph_w_compass_marker(int32 EntryPoint);

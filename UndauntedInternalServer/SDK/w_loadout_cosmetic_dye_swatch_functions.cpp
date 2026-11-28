@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_loadout_cosmetic_dye_swatch_C::ExecuteUbergraph_w_loadout_cosmetic_dye_swatch(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_swatch_C", "ExecuteUbergraph_w_loadout_cosmetic_dye_swatch");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_loadout_cosmetic_dye_swatch_C", "ExecuteUbergraph_w_loadout_cosmetic_dye_swatch", FuncInfo);
 
 	Params::w_loadout_cosmetic_dye_swatch_C_ExecuteUbergraph_w_loadout_cosmetic_dye_swatch Parms{};
 
@@ -36,57 +34,25 @@ void Uw_loadout_cosmetic_dye_swatch_C::ExecuteUbergraph_w_loadout_cosmetic_dye_s
 }
 
 
-// Function w_loadout_cosmetic_dye_swatch.w_loadout_cosmetic_dye_swatch_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_loadout_cosmetic_dye_swatch_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_swatch_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_loadout_cosmetic_dye_swatch.w_loadout_cosmetic_dye_swatch_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
 void Uw_loadout_cosmetic_dye_swatch_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_swatch_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_loadout_cosmetic_dye_swatch.w_loadout_cosmetic_dye_swatch_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature
+// Function w_loadout_cosmetic_dye_swatch.w_loadout_cosmetic_dye_swatch_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Uw_loadout_cosmetic_dye_swatch_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
+void Uw_loadout_cosmetic_dye_swatch_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_swatch_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_loadout_cosmetic_dye_swatch.w_loadout_cosmetic_dye_swatch_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
-// (BlueprintEvent)
-
-void Uw_loadout_cosmetic_dye_swatch_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_swatch_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,24 +63,32 @@ void Uw_loadout_cosmetic_dye_swatch_C::BndEvt__ActualButton_K2Node_ComponentBoun
 
 void Uw_loadout_cosmetic_dye_swatch_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_swatch_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function w_loadout_cosmetic_dye_swatch.w_loadout_cosmetic_dye_swatch_C.OnSwatchUnselected
-// (Event, Protected, BlueprintEvent)
+// Function w_loadout_cosmetic_dye_swatch.w_loadout_cosmetic_dye_swatch_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
 
-void Uw_loadout_cosmetic_dye_swatch_C::OnSwatchUnselected()
+void Uw_loadout_cosmetic_dye_swatch_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_swatch_C", "OnSwatchUnselected");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_loadout_cosmetic_dye_swatch.w_loadout_cosmetic_dye_swatch_C.BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature
+// (BlueprintEvent)
+
+void Uw_loadout_cosmetic_dye_swatch_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +99,20 @@ void Uw_loadout_cosmetic_dye_swatch_C::OnSwatchUnselected()
 
 void Uw_loadout_cosmetic_dye_swatch_C::OnSwatchSelected()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSwatchSelected", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_loadout_cosmetic_dye_swatch_C", "OnSwatchSelected");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_loadout_cosmetic_dye_swatch.w_loadout_cosmetic_dye_swatch_C.OnSwatchUnselected
+// (Event, Protected, BlueprintEvent)
+
+void Uw_loadout_cosmetic_dye_swatch_C::OnSwatchUnselected()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSwatchUnselected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

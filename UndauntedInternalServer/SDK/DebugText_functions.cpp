@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 class FText UDebugText_C::GetText_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("DebugText_C", "GetText_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetText_0", FnName));
 
 	Params::DebugText_C_GetText_0 Parms{};
 

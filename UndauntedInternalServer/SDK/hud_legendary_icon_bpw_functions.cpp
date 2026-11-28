@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhud_legendary_icon_bpw_C::ExecuteUbergraph_hud_legendary_icon_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_legendary_icon_bpw_C", "ExecuteUbergraph_hud_legendary_icon_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "hud_legendary_icon_bpw_C", "ExecuteUbergraph_hud_legendary_icon_bpw", FuncInfo);
 
 	Params::hud_legendary_icon_bpw_C_ExecuteUbergraph_hud_legendary_icon_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uhud_legendary_icon_bpw_C::ExecuteUbergraph_hud_legendary_icon_bpw(int32 En
 
 void Uhud_legendary_icon_bpw_C::HandleAbilityBlockedChanged(bool InAbilityBlocked)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_legendary_icon_bpw_C", "HandleAbilityBlockedChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleAbilityBlockedChanged", FnName));
 
 	Params::hud_legendary_icon_bpw_C_HandleAbilityBlockedChanged Parms{};
 
@@ -63,10 +59,8 @@ void Uhud_legendary_icon_bpw_C::HandleAbilityBlockedChanged(bool InAbilityBlocke
 
 void Uhud_legendary_icon_bpw_C::HandleAbilityAvailabilityChanged(bool InAbilityEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hud_legendary_icon_bpw_C", "HandleAbilityAvailabilityChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleAbilityAvailabilityChanged", FnName));
 
 	Params::hud_legendary_icon_bpw_C_HandleAbilityAvailabilityChanged Parms{};
 

@@ -21,7 +21,7 @@ SDK_NAMESPACE_START
 class Uadd_temporary_gameplayeffects_ns_C final : public UAnimNotifyState
 {
 public:
-	TArray<struct Feffect_magitudes_struct>       GameplayEffects;                                   // 0x0030(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Feffect_magitudes_struct>       GameplayEffects;                                   // 0x0030(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 
 public:
 	bool Received_NotifyBegin(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation, float TotalDuration) const;

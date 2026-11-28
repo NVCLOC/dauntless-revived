@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Usocial_panel_tab_button_bpw_C::ExecuteUbergraph_social_panel_tab_button_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "ExecuteUbergraph_social_panel_tab_button_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "social_panel_tab_button_bpw_C", "ExecuteUbergraph_social_panel_tab_button_bpw", FuncInfo);
 
 	Params::social_panel_tab_button_bpw_C_ExecuteUbergraph_social_panel_tab_button_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Usocial_panel_tab_button_bpw_C::ExecuteUbergraph_social_panel_tab_button_bp
 
 void Usocial_panel_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Usocial_panel_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundE
 
 void Usocial_panel_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Usocial_panel_tab_button_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundE
 
 void Usocial_panel_tab_button_bpw_C::OnTabIconUpdated()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "OnTabIconUpdated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTabIconUpdated", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Usocial_panel_tab_button_bpw_C::OnTabIconUpdated()
 
 void Usocial_panel_tab_button_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Usocial_panel_tab_button_bpw_C::Construct()
 
 void Usocial_panel_tab_button_bpw_C::OnSynchronizeProperties()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "OnSynchronizeProperties");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSynchronizeProperties", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Usocial_panel_tab_button_bpw_C::OnSynchronizeProperties()
 
 void Usocial_panel_tab_button_bpw_C::RefreshStyle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "RefreshStyle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshStyle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +113,8 @@ void Usocial_panel_tab_button_bpw_C::RefreshStyle()
 
 void Usocial_panel_tab_button_bpw_C::OnMouseLeave(const struct FPointerEvent& MouseEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "OnMouseLeave");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseLeave", FnName));
 
 	Params::social_panel_tab_button_bpw_C_OnMouseLeave Parms{};
 
@@ -148,10 +132,8 @@ void Usocial_panel_tab_button_bpw_C::OnMouseLeave(const struct FPointerEvent& Mo
 
 void Usocial_panel_tab_button_bpw_C::OnMouseEnter(const struct FGeometry& MyGeometry, const struct FPointerEvent& MouseEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "OnMouseEnter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseEnter", FnName));
 
 	Params::social_panel_tab_button_bpw_C_OnMouseEnter Parms{};
 
@@ -169,10 +151,8 @@ void Usocial_panel_tab_button_bpw_C::OnMouseEnter(const struct FGeometry& MyGeom
 
 void Usocial_panel_tab_button_bpw_C::SetIsSelected(bool IsSelected_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "SetIsSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIsSelected", FnName));
 
 	Params::social_panel_tab_button_bpw_C_SetIsSelected Parms{};
 
@@ -187,10 +167,8 @@ void Usocial_panel_tab_button_bpw_C::SetIsSelected(bool IsSelected_0)
 
 void Usocial_panel_tab_button_bpw_C::BndEvt__TabButton_K2Node_ComponentBoundEvent_15_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "BndEvt__TabButton_K2Node_ComponentBoundEvent_15_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__TabButton_K2Node_ComponentBoundEvent_15_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -203,10 +181,8 @@ void Usocial_panel_tab_button_bpw_C::BndEvt__TabButton_K2Node_ComponentBoundEven
 
 void Usocial_panel_tab_button_bpw_C::OnLoaded_E3DE899648899FEFA675A0A4EFA25BA3(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_tab_button_bpw_C", "OnLoaded_E3DE899648899FEFA675A0A4EFA25BA3");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_E3DE899648899FEFA675A0A4EFA25BA3", FnName));
 
 	Params::social_panel_tab_button_bpw_C_OnLoaded_E3DE899648899FEFA675A0A4EFA25BA3 Parms{};
 

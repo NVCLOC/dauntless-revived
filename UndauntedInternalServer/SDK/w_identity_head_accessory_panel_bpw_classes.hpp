@@ -16,7 +16,7 @@
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass w_identity_head_accessory_panel_bpw.w_identity_head_accessory_panel_bpw_C
-// 0x0000 (0x05F0 - 0x05F0)
+// 0x0000 (0x05C8 - 0x05C8)
 class Uw_identity_head_accessory_panel_bpw_C final : public UIdentityHeadAccessoryPanel
 {
 public:

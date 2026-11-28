@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Astatus_effect_frozen_debuff_C::ExecuteUbergraph_status_effect_frozen_debuff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_debuff_C", "ExecuteUbergraph_status_effect_frozen_debuff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "status_effect_frozen_debuff_C", "ExecuteUbergraph_status_effect_frozen_debuff", FuncInfo);
 
 	Params::status_effect_frozen_debuff_C_ExecuteUbergraph_status_effect_frozen_debuff Parms{};
 
@@ -46,10 +44,8 @@ void Astatus_effect_frozen_debuff_C::ExecuteUbergraph_status_effect_frozen_debuf
 
 void Astatus_effect_frozen_debuff_C::OnDamageReceived(float DamageReceived, class AController* InstigatedBy, class AActor* DamageCauser, const struct FArchonAbilityDamageInfo& DamageInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_debuff_C", "OnDamageReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDamageReceived", FnName));
 
 	Params::status_effect_frozen_debuff_C_OnDamageReceived Parms{};
 
@@ -69,10 +65,8 @@ void Astatus_effect_frozen_debuff_C::OnDamageReceived(float DamageReceived, clas
 
 void Astatus_effect_frozen_debuff_C::OnGameplayEventTriggered(const struct FGameplayEventData& Payload)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_debuff_C", "OnGameplayEventTriggered");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameplayEventTriggered", FnName));
 
 	Params::status_effect_frozen_debuff_C_OnGameplayEventTriggered Parms{};
 
@@ -87,10 +81,8 @@ void Astatus_effect_frozen_debuff_C::OnGameplayEventTriggered(const struct FGame
 
 void Astatus_effect_frozen_debuff_C::ReceiveDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_debuff_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -101,10 +93,8 @@ void Astatus_effect_frozen_debuff_C::ReceiveDestroyed()
 
 void Astatus_effect_frozen_debuff_C::OnRemoved()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_debuff_C", "OnRemoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRemoved", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -115,10 +105,8 @@ void Astatus_effect_frozen_debuff_C::OnRemoved()
 
 void Astatus_effect_frozen_debuff_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_debuff_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -129,10 +117,8 @@ void Astatus_effect_frozen_debuff_C::ReceiveBeginPlay()
 
 void Astatus_effect_frozen_debuff_C::MulticastOnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_debuff_C", "MulticastOnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -143,10 +129,8 @@ void Astatus_effect_frozen_debuff_C::MulticastOnAdded()
 
 void Astatus_effect_frozen_debuff_C::StopFrozenAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_frozen_debuff_C", "StopFrozenAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopFrozenAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

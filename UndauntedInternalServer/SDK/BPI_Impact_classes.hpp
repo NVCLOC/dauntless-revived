@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_Impact.BPI_Impact_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_Impact_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_Impact_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void ApplyImpact(const struct FVector& Position, const struct FVector& Direction, float DurationScale, float MagnitudeScale);
 

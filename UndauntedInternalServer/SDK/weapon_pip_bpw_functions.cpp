@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uweapon_pip_bpw_C::ExecuteUbergraph_weapon_pip_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_pip_bpw_C", "ExecuteUbergraph_weapon_pip_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "weapon_pip_bpw_C", "ExecuteUbergraph_weapon_pip_bpw", FuncInfo);
 
 	Params::weapon_pip_bpw_C_ExecuteUbergraph_weapon_pip_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uweapon_pip_bpw_C::ExecuteUbergraph_weapon_pip_bpw(int32 EntryPoint)
 
 void Uweapon_pip_bpw_C::OnPipFilled()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_pip_bpw_C", "OnPipFilled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPipFilled", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

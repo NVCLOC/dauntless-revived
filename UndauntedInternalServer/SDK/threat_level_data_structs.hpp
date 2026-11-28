@@ -20,7 +20,7 @@ SDK_NAMESPACE_START
 struct Fthreat_level_data final
 {
 public:
-	TArray<struct Ftagged_item_and_progress_rewards> Rewards_3_6B6944A449AC232EFB15AD956E714EA8;     // 0x0000(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Ftagged_item_and_progress_rewards> Rewards_3_6B6944A449AC232EFB15AD956E714EA8;     // 0x0000(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	float                                         HealthScale_11_9559DACB473639DEBAEA88A97FEF0B05;   // 0x0010(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         BonusPctOfMaxHealthToParts_13_75CB7DBD43888F8105FA6DA942577F57; // 0x0014(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	float                                         PartHealthScale_15_FFC5A7E44CA6DBE1915994998AA6C4FB; // 0x0018(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

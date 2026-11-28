@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ureticle_base_bpw_C::ExecuteUbergraph_reticle_base_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("reticle_base_bpw_C", "ExecuteUbergraph_reticle_base_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "reticle_base_bpw_C", "ExecuteUbergraph_reticle_base_bpw", FuncInfo);
 
 	Params::reticle_base_bpw_C_ExecuteUbergraph_reticle_base_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ureticle_base_bpw_C::ExecuteUbergraph_reticle_base_bpw(int32 EntryPoint)
 
 void Ureticle_base_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("reticle_base_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Ureticle_base_bpw_C::Construct()
 
 void Ureticle_base_bpw_C::UpdateReticleAlpha(float ReticleAlpha_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("reticle_base_bpw_C", "UpdateReticleAlpha");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateReticleAlpha", FnName));
 
 	Params::reticle_base_bpw_C_UpdateReticleAlpha Parms{};
 
@@ -77,10 +71,8 @@ void Ureticle_base_bpw_C::UpdateReticleAlpha(float ReticleAlpha_0)
 
 void Ureticle_base_bpw_C::SetInitialReticleSize(float InitialSize)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("reticle_base_bpw_C", "SetInitialReticleSize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInitialReticleSize", FnName));
 
 	Params::reticle_base_bpw_C_SetInitialReticleSize Parms{};
 
@@ -99,10 +91,8 @@ void Ureticle_base_bpw_C::SetInitialReticleSize(float InitialSize)
 
 void Ureticle_base_bpw_C::SetReticleData(float InitialSize, float ReticleMinSize_0, float ReticleMaxSize_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("reticle_base_bpw_C", "SetReticleData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetReticleData", FnName));
 
 	Params::reticle_base_bpw_C_SetReticleData Parms{};
 

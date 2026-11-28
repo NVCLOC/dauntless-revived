@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Unpc_interactive_screen_bpw_C::ExecuteUbergraph_npc_interactive_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interactive_screen_bpw_C", "ExecuteUbergraph_npc_interactive_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "npc_interactive_screen_bpw_C", "ExecuteUbergraph_npc_interactive_screen_bpw", FuncInfo);
 
 	Params::npc_interactive_screen_bpw_C_ExecuteUbergraph_npc_interactive_screen_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Unpc_interactive_screen_bpw_C::ExecuteUbergraph_npc_interactive_screen_bpw(
 
 void Unpc_interactive_screen_bpw_C::SkipToSingleSubmenu(class UQuest* Quest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interactive_screen_bpw_C", "SkipToSingleSubmenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkipToSingleSubmenu", FnName));
 
 	Params::npc_interactive_screen_bpw_C_SkipToSingleSubmenu Parms{};
 
@@ -61,10 +57,8 @@ void Unpc_interactive_screen_bpw_C::SkipToSingleSubmenu(class UQuest* Quest)
 
 void Unpc_interactive_screen_bpw_C::ShowIntroSubmenu()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interactive_screen_bpw_C", "ShowIntroSubmenu");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowIntroSubmenu", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Unpc_interactive_screen_bpw_C::ShowIntroSubmenu()
 
 void Unpc_interactive_screen_bpw_C::PlayNPCIntro()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interactive_screen_bpw_C", "PlayNPCIntro");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayNPCIntro", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Unpc_interactive_screen_bpw_C::PlayNPCIntro()
 
 void Unpc_interactive_screen_bpw_C::PlayNPCOutro()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interactive_screen_bpw_C", "PlayNPCOutro");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayNPCOutro", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Unpc_interactive_screen_bpw_C::PlayNPCOutro()
 
 void Unpc_interactive_screen_bpw_C::OnAquireTopOfFocusStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interactive_screen_bpw_C", "OnAquireTopOfFocusStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAquireTopOfFocusStack", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Unpc_interactive_screen_bpw_C::OnAquireTopOfFocusStack()
 
 void Unpc_interactive_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interactive_screen_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -133,10 +119,8 @@ void Unpc_interactive_screen_bpw_C::Construct()
 
 void Unpc_interactive_screen_bpw_C::OnLoaded_2D46D9FC49302FE87455E8BC849DCB60(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interactive_screen_bpw_C", "OnLoaded_2D46D9FC49302FE87455E8BC849DCB60");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_2D46D9FC49302FE87455E8BC849DCB60", FnName));
 
 	Params::npc_interactive_screen_bpw_C_OnLoaded_2D46D9FC49302FE87455E8BC849DCB60 Parms{};
 
@@ -153,10 +137,8 @@ void Unpc_interactive_screen_bpw_C::OnLoaded_2D46D9FC49302FE87455E8BC849DCB60(cl
 
 class UWidget* Unpc_interactive_screen_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interactive_screen_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::npc_interactive_screen_bpw_C_GetDefaultFocusedWidget Parms{};
 

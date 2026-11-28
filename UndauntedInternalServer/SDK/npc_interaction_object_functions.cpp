@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Unpc_interaction_object_C::ReplaceInputToken(class FName Token, class FString* Substitution, bool* UseSubstitution) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interaction_object_C", "ReplaceInputToken");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplaceInputToken", FnName));
 
 	Params::npc_interaction_object_C_ReplaceInputToken Parms{};
 
@@ -56,10 +54,8 @@ void Unpc_interaction_object_C::ReplaceInputToken(class FName Token, class FStri
 
 bool Unpc_interaction_object_C::GetTokenSubstitution(class UObject* WorldContextObject, class FName Token, bool IsWithinSubstitution, class FString* SubstitutionText, bool* RetainBrackets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("npc_interaction_object_C", "GetTokenSubstitution");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTokenSubstitution", FnName));
 
 	Params::npc_interaction_object_C_GetTokenSubstitution Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ahair_ponytail_bp_C::ExecuteUbergraph_hair_ponytail_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hair_ponytail_bp_C", "ExecuteUbergraph_hair_ponytail_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "hair_ponytail_bp_C", "ExecuteUbergraph_hair_ponytail_bp", FuncInfo);
 
 	Params::hair_ponytail_bp_C_ExecuteUbergraph_hair_ponytail_bp Parms{};
 
@@ -41,10 +39,8 @@ void Ahair_ponytail_bp_C::ExecuteUbergraph_hair_ponytail_bp(int32 EntryPoint)
 
 void Ahair_ponytail_bp_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hair_ponytail_bp_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ahair_ponytail_bp_C::ReceiveBeginPlay()
 
 void Ahair_ponytail_bp_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("hair_ponytail_bp_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

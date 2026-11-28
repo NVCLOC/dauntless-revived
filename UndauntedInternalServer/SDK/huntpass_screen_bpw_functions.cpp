@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uhuntpass_screen_bpw_C::ExecuteUbergraph_huntpass_screen_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "ExecuteUbergraph_huntpass_screen_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "huntpass_screen_bpw_C", "ExecuteUbergraph_huntpass_screen_bpw", FuncInfo);
 
 	Params::huntpass_screen_bpw_C_ExecuteUbergraph_huntpass_screen_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uhuntpass_screen_bpw_C::ExecuteUbergraph_huntpass_screen_bpw(int32 EntryPoi
 
 void Uhuntpass_screen_bpw_C::OnDidNotFindBuyLevelOffer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "OnDidNotFindBuyLevelOffer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDidNotFindBuyLevelOffer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uhuntpass_screen_bpw_C::OnDidNotFindBuyLevelOffer()
 
 void Uhuntpass_screen_bpw_C::OnFoundBuyLevelOffer(const struct FOnlineStorePhoenixOffer& Offer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "OnFoundBuyLevelOffer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFoundBuyLevelOffer", FnName));
 
 	Params::huntpass_screen_bpw_C_OnFoundBuyLevelOffer Parms{};
 
@@ -78,10 +72,8 @@ void Uhuntpass_screen_bpw_C::OnFoundBuyLevelOffer(const struct FOnlineStorePhoen
 
 void Uhuntpass_screen_bpw_C::NPCInteractInitialize(class Avendor_interactive_bp_C* Vendor_0, EScreenAccessButtonSubType SubType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "NPCInteractInitialize");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NPCInteractInitialize", FnName));
 
 	Params::huntpass_screen_bpw_C_NPCInteractInitialize Parms{};
 
@@ -97,10 +89,8 @@ void Uhuntpass_screen_bpw_C::NPCInteractInitialize(class Avendor_interactive_bp_
 
 void Uhuntpass_screen_bpw_C::DelayedFixText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "DelayedFixText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DelayedFixText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Uhuntpass_screen_bpw_C::DelayedFixText()
 
 void Uhuntpass_screen_bpw_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +113,8 @@ void Uhuntpass_screen_bpw_C::OnScreenHideBeginEvent()
 
 void Uhuntpass_screen_bpw_C::OnUpdateRewardsPanel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "OnUpdateRewardsPanel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateRewardsPanel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void Uhuntpass_screen_bpw_C::OnUpdateRewardsPanel()
 
 void Uhuntpass_screen_bpw_C::OnErrorRewardsClaimed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "OnErrorRewardsClaimed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnErrorRewardsClaimed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +137,8 @@ void Uhuntpass_screen_bpw_C::OnErrorRewardsClaimed()
 
 void Uhuntpass_screen_bpw_C::BndEvt__BuyEliteButton_K2Node_ComponentBoundEvent_3_Button_Clicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "BndEvt__BuyEliteButton_K2Node_ComponentBoundEvent_3_Button Clicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BuyEliteButton_K2Node_ComponentBoundEvent_3_Button Clicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +149,8 @@ void Uhuntpass_screen_bpw_C::BndEvt__BuyEliteButton_K2Node_ComponentBoundEvent_3
 
 void Uhuntpass_screen_bpw_C::TriggerBuyLevel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "TriggerBuyLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerBuyLevel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -181,10 +161,8 @@ void Uhuntpass_screen_bpw_C::TriggerBuyLevel()
 
 void Uhuntpass_screen_bpw_C::TriggerBuyElite()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "TriggerBuyElite");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerBuyElite", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -195,10 +173,8 @@ void Uhuntpass_screen_bpw_C::TriggerBuyElite()
 
 void Uhuntpass_screen_bpw_C::OnBuyLevelFailed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "OnBuyLevelFailed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBuyLevelFailed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -209,10 +185,8 @@ void Uhuntpass_screen_bpw_C::OnBuyLevelFailed()
 
 void Uhuntpass_screen_bpw_C::OnBuyLevelSuccess()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "OnBuyLevelSuccess");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBuyLevelSuccess", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -223,10 +197,8 @@ void Uhuntpass_screen_bpw_C::OnBuyLevelSuccess()
 
 void Uhuntpass_screen_bpw_C::BndEvt__BuyLevelButton_K2Node_ComponentBoundEvent_2_Button_Clicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "BndEvt__BuyLevelButton_K2Node_ComponentBoundEvent_2_Button Clicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BuyLevelButton_K2Node_ComponentBoundEvent_2_Button Clicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -237,10 +209,8 @@ void Uhuntpass_screen_bpw_C::BndEvt__BuyLevelButton_K2Node_ComponentBoundEvent_2
 
 void Uhuntpass_screen_bpw_C::BndEvt__ClaimRewardsButton_K2Node_ComponentBoundEvent_1_Button_Clicked__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "BndEvt__ClaimRewardsButton_K2Node_ComponentBoundEvent_1_Button Clicked__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ClaimRewardsButton_K2Node_ComponentBoundEvent_1_Button Clicked__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -251,10 +221,8 @@ void Uhuntpass_screen_bpw_C::BndEvt__ClaimRewardsButton_K2Node_ComponentBoundEve
 
 void Uhuntpass_screen_bpw_C::OnRefreshData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "OnRefreshData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRefreshData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -267,10 +235,8 @@ void Uhuntpass_screen_bpw_C::OnRefreshData()
 
 void Uhuntpass_screen_bpw_C::OnRewardsPaging(int32 PageIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "OnRewardsPaging");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRewardsPaging", FnName));
 
 	Params::huntpass_screen_bpw_C_OnRewardsPaging Parms{};
 
@@ -285,10 +251,8 @@ void Uhuntpass_screen_bpw_C::OnRewardsPaging(int32 PageIndex)
 
 void Uhuntpass_screen_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -301,10 +265,8 @@ void Uhuntpass_screen_bpw_C::Construct()
 
 void Uhuntpass_screen_bpw_C::OnLoaded_4C2BE1A64FB9DEEE65B22C9740479842(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "OnLoaded_4C2BE1A64FB9DEEE65B22C9740479842");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_4C2BE1A64FB9DEEE65B22C9740479842", FnName));
 
 	Params::huntpass_screen_bpw_C_OnLoaded_4C2BE1A64FB9DEEE65B22C9740479842 Parms{};
 
@@ -321,10 +283,8 @@ void Uhuntpass_screen_bpw_C::OnLoaded_4C2BE1A64FB9DEEE65B22C9740479842(class UOb
 
 class UWidget* Uhuntpass_screen_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::huntpass_screen_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -339,10 +299,8 @@ class UWidget* Uhuntpass_screen_bpw_C::GetDefaultFocusedWidget()
 
 void Uhuntpass_screen_bpw_C::UpdateData()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "UpdateData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateData", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -353,10 +311,8 @@ void Uhuntpass_screen_bpw_C::UpdateData()
 
 void Uhuntpass_screen_bpw_C::DisablePrestigeFeatures()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("huntpass_screen_bpw_C", "DisablePrestigeFeatures");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisablePrestigeFeatures", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

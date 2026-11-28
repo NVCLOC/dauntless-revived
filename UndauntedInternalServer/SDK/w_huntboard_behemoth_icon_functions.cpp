@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_huntboard_behemoth_icon_C::ExecuteUbergraph_w_huntboard_behemoth_icon(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntboard_behemoth_icon_C", "ExecuteUbergraph_w_huntboard_behemoth_icon");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_huntboard_behemoth_icon_C", "ExecuteUbergraph_w_huntboard_behemoth_icon", FuncInfo);
 
 	Params::w_huntboard_behemoth_icon_C_ExecuteUbergraph_w_huntboard_behemoth_icon Parms{};
 
@@ -36,51 +34,13 @@ void Uw_huntboard_behemoth_icon_C::ExecuteUbergraph_w_huntboard_behemoth_icon(in
 }
 
 
-// Function w_huntboard_behemoth_icon.w_huntboard_behemoth_icon_C.SetBehemothInfo
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// TSoftObjectPtr<class UTexture2D>        NewIcon                                                (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
-// const class FString&                    NewBehemothName                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
-
-void Uw_huntboard_behemoth_icon_C::SetBehemothInfo(TSoftObjectPtr<class UTexture2D> NewIcon, const class FString& NewBehemothName)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntboard_behemoth_icon_C", "SetBehemothInfo");
-
-	Params::w_huntboard_behemoth_icon_C_SetBehemothInfo Parms{};
-
-	Parms.NewIcon = NewIcon;
-	Parms.NewBehemothName = std::move(NewBehemothName);
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_huntboard_behemoth_icon.w_huntboard_behemoth_icon_C.Set No Icon
-// (BlueprintCallable, BlueprintEvent)
-
-void Uw_huntboard_behemoth_icon_C::Set_No_Icon()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntboard_behemoth_icon_C", "Set No Icon");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_huntboard_behemoth_icon.w_huntboard_behemoth_icon_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uw_huntboard_behemoth_icon_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntboard_behemoth_icon_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -93,14 +53,44 @@ void Uw_huntboard_behemoth_icon_C::Construct()
 
 void Uw_huntboard_behemoth_icon_C::OnLoaded_E1142EB0494C47CEC57144A2898EFAF2(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_huntboard_behemoth_icon_C", "OnLoaded_E1142EB0494C47CEC57144A2898EFAF2");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_E1142EB0494C47CEC57144A2898EFAF2", FnName));
 
 	Params::w_huntboard_behemoth_icon_C_OnLoaded_E1142EB0494C47CEC57144A2898EFAF2 Parms{};
 
 	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_huntboard_behemoth_icon.w_huntboard_behemoth_icon_C.Set No Icon
+// (BlueprintCallable, BlueprintEvent)
+
+void Uw_huntboard_behemoth_icon_C::Set_No_Icon()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set No Icon", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_huntboard_behemoth_icon.w_huntboard_behemoth_icon_C.SetBehemothInfo
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// TSoftObjectPtr<class UTexture2D>        NewIcon                                                (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+// const class FString&                    NewBehemothName                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
+
+void Uw_huntboard_behemoth_icon_C::SetBehemothInfo(TSoftObjectPtr<class UTexture2D> NewIcon, const class FString& NewBehemothName)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBehemothInfo", FnName));
+
+	Params::w_huntboard_behemoth_icon_C_SetBehemothInfo Parms{};
+
+	Parms.NewIcon = NewIcon;
+	Parms.NewBehemothName = std::move(NewBehemothName);
 
 	UObject::ProcessEvent(Func, &Parms);
 }

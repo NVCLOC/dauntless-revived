@@ -22,7 +22,7 @@ struct Fah_helm_body_types_struct final
 {
 public:
 	class FName                                   HelmCatalogRowName_24_47A27CF6498BD9031F18C89A32777CAA; // 0x0000(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<ECharacterBodyType, struct Fah_helm_struct> HelmHidingbyBodyType_26_C98B46734DBB374D3BF4B0B3D7723D51; // 0x0008(0x0050)(Edit, BlueprintVisible)
+	TMap<ECharacterBodyType, struct Fah_helm_struct> HelmHidingbyBodyType_26_C98B46734DBB374D3BF4B0B3D7723D51; // 0x0008(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fah_helm_body_types_struct;
 

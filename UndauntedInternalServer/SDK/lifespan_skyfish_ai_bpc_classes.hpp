@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -29,9 +29,9 @@ public:
 
 public:
 	void ExecuteUbergraph_lifespan_skyfish_ai_bpc(int32 EntryPoint);
-	void PopulateDebugLog();
 	void AILoaded();
 	void HandleLifespanTimerComplete();
+	void PopulateDebugLog();
 	void ReceiveBeginPlay();
 
 public:

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_map_menu_item_bpw_C::ExecuteUbergraph_w_map_menu_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "ExecuteUbergraph_w_map_menu_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_map_menu_item_bpw_C", "ExecuteUbergraph_w_map_menu_item_bpw", FuncInfo);
 
 	Params::w_map_menu_item_bpw_C_ExecuteUbergraph_w_map_menu_item_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_map_menu_item_bpw_C::ExecuteUbergraph_w_map_menu_item_bpw(int32 EntryPoi
 
 void Uw_map_menu_item_bpw_C::OnUnhoverWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "OnUnhoverWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUnhoverWidget", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_map_menu_item_bpw_C::OnUnhoverWidget()
 
 void Uw_map_menu_item_bpw_C::OnUpdateInstallStatus()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "OnUpdateInstallStatus");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateInstallStatus", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_map_menu_item_bpw_C::OnUpdateInstallStatus()
 
 void Uw_map_menu_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_map_menu_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_O
 
 void Uw_map_menu_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Uw_map_menu_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_O
 
 void Uw_map_menu_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Uw_map_menu_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_O
 
 void Uw_map_menu_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -125,10 +111,8 @@ void Uw_map_menu_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_1_O
 
 void Uw_map_menu_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +123,8 @@ void Uw_map_menu_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_0_O
 
 void Uw_map_menu_item_bpw_C::OnUpdatedViewModel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "OnUpdatedViewModel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedViewModel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +135,8 @@ void Uw_map_menu_item_bpw_C::OnUpdatedViewModel()
 
 void Uw_map_menu_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -169,10 +149,8 @@ void Uw_map_menu_item_bpw_C::Construct()
 
 void Uw_map_menu_item_bpw_C::OnLoaded_267A00A8405FB467C655939B12BD70BF(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "OnLoaded_267A00A8405FB467C655939B12BD70BF");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_267A00A8405FB467C655939B12BD70BF", FnName));
 
 	Params::w_map_menu_item_bpw_C_OnLoaded_267A00A8405FB467C655939B12BD70BF Parms{};
 
@@ -192,10 +170,8 @@ void Uw_map_menu_item_bpw_C::OnLoaded_267A00A8405FB467C655939B12BD70BF(class UOb
 
 void Uw_map_menu_item_bpw_C::HandleNotificationVisibility(class UWidget* NotificationWidget, class UMenuItemViewModel* ViewModel, const EMenuNotificationType MainNotification, EMenuNotificationType SideNotificaiton)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_map_menu_item_bpw_C", "HandleNotificationVisibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleNotificationVisibility", FnName));
 
 	Params::w_map_menu_item_bpw_C_HandleNotificationVisibility Parms{};
 

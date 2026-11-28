@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_CombatGameMode.BPI_CombatGameMode_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_CombatGameMode_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_CombatGameMode_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void On_Monster_Death(class AArchonBehemoth* Behemoth, float FightDuration, bool TriggerEndOfGameCeremony);
 	void Get_Remaining_Player_Rescues(int32* Remaining_Player_Rescue_Count);

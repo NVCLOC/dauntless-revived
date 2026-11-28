@@ -27,10 +27,8 @@ SDK_NAMESPACE_START
 
 void Uvfx_function_library_C::WeaponElementToVectorColor(class AActor* ActorObjectReference, class UObject* __WorldContext, struct FVector* VectorColor, EArchonElementType* ElementType, bool* FoundRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "WeaponElementToVectorColor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "WeaponElementToVectorColor", FuncInfo);
 
 	Params::vfx_function_library_C_WeaponElementToVectorColor Parms{};
 
@@ -64,10 +62,8 @@ void Uvfx_function_library_C::WeaponElementToVectorColor(class AActor* ActorObje
 
 void Uvfx_function_library_C::PersistentWeaponMeshEffect(class AArchonCharacter* Character, class UParticleSystem* Effect, class UParticleSystem* PistolEffect, class FName AttachPointName, class UObject* __WorldContext, class UParticleSystemComponent** WeaponEffect, class UParticleSystemComponent** RepeatersEffectLeft, class UParticleSystemComponent** RepeatersEffectRight)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "PersistentWeaponMeshEffect");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "PersistentWeaponMeshEffect", FuncInfo);
 
 	Params::vfx_function_library_C_PersistentWeaponMeshEffect Parms{};
 
@@ -101,10 +97,8 @@ void Uvfx_function_library_C::PersistentWeaponMeshEffect(class AArchonCharacter*
 
 void Uvfx_function_library_C::OneShotWeaponMeshEffect(class AArchonCharacter* Character, class UParticleSystem* Effect, class UParticleSystem* PistolEffect, class FName AttachPointName, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "OneShotWeaponMeshEffect");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "OneShotWeaponMeshEffect", FuncInfo);
 
 	Params::vfx_function_library_C_OneShotWeaponMeshEffect Parms{};
 
@@ -127,10 +121,8 @@ void Uvfx_function_library_C::OneShotWeaponMeshEffect(class AArchonCharacter* Ch
 
 void Uvfx_function_library_C::GetWeaponElementalType(class UObject* WeaponOwner, class UObject* __WorldContext, EArchonElementType* ElementalType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "GetWeaponElementalType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "GetWeaponElementalType", FuncInfo);
 
 	Params::vfx_function_library_C_GetWeaponElementalType Parms{};
 
@@ -147,17 +139,15 @@ void Uvfx_function_library_C::GetWeaponElementalType(class UObject* WeaponOwner,
 // Function vfx_function_library.vfx_function_library_C.FindMatchingElementalVFX
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// TArray<struct FStruct_ElementToParticleSystem>&VFXArray                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FStruct_ElementToParticleSystem>&VFXArray                                               (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // EArchonElementType                      ElementalType                                          (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UParticleSystem**                 ParticleSystem                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uvfx_function_library_C::FindMatchingElementalVFX(TArray<struct FStruct_ElementToParticleSystem>& VFXArray, EArchonElementType ElementalType, class UObject* __WorldContext, class UParticleSystem** ParticleSystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "FindMatchingElementalVFX");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "FindMatchingElementalVFX", FuncInfo);
 
 	Params::vfx_function_library_C_FindMatchingElementalVFX Parms{};
 
@@ -177,17 +167,15 @@ void Uvfx_function_library_C::FindMatchingElementalVFX(TArray<struct FStruct_Ele
 // Function vfx_function_library.vfx_function_library_C.FindElementalVFXFromOwner
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// TArray<struct FStruct_ElementToParticleSystem>&E2PStructArray                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FStruct_ElementToParticleSystem>&E2PStructArray                                         (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          Owner                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UParticleSystem**                 ParticleSystem                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uvfx_function_library_C::FindElementalVFXFromOwner(TArray<struct FStruct_ElementToParticleSystem>& E2PStructArray, class UObject* Owner, class UObject* __WorldContext, class UParticleSystem** ParticleSystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "FindElementalVFXFromOwner");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "FindElementalVFXFromOwner", FuncInfo);
 
 	Params::vfx_function_library_C_FindElementalVFXFromOwner Parms{};
 
@@ -207,17 +195,15 @@ void Uvfx_function_library_C::FindElementalVFXFromOwner(TArray<struct FStruct_El
 // Function vfx_function_library.vfx_function_library_C.FindElementalDecalFromOwner
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// TArray<struct FStruct_ElementToMaterialInterface>&DecalArray                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FStruct_ElementToMaterialInterface>&DecalArray                                             (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class UObject*                          WeaponOwner                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UMaterialInterface**              DecalMaterial                                          (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uvfx_function_library_C::FindElementalDecalFromOwner(TArray<struct FStruct_ElementToMaterialInterface>& DecalArray, class UObject* WeaponOwner, class UObject* __WorldContext, class UMaterialInterface** DecalMaterial)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "FindElementalDecalFromOwner");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "FindElementalDecalFromOwner", FuncInfo);
 
 	Params::vfx_function_library_C_FindElementalDecalFromOwner Parms{};
 
@@ -243,10 +229,8 @@ void Uvfx_function_library_C::FindElementalDecalFromOwner(TArray<struct FStruct_
 
 void Uvfx_function_library_C::SetElementalParticleColor(class UObject* WeaponOwner, class UParticleSystemComponent* ParticleReference, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "SetElementalParticleColor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "SetElementalParticleColor", FuncInfo);
 
 	Params::vfx_function_library_C_SetElementalParticleColor Parms{};
 
@@ -261,17 +245,15 @@ void Uvfx_function_library_C::SetElementalParticleColor(class UObject* WeaponOwn
 // Function vfx_function_library.vfx_function_library_C.FindElementalVFXFromOwnerDict
 // (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
-// const TMap<EArchonElementType, class UParticleSystem*>&E2PDict                                                (BlueprintVisible, BlueprintReadOnly, Parm)
+// const TMap<EArchonElementType, class UParticleSystem*>&E2PDict                                                (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 // class UObject*                          Owner                                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UParticleSystem**                 ParticleSystem                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uvfx_function_library_C::FindElementalVFXFromOwnerDict(const TMap<EArchonElementType, class UParticleSystem*>& E2PDict, class UObject* Owner, class UObject* __WorldContext, class UParticleSystem** ParticleSystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "FindElementalVFXFromOwnerDict");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "FindElementalVFXFromOwnerDict", FuncInfo);
 
 	Params::vfx_function_library_C_FindElementalVFXFromOwnerDict Parms{};
 
@@ -295,10 +277,8 @@ void Uvfx_function_library_C::FindElementalVFXFromOwnerDict(const TMap<EArchonEl
 
 void Uvfx_function_library_C::ConvertElementalTypesToType(EElementalTypes ETypes, class UObject* __WorldContext, EArchonElementType* EType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "ConvertElementalTypesToType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "ConvertElementalTypesToType", FuncInfo);
 
 	Params::vfx_function_library_C_ConvertElementalTypesToType Parms{};
 
@@ -321,10 +301,8 @@ void Uvfx_function_library_C::ConvertElementalTypesToType(EElementalTypes ETypes
 
 void Uvfx_function_library_C::GetElementalParticleColorVector(class UObject* WeaponOwner, class UObject* __WorldContext, struct FVector* ColorVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "GetElementalParticleColorVector");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "GetElementalParticleColorVector", FuncInfo);
 
 	Params::vfx_function_library_C_GetElementalParticleColorVector Parms{};
 
@@ -348,10 +326,8 @@ void Uvfx_function_library_C::GetElementalParticleColorVector(class UObject* Wea
 
 void Uvfx_function_library_C::PersistentMeshEffect(class AActor* Target, class UParticleSystem* Emitter, class UObject* __WorldContext, class UParticleSystemComponent** VFXReference)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "PersistentMeshEffect");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "PersistentMeshEffect", FuncInfo);
 
 	Params::vfx_function_library_C_PersistentMeshEffect Parms{};
 
@@ -382,10 +358,8 @@ void Uvfx_function_library_C::PersistentMeshEffect(class AActor* Target, class U
 
 void Uvfx_function_library_C::SetDynamicParameter(class UParticleSystemComponent* ParticleReference, class FName DynamicParam1, const struct FVector& Value1, class FName DynamicParam2, const struct FVector& Value2, class FName DynamicParam3, const struct FVector& Value3, class FName DynamicParam4, const struct FVector& Value4, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "SetDynamicParameter");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "SetDynamicParameter", FuncInfo);
 
 	Params::vfx_function_library_C_SetDynamicParameter Parms{};
 
@@ -416,10 +390,8 @@ void Uvfx_function_library_C::SetDynamicParameter(class UParticleSystemComponent
 
 void Uvfx_function_library_C::CreateDynamicMaterial(class UObject* ValidMesh, class UMaterialInterface* SourceMaterial, class UMaterialInterface* NewMaterial, int32 ElementIndex, class UPrimitiveComponent* Target, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("vfx_function_library_C", "CreateDynamicMaterial");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "vfx_function_library_C", "CreateDynamicMaterial", FuncInfo);
 
 	Params::vfx_function_library_C_CreateDynamicMaterial Parms{};
 

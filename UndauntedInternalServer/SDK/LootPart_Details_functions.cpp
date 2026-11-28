@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ULootPart_Details_C::ExecuteUbergraph_LootPart_Details(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LootPart_Details_C", "ExecuteUbergraph_LootPart_Details");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "LootPart_Details_C", "ExecuteUbergraph_LootPart_Details", FuncInfo);
 
 	Params::LootPart_Details_C_ExecuteUbergraph_LootPart_Details Parms{};
 
@@ -41,10 +39,8 @@ void ULootPart_Details_C::ExecuteUbergraph_LootPart_Details(int32 EntryPoint)
 
 void ULootPart_Details_C::OnViewModelUpdate()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("LootPart_Details_C", "OnViewModelUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewModelUpdate", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

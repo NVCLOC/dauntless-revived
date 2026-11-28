@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_text_inputkey_bpw_C::ExecuteUbergraph_w_text_inputkey_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_text_inputkey_bpw_C", "ExecuteUbergraph_w_text_inputkey_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_text_inputkey_bpw_C", "ExecuteUbergraph_w_text_inputkey_bpw", FuncInfo);
 
 	Params::w_text_inputkey_bpw_C_ExecuteUbergraph_w_text_inputkey_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Uw_text_inputkey_bpw_C::ExecuteUbergraph_w_text_inputkey_bpw(int32 EntryPoi
 
 void Uw_text_inputkey_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_text_inputkey_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_text_inputkey_bpw_C_PreConstruct Parms{};
 
@@ -63,10 +59,8 @@ void Uw_text_inputkey_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Uw_text_inputkey_bpw_C::CollapseTextBlock(class UTextBlock* TextBlock)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_text_inputkey_bpw_C", "CollapseTextBlock");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CollapseTextBlock", FnName));
 
 	Params::w_text_inputkey_bpw_C_CollapseTextBlock Parms{};
 
@@ -83,10 +77,8 @@ void Uw_text_inputkey_bpw_C::CollapseTextBlock(class UTextBlock* TextBlock)
 
 void Uw_text_inputkey_bpw_C::InitializeTextBlock(class UTextBlock* TextBlock)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_text_inputkey_bpw_C", "InitializeTextBlock");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeTextBlock", FnName));
 
 	Params::w_text_inputkey_bpw_C_InitializeTextBlock Parms{};
 
@@ -103,10 +95,8 @@ void Uw_text_inputkey_bpw_C::InitializeTextBlock(class UTextBlock* TextBlock)
 
 void Uw_text_inputkey_bpw_C::Update(const struct FKey& Key_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_text_inputkey_bpw_C", "Update");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update", FnName));
 
 	Params::w_text_inputkey_bpw_C_Update Parms{};
 

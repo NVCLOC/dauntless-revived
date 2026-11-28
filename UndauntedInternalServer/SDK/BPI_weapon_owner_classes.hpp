@@ -17,9 +17,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_weapon_owner.BPI_weapon_owner_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_weapon_owner_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_weapon_owner_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetOwnedWeapon(class AArchonWeapon** Weapon);
 	void GetDPAttachState(Edp_weapon_attach_states_enum* AttachState, Edp_weapon_attach_states_enum* OverrideAttachState);

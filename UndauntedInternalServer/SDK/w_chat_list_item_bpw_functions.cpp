@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_chat_list_item_bpw_C::ExecuteUbergraph_w_chat_list_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_list_item_bpw_C", "ExecuteUbergraph_w_chat_list_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_chat_list_item_bpw_C", "ExecuteUbergraph_w_chat_list_item_bpw", FuncInfo);
 
 	Params::w_chat_list_item_bpw_C_ExecuteUbergraph_w_chat_list_item_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_chat_list_item_bpw_C::ExecuteUbergraph_w_chat_list_item_bpw(int32 EntryP
 
 void Uw_chat_list_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_chat_list_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABPGM_Archon_Prototype_C::ExecuteUbergraph_BPGM_Archon_Prototype(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "ExecuteUbergraph_BPGM_Archon_Prototype");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BPGM_Archon_Prototype_C", "ExecuteUbergraph_BPGM_Archon_Prototype", FuncInfo);
 
 	Params::BPGM_Archon_Prototype_C_ExecuteUbergraph_BPGM_Archon_Prototype Parms{};
 
@@ -43,10 +41,8 @@ void ABPGM_Archon_Prototype_C::ExecuteUbergraph_BPGM_Archon_Prototype(int32 Entr
 
 void ABPGM_Archon_Prototype_C::PlayerCharacterSpawned(class AArchonCharacter* PlayerCharacter)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "PlayerCharacterSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerCharacterSpawned", FnName));
 
 	Params::BPGM_Archon_Prototype_C_PlayerCharacterSpawned Parms{};
 
@@ -63,10 +59,8 @@ void ABPGM_Archon_Prototype_C::PlayerCharacterSpawned(class AArchonCharacter* Pl
 
 void ABPGM_Archon_Prototype_C::RegisterBehemothSpawned(class AArchonBehemoth* NewBehemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "RegisterBehemothSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterBehemothSpawned", FnName));
 
 	Params::BPGM_Archon_Prototype_C_RegisterBehemothSpawned Parms{};
 
@@ -81,10 +75,8 @@ void ABPGM_Archon_Prototype_C::RegisterBehemothSpawned(class AArchonBehemoth* Ne
 
 void ABPGM_Archon_Prototype_C::ApplyHuntMods()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "ApplyHuntMods");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyHuntMods", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +89,8 @@ void ABPGM_Archon_Prototype_C::ApplyHuntMods()
 
 void ABPGM_Archon_Prototype_C::SetDangerSystemPaused(bool Paused)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SetDangerSystemPaused");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDangerSystemPaused", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SetDangerSystemPaused Parms{};
 
@@ -117,10 +107,8 @@ void ABPGM_Archon_Prototype_C::SetDangerSystemPaused(bool Paused)
 
 void ABPGM_Archon_Prototype_C::SetGameModeTunables(const struct Fgame_mode_tunables& GameModeTunables_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SetGameModeTunables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGameModeTunables", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SetGameModeTunables Parms{};
 
@@ -138,10 +126,8 @@ void ABPGM_Archon_Prototype_C::SetGameModeTunables(const struct Fgame_mode_tunab
 
 void ABPGM_Archon_Prototype_C::AuthOnStateChanged_Event_0(Ebehemoth_states_enum State, Ebehemoth_state_event ChangeThatHappened)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "AuthOnStateChanged_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthOnStateChanged_Event_0", FnName));
 
 	Params::BPGM_Archon_Prototype_C_AuthOnStateChanged_Event_0 Parms{};
 
@@ -159,10 +145,8 @@ void ABPGM_Archon_Prototype_C::AuthOnStateChanged_Event_0(Ebehemoth_states_enum 
 
 void ABPGM_Archon_Prototype_C::OnSpawnedGameModeTrackedBehemoth(class AArchonBehemoth* TrackedBehemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "OnSpawnedGameModeTrackedBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSpawnedGameModeTrackedBehemoth", FnName));
 
 	Params::BPGM_Archon_Prototype_C_OnSpawnedGameModeTrackedBehemoth Parms{};
 
@@ -177,10 +161,8 @@ void ABPGM_Archon_Prototype_C::OnSpawnedGameModeTrackedBehemoth(class AArchonBeh
 
 void ABPGM_Archon_Prototype_C::SpawnResupplyAtPlayersAvgPosition()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnResupplyAtPlayersAvgPosition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnResupplyAtPlayersAvgPosition", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -190,14 +172,12 @@ void ABPGM_Archon_Prototype_C::SpawnResupplyAtPlayersAvgPosition()
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AActor*                           ArchonBehemoth                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>&                    Modifiers                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<class FName>&                    Modifiers                                              (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void ABPGM_Archon_Prototype_C::ApplyModsToBehemoth(class AActor* ArchonBehemoth, TArray<class FName>& Modifiers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "ApplyModsToBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyModsToBehemoth", FnName));
 
 	Params::BPGM_Archon_Prototype_C_ApplyModsToBehemoth Parms{};
 
@@ -217,10 +197,8 @@ void ABPGM_Archon_Prototype_C::ApplyModsToBehemoth(class AActor* ArchonBehemoth,
 
 void ABPGM_Archon_Prototype_C::OnBehemothDestroyed(class AActor* DestroyedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "OnBehemothDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBehemothDestroyed", FnName));
 
 	Params::BPGM_Archon_Prototype_C_OnBehemothDestroyed Parms{};
 
@@ -237,10 +215,8 @@ void ABPGM_Archon_Prototype_C::OnBehemothDestroyed(class AActor* DestroyedActor)
 
 void ABPGM_Archon_Prototype_C::RecordBehemothSpawn(class AArchonBehemoth* SpawnedBehemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "RecordBehemothSpawn");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RecordBehemothSpawn", FnName));
 
 	Params::BPGM_Archon_Prototype_C_RecordBehemothSpawn Parms{};
 
@@ -255,10 +231,8 @@ void ABPGM_Archon_Prototype_C::RecordBehemothSpawn(class AArchonBehemoth* Spawne
 
 void ABPGM_Archon_Prototype_C::CineSpawned()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "CineSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CineSpawned", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -271,10 +245,8 @@ void ABPGM_Archon_Prototype_C::CineSpawned()
 
 void ABPGM_Archon_Prototype_C::SetAtmosphereSpawner(class AAtmosphereSpawner* AtmosphereSpawner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SetAtmosphereSpawner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAtmosphereSpawner", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SetAtmosphereSpawner Parms{};
 
@@ -291,10 +263,8 @@ void ABPGM_Archon_Prototype_C::SetAtmosphereSpawner(class AAtmosphereSpawner* At
 
 void ABPGM_Archon_Prototype_C::K2_OnRestartPlayer(class AController* NewPlayer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "K2_OnRestartPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnRestartPlayer", FnName));
 
 	Params::BPGM_Archon_Prototype_C_K2_OnRestartPlayer Parms{};
 
@@ -309,10 +279,8 @@ void ABPGM_Archon_Prototype_C::K2_OnRestartPlayer(class AController* NewPlayer)
 
 void ABPGM_Archon_Prototype_C::TransitionToIslandGameplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "TransitionToIslandGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TransitionToIslandGameplay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -325,10 +293,8 @@ void ABPGM_Archon_Prototype_C::TransitionToIslandGameplay()
 
 void ABPGM_Archon_Prototype_C::SpawnBehemoth(const struct Fbehemoth_spawn_params& SpawnParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBehemoth", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SpawnBehemoth Parms{};
 
@@ -343,10 +309,8 @@ void ABPGM_Archon_Prototype_C::SpawnBehemoth(const struct Fbehemoth_spawn_params
 
 void ABPGM_Archon_Prototype_C::SpawnBots()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnBots");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBots", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -357,10 +321,8 @@ void ABPGM_Archon_Prototype_C::SpawnBots()
 
 void ABPGM_Archon_Prototype_C::BeginPreMatchAirship()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "BeginPreMatchAirship");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginPreMatchAirship", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -371,10 +333,8 @@ void ABPGM_Archon_Prototype_C::BeginPreMatchAirship()
 
 void ABPGM_Archon_Prototype_C::BeginIslandGameplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "BeginIslandGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginIslandGameplay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -383,15 +343,13 @@ void ABPGM_Archon_Prototype_C::BeginIslandGameplay()
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.OnBehemothSpawned
 // (HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<class AArchonBehemoth*>&   Behemoths                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<class AArchonBehemoth*>&   Behemoths                                              (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // class ABP_PatrolCenterPoint_C*          SpawnPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABPGM_Archon_Prototype_C::OnBehemothSpawned(const TArray<class AArchonBehemoth*>& Behemoths, class ABP_PatrolCenterPoint_C* SpawnPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "OnBehemothSpawned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBehemothSpawned", FnName));
 
 	Params::BPGM_Archon_Prototype_C_OnBehemothSpawned Parms{};
 
@@ -407,10 +365,8 @@ void ABPGM_Archon_Prototype_C::OnBehemothSpawned(const TArray<class AArchonBehem
 
 void ABPGM_Archon_Prototype_C::PauseMissionTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "PauseMissionTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PauseMissionTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -423,10 +379,8 @@ void ABPGM_Archon_Prototype_C::PauseMissionTimer()
 
 void ABPGM_Archon_Prototype_C::SetMissionTimeRemaining(float MissionTimeRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SetMissionTimeRemaining");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMissionTimeRemaining", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SetMissionTimeRemaining Parms{};
 
@@ -441,10 +395,8 @@ void ABPGM_Archon_Prototype_C::SetMissionTimeRemaining(float MissionTimeRemainin
 
 void ABPGM_Archon_Prototype_C::FirstTimeMissionWarning()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "FirstTimeMissionWarning");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FirstTimeMissionWarning", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -455,10 +407,8 @@ void ABPGM_Archon_Prototype_C::FirstTimeMissionWarning()
 
 void ABPGM_Archon_Prototype_C::CleanupMissionTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "CleanupMissionTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CleanupMissionTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -469,10 +419,8 @@ void ABPGM_Archon_Prototype_C::CleanupMissionTimer()
 
 void ABPGM_Archon_Prototype_C::ShowMissionTimerForever()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "ShowMissionTimerForever");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowMissionTimerForever", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -483,10 +431,8 @@ void ABPGM_Archon_Prototype_C::ShowMissionTimerForever()
 
 void ABPGM_Archon_Prototype_C::ShowMissionTimerWarning()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "ShowMissionTimerWarning");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowMissionTimerWarning", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -497,10 +443,8 @@ void ABPGM_Archon_Prototype_C::ShowMissionTimerWarning()
 
 void ABPGM_Archon_Prototype_C::AuthStartDangerSystem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "AuthStartDangerSystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStartDangerSystem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -511,10 +455,8 @@ void ABPGM_Archon_Prototype_C::AuthStartDangerSystem()
 
 void ABPGM_Archon_Prototype_C::UpdateHuntTimeRemaining()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "UpdateHuntTimeRemaining");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHuntTimeRemaining", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -527,10 +469,8 @@ void ABPGM_Archon_Prototype_C::UpdateHuntTimeRemaining()
 
 void ABPGM_Archon_Prototype_C::SpawnPlayerStartingBanner(class APawn* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnPlayerStartingBanner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnPlayerStartingBanner", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SpawnPlayerStartingBanner Parms{};
 
@@ -545,10 +485,8 @@ void ABPGM_Archon_Prototype_C::SpawnPlayerStartingBanner(class APawn* Player)
 
 void ABPGM_Archon_Prototype_C::PlayIntroCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "PlayIntroCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayIntroCinematic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -561,10 +499,8 @@ void ABPGM_Archon_Prototype_C::PlayIntroCinematic()
 
 void ABPGM_Archon_Prototype_C::SetDangerSystemOverride(bool TurnOn_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SetDangerSystemOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDangerSystemOverride", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SetDangerSystemOverride Parms{};
 
@@ -581,10 +517,8 @@ void ABPGM_Archon_Prototype_C::SetDangerSystemOverride(bool TurnOn_)
 
 void ABPGM_Archon_Prototype_C::setDanger(float Danger)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "setDanger");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"setDanger", FnName));
 
 	Params::BPGM_Archon_Prototype_C_setDanger Parms{};
 
@@ -601,10 +535,8 @@ void ABPGM_Archon_Prototype_C::setDanger(float Danger)
 
 void ABPGM_Archon_Prototype_C::K2_OnLogout(class AController* ExitingController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "K2_OnLogout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnLogout", FnName));
 
 	Params::BPGM_Archon_Prototype_C_K2_OnLogout Parms{};
 
@@ -619,10 +551,8 @@ void ABPGM_Archon_Prototype_C::K2_OnLogout(class AController* ExitingController)
 
 void ABPGM_Archon_Prototype_C::RegisterStartOfCombat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "RegisterStartOfCombat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterStartOfCombat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -631,15 +561,13 @@ void ABPGM_Archon_Prototype_C::RegisterStartOfCombat()
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.BehemothRequested
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const struct Fbehemoth_spawn_data&      BehemothSpawnData                                      (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
+// const struct Fbehemoth_spawn_data&      BehemothSpawnData                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // const struct Fbehemoth_spawn_params&    BehemothSpawnParams                                    (BlueprintVisible, BlueprintReadOnly, Parm, HasGetValueTypeHash)
 
 void ABPGM_Archon_Prototype_C::BehemothRequested(const struct Fbehemoth_spawn_data& BehemothSpawnData, const struct Fbehemoth_spawn_params& BehemothSpawnParams)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "BehemothRequested");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BehemothRequested", FnName));
 
 	Params::BPGM_Archon_Prototype_C_BehemothRequested Parms{};
 
@@ -655,10 +583,8 @@ void ABPGM_Archon_Prototype_C::BehemothRequested(const struct Fbehemoth_spawn_da
 
 void ABPGM_Archon_Prototype_C::RegisterBehemothFlee()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "RegisterBehemothFlee");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterBehemothFlee", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -671,10 +597,8 @@ void ABPGM_Archon_Prototype_C::RegisterBehemothFlee()
 
 void ABPGM_Archon_Prototype_C::K2_PostLogin(class APlayerController* NewPlayer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "K2_PostLogin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_PostLogin", FnName));
 
 	Params::BPGM_Archon_Prototype_C_K2_PostLogin Parms{};
 
@@ -691,10 +615,8 @@ void ABPGM_Archon_Prototype_C::K2_PostLogin(class APlayerController* NewPlayer)
 
 void ABPGM_Archon_Prototype_C::UpdateMatchState(class FName MatchState_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "UpdateMatchState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMatchState", FnName));
 
 	Params::BPGM_Archon_Prototype_C_UpdateMatchState Parms{};
 
@@ -709,10 +631,8 @@ void ABPGM_Archon_Prototype_C::UpdateMatchState(class FName MatchState_0)
 
 void ABPGM_Archon_Prototype_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -723,10 +643,8 @@ void ABPGM_Archon_Prototype_C::ReceiveBeginPlay()
 
 void ABPGM_Archon_Prototype_C::BP_OnPlayerEnterBleedout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "BP_OnPlayerEnterBleedout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPlayerEnterBleedout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -737,10 +655,8 @@ void ABPGM_Archon_Prototype_C::BP_OnPlayerEnterBleedout()
 
 void ABPGM_Archon_Prototype_C::FailFromTimeout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "FailFromTimeout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FailFromTimeout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -753,10 +669,8 @@ void ABPGM_Archon_Prototype_C::FailFromTimeout()
 
 void ABPGM_Archon_Prototype_C::RegisterPlayerRevived(class AArchonCharacter* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "RegisterPlayerRevived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterPlayerRevived", FnName));
 
 	Params::BPGM_Archon_Prototype_C_RegisterPlayerRevived Parms{};
 
@@ -771,10 +685,8 @@ void ABPGM_Archon_Prototype_C::RegisterPlayerRevived(class AArchonCharacter* Pla
 
 void ABPGM_Archon_Prototype_C::Mission_Failure()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "Mission Failure");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Mission Failure", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -785,10 +697,8 @@ void ABPGM_Archon_Prototype_C::Mission_Failure()
 
 void ABPGM_Archon_Prototype_C::OnArrivalCinematicStart()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "OnArrivalCinematicStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnArrivalCinematicStart", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -799,10 +709,8 @@ void ABPGM_Archon_Prototype_C::OnArrivalCinematicStart()
 
 void ABPGM_Archon_Prototype_C::SpawnArrivalCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnArrivalCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnArrivalCinematic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -813,10 +721,8 @@ void ABPGM_Archon_Prototype_C::SpawnArrivalCinematic()
 
 void ABPGM_Archon_Prototype_C::IslandArrivalCinematicComplete()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "IslandArrivalCinematicComplete");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IslandArrivalCinematicComplete", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -827,10 +733,8 @@ void ABPGM_Archon_Prototype_C::IslandArrivalCinematicComplete()
 
 void ABPGM_Archon_Prototype_C::LevelStartCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "LevelStartCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LevelStartCinematic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -841,10 +745,8 @@ void ABPGM_Archon_Prototype_C::LevelStartCinematic()
 
 void ABPGM_Archon_Prototype_C::SpawnGatherablesImpl()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnGatherablesImpl");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnGatherablesImpl", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -855,10 +757,8 @@ void ABPGM_Archon_Prototype_C::SpawnGatherablesImpl()
 
 void ABPGM_Archon_Prototype_C::DoSpawnGatherables()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "DoSpawnGatherables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoSpawnGatherables", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -869,10 +769,8 @@ void ABPGM_Archon_Prototype_C::DoSpawnGatherables()
 
 void ABPGM_Archon_Prototype_C::EndMatchForAllPlayers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "EndMatchForAllPlayers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndMatchForAllPlayers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -888,10 +786,8 @@ void ABPGM_Archon_Prototype_C::EndMatchForAllPlayers()
 
 void ABPGM_Archon_Prototype_C::StartEndOfMatchCeremony(bool Success_, float Duration, class AArchonBehemoth* BehemothKilled, EndOfMatch_GameType GameModeType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "StartEndOfMatchCeremony");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartEndOfMatchCeremony", FnName));
 
 	Params::BPGM_Archon_Prototype_C_StartEndOfMatchCeremony Parms{};
 
@@ -909,10 +805,8 @@ void ABPGM_Archon_Prototype_C::StartEndOfMatchCeremony(bool Success_, float Dura
 
 void ABPGM_Archon_Prototype_C::TriggerEndOfHuntSequence()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "TriggerEndOfHuntSequence");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerEndOfHuntSequence", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -923,10 +817,8 @@ void ABPGM_Archon_Prototype_C::TriggerEndOfHuntSequence()
 
 void ABPGM_Archon_Prototype_C::EndTutorial()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "EndTutorial");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndTutorial", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -937,10 +829,8 @@ void ABPGM_Archon_Prototype_C::EndTutorial()
 
 void ABPGM_Archon_Prototype_C::ServerExit()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "ServerExit");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerExit", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -951,10 +841,8 @@ void ABPGM_Archon_Prototype_C::ServerExit()
 
 void ABPGM_Archon_Prototype_C::MoveCharactersToArrival()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "MoveCharactersToArrival");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MoveCharactersToArrival", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -967,10 +855,8 @@ void ABPGM_Archon_Prototype_C::MoveCharactersToArrival()
 
 void ABPGM_Archon_Prototype_C::UI_BehemothSlain_Notification(class AArchonBehemoth* Behemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "UI_BehemothSlain_Notification");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UI_BehemothSlain_Notification", FnName));
 
 	Params::BPGM_Archon_Prototype_C_UI_BehemothSlain_Notification Parms{};
 
@@ -985,10 +871,8 @@ void ABPGM_Archon_Prototype_C::UI_BehemothSlain_Notification(class AArchonBehemo
 
 void ABPGM_Archon_Prototype_C::HideAllSlayersDown()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "HideAllSlayersDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideAllSlayersDown", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -999,10 +883,8 @@ void ABPGM_Archon_Prototype_C::HideAllSlayersDown()
 
 void ABPGM_Archon_Prototype_C::ShowAllSlayersDown()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "ShowAllSlayersDown");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowAllSlayersDown", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1013,10 +895,8 @@ void ABPGM_Archon_Prototype_C::ShowAllSlayersDown()
 
 void ABPGM_Archon_Prototype_C::EndMatchDueToEveryoneDead()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "EndMatchDueToEveryoneDead");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndMatchDueToEveryoneDead", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1027,10 +907,8 @@ void ABPGM_Archon_Prototype_C::EndMatchDueToEveryoneDead()
 
 void ABPGM_Archon_Prototype_C::AllSlayersDownAndTimedOut()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "AllSlayersDownAndTimedOut");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AllSlayersDownAndTimedOut", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1046,10 +924,8 @@ void ABPGM_Archon_Prototype_C::AllSlayersDownAndTimedOut()
 
 void ABPGM_Archon_Prototype_C::End_Of_Match_Ceremony(bool Success_, float Duration, class AArchonBehemoth* BehemothKilled, EndOfMatch_GameType GameMode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "End Of Match Ceremony");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"End Of Match Ceremony", FnName));
 
 	Params::BPGM_Archon_Prototype_C_End_Of_Match_Ceremony Parms{};
 
@@ -1071,10 +947,8 @@ void ABPGM_Archon_Prototype_C::End_Of_Match_Ceremony(bool Success_, float Durati
 
 void ABPGM_Archon_Prototype_C::On_Monster_Death(class AArchonBehemoth* Behemoth, float FightDuration, bool TriggerEndOfGameCeremony)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "On Monster Death");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Monster Death", FnName));
 
 	Params::BPGM_Archon_Prototype_C_On_Monster_Death Parms{};
 
@@ -1091,10 +965,8 @@ void ABPGM_Archon_Prototype_C::On_Monster_Death(class AArchonBehemoth* Behemoth,
 
 void ABPGM_Archon_Prototype_C::AuthEnableExpeditionMode()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "AuthEnableExpeditionMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthEnableExpeditionMode", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1108,10 +980,8 @@ void ABPGM_Archon_Prototype_C::AuthEnableExpeditionMode()
 
 void ABPGM_Archon_Prototype_C::BindBehemothDeathEvent(class AArchonBehemoth* Behemoth, bool TriggerEndOfMission)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "BindBehemothDeathEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BindBehemothDeathEvent", FnName));
 
 	Params::BPGM_Archon_Prototype_C_BindBehemothDeathEvent Parms{};
 
@@ -1129,10 +999,8 @@ void ABPGM_Archon_Prototype_C::BindBehemothDeathEvent(class AArchonBehemoth* Beh
 
 void ABPGM_Archon_Prototype_C::TriggerIntroCinematic(class APlayerController* Player)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "TriggerIntroCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerIntroCinematic", FnName));
 
 	Params::BPGM_Archon_Prototype_C_TriggerIntroCinematic Parms{};
 
@@ -1149,10 +1017,8 @@ void ABPGM_Archon_Prototype_C::TriggerIntroCinematic(class APlayerController* Pl
 
 void ABPGM_Archon_Prototype_C::OnLoaded_27DCF6FA4BB2470D88FB1EAD548F2BC3(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "OnLoaded_27DCF6FA4BB2470D88FB1EAD548F2BC3");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_27DCF6FA4BB2470D88FB1EAD548F2BC3", FnName));
 
 	Params::BPGM_Archon_Prototype_C_OnLoaded_27DCF6FA4BB2470D88FB1EAD548F2BC3 Parms{};
 
@@ -1169,10 +1035,8 @@ void ABPGM_Archon_Prototype_C::OnLoaded_27DCF6FA4BB2470D88FB1EAD548F2BC3(class U
 
 void ABPGM_Archon_Prototype_C::OnLoaded_16AF5FB24915C633B362C19C3AA98F62(class UClass* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "OnLoaded_16AF5FB24915C633B362C19C3AA98F62");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_16AF5FB24915C633B362C19C3AA98F62", FnName));
 
 	Params::BPGM_Archon_Prototype_C_OnLoaded_16AF5FB24915C633B362C19C3AA98F62 Parms{};
 
@@ -1187,10 +1051,8 @@ void ABPGM_Archon_Prototype_C::OnLoaded_16AF5FB24915C633B362C19C3AA98F62(class U
 
 void ABPGM_Archon_Prototype_C::OnRep_MatchState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "OnRep_MatchState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_MatchState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1201,10 +1063,8 @@ void ABPGM_Archon_Prototype_C::OnRep_MatchState()
 
 void ABPGM_Archon_Prototype_C::SpawnIslandAtmosphere()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnIslandAtmosphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnIslandAtmosphere", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1217,10 +1077,8 @@ void ABPGM_Archon_Prototype_C::SpawnIslandAtmosphere()
 
 void ABPGM_Archon_Prototype_C::SetupAtmosphereVariables(class AArchonGameMode* GameMode)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SetupAtmosphereVariables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupAtmosphereVariables", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SetupAtmosphereVariables Parms{};
 
@@ -1237,10 +1095,8 @@ void ABPGM_Archon_Prototype_C::SetupAtmosphereVariables(class AArchonGameMode* G
 
 void ABPGM_Archon_Prototype_C::SpawnAtmosphereFromClass(class UClass* InClass)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnAtmosphereFromClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnAtmosphereFromClass", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SpawnAtmosphereFromClass Parms{};
 
@@ -1255,10 +1111,8 @@ void ABPGM_Archon_Prototype_C::SpawnAtmosphereFromClass(class UClass* InClass)
 
 void ABPGM_Archon_Prototype_C::IncreaseDangerOverTime()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "IncreaseDangerOverTime");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IncreaseDangerOverTime", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1271,10 +1125,8 @@ void ABPGM_Archon_Prototype_C::IncreaseDangerOverTime()
 
 void ABPGM_Archon_Prototype_C::ModifyMissionDangerLevel(float Delta)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "ModifyMissionDangerLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ModifyMissionDangerLevel", FnName));
 
 	Params::BPGM_Archon_Prototype_C_ModifyMissionDangerLevel Parms{};
 
@@ -1289,10 +1141,8 @@ void ABPGM_Archon_Prototype_C::ModifyMissionDangerLevel(float Delta)
 
 void ABPGM_Archon_Prototype_C::MaximumDangerReached()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "MaximumDangerReached");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MaximumDangerReached", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1302,17 +1152,15 @@ void ABPGM_Archon_Prototype_C::MaximumDangerReached()
 // (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonPlayerController*          PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FGiveItemInfo>&           LootArrayToSplit                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// TArray<struct FArchonLoot>*             TotalLootToBeDisplayed                                 (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FPlayFabCatalogItemQuantity>*LootItemsThatNeedToBeGranted                           (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FProgressTrackEvent>*     ProgressionThatNeedsToBeGranted                        (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FGiveItemInfo>&           LootArrayToSplit                                       (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// TArray<struct FArchonLoot>*             TotalLootToBeDisplayed                                 (Parm, OutParm, ZeroConstructor)
+// TArray<struct FPlayFabCatalogItemQuantity>*LootItemsThatNeedToBeGranted                           (Parm, OutParm, ZeroConstructor)
+// TArray<struct FProgressTrackEvent>*     ProgressionThatNeedsToBeGranted                        (Parm, OutParm, ZeroConstructor)
 
 void ABPGM_Archon_Prototype_C::SplitInventoryAndProgressionRewards(class AArchonPlayerController* PlayerController, TArray<struct FGiveItemInfo>& LootArrayToSplit, TArray<struct FArchonLoot>* TotalLootToBeDisplayed, TArray<struct FPlayFabCatalogItemQuantity>* LootItemsThatNeedToBeGranted, TArray<struct FProgressTrackEvent>* ProgressionThatNeedsToBeGranted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SplitInventoryAndProgressionRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SplitInventoryAndProgressionRewards", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SplitInventoryAndProgressionRewards Parms{};
 
@@ -1335,16 +1183,14 @@ void ABPGM_Archon_Prototype_C::SplitInventoryAndProgressionRewards(class AArchon
 
 
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.MaximumDangerUndone
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    Match_Ended                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void ABPGM_Archon_Prototype_C::MaximumDangerUndone(bool Match_Ended)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "MaximumDangerUndone");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MaximumDangerUndone", FnName));
 
 	Params::BPGM_Archon_Prototype_C_MaximumDangerUndone Parms{};
 
@@ -1361,10 +1207,8 @@ void ABPGM_Archon_Prototype_C::MaximumDangerUndone(bool Match_Ended)
 
 void ABPGM_Archon_Prototype_C::AreAllBehemothsDead(bool* AllDead)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "AreAllBehemothsDead");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AreAllBehemothsDead", FnName));
 
 	Params::BPGM_Archon_Prototype_C_AreAllBehemothsDead Parms{};
 
@@ -1376,19 +1220,17 @@ void ABPGM_Archon_Prototype_C::AreAllBehemothsDead(bool* AllDead)
 
 
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.CollectBehemothItemGrants
-// (Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Private, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class APlayerController*                PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FGiveItemInfo>*           LootObtainedNow                                        (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FGiveItemInfo>*           LootObtainedEarlierInHunt                              (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FProgressTrackEvent>*     Progression                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FGiveItemInfo>*           LootObtainedNow                                        (Parm, OutParm, ZeroConstructor)
+// TArray<struct FGiveItemInfo>*           LootObtainedEarlierInHunt                              (Parm, OutParm, ZeroConstructor)
+// TArray<struct FProgressTrackEvent>*     Progression                                            (Parm, OutParm, ZeroConstructor)
 
 void ABPGM_Archon_Prototype_C::CollectBehemothItemGrants(class APlayerController* PlayerController, TArray<struct FGiveItemInfo>* LootObtainedNow, TArray<struct FGiveItemInfo>* LootObtainedEarlierInHunt, TArray<struct FProgressTrackEvent>* Progression)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "CollectBehemothItemGrants");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CollectBehemothItemGrants", FnName));
 
 	Params::BPGM_Archon_Prototype_C_CollectBehemothItemGrants Parms{};
 
@@ -1419,10 +1261,8 @@ void ABPGM_Archon_Prototype_C::CollectBehemothItemGrants(class APlayerController
 
 void ABPGM_Archon_Prototype_C::SpawnBehemothAtLoc(class UClass* MonsterClass, const struct FVector& SpawnLocation_0, const struct FRotator& Rotation, const struct Fbehemoth_spawn_params& SpawnParams, class AArchonBehemoth** Behemoth, struct FTransform* SpawnTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnBehemothAtLoc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnBehemothAtLoc", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SpawnBehemothAtLoc Parms{};
 
@@ -1450,10 +1290,8 @@ void ABPGM_Archon_Prototype_C::SpawnBehemothAtLoc(class UClass* MonsterClass, co
 
 void ABPGM_Archon_Prototype_C::GetBehemothByName(const class FString& Name_0, TSoftClassPtr<class UClass>* Behemoth, bool* Found)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetBehemothByName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBehemothByName", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetBehemothByName Parms{};
 
@@ -1476,14 +1314,12 @@ void ABPGM_Archon_Prototype_C::GetBehemothByName(const class FString& Name_0, TS
 // class UHuntSystemComponent*             HuntSystem                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const class FString&                    MatchmakerHuntID                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // class AArchonPlayerController*          Player                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FGiveItemInfo>*           HuntRewards                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FGiveItemInfo>*           HuntRewards                                            (Parm, OutParm, ZeroConstructor)
 
 void ABPGM_Archon_Prototype_C::GetHuntRewards(bool HuntSuccess, class UHuntSystemComponent* HuntSystem, const class FString& MatchmakerHuntID, class AArchonPlayerController* Player, TArray<struct FGiveItemInfo>* HuntRewards)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetHuntRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHuntRewards", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetHuntRewards Parms{};
 
@@ -1504,10 +1340,8 @@ void ABPGM_Archon_Prototype_C::GetHuntRewards(bool HuntSuccess, class UHuntSyste
 
 void ABPGM_Archon_Prototype_C::UpdateDangerIncreasePerSecond()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "UpdateDangerIncreasePerSecond");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDangerIncreasePerSecond", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1520,10 +1354,8 @@ void ABPGM_Archon_Prototype_C::UpdateDangerIncreasePerSecond()
 
 void ABPGM_Archon_Prototype_C::GetNumAliveBehemoths(int32* AliveBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetNumAliveBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumAliveBehemoths", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetNumAliveBehemoths Parms{};
 
@@ -1539,10 +1371,8 @@ void ABPGM_Archon_Prototype_C::GetNumAliveBehemoths(int32* AliveBehemoths)
 
 void ABPGM_Archon_Prototype_C::SetAdditionalBehemothNames()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SetAdditionalBehemothNames");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAdditionalBehemothNames", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1553,29 +1383,25 @@ void ABPGM_Archon_Prototype_C::SetAdditionalBehemothNames()
 
 void ABPGM_Archon_Prototype_C::MoveCharacterstoArrivalArea()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "MoveCharacterstoArrivalArea");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MoveCharacterstoArrivalArea", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.EndOfMatchRankCalculations
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // struct Fplayer_highlight_info*          MoTHData_0                                             (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct Fbadge_infos>*            BadgeInfos                                             (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct Fplayer_score_info>*      PlayerIndividualScores                                 (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fbadge_infos>*            BadgeInfos                                             (Parm, OutParm, ZeroConstructor)
+// TArray<struct Fplayer_score_info>*      PlayerIndividualScores                                 (Parm, OutParm, ZeroConstructor)
 // float*                                  TeamScore                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABPGM_Archon_Prototype_C::EndOfMatchRankCalculations(struct Fplayer_highlight_info* MoTHData_0, TArray<struct Fbadge_infos>* BadgeInfos, TArray<struct Fplayer_score_info>* PlayerIndividualScores, float* TeamScore)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "EndOfMatchRankCalculations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndOfMatchRankCalculations", FnName));
 
 	Params::BPGM_Archon_Prototype_C_EndOfMatchRankCalculations Parms{};
 
@@ -1600,24 +1426,20 @@ void ABPGM_Archon_Prototype_C::EndOfMatchRankCalculations(struct Fplayer_highlig
 
 void ABPGM_Archon_Prototype_C::Moth_TeamShotSetup()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "Moth_TeamShotSetup");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Moth_TeamShotSetup", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.AutoCollectShinies
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void ABPGM_Archon_Prototype_C::AutoCollectShinies()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "AutoCollectShinies");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AutoCollectShinies", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1628,17 +1450,15 @@ void ABPGM_Archon_Prototype_C::AutoCollectShinies()
 
 void ABPGM_Archon_Prototype_C::OnRep_Aetherstorm_Preview_On()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "OnRep_Aetherstorm_Preview_On");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_Aetherstorm_Preview_On", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.FindPlayerStart
-// (Event, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Event, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AController*                      Player                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // const class FString&                    IncomingName                                           (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
@@ -1646,10 +1466,8 @@ void ABPGM_Archon_Prototype_C::OnRep_Aetherstorm_Preview_On()
 
 class AActor* ABPGM_Archon_Prototype_C::FindPlayerStart(class AController* Player, const class FString& IncomingName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "FindPlayerStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FindPlayerStart", FnName));
 
 	Params::BPGM_Archon_Prototype_C_FindPlayerStart Parms{};
 
@@ -1667,10 +1485,8 @@ class AActor* ABPGM_Archon_Prototype_C::FindPlayerStart(class AController* Playe
 
 void ABPGM_Archon_Prototype_C::TriggerHuntStartedTelemetry()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "TriggerHuntStartedTelemetry");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerHuntStartedTelemetry", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1681,10 +1497,8 @@ void ABPGM_Archon_Prototype_C::TriggerHuntStartedTelemetry()
 
 void ABPGM_Archon_Prototype_C::SpawnAirshipAtmosphere()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnAirshipAtmosphere");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnAirshipAtmosphere", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1697,10 +1511,8 @@ void ABPGM_Archon_Prototype_C::SpawnAirshipAtmosphere()
 
 void ABPGM_Archon_Prototype_C::SpawnResupplyZone(const struct FVector& Location)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "SpawnResupplyZone");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnResupplyZone", FnName));
 
 	Params::BPGM_Archon_Prototype_C_SpawnResupplyZone Parms{};
 
@@ -1714,15 +1526,13 @@ void ABPGM_Archon_Prototype_C::SpawnResupplyZone(const struct FVector& Location)
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AController*                      PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FGiveItemInfo>*           ConditionalLootThatNeedsToBeGranted                    (Parm, OutParm, HasGetValueTypeHash)
-// TArray<struct FArchonLoot>*             TotalLootGranted                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FGiveItemInfo>*           ConditionalLootThatNeedsToBeGranted                    (Parm, OutParm, ZeroConstructor)
+// TArray<struct FArchonLoot>*             TotalLootGranted                                       (Parm, OutParm, ZeroConstructor)
 
 void ABPGM_Archon_Prototype_C::FilterConditionalLootGrantedDuringHunt(class AController* PlayerController, TArray<struct FGiveItemInfo>* ConditionalLootThatNeedsToBeGranted, TArray<struct FArchonLoot>* TotalLootGranted)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "FilterConditionalLootGrantedDuringHunt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FilterConditionalLootGrantedDuringHunt", FnName));
 
 	Params::BPGM_Archon_Prototype_C_FilterConditionalLootGrantedDuringHunt Parms{};
 
@@ -1742,15 +1552,13 @@ void ABPGM_Archon_Prototype_C::FilterConditionalLootGrantedDuringHunt(class ACon
 // (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonPlayerController*          Controller                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// const TArray<struct FProgressTrackEvent>&ProgressToGrant                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
-// const TArray<struct FPlayFabCatalogItemQuantity>&ItemsToGrant                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FProgressTrackEvent>&ProgressToGrant                                        (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
+// const TArray<struct FPlayFabCatalogItemQuantity>&ItemsToGrant                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void ABPGM_Archon_Prototype_C::GrantEndOfMissionRewards(class AArchonPlayerController* Controller, const TArray<struct FProgressTrackEvent>& ProgressToGrant, const TArray<struct FPlayFabCatalogItemQuantity>& ItemsToGrant)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GrantEndOfMissionRewards");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GrantEndOfMissionRewards", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GrantEndOfMissionRewards Parms{};
 
@@ -1767,17 +1575,15 @@ void ABPGM_Archon_Prototype_C::GrantEndOfMissionRewards(class AArchonPlayerContr
 
 void ABPGM_Archon_Prototype_C::AdjustBehemothHealthForPlayerCount()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "AdjustBehemothHealthForPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AdjustBehemothHealthForPlayerCount", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.EndOfMatchTelemetry
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonPlayerController*          Player_Controller                                      (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Match_Duration                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -1785,10 +1591,8 @@ void ABPGM_Archon_Prototype_C::AdjustBehemothHealthForPlayerCount()
 
 void ABPGM_Archon_Prototype_C::EndOfMatchTelemetry(class AArchonPlayerController* Player_Controller, float Match_Duration, class AArchonBehemoth* Behemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "EndOfMatchTelemetry");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndOfMatchTelemetry", FnName));
 
 	Params::BPGM_Archon_Prototype_C_EndOfMatchTelemetry Parms{};
 
@@ -1812,10 +1616,8 @@ void ABPGM_Archon_Prototype_C::EndOfMatchTelemetry(class AArchonPlayerController
 
 void ABPGM_Archon_Prototype_C::PopulateMatchReport(bool GameWasSuccess_, float Duration, class AArchonBehemoth* Behemoth, EndOfMatch_GameType EndOfMatchType, class Ubp_match_report_C** BPMatchReport, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "PopulateMatchReport");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PopulateMatchReport", FnName));
 
 	Params::BPGM_Archon_Prototype_C_PopulateMatchReport Parms{};
 
@@ -1844,10 +1646,8 @@ void ABPGM_Archon_Prototype_C::PopulateMatchReport(bool GameWasSuccess_, float D
 
 void ABPGM_Archon_Prototype_C::MatchEndedForPlayer(class AArchonPlayerController* Player, class Ubp_match_report_C* MatchReport, class Ubp_player_match_report_C* PlayerMatchReport, class Ubp_hunt_match_report_C* HuntMatchReport)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "MatchEndedForPlayer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MatchEndedForPlayer", FnName));
 
 	Params::BPGM_Archon_Prototype_C_MatchEndedForPlayer Parms{};
 
@@ -1861,14 +1661,12 @@ void ABPGM_Archon_Prototype_C::MatchEndedForPlayer(class AArchonPlayerController
 
 
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.RefreshIsAnyBehemothInCombat
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 
 void ABPGM_Archon_Prototype_C::RefreshIsAnyBehemothInCombat()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "RefreshIsAnyBehemothInCombat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshIsAnyBehemothInCombat", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1881,10 +1679,8 @@ void ABPGM_Archon_Prototype_C::RefreshIsAnyBehemothInCombat()
 
 void ABPGM_Archon_Prototype_C::AddLootToPlayersForBehemoth(class AArchonBehemoth* Behemoth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "AddLootToPlayersForBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddLootToPlayersForBehemoth", FnName));
 
 	Params::BPGM_Archon_Prototype_C_AddLootToPlayersForBehemoth Parms{};
 
@@ -1901,10 +1697,8 @@ void ABPGM_Archon_Prototype_C::AddLootToPlayersForBehemoth(class AArchonBehemoth
 
 void ABPGM_Archon_Prototype_C::Get_Remaining_Player_Rescues(int32* Remaining_Player_Rescue_Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "Get Remaining Player Rescues");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Get Remaining Player Rescues", FnName));
 
 	Params::BPGM_Archon_Prototype_C_Get_Remaining_Player_Rescues Parms{};
 
@@ -1923,10 +1717,8 @@ void ABPGM_Archon_Prototype_C::Get_Remaining_Player_Rescues(int32* Remaining_Pla
 
 void ABPGM_Archon_Prototype_C::Debug_Get_Player_Color(int32 InColorIndex, struct FLinearColor* Linear_Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "Debug Get Player Color");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Debug Get Player Color", FnName));
 
 	Params::BPGM_Archon_Prototype_C_Debug_Get_Player_Color Parms{};
 
@@ -1946,10 +1738,8 @@ void ABPGM_Archon_Prototype_C::Debug_Get_Player_Color(int32 InColorIndex, struct
 
 void ABPGM_Archon_Prototype_C::Assign_Free_Player_Color_Index(int32* OutColorIndex)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "Assign Free Player Color Index");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Assign Free Player Color Index", FnName));
 
 	Params::BPGM_Archon_Prototype_C_Assign_Free_Player_Color_Index Parms{};
 
@@ -1961,16 +1751,14 @@ void ABPGM_Archon_Prototype_C::Assign_Free_Player_Color_Index(int32* OutColorInd
 
 
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.GetExpectedPlayerCount
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32*                                  Count                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABPGM_Archon_Prototype_C::GetExpectedPlayerCount(int32* Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetExpectedPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetExpectedPlayerCount", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetExpectedPlayerCount Parms{};
 
@@ -1984,14 +1772,12 @@ void ABPGM_Archon_Prototype_C::GetExpectedPlayerCount(int32* Count)
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.GetSpawnedBehemoths
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AArchonBehemoth*>*         Behemoths                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBehemoth*>*         Behemoths                                              (Parm, OutParm, ZeroConstructor)
 
 void ABPGM_Archon_Prototype_C::GetSpawnedBehemoths(TArray<class AArchonBehemoth*>* Behemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetSpawnedBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSpawnedBehemoths", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetSpawnedBehemoths Parms{};
 
@@ -2009,10 +1795,8 @@ void ABPGM_Archon_Prototype_C::GetSpawnedBehemoths(TArray<class AArchonBehemoth*
 
 void ABPGM_Archon_Prototype_C::DebugGetRawExpectedPlayerCountVariable(int32* RawExpectedPlayerCount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "DebugGetRawExpectedPlayerCountVariable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugGetRawExpectedPlayerCountVariable", FnName));
 
 	Params::BPGM_Archon_Prototype_C_DebugGetRawExpectedPlayerCountVariable Parms{};
 
@@ -2030,10 +1814,8 @@ void ABPGM_Archon_Prototype_C::DebugGetRawExpectedPlayerCountVariable(int32* Raw
 
 void ABPGM_Archon_Prototype_C::GetCurrentMissionInfo(struct FArchonLobbyMissionInfo* MissionInfo)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetCurrentMissionInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentMissionInfo", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetCurrentMissionInfo Parms{};
 
@@ -2051,10 +1833,8 @@ void ABPGM_Archon_Prototype_C::GetCurrentMissionInfo(struct FArchonLobbyMissionI
 
 void ABPGM_Archon_Prototype_C::GetDangerLevel(float* Danger)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetDangerLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDangerLevel", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetDangerLevel Parms{};
 
@@ -2066,16 +1846,14 @@ void ABPGM_Archon_Prototype_C::GetDangerLevel(float* Danger)
 
 
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.GetConnectedPlayerCount
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // int32*                                  Count                                                  (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void ABPGM_Archon_Prototype_C::GetConnectedPlayerCount(int32* Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetConnectedPlayerCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetConnectedPlayerCount", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetConnectedPlayerCount Parms{};
 
@@ -2093,10 +1871,8 @@ void ABPGM_Archon_Prototype_C::GetConnectedPlayerCount(int32* Count)
 
 void ABPGM_Archon_Prototype_C::GetGameModeTunables(struct Fgame_mode_tunables* GameModeTunables_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetGameModeTunables");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetGameModeTunables", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetGameModeTunables Parms{};
 
@@ -2114,10 +1890,8 @@ void ABPGM_Archon_Prototype_C::GetGameModeTunables(struct Fgame_mode_tunables* G
 
 void ABPGM_Archon_Prototype_C::GetIsAnyBehemothInCombat(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetIsAnyBehemothInCombat");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsAnyBehemothInCombat", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetIsAnyBehemothInCombat Parms{};
 
@@ -2136,10 +1910,8 @@ void ABPGM_Archon_Prototype_C::GetIsAnyBehemothInCombat(bool* Return)
 
 void ABPGM_Archon_Prototype_C::GetKillLootOverrideForBehemoth(class FName BehemothName, int32* KillLootAmountOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetKillLootOverrideForBehemoth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetKillLootOverrideForBehemoth", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetKillLootOverrideForBehemoth Parms{};
 
@@ -2160,10 +1932,8 @@ void ABPGM_Archon_Prototype_C::GetKillLootOverrideForBehemoth(class FName Behemo
 
 void ABPGM_Archon_Prototype_C::AreMultipleBehemothsActive(bool* MultiBehemothsActive, int32* NumBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "AreMultipleBehemothsActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AreMultipleBehemothsActive", FnName));
 
 	Params::BPGM_Archon_Prototype_C_AreMultipleBehemothsActive Parms{};
 
@@ -2184,10 +1954,8 @@ void ABPGM_Archon_Prototype_C::AreMultipleBehemothsActive(bool* MultiBehemothsAc
 
 bool ABPGM_Archon_Prototype_C::DidSetupIntroCinematic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "DidSetupIntroCinematic");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DidSetupIntroCinematic", FnName));
 
 	Params::BPGM_Archon_Prototype_C_DidSetupIntroCinematic Parms{};
 
@@ -2204,10 +1972,8 @@ bool ABPGM_Archon_Prototype_C::DidSetupIntroCinematic()
 
 void ABPGM_Archon_Prototype_C::IsIntroCinematicEnabled(bool* Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "IsIntroCinematicEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsIntroCinematicEnabled", FnName));
 
 	Params::BPGM_Archon_Prototype_C_IsIntroCinematicEnabled Parms{};
 
@@ -2221,14 +1987,12 @@ void ABPGM_Archon_Prototype_C::IsIntroCinematicEnabled(bool* Enabled)
 // Function BPGM_Archon_Prototype.BPGM_Archon_Prototype_C.GetCurrentSpawnedBehemoths
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class AArchonBehemoth*>*         CurrentSpawnedBehemoths                                (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonBehemoth*>*         CurrentSpawnedBehemoths                                (Parm, OutParm, ZeroConstructor)
 
 void ABPGM_Archon_Prototype_C::GetCurrentSpawnedBehemoths(TArray<class AArchonBehemoth*>* CurrentSpawnedBehemoths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetCurrentSpawnedBehemoths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentSpawnedBehemoths", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetCurrentSpawnedBehemoths Parms{};
 
@@ -2246,10 +2010,8 @@ void ABPGM_Archon_Prototype_C::GetCurrentSpawnedBehemoths(TArray<class AArchonBe
 
 void ABPGM_Archon_Prototype_C::GetMusicSystem(TScriptInterface<class IBPI_MusicSystem_C>* MusicSystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetMusicSystem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMusicSystem", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetMusicSystem Parms{};
 
@@ -2267,10 +2029,8 @@ void ABPGM_Archon_Prototype_C::GetMusicSystem(TScriptInterface<class IBPI_MusicS
 
 void ABPGM_Archon_Prototype_C::IsDangerMaxed(bool* DangerMaxed) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "IsDangerMaxed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsDangerMaxed", FnName));
 
 	Params::BPGM_Archon_Prototype_C_IsDangerMaxed Parms{};
 
@@ -2288,10 +2048,8 @@ void ABPGM_Archon_Prototype_C::IsDangerMaxed(bool* DangerMaxed) const
 
 void ABPGM_Archon_Prototype_C::IsExpeditionEnabled(bool* ExpeditionEnabled) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "IsExpeditionEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsExpeditionEnabled", FnName));
 
 	Params::BPGM_Archon_Prototype_C_IsExpeditionEnabled Parms{};
 
@@ -2309,10 +2067,8 @@ void ABPGM_Archon_Prototype_C::IsExpeditionEnabled(bool* ExpeditionEnabled) cons
 
 void ABPGM_Archon_Prototype_C::UseNewHealthTuning(bool* UseNew) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "UseNewHealthTuning");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UseNewHealthTuning", FnName));
 
 	Params::BPGM_Archon_Prototype_C_UseNewHealthTuning Parms{};
 
@@ -2330,10 +2086,8 @@ void ABPGM_Archon_Prototype_C::UseNewHealthTuning(bool* UseNew) const
 
 void ABPGM_Archon_Prototype_C::GetTotalDangerAccrued(float* TotalDangerAccrued_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetTotalDangerAccrued");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTotalDangerAccrued", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetTotalDangerAccrued Parms{};
 
@@ -2351,10 +2105,8 @@ void ABPGM_Archon_Prototype_C::GetTotalDangerAccrued(float* TotalDangerAccrued_0
 
 void ABPGM_Archon_Prototype_C::GetGameModeType(Egame_mode_type* GameModeType_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BPGM_Archon_Prototype_C", "GetGameModeType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetGameModeType", FnName));
 
 	Params::BPGM_Archon_Prototype_C_GetGameModeType Parms{};
 

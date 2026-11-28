@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function burster_skyfish_ai_bpc.burster_skyfish_ai_bpc_C.ExecuteUbergraph_burster_skyfish_ai_bpc
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Uburster_skyfish_ai_bpc_C::ExecuteUbergraph_burster_skyfish_ai_bpc(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "ExecuteUbergraph_burster_skyfish_ai_bpc");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "burster_skyfish_ai_bpc_C", "ExecuteUbergraph_burster_skyfish_ai_bpc", FuncInfo);
 
 	Params::burster_skyfish_ai_bpc_C_ExecuteUbergraph_burster_skyfish_ai_bpc Parms{};
 
@@ -39,14 +37,12 @@ void Uburster_skyfish_ai_bpc_C::ExecuteUbergraph_burster_skyfish_ai_bpc(int32 En
 // Function burster_skyfish_ai_bpc.burster_skyfish_ai_bpc_C.SetNewDestinations
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// const TArray<struct FVector2D>&         Destinations                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// const TArray<struct FVector2D>&         Destinations                                           (ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 
 void Uburster_skyfish_ai_bpc_C::SetNewDestinations(const TArray<struct FVector2D>& Destinations)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "SetNewDestinations");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNewDestinations", FnName));
 
 	Params::burster_skyfish_ai_bpc_C_SetNewDestinations Parms{};
 
@@ -61,10 +57,8 @@ void Uburster_skyfish_ai_bpc_C::SetNewDestinations(const TArray<struct FVector2D
 
 void Uburster_skyfish_ai_bpc_C::BP_AllComponentsLoaded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "BP_AllComponentsLoaded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_AllComponentsLoaded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -75,10 +69,8 @@ void Uburster_skyfish_ai_bpc_C::BP_AllComponentsLoaded()
 
 void Uburster_skyfish_ai_bpc_C::AILoaded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "AILoaded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AILoaded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -89,10 +81,8 @@ void Uburster_skyfish_ai_bpc_C::AILoaded()
 
 void Uburster_skyfish_ai_bpc_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -105,10 +95,8 @@ void Uburster_skyfish_ai_bpc_C::ReceiveBeginPlay()
 
 void Uburster_skyfish_ai_bpc_C::SetNewDestination(const struct FVector2D& InNewDestination)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "SetNewDestination");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNewDestination", FnName));
 
 	Params::burster_skyfish_ai_bpc_C_SetNewDestination Parms{};
 
@@ -125,10 +113,8 @@ void Uburster_skyfish_ai_bpc_C::SetNewDestination(const struct FVector2D& InNewD
 
 void Uburster_skyfish_ai_bpc_C::StartMovement(const struct FVector2D& InNewDestination)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "StartMovement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartMovement", FnName));
 
 	Params::burster_skyfish_ai_bpc_C_StartMovement Parms{};
 
@@ -145,10 +131,8 @@ void Uburster_skyfish_ai_bpc_C::StartMovement(const struct FVector2D& InNewDesti
 
 void Uburster_skyfish_ai_bpc_C::HandleMovementUpdate(float InAlpha)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "HandleMovementUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleMovementUpdate", FnName));
 
 	Params::burster_skyfish_ai_bpc_C_HandleMovementUpdate Parms{};
 
@@ -165,37 +149,14 @@ void Uburster_skyfish_ai_bpc_C::HandleMovementUpdate(float InAlpha)
 
 void Uburster_skyfish_ai_bpc_C::HandleMovementFinished(bool InEndedAbruptly)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "HandleMovementFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleMovementFinished", FnName));
 
 	Params::burster_skyfish_ai_bpc_C_HandleMovementFinished Parms{};
 
 	Parms.InEndedAbruptly = InEndedAbruptly;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function burster_skyfish_ai_bpc.burster_skyfish_ai_bpc_C.GetSourceName
-// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class FString*                          OutText                                                (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
-
-void Uburster_skyfish_ai_bpc_C::GetSourceName(class FString* OutText)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "GetSourceName");
-
-	Params::burster_skyfish_ai_bpc_C_GetSourceName Parms{};
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	if (OutText != nullptr)
-		*OutText = std::move(Parms.OutText);
 }
 
 
@@ -206,10 +167,8 @@ void Uburster_skyfish_ai_bpc_C::GetSourceName(class FString* OutText)
 
 void Uburster_skyfish_ai_bpc_C::GetCurrentVelocity(struct FVector2D* OutCurrentVelocity)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("burster_skyfish_ai_bpc_C", "GetCurrentVelocity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentVelocity", FnName));
 
 	Params::burster_skyfish_ai_bpc_C_GetCurrentVelocity Parms{};
 
@@ -217,6 +176,25 @@ void Uburster_skyfish_ai_bpc_C::GetCurrentVelocity(struct FVector2D* OutCurrentV
 
 	if (OutCurrentVelocity != nullptr)
 		*OutCurrentVelocity = std::move(Parms.OutCurrentVelocity);
+}
+
+
+// Function burster_skyfish_ai_bpc.burster_skyfish_ai_bpc_C.GetSourceName
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class FString*                          OutText                                                (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
+
+void Uburster_skyfish_ai_bpc_C::GetSourceName(class FString* OutText)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSourceName", FnName));
+
+	Params::burster_skyfish_ai_bpc_C_GetSourceName Parms{};
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	if (OutText != nullptr)
+		*OutText = std::move(Parms.OutText);
 }
 
 

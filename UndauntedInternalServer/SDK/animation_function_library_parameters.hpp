@@ -36,7 +36,7 @@ struct animation_function_library_C_AddMontageOverrides final
 {
 public:
 	class AArchonCharacter*                       ArchonCharacter;                                   // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<class UAnimMontage*, class UAnimMontage*> MontageOverrides;                                 // 0x0008(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm)
+	TMap<class UAnimMontage*, class UAnimMontage*> MontageOverrides;                                 // 0x0008(0x0050)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor)
 	class UObject*                                OverrideSource;                                    // 0x0058(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UObject*                                __WorldContext;                                    // 0x0060(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FGuid                                  OverrideID;                                        // 0x0068(0x0010)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

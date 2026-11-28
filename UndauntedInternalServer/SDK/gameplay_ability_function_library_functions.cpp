@@ -26,10 +26,8 @@ SDK_NAMESPACE_START
 
 void Ugameplay_ability_function_library_C::GetCharacterOwner(class UGameplayAbility* Ability, class UObject* __WorldContext, bool* Succeeded, class AArchonCharacter** Character_Owner)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_ability_function_library_C", "GetCharacterOwner");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_ability_function_library_C", "GetCharacterOwner", FuncInfo);
 
 	Params::gameplay_ability_function_library_C_GetCharacterOwner Parms{};
 
@@ -56,10 +54,8 @@ void Ugameplay_ability_function_library_C::GetCharacterOwner(class UGameplayAbil
 
 void Ugameplay_ability_function_library_C::GetCurrentWeaponPowerData(class AActor* WeaponOwner, class UObject* __WorldContext, struct FWeaponPowerTableData* Row, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_ability_function_library_C", "GetCurrentWeaponPowerData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_ability_function_library_C", "GetCurrentWeaponPowerData", FuncInfo);
 
 	Params::gameplay_ability_function_library_C_GetCurrentWeaponPowerData Parms{};
 
@@ -87,10 +83,8 @@ void Ugameplay_ability_function_library_C::GetCurrentWeaponPowerData(class AActo
 
 void Ugameplay_ability_function_library_C::ApplySpecWithMagnitude(class AActor* Target, class UClass* GameplayEffectClass, float Magnitude, class UObject* __WorldContext, struct FActiveGameplayEffectHandle* SpecHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_ability_function_library_C", "ApplySpecWithMagnitude");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_ability_function_library_C", "ApplySpecWithMagnitude", FuncInfo);
 
 	Params::gameplay_ability_function_library_C_ApplySpecWithMagnitude Parms{};
 
@@ -118,10 +112,8 @@ void Ugameplay_ability_function_library_C::ApplySpecWithMagnitude(class AActor* 
 
 void Ugameplay_ability_function_library_C::ApplySpecWithDurationAndMagnitude(class AActor* Target, class UClass* GameplayEffectClass, float Duration, float Magnitude, class UObject* __WorldContext, struct FActiveGameplayEffectHandle* SpecHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_ability_function_library_C", "ApplySpecWithDurationAndMagnitude");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_ability_function_library_C", "ApplySpecWithDurationAndMagnitude", FuncInfo);
 
 	Params::gameplay_ability_function_library_C_ApplySpecWithDurationAndMagnitude Parms{};
 
@@ -148,10 +140,8 @@ void Ugameplay_ability_function_library_C::ApplySpecWithDurationAndMagnitude(cla
 
 void Ugameplay_ability_function_library_C::ApplySpec(class AActor* Target, class UClass* GameplayEffectClass, class UObject* __WorldContext, struct FActiveGameplayEffectHandle* SpecHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_ability_function_library_C", "ApplySpec");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_ability_function_library_C", "ApplySpec", FuncInfo);
 
 	Params::gameplay_ability_function_library_C_ApplySpec Parms{};
 
@@ -173,14 +163,12 @@ void Ugameplay_ability_function_library_C::ApplySpec(class AActor* Target, class
 // float                                   Duration                                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   Magnitude                                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TMap<class AActor*, struct FActiveGameplayEffectHandle>*PlayersAndSpecs                                        (Parm, OutParm)
+// TMap<class AActor*, struct FActiveGameplayEffectHandle>*PlayersAndSpecs                                        (Parm, OutParm, ZeroConstructor)
 
 void Ugameplay_ability_function_library_C::ApplySpecWithDurationAndMagnitudeAllPlayers(class UClass* GameplayEffectClass, float Duration, float Magnitude, class UObject* __WorldContext, TMap<class AActor*, struct FActiveGameplayEffectHandle>* PlayersAndSpecs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_ability_function_library_C", "ApplySpecWithDurationAndMagnitudeAllPlayers");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_ability_function_library_C", "ApplySpecWithDurationAndMagnitudeAllPlayers", FuncInfo);
 
 	Params::gameplay_ability_function_library_C_ApplySpecWithDurationAndMagnitudeAllPlayers Parms{};
 
@@ -207,10 +195,8 @@ void Ugameplay_ability_function_library_C::ApplySpecWithDurationAndMagnitudeAllP
 
 void Ugameplay_ability_function_library_C::ApplySpecWithDuration(class AActor* Target, class UClass* GameplayEffectClass, float Duration, class UObject* __WorldContext, struct FActiveGameplayEffectHandle* SpecHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_ability_function_library_C", "ApplySpecWithDuration");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_ability_function_library_C", "ApplySpecWithDuration", FuncInfo);
 
 	Params::gameplay_ability_function_library_C_ApplySpecWithDuration Parms{};
 
@@ -227,17 +213,15 @@ void Ugameplay_ability_function_library_C::ApplySpecWithDuration(class AActor* T
 
 
 // Function gameplay_ability_function_library.gameplay_ability_function_library_C.GetPlayerChars
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class AArchonCharacter*>*        PlayerCharacters                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class AArchonCharacter*>*        PlayerCharacters                                       (Parm, OutParm, ZeroConstructor)
 
 void Ugameplay_ability_function_library_C::GetPlayerChars(class UObject* __WorldContext, TArray<class AArchonCharacter*>* PlayerCharacters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("gameplay_ability_function_library_C", "GetPlayerChars");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "gameplay_ability_function_library_C", "GetPlayerChars", FuncInfo);
 
 	Params::gameplay_ability_function_library_C_GetPlayerChars Parms{};
 

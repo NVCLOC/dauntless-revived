@@ -10,18 +10,18 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass behemoth_hud_info_bpw.behemoth_hud_info_bpw_C
-// 0x0008 (0x03C0 - 0x03B8)
+// 0x0008 (0x03B8 - 0x03B0)
 class Ubehemoth_hud_info_bpw_C final : public UHUDBehemothStateWidget
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03B8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_behemoth_hud_info_bpw(int32 EntryPoint);

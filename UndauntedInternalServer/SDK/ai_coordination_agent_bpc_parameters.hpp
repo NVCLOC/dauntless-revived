@@ -73,14 +73,14 @@ DUMPER7_ASSERTS_ai_coordination_agent_bpc_C_Initialize;
 struct ai_coordination_agent_bpc_C_GetAllies final
 {
 public:
-	TArray<class AActor*>                         Allies;                                            // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
-	TArray<class AActor*>                         LocalAllies;                                       // 0x0010(0x0010)(Edit, BlueprintVisible, DisableEditOnTemplate, HasGetValueTypeHash)
+	TArray<class AActor*>                         Allies;                                            // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
+	TArray<class AActor*>                         LocalAllies;                                       // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnTemplate)
 	int32                                         Temp_int_Array_Index_Variable;                     // 0x0020(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         Temp_int_Loop_Counter_Variable;                    // 0x0024(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         CallFunc_Add_IntInt_ReturnValue;                   // 0x0028(0x0004)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2C[0x4];                                       // 0x002C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
 	class Uai_coordination_manager_bpc_C*         CallFunc_GetAICoordinationManager_AICoordinationManager; // 0x0030(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class Uai_coordination_agent_bpc_C*>   CallFunc_GetGroupMembers_Agents;                   // 0x0038(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class Uai_coordination_agent_bpc_C*>   CallFunc_GetGroupMembers_Agents;                   // 0x0038(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	bool                                          CallFunc_IsValid_Guid_ReturnValue;                 // 0x0048(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_49[0x7];                                       // 0x0049(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class Uai_coordination_agent_bpc_C*           CallFunc_Array_Get_Item;                           // 0x0050(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -149,7 +149,7 @@ DUMPER7_ASSERTS_ai_coordination_agent_bpc_C_AddDeferredMessage;
 struct ai_coordination_agent_bpc_C_GetMessages final
 {
 public:
-	TArray<struct Fcoordination_message>          Messages;                                          // 0x0000(0x0010)(Parm, OutParm, HasGetValueTypeHash)
+	TArray<struct Fcoordination_message>          Messages;                                          // 0x0000(0x0010)(Parm, OutParm, ZeroConstructor)
 };
 DUMPER7_ASSERTS_ai_coordination_agent_bpc_C_GetMessages;
 
@@ -226,7 +226,7 @@ struct ai_coordination_agent_bpc_C_AddAgentToMainGroup final
 public:
 	class Uai_coordination_agent_bpc_C*           Agent;                                             // 0x0000(0x0008)(BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	struct FGuid                                  GroupId;                                           // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<class UClass*>                         K2Node_MakeArray_Array;                            // 0x0018(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<class UClass*>                         K2Node_MakeArray_Array;                            // 0x0018(0x0010)(ZeroConstructor, ReferenceParm)
 	class Uai_coordination_manager_bpc_C*         CallFunc_GetAICoordinationManager_AICoordinationManager; // 0x0028(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          CallFunc_IsValid_Guid_ReturnValue;                 // 0x0030(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_31[0x3];                                       // 0x0031(0x0003)(Fixing Size After Last Property [ Dumper-7 ])

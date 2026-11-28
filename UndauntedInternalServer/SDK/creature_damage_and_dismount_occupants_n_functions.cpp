@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 bool Ucreature_damage_and_dismount_occupants_n_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_damage_and_dismount_occupants_n_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::creature_damage_and_dismount_occupants_n_C_Received_Notify Parms{};
 
@@ -48,10 +46,8 @@ bool Ucreature_damage_and_dismount_occupants_n_C::Received_Notify(class USkeleta
 
 class FString Ucreature_damage_and_dismount_occupants_n_C::GetNotifyName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("creature_damage_and_dismount_occupants_n_C", "GetNotifyName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNotifyName", FnName));
 
 	Params::creature_damage_and_dismount_occupants_n_C_GetNotifyName Parms{};
 

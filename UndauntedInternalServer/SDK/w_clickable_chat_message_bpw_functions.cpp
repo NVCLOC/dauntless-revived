@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_clickable_chat_message_bpw_C::ExecuteUbergraph_w_clickable_chat_message_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_clickable_chat_message_bpw_C", "ExecuteUbergraph_w_clickable_chat_message_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_clickable_chat_message_bpw_C", "ExecuteUbergraph_w_clickable_chat_message_bpw", FuncInfo);
 
 	Params::w_clickable_chat_message_bpw_C_ExecuteUbergraph_w_clickable_chat_message_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_clickable_chat_message_bpw_C::ExecuteUbergraph_w_clickable_chat_message_
 
 void Uw_clickable_chat_message_bpw_C::BndEvt__MessageButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_clickable_chat_message_bpw_C", "BndEvt__MessageButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__MessageButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -58,10 +54,8 @@ void Uw_clickable_chat_message_bpw_C::BndEvt__MessageButton_K2Node_ComponentBoun
 
 void Uw_clickable_chat_message_bpw_C::SetupClickableMessage(struct FBPChatClientMessage& InMessage, class UChat_MenuRoot_bpw_C* ChatSystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_clickable_chat_message_bpw_C", "SetupClickableMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupClickableMessage", FnName));
 
 	Params::w_clickable_chat_message_bpw_C_SetupClickableMessage Parms{};
 
@@ -81,10 +75,8 @@ void Uw_clickable_chat_message_bpw_C::SetupClickableMessage(struct FBPChatClient
 
 void Uw_clickable_chat_message_bpw_C::ShowClickableMessage(float Duration)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_clickable_chat_message_bpw_C", "ShowClickableMessage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowClickableMessage", FnName));
 
 	Params::w_clickable_chat_message_bpw_C_ShowClickableMessage Parms{};
 
@@ -103,10 +95,8 @@ void Uw_clickable_chat_message_bpw_C::ShowClickableMessage(float Duration)
 
 struct FEventReply Uw_clickable_chat_message_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_clickable_chat_message_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_clickable_chat_message_bpw_C_OnFocusReceived Parms{};
 
@@ -127,10 +117,8 @@ struct FEventReply Uw_clickable_chat_message_bpw_C::OnFocusReceived(const struct
 
 void Uw_clickable_chat_message_bpw_C::OnGetDesiredNavigationWidget(EUINavigation InNavDirection, class UWidget** OutDesiredWidget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_clickable_chat_message_bpw_C", "OnGetDesiredNavigationWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGetDesiredNavigationWidget", FnName));
 
 	Params::w_clickable_chat_message_bpw_C_OnGetDesiredNavigationWidget Parms{};
 

@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Uattribute_function_library_C::GetAttributeName(const struct FGameplayAttribute& Attribute, class UObject* __WorldContext, class FString* AttributeName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("attribute_function_library_C", "GetAttributeName");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "attribute_function_library_C", "GetAttributeName", FuncInfo);
 
 	Params::attribute_function_library_C_GetAttributeName Parms{};
 
@@ -43,19 +41,17 @@ void Uattribute_function_library_C::GetAttributeName(const struct FGameplayAttri
 
 
 // Function attribute_function_library.attribute_function_library_C.GetWeaponPowerAttributes
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // bool                                    IncludeGlobalPower                                     (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // bool                                    IncludeGlobalElementalPower                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FGameplayAttribute>*      WeaponPowerAttributes                                  (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FGameplayAttribute>*      WeaponPowerAttributes                                  (Parm, OutParm, ZeroConstructor)
 
 void Uattribute_function_library_C::GetWeaponPowerAttributes(bool IncludeGlobalPower, bool IncludeGlobalElementalPower, class UObject* __WorldContext, TArray<struct FGameplayAttribute>* WeaponPowerAttributes)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("attribute_function_library_C", "GetWeaponPowerAttributes");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "attribute_function_library_C", "GetWeaponPowerAttributes", FuncInfo);
 
 	Params::attribute_function_library_C_GetWeaponPowerAttributes Parms{};
 
@@ -79,10 +75,8 @@ void Uattribute_function_library_C::GetWeaponPowerAttributes(bool IncludeGlobalP
 
 void Uattribute_function_library_C::GetPowerAttributeForElement(EArchonElementType ElementType, class UObject* __WorldContext, struct FGameplayAttribute* PowerAttribute)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("attribute_function_library_C", "GetPowerAttributeForElement");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "attribute_function_library_C", "GetPowerAttributeForElement", FuncInfo);
 
 	Params::attribute_function_library_C_GetPowerAttributeForElement Parms{};
 
@@ -97,20 +91,18 @@ void Uattribute_function_library_C::GetPowerAttributeForElement(EArchonElementTy
 
 
 // Function attribute_function_library.attribute_function_library_C.GetPostMultiplicationModifiers
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // bool                                    SelfIfTrue_TargetIfFalse                               (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 // class AActor*                           SourceActor                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class AActor*                           TargetActor                                            (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<float>*                          PostMultiplicationModifiers                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<float>*                          PostMultiplicationModifiers                            (Parm, OutParm, ZeroConstructor)
 
 void Uattribute_function_library_C::GetPostMultiplicationModifiers(bool SelfIfTrue_TargetIfFalse, class AActor* SourceActor, class AActor* TargetActor, class UObject* __WorldContext, TArray<float>* PostMultiplicationModifiers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("attribute_function_library_C", "GetPostMultiplicationModifiers");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "attribute_function_library_C", "GetPostMultiplicationModifiers", FuncInfo);
 
 	Params::attribute_function_library_C_GetPostMultiplicationModifiers Parms{};
 

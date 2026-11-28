@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Acamera_actor_C::ExecuteUbergraph_camera_actor(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "ExecuteUbergraph_camera_actor");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "camera_actor_C", "ExecuteUbergraph_camera_actor", FuncInfo);
 
 	Params::camera_actor_C_ExecuteUbergraph_camera_actor Parms{};
 
@@ -41,10 +39,8 @@ void Acamera_actor_C::ExecuteUbergraph_camera_actor(int32 EntryPoint)
 
 void Acamera_actor_C::ReceiveBeginPlay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "ReceiveBeginPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Acamera_actor_C::ReceiveBeginPlay()
 
 void Acamera_actor_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "ReceiveEndPlay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveEndPlay", FnName));
 
 	Params::camera_actor_C_ReceiveEndPlay Parms{};
 
@@ -77,10 +71,8 @@ void Acamera_actor_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 void Acamera_actor_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::camera_actor_C_ReceiveTick Parms{};
 
@@ -97,10 +89,8 @@ void Acamera_actor_C::ReceiveTick(float DeltaSeconds)
 
 void Acamera_actor_C::SetLocalWeatherType(Eweather_type_enum NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "SetLocalWeatherType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLocalWeatherType", FnName));
 
 	Params::camera_actor_C_SetLocalWeatherType Parms{};
 
@@ -115,52 +105,8 @@ void Acamera_actor_C::SetLocalWeatherType(Eweather_type_enum NewParam)
 
 void Acamera_actor_C::Disable_Bangs()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "Disable_Bangs");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function camera_actor.camera_actor_C.ReinitPhysics_tempered_blend
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void Acamera_actor_C::ReinitPhysics_tempered_blend()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "ReinitPhysics_tempered_blend");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function camera_actor.camera_actor_C.DisableDynamics_blend
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void Acamera_actor_C::DisableDynamics_blend()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "DisableDynamics_blend");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function camera_actor.camera_actor_C.ReInitPhysics
-// (Public, BlueprintCallable, BlueprintEvent)
-
-void Acamera_actor_C::ReInitPhysics()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "ReInitPhysics");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Disable_Bangs", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -171,24 +117,20 @@ void Acamera_actor_C::ReInitPhysics()
 
 void Acamera_actor_C::DisableDynamics()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "DisableDynamics");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableDynamics", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function camera_actor.camera_actor_C.OnCinematicStart
+// Function camera_actor.camera_actor_C.DisableDynamics_blend
 // (Public, BlueprintCallable, BlueprintEvent)
 
-void Acamera_actor_C::OnCinematicStart()
+void Acamera_actor_C::DisableDynamics_blend()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "OnCinematicStart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableDynamics_blend", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -199,10 +141,32 @@ void Acamera_actor_C::OnCinematicStart()
 
 void Acamera_actor_C::OnCinematicEnd()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCinematicEnd", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "OnCinematicEnd");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function camera_actor.camera_actor_C.OnCinematicStart
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void Acamera_actor_C::OnCinematicStart()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCinematicStart", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function camera_actor.camera_actor_C.ReInitPhysics
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void Acamera_actor_C::ReInitPhysics()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReInitPhysics", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -213,10 +177,20 @@ void Acamera_actor_C::OnCinematicEnd()
 
 void Acamera_actor_C::ReInitPhysics_blend()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReInitPhysics_blend", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "ReInitPhysics_blend");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function camera_actor.camera_actor_C.ReinitPhysics_tempered_blend
+// (Public, BlueprintCallable, BlueprintEvent)
+
+void Acamera_actor_C::ReinitPhysics_tempered_blend()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReinitPhysics_tempered_blend", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -227,10 +201,8 @@ void Acamera_actor_C::ReInitPhysics_blend()
 
 void Acamera_actor_C::UserConstructionScript()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("camera_actor_C", "UserConstructionScript");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

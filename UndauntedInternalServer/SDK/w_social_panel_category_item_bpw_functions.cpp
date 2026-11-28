@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_social_panel_category_item_bpw_C::ExecuteUbergraph_w_social_panel_category_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_social_panel_category_item_bpw_C", "ExecuteUbergraph_w_social_panel_category_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_social_panel_category_item_bpw_C", "ExecuteUbergraph_w_social_panel_category_item_bpw", FuncInfo);
 
 	Params::w_social_panel_category_item_bpw_C_ExecuteUbergraph_w_social_panel_category_item_bpw Parms{};
 
@@ -44,10 +42,8 @@ void Uw_social_panel_category_item_bpw_C::ExecuteUbergraph_w_social_panel_catego
 
 void Uw_social_panel_category_item_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_social_panel_category_item_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::w_social_panel_category_item_bpw_C_Tick Parms{};
 
@@ -65,10 +61,8 @@ void Uw_social_panel_category_item_bpw_C::Tick(const struct FGeometry& MyGeometr
 
 void Uw_social_panel_category_item_bpw_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_social_panel_category_item_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_social_panel_category_item_bpw_C_InputSwap Parms{};
 
@@ -83,10 +77,8 @@ void Uw_social_panel_category_item_bpw_C::InputSwap(const bool UsingGamepad)
 
 void Uw_social_panel_category_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_social_panel_category_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -101,10 +93,8 @@ void Uw_social_panel_category_item_bpw_C::Construct()
 
 struct FEventReply Uw_social_panel_category_item_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_social_panel_category_item_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_social_panel_category_item_bpw_C_OnFocusReceived Parms{};
 

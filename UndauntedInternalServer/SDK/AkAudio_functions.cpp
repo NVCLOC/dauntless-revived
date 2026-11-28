@@ -417,183 +417,6 @@ bool UAkCheckBox::IsPressed() const
 }
 
 
-// Function AkAudio.AkComponent.IsPlaying
-// (Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UAkComponent::IsPlaying()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AkComponent", "IsPlaying");
-
-	Params::AkComponent_IsPlaying Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function AkAudio.AkComponent.PostAkEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// class UAkAudioEventBase*                AkEvent                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)>&Callback                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// EAkCallbackType                         CallbackType                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UAkComponent::PostAkEvent(class UAkAudioEventBase* AkEvent, const TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)>& Callback, EAkCallbackType CallbackType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AkComponent", "PostAkEvent");
-
-	Params::AkComponent_PostAkEvent Parms{};
-
-	Parms.AkEvent = AkEvent;
-	Parms.Callback = Callback;
-	Parms.CallbackType = CallbackType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function AkAudio.AkComponent.PostAssociatedAkEvent
-// (Final, Native, Public, HasOutParams, BlueprintCallable)
-// Parameters:
-// const TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)>&Callback                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
-// EAkCallbackType                         CallbackType                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-bool UAkComponent::PostAssociatedAkEvent(const TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)>& Callback, EAkCallbackType CallbackType)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AkComponent", "PostAssociatedAkEvent");
-
-	Params::AkComponent_PostAssociatedAkEvent Parms{};
-
-	Parms.Callback = Callback;
-	Parms.CallbackType = CallbackType;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function AkAudio.AkComponent.SetUseReverbVolumes
-// (Final, Native, Public, BlueprintCallable)
-// Parameters:
-// bool                                    inUseReverbVolumes                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UAkComponent::SetUseReverbVolumes(bool inUseReverbVolumes)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AkComponent", "SetUseReverbVolumes");
-
-	Params::AkComponent_SetUseReverbVolumes Parms{};
-
-	Parms.inUseReverbVolumes = inUseReverbVolumes;
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-}
-
-
-// Function AkAudio.AkComponent.GetAttenuationRadius
-// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
-// Parameters:
-// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-float UAkComponent::GetAttenuationRadius() const
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AkComponent", "GetAttenuationRadius");
-
-	Params::AkComponent_GetAttenuationRadius Parms{};
-
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
-
-	UObject::ProcessEvent(Func, &Parms);
-
-	Func->FunctionFlags = Flgs;
-
-	return Parms.ReturnValue;
-}
-
-
-// Function AkAudio.AkEventDetailsBase.OnEndBlueprint
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          ContextObject                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UAkEventDetailsBase::OnEndBlueprint(class UObject* ContextObject)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AkEventDetailsBase", "OnEndBlueprint");
-
-	Params::AkEventDetailsBase_OnEndBlueprint Parms{};
-
-	Parms.ContextObject = ContextObject;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function AkAudio.AkEventDetailsBase.OnStartBlueprint
-// (Event, Public, BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          ContextObject                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-
-void UAkEventDetailsBase::OnStartBlueprint(class UObject* ContextObject)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("AkEventDetailsBase", "OnStartBlueprint");
-
-	Params::AkEventDetailsBase_OnStartBlueprint Parms{};
-
-	Parms.ContextObject = ContextObject;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
 // Function AkAudio.AkGameObjectInterface.GetRTPCValue
 // (Native, Public, BlueprintCallable)
 // Parameters:
@@ -753,6 +576,306 @@ void IAkGameObjectInterface::Stop()
 	AsUObject()->ProcessEvent(Func, nullptr);
 
 	Func->FunctionFlags = Flgs;
+}
+
+
+// Function AkAudio.AkComponent.IsPlaying
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UAkComponent::IsPlaying()
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("AkComponent", "IsPlaying");
+
+	Params::AkComponent_IsPlaying Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function AkAudio.AkComponent.PostAkEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// class UAkAudioEventBase*                AkEvent                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)>&Callback                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// EAkCallbackType                         CallbackType                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UAkComponent::PostAkEvent(class UAkAudioEventBase* AkEvent, const TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)>& Callback, EAkCallbackType CallbackType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("AkComponent", "PostAkEvent");
+
+	Params::AkComponent_PostAkEvent Parms{};
+
+	Parms.AkEvent = AkEvent;
+	Parms.Callback = Callback;
+	Parms.CallbackType = CallbackType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function AkAudio.AkComponent.PostAssociatedAkEvent
+// (Final, Native, Public, HasOutParams, BlueprintCallable)
+// Parameters:
+// const TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)>&Callback                                               (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
+// EAkCallbackType                         CallbackType                                           (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// bool                                    ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+bool UAkComponent::PostAssociatedAkEvent(const TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)>& Callback, EAkCallbackType CallbackType)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("AkComponent", "PostAssociatedAkEvent");
+
+	Params::AkComponent_PostAssociatedAkEvent Parms{};
+
+	Parms.Callback = Callback;
+	Parms.CallbackType = CallbackType;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function AkAudio.AkComponent.SetUseReverbVolumes
+// (Final, Native, Public, BlueprintCallable)
+// Parameters:
+// bool                                    inUseReverbVolumes                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UAkComponent::SetUseReverbVolumes(bool inUseReverbVolumes)
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("AkComponent", "SetUseReverbVolumes");
+
+	Params::AkComponent_SetUseReverbVolumes Parms{};
+
+	Parms.inUseReverbVolumes = inUseReverbVolumes;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function AkAudio.AkComponent.GetAttenuationRadius
+// (Final, Native, Public, BlueprintCallable, BlueprintPure, Const)
+// Parameters:
+// float                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+float UAkComponent::GetAttenuationRadius() const
+{
+	static class UFunction* Func = nullptr;
+
+	if (Func == nullptr)
+		Func = Class->GetFunction("AkComponent", "GetAttenuationRadius");
+
+	Params::AkComponent_GetAttenuationRadius Parms{};
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function AkAudio.AkGameObjectInterface.GetRTPCValue
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// const class FString&                    RTPC                                                   (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// struct FAkRTPCValue                     ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, NativeAccessSpecifierPublic)
+
+struct FAkRTPCValue UAkComponent::GetRTPCValue(const class FString& RTPC)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRTPCValue", FnName));
+
+	Params::AkGameObjectInterface_GetRTPCValue Parms{};
+
+	Parms.RTPC = std::move(RTPC);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function AkAudio.AkGameObjectInterface.PostTrigger
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// const class FString&                    Trigger                                                (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UAkComponent::PostTrigger(const class FString& Trigger)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostTrigger", FnName));
+
+	Params::AkGameObjectInterface_PostTrigger Parms{};
+
+	Parms.Trigger = std::move(Trigger);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function AkAudio.AkGameObjectInterface.SetRTPCValue
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// const class FString&                    RTPC                                                   (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// float                                   Value                                                  (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   InterpolationTimeMs                                    (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UAkComponent::SetRTPCValue(const class FString& RTPC, float Value, int32 InterpolationTimeMs)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRTPCValue", FnName));
+
+	Params::AkGameObjectInterface_SetRTPCValue Parms{};
+
+	Parms.RTPC = std::move(RTPC);
+	Parms.Value = Value;
+	Parms.InterpolationTimeMs = InterpolationTimeMs;
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function AkAudio.AkGameObjectInterface.SetSwitch
+// (Native, Public, BlueprintCallable)
+// Parameters:
+// const class FString&                    SwitchGroup                                            (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const class FString&                    SwitchState                                            (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// int32                                   ReturnValue                                            (Parm, OutParm, ZeroConstructor, ReturnParm, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+int32 UAkComponent::SetSwitch(const class FString& SwitchGroup, const class FString& SwitchState)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSwitch", FnName));
+
+	Params::AkGameObjectInterface_SetSwitch Parms{};
+
+	Parms.SwitchGroup = std::move(SwitchGroup);
+	Parms.SwitchState = std::move(SwitchState);
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, &Parms);
+
+	Func->FunctionFlags = Flgs;
+
+	return Parms.ReturnValue;
+}
+
+
+// Function AkAudio.AkGameObjectInterface.Stop
+// (Native, Public, BlueprintCallable)
+
+void UAkComponent::Stop()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stop", FnName));
+
+	auto Flgs = Func->FunctionFlags;
+	Func->FunctionFlags |= 0x400;
+
+	UObject::ProcessEvent(Func, nullptr);
+
+	Func->FunctionFlags = Flgs;
+}
+
+
+// Function AkAudio.AkEventDetailsBase.OnEndBlueprint
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          ContextObject                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UAkEventDetailsBase::OnEndBlueprint(class UObject* ContextObject)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEndBlueprint", FnName));
+
+	Params::AkEventDetailsBase_OnEndBlueprint Parms{};
+
+	Parms.ContextObject = ContextObject;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function AkAudio.AkEventDetailsBase.OnStartBlueprint
+// (Event, Public, BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          ContextObject                                          (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+
+void UAkEventDetailsBase::OnStartBlueprint(class UObject* ContextObject)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStartBlueprint", FnName));
+
+	Params::AkEventDetailsBase_OnStartBlueprint Parms{};
+
+	Parms.ContextObject = ContextObject;
+
+	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -949,7 +1072,7 @@ void UAkGameplayStatics::LoadBankAsync(class UAkAudioBank* Bank, const TDelegate
 // Function AkAudio.AkGameplayStatics.LoadBanksAsync
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// const TArray<class UAkAudioBank*>&      Banks                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<class UAkAudioBank*>&      Banks                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const TDelegate<void(EAkResult Result)>&BanksLoadedCallback                                    (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
 
 void UAkGameplayStatics::LoadBanksAsync(const TArray<class UAkAudioBank*>& Banks, const TDelegate<void(EAkResult Result)>& BanksLoadedCallback)
@@ -976,7 +1099,7 @@ void UAkGameplayStatics::LoadBanksAsync(const TArray<class UAkAudioBank*>& Banks
 // Function AkAudio.AkGameplayStatics.LoadBankSetAsync
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// const TSet<class UAkAudioBank*>&        Banks                                                  (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+// const TSet<class UAkAudioBank*>&        Banks                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const TDelegate<void(EAkResult Result)>&BanksLoadedCallback                                    (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
 
 void UAkGameplayStatics::LoadBankSetAsync(const TSet<class UAkAudioBank*>& Banks, const TDelegate<void(EAkResult Result)>& BanksLoadedCallback)
@@ -1004,7 +1127,7 @@ void UAkGameplayStatics::LoadBankSetAsync(const TSet<class UAkAudioBank*>& Banks
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TSet<class UAkAudioBank*>&        Banks                                                  (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+// const TSet<class UAkAudioBank*>&        Banks                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const TDelegate<void(EAkResult Result)>&BanksLoadedCallback                                    (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
 // const struct FLatentActionInfo&         LatentInfo                                             (Parm, NoDestructor, NativeAccessSpecifierPublic)
 
@@ -1035,7 +1158,7 @@ void UAkGameplayStatics::LoadBankSetLatent(class UObject* WorldContextObject, co
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // class UObject*                          WorldContextObject                                     (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const TArray<class UAkAudioBank*>&      Banks                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<class UAkAudioBank*>&      Banks                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const TDelegate<void(EAkResult Result)>&BanksLoadedCallback                                    (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
 // const struct FLatentActionInfo&         LatentInfo                                             (Parm, NoDestructor, NativeAccessSpecifierPublic)
 
@@ -1368,9 +1491,9 @@ void UAkGameplayStatics::StartAllAmbientSounds(class UObject* WorldContextObject
 // Function AkAudio.AkGameplayStatics.StartOutputCapture
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
-// const class FString&                    Filename                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const class FString&                    FileName                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UAkGameplayStatics::StartOutputCapture(const class FString& Filename)
+void UAkGameplayStatics::StartOutputCapture(const class FString& FileName)
 {
 	static class UFunction* Func = nullptr;
 
@@ -1379,7 +1502,7 @@ void UAkGameplayStatics::StartOutputCapture(const class FString& Filename)
 
 	Params::AkGameplayStatics_StartOutputCapture Parms{};
 
-	Parms.Filename = std::move(Filename);
+	Parms.FileName = std::move(FileName);
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -1393,9 +1516,9 @@ void UAkGameplayStatics::StartOutputCapture(const class FString& Filename)
 // Function AkAudio.AkGameplayStatics.StartProfilerCapture
 // (Final, Native, Static, Public, BlueprintCallable)
 // Parameters:
-// const class FString&                    Filename                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const class FString&                    FileName                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 
-void UAkGameplayStatics::StartProfilerCapture(const class FString& Filename)
+void UAkGameplayStatics::StartProfilerCapture(const class FString& FileName)
 {
 	static class UFunction* Func = nullptr;
 
@@ -1404,7 +1527,7 @@ void UAkGameplayStatics::StartProfilerCapture(const class FString& Filename)
 
 	Params::AkGameplayStatics_StartProfilerCapture Parms{};
 
-	Parms.Filename = std::move(Filename);
+	Parms.FileName = std::move(FileName);
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -1552,7 +1675,7 @@ void UAkGameplayStatics::UnloadBankAsync(class UAkAudioBank* Bank, const TDelega
 // Function AkAudio.AkGameplayStatics.UnloadBanksAsync
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// const TArray<class UAkAudioBank*>&      Banks                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<class UAkAudioBank*>&      Banks                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const TDelegate<void(EAkResult Result)>&BanksUnloadedCallback                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
 
 void UAkGameplayStatics::UnloadBanksAsync(const TArray<class UAkAudioBank*>& Banks, const TDelegate<void(EAkResult Result)>& BanksUnloadedCallback)
@@ -1579,7 +1702,7 @@ void UAkGameplayStatics::UnloadBanksAsync(const TArray<class UAkAudioBank*>& Ban
 // Function AkAudio.AkGameplayStatics.UnloadBankSetAsync
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
-// const TSet<class UAkAudioBank*>&        Banks                                                  (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
+// const TSet<class UAkAudioBank*>&        Banks                                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const TDelegate<void(EAkResult Result)>&BanksUnloadedCallback                                  (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NoDestructor, NativeAccessSpecifierPublic)
 
 void UAkGameplayStatics::UnloadBankSetAsync(const TSet<class UAkAudioBank*>& Banks, const TDelegate<void(EAkResult Result)>& BanksUnloadedCallback)
@@ -2691,7 +2814,7 @@ class FText UAkWaapiJsonManager::Conv_FAKWaapiJsonObjectToText(const struct FAKW
 // Parameters:
 // const struct FAkWaapiFieldNames&        FieldName                                              (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FAKWaapiJsonObject&        Target                                                 (Parm, NativeAccessSpecifierPublic)
-// const TArray<struct FAKWaapiJsonObject> ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FAKWaapiJsonObject> ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, NativeAccessSpecifierPublic)
 
 const TArray<struct FAKWaapiJsonObject> UAkWaapiJsonManager::GetArrayField(const struct FAkWaapiFieldNames& FieldName, const struct FAKWaapiJsonObject& Target)
 {
@@ -2870,7 +2993,7 @@ class FString UAkWaapiJsonManager::GetStringField(const struct FAkWaapiFieldName
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // const struct FAkWaapiFieldNames&        FieldName                                              (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// const TArray<struct FAKWaapiJsonObject>&FieldObjectValues                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<struct FAKWaapiJsonObject>&FieldObjectValues                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FAKWaapiJsonObject&        Target                                                 (Parm, NativeAccessSpecifierPublic)
 // struct FAKWaapiJsonObject               ReturnValue                                            (Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 
@@ -2902,7 +3025,7 @@ struct FAKWaapiJsonObject UAkWaapiJsonManager::SetArrayObjectFields(const struct
 // (Final, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // const struct FAkWaapiFieldNames&        FieldName                                              (ConstParm, Parm, OutParm, ReferenceParm, NativeAccessSpecifierPublic)
-// const TArray<class FString>&            FieldStringValues                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<class FString>&            FieldStringValues                                      (ConstParm, Parm, OutParm, ZeroConstructor, ReferenceParm, NativeAccessSpecifierPublic)
 // const struct FAKWaapiJsonObject&        Target                                                 (Parm, NativeAccessSpecifierPublic)
 // struct FAKWaapiJsonObject               ReturnValue                                            (Parm, OutParm, ReturnParm, NativeAccessSpecifierPublic)
 

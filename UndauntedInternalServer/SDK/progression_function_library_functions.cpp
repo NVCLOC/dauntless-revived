@@ -27,10 +27,8 @@ SDK_NAMESPACE_START
 
 void Uprogression_function_library_C::GetArmourResistanceTableRow(class FName RowName, EUpgradeableItemLevel ItemLevel, class UObject* __WorldContext, struct FArmourResistanceTableData* TableRow, bool* FoundRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetArmourResistanceTableRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetArmourResistanceTableRow", FuncInfo);
 
 	Params::progression_function_library_C_GetArmourResistanceTableRow Parms{};
 
@@ -60,10 +58,8 @@ void Uprogression_function_library_C::GetArmourResistanceTableRow(class FName Ro
 
 void Uprogression_function_library_C::Get_Weapon_Power_Table_Row(class FName RowName, EUpgradeableItemLevel ItemLevel, class UObject* __WorldContext, struct FWeaponPowerTableData* WeaponPowerRow, class UDataTable** PowerTable, bool* FoundRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "Get Weapon Power Table Row");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "Get Weapon Power Table Row", FuncInfo);
 
 	Params::progression_function_library_C_Get_Weapon_Power_Table_Row Parms{};
 
@@ -94,10 +90,8 @@ void Uprogression_function_library_C::Get_Weapon_Power_Table_Row(class FName Row
 
 void Uprogression_function_library_C::GetArmorCatalog(class APlayerController* RequestingPlayer, bool CosmeticCatalog, class UObject* __WorldContext, class UPlayFabCatalogDataTable** ArmorCatalog)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetArmorCatalog");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetArmorCatalog", FuncInfo);
 
 	Params::progression_function_library_C_GetArmorCatalog Parms{};
 
@@ -122,10 +116,8 @@ void Uprogression_function_library_C::GetArmorCatalog(class APlayerController* R
 
 void Uprogression_function_library_C::GetLanternCatalog(class APlayerController* RequestingPlayerController, bool CosmeticCatalog, class UObject* __WorldContext, class UPlayFabCatalogDataTable** LanternCatalog)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetLanternCatalog");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetLanternCatalog", FuncInfo);
 
 	Params::progression_function_library_C_GetLanternCatalog Parms{};
 
@@ -151,10 +143,8 @@ void Uprogression_function_library_C::GetLanternCatalog(class APlayerController*
 
 void Uprogression_function_library_C::LookupCellEffectRow(class FName RowName, class UObject* __WorldContext, struct FCellEffectTableData* CellEffectRow, bool* FoundRow, class UDataTable** DataTableForRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "LookupCellEffectRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "LookupCellEffectRow", FuncInfo);
 
 	Params::progression_function_library_C_LookupCellEffectRow Parms{};
 
@@ -184,10 +174,8 @@ void Uprogression_function_library_C::LookupCellEffectRow(class FName RowName, c
 
 void Uprogression_function_library_C::LookupCellCatalogRow(class FName RowName, class UObject* __WorldContext, struct FCellCatalogTableData* CellCatalogRow, bool* FoundRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "LookupCellCatalogRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "LookupCellCatalogRow", FuncInfo);
 
 	Params::progression_function_library_C_LookupCellCatalogRow Parms{};
 
@@ -213,10 +201,8 @@ void Uprogression_function_library_C::LookupCellCatalogRow(class FName RowName, 
 
 void Uprogression_function_library_C::GetWeaponAbbreviation(EWeaponType WeaponType, class UObject* __WorldContext, class FName* Abbreviation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetWeaponAbbreviation");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetWeaponAbbreviation", FuncInfo);
 
 	Params::progression_function_library_C_GetWeaponAbbreviation Parms{};
 
@@ -234,17 +220,15 @@ void Uprogression_function_library_C::GetWeaponAbbreviation(EWeaponType WeaponTy
 // (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class AArchonPlayerController*          PlayerController                                       (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<struct FQuestRequirement>&       QuestRequirements                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, HasGetValueTypeHash)
+// TArray<struct FQuestRequirement>&       QuestRequirements                                      (BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ZeroConstructor, ReferenceParm)
 // Econdition_requirement_type             RequirementType                                        (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // bool*                                   PassedQuestRequirements                                (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Uprogression_function_library_C::PlayerPassesQuestRequirements(class AArchonPlayerController* PlayerController, TArray<struct FQuestRequirement>& QuestRequirements, Econdition_requirement_type RequirementType, class UObject* __WorldContext, bool* PassedQuestRequirements)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "PlayerPassesQuestRequirements");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "PlayerPassesQuestRequirements", FuncInfo);
 
 	Params::progression_function_library_C_PlayerPassesQuestRequirements Parms{};
 
@@ -271,10 +255,8 @@ void Uprogression_function_library_C::PlayerPassesQuestRequirements(class AArcho
 
 void Uprogression_function_library_C::GetArmourItemMaxResistance(class FName ItemId, class UObject* __WorldContext, float* TotalResistance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetArmourItemMaxResistance");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetArmourItemMaxResistance", FuncInfo);
 
 	Params::progression_function_library_C_GetArmourItemMaxResistance Parms{};
 
@@ -297,10 +279,8 @@ void Uprogression_function_library_C::GetArmourItemMaxResistance(class FName Ite
 
 void Uprogression_function_library_C::GetWeaponGameplayCatalogRowData(const class FString& ItemId, class UObject* __WorldContext, struct FPlayFabCraftedCatalogTableData* CatalogRowData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetWeaponGameplayCatalogRowData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetWeaponGameplayCatalogRowData", FuncInfo);
 
 	Params::progression_function_library_C_GetWeaponGameplayCatalogRowData Parms{};
 
@@ -324,10 +304,8 @@ void Uprogression_function_library_C::GetWeaponGameplayCatalogRowData(const clas
 
 void Uprogression_function_library_C::GetArmorGameplayCatalogRowData(const class FString& ItemId, class UObject* __WorldContext, struct FPlayFabCraftedCatalogTableData* CatalogRowData, bool* FoundRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetArmorGameplayCatalogRowData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetArmorGameplayCatalogRowData", FuncInfo);
 
 	Params::progression_function_library_C_GetArmorGameplayCatalogRowData Parms{};
 
@@ -345,7 +323,7 @@ void Uprogression_function_library_C::GetArmorGameplayCatalogRowData(const class
 
 
 // Function progression_function_library.progression_function_library_C.GetWeaponTypeInternal
-// (Static, Private, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure)
+// (Static, Private, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure)
 // Parameters:
 // const class FString&                    ItemId                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 // bool                                    SupressWarningIfNotWeapon                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
@@ -354,10 +332,8 @@ void Uprogression_function_library_C::GetArmorGameplayCatalogRowData(const class
 
 EWeaponType Uprogression_function_library_C::GetWeaponTypeInternal(const class FString& ItemId, bool SupressWarningIfNotWeapon, class UObject* __WorldContext)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetWeaponTypeInternal");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetWeaponTypeInternal", FuncInfo);
 
 	Params::progression_function_library_C_GetWeaponTypeInternal Parms{};
 
@@ -383,10 +359,8 @@ EWeaponType Uprogression_function_library_C::GetWeaponTypeInternal(const class F
 
 void Uprogression_function_library_C::GetWeaponCurrentPowerStats(const class FString& WeaponItemId, class AArchonPlayerController* Player, class UObject* __WorldContext, float* GlobalPower, float* PrimaryElementPower, EArchonElementType* PrimaryElement)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetWeaponCurrentPowerStats");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetWeaponCurrentPowerStats", FuncInfo);
 
 	Params::progression_function_library_C_GetWeaponCurrentPowerStats Parms{};
 
@@ -416,10 +390,8 @@ void Uprogression_function_library_C::GetWeaponCurrentPowerStats(const class FSt
 
 void Uprogression_function_library_C::GetWeaponPartCatalog(class APlayerController* RequestingController, class UObject* __WorldContext, class UDataTable** WeaponPartTable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetWeaponPartCatalog");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetWeaponPartCatalog", FuncInfo);
 
 	Params::progression_function_library_C_GetWeaponPartCatalog Parms{};
 
@@ -442,10 +414,8 @@ void Uprogression_function_library_C::GetWeaponPartCatalog(class APlayerControll
 
 void Uprogression_function_library_C::GetWeaponPartType(const class FString& WeaponPartItemId, class UObject* __WorldContext, EWeaponPartType* WeaponPartType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetWeaponPartType");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetWeaponPartType", FuncInfo);
 
 	Params::progression_function_library_C_GetWeaponPartType Parms{};
 
@@ -467,10 +437,8 @@ void Uprogression_function_library_C::GetWeaponPartType(const class FString& Wea
 
 void Uprogression_function_library_C::GetRepeaterItemId(class UObject* __WorldContext, class FString* ItemId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetRepeaterItemId");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetRepeaterItemId", FuncInfo);
 
 	Params::progression_function_library_C_GetRepeaterItemId Parms{};
 
@@ -492,10 +460,8 @@ void Uprogression_function_library_C::GetRepeaterItemId(class UObject* __WorldCo
 
 void Uprogression_function_library_C::GetWeaponPartMaxPower(class FName ItemId, class UObject* __WorldContext, float* TotalPower)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetWeaponPartMaxPower");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetWeaponPartMaxPower", FuncInfo);
 
 	Params::progression_function_library_C_GetWeaponPartMaxPower Parms{};
 
@@ -518,10 +484,8 @@ void Uprogression_function_library_C::GetWeaponPartMaxPower(class FName ItemId, 
 
 void Uprogression_function_library_C::GetWeaponPartCatalogRowData(const class FString& ItemId, class UObject* __WorldContext, struct FPlayFabCraftedCatalogTableData* CatalogRowData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetWeaponPartCatalogRowData");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetWeaponPartCatalogRowData", FuncInfo);
 
 	Params::progression_function_library_C_GetWeaponPartCatalogRowData Parms{};
 
@@ -545,10 +509,8 @@ void Uprogression_function_library_C::GetWeaponPartCatalogRowData(const class FS
 
 void Uprogression_function_library_C::GetGearGameplayCatalogRow(const class FString& ItemId, class UObject* __WorldContext, struct FPlayFabCraftedCatalogTableData* CraftedItemRowData, bool* FoundRow)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetGearGameplayCatalogRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetGearGameplayCatalogRow", FuncInfo);
 
 	Params::progression_function_library_C_GetGearGameplayCatalogRow Parms{};
 
@@ -582,10 +544,8 @@ void Uprogression_function_library_C::GetGearGameplayCatalogRow(const class FStr
 
 void Uprogression_function_library_C::GetWeaponPowersFromTable(int32 ItemLevel, const class FString& ItemId, class APlayerController* RequestingController, class UObject* __WorldContext, float* GlobalPower, float* FlamePower, float* FrostPower, float* ShockPower, float* RadiantPower, float* UmbralPower, float* TerraPower)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetWeaponPowersFromTable");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetWeaponPowersFromTable", FuncInfo);
 
 	Params::progression_function_library_C_GetWeaponPowersFromTable Parms{};
 
@@ -629,10 +589,8 @@ void Uprogression_function_library_C::GetWeaponPowersFromTable(int32 ItemLevel, 
 
 void Uprogression_function_library_C::GetCurrentLoadoutStats(class APlayerController* Player, class UObject* __WorldContext, float* TotalWeaponPower, float* TotalArmourResistance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetCurrentLoadoutStats");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetCurrentLoadoutStats", FuncInfo);
 
 	Params::progression_function_library_C_GetCurrentLoadoutStats Parms{};
 
@@ -650,17 +608,15 @@ void Uprogression_function_library_C::GetCurrentLoadoutStats(class APlayerContro
 
 
 // Function progression_function_library.progression_function_library_C.GetArmourCatalogRowNames
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class FName>*                    Rows                                                   (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class FName>*                    Rows                                                   (Parm, OutParm, ZeroConstructor)
 
 void Uprogression_function_library_C::GetArmourCatalogRowNames(class UObject* __WorldContext, TArray<class FName>* Rows)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetArmourCatalogRowNames");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetArmourCatalogRowNames", FuncInfo);
 
 	Params::progression_function_library_C_GetArmourCatalogRowNames Parms{};
 
@@ -683,10 +639,8 @@ void Uprogression_function_library_C::GetArmourCatalogRowNames(class UObject* __
 
 void Uprogression_function_library_C::GetArmourCatalogRow(class FName Row, class UObject* __WorldContext, struct FPlayFabArmorCatalogTableData* ArmourCatalogRowData, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetArmourCatalogRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetArmourCatalogRow", FuncInfo);
 
 	Params::progression_function_library_C_GetArmourCatalogRow Parms{};
 
@@ -712,10 +666,8 @@ void Uprogression_function_library_C::GetArmourCatalogRow(class FName Row, class
 
 void Uprogression_function_library_C::IsPlayerInNewOBProgression(class APlayerController* Player, class UObject* __WorldContext, bool* IsInNewOBProgression)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "IsPlayerInNewOBProgression");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "IsPlayerInNewOBProgression", FuncInfo);
 
 	Params::progression_function_library_C_IsPlayerInNewOBProgression Parms{};
 
@@ -730,7 +682,7 @@ void Uprogression_function_library_C::IsPlayerInNewOBProgression(class APlayerCo
 
 
 // Function progression_function_library.progression_function_library_C.GetWeaponCatalog
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // EWeaponType                             WeaponType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // class APlayerController*                RequestingController                                   (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
@@ -740,10 +692,8 @@ void Uprogression_function_library_C::IsPlayerInNewOBProgression(class APlayerCo
 
 void Uprogression_function_library_C::GetWeaponCatalog(EWeaponType WeaponType, class APlayerController* RequestingController, bool CosmeticCatalog, class UObject* __WorldContext, class UDataTable** GearCatalog)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetWeaponCatalog");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetWeaponCatalog", FuncInfo);
 
 	Params::progression_function_library_C_GetWeaponCatalog Parms{};
 
@@ -760,17 +710,15 @@ void Uprogression_function_library_C::GetWeaponCatalog(EWeaponType WeaponType, c
 
 
 // Function progression_function_library.progression_function_library_C.GetCellEffectTables
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UDataTable*>*              CellEffectDataTables                                   (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UDataTable*>*              CellEffectDataTables                                   (Parm, OutParm, ZeroConstructor)
 
 void Uprogression_function_library_C::GetCellEffectTables(class UObject* __WorldContext, TArray<class UDataTable*>* CellEffectDataTables)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetCellEffectTables");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetCellEffectTables", FuncInfo);
 
 	Params::progression_function_library_C_GetCellEffectTables Parms{};
 
@@ -784,17 +732,15 @@ void Uprogression_function_library_C::GetCellEffectTables(class UObject* __World
 
 
 // Function progression_function_library.progression_function_library_C.GetCellCatalogs
-// (Static, Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Static, Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
 // class UObject*                          __WorldContext                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// TArray<class UDataTable*>*              CellCatalogs                                           (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UDataTable*>*              CellCatalogs                                           (Parm, OutParm, ZeroConstructor)
 
 void Uprogression_function_library_C::GetCellCatalogs(class UObject* __WorldContext, TArray<class UDataTable*>* CellCatalogs)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("progression_function_library_C", "GetCellCatalogs");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "progression_function_library_C", "GetCellCatalogs", FuncInfo);
 
 	Params::progression_function_library_C_GetCellCatalogs Parms{};
 

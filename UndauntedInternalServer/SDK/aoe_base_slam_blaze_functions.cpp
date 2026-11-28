@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Aaoe_base_slam_blaze_C::ExecuteUbergraph_aoe_base_slam_blaze(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_blaze_C", "ExecuteUbergraph_aoe_base_slam_blaze");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "aoe_base_slam_blaze_C", "ExecuteUbergraph_aoe_base_slam_blaze", FuncInfo);
 
 	Params::aoe_base_slam_blaze_C_ExecuteUbergraph_aoe_base_slam_blaze Parms{};
 
@@ -41,52 +39,8 @@ void Aaoe_base_slam_blaze_C::ExecuteUbergraph_aoe_base_slam_blaze(int32 EntryPoi
 
 void Aaoe_base_slam_blaze_C::CustomAOELogic()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_blaze_C", "CustomAOELogic");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function aoe_base_slam_blaze.aoe_base_slam_blaze_C.Timeline_0__UpdateFunc
-// (BlueprintEvent)
-
-void Aaoe_base_slam_blaze_C::Timeline_0__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_blaze_C", "Timeline_0__UpdateFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function aoe_base_slam_blaze.aoe_base_slam_blaze_C.Timeline_0__FinishedFunc
-// (BlueprintEvent)
-
-void Aaoe_base_slam_blaze_C::Timeline_0__FinishedFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_blaze_C", "Timeline_0__FinishedFunc");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function aoe_base_slam_blaze.aoe_base_slam_blaze_C.Grass Flatten__UpdateFunc
-// (BlueprintEvent)
-
-void Aaoe_base_slam_blaze_C::Grass_Flatten__UpdateFunc()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_blaze_C", "Grass Flatten__UpdateFunc");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomAOELogic", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +51,44 @@ void Aaoe_base_slam_blaze_C::Grass_Flatten__UpdateFunc()
 
 void Aaoe_base_slam_blaze_C::Grass_Flatten__FinishedFunc()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Grass Flatten__FinishedFunc", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("aoe_base_slam_blaze_C", "Grass Flatten__FinishedFunc");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function aoe_base_slam_blaze.aoe_base_slam_blaze_C.Grass Flatten__UpdateFunc
+// (BlueprintEvent)
+
+void Aaoe_base_slam_blaze_C::Grass_Flatten__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Grass Flatten__UpdateFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function aoe_base_slam_blaze.aoe_base_slam_blaze_C.Timeline_0__FinishedFunc
+// (BlueprintEvent)
+
+void Aaoe_base_slam_blaze_C::Timeline_0__FinishedFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function aoe_base_slam_blaze.aoe_base_slam_blaze_C.Timeline_0__UpdateFunc
+// (BlueprintEvent)
+
+void Aaoe_base_slam_blaze_C::Timeline_0__UpdateFunc()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

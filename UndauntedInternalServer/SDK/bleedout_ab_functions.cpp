@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubleedout_ab_C::ExecuteUbergraph_bleedout_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bleedout_ab_C", "ExecuteUbergraph_bleedout_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bleedout_ab_C", "ExecuteUbergraph_bleedout_ab", FuncInfo);
 
 	Params::bleedout_ab_C_ExecuteUbergraph_bleedout_ab Parms{};
 
@@ -43,86 +41,14 @@ void Ubleedout_ab_C::ExecuteUbergraph_bleedout_ab(int32 EntryPoint)
 
 void Ubleedout_ab_C::K2_OnEndAbility(bool bWasCancelled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bleedout_ab_C", "K2_OnEndAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEndAbility", FnName));
 
 	Params::bleedout_ab_C_K2_OnEndAbility Parms{};
 
 	Parms.bWasCancelled = bWasCancelled;
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function bleedout_ab.bleedout_ab_C.K2_ActivateAbility
-// (Event, Protected, BlueprintEvent)
-
-void Ubleedout_ab_C::K2_ActivateAbility()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bleedout_ab_C", "K2_ActivateAbility");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function bleedout_ab.bleedout_ab_C.OnCompleted_6764EC5047F88D2849F3AA973992F96F
-// (BlueprintCallable, BlueprintEvent)
-
-void Ubleedout_ab_C::OnCompleted_6764EC5047F88D2849F3AA973992F96F()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bleedout_ab_C", "OnCompleted_6764EC5047F88D2849F3AA973992F96F");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function bleedout_ab.bleedout_ab_C.OnBlendOut_6764EC5047F88D2849F3AA973992F96F
-// (BlueprintCallable, BlueprintEvent)
-
-void Ubleedout_ab_C::OnBlendOut_6764EC5047F88D2849F3AA973992F96F()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bleedout_ab_C", "OnBlendOut_6764EC5047F88D2849F3AA973992F96F");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function bleedout_ab.bleedout_ab_C.OnInterrupted_6764EC5047F88D2849F3AA973992F96F
-// (BlueprintCallable, BlueprintEvent)
-
-void Ubleedout_ab_C::OnInterrupted_6764EC5047F88D2849F3AA973992F96F()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bleedout_ab_C", "OnInterrupted_6764EC5047F88D2849F3AA973992F96F");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function bleedout_ab.bleedout_ab_C.OnCancelled_6764EC5047F88D2849F3AA973992F96F
-// (BlueprintCallable, BlueprintEvent)
-
-void Ubleedout_ab_C::OnCancelled_6764EC5047F88D2849F3AA973992F96F()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bleedout_ab_C", "OnCancelled_6764EC5047F88D2849F3AA973992F96F");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 
@@ -133,16 +59,74 @@ void Ubleedout_ab_C::OnCancelled_6764EC5047F88D2849F3AA973992F96F()
 
 void Ubleedout_ab_C::EventReceived_43784A084ABB1A0B658EADACBDE45AC7(const struct FGameplayEventData& Payload)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bleedout_ab_C", "EventReceived_43784A084ABB1A0B658EADACBDE45AC7");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventReceived_43784A084ABB1A0B658EADACBDE45AC7", FnName));
 
 	Params::bleedout_ab_C_EventReceived_43784A084ABB1A0B658EADACBDE45AC7 Parms{};
 
 	Parms.Payload = std::move(Payload);
 
 	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function bleedout_ab.bleedout_ab_C.K2_ActivateAbility
+// (Event, Protected, BlueprintEvent)
+
+void Ubleedout_ab_C::K2_ActivateAbility()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function bleedout_ab.bleedout_ab_C.OnBlendOut_6764EC5047F88D2849F3AA973992F96F
+// (BlueprintCallable, BlueprintEvent)
+
+void Ubleedout_ab_C::OnBlendOut_6764EC5047F88D2849F3AA973992F96F()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBlendOut_6764EC5047F88D2849F3AA973992F96F", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function bleedout_ab.bleedout_ab_C.OnCancelled_6764EC5047F88D2849F3AA973992F96F
+// (BlueprintCallable, BlueprintEvent)
+
+void Ubleedout_ab_C::OnCancelled_6764EC5047F88D2849F3AA973992F96F()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCancelled_6764EC5047F88D2849F3AA973992F96F", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function bleedout_ab.bleedout_ab_C.OnCompleted_6764EC5047F88D2849F3AA973992F96F
+// (BlueprintCallable, BlueprintEvent)
+
+void Ubleedout_ab_C::OnCompleted_6764EC5047F88D2849F3AA973992F96F()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCompleted_6764EC5047F88D2849F3AA973992F96F", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function bleedout_ab.bleedout_ab_C.OnInterrupted_6764EC5047F88D2849F3AA973992F96F
+// (BlueprintCallable, BlueprintEvent)
+
+void Ubleedout_ab_C::OnInterrupted_6764EC5047F88D2849F3AA973992F96F()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInterrupted_6764EC5047F88D2849F3AA973992F96F", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

@@ -41,15 +41,6 @@ public:
 };
 DUMPER7_ASSERTS_send_gameplay_event_to_actor_bpo_C_ExecuteUbergraph_send_gameplay_event_to_actor_bpo;
 
-// Function send_gameplay_event_to_actor_bpo.send_gameplay_event_to_actor_bpo_C.OnTick
-// 0x0010 (0x0010 - 0x0000)
-struct send_gameplay_event_to_actor_bpo_C_OnTick final
-{
-public:
-	struct FArchonGameplayOperationTickArgs       Args;                                              // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
-};
-DUMPER7_ASSERTS_send_gameplay_event_to_actor_bpo_C_OnTick;
-
 // Function send_gameplay_event_to_actor_bpo.send_gameplay_event_to_actor_bpo_C.OnStart
 // 0x0008 (0x0008 - 0x0000)
 struct send_gameplay_event_to_actor_bpo_C_OnStart final
@@ -58,6 +49,15 @@ public:
 	struct FArchonGameplayOperationArgs           Args;                                              // 0x0000(0x0008)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
 };
 DUMPER7_ASSERTS_send_gameplay_event_to_actor_bpo_C_OnStart;
+
+// Function send_gameplay_event_to_actor_bpo.send_gameplay_event_to_actor_bpo_C.OnTick
+// 0x0010 (0x0010 - 0x0000)
+struct send_gameplay_event_to_actor_bpo_C_OnTick final
+{
+public:
+	struct FArchonGameplayOperationTickArgs       Args;                                              // 0x0000(0x0010)(ConstParm, BlueprintVisible, BlueprintReadOnly, Parm, OutParm, ReferenceParm, NoDestructor)
+};
+DUMPER7_ASSERTS_send_gameplay_event_to_actor_bpo_C_OnTick;
 
 SDK_PARAM_NAMESPACE_END
 SDK_NAMESPACE_END

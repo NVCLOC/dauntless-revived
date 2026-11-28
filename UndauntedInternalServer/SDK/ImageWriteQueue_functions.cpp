@@ -20,10 +20,10 @@ SDK_NAMESPACE_START
 // (Final, RequiredAPI, Native, Static, Public, HasOutParams, BlueprintCallable)
 // Parameters:
 // class UTexture*                         Texture                                                (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// const class FString&                    Filename                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const class FString&                    FileName                                               (Parm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
 // const struct FImageWriteOptions&        Options                                                (ConstParm, Parm, OutParm, ReferenceParm, ContainsInstancedReference, NativeAccessSpecifierPublic)
 
-void UImageWriteBlueprintLibrary::ExportToDisk(class UTexture* Texture, const class FString& Filename, const struct FImageWriteOptions& Options)
+void UImageWriteBlueprintLibrary::ExportToDisk(class UTexture* Texture, const class FString& FileName, const struct FImageWriteOptions& Options)
 {
 	static class UFunction* Func = nullptr;
 
@@ -33,7 +33,7 @@ void UImageWriteBlueprintLibrary::ExportToDisk(class UTexture* Texture, const cl
 	Params::ImageWriteBlueprintLibrary_ExportToDisk Parms{};
 
 	Parms.Texture = Texture;
-	Parms.Filename = std::move(Filename);
+	Parms.FileName = std::move(FileName);
 	Parms.Options = std::move(Options);
 
 	auto Flgs = Func->FunctionFlags;

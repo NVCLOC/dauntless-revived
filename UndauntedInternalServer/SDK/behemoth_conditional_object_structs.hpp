@@ -24,7 +24,7 @@ public:
 	struct FGameplayTagContainer                  ExcludedTags_6_20D878674554C8E870FA6AA3554548F2;   // 0x0020(0x0020)(Edit, BlueprintVisible)
 	int32                                         MinThreatLevelRequired_9_A15437FE43392E182B7097A6657C4890; // 0x0040(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	int32                                         MaxThreatLevelRequired_11_9C5D048447426B3A04BF18B91B2A3099; // 0x0044(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<TSoftObjectPtr<class UObject>>         AssociatedObjects_18_D8F316104F1747DC956DE5927F4F3A43; // 0x0048(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<TSoftObjectPtr<class UObject>>         AssociatedObjects_18_D8F316104F1747DC956DE5927F4F3A43; // 0x0048(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Fbehemoth_conditional_object;
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ufootsteps_event_bpn_C::GetIsValidSprintAttempt(bool* Valid)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsValidSprintAttempt");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsValidSprintAttempt", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsValidSprintAttempt Parms{};
 
@@ -44,10 +42,8 @@ void Ufootsteps_event_bpn_C::GetIsValidSprintAttempt(bool* Valid)
 
 void Ufootsteps_event_bpn_C::IsIkinemaEnabled(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsIkinemaEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsIkinemaEnabled", FnName));
 
 	Params::footsteps_event_bpn_C_IsIkinemaEnabled Parms{};
 
@@ -65,10 +61,8 @@ void Ufootsteps_event_bpn_C::IsIkinemaEnabled(bool* Return)
 
 void Ufootsteps_event_bpn_C::CanMove(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "CanMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanMove", FnName));
 
 	Params::footsteps_event_bpn_C_CanMove Parms{};
 
@@ -86,10 +80,8 @@ void Ufootsteps_event_bpn_C::CanMove(bool* Return)
 
 void Ufootsteps_event_bpn_C::GetDesiredLocomotionState(EArchonLocomotionState* DesiredLocomotionState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetDesiredLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDesiredLocomotionState", FnName));
 
 	Params::footsteps_event_bpn_C_GetDesiredLocomotionState Parms{};
 
@@ -107,10 +99,8 @@ void Ufootsteps_event_bpn_C::GetDesiredLocomotionState(EArchonLocomotionState* D
 
 void Ufootsteps_event_bpn_C::GetJumpType(Ejump_type_enum* JumpType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetJumpType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetJumpType", FnName));
 
 	Params::footsteps_event_bpn_C_GetJumpType Parms{};
 
@@ -128,10 +118,8 @@ void Ufootsteps_event_bpn_C::GetJumpType(Ejump_type_enum* JumpType)
 
 void Ufootsteps_event_bpn_C::IsInEdgeRecovery(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsInEdgeRecovery");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInEdgeRecovery", FnName));
 
 	Params::footsteps_event_bpn_C_IsInEdgeRecovery Parms{};
 
@@ -149,10 +137,8 @@ void Ufootsteps_event_bpn_C::IsInEdgeRecovery(bool* Return)
 
 void Ufootsteps_event_bpn_C::IsStrafing(bool* NewParam)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsStrafing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsStrafing", FnName));
 
 	Params::footsteps_event_bpn_C_IsStrafing Parms{};
 
@@ -170,10 +156,8 @@ void Ufootsteps_event_bpn_C::IsStrafing(bool* NewParam)
 
 void Ufootsteps_event_bpn_C::IsVentJumping(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsVentJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsVentJumping", FnName));
 
 	Params::footsteps_event_bpn_C_IsVentJumping Parms{};
 
@@ -191,10 +175,8 @@ void Ufootsteps_event_bpn_C::IsVentJumping(bool* Return)
 
 void Ufootsteps_event_bpn_C::IsAPlayerCharacter(bool* IsAPlayerCharacter_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsAPlayerCharacter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsAPlayerCharacter", FnName));
 
 	Params::footsteps_event_bpn_C_IsAPlayerCharacter Parms{};
 
@@ -212,10 +194,8 @@ void Ufootsteps_event_bpn_C::IsAPlayerCharacter(bool* IsAPlayerCharacter_0)
 
 void Ufootsteps_event_bpn_C::GetIsInCave(bool* IsInCave)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsInCave");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInCave", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsInCave Parms{};
 
@@ -233,10 +213,8 @@ void Ufootsteps_event_bpn_C::GetIsInCave(bool* IsInCave)
 
 void Ufootsteps_event_bpn_C::GetIsDodgingInterface(bool* IsDodging)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsDodgingInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsDodgingInterface", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsDodgingInterface Parms{};
 
@@ -254,10 +232,8 @@ void Ufootsteps_event_bpn_C::GetIsDodgingInterface(bool* IsDodging)
 
 void Ufootsteps_event_bpn_C::GetIsAttackingInterface(bool* IsAttacking)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsAttackingInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsAttackingInterface", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsAttackingInterface Parms{};
 
@@ -275,10 +251,8 @@ void Ufootsteps_event_bpn_C::GetIsAttackingInterface(bool* IsAttacking)
 
 void Ufootsteps_event_bpn_C::GetCurrentLocomotionState(EArchonLocomotionState* State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetCurrentLocomotionState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentLocomotionState", FnName));
 
 	Params::footsteps_event_bpn_C_GetCurrentLocomotionState Parms{};
 
@@ -296,10 +270,8 @@ void Ufootsteps_event_bpn_C::GetCurrentLocomotionState(EArchonLocomotionState* S
 
 void Ufootsteps_event_bpn_C::GetHairColour(struct FLinearColor* hair_colour)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetHairColour");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHairColour", FnName));
 
 	Params::footsteps_event_bpn_C_GetHairColour Parms{};
 
@@ -317,10 +289,8 @@ void Ufootsteps_event_bpn_C::GetHairColour(struct FLinearColor* hair_colour)
 
 bool Ufootsteps_event_bpn_C::CanPerformEmote()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "CanPerformEmote");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanPerformEmote", FnName));
 
 	Params::footsteps_event_bpn_C_CanPerformEmote Parms{};
 
@@ -337,10 +307,8 @@ bool Ufootsteps_event_bpn_C::CanPerformEmote()
 
 void Ufootsteps_event_bpn_C::GetIsLocalPlayerAudioEnabled(bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsLocalPlayerAudioEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsLocalPlayerAudioEnabled", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsLocalPlayerAudioEnabled Parms{};
 
@@ -354,14 +322,12 @@ void Ufootsteps_event_bpn_C::GetIsLocalPlayerAudioEnabled(bool* Out)
 // Function footsteps_event_bpn.footsteps_event_bpn_C.GetWeaponMaterials
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, ZeroConstructor)
 
 void Ufootsteps_event_bpn_C::GetWeaponMaterials(TArray<class UMaterialInstanceDynamic*>* MaterialInstances)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetWeaponMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponMaterials", FnName));
 
 	Params::footsteps_event_bpn_C_GetWeaponMaterials Parms{};
 
@@ -375,14 +341,12 @@ void Ufootsteps_event_bpn_C::GetWeaponMaterials(TArray<class UMaterialInstanceDy
 // Function footsteps_event_bpn.footsteps_event_bpn_C.GetBodyMaterials
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*MaterialInstances                                      (Parm, OutParm, ZeroConstructor)
 
 void Ufootsteps_event_bpn_C::GetBodyMaterials(TArray<class UMaterialInstanceDynamic*>* MaterialInstances)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetBodyMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBodyMaterials", FnName));
 
 	Params::footsteps_event_bpn_C_GetBodyMaterials Parms{};
 
@@ -400,10 +364,8 @@ void Ufootsteps_event_bpn_C::GetBodyMaterials(TArray<class UMaterialInstanceDyna
 
 void Ufootsteps_event_bpn_C::ResetMaxFallTimer(bool* Out)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "ResetMaxFallTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetMaxFallTimer", FnName));
 
 	Params::footsteps_event_bpn_C_ResetMaxFallTimer Parms{};
 
@@ -421,10 +383,8 @@ void Ufootsteps_event_bpn_C::ResetMaxFallTimer(bool* Out)
 
 void Ufootsteps_event_bpn_C::GetIsSprinting(bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsSprinting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsSprinting", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsSprinting Parms{};
 
@@ -442,10 +402,8 @@ void Ufootsteps_event_bpn_C::GetIsSprinting(bool* Return)
 
 void Ufootsteps_event_bpn_C::GetNumPlayersReviving(int32* NumPlayers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetNumPlayersReviving");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumPlayersReviving", FnName));
 
 	Params::footsteps_event_bpn_C_GetNumPlayersReviving Parms{};
 
@@ -463,10 +421,8 @@ void Ufootsteps_event_bpn_C::GetNumPlayersReviving(int32* NumPlayers)
 
 void Ufootsteps_event_bpn_C::IsHelmVisible(bool* Visible)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsHelmVisible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsHelmVisible", FnName));
 
 	Params::footsteps_event_bpn_C_IsHelmVisible Parms{};
 
@@ -484,10 +440,8 @@ void Ufootsteps_event_bpn_C::IsHelmVisible(bool* Visible)
 
 void Ufootsteps_event_bpn_C::GetFacialHairSlotComponent(class USkeletalMeshComponent** Facial_Hair_Slot)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetFacialHairSlotComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFacialHairSlotComponent", FnName));
 
 	Params::footsteps_event_bpn_C_GetFacialHairSlotComponent Parms{};
 
@@ -505,10 +459,8 @@ void Ufootsteps_event_bpn_C::GetFacialHairSlotComponent(class USkeletalMeshCompo
 
 void Ufootsteps_event_bpn_C::GetWeaponAbilityDamageRowOverride(class FName* WeaponAbilityDamageRowOverride)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetWeaponAbilityDamageRowOverride");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponAbilityDamageRowOverride", FnName));
 
 	Params::footsteps_event_bpn_C_GetWeaponAbilityDamageRowOverride Parms{};
 
@@ -526,10 +478,8 @@ void Ufootsteps_event_bpn_C::GetWeaponAbilityDamageRowOverride(class FName* Weap
 
 void Ufootsteps_event_bpn_C::IsInLobby(bool* IsInLobby_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsInLobby");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInLobby", FnName));
 
 	Params::footsteps_event_bpn_C_IsInLobby Parms{};
 
@@ -547,10 +497,8 @@ void Ufootsteps_event_bpn_C::IsInLobby(bool* IsInLobby_0)
 
 void Ufootsteps_event_bpn_C::IsInCity(bool* IsInCity_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsInCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInCity", FnName));
 
 	Params::footsteps_event_bpn_C_IsInCity Parms{};
 
@@ -568,10 +516,8 @@ void Ufootsteps_event_bpn_C::IsInCity(bool* IsInCity_0)
 
 void Ufootsteps_event_bpn_C::GetLastDamagedMonsterPart(class UMonsterPartComponent** MonsterPart)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetLastDamagedMonsterPart");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLastDamagedMonsterPart", FnName));
 
 	Params::footsteps_event_bpn_C_GetLastDamagedMonsterPart Parms{};
 
@@ -589,10 +535,8 @@ void Ufootsteps_event_bpn_C::GetLastDamagedMonsterPart(class UMonsterPartCompone
 
 void Ufootsteps_event_bpn_C::GetLastDamagedActor(class AActor** LastDamagedActor)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetLastDamagedActor");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLastDamagedActor", FnName));
 
 	Params::footsteps_event_bpn_C_GetLastDamagedActor Parms{};
 
@@ -610,10 +554,8 @@ void Ufootsteps_event_bpn_C::GetLastDamagedActor(class AActor** LastDamagedActor
 
 void Ufootsteps_event_bpn_C::GetHelmHidingSetting(class FString* Helm_Hiding)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetHelmHidingSetting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHelmHidingSetting", FnName));
 
 	Params::footsteps_event_bpn_C_GetHelmHidingSetting Parms{};
 
@@ -631,10 +573,8 @@ void Ufootsteps_event_bpn_C::GetHelmHidingSetting(class FString* Helm_Hiding)
 
 void Ufootsteps_event_bpn_C::GetSprintInputValue(bool* Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetSprintInputValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSprintInputValue", FnName));
 
 	Params::footsteps_event_bpn_C_GetSprintInputValue Parms{};
 
@@ -653,10 +593,8 @@ void Ufootsteps_event_bpn_C::GetSprintInputValue(bool* Value)
 
 void Ufootsteps_event_bpn_C::PlayerStateMeetsRequirements(const struct Fplayer_requirements_str& PlayerRequirements, bool* PassesRequirements)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "PlayerStateMeetsRequirements");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayerStateMeetsRequirements", FnName));
 
 	Params::footsteps_event_bpn_C_PlayerStateMeetsRequirements Parms{};
 
@@ -676,10 +614,8 @@ void Ufootsteps_event_bpn_C::PlayerStateMeetsRequirements(const struct Fplayer_r
 
 void Ufootsteps_event_bpn_C::GetPonytailComponent(class USkeletalMeshComponent** ponytail)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetPonytailComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPonytailComponent", FnName));
 
 	Params::footsteps_event_bpn_C_GetPonytailComponent Parms{};
 
@@ -697,10 +633,8 @@ void Ufootsteps_event_bpn_C::GetPonytailComponent(class USkeletalMeshComponent**
 
 void Ufootsteps_event_bpn_C::IsBannerEnabled(bool* IsEnabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsBannerEnabled");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsBannerEnabled", FnName));
 
 	Params::footsteps_event_bpn_C_IsBannerEnabled Parms{};
 
@@ -718,10 +652,8 @@ void Ufootsteps_event_bpn_C::IsBannerEnabled(bool* IsEnabled)
 
 void Ufootsteps_event_bpn_C::GetLoadout(class AArchonLoadout** LOADOUT)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetLoadout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLoadout", FnName));
 
 	Params::footsteps_event_bpn_C_GetLoadout Parms{};
 
@@ -740,10 +672,8 @@ void Ufootsteps_event_bpn_C::GetLoadout(class AArchonLoadout** LOADOUT)
 
 void Ufootsteps_event_bpn_C::SetCinematicState(ECinematicPlayerState CinematicState, ECinematicPlayerState* CinematicStte)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "SetCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCinematicState", FnName));
 
 	Params::footsteps_event_bpn_C_SetCinematicState Parms{};
 
@@ -763,10 +693,8 @@ void Ufootsteps_event_bpn_C::SetCinematicState(ECinematicPlayerState CinematicSt
 
 void Ufootsteps_event_bpn_C::GetCinematicState(ECinematicPlayerState* State)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetCinematicState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCinematicState", FnName));
 
 	Params::footsteps_event_bpn_C_GetCinematicState Parms{};
 
@@ -784,10 +712,8 @@ void Ufootsteps_event_bpn_C::GetCinematicState(ECinematicPlayerState* State)
 
 void Ufootsteps_event_bpn_C::GetCombatComponent(class UArchonCombatComponent** CombatComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetCombatComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCombatComponent", FnName));
 
 	Params::footsteps_event_bpn_C_GetCombatComponent Parms{};
 
@@ -805,10 +731,8 @@ void Ufootsteps_event_bpn_C::GetCombatComponent(class UArchonCombatComponent** C
 
 void Ufootsteps_event_bpn_C::IsInteracting(bool* Interacting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsInteracting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInteracting", FnName));
 
 	Params::footsteps_event_bpn_C_IsInteracting Parms{};
 
@@ -822,14 +746,12 @@ void Ufootsteps_event_bpn_C::IsInteracting(bool* Interacting)
 // Function footsteps_event_bpn.footsteps_event_bpn_C.GetDynamicMaterials
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*DynamicMaterials                                       (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*DynamicMaterials                                       (Parm, OutParm, ZeroConstructor)
 
 void Ufootsteps_event_bpn_C::GetDynamicMaterials(TArray<class UMaterialInstanceDynamic*>* DynamicMaterials)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetDynamicMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDynamicMaterials", FnName));
 
 	Params::footsteps_event_bpn_C_GetDynamicMaterials Parms{};
 
@@ -847,10 +769,8 @@ void Ufootsteps_event_bpn_C::GetDynamicMaterials(TArray<class UMaterialInstanceD
 
 void Ufootsteps_event_bpn_C::GetBleedoutLevel(int32* Level)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetBleedoutLevel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedoutLevel", FnName));
 
 	Params::footsteps_event_bpn_C_GetBleedoutLevel Parms{};
 
@@ -868,10 +788,8 @@ void Ufootsteps_event_bpn_C::GetBleedoutLevel(int32* Level)
 
 void Ufootsteps_event_bpn_C::GetAbilitySystemComponent(class UAbilitySystemComponent** AbilitySystem)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetAbilitySystemComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAbilitySystemComponent", FnName));
 
 	Params::footsteps_event_bpn_C_GetAbilitySystemComponent Parms{};
 
@@ -890,10 +808,8 @@ void Ufootsteps_event_bpn_C::GetAbilitySystemComponent(class UAbilitySystemCompo
 
 void Ufootsteps_event_bpn_C::SetCollisionWithDestructible(bool Enabled, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "SetCollisionWithDestructible");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCollisionWithDestructible", FnName));
 
 	Params::footsteps_event_bpn_C_SetCollisionWithDestructible Parms{};
 
@@ -913,10 +829,8 @@ void Ufootsteps_event_bpn_C::SetCollisionWithDestructible(bool Enabled, bool* Re
 
 void Ufootsteps_event_bpn_C::GetHeadSlotComponent_(class USkeletalMeshComponent** Head_Slot_Component)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetHeadSlotComponent ");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHeadSlotComponent ", FnName));
 
 	Params::footsteps_event_bpn_C_GetHeadSlotComponent_ Parms{};
 
@@ -934,10 +848,8 @@ void Ufootsteps_event_bpn_C::GetHeadSlotComponent_(class USkeletalMeshComponent*
 
 void Ufootsteps_event_bpn_C::GetLantern(class AArchonLantern** Lantern)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetLantern");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetLantern", FnName));
 
 	Params::footsteps_event_bpn_C_GetLantern Parms{};
 
@@ -955,10 +867,8 @@ void Ufootsteps_event_bpn_C::GetLantern(class AArchonLantern** Lantern)
 
 void Ufootsteps_event_bpn_C::GetHairSlotComponent(class USkeletalMeshComponent** HairSlotComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetHairSlotComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHairSlotComponent", FnName));
 
 	Params::footsteps_event_bpn_C_GetHairSlotComponent Parms{};
 
@@ -976,10 +886,8 @@ void Ufootsteps_event_bpn_C::GetHairSlotComponent(class USkeletalMeshComponent**
 
 void Ufootsteps_event_bpn_C::GetBodyType(ECharacterBodyType* BodyType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetBodyType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBodyType", FnName));
 
 	Params::footsteps_event_bpn_C_GetBodyType Parms{};
 
@@ -993,14 +901,12 @@ void Ufootsteps_event_bpn_C::GetBodyType(ECharacterBodyType* BodyType)
 // Function footsteps_event_bpn.footsteps_event_bpn_C.GetWeaponMesh
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class USkeletalMeshComponent*>*  Mesh                                                   (Parm, OutParm, ContainsInstancedReference, HasGetValueTypeHash)
+// TArray<class USkeletalMeshComponent*>*  Mesh                                                   (Parm, OutParm, ZeroConstructor, ContainsInstancedReference)
 
 void Ufootsteps_event_bpn_C::GetWeaponMesh(TArray<class USkeletalMeshComponent*>* Mesh)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetWeaponMesh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetWeaponMesh", FnName));
 
 	Params::footsteps_event_bpn_C_GetWeaponMesh Parms{};
 
@@ -1018,10 +924,8 @@ void Ufootsteps_event_bpn_C::GetWeaponMesh(TArray<class USkeletalMeshComponent*>
 
 void Ufootsteps_event_bpn_C::GetSkeletalMeshComponent(class USkeletalMeshComponent** SkeletalMeshComp)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetSkeletalMeshComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSkeletalMeshComponent", FnName));
 
 	Params::footsteps_event_bpn_C_GetSkeletalMeshComponent Parms{};
 
@@ -1039,10 +943,8 @@ void Ufootsteps_event_bpn_C::GetSkeletalMeshComponent(class USkeletalMeshCompone
 
 void Ufootsteps_event_bpn_C::GetFollowCamera(class UCameraComponent** FollowCamera)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetFollowCamera");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetFollowCamera", FnName));
 
 	Params::footsteps_event_bpn_C_GetFollowCamera Parms{};
 
@@ -1060,10 +962,8 @@ void Ufootsteps_event_bpn_C::GetFollowCamera(class UCameraComponent** FollowCame
 
 void Ufootsteps_event_bpn_C::GetIsDying(bool* IsDying)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsDying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsDying", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsDying Parms{};
 
@@ -1081,10 +981,8 @@ void Ufootsteps_event_bpn_C::GetIsDying(bool* IsDying)
 
 void Ufootsteps_event_bpn_C::GetBleedOutState(bool* BleedoutState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetBleedOutState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedOutState", FnName));
 
 	Params::footsteps_event_bpn_C_GetBleedOutState Parms{};
 
@@ -1102,10 +1000,8 @@ void Ufootsteps_event_bpn_C::GetBleedOutState(bool* BleedoutState)
 
 void Ufootsteps_event_bpn_C::GetReviveHealthThreshold(float* ReviveHealthThreshold)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetReviveHealthThreshold");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetReviveHealthThreshold", FnName));
 
 	Params::footsteps_event_bpn_C_GetReviveHealthThreshold Parms{};
 
@@ -1123,10 +1019,8 @@ void Ufootsteps_event_bpn_C::GetReviveHealthThreshold(float* ReviveHealthThresho
 
 void Ufootsteps_event_bpn_C::GetCurrentHealth(float* CurrentHealth)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetCurrentHealth");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentHealth", FnName));
 
 	Params::footsteps_event_bpn_C_GetCurrentHealth Parms{};
 
@@ -1144,10 +1038,8 @@ void Ufootsteps_event_bpn_C::GetCurrentHealth(float* CurrentHealth)
 
 void Ufootsteps_event_bpn_C::GetNamePlate(class UWidgetComponent** Nameplate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetNamePlate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNamePlate", FnName));
 
 	Params::footsteps_event_bpn_C_GetNamePlate Parms{};
 
@@ -1165,10 +1057,8 @@ void Ufootsteps_event_bpn_C::GetNamePlate(class UWidgetComponent** Nameplate)
 
 void Ufootsteps_event_bpn_C::GetBleedOutTimer(struct FTimerHandle* BleedOutTImer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetBleedOutTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBleedOutTimer", FnName));
 
 	Params::footsteps_event_bpn_C_GetBleedOutTimer Parms{};
 
@@ -1182,14 +1072,12 @@ void Ufootsteps_event_bpn_C::GetBleedOutTimer(struct FTimerHandle* BleedOutTImer
 // Function footsteps_event_bpn.footsteps_event_bpn_C.GatherStringDataInterface
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<struct FAppearanceStringData>*   AssetData                                              (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct FAppearanceStringData>*   AssetData                                              (Parm, OutParm, ZeroConstructor)
 
 void Ufootsteps_event_bpn_C::GatherStringDataInterface(TArray<struct FAppearanceStringData>* AssetData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GatherStringDataInterface");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GatherStringDataInterface", FnName));
 
 	Params::footsteps_event_bpn_C_GatherStringDataInterface Parms{};
 
@@ -1207,10 +1095,8 @@ void Ufootsteps_event_bpn_C::GatherStringDataInterface(TArray<struct FAppearance
 
 void Ufootsteps_event_bpn_C::GetClientUsedMouse(bool* ClientUsedMouse)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetClientUsedMouse");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClientUsedMouse", FnName));
 
 	Params::footsteps_event_bpn_C_GetClientUsedMouse Parms{};
 
@@ -1228,10 +1114,8 @@ void Ufootsteps_event_bpn_C::GetClientUsedMouse(bool* ClientUsedMouse)
 
 void Ufootsteps_event_bpn_C::GetClientUsedGamePad(bool* ClientUsedGamePad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetClientUsedGamePad");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetClientUsedGamePad", FnName));
 
 	Params::footsteps_event_bpn_C_GetClientUsedGamePad Parms{};
 
@@ -1250,10 +1134,8 @@ void Ufootsteps_event_bpn_C::GetClientUsedGamePad(bool* ClientUsedGamePad)
 
 void Ufootsteps_event_bpn_C::GetPlayerStats(float* Current_Health, float* Current_Stamina)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetPlayerStats");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerStats", FnName));
 
 	Params::footsteps_event_bpn_C_GetPlayerStats Parms{};
 
@@ -1274,10 +1156,8 @@ void Ufootsteps_event_bpn_C::GetPlayerStats(float* Current_Health, float* Curren
 
 void Ufootsteps_event_bpn_C::GetIsSheathed(bool* Weapon_Sheathed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsSheathed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsSheathed", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsSheathed Parms{};
 
@@ -1295,10 +1175,8 @@ void Ufootsteps_event_bpn_C::GetIsSheathed(bool* Weapon_Sheathed)
 
 void Ufootsteps_event_bpn_C::GetIsInStaminaThresholdRecoveryPeriod(bool* Is_in_stamina_threshold_recovery_period_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsInStaminaThresholdRecoveryPeriod");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInStaminaThresholdRecoveryPeriod", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsInStaminaThresholdRecoveryPeriod Parms{};
 
@@ -1316,10 +1194,8 @@ void Ufootsteps_event_bpn_C::GetIsInStaminaThresholdRecoveryPeriod(bool* Is_in_s
 
 void Ufootsteps_event_bpn_C::GetIsInSlowChargeState(bool* Is_slow_charging_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsInSlowChargeState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsInSlowChargeState", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsInSlowChargeState Parms{};
 
@@ -1337,10 +1213,8 @@ void Ufootsteps_event_bpn_C::GetIsInSlowChargeState(bool* Is_slow_charging_)
 
 void Ufootsteps_event_bpn_C::GetIsFalling(bool* Is_Falling_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsFalling");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsFalling", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsFalling Parms{};
 
@@ -1358,10 +1232,8 @@ void Ufootsteps_event_bpn_C::GetIsFalling(bool* Is_Falling_)
 
 void Ufootsteps_event_bpn_C::OnGameModeStartEvent(bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "OnGameModeStartEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnGameModeStartEvent", FnName));
 
 	Params::footsteps_event_bpn_C_OnGameModeStartEvent Parms{};
 
@@ -1382,10 +1254,8 @@ void Ufootsteps_event_bpn_C::OnGameModeStartEvent(bool* Success)
 
 void Ufootsteps_event_bpn_C::ConsumeStamina(float StaminaCost, EConsumeStaminaReason Reason, bool RestrictedByStaminaAmount_, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "ConsumeStamina");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConsumeStamina", FnName));
 
 	Params::footsteps_event_bpn_C_ConsumeStamina Parms{};
 
@@ -1407,10 +1277,8 @@ void Ufootsteps_event_bpn_C::ConsumeStamina(float StaminaCost, EConsumeStaminaRe
 
 void Ufootsteps_event_bpn_C::GetIsJumping(bool* Is_Jumping_)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetIsJumping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsJumping", FnName));
 
 	Params::footsteps_event_bpn_C_GetIsJumping Parms{};
 
@@ -1428,10 +1296,8 @@ void Ufootsteps_event_bpn_C::GetIsJumping(bool* Is_Jumping_)
 
 void Ufootsteps_event_bpn_C::GetPlayerStates(struct Fplayer_states_struct* States)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetPlayerStates");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerStates", FnName));
 
 	Params::footsteps_event_bpn_C_GetPlayerStates Parms{};
 
@@ -1445,14 +1311,12 @@ void Ufootsteps_event_bpn_C::GetPlayerStates(struct Fplayer_states_struct* State
 // Function footsteps_event_bpn.footsteps_event_bpn_C.GetPlayerSkinMaterials
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// TArray<class UMaterialInstanceDynamic*>*PlayerSkinMaterials                                    (Parm, OutParm, HasGetValueTypeHash)
+// TArray<class UMaterialInstanceDynamic*>*PlayerSkinMaterials                                    (Parm, OutParm, ZeroConstructor)
 
 void Ufootsteps_event_bpn_C::GetPlayerSkinMaterials(TArray<class UMaterialInstanceDynamic*>* PlayerSkinMaterials)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetPlayerSkinMaterials");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerSkinMaterials", FnName));
 
 	Params::footsteps_event_bpn_C_GetPlayerSkinMaterials Parms{};
 
@@ -1470,10 +1334,8 @@ void Ufootsteps_event_bpn_C::GetPlayerSkinMaterials(TArray<class UMaterialInstan
 
 void Ufootsteps_event_bpn_C::GetPelvisCorrection(bool* Enabled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetPelvisCorrection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPelvisCorrection", FnName));
 
 	Params::footsteps_event_bpn_C_GetPelvisCorrection Parms{};
 
@@ -1492,10 +1354,8 @@ void Ufootsteps_event_bpn_C::GetPelvisCorrection(bool* Enabled)
 
 void Ufootsteps_event_bpn_C::SetCollisionWithAMonster(bool Enabled, bool* Return)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "SetCollisionWithAMonster");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCollisionWithAMonster", FnName));
 
 	Params::footsteps_event_bpn_C_SetCollisionWithAMonster Parms{};
 
@@ -1515,10 +1375,8 @@ void Ufootsteps_event_bpn_C::SetCollisionWithAMonster(bool Enabled, bool* Return
 
 void Ufootsteps_event_bpn_C::GetBPLastMovementInputVector(struct FVector* LastMovementInputVector)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetBPLastMovementInputVector");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBPLastMovementInputVector", FnName));
 
 	Params::footsteps_event_bpn_C_GetBPLastMovementInputVector Parms{};
 
@@ -1538,10 +1396,8 @@ void Ufootsteps_event_bpn_C::GetBPLastMovementInputVector(struct FVector* LastMo
 
 bool Ufootsteps_event_bpn_C::Received_Notify(class USkeletalMeshComponent* MeshComp, class UAnimSequenceBase* Animation) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "Received_Notify");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Received_Notify", FnName));
 
 	Params::footsteps_event_bpn_C_Received_Notify Parms{};
 
@@ -1564,10 +1420,8 @@ bool Ufootsteps_event_bpn_C::Received_Notify(class USkeletalMeshComponent* MeshC
 
 void Ufootsteps_event_bpn_C::GetDebrisData(EPhysicalSurface SurfaceType, struct Fdebris_vfx_struct* FoundVFX, bool* HasFound, class FName* SurfaceName) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetDebrisData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDebrisData", FnName));
 
 	Params::footsteps_event_bpn_C_GetDebrisData Parms{};
 
@@ -1595,10 +1449,8 @@ void Ufootsteps_event_bpn_C::GetDebrisData(EPhysicalSurface SurfaceType, struct 
 
 void Ufootsteps_event_bpn_C::GetPlayerSupportInfo(bool* IsSupported, struct FHitResult* PlayerSupportHitInfo, float* DistanceToGround) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetPlayerSupportInfo");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerSupportInfo", FnName));
 
 	Params::footsteps_event_bpn_C_GetPlayerSupportInfo Parms{};
 
@@ -1622,10 +1474,8 @@ void Ufootsteps_event_bpn_C::GetPlayerSupportInfo(bool* IsSupported, struct FHit
 
 void Ufootsteps_event_bpn_C::IsPlantingBanner(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsPlantingBanner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsPlantingBanner", FnName));
 
 	Params::footsteps_event_bpn_C_IsPlantingBanner Parms{};
 
@@ -1643,10 +1493,8 @@ void Ufootsteps_event_bpn_C::IsPlantingBanner(bool* Return) const
 
 void Ufootsteps_event_bpn_C::IsEmoting(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsEmoting");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsEmoting", FnName));
 
 	Params::footsteps_event_bpn_C_IsEmoting Parms{};
 
@@ -1664,10 +1512,8 @@ void Ufootsteps_event_bpn_C::IsEmoting(bool* Return) const
 
 void Ufootsteps_event_bpn_C::IsInputEnabled_(bool* Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "IsInputEnabled?");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsInputEnabled?", FnName));
 
 	Params::footsteps_event_bpn_C_IsInputEnabled_ Parms{};
 
@@ -1685,10 +1531,8 @@ void Ufootsteps_event_bpn_C::IsInputEnabled_(bool* Return) const
 
 void Ufootsteps_event_bpn_C::GetGenderIdentity(ECharacterGender* GenderId) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetGenderIdentity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetGenderIdentity", FnName));
 
 	Params::footsteps_event_bpn_C_GetGenderIdentity Parms{};
 
@@ -1706,10 +1550,8 @@ void Ufootsteps_event_bpn_C::GetGenderIdentity(ECharacterGender* GenderId) const
 
 void Ufootsteps_event_bpn_C::GetCurrentAimDirection(struct FVector* CurrentAimDirection) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetCurrentAimDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurrentAimDirection", FnName));
 
 	Params::footsteps_event_bpn_C_GetCurrentAimDirection Parms{};
 
@@ -1727,10 +1569,8 @@ void Ufootsteps_event_bpn_C::GetCurrentAimDirection(struct FVector* CurrentAimDi
 
 void Ufootsteps_event_bpn_C::CanVentTraversal(bool* CanTraverse) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "CanVentTraversal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanVentTraversal", FnName));
 
 	Params::footsteps_event_bpn_C_CanVentTraversal Parms{};
 
@@ -1748,10 +1588,8 @@ void Ufootsteps_event_bpn_C::CanVentTraversal(bool* CanTraverse) const
 
 void Ufootsteps_event_bpn_C::GetMountingComponent(class UArchonMountingComponent** Return) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetMountingComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMountingComponent", FnName));
 
 	Params::footsteps_event_bpn_C_GetMountingComponent Parms{};
 
@@ -1769,10 +1607,8 @@ void Ufootsteps_event_bpn_C::GetMountingComponent(class UArchonMountingComponent
 
 void Ufootsteps_event_bpn_C::GetRawMovementInput(struct FVector* RawInput) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("footsteps_event_bpn_C", "GetRawMovementInput");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetRawMovementInput", FnName));
 
 	Params::footsteps_event_bpn_C_GetRawMovementInput Parms{};
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Astagger_behemoth_telegraph_bp_C::ExecuteUbergraph_stagger_behemoth_telegraph_bp(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("stagger_behemoth_telegraph_bp_C", "ExecuteUbergraph_stagger_behemoth_telegraph_bp");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "stagger_behemoth_telegraph_bp_C", "ExecuteUbergraph_stagger_behemoth_telegraph_bp", FuncInfo);
 
 	Params::stagger_behemoth_telegraph_bp_C_ExecuteUbergraph_stagger_behemoth_telegraph_bp Parms{};
 
@@ -43,10 +41,8 @@ void Astagger_behemoth_telegraph_bp_C::ExecuteUbergraph_stagger_behemoth_telegra
 
 void Astagger_behemoth_telegraph_bp_C::ReceiveTick(float DeltaSeconds)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("stagger_behemoth_telegraph_bp_C", "ReceiveTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTick", FnName));
 
 	Params::stagger_behemoth_telegraph_bp_C_ReceiveTick Parms{};
 

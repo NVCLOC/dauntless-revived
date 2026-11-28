@@ -224,10 +224,8 @@ class UPhxGameplayActionComponent* UPhxBaseGameplayAction::GetOwningGameplayActi
 
 void UPhxBaseCompositeGameplayAction::ReceivedOnCurrentActionFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxBaseCompositeGameplayAction", "ReceivedOnCurrentActionFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedOnCurrentActionFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -238,10 +236,8 @@ void UPhxBaseCompositeGameplayAction::ReceivedOnCurrentActionFinished()
 
 void UPhxBaseCompositeGameplayAction::ReceivedOnCurrentActionStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxBaseCompositeGameplayAction", "ReceivedOnCurrentActionStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedOnCurrentActionStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -382,10 +378,8 @@ TSubclassOf<class UPhxBaseSyncedAnimationControllerTask> UPhxBaseSyncedAnimation
 
 class USceneComponent* UPhxWorldObjectSyncedAnimationGameplayAction::Authority_SelectWorldObjectTargetComponent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxWorldObjectSyncedAnimationGameplayAction", "Authority_SelectWorldObjectTargetComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectWorldObjectTargetComponent", FnName));
 
 	Params::PhxWorldObjectSyncedAnimationGameplayAction_Authority_SelectWorldObjectTargetComponent Parms{};
 
@@ -560,7 +554,7 @@ void UPhxActorPool::FinishSpawningActorFromPool(class AActor* Actor, const struc
 // Function PhoenixGameplayCore.PhxActorPool.GetAllocatedActors
 // (Final, Native, Public, BlueprintCallable)
 // Parameters:
-// const TArray<class AActor*>             ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// const TArray<class AActor*>             ReturnValue                                            (ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
 
 const TArray<class AActor*> UPhxActorPool::GetAllocatedActors()
 {
@@ -891,10 +885,8 @@ int32 UPhxActorPool::GetNumToPreallocate() const
 
 class AActor* UPhxActorSyncedAnimationGameplayAction::Authority_SelectPartner()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxActorSyncedAnimationGameplayAction", "Authority_SelectPartner");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectPartner", FnName));
 
 	Params::PhxActorSyncedAnimationGameplayAction_Authority_SelectPartner Parms{};
 
@@ -1322,10 +1314,8 @@ bool APhxCharacterBase::AddCollisionResponseOverrideWithoutHandle(class UPrimiti
 
 void APhxCharacterBase::ReceiveOnControllerChanged(class AController* NewController, class AController* PrevController)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxCharacterBase", "ReceiveOnControllerChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnControllerChanged", FnName));
 
 	Params::PhxCharacterBase_ReceiveOnControllerChanged Parms{};
 
@@ -1617,10 +1607,8 @@ bool UPhxComboGameplayAction::OpenComboExitTransitionWindow(float Duration)
 
 void UPhxComboGameplayAction::ReceivedOnComboExitTransitionWindowOpened()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxComboGameplayAction", "ReceivedOnComboExitTransitionWindowOpened");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceivedOnComboExitTransitionWindowOpened", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -1954,7 +1942,7 @@ class UPhxBaseGameplayAction* UPhxGameplayActionComponent::FindActiveGameplayAct
 // (Final, Native, Public, HasOutParams, BlueprintCallable, BlueprintPure, Const)
 // Parameters:
 // TSubclassOf<class UPhxBaseGameplayAction>ActionClass                                            (Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-// TArray<class UPhxBaseGameplayAction*>*  OutGameplayActions                                     (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+// TArray<class UPhxBaseGameplayAction*>*  OutGameplayActions                                     (Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 
 void UPhxGameplayActionComponent::FindActiveGameplayActionsByClass(TSubclassOf<class UPhxBaseGameplayAction> ActionClass, TArray<class UPhxBaseGameplayAction*>* OutGameplayActions) const
 {
@@ -2710,10 +2698,8 @@ void UPhxMontageGameplayAction::OnMontageEnded(class UAnimMontage* InMontage, bo
 
 struct FPhxAnimMontageSelection UPhxMontageGameplayAction::Authority_SelectMontage() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxMontageGameplayAction", "Authority_SelectMontage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectMontage", FnName));
 
 	Params::PhxMontageGameplayAction_Authority_SelectMontage Parms{};
 
@@ -2790,10 +2776,8 @@ class UPhxInstancedMontageGameplayAction* UPhxInstancedMontageGameplayAction::Cr
 
 struct FPhxMoveAndDoTarget UPhxMoveAndDoGameplayAction::Authority_SelectTarget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxMoveAndDoGameplayAction", "Authority_SelectTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectTarget", FnName));
 
 	Params::PhxMoveAndDoGameplayAction_Authority_SelectTarget Parms{};
 
@@ -2987,10 +2971,8 @@ struct FPhxMoveAndDoTarget UPhxMoveAndDoGameplayAction::GetSelectedTarget() cons
 
 struct FPhxRelativeAlignmentPoint UPhxMoveToGameplayAction::Authority_SelectTarget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxMoveToGameplayAction", "Authority_SelectTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectTarget", FnName));
 
 	Params::PhxMoveToGameplayAction_Authority_SelectTarget Parms{};
 
@@ -3215,10 +3197,8 @@ class UBehaviorTree* UPhxPawnBehaviorComponent::GetDefaultBehaviorTree() const
 
 void IPhxPoolable::BeginPlayFromPool()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("PhxPoolable", "BeginPlayFromPool");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"BeginPlayFromPool", FnName));
 
 	auto Flgs = Func->FunctionFlags;
 	Func->FunctionFlags |= 0x400;
@@ -3236,10 +3216,8 @@ void IPhxPoolable::BeginPlayFromPool()
 
 void IPhxPoolable::EndPlayFromPool(EEndPlayReason EndPlayReason)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("PhxPoolable", "EndPlayFromPool");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"EndPlayFromPool", FnName));
 
 	Params::PhxPoolable_EndPlayFromPool Parms{};
 
@@ -3261,10 +3239,8 @@ void IPhxPoolable::EndPlayFromPool(EEndPlayReason EndPlayReason)
 
 void IPhxPoolable::SetPool(class UPhxActorPool* ActorPool)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("PhxPoolable", "SetPool");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetPool", FnName));
 
 	Params::PhxPoolable_SetPool Parms{};
 
@@ -3286,10 +3262,8 @@ void IPhxPoolable::SetPool(class UPhxActorPool* ActorPool)
 
 void IPhxPoolable::SetPoolableComponent(class UPhxPoolableComponent* PoolableComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("PhxPoolable", "SetPoolableComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetPoolableComponent", FnName));
 
 	Params::PhxPoolable_SetPoolableComponent Parms{};
 
@@ -3311,10 +3285,8 @@ void IPhxPoolable::SetPoolableComponent(class UPhxPoolableComponent* PoolableCom
 
 class UPhxPoolableComponent* IPhxPoolable::GetPoolableComponent() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("PhxPoolable", "GetPoolableComponent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPoolableComponent", FnName));
 
 	Params::PhxPoolable_GetPoolableComponent Parms{};
 
@@ -3337,10 +3309,8 @@ class UPhxPoolableComponent* IPhxPoolable::GetPoolableComponent() const
 
 void UPhxWorldSyncedAnimationGameplayAction::Authority_SelectWorldTarget(struct FRotator* TargetRotation, struct FVector* TargetLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("PhxWorldSyncedAnimationGameplayAction", "Authority_SelectWorldTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectWorldTarget", FnName));
 
 	Params::PhxWorldSyncedAnimationGameplayAction_Authority_SelectWorldTarget Parms{};
 

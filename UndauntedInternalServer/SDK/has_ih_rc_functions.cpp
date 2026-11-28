@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 bool Uhas_ih_rc_C::Evaluate(const struct FConditionParams& Params_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("has_ih_rc_C", "Evaluate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate", FnName));
 
 	Params::has_ih_rc_C_Evaluate Parms{};
 

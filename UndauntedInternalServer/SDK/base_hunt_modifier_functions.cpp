@@ -21,10 +21,8 @@ SDK_NAMESPACE_START
 
 void Abase_hunt_modifier_C::AuthStopModifier()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_hunt_modifier_C", "AuthStopModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStopModifier", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -35,10 +33,8 @@ void Abase_hunt_modifier_C::AuthStopModifier()
 
 void Abase_hunt_modifier_C::AuthActivateModifier()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_hunt_modifier_C", "AuthActivateModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthActivateModifier", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

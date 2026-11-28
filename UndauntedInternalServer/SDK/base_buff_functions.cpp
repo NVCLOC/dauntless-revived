@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Abase_buff_C::ExecuteUbergraph_base_buff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "ExecuteUbergraph_base_buff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "base_buff_C", "ExecuteUbergraph_base_buff", FuncInfo);
 
 	Params::base_buff_C_ExecuteUbergraph_base_buff Parms{};
 
@@ -41,10 +39,8 @@ void Abase_buff_C::ExecuteUbergraph_base_buff(int32 EntryPoint)
 
 void Abase_buff_C::MulticastOnRefreshed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "MulticastOnRefreshed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastOnRefreshed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Abase_buff_C::MulticastOnRefreshed()
 
 void Abase_buff_C::ReceiveDestroyed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "ReceiveDestroyed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Abase_buff_C::ReceiveDestroyed()
 
 void Abase_buff_C::OnRemoved()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "OnRemoved");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRemoved", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Abase_buff_C::OnRemoved()
 
 void Abase_buff_C::OnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "OnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Abase_buff_C::OnAdded()
 
 void Abase_buff_C::GetVFXAttachPoint(class USceneComponent** AttachComponent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "GetVFXAttachPoint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetVFXAttachPoint", FnName));
 
 	Params::base_buff_C_GetVFXAttachPoint Parms{};
 
@@ -118,10 +106,8 @@ void Abase_buff_C::GetVFXAttachPoint(class USceneComponent** AttachComponent)
 
 void Abase_buff_C::ApplyGameplayIconEffect()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "ApplyGameplayIconEffect");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ApplyGameplayIconEffect", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -134,10 +120,8 @@ void Abase_buff_C::ApplyGameplayIconEffect()
 
 void Abase_buff_C::GetPlayerEventDispatcher(class Uplayer_eventdispatcher_bpc_C** Player_Event_Dispatcher)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "GetPlayerEventDispatcher");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPlayerEventDispatcher", FnName));
 
 	Params::base_buff_C_GetPlayerEventDispatcher Parms{};
 
@@ -153,10 +137,8 @@ void Abase_buff_C::GetPlayerEventDispatcher(class Uplayer_eventdispatcher_bpc_C*
 
 void Abase_buff_C::RegisterDamageModifiers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "RegisterDamageModifiers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RegisterDamageModifiers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +149,8 @@ void Abase_buff_C::RegisterDamageModifiers()
 
 void Abase_buff_C::UnregisterDamageModifiers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "UnregisterDamageModifiers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UnregisterDamageModifiers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,10 +171,8 @@ void Abase_buff_C::UnregisterDamageModifiers()
 
 void Abase_buff_C::CustomModifyDamageEventData(const struct FDamageEventData& DamageEventData, class AActor* DamagedActor, const struct FGameplayTagContainer& DamageTags, bool HasHitResult, const struct FHitResult& HitResult_0, bool* ModifiedDamageEventData, struct FDamageEventData* OverriddenDamageEventData, bool* ShouldOverrideDamageTags, struct FGameplayTagContainer* OverriddenDamageTags)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "CustomModifyDamageEventData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomModifyDamageEventData", FnName));
 
 	Params::base_buff_C_CustomModifyDamageEventData Parms{};
 
@@ -227,10 +205,8 @@ void Abase_buff_C::CustomModifyDamageEventData(const struct FDamageEventData& Da
 
 void Abase_buff_C::GetModifyDamageEventPriority(int32* Priority)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("base_buff_C", "GetModifyDamageEventPriority");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetModifyDamageEventPriority", FnName));
 
 	Params::base_buff_C_GetModifyDamageEventPriority Parms{};
 

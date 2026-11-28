@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::ExecuteUbergraph_player_base_mounted_creature_synced_anim_controller(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "ExecuteUbergraph_player_base_mounted_creature_synced_anim_controller");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "player_base_mounted_creature_synced_anim_controller_C", "ExecuteUbergraph_player_base_mounted_creature_synced_anim_controller", FuncInfo);
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_ExecuteUbergraph_player_base_mounted_creature_synced_anim_controller Parms{};
 
@@ -41,10 +39,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::ExecuteUbergraph_pl
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::Server_OwningClientAnimationBlueprintInitialized()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Server_OwningClientAnimationBlueprintInitialized");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_OwningClientAnimationBlueprintInitialized", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::Server_OwningClient
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::ReceiveOnAnimationBlueprintInitialized(class UAnimInstance* AnimInstance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "ReceiveOnAnimationBlueprintInitialized");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnAnimationBlueprintInitialized", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_ReceiveOnAnimationBlueprintInitialized Parms{};
 
@@ -77,10 +71,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::ReceiveOnAnimationB
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::Server_Dismount(EPlayerDismountCreatureType DismountType_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Server_Dismount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Server_Dismount", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_Server_Dismount Parms{};
 
@@ -95,10 +87,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::Server_Dismount(EPl
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::ReceiveOnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "ReceiveOnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +101,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::ReceiveOnFinished()
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::ReceiveOnTick(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "ReceiveOnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnTick", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_ReceiveOnTick Parms{};
 
@@ -129,10 +117,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::ReceiveOnTick(float
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::ReceiveOnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "ReceiveOnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveOnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +131,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::ReceiveOnStarted()
 
 struct FPhxSyncedAnimInstanceSelection Uplayer_base_mounted_creature_synced_anim_controller_C::Authority_SelectAnimationBlueprint()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Authority_SelectAnimationBlueprint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Authority_SelectAnimationBlueprint", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_Authority_SelectAnimationBlueprint Parms{};
 
@@ -167,10 +151,8 @@ struct FPhxSyncedAnimInstanceSelection Uplayer_base_mounted_creature_synced_anim
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::OnInputActionPressed(class FName ActionName, const struct FKeyEvent& KeyEvent, EInputEvent InputEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "OnInputActionPressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputActionPressed", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_OnInputActionPressed Parms{};
 
@@ -189,10 +171,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::OnInputActionPresse
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::OnDodgeKeyPressed(bool bIsPressed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "OnDodgeKeyPressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDodgeKeyPressed", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_OnDodgeKeyPressed Parms{};
 
@@ -210,10 +190,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::OnDodgeKeyPressed(b
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::SelectAnimStateOverrides(class AArchonWeapon* Weapon, class UAnimStateSet** AnimStateOverrides)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "SelectAnimStateOverrides");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SelectAnimStateOverrides", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_SelectAnimStateOverrides Parms{};
 
@@ -231,10 +209,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::SelectAnimStateOver
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_OnStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Internal_OnStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -247,10 +223,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_OnStarted(
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_OnTick(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Internal_OnTick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnTick", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_Internal_OnTick Parms{};
 
@@ -265,10 +239,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_OnTick(flo
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_OnFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Internal_OnFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_OnFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -281,10 +253,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_OnFinished
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::OnJumpKeyPressed(bool bIsPressed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "OnJumpKeyPressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnJumpKeyPressed", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_OnJumpKeyPressed Parms{};
 
@@ -299,10 +269,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::OnJumpKeyPressed(bo
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_DismountJump()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Internal_DismountJump");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_DismountJump", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -313,10 +281,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_DismountJu
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_DismountRelaunch()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Internal_DismountRelaunch");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_DismountRelaunch", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -329,10 +295,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_DismountRe
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::HasFinishedAlignment(bool* bHasFinishedAlignment)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "HasFinishedAlignment");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasFinishedAlignment", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_HasFinishedAlignment Parms{};
 
@@ -350,10 +314,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::HasFinishedAlignmen
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::GetHorizontalDismountDirection(struct FVector* DismountDirection)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "GetHorizontalDismountDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetHorizontalDismountDirection", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_GetHorizontalDismountDirection Parms{};
 
@@ -371,10 +333,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::GetHorizontalDismou
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::GetDismountRelaunchDirection(struct FVector* DismountLaunchDirection)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "GetDismountRelaunchDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDismountRelaunchDirection", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_GetDismountRelaunchDirection Parms{};
 
@@ -392,10 +352,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::GetDismountRelaunch
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::GetDismountJumpDirection(struct FVector* DismountLaunchDirection)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "GetDismountJumpDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDismountJumpDirection", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_GetDismountJumpDirection Parms{};
 
@@ -411,10 +369,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::GetDismountJumpDire
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::OnEnteredFireAnimState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "OnEnteredFireAnimState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredFireAnimState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -425,10 +381,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::OnEnteredFireAnimSt
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::OnEnteredPullAnimState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "OnEnteredPullAnimState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredPullAnimState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -439,10 +393,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::OnEnteredPullAnimSt
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::OnEnteredLandedAnimState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "OnEnteredLandedAnimState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnteredLandedAnimState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -455,10 +407,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::OnEnteredLandedAnim
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_TickFireAnimState(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Internal_TickFireAnimState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_TickFireAnimState", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_Internal_TickFireAnimState Parms{};
 
@@ -475,10 +425,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_TickFireAn
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_TickPullAnimState(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Internal_TickPullAnimState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_TickPullAnimState", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_Internal_TickPullAnimState Parms{};
 
@@ -495,10 +443,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_TickPullAn
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_TickLandedAnimState(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "Internal_TickLandedAnimState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Internal_TickLandedAnimState", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_Internal_TickLandedAnimState Parms{};
 
@@ -515,10 +461,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::Internal_TickLanded
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::RotatePlayerToFaceMountedTarget(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "RotatePlayerToFaceMountedTarget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotatePlayerToFaceMountedTarget", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_RotatePlayerToFaceMountedTarget Parms{};
 
@@ -533,10 +477,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::RotatePlayerToFaceM
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::SpawnSpeedlineEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "SpawnSpeedlineEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnSpeedlineEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -547,10 +489,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::SpawnSpeedlineEffec
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::DestroySpeedlineEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "DestroySpeedlineEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroySpeedlineEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -561,10 +501,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::DestroySpeedlineEff
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::TickSpeedlineEffects()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "TickSpeedlineEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TickSpeedlineEffects", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -579,17 +517,15 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::TickSpeedlineEffect
 // const struct FVector&                   DefaultCameraTargetOffset                              (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float                                   DefaultCameraLagSpeed                                  (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  CameraDistance                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// float*                                  CameraFoV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+// float*                                  CameraFOV                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         CameraOffset                                           (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // struct FVector*                         CameraTargetOffset                                     (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 // float*                                  CameraLagSpeed                                         (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
-void Uplayer_base_mounted_creature_synced_anim_controller_C::GetDesiredCameraSettings(float DefaultCameraDistance, float DefaultCameraFOV, const struct FVector& DefaultCameraOffset, const struct FVector& DefaultCameraTargetOffset, float DefaultCameraLagSpeed, float* CameraDistance, float* CameraFoV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed)
+void Uplayer_base_mounted_creature_synced_anim_controller_C::GetDesiredCameraSettings(float DefaultCameraDistance, float DefaultCameraFOV, const struct FVector& DefaultCameraOffset, const struct FVector& DefaultCameraTargetOffset, float DefaultCameraLagSpeed, float* CameraDistance, float* CameraFOV, struct FVector* CameraOffset, struct FVector* CameraTargetOffset, float* CameraLagSpeed)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "GetDesiredCameraSettings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDesiredCameraSettings", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_GetDesiredCameraSettings Parms{};
 
@@ -604,8 +540,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::GetDesiredCameraSet
 	if (CameraDistance != nullptr)
 		*CameraDistance = Parms.CameraDistance;
 
-	if (CameraFoV != nullptr)
-		*CameraFoV = Parms.CameraFoV;
+	if (CameraFOV != nullptr)
+		*CameraFOV = Parms.CameraFOV;
 
 	if (CameraOffset != nullptr)
 		*CameraOffset = std::move(Parms.CameraOffset);
@@ -625,10 +561,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::GetDesiredCameraSet
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::RotateCameraToMaintainRelativeOffset(float DeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "RotateCameraToMaintainRelativeOffset");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotateCameraToMaintainRelativeOffset", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_RotateCameraToMaintainRelativeOffset Parms{};
 
@@ -645,10 +579,8 @@ void Uplayer_base_mounted_creature_synced_anim_controller_C::RotateCameraToMaint
 
 void Uplayer_base_mounted_creature_synced_anim_controller_C::HasDesiredCameraSettings(bool* bReturnValue) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("player_base_mounted_creature_synced_anim_controller_C", "HasDesiredCameraSettings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasDesiredCameraSettings", FnName));
 
 	Params::player_base_mounted_creature_synced_anim_controller_C_HasDesiredCameraSettings Parms{};
 

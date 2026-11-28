@@ -10,13 +10,13 @@
 
 #include "Basic.hpp"
 
-#include "trajectory_trace_hit_strategy_structs.hpp"
-#include "Archon_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Engine_classes.hpp"
+#include "PhoenixGameplayCore_structs.hpp"
 #include "trajectory_status_structs.hpp"
 #include "active_trajectory_info_structs.hpp"
-#include "PhoenixGameplayCore_structs.hpp"
+#include "Archon_structs.hpp"
+#include "trajectory_trace_hit_strategy_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -27,12 +27,12 @@ class Utrajectory_warp_bpc_C final : public UActorComponent
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x00B0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TArray<EObjectTypeQuery>                      ObjectTypesThatBlockMyCapsule;                     // 0x00B8(0x0010)(Edit, BlueprintVisible, DisableEditOnInstance, HasGetValueTypeHash)
+	TArray<EObjectTypeQuery>                      ObjectTypesThatBlockMyCapsule;                     // 0x00B8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UArchonWarpComponent*                   WarpComponent;                                     // 0x00C8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UTrajectory*                            CurrentTrajectory;                                 // 0x00D0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UCapsuleComponent*                      MainColliderComponent;                             // 0x00D8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class UCharacterMovementComponent*            CharacterMovementComponent;                        // 0x00E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<EObjectTypeQuery>                      ObjectTypesWeShouldIgnoreDuringJump;               // 0x00E8(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<EObjectTypeQuery>                      ObjectTypesWeShouldIgnoreDuringJump;               // 0x00E8(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 	TMulticastInlineDelegate<void()>              OnTrajectoryWarpStarted;                           // 0x00F8(0x0010)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, BlueprintAssignable, BlueprintCallable)
 	Etrajectory_status                            CurrentTrajectoryState;                            // 0x0108(0x0001)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_109[0x3];                                      // 0x0109(0x0003)(Fixing Size After Last Property [ Dumper-7 ])

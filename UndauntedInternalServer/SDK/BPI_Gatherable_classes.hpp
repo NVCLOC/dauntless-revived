@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_Gatherable.BPI_Gatherable_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_Gatherable_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_Gatherable_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void EnableHighlightForDuration(float Duration, bool* Output);
 	void SetGrantItemID(const class FString& GatherID, bool* Output);

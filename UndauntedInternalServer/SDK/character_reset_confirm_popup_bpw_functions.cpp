@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ucharacter_reset_confirm_popup_bpw_C::ExecuteUbergraph_character_reset_confirm_popup_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("character_reset_confirm_popup_bpw_C", "ExecuteUbergraph_character_reset_confirm_popup_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "character_reset_confirm_popup_bpw_C", "ExecuteUbergraph_character_reset_confirm_popup_bpw", FuncInfo);
 
 	Params::character_reset_confirm_popup_bpw_C_ExecuteUbergraph_character_reset_confirm_popup_bpw Parms{};
 
@@ -41,24 +39,8 @@ void Ucharacter_reset_confirm_popup_bpw_C::ExecuteUbergraph_character_reset_conf
 
 void Ucharacter_reset_confirm_popup_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("character_reset_confirm_popup_bpw_C", "Construct");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function character_reset_confirm_popup_bpw.character_reset_confirm_popup_bpw_C.OnDismissPressed
-// (Event, Protected, BlueprintEvent)
-
-void Ucharacter_reset_confirm_popup_bpw_C::OnDismissPressed()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("character_reset_confirm_popup_bpw_C", "OnDismissPressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +51,20 @@ void Ucharacter_reset_confirm_popup_bpw_C::OnDismissPressed()
 
 void Ucharacter_reset_confirm_popup_bpw_C::OnConfirmPressed()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnConfirmPressed", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("character_reset_confirm_popup_bpw_C", "OnConfirmPressed");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function character_reset_confirm_popup_bpw.character_reset_confirm_popup_bpw_C.OnDismissPressed
+// (Event, Protected, BlueprintEvent)
+
+void Ucharacter_reset_confirm_popup_bpw_C::OnDismissPressed()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDismissPressed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

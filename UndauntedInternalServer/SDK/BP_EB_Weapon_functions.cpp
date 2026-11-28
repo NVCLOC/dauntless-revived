@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void ABP_EB_Weapon_C::ExecuteUbergraph_BP_EB_Weapon(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "ExecuteUbergraph_BP_EB_Weapon");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "BP_EB_Weapon_C", "ExecuteUbergraph_BP_EB_Weapon", FuncInfo);
 
 	Params::BP_EB_Weapon_C_ExecuteUbergraph_BP_EB_Weapon Parms{};
 
@@ -41,10 +39,8 @@ void ABP_EB_Weapon_C::ExecuteUbergraph_BP_EB_Weapon(int32 EntryPoint)
 
 void ABP_EB_Weapon_C::sword_rework_ignite_glow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "sword_rework_ignite_glow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"sword_rework_ignite_glow", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void ABP_EB_Weapon_C::sword_rework_ignite_glow()
 
 void ABP_EB_Weapon_C::sword_rework_y_glow()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "sword_rework_y_glow");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"sword_rework_y_glow", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -72,10 +66,8 @@ void ABP_EB_Weapon_C::sword_rework_y_glow()
 
 void ABP_EB_Weapon_C::SwordchargeGain_Audio(int32 OldStacks, int32 NewStacks)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "SwordchargeGain_Audio");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwordchargeGain_Audio", FnName));
 
 	Params::BP_EB_Weapon_C_SwordchargeGain_Audio Parms{};
 
@@ -91,10 +83,8 @@ void ABP_EB_Weapon_C::SwordchargeGain_Audio(int32 OldStacks, int32 NewStacks)
 
 void ABP_EB_Weapon_C::CheckRegen()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "CheckRegen");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckRegen", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -107,10 +97,8 @@ void ABP_EB_Weapon_C::CheckRegen()
 
 void ABP_EB_Weapon_C::ReplicatedSwordchargesToUI(int32 NumCharges)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "ReplicatedSwordchargesToUI");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReplicatedSwordchargesToUI", FnName));
 
 	Params::BP_EB_Weapon_C_ReplicatedSwordchargesToUI Parms{};
 
@@ -125,10 +113,8 @@ void ABP_EB_Weapon_C::ReplicatedSwordchargesToUI(int32 NumCharges)
 
 void ABP_EB_Weapon_C::PassiveHealVFX_Multi()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "PassiveHealVFX_Multi");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PassiveHealVFX_Multi", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -139,10 +125,8 @@ void ABP_EB_Weapon_C::PassiveHealVFX_Multi()
 
 void ABP_EB_Weapon_C::ResetTickingGain()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "ResetTickingGain");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetTickingGain", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +137,8 @@ void ABP_EB_Weapon_C::ResetTickingGain()
 
 void ABP_EB_Weapon_C::StartTickingMeterTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "StartTickingMeterTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartTickingMeterTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -167,10 +149,8 @@ void ABP_EB_Weapon_C::StartTickingMeterTimer()
 
 void ABP_EB_Weapon_C::ResetMeterGain()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "ResetMeterGain");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetMeterGain", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -181,10 +161,8 @@ void ABP_EB_Weapon_C::ResetMeterGain()
 
 void ABP_EB_Weapon_C::StartMeterGainTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "StartMeterGainTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartMeterGainTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -195,10 +173,8 @@ void ABP_EB_Weapon_C::StartMeterGainTimer()
 
 void ABP_EB_Weapon_C::StartSwordchargeTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "StartSwordchargeTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartSwordchargeTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -209,10 +185,8 @@ void ABP_EB_Weapon_C::StartSwordchargeTimer()
 
 void ABP_EB_Weapon_C::ResetSwordchargeReady()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "ResetSwordchargeReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetSwordchargeReady", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -228,10 +202,8 @@ void ABP_EB_Weapon_C::ResetSwordchargeReady()
 
 void ABP_EB_Weapon_C::OnPostMitDamage(const struct FPostMitigationDamageSummary& PostMitDamageSummary, const struct FGameplayTagContainer& DamageTags, class AActor* DamagedActor, const struct FGameplayEffectContextHandle& Context)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "OnPostMitDamage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPostMitDamage", FnName));
 
 	Params::BP_EB_Weapon_C_OnPostMitDamage Parms{};
 
@@ -249,10 +221,8 @@ void ABP_EB_Weapon_C::OnPostMitDamage(const struct FPostMitigationDamageSummary&
 
 void ABP_EB_Weapon_C::BP_HandleEquipForGameplay()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "BP_HandleEquipForGameplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_HandleEquipForGameplay", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -265,10 +235,8 @@ void ABP_EB_Weapon_C::BP_HandleEquipForGameplay()
 
 void ABP_EB_Weapon_C::InitializeHUDWidget(class UUserWidget* Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "InitializeHUDWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeHUDWidget", FnName));
 
 	Params::BP_EB_Weapon_C_InitializeHUDWidget Parms{};
 
@@ -283,10 +251,8 @@ void ABP_EB_Weapon_C::InitializeHUDWidget(class UUserWidget* Widget)
 
 void ABP_EB_Weapon_C::FullMeterAudio_Multi()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "FullMeterAudio_Multi");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FullMeterAudio_Multi", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -295,18 +261,16 @@ void ABP_EB_Weapon_C::FullMeterAudio_Multi()
 // Function BP_EB_Weapon.BP_EB_Weapon_C.EnableSuperModeEffects
 // (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
-// bool                                    enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
+// bool                                    Enable                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
-void ABP_EB_Weapon_C::EnableSuperModeEffects(bool enable)
+void ABP_EB_Weapon_C::EnableSuperModeEffects(bool Enable)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "EnableSuperModeEffects");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EnableSuperModeEffects", FnName));
 
 	Params::BP_EB_Weapon_C_EnableSuperModeEffects Parms{};
 
-	Parms.enable = enable;
+	Parms.Enable = Enable;
 
 	UObject::ProcessEvent(Func, &Parms);
 }
@@ -317,10 +281,8 @@ void ABP_EB_Weapon_C::EnableSuperModeEffects(bool enable)
 
 void ABP_EB_Weapon_C::TutorialChargeSpecial()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "TutorialChargeSpecial");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TutorialChargeSpecial", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -331,10 +293,8 @@ void ABP_EB_Weapon_C::TutorialChargeSpecial()
 
 void ABP_EB_Weapon_C::BndEvt__weapon_meter_bpc_K2Node_ComponentBoundEvent_0_MeterMaxed__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "BndEvt__weapon_meter_bpc_K2Node_ComponentBoundEvent_0_MeterMaxed__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__weapon_meter_bpc_K2Node_ComponentBoundEvent_0_MeterMaxed__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -345,10 +305,8 @@ void ABP_EB_Weapon_C::BndEvt__weapon_meter_bpc_K2Node_ComponentBoundEvent_0_Mete
 
 void ABP_EB_Weapon_C::OnComboStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "OnComboStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -359,10 +317,8 @@ void ABP_EB_Weapon_C::OnComboStarted()
 
 void ABP_EB_Weapon_C::Evaluate_Ember_Charge()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "Evaluate Ember Charge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate Ember Charge", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -375,10 +331,8 @@ void ABP_EB_Weapon_C::Evaluate_Ember_Charge()
 
 void ABP_EB_Weapon_C::Debug_Set_Weapon_Color(const struct FLinearColor& Color)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "Debug Set Weapon Color");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Debug Set Weapon Color", FnName));
 
 	Params::BP_EB_Weapon_C_Debug_Set_Weapon_Color Parms{};
 
@@ -395,10 +349,8 @@ void ABP_EB_Weapon_C::Debug_Set_Weapon_Color(const struct FLinearColor& Color)
 
 void ABP_EB_Weapon_C::UpdateSuperModeFX(bool Condition)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "UpdateSuperModeFX");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateSuperModeFX", FnName));
 
 	Params::BP_EB_Weapon_C_UpdateSuperModeFX Parms{};
 
@@ -415,10 +367,8 @@ void ABP_EB_Weapon_C::UpdateSuperModeFX(bool Condition)
 
 void ABP_EB_Weapon_C::InSuperMode(bool* InSuper)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "InSuperMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InSuperMode", FnName));
 
 	Params::BP_EB_Weapon_C_InSuperMode Parms{};
 
@@ -436,10 +386,8 @@ void ABP_EB_Weapon_C::InSuperMode(bool* InSuper)
 
 void ABP_EB_Weapon_C::InitializeHUDWidget_Internal(class Uweapon_eb_bpw_C* Widget)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "InitializeHUDWidget_Internal");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeHUDWidget_Internal", FnName));
 
 	Params::BP_EB_Weapon_C_InitializeHUDWidget_Internal Parms{};
 
@@ -456,10 +404,8 @@ void ABP_EB_Weapon_C::InitializeHUDWidget_Internal(class Uweapon_eb_bpw_C* Widge
 
 bool ABP_EB_Weapon_C::IsSpecialActive()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "IsSpecialActive");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsSpecialActive", FnName));
 
 	Params::BP_EB_Weapon_C_IsSpecialActive Parms{};
 
@@ -478,10 +424,8 @@ bool ABP_EB_Weapon_C::IsSpecialActive()
 
 void ABP_EB_Weapon_C::HandleMeterGain(const struct FGameplayTagContainer& GameplayTags, bool* TickGained, bool* MainGained)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "HandleMeterGain");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleMeterGain", FnName));
 
 	Params::BP_EB_Weapon_C_HandleMeterGain Parms{};
 
@@ -504,10 +448,8 @@ void ABP_EB_Weapon_C::HandleMeterGain(const struct FGameplayTagContainer& Gamepl
 
 int32 ABP_EB_Weapon_C::GetNumSwordcharges()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "GetNumSwordcharges");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetNumSwordcharges", FnName));
 
 	Params::BP_EB_Weapon_C_GetNumSwordcharges Parms{};
 
@@ -524,10 +466,8 @@ int32 ABP_EB_Weapon_C::GetNumSwordcharges()
 
 void ABP_EB_Weapon_C::GenerateSwordcharge(int32 NumCharges)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "GenerateSwordcharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GenerateSwordcharge", FnName));
 
 	Params::BP_EB_Weapon_C_GenerateSwordcharge Parms{};
 
@@ -542,10 +482,8 @@ void ABP_EB_Weapon_C::GenerateSwordcharge(int32 NumCharges)
 
 void ABP_EB_Weapon_C::RotateDash()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "RotateDash");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotateDash", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -558,10 +496,8 @@ void ABP_EB_Weapon_C::RotateDash()
 
 void ABP_EB_Weapon_C::RemoveSwordcharges(int32 NumToRemove)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "RemoveSwordcharges");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveSwordcharges", FnName));
 
 	Params::BP_EB_Weapon_C_RemoveSwordcharges Parms{};
 
@@ -578,10 +514,8 @@ void ABP_EB_Weapon_C::RemoveSwordcharges(int32 NumToRemove)
 
 void ABP_EB_Weapon_C::GetPercentPipFill(float* Percent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "GetPercentPipFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetPercentPipFill", FnName));
 
 	Params::BP_EB_Weapon_C_GetPercentPipFill Parms{};
 
@@ -599,10 +533,8 @@ void ABP_EB_Weapon_C::GetPercentPipFill(float* Percent)
 
 void ABP_EB_Weapon_C::AddPercentPipFill(float PercentToAdd)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "AddPercentPipFill");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddPercentPipFill", FnName));
 
 	Params::BP_EB_Weapon_C_AddPercentPipFill Parms{};
 
@@ -619,10 +551,8 @@ void ABP_EB_Weapon_C::AddPercentPipFill(float PercentToAdd)
 
 void ABP_EB_Weapon_C::GetMeterCharge(float* CurrentCharge)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "GetMeterCharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMeterCharge", FnName));
 
 	Params::BP_EB_Weapon_C_GetMeterCharge Parms{};
 
@@ -640,10 +570,8 @@ void ABP_EB_Weapon_C::GetMeterCharge(float* CurrentCharge)
 
 void ABP_EB_Weapon_C::GetMaxMeterCharge(float* MaxCharge)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "GetMaxMeterCharge");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetMaxMeterCharge", FnName));
 
 	Params::BP_EB_Weapon_C_GetMaxMeterCharge Parms{};
 
@@ -659,10 +587,8 @@ void ABP_EB_Weapon_C::GetMaxMeterCharge(float* MaxCharge)
 
 void ABP_EB_Weapon_C::OnComboEnded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "OnComboEnded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboEnded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -675,10 +601,8 @@ void ABP_EB_Weapon_C::OnComboEnded()
 
 void ABP_EB_Weapon_C::OnComboNextMove(const struct FWeaponComboData& WeaponComboData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "OnComboNextMove");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComboNextMove", FnName));
 
 	Params::BP_EB_Weapon_C_OnComboNextMove Parms{};
 
@@ -695,10 +619,8 @@ void ABP_EB_Weapon_C::OnComboNextMove(const struct FWeaponComboData& WeaponCombo
 
 void ABP_EB_Weapon_C::CallWeaponSpecificFunction(class FName Function_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "CallWeaponSpecificFunction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CallWeaponSpecificFunction", FnName));
 
 	Params::BP_EB_Weapon_C_CallWeaponSpecificFunction Parms{};
 
@@ -713,10 +635,8 @@ void ABP_EB_Weapon_C::CallWeaponSpecificFunction(class FName Function_Name)
 
 void ABP_EB_Weapon_C::Cheat_Charge_Weapon()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "Cheat Charge Weapon");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cheat Charge Weapon", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -727,10 +647,8 @@ void ABP_EB_Weapon_C::Cheat_Charge_Weapon()
 
 void ABP_EB_Weapon_C::DeactivateWeaponComponentsInCity()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "DeactivateWeaponComponentsInCity");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateWeaponComponentsInCity", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -743,10 +661,8 @@ void ABP_EB_Weapon_C::DeactivateWeaponComponentsInCity()
 
 void ABP_EB_Weapon_C::SpecialAttackReady(bool* QReady)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "SpecialAttackReady");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpecialAttackReady", FnName));
 
 	Params::BP_EB_Weapon_C_SpecialAttackReady Parms{};
 
@@ -765,10 +681,8 @@ void ABP_EB_Weapon_C::SpecialAttackReady(bool* QReady)
 
 bool ABP_EB_Weapon_C::CanExecuteComboTransition(const struct FComboInputBuffer& ComboInputBuffer) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("BP_EB_Weapon_C", "CanExecuteComboTransition");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanExecuteComboTransition", FnName));
 
 	Params::BP_EB_Weapon_C_CanExecuteComboTransition Parms{};
 

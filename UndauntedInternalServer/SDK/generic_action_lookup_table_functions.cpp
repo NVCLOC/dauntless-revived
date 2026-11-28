@@ -20,15 +20,13 @@ SDK_NAMESPACE_START
 // (Public, HasOutParams, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // Ebehemoth_generic_action_type           ActionType                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-// struct Fgeneric_action_set_entry*       ActionData                                             (Parm, OutParm, HasGetValueTypeHash)
+// struct Fgeneric_action_set_entry*       ActionData                                             (Parm, OutParm, ZeroConstructor, HasGetValueTypeHash)
 // bool*                                   FoundData                                              (Parm, OutParm, ZeroConstructor, IsPlainOldData, NoDestructor)
 
 void Ugeneric_action_lookup_table_C::GetGenericActionData(Ebehemoth_generic_action_type ActionType, struct Fgeneric_action_set_entry* ActionData, bool* FoundData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("generic_action_lookup_table_C", "GetGenericActionData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetGenericActionData", FnName));
 
 	Params::generic_action_lookup_table_C_GetGenericActionData Parms{};
 
@@ -45,16 +43,14 @@ void Ugeneric_action_lookup_table_C::GetGenericActionData(Ebehemoth_generic_acti
 
 
 // Function generic_action_lookup_table.generic_action_lookup_table_C.GenerateData
-// (Public, HasOutParams, HasDefaults, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
+// (Public, HasOutParams, BlueprintCallable, BlueprintEvent, BlueprintPure, Const)
 // Parameters:
-// TArray<struct Fobject_lookup_table_struct>*DataEntries                                            (Parm, OutParm, HasGetValueTypeHash)
+// TArray<struct Fobject_lookup_table_struct>*DataEntries                                            (Parm, OutParm, ZeroConstructor)
 
 void Ugeneric_action_lookup_table_C::GenerateData(TArray<struct Fobject_lookup_table_struct>* DataEntries) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("generic_action_lookup_table_C", "GenerateData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GenerateData", FnName));
 
 	Params::generic_action_lookup_table_C_GenerateData Parms{};
 

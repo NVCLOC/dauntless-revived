@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Arescue_manager_buff_C::ExecuteUbergraph_rescue_manager_buff(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "ExecuteUbergraph_rescue_manager_buff");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "rescue_manager_buff_C", "ExecuteUbergraph_rescue_manager_buff", FuncInfo);
 
 	Params::rescue_manager_buff_C_ExecuteUbergraph_rescue_manager_buff Parms{};
 
@@ -41,10 +39,8 @@ void Arescue_manager_buff_C::ExecuteUbergraph_rescue_manager_buff(int32 EntryPoi
 
 void Arescue_manager_buff_C::DoRespawnSparkle()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "DoRespawnSparkle");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoRespawnSparkle", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Arescue_manager_buff_C::DoRespawnSparkle()
 
 void Arescue_manager_buff_C::ClearTimers()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "ClearTimers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearTimers", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -71,10 +65,8 @@ void Arescue_manager_buff_C::ClearTimers()
 
 void Arescue_manager_buff_C::ClientSendTimer(float TimerAmount)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "ClientSendTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClientSendTimer", FnName));
 
 	Params::rescue_manager_buff_C_ClientSendTimer Parms{};
 
@@ -89,10 +81,8 @@ void Arescue_manager_buff_C::ClientSendTimer(float TimerAmount)
 
 void Arescue_manager_buff_C::ClearCeremony()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "ClearCeremony");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearCeremony", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -103,10 +93,8 @@ void Arescue_manager_buff_C::ClearCeremony()
 
 void Arescue_manager_buff_C::DoRescueCeremony()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "DoRescueCeremony");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoRescueCeremony", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -117,10 +105,8 @@ void Arescue_manager_buff_C::DoRescueCeremony()
 
 void Arescue_manager_buff_C::MulticastRescue()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "MulticastRescue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MulticastRescue", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +117,8 @@ void Arescue_manager_buff_C::MulticastRescue()
 
 void Arescue_manager_buff_C::AuthClearIsRescuing()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "AuthClearIsRescuing");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthClearIsRescuing", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -147,10 +131,8 @@ void Arescue_manager_buff_C::AuthClearIsRescuing()
 
 void Arescue_manager_buff_C::AuthStartTeleport(const struct FVector& DestLocation)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "AuthStartTeleport");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStartTeleport", FnName));
 
 	Params::rescue_manager_buff_C_AuthStartTeleport Parms{};
 
@@ -168,10 +150,8 @@ void Arescue_manager_buff_C::AuthStartTeleport(const struct FVector& DestLocatio
 
 void Arescue_manager_buff_C::AuthFoundRespawnSpot(class UEnvQueryInstanceBlueprintWrapper* QueryInstance, EEnvQueryStatus QueryStatus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "AuthFoundRespawnSpot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthFoundRespawnSpot", FnName));
 
 	Params::rescue_manager_buff_C_AuthFoundRespawnSpot Parms{};
 
@@ -187,10 +167,8 @@ void Arescue_manager_buff_C::AuthFoundRespawnSpot(class UEnvQueryInstanceBluepri
 
 void Arescue_manager_buff_C::AuthFindRescueSpot()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "AuthFindRescueSpot");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthFindRescueSpot", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +179,8 @@ void Arescue_manager_buff_C::AuthFindRescueSpot()
 
 void Arescue_manager_buff_C::ServerTryRescue()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "ServerTryRescue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ServerTryRescue", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,10 +191,8 @@ void Arescue_manager_buff_C::ServerTryRescue()
 
 void Arescue_manager_buff_C::AuthUpdateTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "AuthUpdateTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthUpdateTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -229,10 +203,8 @@ void Arescue_manager_buff_C::AuthUpdateTimer()
 
 void Arescue_manager_buff_C::ReviveTimerDone()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "ReviveTimerDone");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReviveTimerDone", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -245,10 +217,8 @@ void Arescue_manager_buff_C::ReviveTimerDone()
 
 void Arescue_manager_buff_C::OnBleedoutStateChanged_Event_0(bool NewBleedoutState)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "OnBleedoutStateChanged_Event_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBleedoutStateChanged_Event_0", FnName));
 
 	Params::rescue_manager_buff_C_OnBleedoutStateChanged_Event_0 Parms{};
 
@@ -263,10 +233,8 @@ void Arescue_manager_buff_C::OnBleedoutStateChanged_Event_0(bool NewBleedoutStat
 
 void Arescue_manager_buff_C::OnAdded()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "OnAdded");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAdded", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -279,10 +247,8 @@ void Arescue_manager_buff_C::OnAdded()
 
 void Arescue_manager_buff_C::AuthStartRescue(bool* Succeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "AuthStartRescue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AuthStartRescue", FnName));
 
 	Params::rescue_manager_buff_C_AuthStartRescue Parms{};
 
@@ -300,10 +266,8 @@ void Arescue_manager_buff_C::AuthStartRescue(bool* Succeded)
 
 void Arescue_manager_buff_C::IsRescueable(bool* IsRescueable_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "IsRescueable");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsRescueable", FnName));
 
 	Params::rescue_manager_buff_C_IsRescueable Parms{};
 
@@ -321,10 +285,8 @@ void Arescue_manager_buff_C::IsRescueable(bool* IsRescueable_0)
 
 void Arescue_manager_buff_C::LocalPlayerTryRescue(bool* LocalClientSucceeded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("rescue_manager_buff_C", "LocalPlayerTryRescue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LocalPlayerTryRescue", FnName));
 
 	Params::rescue_manager_buff_C_LocalPlayerTryRescue Parms{};
 

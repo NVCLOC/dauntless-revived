@@ -17,16 +17,14 @@
 SDK_NAMESPACE_START
 
 // Function trials_reward_panel_bpw.trials_reward_panel_bpw_C.ExecuteUbergraph_trials_reward_panel_bpw
-// (Final, UbergraphFunction, HasDefaults)
+// (Final, UbergraphFunction)
 // Parameters:
 // int32                                   EntryPoint                                             (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 
 void Utrials_reward_panel_bpw_C::ExecuteUbergraph_trials_reward_panel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trials_reward_panel_bpw_C", "ExecuteUbergraph_trials_reward_panel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "trials_reward_panel_bpw_C", "ExecuteUbergraph_trials_reward_panel_bpw", FuncInfo);
 
 	Params::trials_reward_panel_bpw_C_ExecuteUbergraph_trials_reward_panel_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Utrials_reward_panel_bpw_C::ExecuteUbergraph_trials_reward_panel_bpw(int32 
 
 void Utrials_reward_panel_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trials_reward_panel_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::trials_reward_panel_bpw_C_PreConstruct Parms{};
 
@@ -61,10 +57,8 @@ void Utrials_reward_panel_bpw_C::PreConstruct(bool IsDesignTime)
 
 void Utrials_reward_panel_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("trials_reward_panel_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

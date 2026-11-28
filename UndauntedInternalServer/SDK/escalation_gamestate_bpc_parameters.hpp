@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "escalation_chat_message_type_structs.hpp"
 #include "Archon_structs.hpp"
+#include "escalation_chat_message_type_structs.hpp"
 
 
 SDK_NAMESPACE_START

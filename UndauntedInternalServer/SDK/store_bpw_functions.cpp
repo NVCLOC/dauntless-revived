@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ustore_bpw_C::ExecuteUbergraph_store_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "ExecuteUbergraph_store_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "store_bpw_C", "ExecuteUbergraph_store_bpw", FuncInfo);
 
 	Params::store_bpw_C_ExecuteUbergraph_store_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Ustore_bpw_C::ExecuteUbergraph_store_bpw(int32 EntryPoint)
 
 void Ustore_bpw_C::OnAnimationRestricted(const class FText& RequiredWeaponName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "OnAnimationRestricted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimationRestricted", FnName));
 
 	Params::store_bpw_C_OnAnimationRestricted Parms{};
 
@@ -63,10 +59,8 @@ void Ustore_bpw_C::OnAnimationRestricted(const class FText& RequiredWeaponName)
 
 void Ustore_bpw_C::OnViewPortResizedEvent(const struct FIntPoint& Size)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "OnViewPortResizedEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnViewPortResizedEvent", FnName));
 
 	Params::store_bpw_C_OnViewPortResizedEvent Parms{};
 
@@ -81,10 +75,8 @@ void Ustore_bpw_C::OnViewPortResizedEvent(const struct FIntPoint& Size)
 
 void Ustore_bpw_C::OnUpdatedStoreItem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "OnUpdatedStoreItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedStoreItem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -95,10 +87,8 @@ void Ustore_bpw_C::OnUpdatedStoreItem()
 
 void Ustore_bpw_C::OnScreenHideBeginEvent()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "OnScreenHideBeginEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnScreenHideBeginEvent", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -109,10 +99,8 @@ void Ustore_bpw_C::OnScreenHideBeginEvent()
 
 void Ustore_bpw_C::OnStoreItemBought()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "OnStoreItemBought");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStoreItemBought", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -123,10 +111,8 @@ void Ustore_bpw_C::OnStoreItemBought()
 
 void Ustore_bpw_C::OnPlatformPurchaseFinished()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "OnPlatformPurchaseFinished");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlatformPurchaseFinished", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -137,10 +123,8 @@ void Ustore_bpw_C::OnPlatformPurchaseFinished()
 
 void Ustore_bpw_C::OnPlatformPurchaseStarted()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "OnPlatformPurchaseStarted");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlatformPurchaseStarted", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -153,10 +137,8 @@ void Ustore_bpw_C::OnPlatformPurchaseStarted()
 
 void Ustore_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::store_bpw_C_PreConstruct Parms{};
 
@@ -166,43 +148,13 @@ void Ustore_bpw_C::PreConstruct(bool IsDesignTime)
 }
 
 
-// Function store_bpw.store_bpw_C.OnStoreQueryStart
-// (Event, Protected, BlueprintEvent)
-
-void Ustore_bpw_C::OnStoreQueryStart()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "OnStoreQueryStart");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function store_bpw.store_bpw_C.OnStoreItemsUpdated
-// (Event, Protected, BlueprintEvent)
-
-void Ustore_bpw_C::OnStoreItemsUpdated()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "OnStoreItemsUpdated");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function store_bpw.store_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Ustore_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,16 +167,38 @@ void Ustore_bpw_C::Construct()
 
 class UWidget* Ustore_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("store_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::store_bpw_C_GetDefaultFocusedWidget Parms{};
 
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function store_bpw.store_bpw_C.OnStoreItemsUpdated
+// (Event, Protected, BlueprintEvent)
+
+void Ustore_bpw_C::OnStoreItemsUpdated()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStoreItemsUpdated", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function store_bpw.store_bpw_C.OnStoreQueryStart
+// (Event, Protected, BlueprintEvent)
+
+void Ustore_bpw_C::OnStoreQueryStart()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStoreQueryStart", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

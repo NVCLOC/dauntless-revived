@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
+#include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
 #include "Archon_classes.hpp"
-#include "Engine_structs.hpp"
-#include "elemental_health_updated_data_structs.hpp"
 #include "GameplayAbilities_structs.hpp"
+#include "elemental_health_updated_data_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -25,23 +25,23 @@ class Uelemental_health_updated_bpc_C final : public UArchonElementalHealthUpdat
 {
 public:
 	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x0248(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
-	TMap<EArchonElementType, struct FGameplayEffectSpecHandle> ElementalDamageSpec;                  // 0x0250(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<EArchonElementType, struct FGameplayEffectSpecHandle> ElementalDamageSpec;                  // 0x0250(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	float                                         OwnerMaxHealth;                                    // 0x02A0(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_2A4[0x4];                                      // 0x02A4(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TMap<EArchonElementType, struct FGameplayEffectSpecHandle> ElementalMaxHealthSpec;               // 0x02A8(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<EArchonElementType, struct FGameplayEffectSpecHandle> ElementalMaxHealthSpec;               // 0x02A8(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	class UAbilitySystemComponent*                OwnerAbilitySystem;                                // 0x02F8(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<EArchonElementType, class UClass*>       DebuffsOnProc;                                     // 0x0300(0x0050)(Edit, BlueprintVisible)
-	TMap<EArchonElementType, class UClass*>       BuffsOnProc;                                       // 0x0350(0x0050)(Edit, BlueprintVisible)
+	TMap<EArchonElementType, class UClass*>       DebuffsOnProc;                                     // 0x0300(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
+	TMap<EArchonElementType, class UClass*>       BuffsOnProc;                                       // 0x0350(0x0050)(Edit, BlueprintVisible, ZeroConstructor)
 	class UArchonBuffableComponent*               OwnerBuffComponent;                                // 0x03A0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<class FName, EArchonElementType>         ActivatedElementalDebuffs;                         // 0x03A8(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
+	TMap<class FName, EArchonElementType>         ActivatedElementalDebuffs;                         // 0x03A8(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
 	float                                         DamagePerHit;                                      // 0x03F8(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_3FC[0x4];                                      // 0x03FC(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Felemental_health_updated_data         ElementalHealthStageData;                          // 0x0400(0x0050)(Edit, BlueprintVisible, BlueprintReadOnly, HasGetValueTypeHash)
+	struct Felemental_health_updated_data         ElementalHealthStageData;                          // 0x0400(0x0050)(Edit, BlueprintVisible, BlueprintReadOnly, ZeroConstructor, HasGetValueTypeHash)
 	bool                                          DebugData;                                         // 0x0450(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_451[0x7];                                      // 0x0451(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
 	class Ufloating_combat_text_bpc_C*            OwnerCombatTextComponent;                          // 0x0458(0x0008)(Edit, BlueprintVisible, Net, ZeroConstructor, DisableEditOnInstance, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TMap<EArchonElementType, class UParticleSystem*> VFXOnCloseToProc;                               // 0x0460(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance)
-	TMap<EArchonElementType, class UParticleSystemComponent*> SpawnedCloseToProcEmitters;            // 0x04B0(0x0050)(Edit, BlueprintVisible, DisableEditOnInstance, ContainsInstancedReference)
+	TMap<EArchonElementType, class UParticleSystem*> VFXOnCloseToProc;                               // 0x0460(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance)
+	TMap<EArchonElementType, class UParticleSystemComponent*> SpawnedCloseToProcEmitters;            // 0x04B0(0x0050)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, ContainsInstancedReference)
 	float                                         CloseToProcTheshold;                               // 0x0500(0x0004)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	bool                                          RunTick;                                           // 0x0504(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 	bool                                          Debug1HitElementalProc;                            // 0x0505(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)

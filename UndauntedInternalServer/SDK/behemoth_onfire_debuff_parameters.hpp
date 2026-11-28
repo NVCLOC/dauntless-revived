@@ -10,11 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "AkAudio_structs.hpp"
-#include "CoreUObject_structs.hpp"
 #include "GameplayTags_structs.hpp"
+#include "AkAudio_structs.hpp"
 #include "Engine_structs.hpp"
 #include "Archon_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -45,10 +45,10 @@ public:
 	TScriptInterface<class Igame_entity_interface_C> K2Node_DynamicCast_AsGame_Entity_Interface;     // 0x0070(0x0010)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	bool                                          K2Node_DynamicCast_bSuccess;                       // 0x0080(0x0001)(ZeroConstructor, IsPlainOldData, NoDestructor)
 	uint8                                         Pad_81[0x7];                                       // 0x0081(0x0007)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class Umonsterpart_bpc_C*>             CallFunc_K2_GetComponentsByClass_ReturnValue;      // 0x0088(0x0010)(ReferenceParm, ContainsInstancedReference, HasGetValueTypeHash)
+	TArray<class Umonsterpart_bpc_C*>             CallFunc_K2_GetComponentsByClass_ReturnValue;      // 0x0088(0x0010)(ZeroConstructor, ReferenceParm, ContainsInstancedReference)
 	class USkeletalMeshComponent*                 CallFunc_GetMesh_SkeletalMesh;                     // 0x0098(0x0008)(ZeroConstructor, InstancedReference, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	class AController*                            CallFunc_GetInstigatorController_ReturnValue;      // 0x00A0(0x0008)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x00A8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FGameplayTag>                   K2Node_MakeArray_Array;                            // 0x00A8(0x0010)(ZeroConstructor, ReferenceParm)
 	TDelegate<void(class UObject* WorldContext, EAkCallbackType CallbackType, int32 PlayingID, float EstimatedDuration)> Temp_delegate_Variable_1; // 0x00B8(0x0010)(ConstParm, ZeroConstructor, NoDestructor)
 	struct FArchonExtendedDamageInfo              K2Node_MakeStruct_ArchonExtendedDamageInfo;        // 0x00C8(0x0020)()
 	struct FVector                                CallFunc_MakeVector_ReturnValue;                   // 0x00E8(0x000C)(ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)

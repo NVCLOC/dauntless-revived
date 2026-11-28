@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_mastery_experience_C::ExecuteUbergraph_w_mastery_experience(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_experience_C", "ExecuteUbergraph_w_mastery_experience");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_mastery_experience_C", "ExecuteUbergraph_w_mastery_experience", FuncInfo);
 
 	Params::w_mastery_experience_C_ExecuteUbergraph_w_mastery_experience Parms{};
 
@@ -41,10 +39,8 @@ void Uw_mastery_experience_C::ExecuteUbergraph_w_mastery_experience(int32 EntryP
 
 void Uw_mastery_experience_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_mastery_experience_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

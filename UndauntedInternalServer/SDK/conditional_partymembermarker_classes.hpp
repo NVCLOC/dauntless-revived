@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "conditional_marker_classes.hpp"
 #include "Engine_structs.hpp"
+#include "conditional_marker_classes.hpp"
 
 
 SDK_NAMESPACE_START

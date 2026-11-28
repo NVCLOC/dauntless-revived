@@ -12,10 +12,10 @@
 
 #include "PhoenixAnimationCore_structs.hpp"
 #include "PhoenixGameplayCore_structs.hpp"
-#include "PhoenixGameplayBase_structs.hpp"
 #include "Engine_structs.hpp"
-#include "CoreUObject_structs.hpp"
+#include "PhoenixGameplayBase_structs.hpp"
 #include "AIModule_structs.hpp"
+#include "CoreUObject_structs.hpp"
 
 
 SDK_NAMESPACE_START
@@ -201,7 +201,7 @@ DUMPER7_ASSERTS_PhxActorPool_FinishSpawningActorFromPool;
 struct PhxActorPool_GetAllocatedActors final
 {
 public:
-	TArray<class AActor*>                         ReturnValue;                                       // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class AActor*>                         ReturnValue;                                       // 0x0000(0x0010)(ConstParm, Parm, OutParm, ZeroConstructor, ReturnParm, ReferenceParm, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_PhxActorPool_GetAllocatedActors;
 
@@ -714,7 +714,7 @@ struct PhxGameplayActionComponent_FindActiveGameplayActionsByClass final
 {
 public:
 	TSubclassOf<class UPhxBaseGameplayAction>     ActionClass;                                       // 0x0000(0x0008)(Parm, ZeroConstructor, IsPlainOldData, NoDestructor, UObjectWrapper, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	TArray<class UPhxBaseGameplayAction*>         OutGameplayActions;                                // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
+	TArray<class UPhxBaseGameplayAction*>         OutGameplayActions;                                // 0x0008(0x0010)(Parm, OutParm, ZeroConstructor, NativeAccessSpecifierPublic)
 };
 DUMPER7_ASSERTS_PhxGameplayActionComponent_FindActiveGameplayActionsByClass;
 

@@ -34,7 +34,7 @@
 #include "TrialsSchedule.h"
 #include "AutoPressStart.h"
 #include "CellFusionTime.h"
-#include "NoPlatinumPrice.h"
+// #include "NoPlatinumPrice.h"  // 1.4.3 QoL stub
 #include "RamsStorePilot.h"
 #include "DeveloperStyle.h"
 #include "DualSense.h"
@@ -64,33 +64,30 @@ static void BootLog(const char* Msg) {
 // 1.4.3 runtime vtable probe: logs the image-base-relative RVAs of live UE4
 // object vtables, bypassing the missing RTTI in the static binary.
 static void VtableProbeThread() {
+    UGameEngine* Engine = nullptr;
+    UWorld* World = nullptr;
     for (int Attempt = 0; Attempt < 120; ++Attempt) {
-        TUObjectArray* Objects = UObject::GObjects.GetTypedPtr();
-        if (Objects && Objects->Num() > 0) break;
+        Engine = UGameEngine::GetEngine();
+        World = UWorld::GetWorld();
+        if (Engine && World) break;
         Sleep(1000);
     }
-    TUObjectArray* Objects = UObject::GObjects.GetTypedPtr();
-    if (!Objects) { BootLog("VtableProbe: no GObjects"); return; }
-    const int32 Count = Objects->Num();
-    BootLog("VtableProbe: scanning objects");
-    int NumEngine = 0, NumWorld = 0, NumDriver = 0;
-    for (int32 i = 0; i < Count; ++i) {
-        UObject* Object = Objects->GetByIndex(i);
-        if (!Object) continue;
-        uintptr_t VTable = *reinterpret_cast<uintptr_t*>(Object);
-        uintptr_t ImageBase = InSDKUtils::GetImageBase();
-        uintptr_t RVA = VTable >= ImageBase ? VTable - ImageBase : 0;
-        char Line[160];
-        if (Object->IsA(UGameEngine::StaticClass()) && NumEngine++ < 3)
-            snprintf(Line, sizeof(Line), "UGameEngine vtable RVA=0x%llX", (unsigned long long)RVA), BootLog(Line);
-        else if (Object->IsA(UWorld::StaticClass()) && NumWorld++ < 3)
-            snprintf(Line, sizeof(Line), "UWorld vtable RVA=0x%llX", (unsigned long long)RVA), BootLog(Line);
-        else if (Object->IsA(UNetDriver::StaticClass()) && NumDriver++ < 3)
-            snprintf(Line, sizeof(Line), "UNetDriver vtable RVA=0x%llX", (unsigned long long)RVA), BootLog(Line);
-    }
+    uintptr_t ImageBase = InSDKUtils::GetImageBase();
+    char Line[160];
+    if (Engine) {
+        uintptr_t V = *reinterpret_cast<uintptr_t*>(Engine);
+        snprintf(Line, sizeof(Line), "UGameEngine vtable RVA=0x%llX", (unsigned long long)(V - ImageBase)); BootLog(Line);
+    } else BootLog("UGameEngine not found");
+    if (World) {
+        uintptr_t V = *reinterpret_cast<uintptr_t*>(World);
+        snprintf(Line, sizeof(Line), "UWorld vtable RVA=0x%llX", (unsigned long long)(V - ImageBase)); BootLog(Line);
+        if (World->NetDriver) {
+            V = *reinterpret_cast<uintptr_t*>(World->NetDriver);
+            snprintf(Line, sizeof(Line), "UNetDriver vtable RVA=0x%llX", (unsigned long long)(V - ImageBase)); BootLog(Line);
+        } else BootLog("UNetDriver null");
+    } else BootLog("UWorld not found");
     BootLog("VtableProbe: done");
 }
-
 namespace Globals {
     static bool AmServer = false;
     static uintptr_t BaseAddress = 0x0;
@@ -617,7 +614,7 @@ void* OrigFixupNetworkNotify = nullptr;
 
 void* FixupNetworkNotifyHook(void* a1) {
     if(UWorld::GetWorld())
-        *(void**)((uintptr_t)a1 + 0x208) = &UWorld::GetWorld()->NetworkNotify;
+        // 1.4.3: UWorld::NetworkNotify not mapped yet
 
     return reinterpret_cast<void* (*)(void*)>(OrigFixupNetworkNotify)(a1);
 }
@@ -887,7 +884,7 @@ static bool IsPotionPurchaseQuestOpen() {
     return false;
 }
 
-#include "GrannyPurchaseTabs.h"
+// #include "GrannyPurchaseTabs.h"  // 1.4.3 QoL stub
 #include "CreatorRewardRefresh.h"
 
 
@@ -900,8 +897,8 @@ void ProcessEventClientHook(UObject* Object, UFunction* Function, void* Parms) {
     CellFusionTime::Tick();
     AutoPressStart::OnProcessEvent(Object, Function);
     DualSenseIcons::OnProcessEvent();
-    NoPlatinumPrice::OnProcessEvent(Object);
-    GrannyPurchaseTabs::Observe(Object);
+    // 1.4.3: NoPlatinumPrice disabled
+    // 1.4.3: GrannyPurchaseTabs disabled
     CreatorRewardRefresh::OnProcessEvent(Object, Function);
 
 
@@ -931,7 +928,7 @@ bool DidDoTravelReset = false;
 void ProcessEventHook(UObject* Object, UFunction* Function, void* Parms) {
     // This hook is installed only in game servers. Never inspect RPC arguments
     // or infer bans from timing, movement corrections, or server-side calls.
-    if (Function && (Function->FunctionFlags & static_cast<uint32_t>(EFunctionFlags::NetServer))) {
+    if (Function && (static_cast<uint32_t>(Function->FunctionFlags) & static_cast<uint32_t>(EFunctionFlags::NetServer))) {
         static thread_local std::map<UFunction*, bool> GuardDecisions;
         auto [Entry, Inserted] = GuardDecisions.try_emplace(Function, false);
         if (Inserted) {
@@ -1283,10 +1280,8 @@ void Init() {
 
     // 1.4.3: MainThread uses 1.4.4 GWorld/GObjects offsets from the SDK; disabled
     // until those globals are relocated.
-    // VtableProbeThread disabled: walking GObjects with the 1.4.4 SDK struct
-    // layout caused heap corruption (0xC0000374) in the 1.4.3 headless server.
-    // DWORD probeThreadId;
-    // CreateThread(nullptr, 0x1000, (LPTHREAD_START_ROUTINE)VtableProbeThread, nullptr, 0, &probeThreadId);
+    DWORD probeThreadId;
+    CreateThread(nullptr, 0x1000, (LPTHREAD_START_ROUTINE)VtableProbeThread, nullptr, 0, &probeThreadId);
 }
 
 BOOL APIENTRY DllMain( HMODULE hModule,
@@ -1308,6 +1303,10 @@ BOOL APIENTRY DllMain( HMODULE hModule,
     }
     return TRUE;
 }
+
+
+
+
 
 
 

@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_store_item_bpw_C::ExecuteUbergraph_w_store_item_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "ExecuteUbergraph_w_store_item_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_store_item_bpw_C", "ExecuteUbergraph_w_store_item_bpw", FuncInfo);
 
 	Params::w_store_item_bpw_C_ExecuteUbergraph_w_store_item_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_store_item_bpw_C::ExecuteUbergraph_w_store_item_bpw(int32 EntryPoint)
 
 void Uw_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_5_OnBu
 
 void Uw_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_4_OnBu
 
 void Uw_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_3_OnBu
 
 void Uw_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -99,10 +89,8 @@ void Uw_store_item_bpw_C::BndEvt__ActualButton_K2Node_ComponentBoundEvent_2_OnBu
 
 void Uw_store_item_bpw_C::OnTimeRemainingUpdate(float SecondsRemaining)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "OnTimeRemainingUpdate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTimeRemainingUpdate", FnName));
 
 	Params::w_store_item_bpw_C_OnTimeRemainingUpdate Parms{};
 
@@ -117,10 +105,8 @@ void Uw_store_item_bpw_C::OnTimeRemainingUpdate(float SecondsRemaining)
 
 void Uw_store_item_bpw_C::OnUpdatedViewModel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "OnUpdatedViewModel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdatedViewModel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -131,10 +117,8 @@ void Uw_store_item_bpw_C::OnUpdatedViewModel()
 
 void Uw_store_item_bpw_C::DisableItem()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "DisableItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableItem", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -145,10 +129,8 @@ void Uw_store_item_bpw_C::DisableItem()
 
 void Uw_store_item_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -161,10 +143,8 @@ void Uw_store_item_bpw_C::Construct()
 
 class UWidget* Uw_store_item_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::w_store_item_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -179,10 +159,8 @@ class UWidget* Uw_store_item_bpw_C::GetDefaultFocusedWidget()
 
 void Uw_store_item_bpw_C::RefreshDisabledState()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_store_item_bpw_C", "RefreshDisabledState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshDisabledState", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

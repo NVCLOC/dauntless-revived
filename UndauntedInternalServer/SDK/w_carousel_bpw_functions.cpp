@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_carousel_bpw_C::ExecuteUbergraph_w_carousel_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "ExecuteUbergraph_w_carousel_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_carousel_bpw_C", "ExecuteUbergraph_w_carousel_bpw", FuncInfo);
 
 	Params::w_carousel_bpw_C_ExecuteUbergraph_w_carousel_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Uw_carousel_bpw_C::ExecuteUbergraph_w_carousel_bpw(int32 EntryPoint)
 
 void Uw_carousel_bpw_C::BndEvt__row_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "BndEvt__row_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__row_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,10 +53,8 @@ void Uw_carousel_bpw_C::BndEvt__row_button_K2Node_ComponentBoundEvent_1_OnButton
 
 void Uw_carousel_bpw_C::Update_Button_Hints_Visibility(bool bHasFocus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "Update Button Hints Visibility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update Button Hints Visibility", FnName));
 
 	Params::w_carousel_bpw_C_Update_Button_Hints_Visibility Parms{};
 
@@ -77,10 +71,8 @@ void Uw_carousel_bpw_C::Update_Button_Hints_Visibility(bool bHasFocus)
 
 void Uw_carousel_bpw_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::w_carousel_bpw_C_OnInputSwap Parms{};
 
@@ -95,10 +87,8 @@ void Uw_carousel_bpw_C::OnInputSwap(const bool bUsingGamepad)
 
 void Uw_carousel_bpw_C::BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +103,8 @@ void Uw_carousel_bpw_C::BndEvt__row_button_K2Node_ComponentBoundEvent_0_OnButton
 
 void Uw_carousel_bpw_C::OnManipulated(ECarouselManipulationType ManipType, bool Changed, int32 Value)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "OnManipulated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnManipulated", FnName));
 
 	Params::w_carousel_bpw_C_OnManipulated Parms{};
 
@@ -135,10 +123,8 @@ void Uw_carousel_bpw_C::OnManipulated(ECarouselManipulationType ManipType, bool 
 
 void Uw_carousel_bpw_C::PreConstruct(bool IsDesignTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "PreConstruct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PreConstruct", FnName));
 
 	Params::w_carousel_bpw_C_PreConstruct Parms{};
 
@@ -148,71 +134,15 @@ void Uw_carousel_bpw_C::PreConstruct(bool IsDesignTime)
 }
 
 
-// Function w_carousel_bpw.w_carousel_bpw_C.OnUpdateSideButtons
-// (Event, Protected, BlueprintEvent)
-
-void Uw_carousel_bpw_C::OnUpdateSideButtons()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "OnUpdateSideButtons");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
 // Function w_carousel_bpw.w_carousel_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uw_carousel_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_carousel_bpw.w_carousel_bpw_C.OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uw_carousel_bpw_C::OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9");
-
-	Params::w_carousel_bpw_C_OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9 Parms{};
-
-	Parms.Loaded = Loaded;
-
-	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_carousel_bpw.w_carousel_bpw_C.OnLoaded_2CAB73E745B169E67523B8912BE2691B
-// (BlueprintCallable, BlueprintEvent)
-// Parameters:
-// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-
-void Uw_carousel_bpw_C::OnLoaded_2CAB73E745B169E67523B8912BE2691B(class UObject* Loaded)
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "OnLoaded_2CAB73E745B169E67523B8912BE2691B");
-
-	Params::w_carousel_bpw_C_OnLoaded_2CAB73E745B169E67523B8912BE2691B Parms{};
-
-	Parms.Loaded = Loaded;
-
-	UObject::ProcessEvent(Func, &Parms);
 }
 
 
@@ -225,10 +155,8 @@ void Uw_carousel_bpw_C::OnLoaded_2CAB73E745B169E67523B8912BE2691B(class UObject*
 
 struct FEventReply Uw_carousel_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_carousel_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_carousel_bpw_C_OnFocusReceived Parms{};
 
@@ -238,6 +166,54 @@ struct FEventReply Uw_carousel_bpw_C::OnFocusReceived(const struct FGeometry& My
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function w_carousel_bpw.w_carousel_bpw_C.OnLoaded_2CAB73E745B169E67523B8912BE2691B
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uw_carousel_bpw_C::OnLoaded_2CAB73E745B169E67523B8912BE2691B(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_2CAB73E745B169E67523B8912BE2691B", FnName));
+
+	Params::w_carousel_bpw_C_OnLoaded_2CAB73E745B169E67523B8912BE2691B Parms{};
+
+	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_carousel_bpw.w_carousel_bpw_C.OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9
+// (BlueprintCallable, BlueprintEvent)
+// Parameters:
+// class UObject*                          Loaded                                                 (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
+
+void Uw_carousel_bpw_C::OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9(class UObject* Loaded)
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9", FnName));
+
+	Params::w_carousel_bpw_C_OnLoaded_4D63FAC446D0843FCB4EDA97ECAC28F9 Parms{};
+
+	Parms.Loaded = Loaded;
+
+	UObject::ProcessEvent(Func, &Parms);
+}
+
+
+// Function w_carousel_bpw.w_carousel_bpw_C.OnUpdateSideButtons
+// (Event, Protected, BlueprintEvent)
+
+void Uw_carousel_bpw_C::OnUpdateSideButtons()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateSideButtons", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 

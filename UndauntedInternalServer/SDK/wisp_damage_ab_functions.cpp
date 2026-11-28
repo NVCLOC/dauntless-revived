@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uwisp_damage_ab_C::ExecuteUbergraph_wisp_damage_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("wisp_damage_ab_C", "ExecuteUbergraph_wisp_damage_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "wisp_damage_ab_C", "ExecuteUbergraph_wisp_damage_ab", FuncInfo);
 
 	Params::wisp_damage_ab_C_ExecuteUbergraph_wisp_damage_ab Parms{};
 
@@ -41,10 +39,8 @@ void Uwisp_damage_ab_C::ExecuteUbergraph_wisp_damage_ab(int32 EntryPoint)
 
 void Uwisp_damage_ab_C::K2_ActivateAbility()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("wisp_damage_ab_C", "K2_ActivateAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

@@ -28,7 +28,7 @@ public:
 	uint8                                         Pad_5[0x3];                                        // 0x0005(0x0003)(Fixing Size After Last Property [ Dumper-7 ])
 	float                                         DelayAfterDeathBeforeDissolve_12_BF65FBEA4583569FF6942D9D01DC13DD; // 0x0008(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_C[0x4];                                        // 0x000C(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	struct Ftuning_data_array                     AdditionalTuningPresets_26_D39DA6D148C1937B04A2F18CA4DA0C32; // 0x0010(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	struct Ftuning_data_array                     AdditionalTuningPresets_26_D39DA6D148C1937B04A2F18CA4DA0C32; // 0x0010(0x0010)(Edit, BlueprintVisible, ZeroConstructor, HasGetValueTypeHash)
 };
 DUMPER7_ASSERTS_Fbehemoth_spawn_params;
 

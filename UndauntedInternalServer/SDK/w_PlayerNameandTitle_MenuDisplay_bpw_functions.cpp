@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_PlayerNameandTitle_MenuDisplay_bpw_C::ExecuteUbergraph_w_PlayerNameandTitle_MenuDisplay_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_PlayerNameandTitle_MenuDisplay_bpw_C", "ExecuteUbergraph_w_PlayerNameandTitle_MenuDisplay_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_PlayerNameandTitle_MenuDisplay_bpw_C", "ExecuteUbergraph_w_PlayerNameandTitle_MenuDisplay_bpw", FuncInfo);
 
 	Params::w_PlayerNameandTitle_MenuDisplay_bpw_C_ExecuteUbergraph_w_PlayerNameandTitle_MenuDisplay_bpw Parms{};
 
@@ -36,15 +34,37 @@ void Uw_PlayerNameandTitle_MenuDisplay_bpw_C::ExecuteUbergraph_w_PlayerNameandTi
 }
 
 
+// Function w_PlayerNameandTitle_MenuDisplay_bpw.w_PlayerNameandTitle_MenuDisplay_bpw_C.BindEvents
+// (BlueprintCallable, BlueprintEvent)
+
+void Uw_PlayerNameandTitle_MenuDisplay_bpw_C::BindEvents()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BindEvents", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
 // Function w_PlayerNameandTitle_MenuDisplay_bpw.w_PlayerNameandTitle_MenuDisplay_bpw_C.Construct
 // (BlueprintCosmetic, Event, Public, BlueprintEvent)
 
 void Uw_PlayerNameandTitle_MenuDisplay_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_PlayerNameandTitle_MenuDisplay_bpw_C", "Construct");
+	UObject::ProcessEvent(Func, nullptr);
+}
+
+
+// Function w_PlayerNameandTitle_MenuDisplay_bpw.w_PlayerNameandTitle_MenuDisplay_bpw_C.OnLoadoutChanged
+// (BlueprintCallable, BlueprintEvent)
+
+void Uw_PlayerNameandTitle_MenuDisplay_bpw_C::OnLoadoutChanged()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoadoutChanged", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -57,44 +77,14 @@ void Uw_PlayerNameandTitle_MenuDisplay_bpw_C::Construct()
 
 void Uw_PlayerNameandTitle_MenuDisplay_bpw_C::UpdateTitleDisplay(const class FString& ItemId)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_PlayerNameandTitle_MenuDisplay_bpw_C", "UpdateTitleDisplay");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateTitleDisplay", FnName));
 
 	Params::w_PlayerNameandTitle_MenuDisplay_bpw_C_UpdateTitleDisplay Parms{};
 
 	Parms.ItemId = std::move(ItemId);
 
 	UObject::ProcessEvent(Func, &Parms);
-}
-
-
-// Function w_PlayerNameandTitle_MenuDisplay_bpw.w_PlayerNameandTitle_MenuDisplay_bpw_C.OnLoadoutChanged
-// (BlueprintCallable, BlueprintEvent)
-
-void Uw_PlayerNameandTitle_MenuDisplay_bpw_C::OnLoadoutChanged()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_PlayerNameandTitle_MenuDisplay_bpw_C", "OnLoadoutChanged");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_PlayerNameandTitle_MenuDisplay_bpw.w_PlayerNameandTitle_MenuDisplay_bpw_C.BindEvents
-// (BlueprintCallable, BlueprintEvent)
-
-void Uw_PlayerNameandTitle_MenuDisplay_bpw_C::BindEvents()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_PlayerNameandTitle_MenuDisplay_bpw_C", "BindEvents");
-
-	UObject::ProcessEvent(Func, nullptr);
 }
 
 

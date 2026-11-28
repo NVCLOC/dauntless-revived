@@ -95,7 +95,7 @@ public:
 	class FText                                   Temp_text_Variable_13;                             // 0x0458(0x0018)()
 	class FText                                   K2Node_Select_Default_6;                           // 0x0470(0x0018)()
 	struct FFormatArgumentData                    K2Node_MakeStruct_FormatArgumentData_6;            // 0x0488(0x0040)(HasGetValueTypeHash)
-	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x04C8(0x0010)(ReferenceParm, HasGetValueTypeHash)
+	TArray<struct FFormatArgumentData>            K2Node_MakeArray_Array;                            // 0x04C8(0x0010)(ZeroConstructor, ReferenceParm)
 	class FText                                   CallFunc_Format_ReturnValue;                       // 0x04D8(0x0018)()
 };
 DUMPER7_ASSERTS_armstrong_power_customtext_C_GenerateTextNative;

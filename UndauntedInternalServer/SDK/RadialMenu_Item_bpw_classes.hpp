@@ -10,18 +10,18 @@
 
 #include "Basic.hpp"
 
-#include "Archon_classes.hpp"
 #include "Engine_structs.hpp"
+#include "Archon_classes.hpp"
 
 
 SDK_NAMESPACE_START
 
 // WidgetBlueprintGeneratedClass RadialMenu_Item_bpw.RadialMenu_Item_bpw_C
-// 0x0008 (0x03E0 - 0x03D8)
+// 0x0008 (0x03D8 - 0x03D0)
 class URadialMenu_Item_bpw_C final : public UArchonRadialMenuItem
 {
 public:
-	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D8(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
+	struct FPointerToUberGraphFrame               UberGraphFrame;                                    // 0x03D0(0x0008)(ZeroConstructor, Transient, DuplicateTransient)
 
 public:
 	void ExecuteUbergraph_RadialMenu_Item_bpw(int32 EntryPoint);

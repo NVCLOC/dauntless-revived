@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ustatus_effect_chilled_ab_C::ExecuteUbergraph_status_effect_chilled_ab(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_chilled_ab_C", "ExecuteUbergraph_status_effect_chilled_ab");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "status_effect_chilled_ab_C", "ExecuteUbergraph_status_effect_chilled_ab", FuncInfo);
 
 	Params::status_effect_chilled_ab_C_ExecuteUbergraph_status_effect_chilled_ab Parms{};
 
@@ -43,10 +41,8 @@ void Ustatus_effect_chilled_ab_C::ExecuteUbergraph_status_effect_chilled_ab(int3
 
 void Ustatus_effect_chilled_ab_C::K2_OnEndAbility(bool bWasCancelled)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_chilled_ab_C", "K2_OnEndAbility");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_OnEndAbility", FnName));
 
 	Params::status_effect_chilled_ab_C_K2_OnEndAbility Parms{};
 
@@ -63,10 +59,8 @@ void Ustatus_effect_chilled_ab_C::K2_OnEndAbility(bool bWasCancelled)
 
 void Ustatus_effect_chilled_ab_C::K2_ActivateAbilityFromEvent(const struct FGameplayEventData& EventData)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_chilled_ab_C", "K2_ActivateAbilityFromEvent");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbilityFromEvent", FnName));
 
 	Params::status_effect_chilled_ab_C_K2_ActivateAbilityFromEvent Parms{};
 
@@ -81,10 +75,8 @@ void Ustatus_effect_chilled_ab_C::K2_ActivateAbilityFromEvent(const struct FGame
 
 void Ustatus_effect_chilled_ab_C::OnFinish_494B1AF24F5F68C22102F09F3AEA900B()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("status_effect_chilled_ab_C", "OnFinish_494B1AF24F5F68C22102F09F3AEA900B");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_494B1AF24F5F68C22102F09F3AEA900B", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

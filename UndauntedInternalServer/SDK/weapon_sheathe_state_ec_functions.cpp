@@ -24,10 +24,8 @@ SDK_NAMESPACE_START
 
 bool Uweapon_sheathe_state_ec_C::Evaluate(const struct FConditionParams& Params_0) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_state_ec_C", "Evaluate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Evaluate", FnName));
 
 	Params::weapon_sheathe_state_ec_C_Evaluate Parms{};
 
@@ -46,10 +44,8 @@ bool Uweapon_sheathe_state_ec_C::Evaluate(const struct FConditionParams& Params_
 
 class FString Uweapon_sheathe_state_ec_C::GetConditionName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("weapon_sheathe_state_ec_C", "GetConditionName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetConditionName", FnName));
 
 	Params::weapon_sheathe_state_ec_C_GetConditionName Parms{};
 

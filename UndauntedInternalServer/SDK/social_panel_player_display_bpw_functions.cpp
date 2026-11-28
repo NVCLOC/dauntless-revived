@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Usocial_panel_player_display_bpw_C::ExecuteUbergraph_social_panel_player_display_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_player_display_bpw_C", "ExecuteUbergraph_social_panel_player_display_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "social_panel_player_display_bpw_C", "ExecuteUbergraph_social_panel_player_display_bpw", FuncInfo);
 
 	Params::social_panel_player_display_bpw_C_ExecuteUbergraph_social_panel_player_display_bpw Parms{};
 
@@ -43,10 +41,8 @@ void Usocial_panel_player_display_bpw_C::ExecuteUbergraph_social_panel_player_di
 
 void Usocial_panel_player_display_bpw_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_player_display_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::social_panel_player_display_bpw_C_InputSwap Parms{};
 
@@ -61,10 +57,8 @@ void Usocial_panel_player_display_bpw_C::InputSwap(const bool UsingGamepad)
 
 void Usocial_panel_player_display_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_player_display_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Usocial_panel_player_display_bpw_C::Construct()
 
 class UWidget* Usocial_panel_player_display_bpw_C::On_ContextMenuAnchor_GetMenuContent_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_player_display_bpw_C", "On_ContextMenuAnchor_GetMenuContent_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On_ContextMenuAnchor_GetMenuContent_0", FnName));
 
 	Params::social_panel_player_display_bpw_C_On_ContextMenuAnchor_GetMenuContent_0 Parms{};
 
@@ -99,10 +91,8 @@ class UWidget* Usocial_panel_player_display_bpw_C::On_ContextMenuAnchor_GetMenuC
 
 struct FEventReply Usocial_panel_player_display_bpw_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("social_panel_player_display_bpw_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::social_panel_player_display_bpw_C_OnFocusReceived Parms{};
 

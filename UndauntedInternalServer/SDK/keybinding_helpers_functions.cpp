@@ -28,10 +28,8 @@ SDK_NAMESPACE_START
 
 void Ukeybinding_helpers_C::IsKeyBlacklistedForKeybind(const struct FKey& Key, class APlayerController* PlayerController, class UObject* __WorldContext, bool* Blacklisted, class FText* UserFacingKeyName, class FText* UserFacingPurpose)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("keybinding_helpers_C", "IsKeyBlacklistedForKeybind");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "keybinding_helpers_C", "IsKeyBlacklistedForKeybind", FuncInfo);
 
 	Params::keybinding_helpers_C_IsKeyBlacklistedForKeybind Parms{};
 
@@ -63,10 +61,8 @@ void Ukeybinding_helpers_C::IsKeyBlacklistedForKeybind(const struct FKey& Key, c
 
 void Ukeybinding_helpers_C::FindKeybindingByNameForCurrentInput(class APlayerController* PlayerController, class FName Name_0, class UObject* __WorldContext, bool* KeyFound, struct FKey* Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("keybinding_helpers_C", "FindKeybindingByNameForCurrentInput");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "keybinding_helpers_C", "FindKeybindingByNameForCurrentInput", FuncInfo);
 
 	Params::keybinding_helpers_C_FindKeybindingByNameForCurrentInput Parms{};
 
@@ -94,10 +90,8 @@ void Ukeybinding_helpers_C::FindKeybindingByNameForCurrentInput(class APlayerCon
 
 void Ukeybinding_helpers_C::GetKeybindingOptionRow(class FName ActionMapping, class UObject* __WorldContext, struct FUI_Options_Keybinding* OutputKeybinding, bool* Success)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("keybinding_helpers_C", "GetKeybindingOptionRow");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "keybinding_helpers_C", "GetKeybindingOptionRow", FuncInfo);
 
 	Params::keybinding_helpers_C_GetKeybindingOptionRow Parms{};
 
@@ -126,10 +120,8 @@ void Ukeybinding_helpers_C::GetKeybindingOptionRow(class FName ActionMapping, cl
 
 void Ukeybinding_helpers_C::FindKeybindingByNameForKeyboard(class APlayerController* Player_Controller, class FName Name_0, EActionKeyMappingType BindingSlot, class UObject* __WorldContext, bool* KeyFound, struct FKey* Key)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("keybinding_helpers_C", "FindKeybindingByNameForKeyboard");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "keybinding_helpers_C", "FindKeybindingByNameForKeyboard", FuncInfo);
 
 	Params::keybinding_helpers_C_FindKeybindingByNameForKeyboard Parms{};
 

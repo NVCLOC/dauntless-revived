@@ -25,10 +25,8 @@ SDK_NAMESPACE_START
 
 void Uinput_key_function_library_C::GetInputKeyDisplayName(const struct FKey& Key, class UObject* __WorldContext, class FText* Display_Name)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = StaticClass()->GetFunction("input_key_function_library_C", "GetInputKeyDisplayName");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(StaticClass(), "input_key_function_library_C", "GetInputKeyDisplayName", FuncInfo);
 
 	Params::input_key_function_library_C_GetInputKeyDisplayName Parms{};
 

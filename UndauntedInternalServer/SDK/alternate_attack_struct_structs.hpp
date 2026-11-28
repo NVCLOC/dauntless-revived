@@ -22,7 +22,7 @@ struct Falternate_attack_struct final
 {
 public:
 	struct Fblackboard_comparison                 Comparison_2_F3B6197E4A217F2EBF21B0A442E1F779;     // 0x0000(0x0050)(Edit, BlueprintVisible, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
-	TArray<struct Fmontage_probability>           AlternateAttacks_10_FD418668401DFE2A7C36BBAFAAE928E5; // 0x0050(0x0010)(Edit, BlueprintVisible, HasGetValueTypeHash)
+	TArray<struct Fmontage_probability>           AlternateAttacks_10_FD418668401DFE2A7C36BBAFAAE928E5; // 0x0050(0x0010)(Edit, BlueprintVisible, ZeroConstructor)
 };
 DUMPER7_ASSERTS_Falternate_attack_struct;
 

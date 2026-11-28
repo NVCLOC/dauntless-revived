@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ugame_content_timer_bpw_C::ExecuteUbergraph_game_content_timer_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("game_content_timer_bpw_C", "ExecuteUbergraph_game_content_timer_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "game_content_timer_bpw_C", "ExecuteUbergraph_game_content_timer_bpw", FuncInfo);
 
 	Params::game_content_timer_bpw_C_ExecuteUbergraph_game_content_timer_bpw Parms{};
 
@@ -44,10 +42,8 @@ void Ugame_content_timer_bpw_C::ExecuteUbergraph_game_content_timer_bpw(int32 En
 
 void Ugame_content_timer_bpw_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("game_content_timer_bpw_C", "Tick");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Tick", FnName));
 
 	Params::game_content_timer_bpw_C_Tick Parms{};
 
@@ -63,10 +59,8 @@ void Ugame_content_timer_bpw_C::Tick(const struct FGeometry& MyGeometry, float I
 
 void Ugame_content_timer_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("game_content_timer_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -77,10 +71,8 @@ void Ugame_content_timer_bpw_C::Construct()
 
 void Ugame_content_timer_bpw_C::CustomEvent_0()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("game_content_timer_bpw_C", "CustomEvent_0");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent_0", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -91,10 +83,8 @@ void Ugame_content_timer_bpw_C::CustomEvent_0()
 
 void Ugame_content_timer_bpw_C::EvaluateTimer()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("game_content_timer_bpw_C", "EvaluateTimer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateTimer", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

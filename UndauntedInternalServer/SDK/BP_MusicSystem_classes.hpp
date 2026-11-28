@@ -35,7 +35,7 @@ public:
 	bool                                          IsInIntroCinematic;                                // 0x024F(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor)
 	int32                                         IntroCinematicMusicState;                          // 0x0250(0x0004)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash)
 	uint8                                         Pad_254[0x4];                                      // 0x0254(0x0004)(Fixing Size After Last Property [ Dumper-7 ])
-	TArray<class FName>                           MusicOverrideStatesStack;                          // 0x0258(0x0010)(Edit, BlueprintVisible, Net, RepNotify, HasGetValueTypeHash)
+	TArray<class FName>                           MusicOverrideStatesStack;                          // 0x0258(0x0010)(Edit, BlueprintVisible, Net, ZeroConstructor, RepNotify)
 	bool                                          ShowClosestBehemothDistance;                       // 0x0268(0x0001)(Edit, BlueprintVisible, ZeroConstructor, DisableEditOnInstance, IsPlainOldData, NoDestructor)
 
 public:

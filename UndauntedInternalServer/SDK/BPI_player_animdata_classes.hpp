@@ -16,9 +16,12 @@
 SDK_NAMESPACE_START
 
 // BlueprintGeneratedClass BPI_player_animdata.BPI_player_animdata_C
-// 0x0000 (0x0000 - 0x0000)
-class IBPI_player_animdata_C final
+// 0x0008 (0x0008 - 0x0000)
+class IBPI_player_animdata_C
 {
+public:
+	void*                                         VTable;                                            // 0x0000(0x0008)(NOT AUTO-GENERATED PROPERTY)
+
 public:
 	void GetActionsAnimset(struct Factions_animset_str* ActionsAnimset);
 	void GetLocoAnimset(struct Floco_animset_str* LocoAnimset);

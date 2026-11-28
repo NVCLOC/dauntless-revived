@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Ubounty_card_bpw_C::ExecuteUbergraph_bounty_card_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "ExecuteUbergraph_bounty_card_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "bounty_card_bpw_C", "ExecuteUbergraph_bounty_card_bpw", FuncInfo);
 
 	Params::bounty_card_bpw_C_ExecuteUbergraph_bounty_card_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Ubounty_card_bpw_C::ExecuteUbergraph_bounty_card_bpw(int32 EntryPoint)
 
 void Ubounty_card_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Ubounty_card_bpw_C::Construct()
 
 void Ubounty_card_bpw_C::OnBountyClaimedAudioHook()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "OnBountyClaimedAudioHook");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBountyClaimedAudioHook", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Ubounty_card_bpw_C::OnBountyClaimedAudioHook()
 
 void Ubounty_card_bpw_C::OnBurnBountyPressed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "OnBurnBountyPressed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBurnBountyPressed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Ubounty_card_bpw_C::OnBurnBountyPressed()
 
 void Ubounty_card_bpw_C::BndEvt__actual_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "BndEvt__actual_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__actual_button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Ubounty_card_bpw_C::BndEvt__actual_button_K2Node_ComponentBoundEvent_0_OnBu
 
 void Ubounty_card_bpw_C::OnBountySelected()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "OnBountySelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBountySelected", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Ubounty_card_bpw_C::OnBountySelected()
 
 void Ubounty_card_bpw_C::OnBountyBurned()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "OnBountyBurned");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBountyBurned", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +113,8 @@ void Ubounty_card_bpw_C::OnBountyBurned()
 
 void Ubounty_card_bpw_C::InputSwap(const bool UsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::bounty_card_bpw_C_InputSwap Parms{};
 
@@ -140,15 +124,13 @@ void Ubounty_card_bpw_C::InputSwap(const bool UsingGamepad)
 }
 
 
-// Function bounty_card_bpw.bounty_card_bpw_C.BndEvt__actual_button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
+// Function bounty_card_bpw.bounty_card_bpw_C.BndEvt__actual_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Ubounty_card_bpw_C::BndEvt__actual_button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
+void Ubounty_card_bpw_C::BndEvt__actual_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "BndEvt__actual_button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__actual_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,24 +141,20 @@ void Ubounty_card_bpw_C::BndEvt__actual_button_K2Node_ComponentBoundEvent_3_OnBu
 
 void Ubounty_card_bpw_C::BndEvt__actual_button_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "BndEvt__actual_button_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__actual_button_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
 
 
-// Function bounty_card_bpw.bounty_card_bpw_C.BndEvt__actual_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature
+// Function bounty_card_bpw.bounty_card_bpw_C.BndEvt__actual_button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature
 // (BlueprintEvent)
 
-void Ubounty_card_bpw_C::BndEvt__actual_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
+void Ubounty_card_bpw_C::BndEvt__actual_button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "BndEvt__actual_button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__actual_button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -189,10 +167,8 @@ void Ubounty_card_bpw_C::BndEvt__actual_button_K2Node_ComponentBoundEvent_1_OnBu
 
 void Ubounty_card_bpw_C::OnLoaded_44380D0E4499B438CBBD65A2F3C06443(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("bounty_card_bpw_C", "OnLoaded_44380D0E4499B438CBBD65A2F3C06443");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_44380D0E4499B438CBBD65A2F3C06443", FnName));
 
 	Params::bounty_card_bpw_C_OnLoaded_44380D0E4499B438CBBD65A2F3C06443 Parms{};
 

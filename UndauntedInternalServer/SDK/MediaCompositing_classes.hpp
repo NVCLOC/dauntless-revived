@@ -10,57 +10,11 @@
 
 #include "Basic.hpp"
 
-#include "MovieScene_classes.hpp"
-#include "MovieSceneTracks_classes.hpp"
 #include "CoreUObject_structs.hpp"
+#include "MovieScene_classes.hpp"
 
 
 SDK_NAMESPACE_START
-
-// Class MediaCompositing.MovieSceneMediaPlayerPropertySection
-// 0x0010 (0x00F0 - 0x00E0)
-class UMovieSceneMediaPlayerPropertySection final : public UMovieSceneSection
-{
-public:
-	class UMediaSource*                           MediaSource;                                       // 0x00E0(0x0008)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	bool                                          bLoop;                                             // 0x00E8(0x0001)(Edit, BlueprintVisible, ZeroConstructor, IsPlainOldData, NoDestructor, HasGetValueTypeHash, NativeAccessSpecifierPublic)
-	uint8                                         Pad_E9[0x7];                                       // 0x00E9(0x0007)(Fixing Struct Size After Last Property [ Dumper-7 ])
-
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("MovieSceneMediaPlayerPropertySection")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"MovieSceneMediaPlayerPropertySection")
-	}
-	static class UMovieSceneMediaPlayerPropertySection* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMovieSceneMediaPlayerPropertySection>();
-	}
-};
-DUMPER7_ASSERTS_UMovieSceneMediaPlayerPropertySection;
-
-// Class MediaCompositing.MovieSceneMediaPlayerPropertyTrack
-// 0x0000 (0x0088 - 0x0088)
-class UMovieSceneMediaPlayerPropertyTrack final : public UMovieScenePropertyTrack
-{
-public:
-	static class UClass* StaticClass()
-	{
-		STATIC_CLASS_IMPL("MovieSceneMediaPlayerPropertyTrack")
-	}
-	static const class FName& StaticName()
-	{
-		STATIC_NAME_IMPL(L"MovieSceneMediaPlayerPropertyTrack")
-	}
-	static class UMovieSceneMediaPlayerPropertyTrack* GetDefaultObj()
-	{
-		return GetDefaultObjImpl<UMovieSceneMediaPlayerPropertyTrack>();
-	}
-};
-DUMPER7_ASSERTS_UMovieSceneMediaPlayerPropertyTrack;
 
 // Class MediaCompositing.MovieSceneMediaSection
 // 0x0030 (0x0110 - 0x00E0)
@@ -98,7 +52,7 @@ DUMPER7_ASSERTS_UMovieSceneMediaSection;
 class UMovieSceneMediaTrack final : public UMovieSceneNameableTrack
 {
 public:
-	TArray<class UMovieSceneSection*>             MediaSections;                                     // 0x0058(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class UMovieSceneSection*>             MediaSections;                                     // 0x0058(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()

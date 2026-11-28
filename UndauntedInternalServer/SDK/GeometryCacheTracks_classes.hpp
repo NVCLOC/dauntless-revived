@@ -10,8 +10,8 @@
 
 #include "Basic.hpp"
 
-#include "MovieScene_classes.hpp"
 #include "GeometryCacheTracks_structs.hpp"
+#include "MovieScene_classes.hpp"
 
 
 SDK_NAMESPACE_START
@@ -44,7 +44,7 @@ DUMPER7_ASSERTS_UMovieSceneGeometryCacheSection;
 class UMovieSceneGeometryCacheTrack final : public UMovieSceneNameableTrack
 {
 public:
-	TArray<class UMovieSceneSection*>             AnimationSections;                                 // 0x0058(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, HasGetValueTypeHash, NativeAccessSpecifierPrivate)
+	TArray<class UMovieSceneSection*>             AnimationSections;                                 // 0x0058(0x0010)(ExportObject, ZeroConstructor, ContainsInstancedReference, NativeAccessSpecifierPrivate)
 
 public:
 	static class UClass* StaticClass()

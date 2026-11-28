@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Upopup_store_purchase_bpw_C::ExecuteUbergraph_popup_store_purchase_bpw(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "ExecuteUbergraph_popup_store_purchase_bpw");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "popup_store_purchase_bpw_C", "ExecuteUbergraph_popup_store_purchase_bpw", FuncInfo);
 
 	Params::popup_store_purchase_bpw_C_ExecuteUbergraph_popup_store_purchase_bpw Parms{};
 
@@ -41,10 +39,8 @@ void Upopup_store_purchase_bpw_C::ExecuteUbergraph_popup_store_purchase_bpw(int3
 
 void Upopup_store_purchase_bpw_C::BndEvt__Cancel_Button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "BndEvt__Cancel_Button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Cancel_Button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Upopup_store_purchase_bpw_C::BndEvt__Cancel_Button_K2Node_ComponentBoundEve
 
 void Upopup_store_purchase_bpw_C::BndEvt__Cancel_Button_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "BndEvt__Cancel_Button_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Cancel_Button_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Upopup_store_purchase_bpw_C::BndEvt__Cancel_Button_K2Node_ComponentBoundEve
 
 void Upopup_store_purchase_bpw_C::BndEvt__Purchase_Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "BndEvt__Purchase_Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Purchase_Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Upopup_store_purchase_bpw_C::BndEvt__Purchase_Button_K2Node_ComponentBoundE
 
 void Upopup_store_purchase_bpw_C::BndEvt__Purchase_Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "BndEvt__Purchase_Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Purchase_Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Upopup_store_purchase_bpw_C::BndEvt__Purchase_Button_K2Node_ComponentBoundE
 
 void Upopup_store_purchase_bpw_C::OnAquireTopOfFocusStack()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "OnAquireTopOfFocusStack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAquireTopOfFocusStack", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -113,10 +101,8 @@ void Upopup_store_purchase_bpw_C::OnAquireTopOfFocusStack()
 
 void Upopup_store_purchase_bpw_C::OnPlatBalanceReceived(int32 PlatBalance)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "OnPlatBalanceReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlatBalanceReceived", FnName));
 
 	Params::popup_store_purchase_bpw_C_OnPlatBalanceReceived Parms{};
 
@@ -133,10 +119,8 @@ void Upopup_store_purchase_bpw_C::OnPlatBalanceReceived(int32 PlatBalance)
 
 void Upopup_store_purchase_bpw_C::OnInputSwap(const bool bUsingGamepad)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "OnInputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInputSwap", FnName));
 
 	Params::popup_store_purchase_bpw_C_OnInputSwap Parms{};
 
@@ -151,10 +135,8 @@ void Upopup_store_purchase_bpw_C::OnInputSwap(const bool bUsingGamepad)
 
 void Upopup_store_purchase_bpw_C::Refresh_Player_Details()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Refresh Player Details");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh Player Details", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -168,10 +150,8 @@ void Upopup_store_purchase_bpw_C::Refresh_Player_Details()
 
 void Upopup_store_purchase_bpw_C::On_Track_Progress_Updated(bool Success, const struct FPlayerProgress& Progress)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "On Track Progress Updated");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Track Progress Updated", FnName));
 
 	Params::popup_store_purchase_bpw_C_On_Track_Progress_Updated Parms{};
 
@@ -187,10 +167,8 @@ void Upopup_store_purchase_bpw_C::On_Track_Progress_Updated(bool Success, const 
 
 void Upopup_store_purchase_bpw_C::Progression_Refresh_Timeout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Progression Refresh Timeout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Progression Refresh Timeout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -201,10 +179,8 @@ void Upopup_store_purchase_bpw_C::Progression_Refresh_Timeout()
 
 void Upopup_store_purchase_bpw_C::Try_Refresh_Progression()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Try Refresh Progression");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Try Refresh Progression", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -215,10 +191,8 @@ void Upopup_store_purchase_bpw_C::Try_Refresh_Progression()
 
 void Upopup_store_purchase_bpw_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -229,10 +203,8 @@ void Upopup_store_purchase_bpw_C::Construct()
 
 void Upopup_store_purchase_bpw_C::Entitlement_Refresh_Timeout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Entitlement Refresh Timeout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Entitlement Refresh Timeout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -243,10 +215,8 @@ void Upopup_store_purchase_bpw_C::Entitlement_Refresh_Timeout()
 
 void Upopup_store_purchase_bpw_C::On_Entitlements_Refreshed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "On Entitlements Refreshed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"On Entitlements Refreshed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -257,10 +227,8 @@ void Upopup_store_purchase_bpw_C::On_Entitlements_Refreshed()
 
 void Upopup_store_purchase_bpw_C::Try_Refresh_Entitlements()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Try Refresh Entitlements");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Try Refresh Entitlements", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -271,10 +239,8 @@ void Upopup_store_purchase_bpw_C::Try_Refresh_Entitlements()
 
 void Upopup_store_purchase_bpw_C::Complete_Purchase()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Complete Purchase");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Complete Purchase", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -285,10 +251,8 @@ void Upopup_store_purchase_bpw_C::Complete_Purchase()
 
 void Upopup_store_purchase_bpw_C::Try_Refresh_Inventory()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Try Refresh Inventory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Try Refresh Inventory", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -301,10 +265,8 @@ void Upopup_store_purchase_bpw_C::Try_Refresh_Inventory()
 
 void Upopup_store_purchase_bpw_C::OnCurrencyErrorClosed(Eui_character_screen_mode Previous_Screen)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "OnCurrencyErrorClosed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCurrencyErrorClosed", FnName));
 
 	Params::popup_store_purchase_bpw_C_OnCurrencyErrorClosed Parms{};
 
@@ -319,10 +281,8 @@ void Upopup_store_purchase_bpw_C::OnCurrencyErrorClosed(Eui_character_screen_mod
 
 void Upopup_store_purchase_bpw_C::Show_Not_Enough_Currency_Error()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Show Not Enough Currency Error");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Not Enough Currency Error", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -333,10 +293,8 @@ void Upopup_store_purchase_bpw_C::Show_Not_Enough_Currency_Error()
 
 void Upopup_store_purchase_bpw_C::Purchase_With_Currency()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Purchase With Currency");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Purchase With Currency", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -347,10 +305,8 @@ void Upopup_store_purchase_bpw_C::Purchase_With_Currency()
 
 void Upopup_store_purchase_bpw_C::Close()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Close");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -361,10 +317,8 @@ void Upopup_store_purchase_bpw_C::Close()
 
 void Upopup_store_purchase_bpw_C::InventoryRefreshTimeout()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "InventoryRefreshTimeout");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InventoryRefreshTimeout", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -375,10 +329,8 @@ void Upopup_store_purchase_bpw_C::InventoryRefreshTimeout()
 
 void Upopup_store_purchase_bpw_C::Show_Refresh_Error()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Show Refresh Error");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Refresh Error", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -389,10 +341,8 @@ void Upopup_store_purchase_bpw_C::Show_Refresh_Error()
 
 void Upopup_store_purchase_bpw_C::OnInventoryRefreshed()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "OnInventoryRefreshed");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInventoryRefreshed", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -403,10 +353,8 @@ void Upopup_store_purchase_bpw_C::OnInventoryRefreshed()
 
 void Upopup_store_purchase_bpw_C::Show_Purchase_Error()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Show Purchase Error");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Show Purchase Error", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -421,10 +369,8 @@ void Upopup_store_purchase_bpw_C::Show_Purchase_Error()
 
 void Upopup_store_purchase_bpw_C::OnPurchaseResult(bool Success, bool bPurchaseMade, const class FString& Message)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "OnPurchaseResult");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPurchaseResult", FnName));
 
 	Params::popup_store_purchase_bpw_C_OnPurchaseResult Parms{};
 
@@ -441,10 +387,8 @@ void Upopup_store_purchase_bpw_C::OnPurchaseResult(bool Success, bool bPurchaseM
 
 void Upopup_store_purchase_bpw_C::Cancel()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "Cancel");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Cancel", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -455,10 +399,8 @@ void Upopup_store_purchase_bpw_C::Cancel()
 
 void Upopup_store_purchase_bpw_C::purchase()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "purchase");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"purchase", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -471,10 +413,8 @@ void Upopup_store_purchase_bpw_C::purchase()
 
 void Upopup_store_purchase_bpw_C::OnLoaded_D3EF4E0C43FCA50DF2F65A91A2394898(class UObject* Loaded)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "OnLoaded_D3EF4E0C43FCA50DF2F65A91A2394898");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnLoaded_D3EF4E0C43FCA50DF2F65A91A2394898", FnName));
 
 	Params::popup_store_purchase_bpw_C_OnLoaded_D3EF4E0C43FCA50DF2F65A91A2394898 Parms{};
 
@@ -491,10 +431,8 @@ void Upopup_store_purchase_bpw_C::OnLoaded_D3EF4E0C43FCA50DF2F65A91A2394898(clas
 
 class UWidget* Upopup_store_purchase_bpw_C::GetDefaultFocusedWidget()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "GetDefaultFocusedWidget");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDefaultFocusedWidget", FnName));
 
 	Params::popup_store_purchase_bpw_C_GetDefaultFocusedWidget Parms{};
 
@@ -513,10 +451,8 @@ class UWidget* Upopup_store_purchase_bpw_C::GetDefaultFocusedWidget()
 
 struct FEventReply Upopup_store_purchase_bpw_C::OnKeyUp(const struct FGeometry& MyGeometry, const struct FKeyEvent& InKeyEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "OnKeyUp");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnKeyUp", FnName));
 
 	Params::popup_store_purchase_bpw_C_OnKeyUp Parms{};
 
@@ -537,10 +473,8 @@ struct FEventReply Upopup_store_purchase_bpw_C::OnKeyUp(const struct FGeometry& 
 
 void Upopup_store_purchase_bpw_C::TryPurchaseOffer(const TDelegate<void(bool Success, bool bPurchaseMade, const class FString& Message)>& Result, bool* bDidSendRequest)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "TryPurchaseOffer");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TryPurchaseOffer", FnName));
 
 	Params::popup_store_purchase_bpw_C_TryPurchaseOffer Parms{};
 
@@ -560,10 +494,8 @@ void Upopup_store_purchase_bpw_C::TryPurchaseOffer(const TDelegate<void(bool Suc
 
 void Upopup_store_purchase_bpw_C::SetPurchaseInFlight(bool bInFlight)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "SetPurchaseInFlight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetPurchaseInFlight", FnName));
 
 	Params::popup_store_purchase_bpw_C_SetPurchaseInFlight Parms{};
 
@@ -580,10 +512,8 @@ void Upopup_store_purchase_bpw_C::SetPurchaseInFlight(bool bInFlight)
 
 bool Upopup_store_purchase_bpw_C::HasEnoughCurrency()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "HasEnoughCurrency");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasEnoughCurrency", FnName));
 
 	Params::popup_store_purchase_bpw_C_HasEnoughCurrency Parms{};
 
@@ -594,16 +524,14 @@ bool Upopup_store_purchase_bpw_C::HasEnoughCurrency()
 
 
 // Function popup_store_purchase_bpw.popup_store_purchase_bpw_C.TriggerTelemetry
-// (Public, HasDefaults, BlueprintCallable, BlueprintEvent)
+// (Public, BlueprintCallable, BlueprintEvent)
 // Parameters:
 // const class FString&                    PurchaseStatus                                         (BlueprintVisible, BlueprintReadOnly, Parm, ZeroConstructor, HasGetValueTypeHash)
 
 void Upopup_store_purchase_bpw_C::TriggerTelemetry(const class FString& PurchaseStatus)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "TriggerTelemetry");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerTelemetry", FnName));
 
 	Params::popup_store_purchase_bpw_C_TriggerTelemetry Parms{};
 
@@ -621,10 +549,8 @@ void Upopup_store_purchase_bpw_C::TriggerTelemetry(const class FString& Purchase
 
 void Upopup_store_purchase_bpw_C::GetProgressionTrack(const struct FOnlineStorePhoenixOffer& OnlineStorePhoenixOffer, class FString* Output)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "GetProgressionTrack");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetProgressionTrack", FnName));
 
 	Params::popup_store_purchase_bpw_C_GetProgressionTrack Parms{};
 
@@ -642,10 +568,8 @@ void Upopup_store_purchase_bpw_C::GetProgressionTrack(const struct FOnlineStoreP
 
 void Upopup_store_purchase_bpw_C::TrySetSpecificItemId()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "TrySetSpecificItemId");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TrySetSpecificItemId", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -659,10 +583,8 @@ void Upopup_store_purchase_bpw_C::TrySetSpecificItemId()
 
 bool Upopup_store_purchase_bpw_C::ShouldRefreshInventory(const struct FOnlineStorePhoenixOffer& Offer)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "ShouldRefreshInventory");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShouldRefreshInventory", FnName));
 
 	Params::popup_store_purchase_bpw_C_ShouldRefreshInventory Parms{};
 
@@ -679,10 +601,8 @@ bool Upopup_store_purchase_bpw_C::ShouldRefreshInventory(const struct FOnlineSto
 
 void Upopup_store_purchase_bpw_C::SetUserCurrencyText()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("popup_store_purchase_bpw_C", "SetUserCurrencyText");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetUserCurrencyText", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }

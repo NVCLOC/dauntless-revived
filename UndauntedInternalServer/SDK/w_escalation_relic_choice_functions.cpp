@@ -23,10 +23,8 @@ SDK_NAMESPACE_START
 
 void Uw_escalation_relic_choice_C::ExecuteUbergraph_w_escalation_relic_choice(int32 EntryPoint)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "ExecuteUbergraph_w_escalation_relic_choice");
+	static ReloadableFuncInfo FuncInfo;
+	class UFunction* Func = GetStaticFunction(Class, "w_escalation_relic_choice_C", "ExecuteUbergraph_w_escalation_relic_choice", FuncInfo);
 
 	Params::w_escalation_relic_choice_C_ExecuteUbergraph_w_escalation_relic_choice Parms{};
 
@@ -41,10 +39,8 @@ void Uw_escalation_relic_choice_C::ExecuteUbergraph_w_escalation_relic_choice(in
 
 void Uw_escalation_relic_choice_C::ForceStateToEndOfAppearAnimation()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "ForceStateToEndOfAppearAnimation");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ForceStateToEndOfAppearAnimation", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -55,10 +51,8 @@ void Uw_escalation_relic_choice_C::ForceStateToEndOfAppearAnimation()
 
 void Uw_escalation_relic_choice_C::BndEvt__Button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "BndEvt__Button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -69,10 +63,8 @@ void Uw_escalation_relic_choice_C::BndEvt__Button_K2Node_ComponentBoundEvent_3_O
 
 void Uw_escalation_relic_choice_C::BndEvt__Button_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "BndEvt__Button_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -83,10 +75,8 @@ void Uw_escalation_relic_choice_C::BndEvt__Button_K2Node_ComponentBoundEvent_2_O
 
 void Uw_escalation_relic_choice_C::BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -97,10 +87,8 @@ void Uw_escalation_relic_choice_C::BndEvt__Button_K2Node_ComponentBoundEvent_1_O
 
 void Uw_escalation_relic_choice_C::BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__Button_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -111,10 +99,8 @@ void Uw_escalation_relic_choice_C::BndEvt__Button_K2Node_ComponentBoundEvent_0_O
 
 void Uw_escalation_relic_choice_C::Refresh()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "Refresh");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Refresh", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -127,10 +113,8 @@ void Uw_escalation_relic_choice_C::Refresh()
 
 void Uw_escalation_relic_choice_C::InputSwap(bool UsingGamepad_0)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "InputSwap");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InputSwap", FnName));
 
 	Params::w_escalation_relic_choice_C_InputSwap Parms{};
 
@@ -145,10 +129,8 @@ void Uw_escalation_relic_choice_C::InputSwap(bool UsingGamepad_0)
 
 void Uw_escalation_relic_choice_C::Construct()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "Construct");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -159,24 +141,8 @@ void Uw_escalation_relic_choice_C::Construct()
 
 void Uw_escalation_relic_choice_C::HideHighlight()
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "HideHighlight");
-
-	UObject::ProcessEvent(Func, nullptr);
-}
-
-
-// Function w_escalation_relic_choice.w_escalation_relic_choice_C.ShowHighlight
-// (Event, Protected, BlueprintEvent)
-
-void Uw_escalation_relic_choice_C::ShowHighlight()
-{
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "ShowHighlight");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideHighlight", FnName));
 
 	UObject::ProcessEvent(Func, nullptr);
 }
@@ -191,10 +157,8 @@ void Uw_escalation_relic_choice_C::ShowHighlight()
 
 struct FEventReply Uw_escalation_relic_choice_C::OnFocusReceived(const struct FGeometry& MyGeometry, const struct FFocusEvent& InFocusEvent)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = Class->GetFunction("w_escalation_relic_choice_C", "OnFocusReceived");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFocusReceived", FnName));
 
 	Params::w_escalation_relic_choice_C_OnFocusReceived Parms{};
 
@@ -204,6 +168,18 @@ struct FEventReply Uw_escalation_relic_choice_C::OnFocusReceived(const struct FG
 	UObject::ProcessEvent(Func, &Parms);
 
 	return Parms.ReturnValue;
+}
+
+
+// Function w_escalation_relic_choice.w_escalation_relic_choice_C.ShowHighlight
+// (Event, Protected, BlueprintEvent)
+
+void Uw_escalation_relic_choice_C::ShowHighlight()
+{
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowHighlight", FnName));
+
+	UObject::ProcessEvent(Func, nullptr);
 }
 
 
