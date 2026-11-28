@@ -51,12 +51,44 @@ static bool IsRunningUnderWine() {
     return Ntdll != nullptr && GetProcAddress(Ntdll, "wine_get_version") != nullptr;
 }
 
+#include <cstdio>
+
 static void BootLog(const char* Msg) {
     FILE* F = nullptr;
     if (fopen_s(&F, "D:/Dauntless_1.4.3/undaunted_boot.log", "a") == 0 && F) {
         fprintf(F, "%s\n", Msg);
         fclose(F);
     }
+}
+
+// 1.4.3 runtime vtable probe: logs the image-base-relative RVAs of live UE4
+// object vtables, bypassing the missing RTTI in the static binary.
+static void VtableProbeThread() {
+    for (int Attempt = 0; Attempt < 120; ++Attempt) {
+        TUObjectArray* Objects = UObject::GObjects.GetTypedPtr();
+        if (Objects && Objects->Num() > 0) break;
+        Sleep(1000);
+    }
+    TUObjectArray* Objects = UObject::GObjects.GetTypedPtr();
+    if (!Objects) { BootLog("VtableProbe: no GObjects"); return; }
+    const int32 Count = Objects->Num();
+    BootLog("VtableProbe: scanning objects");
+    int NumEngine = 0, NumWorld = 0, NumDriver = 0;
+    for (int32 i = 0; i < Count; ++i) {
+        UObject* Object = Objects->GetByIndex(i);
+        if (!Object) continue;
+        uintptr_t VTable = *reinterpret_cast<uintptr_t*>(Object);
+        uintptr_t ImageBase = InSDKUtils::GetImageBase();
+        uintptr_t RVA = VTable >= ImageBase ? VTable - ImageBase : 0;
+        char Line[160];
+        if (Object->IsA(UGameEngine::StaticClass()) && NumEngine++ < 3)
+            snprintf(Line, sizeof(Line), "UGameEngine vtable RVA=0x%llX", (unsigned long long)RVA), BootLog(Line);
+        else if (Object->IsA(UWorld::StaticClass()) && NumWorld++ < 3)
+            snprintf(Line, sizeof(Line), "UWorld vtable RVA=0x%llX", (unsigned long long)RVA), BootLog(Line);
+        else if (Object->IsA(UNetDriver::StaticClass()) && NumDriver++ < 3)
+            snprintf(Line, sizeof(Line), "UNetDriver vtable RVA=0x%llX", (unsigned long long)RVA), BootLog(Line);
+    }
+    BootLog("VtableProbe: done");
 }
 
 namespace Globals {
@@ -1251,8 +1283,10 @@ void Init() {
 
     // 1.4.3: MainThread uses 1.4.4 GWorld/GObjects offsets from the SDK; disabled
     // until those globals are relocated.
-    // DWORD threadId;
-    // CreateThread(nullptr, 0x1000, (LPTHREAD_START_ROUTINE)MainThread, nullptr, 0, &threadId);
+    // VtableProbeThread disabled: walking GObjects with the 1.4.4 SDK struct
+    // layout caused heap corruption (0xC0000374) in the 1.4.3 headless server.
+    // DWORD probeThreadId;
+    // CreateThread(nullptr, 0x1000, (LPTHREAD_START_ROUTINE)VtableProbeThread, nullptr, 0, &probeThreadId);
 }
 
 BOOL APIENTRY DllMain( HMODULE hModule,
