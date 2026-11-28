@@ -171,39 +171,70 @@ namespace Networking {
             [Connection](int i) { return Connection->OpenChannels[i]; }, ChannelActor));
     }
 
+    static void NetBootLog(const char* Msg) {
+        FILE* F = nullptr;
+        if (fopen_s(&F, "D:/Dauntless_1.4.3/undaunted_boot.log", "a") == 0 && F) {
+            fprintf(F, "%s\n", Msg);
+            fclose(F);
+        }
+    }
+
     bool Listen(UEngine* Engine, int Port) {
-        if (!Engine || !UWorld::GetWorld()) return false;
+        if (!Engine || !UWorld::GetWorld()) {
+            NetBootLog("Networking::Listen aborted: Engine or World is null");
+            return false;
+        }
         NetDriver = nullptr;
         BaseAddress = (uintptr_t)GetModuleHandleA(nullptr);
+        UWorld* World = UWorld::GetWorld();
 
-        FName GameNetDriver = UKismetStringLibrary::Conv_StringToName(L"GameNetDriver");
+        // 1.4.3 verified: FName::FName(const wchar_t*, EFindName) = RVA 0x1825D60 (FUN_141825d60, FNAME_Add=1)
+        FName GameNetDriver{};
+        reinterpret_cast<void(*)(FName*, const wchar_t*, int)>(BaseAddress + 0x1825D60)(&GameNetDriver, L"GameNetDriver", 1);
 
-        std::cout << "Net driver create: " << (int)reinterpret_cast<uint8_t(*)(UEngine*, void*, FName, FName)>(BaseAddress + 0x371A5E0)(Engine, UWorld::GetWorld(), GameNetDriver, GameNetDriver) << std::endl;
-
-        for (int i = 0; i < SDK::UObject::GObjects->Num(); i++)
+        // 1.4.3 verified: UEngine::CreateNamedNetDriver(UWorld*, FName, FName) = RVA 0x2E184A0 (FUN_142e184a0)
+        const uint8_t Created = reinterpret_cast<uint8_t(*)(UEngine*, void*, FName, FName)>(BaseAddress + 0x2E184A0)(Engine, World, GameNetDriver, GameNetDriver);
+        std::cout << "Net driver create: " << (int)Created << std::endl;
         {
-            SDK::UObject* Obj = SDK::UObject::GObjects->GetByIndex(i);
+            char Line[256];
+            snprintf(Line, sizeof(Line), "Networking::Listen CreateNamedNetDriver=%u port=%d engine=0x%llX world=0x%llX fname=(%d,%u)",
+                (unsigned)Created, Port, (unsigned long long)Engine, (unsigned long long)World, GameNetDriver.ComparisonIndex, GameNetDriver.Number);
+            NetBootLog(Line);
+        }
 
-            if (!Obj)
-                continue;
+        // 1.4.3 verified: UEngine::FindNamedNetDriver(const UWorld*, FName) = RVA 0x2E217E0 (FUN_142e217e0)
+        NetDriver = reinterpret_cast<UNetDriver*(*)(UEngine*, UWorld*, FName)>(BaseAddress + 0x2E217E0)(Engine, World, GameNetDriver);
 
-            if (Obj->IsDefaultObject())
-                continue;
-
-            if (Obj->IsA(SDK::UNetDriver::StaticClass()))
+        if (!NetDriver) {
+            UClass* NetDriverClass = reinterpret_cast<UClass*(*)()>(BaseAddress + 0x2FA1C40)();
+            for (int i = 0; i < SDK::UObject::GObjects->Num(); i++)
             {
-                NetDriver = (UNetDriver*)Obj;
-                break;
+                SDK::UObject* Obj = SDK::UObject::GObjects->GetByIndex(i);
+                if (!Obj || Obj->IsDefaultObject())
+                    continue;
+                if (NetDriverClass && Obj->IsA(NetDriverClass))
+                {
+                    NetDriver = (UNetDriver*)Obj;
+                    break;
+                }
             }
         }
 
         if (!NetDriver) {
             std::cerr << "Net driver creation failed" << std::endl;
+            NetBootLog("Networking::Listen: NetDriver not found in GObjects");
             return false;
         }
         std::cout << NetDriver->GetFullName() << std::endl;
+        {
+            char Line[256];
+            snprintf(Line, sizeof(Line), "Networking::Listen NetDriver=0x%llX name=%s",
+                (unsigned long long)NetDriver, NetDriver->GetFullName().c_str());
+            NetBootLog(Line);
+        }
 
-        reinterpret_cast<void(*)(UNetDriver*, UWorld*)>(BaseAddress + 0x3491890)(NetDriver, UWorld::GetWorld());
+        // 1.4.3 verified: UNetDriver::SetWorld(UWorld*) = RVA 0x2B6C8B0 (FUN_142b6c8b0)
+        reinterpret_cast<void(*)(UNetDriver*, UWorld*)>(BaseAddress + 0x2B6C8B0)(NetDriver, World);
 
         FURL url = FURL();
 
@@ -211,12 +242,21 @@ namespace Networking {
 
         FString empy = FString();
 
-        const bool Listening = (*(reinterpret_cast<bool(**)(UNetDriver*, void*, FURL*, bool, FString*)>(*(__int64*)NetDriver + 0x280)))(NetDriver, (void*)UWorld::GetWorld()->NetworkNotify, &url, false, &empy);
+        // 1.4.3 verified: UNetDriver::InitListen vtable offset = +0x268 (UIpNetDriver::InitListen = 0x1404c44e0 at vtable 0x143ad40a0+0x268),
+        // and UWorld's FNetworkNotify subobject is at (uint8_t*)World + 0x28.
+        void* NetworkNotify = reinterpret_cast<void*>(reinterpret_cast<uintptr_t>(World) + 0x28);
+        const bool Listening = (*(reinterpret_cast<bool(**)(UNetDriver*, void*, FURL*, bool, FString*)>(*(__int64*)NetDriver + 0x268)))(NetDriver, NetworkNotify, &url, false, &empy);
         std::cout << "Listen Status: " << Listening << std::endl;
+        {
+            char Line[512];
+            snprintf(Line, sizeof(Line), "Networking::Listen InitListen=%d port=%d error=%s",
+                Listening ? 1 : 0, url.Port, empy.IsValid() ? empy.ToString().c_str() : "");
+            NetBootLog(Line);
+        }
 
-        reinterpret_cast<void(*)(UNetDriver*, UWorld*)>(BaseAddress + 0x3491890)(NetDriver, UWorld::GetWorld());
+        reinterpret_cast<void(*)(UNetDriver*, UWorld*)>(BaseAddress + 0x2B6C8B0)(NetDriver, World);
 
-        UWorld::GetWorld()->NetDriver = NetDriver;
+        World->NetDriver = NetDriver;
         // A unique per-launch marker lets deployment wait for the actual listening world.
         // Never include credentials or player identities in this file.
         wchar_t ReadyPath[32768] = {};
@@ -257,7 +297,7 @@ namespace Networking {
 
         if (!nameInit) {
             nameInit = true;
-            name = UKismetStringLibrary::Conv_StringToName(L"Actor");
+            reinterpret_cast<void(*)(FName*, const wchar_t*, int)>(BaseAddress + 0x1825D60)(&name, L"Actor", 1);
         }
 
         ++ * (uint32_t*)((uintptr_t)NetDriver + 0x2AC);

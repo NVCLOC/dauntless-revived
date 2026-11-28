@@ -459,8 +459,27 @@ void MainThread() {
         if (Globals::EnableLogging)
         std::cout << "UWorld is live!" << std::endl;
 
+        BootLog("MainThread: UWorld live, setting DoListen=true");
         Globals::DoListen = true;
     }
+}
+
+static void AssignUEFString(FString* Dest, const std::wstring& Src) {
+    if (!Dest) return;
+    using FMemoryReallocFn = void* (*)(void*, size_t, uint32_t);
+    // 1.4.3 verified: FMemory::Realloc(void*, SIZE_T, uint32) = RVA 0x1762C90 (FUN_141762c90)
+    auto Realloc = reinterpret_cast<FMemoryReallocFn>(Globals::BaseAddress + 0x1762C90);
+    if (Src.empty()) {
+        if (Dest->CStr()) {
+            Realloc(Dest->CStr(), 0, 0);
+        }
+        *Dest = FString(nullptr, 0, 0);
+        return;
+    }
+    const int32_t Len = static_cast<int32_t>(Src.size() + 1);
+    wchar_t* Buf = static_cast<wchar_t*>(Realloc(Dest->CStr(), static_cast<size_t>(Len) * sizeof(wchar_t), 0));
+    memcpy(Buf, Src.c_str(), static_cast<size_t>(Len) * sizeof(wchar_t));
+    *Dest = FString(Buf, Len, Len);
 }
 
 void* OrigGetDefaultMap = nullptr;
@@ -491,7 +510,16 @@ FString* GetGameDefaultMap(FString* a1) {
         FinalURL += std::wstring(ExpectedPlayers);
     }
 
-    *Ret = FinalURL.c_str();
+    AssignUEFString(Ret, FinalURL);
+    {
+        static bool LoggedDefaultMap = false;
+        if (!LoggedDefaultMap) {
+            LoggedDefaultMap = true;
+            std::string Narrow(FinalURL.begin(), FinalURL.end());
+            std::string Line = "GetGameDefaultMap -> " + Narrow;
+            BootLog(Line.c_str());
+        }
+    }
 
     //*Ret = L"ramsgate_01_persistent?game=/Game/Blueprints/BPGM_Archon_Prototype.BPGM_Archon_Prototype_C?MonsterClass=/Game/Monsters/mcrollin/mcbeaver_tutorial_bp.mcbeaver_tutorial_bp_C";
 
@@ -564,6 +592,25 @@ void GameEngineTickHook(UGameEngine* GameEngine, float DeltaTime, char CanRender
     reinterpret_cast<void(*)(UGameEngine*, float, char)>(OrigGameEngineTick)(GameEngine, DeltaTime, CanRender);
     DR_EngineMicros += std::chrono::duration_cast<std::chrono::microseconds>(std::chrono::steady_clock::now() - EngineStart).count();
 
+    {
+        static bool LoggedFirstTick = false;
+        static UNetDriver* LastLoggedNetDriver = nullptr;
+        static auto NextTickStatusLog = std::chrono::steady_clock::now() + std::chrono::seconds(10);
+        auto* WorldNow = UWorld::GetWorld();
+        auto* DriverNow = WorldNow ? WorldNow->NetDriver : nullptr;
+        const auto NowLog = std::chrono::steady_clock::now();
+        if (!LoggedFirstTick || DriverNow != LastLoggedNetDriver || NowLog >= NextTickStatusLog) {
+            LoggedFirstTick = true;
+            LastLoggedNetDriver = DriverNow;
+            NextTickStatusLog = NowLog + std::chrono::seconds(10);
+            char TickLine[256];
+            snprintf(TickLine, sizeof(TickLine), "GameEngineTickHook tick=%llu dt=%.4f world=0x%llX netdriver=0x%llX gobjects=%d",
+                DR_ServerTickCount, DeltaTime, (unsigned long long)WorldNow, (unsigned long long)DriverNow,
+                SDK::UObject::GObjects->Num());
+            BootLog(TickLine);
+        }
+    }
+
     TrialsSchedule::Tick();
     CellFusionTime::Tick();
 
@@ -580,7 +627,7 @@ void GameEngineTickHook(UGameEngine* GameEngine, float DeltaTime, char CanRender
 
     if (Globals::DoListen) {
         Globals::DoListen = false;
-        Globals::Listening = Networking::Listen(UEngine::GetEngine(), Globals::Port);
+        Globals::Listening = Networking::Listen(GameEngine, Globals::Port);
     }
 
     UpdateConnectedPlayerSnapshot();
@@ -1183,6 +1230,19 @@ void InitServerHooks() {
     // IsNetReady, SetReplicationDriver, GetNetDriverInternal, IsLevelInitForActor,
     // NetMode, and all binary byte patches are NOT installed on 1.4.3 yet.
 
+    // 1.4.3 verified UGameMapsSettings::GetGameDefaultMap (1.4.4 0x25A37C0 -> 1.4.3 0x1F0D9C0):
+    // Reads UGameMapsSettings CDO +0x70 (GameDefaultMap), returns FString* allocated via FMemory::Realloc.
+    BootLog("before MH_CreateHook GetGameDefaultMap");
+    {
+        void* Target = (void*)(Globals::BaseAddress + 0x1F0D9C0);
+        MH_STATUS S = MH_CreateHook(Target, reinterpret_cast<void*>(GetGameDefaultMap), &OrigGetDefaultMap);
+        BootLog(S == MH_OK ? "GetGameDefaultMap hook created" : "GetGameDefaultMap hook FAILED");
+        if (S == MH_OK) {
+            S = MH_EnableHook(Target);
+            BootLog(S == MH_OK ? "GetGameDefaultMap hook enabled" : "GetGameDefaultMap enable FAILED");
+        }
+    }
+
     // FCommandLine::Get = FUN_1417cb6b0 (RVA 0x17CB6B0): zero-arg helper returning
     // the command-line buffer, called right before FParse::Param("NoEAC").
     BootLog("before MH_CreateHook GetCommandLine");
@@ -1203,6 +1263,93 @@ void InitServerHooks() {
     MH_CreateHook((void*)(Globals::BaseAddress + 0xE55380), GetStartSpotHook, &OrigGetStartSpot);
     MH_EnableHook((void*)(Globals::BaseAddress + 0xE55380));
 
+    // 1.4.3 verified ServerBootCrash (1.4.4 0x2E4D7F0 -> 1.4.3 0x2588EA0):
+    // Crash site in UArchonGameEngine::Init (+0xe58e6c -> +0x11d1182 -> +0x2588ea0)
+    // dereferencing null RCX when GIsServer=1 / GIsClient=0.
+    BootLog("before MH_CreateHook ServerBootCrash");
+    {
+        void* Target = (void*)(Globals::BaseAddress + 0x2588EA0);
+        MH_STATUS S = MH_CreateHook(Target, reinterpret_cast<void*>(ServerBootCrash), &OrigServerBootCrash);
+        BootLog(S == MH_OK ? "ServerBootCrash hook created" : "ServerBootCrash hook FAILED");
+        if (S == MH_OK) {
+            S = MH_EnableHook(Target);
+            BootLog(S == MH_OK ? "ServerBootCrash hook enabled" : "ServerBootCrash enable FAILED");
+        }
+    }
+
+    // 1.4.3 verified UEncounterableComponent::InitializeForPlayer (1.4.4 0x1658F90 -> 1.4.3 0x1159770):
+    // Crashes at +0x111c8a0 reading [nullptr + 0x310] when loading Ramsgate in dedicated server mode.
+    BootLog("before MH_CreateHook EncounterableSetup");
+    {
+        void* Target = (void*)(Globals::BaseAddress + 0x1159770);
+        MH_STATUS S = MH_CreateHook(Target, reinterpret_cast<void*>(EncounterableSetupHook), &OrigEncounterableSetup);
+        BootLog(S == MH_OK ? "EncounterableSetup hook created" : "EncounterableSetup hook FAILED");
+        if (S == MH_OK) {
+            S = MH_EnableHook(Target);
+            BootLog(S == MH_OK ? "EncounterableSetup hook enabled" : "EncounterableSetup enable FAILED");
+        }
+    }
+
+    // UGameEngine::Tick = FUN_1429e6510 (RVA 0x29E6510), called by UArchonGameEngine::Tick
+    // at 0x140E59F30 (vtable slot 0x288) before tail-calling perf telemetry at 0x1411EB7F0.
+    BootLog("before MH_CreateHook GameEngineTick");
+    {
+        void* Target = (void*)(Globals::BaseAddress + 0x29E6510);
+        MH_STATUS S = MH_CreateHook(Target, reinterpret_cast<void*>(GameEngineTickHook), &OrigGameEngineTick);
+        BootLog(S == MH_OK ? "GameEngineTick hook created" : "GameEngineTick hook FAILED");
+        if (S == MH_OK) {
+            S = MH_EnableHook(Target);
+            BootLog(S == MH_OK ? "GameEngineTick hook enabled" : "GameEngineTick enable FAILED");
+        }
+    }
+
+    // 1.4.3 verified byte patches for dedicated-server mode & LoadMap listen fixup:
+    // 1) UEngine::LoadMap (FUN_142e2fc00) calls stubbed UWorld::Listen (0x14044b940 -> false) at RVA 0x2E3132B.
+    //    Patch 5-byte CALL (E8 10 A6 61 FD) to MOV AL, 1; NOP; NOP; NOP (B0 01 90 90 90).
+    {
+        DWORD oldProtect = 0;
+        uint8_t* ListenCall = (uint8_t*)(Globals::BaseAddress + 0x2E3132B);
+        if (VirtualProtect(ListenCall, 5, PAGE_EXECUTE_READWRITE, &oldProtect)) {
+            ListenCall[0] = 0xB0;
+            ListenCall[1] = 0x01;
+            ListenCall[2] = 0x90;
+            ListenCall[3] = 0x90;
+            ListenCall[4] = 0x90;
+            VirtualProtect(ListenCall, 5, oldProtect, &oldProtect);
+            BootLog("patched LoadMap UWorld::Listen at 0x2E3132B");
+        }
+    }
+
+    // 2) Keep GIsServer (RVA 0x53A204A) = 1 and GIsClient (RVA 0x53A2049) = 0 across FEngineLoop::PreInit / Init.
+    //    - PreInit 0x45C34E: C6 05 F5 5C F4 04 00  (MOV [GIsServer], 0)   -> immediate byte at 0x45C354 = 1
+    //    - PreInit 0x45C35A: 44 88 2D E8 5C F4 04  (MOV [GIsClient], R13B)-> C6 05 E8 5C F4 04 00 (MOV [GIsClient], 0)
+    //    - Init    0x457D25: 88 05 1E A3 F4 04     (MOV [GIsClient], AL)  -> 6x NOP
+    //    - Init    0x457D32: 88 05 12 A3 F4 04     (MOV [GIsServer], AL)  -> 6x NOP
+    {
+        DWORD oldProtect = 0;
+        uint8_t* PreInitPatch = (uint8_t*)(Globals::BaseAddress + 0x45C34E);
+        if (VirtualProtect(PreInitPatch, 0x13, PAGE_EXECUTE_READWRITE, &oldProtect)) {
+            PreInitPatch[6] = 0x01; // GIsServer = 1
+            // 0x45C35A is +0x0C from 0x45C34E
+            PreInitPatch[0x0C + 0] = 0xC6;
+            PreInitPatch[0x0C + 1] = 0x05;
+            PreInitPatch[0x0C + 2] = 0xE8;
+            PreInitPatch[0x0C + 3] = 0x5C;
+            PreInitPatch[0x0C + 4] = 0xF4;
+            PreInitPatch[0x0C + 5] = 0x04;
+            PreInitPatch[0x0C + 6] = 0x00; // GIsClient = 0
+            VirtualProtect(PreInitPatch, 0x13, oldProtect, &oldProtect);
+            BootLog("patched PreInit GIsServer/GIsClient at 0x45C34E/0x45C35A");
+        }
+        uint8_t* InitPatch = (uint8_t*)(Globals::BaseAddress + 0x457D25);
+        if (VirtualProtect(InitPatch, 0x13, PAGE_EXECUTE_READWRITE, &oldProtect)) {
+            for (int i = 0; i < 6; ++i) InitPatch[i] = 0x90;          // NOP 0x457D25 (GIsClient)
+            for (int i = 0; i < 6; ++i) InitPatch[0x0D + i] = 0x90;   // NOP 0x457D32 (GIsServer)
+            VirtualProtect(InitPatch, 0x13, oldProtect, &oldProtect);
+            BootLog("patched EngineLoop::Init GIsServer/GIsClient at 0x457D25/0x457D32");
+        }
+    }
+
     // ProcessEventHook is installed lazily from the UObject vtable in PostLoginHook.
 }
 void Init() {
@@ -1210,8 +1357,12 @@ void Init() {
     Globals::AmServer = std::string(GetCommandLineA()).contains("-server");
     Globals::BaseAddress = (uintptr_t)GetModuleHandleA(nullptr);
 
-    // 1.4.3: GIsServer/GIsClient byte globals and FMemory::Realloc RVA are unverified.
-    // The SDK falls back to the CRT allocator, and server role is set through UE args.
+    // 1.4.3 verified from FEngineLoop::PreInit (0x14045c34e/0x14045c35a) and UEngine::LoadMap (0x142e31301):
+    // GIsClient = RVA 0x53A2049, GIsServer = RVA 0x53A204A.
+    if (Globals::AmServer) {
+        *(uint8_t*)(Globals::BaseAddress + 0x53A204A) = 0x1; // GIsServer
+        *(uint8_t*)(Globals::BaseAddress + 0x53A2049) = 0x0; // GIsClient
+    }
 
     // UC::FMemory::Init((void*)(Globals::BaseAddress + 0x1C8EE00));
 
@@ -1307,10 +1458,8 @@ void Init() {
         InitClientHooks();
     }
 
-    // 1.4.3: MainThread uses 1.4.4 GWorld/GObjects offsets from the SDK; disabled
-    // until those globals are relocated.
-    DWORD probeThreadId;
-    CreateThread(nullptr, 0x1000, (LPTHREAD_START_ROUTINE)VtableProbeThread, nullptr, 0, &probeThreadId);
+    DWORD threadId;
+    CreateThread(nullptr, 0x1000, (LPTHREAD_START_ROUTINE)MainThread, nullptr, 0, &threadId);
 }
 
 BOOL APIENTRY DllMain( HMODULE hModule,
