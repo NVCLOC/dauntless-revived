@@ -74,23 +74,47 @@ static void LogObjectVTable(const char* Name, UObject* Object, uintptr_t ImageBa
 static void VtableProbeThread() {
     uintptr_t ImageBase = InSDKUtils::GetImageBase();
     BootLog("VtableProbe start");
+    char Line[256];
 
-    // CDOs share the exact vtable of live instances and are always present.
-    LogObjectVTable("UGameEngine CDO", UGameEngine::GetDefaultObj(), ImageBase);
-    LogObjectVTable("UWorld CDO", UWorld::GetDefaultObj(), ImageBase);
-    LogObjectVTable("UNetDriver CDO", UNetDriver::GetDefaultObj(), ImageBase);
-    LogObjectVTable("UIpNetDriver CDO", UIpNetDriver::GetDefaultObj(), ImageBase);
-
-    // GWorld directly from the 1.4.3 SDK offset.
+    // Wait for GWorld to become non-null.
+    UWorld* World = nullptr;
     for (int Attempt = 0; Attempt < 120; ++Attempt) {
-        UWorld* World = *reinterpret_cast<UWorld**>(ImageBase + Offsets::GWorld);
-        if (World) { LogObjectVTable("GWorld live", World, ImageBase); LogObjectVTable("GWorld.NetDriver", World->NetDriver, ImageBase); if (World->OwningGameInstance) { LogObjectVTable("UGameEngine via GI", (UGameEngine*)World->OwningGameInstance->Outer, ImageBase); break; } }
+        World = *reinterpret_cast<UWorld**>(ImageBase + Offsets::GWorld);
+        if (World) break;
         Sleep(1000);
     }
+    if (!World) { BootLog("VtableProbe: no GWorld"); return; }
 
-    LogObjectVTable("UNetDriver CDO late", UNetDriver::GetDefaultObj(), ImageBase);
-    LogObjectVTable("UIpNetDriver CDO late", UIpNetDriver::GetDefaultObj(), ImageBase);
-    BootLog("VtableProbe: skipping full GObjects scan (too slow); using GWorld fields");
+    snprintf(Line, sizeof(Line), "ImageBase=0x%llX", (unsigned long long)ImageBase); BootLog(Line);
+    LogObjectVTable("GWorld live", World, ImageBase);
+
+    // DAT_1454D94E0: the GEngine candidate that calls virtual slot 0x288 with XMM1 float.
+    void* P1 = *reinterpret_cast<void**>(ImageBase + 0x54D94E0);
+    snprintf(Line, sizeof(Line), "DAT_1454D94E0=0x%llX", (unsigned long long)P1); BootLog(Line);
+    if (P1) {
+        uintptr_t V = *reinterpret_cast<uintptr_t*>(P1);
+        snprintf(Line, sizeof(Line), "DAT_1454D94E0 vtable RVA=0x%llX slot0x288=0x%llX", (unsigned long long)(V - ImageBase), (unsigned long long)(*(uintptr_t*)(V + 0x288) - ImageBase)); BootLog(Line);
+    }
+
+    // DAT_145463A78: the GEngine candidate that calls virtual slot 0x3E8 with XMM1 float.
+    void* P2 = *reinterpret_cast<void**>(ImageBase + 0x5463A78);
+    snprintf(Line, sizeof(Line), "DAT_145463A78=0x%llX", (unsigned long long)P2); BootLog(Line);
+    if (P2) {
+        uintptr_t V = *reinterpret_cast<uintptr_t*>(P2);
+        snprintf(Line, sizeof(Line), "DAT_145463A78 vtable RVA=0x%llX slot0x3E8=0x%llX", (unsigned long long)(V - ImageBase), (unsigned long long)(*(uintptr_t*)(V + 0x3E8) - ImageBase)); BootLog(Line);
+    }
+
+    // OwningGameInstance->Outer as a cross-check.
+    if (World->OwningGameInstance) {
+        void* Engine = World->OwningGameInstance->Outer;
+        snprintf(Line, sizeof(Line), "OwningGameInstance->Outer=0x%llX", (unsigned long long)Engine); BootLog(Line);
+        if (Engine) LogObjectVTable("UGameEngine via GI", (UObject*)Engine, ImageBase);
+    }
+
+    if (World->NetDriver) {
+        LogObjectVTable("GWorld.NetDriver", World->NetDriver, ImageBase);
+    }
+
     BootLog("VtableProbe: done");
 }
 namespace Globals {
