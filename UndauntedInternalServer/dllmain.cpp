@@ -84,10 +84,12 @@ static void VtableProbeThread() {
     // GWorld directly from the 1.4.3 SDK offset.
     for (int Attempt = 0; Attempt < 120; ++Attempt) {
         UWorld* World = *reinterpret_cast<UWorld**>(ImageBase + Offsets::GWorld);
-        if (World) { LogObjectVTable("GWorld live", World, ImageBase); LogObjectVTable("GWorld.NetDriver", World->NetDriver, ImageBase); break; }
+        if (World) { LogObjectVTable("GWorld live", World, ImageBase); LogObjectVTable("GWorld.NetDriver", World->NetDriver, ImageBase); if (World->OwningGameInstance) { LogObjectVTable("UGameEngine via GI", (UGameEngine*)World->OwningGameInstance->Outer, ImageBase); break; } }
         Sleep(1000);
     }
 
+    LogObjectVTable("UNetDriver CDO late", UNetDriver::GetDefaultObj(), ImageBase);
+    LogObjectVTable("UIpNetDriver CDO late", UIpNetDriver::GetDefaultObj(), ImageBase);
     BootLog("VtableProbe: skipping full GObjects scan (too slow); using GWorld fields");
     BootLog("VtableProbe: done");
 }
@@ -1306,6 +1308,7 @@ BOOL APIENTRY DllMain( HMODULE hModule,
     }
     return TRUE;
 }
+
 
 
 
