@@ -51,6 +51,14 @@ static bool IsRunningUnderWine() {
     return Ntdll != nullptr && GetProcAddress(Ntdll, "wine_get_version") != nullptr;
 }
 
+static void BootLog(const char* Msg) {
+    FILE* F = nullptr;
+    if (fopen_s(&F, "D:/Dauntless_1.4.3/undaunted_boot.log", "a") == 0 && F) {
+        fprintf(F, "%s\n", Msg);
+        fclose(F);
+    }
+}
+
 namespace Globals {
     static bool AmServer = false;
     static uintptr_t BaseAddress = 0x0;
@@ -964,6 +972,26 @@ bool ConfigCacheInitGetStringHook(void* a1, const wchar_t* Section, const wchar_
     return reinterpret_cast<bool(*)(void* a1, const wchar_t* Section, const wchar_t* Key, FString * Value, FString * Filename)>(OrigConfigCacheIniGetString)(a1, Section, Key, Value, Filename);
 }
 
+// 1.4.3 config wrapper hook: FUN_140784330 (RVA 0x784330).
+// Signature: void(this, FString* Section, const wchar_t* Key, FString* OutValue).
+static void* OrigConfigWrapper = nullptr;
+
+void ConfigCacheWrapperHook(void* a1, FString* Section, const wchar_t* Key, FString* OutValue) {
+    BootLog("ConfigCacheWrapperHook entered");
+    EvalEndpointMap();
+
+    if (Key && EndpointMap.contains(Key)) {
+        const auto& Endpoint = EndpointMap.at(Key);
+        *OutValue = FString(Endpoint.c_str());
+        BootLog("ConfigCacheWrapperHook override hit");
+        return;
+    }
+
+    if (Section && Key && OutValue && OrigConfigWrapper) {
+        reinterpret_cast<void(*)(void*, FString*, const wchar_t*, FString*)>(OrigConfigWrapper)(a1, Section, Key, OutValue);
+    }
+}
+
 void* OrigGetEscalationSeason = nullptr;
 
 bool GetEscalationSeason(UHuntCatalog* a1, FString* HuntID, FHunt_UnlockInfo* UnlockInfo, FHunt_UnlockInfo* AltUnlockInfo, AArchonPlayerController* PC) { // TODO: Fixup scheduling & Player leveling so this hack isn't necessary
@@ -1006,6 +1034,7 @@ void EACClientInitHook(void* a1) {
 //__int64 *__fastcall sub_141428060(__int64 a1, __int64 *a2, unsigned __int8 a3, char a4)
 
 void InitClientHooks() {
+    BootLog("InitClientHooks start");
     MH_Initialize();
     // 1.4.3: optional QoL byte-pattern patches disabled until their offsets are verified.
     // GrannyPurchaseTabs::Install(Globals::BaseAddress);
@@ -1021,10 +1050,23 @@ void InitClientHooks() {
 #endif
 
     // 1.4.3 high-confidence mapping (1.4.4 0x1528000 -> 1.4.3 0x102BF80).
+    BootLog("before MH_CreateHook HasFinishedLoading");
     MH_CreateHook((void*)(Globals::BaseAddress + 0x102BF80), reinterpret_cast<void*>(HasFinishedLoadingHook), &OrigHasFinishedLoading);
+    BootLog("after MH_CreateHook HasFinishedLoading");
     MH_EnableHook((void*)(Globals::BaseAddress + 0x102BF80));
 
-    // ConfigCache hook remains disabled; endpoint overrides are supplied by Game.ini.
+    // Config wrapper at RVA 0x784330 (0x140784330 - image base 0x140000000).
+    BootLog("before MH_CreateHook config wrapper");
+    {
+        void* Target = (void*)(Globals::BaseAddress + 0x784330);
+        MH_STATUS S = MH_CreateHook(Target, reinterpret_cast<void*>(ConfigCacheWrapperHook), &OrigConfigWrapper);
+        BootLog(S == MH_OK ? "config wrapper hook created" : "config wrapper hook FAILED");
+        if (S == MH_OK) {
+            S = MH_EnableHook(Target);
+            BootLog(S == MH_OK ? "config wrapper hook enabled" : "config wrapper enable FAILED");
+        }
+    }
+    BootLog("InitClientHooks end");
 
     // MH_CreateHook((void*)(Globals::BaseAddress + 0xFF1000), GetEscalationSeason, &OrigGetEscalationSeason);
 
@@ -1209,8 +1251,10 @@ BOOL APIENTRY DllMain( HMODULE hModule,
     switch (ul_reason_for_call)
     {
     case DLL_PROCESS_ATTACH:
+        BootLog("DllMain PROCESS_ATTACH start");
         DisableThreadLibraryCalls(hModule);
         Init();
+        BootLog("DllMain PROCESS_ATTACH end");
     case DLL_THREAD_ATTACH:
     case DLL_THREAD_DETACH:
     case DLL_PROCESS_DETACH:
