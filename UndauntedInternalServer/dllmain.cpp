@@ -675,8 +675,7 @@ bool HasFinishedLoadingHook(UObject* a1) {
     bool Ret = reinterpret_cast<bool(*)(UObject*)>(OrigHasFinishedLoading)(a1);
 
     if (!Ret) {
-        if (Globals::EnableLogging)
-        std::cout << "[FORCEREADY] " << a1->GetFullName() << std::endl;
+        // 1.4.3: avoid SDK GetFullName (1.4.4 GObjects/GNames offsets).
         return true;
     }
 
@@ -1021,10 +1020,11 @@ void InitClientHooks() {
     MH_EnableHook((void*)(Globals::BaseAddress + 0xA7F5C0));
 #endif
 
-    // 1.4.3: HasFinishedLoading hook disabled for isolation testing.
+    // 1.4.3 high-confidence mapping (1.4.4 0x1528000 -> 1.4.3 0x102BF80).
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x102BF80), reinterpret_cast<void*>(HasFinishedLoadingHook), &OrigHasFinishedLoading);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x102BF80));
 
-    // 1.4.3: ConfigCacheIni::GetString not located with high confidence - disabled for first boot.
-    // MH_CreateHook((void*)(Globals::BaseAddress + 0x1D09D50), ConfigCacheInitGetStringHook, &OrigConfigCacheIniGetString);
+    // ConfigCache hook remains disabled; endpoint overrides are supplied by Game.ini.
 
     // MH_CreateHook((void*)(Globals::BaseAddress + 0xFF1000), GetEscalationSeason, &OrigGetEscalationSeason);
 
