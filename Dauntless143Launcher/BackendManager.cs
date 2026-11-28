@@ -161,9 +161,10 @@ internal sealed class BackendManager : IDisposable
 
         _job ??= new JobObject();
         var gameExe = LauncherConfig.GetGameExePath(config.GameDirectory).Replace('\\', '/');
-        var dataDir = EnsureBackendEnvFiles(config, metaDir, deployDir, gameExe, nodePath);
+        var (dataDir, dbPath, deployApiKey) = EnsureBackendEnvFiles(config, metaDir, deployDir, gameExe);
+        RepairInterruptedInitialDbIfNeeded(nodePath, metaDir, dbPath);
 
-        // Start UndauntedMetagame hidden
+        // Start UndauntedMetagame hidden and wait until migrations + HTTP listener are ready
         if (!await IsLocalPortOpenAsync(MetagamePort))
         {
             UpdateStates(meta: ServiceState.Starting);
@@ -180,6 +181,21 @@ internal sealed class BackendManager : IDisposable
         {
             EmitLog("Launcher", "UndauntedMetagame already listening on 127.0.0.1:61000.");
             UpdateStates(meta: ServiceState.Running);
+        }
+
+        if (!await WaitForPortAsync(MetagamePort, _metagame, TimeSpan.FromSeconds(45), ct))
+        {
+            UpdateStates(meta: ServiceState.Error);
+            if (_metagame is { HasExited: true })
+                throw new InvalidOperationException($"UndauntedMetagame exited unexpectedly (code {_metagame.ExitCode}). Check the Logs panel for details.");
+            throw new TimeoutException("Timed out waiting for UndauntedMetagame on 127.0.0.1:61000.");
+        }
+        UpdateStates(meta: ServiceState.Running);
+
+        // Ensure DeployServer's METAGAME_API_KEY is registered after Drizzle migrations have run
+        if (!string.IsNullOrWhiteSpace(deployApiKey))
+        {
+            EnsureGameserverApiKeyRegistered(nodePath, metaDir, dbPath, deployApiKey);
         }
 
         // Start UndauntedDeployServer hidden with DR_SHOW_CONSOLE=0 and user's chosen game binary
@@ -205,16 +221,11 @@ internal sealed class BackendManager : IDisposable
             UpdateStates(deploy: ServiceState.Running);
         }
 
-        if (!await WaitForPortAsync(MetagamePort, TimeSpan.FromSeconds(45), ct))
-        {
-            UpdateStates(meta: ServiceState.Error);
-            throw new TimeoutException("Timed out waiting for UndauntedMetagame on 127.0.0.1:61000.");
-        }
-        UpdateStates(meta: ServiceState.Running);
-
-        if (!await WaitForPortAsync(DeployPort, TimeSpan.FromSeconds(45), ct))
+        if (!await WaitForPortAsync(DeployPort, _deploy, TimeSpan.FromSeconds(45), ct))
         {
             UpdateStates(deploy: ServiceState.Error);
+            if (_deploy is { HasExited: true })
+                throw new InvalidOperationException($"UndauntedDeployServer exited unexpectedly (code {_deploy.ExitCode}). Check the Logs panel for details.");
             throw new TimeoutException("Timed out waiting for UndauntedDeployServer on 127.0.0.1:61001.");
         }
         UpdateStates(deploy: ServiceState.Running);
@@ -223,21 +234,18 @@ internal sealed class BackendManager : IDisposable
         LaunchGameClient(config, accountKey);
     }
 
-    private string EnsureBackendEnvFiles(
+    private (string DataDir, string DbPath, string? DeployApiKey) EnsureBackendEnvFiles(
         LauncherConfig config,
         string metaDir,
         string deployDir,
-        string gameExeForwardSlash,
-        string nodePath)
+        string gameExeForwardSlash)
     {
         var dataDir = Path.Combine(config.ServerRootDirectory, "data");
         Directory.CreateDirectory(dataDir);
 
         var metaEnvPath = Path.Combine(metaDir, ".env");
         var deployEnvPath = Path.Combine(deployDir, ".env");
-        var dbPath = Path.Combine(dataDir, "undaunted.db").Replace('\\', '/');
-
-        string? generatedGsKey = null;
+        var defaultDbPath = Path.Combine(dataDir, "undaunted.db");
 
         if (!File.Exists(metaEnvPath))
         {
@@ -252,7 +260,7 @@ internal sealed class BackendManager : IDisposable
                 "PORT=61000",
                 "BIND_HOST=127.0.0.1",
                 "AUTH_MODE=APIKEY",
-                $"DB_FILENAME={dbPath}",
+                $"DB_FILENAME={defaultDbPath.Replace('\\', '/')}",
                 "TARGET_CHANGELIST=237438",
                 "QOS_TARGET_URL=http://127.0.0.1:61000/QoS",
                 "MATCHMAKING_MODE=DEPLOYSERVER",
@@ -269,7 +277,7 @@ internal sealed class BackendManager : IDisposable
 
         if (!File.Exists(deployEnvPath))
         {
-            generatedGsKey = Convert.ToHexString(RandomNumberGenerator.GetBytes(24)).ToLowerInvariant();
+            var generatedGsKey = Convert.ToHexString(RandomNumberGenerator.GetBytes(24)).ToLowerInvariant();
             var deployEnv = string.Join(Environment.NewLine, new[]
             {
                 "PORT=61001",
@@ -288,45 +296,102 @@ internal sealed class BackendManager : IDisposable
             EmitLog("Launcher", "Generated initial localhost UndauntedDeployServer\\.env.");
         }
 
-        if (generatedGsKey != null)
-        {
-            SeedGameserverApiKey(nodePath, metaDir, dbPath, generatedGsKey);
-        }
+        var configuredDb = ReadEnvValue(metaEnvPath, "DB_FILENAME");
+        var resolvedDbPath = string.IsNullOrWhiteSpace(configuredDb)
+            ? defaultDbPath
+            : Path.IsPathRooted(configuredDb)
+                ? configuredDb
+                : Path.GetFullPath(Path.Combine(metaDir, configuredDb));
 
-        return dataDir;
+        var dbParent = Path.GetDirectoryName(resolvedDbPath);
+        if (!string.IsNullOrWhiteSpace(dbParent))
+            Directory.CreateDirectory(dbParent);
+
+        var deployApiKey = ReadEnvValue(deployEnvPath, "METAGAME_API_KEY");
+        return (dataDir, resolvedDbPath, deployApiKey);
     }
 
-    private void SeedGameserverApiKey(string nodePath, string metaDir, string dbPath, string gsKey)
+    private static string? ReadEnvValue(string envPath, string key)
     {
+        if (!File.Exists(envPath)) return null;
+        var prefix = key + "=";
+        foreach (var rawLine in File.ReadAllLines(envPath))
+        {
+            var line = rawLine.Trim();
+            if (line.StartsWith('#') || !line.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
+                continue;
+            return line[prefix.Length..].Trim().Trim('"');
+        }
+        return null;
+    }
+
+    private void RepairInterruptedInitialDbIfNeeded(string nodePath, string metaDir, string dbPath)
+    {
+        if (!File.Exists(dbPath)) return;
         try
         {
             var script =
                 "const DB=require('./node_modules/better-sqlite3');" +
                 "const db=new DB(process.argv[1]);" +
-                "db.exec('CREATE TABLE IF NOT EXISTS gameserverapikeystoregister (id INTEGER PRIMARY KEY AUTOINCREMENT, key TEXT NOT NULL)');" +
-                "db.prepare('INSERT INTO gameserverapikeystoregister (key) VALUES (?)').run(process.argv[2]);" +
+                "const has=(n)=>!!db.prepare(\"SELECT 1 FROM sqlite_master WHERE type='table' AND name=?\").get(n);" +
+                "if(!has('__drizzle_migrations') && !has('players') && has('gameserverapikeystoregister')){" +
+                "  db.exec('DROP TABLE gameserverapikeystoregister');" +
+                "  console.log('repaired');" +
+                "}" +
                 "db.close();";
-            var psi = new ProcessStartInfo
-            {
-                FileName = nodePath,
-                WorkingDirectory = metaDir,
-                UseShellExecute = false,
-                CreateNoWindow = true,
-                RedirectStandardOutput = true,
-                RedirectStandardError = true
-            };
-            psi.ArgumentList.Add("-e");
-            psi.ArgumentList.Add(script);
-            psi.ArgumentList.Add(dbPath);
-            psi.ArgumentList.Add(gsKey);
-            using var p = Process.Start(psi);
-            p?.WaitForExit(5000);
-            EmitLog("Launcher", "Queued initial gameserver API key for registration on metagame boot.");
+            var output = RunHiddenNodeSnippet(nodePath, metaDir, script, dbPath);
+            if (output.Contains("repaired", StringComparison.Ordinal))
+                EmitLog("Launcher", "Cleaned up uninitialized pre-migration table in undaunted.db.");
+        }
+        catch
+        {
+        }
+    }
+
+    private void EnsureGameserverApiKeyRegistered(string nodePath, string metaDir, string dbPath, string gsKey)
+    {
+        try
+        {
+            var keyHash = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(gsKey))).ToLowerInvariant();
+            var script =
+                "const DB=require('./node_modules/better-sqlite3');" +
+                "const db=new DB(process.argv[1]);" +
+                "const row=db.prepare('SELECT id FROM gameserverapikeys WHERE keyHash = ?').get(process.argv[2]);" +
+                "if(!row){ db.prepare('INSERT INTO gameserverapikeys (keyHash) VALUES (?)').run(process.argv[2]); console.log('inserted'); }" +
+                "db.close();";
+            var output = RunHiddenNodeSnippet(nodePath, metaDir, script, dbPath, keyHash);
+            if (output.Contains("inserted", StringComparison.Ordinal))
+                EmitLog("Launcher", "Registered DeployServer gameserver API key in metagame database.");
         }
         catch (Exception ex)
         {
-            EmitLog("Launcher", $"Warning: could not pre-seed gameserver API key: {ex.Message}");
+            EmitLog("Launcher", $"Warning: could not register gameserver API key: {ex.Message}");
         }
+    }
+
+    private static string RunHiddenNodeSnippet(string nodePath, string workingDir, string script, params string[] args)
+    {
+        var psi = new ProcessStartInfo
+        {
+            FileName = nodePath,
+            WorkingDirectory = workingDir,
+            UseShellExecute = false,
+            CreateNoWindow = true,
+            WindowStyle = ProcessWindowStyle.Hidden,
+            RedirectStandardOutput = true,
+            RedirectStandardError = true
+        };
+        psi.ArgumentList.Add("-e");
+        psi.ArgumentList.Add(script);
+        foreach (var a in args) psi.ArgumentList.Add(a);
+
+        using var p = Process.Start(psi) ?? throw new InvalidOperationException("Failed to start node helper.");
+        var stdout = p.StandardOutput.ReadToEnd();
+        var stderr = p.StandardError.ReadToEnd();
+        p.WaitForExit(10000);
+        if (p.ExitCode != 0)
+            throw new InvalidOperationException(string.IsNullOrWhiteSpace(stderr) ? $"node exited with code {p.ExitCode}" : stderr.Trim());
+        return stdout;
     }
 
     private async Task<string> EnsureAccountKeyAsync(LauncherConfig config, string metaDir, string dataDir, CancellationToken ct)
@@ -585,13 +650,15 @@ internal sealed class BackendManager : IDisposable
         }
     }
 
-    private static async Task<bool> WaitForPortAsync(int port, TimeSpan timeout, CancellationToken ct)
+    private static async Task<bool> WaitForPortAsync(int port, Process? ownerProcess, TimeSpan timeout, CancellationToken ct)
     {
         var deadline = DateTime.UtcNow + timeout;
         while (DateTime.UtcNow < deadline && !ct.IsCancellationRequested)
         {
             if (await IsLocalPortOpenAsync(port))
                 return true;
+            if (ownerProcess is { HasExited: true })
+                return false;
             await Task.Delay(250, ct);
         }
         return false;
