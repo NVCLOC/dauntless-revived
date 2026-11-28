@@ -688,21 +688,27 @@ void GameEngineTickHook(UGameEngine* GameEngine, float DeltaTime, char CanRender
 
 void* OrigFixupNetworkNotify = nullptr;
 
-void* FixupNetworkNotifyHook(void* a1) {
-    if(UWorld::GetWorld())
-        // 1.4.3: UWorld::NetworkNotify not mapped yet
+// 1.4.3 verified: UIpNetDriver::TickDispatch(float DeltaTime) = RVA 0x4DD670 (FUN_1404dd670)
+// NetDriver->Notify is at +0x208; UWorld's FNetworkNotify subobject is at (uint8_t*)World + 0x28.
+void FixupNetworkNotifyHook(void* a1, float DeltaTime) {
+    if (UWorld* World = UWorld::GetWorld()) {
+        *reinterpret_cast<void**>(reinterpret_cast<uintptr_t>(a1) + 0x208) =
+            reinterpret_cast<void*>(reinterpret_cast<uintptr_t>(World) + 0x28);
+    }
 
-    return reinterpret_cast<void* (*)(void*)>(OrigFixupNetworkNotify)(a1);
+    reinterpret_cast<void(*)(void*, float)>(OrigFixupNetworkNotify)(a1, DeltaTime);
 }
 
 void* OrigProcessRequest = nullptr;
 
 char ProcessRequest(void* Request) {
-    FString APIHeader(L"x-undaunted-gameserver-apikey");
-    FString APIKey(Globals::ServerAPIKey);
-
-    const auto SetHeader = reinterpret_cast<void(*)(void*, FString*, FString*)>(Globals::BaseAddress + 0x28AAAA0);
-    SetHeader(Request, &APIHeader, &APIKey);
+    // 1.4.3 verified: FCurlHttpRequest::SetHeader = RVA 0x1FFC7B0 (vtable 0x1441e2110 + 0x78)
+    const auto SetHeader = reinterpret_cast<void(*)(void*, FString*, FString*)>(Globals::BaseAddress + 0x1FFC7B0);
+    if (Globals::ServerAPIKey) {
+        FString APIHeader(L"x-undaunted-gameserver-apikey");
+        FString APIKey(Globals::ServerAPIKey);
+        SetHeader(Request, &APIHeader, &APIKey);
+    }
 
     const auto& SessionId = WorkerGameSessionId();
     if (!SessionId.empty()) {
@@ -758,6 +764,11 @@ static void InstallRuntimeProcessEventServerHook(UObject* Object) {
 }
 
 void PostLoginHook(void* a1, AArchonPlayerController* a2) {
+    {
+        char Line[160];
+        snprintf(Line, sizeof(Line), "PostLoginHook: GameMode=0x%llX PC=0x%llX", (unsigned long long)a1, (unsigned long long)a2);
+        BootLog(Line);
+    }
     InstallRuntimeProcessEventServerHook(reinterpret_cast<UObject*>(a2));
     reinterpret_cast<void(*)(void*, void*)>(OrigPostLogin)(a1, a2);
 }
@@ -821,14 +832,15 @@ UNetDriver* GetNetDriverInternalHook(void* a1, void* a2) {
 
 void* OrigIsLevelInitForActor = nullptr;
 
-bool IsLevelInitForActorHook(void* a1, char a2) {
-    bool NetDriver = reinterpret_cast<bool (*)(void*, char)>(OrigIsLevelInitForActor)(a1, a2);
+// 1.4.3 verified: UNetConnection::ClientHasInitializedLevelFor(const AActor*) = RVA 0x2B243A0 (FUN_142b243a0)
+bool IsLevelInitForActorHook(void* a1, void* a2) {
+    bool Result = reinterpret_cast<bool (*)(void*, void*)>(OrigIsLevelInitForActor)(a1, a2);
 
-    if (!NetDriver) {
+    if (!Result) {
         return true;
     }
 
-    return NetDriver;
+    return Result;
 }
 
 void* OrigGetStartSpot = nullptr;
@@ -905,7 +917,8 @@ bool ServerTryActivateAbilityInternal(UAbilitySystemComponent* Component, FGamep
 
     void* InstancedAbility = nullptr;
 
-    bool Activated = reinterpret_cast<bool(*)(UAbilitySystemComponent*, uint32_t, FPredictionKey*, void**, void*, FGameplayEventData*)>(Globals::BaseAddress + 0x10C8C80)(Component, AbilityHandle.Handle, &PredictionKey, &InstancedAbility, nullptr, TriggerEventData);
+    // 1.4.3 verified: UAbilitySystemComponent::InternalTryActivateAbility = RVA 0xC075E0 (FUN_140c075e0)
+    bool Activated = reinterpret_cast<bool(*)(UAbilitySystemComponent*, uint32_t, FPredictionKey*, void**, void*, FGameplayEventData*)>(Globals::BaseAddress + 0xC075E0)(Component, AbilityHandle.Handle, &PredictionKey, &InstancedAbility, nullptr, TriggerEventData);
 
     if (!Activated && InputPressed)
         Component->ServerSetInputReleased(AbilityHandle);
@@ -1045,13 +1058,14 @@ void ProcessEventHook(UObject* Object, UFunction* Function, void* Parms) {
 
 void* OrigConfigCacheIniGetString = nullptr;
 
+// 1.4.3 verified: FConfigCacheIni::GetString = RVA 0x17CEAE0 (FUN_1417ceae0)
 bool ConfigCacheInitGetStringHook(void* a1, const wchar_t* Section, const wchar_t* Key, FString* Value, FString* Filename) {
     EvalEndpointMap();
 
-    if (EndpointMap.contains(Key)) {
-        auto& Endpoint=EndpointMap.at(Key);
-        RamsStoreProtocol::Mark(Key,Endpoint,RamsStorePilot::Enabled);
-        *Value = FString(Endpoint.c_str());
+    if (Key && Value && EndpointMap.contains(Key)) {
+        auto& Endpoint = EndpointMap.at(Key);
+        RamsStoreProtocol::Mark(Key, Endpoint, RamsStorePilot::Enabled);
+        AssignUEFString(Value, Endpoint);
 
         return true;
     }
@@ -1060,17 +1074,19 @@ bool ConfigCacheInitGetStringHook(void* a1, const wchar_t* Section, const wchar_
     if (Globals::AmServer)
         return reinterpret_cast<bool(*)(void*, const wchar_t*, const wchar_t*, FString*, FString*)>(OrigConfigCacheIniGetString)(a1, Section, Key, Value, Filename);
 
-    if (std::wstring(Section).contains(L"Mcp")) {
-        if (std::wstring(Key).contains(L"protocol") || std::wstring(Key).contains(L"Protocol")) {
-            *Value = FString(L"http");
+    if (Section && Key && Value) {
+        std::wstring SectionStr(Section);
+        if (SectionStr.contains(L"Mcp") && !SectionStr.contains(L"XMPP")) {
+            std::wstring KeyStr(Key);
+            if (KeyStr == L"protocol" || KeyStr == L"Protocol") {
+                AssignUEFString(Value, L"http");
+                return true;
+            }
 
-            return true;
-        }
-        
-        if (std::wstring(Key).contains(L"Domain") || std::wstring(Key).contains(L"RedirectUrl")) {
-            *Value = FString(Globals::MetagameAddress.c_str());
-
-            return true;
+            if (KeyStr == L"Domain" || KeyStr == L"RedirectUrl") {
+                AssignUEFString(Value, Globals::MetagameAddress);
+                return true;
+            }
         }
     }
     
@@ -1161,15 +1177,15 @@ void InitClientHooks() {
     BootLog("after MH_CreateHook HasFinishedLoading");
     MH_EnableHook((void*)(Globals::BaseAddress + 0x102BF80));
 
-    // Config wrapper at RVA 0x784330 (0x140784330 - image base 0x140000000).
-    BootLog("before MH_CreateHook config wrapper");
+    // 1.4.3 verified: FConfigCacheIni::GetString = RVA 0x17CEAE0 (FUN_1417ceae0).
+    BootLog("before MH_CreateHook ConfigCacheIni::GetString (client)");
     {
-        void* Target = (void*)(Globals::BaseAddress + 0x784330);
-        MH_STATUS S = MH_CreateHook(Target, reinterpret_cast<void*>(ConfigCacheWrapperHook), &OrigConfigWrapper);
-        BootLog(S == MH_OK ? "config wrapper hook created" : "config wrapper hook FAILED");
+        void* Target = (void*)(Globals::BaseAddress + 0x17CEAE0);
+        MH_STATUS S = MH_CreateHook(Target, reinterpret_cast<void*>(ConfigCacheInitGetStringHook), &OrigConfigCacheIniGetString);
+        BootLog(S == MH_OK ? "client ConfigCacheIni::GetString hook created" : "client ConfigCacheIni::GetString hook FAILED");
         if (S == MH_OK) {
             S = MH_EnableHook(Target);
-            BootLog(S == MH_OK ? "config wrapper hook enabled" : "config wrapper enable FAILED");
+            BootLog(S == MH_OK ? "client ConfigCacheIni::GetString hook enabled" : "client ConfigCacheIni::GetString enable FAILED");
         }
     }
     BootLog("InitClientHooks end");
@@ -1218,17 +1234,14 @@ void InitServerHooks() {
     MH_Initialize();
     // 1.4.3: optional QoL byte-pattern patches disabled until their offsets are verified.
     // GrannyPurchaseTabs::Install(Globals::BaseAddress);
-    // Networking::InitChannelTracking is offset-driven; disabled until Networking RVAs are verified.
-    // Networking::InitChannelTracking(Globals::BaseAddress);
+    Networking::InitChannelTracking(Globals::BaseAddress);
 
     // SYSTEM and service accounts do not inherit a launcher-generated Game.ini.
     Globals::MetagameAddress = L"127.0.0.1:61000";
 
-    // 1.4.3 verified / candidate mappings. Unverified hooks are disabled for first boot.
-    // ConfigCacheInitGetString, GetGameDefaultMap, GetCommandLine, ServerBootCrash,
-    // EncounterableSetup, GameEngineTick, FixupNetworkNotify, ProcessRequest,
-    // IsNetReady, SetReplicationDriver, GetNetDriverInternal, IsLevelInitForActor,
-    // NetMode, and all binary byte patches are NOT installed on 1.4.3 yet.
+    // 1.4.3 verified FConfigCacheIni::GetString (1.4.4 0x1D09D50 -> 1.4.3 0x17CEAE0)
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x17CEAE0), reinterpret_cast<void*>(ConfigCacheInitGetStringHook), &OrigConfigCacheIniGetString);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x17CEAE0));
 
     // 1.4.3 verified UGameMapsSettings::GetGameDefaultMap (1.4.4 0x25A37C0 -> 1.4.3 0x1F0D9C0):
     // Reads UGameMapsSettings CDO +0x70 (GameDefaultMap), returns FString* allocated via FMemory::Realloc.
@@ -1250,6 +1263,34 @@ void InitServerHooks() {
     BootLog("after MH_CreateHook GetCommandLine");
     MH_EnableHook((void*)(Globals::BaseAddress + 0x17CB6B0));
 
+    // 1.4.3 verified FCurlHttpRequest::ProcessRequest (1.4.4 0x28A76C0 -> 1.4.3 0x1FF9670)
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x1FF9670), reinterpret_cast<void*>(ProcessRequest), &OrigProcessRequest);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x1FF9670));
+
+    // 1.4.3 verified UIpNetDriver::TickDispatch (1.4.4 0x820120 -> 1.4.3 0x4DD670)
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x4DD670), reinterpret_cast<void*>(FixupNetworkNotifyHook), &OrigFixupNetworkNotify);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x4DD670));
+
+    // 1.4.3 verified UWorld::InternalGetNetMode (1.4.4 0x378BDA0 -> 1.4.3 0x2E8EC10)
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x2E8EC10), reinterpret_cast<void*>(NetModeHook), &OrigNetModeHook);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x2E8EC10));
+
+    // 1.4.3 verified GetNetDriverInternal (1.4.4 0x3078AF0 -> 1.4.3 0x27654A0)
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x27654A0), reinterpret_cast<void*>(GetNetDriverInternalHook), &OrigGetNetDriverInternal);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x27654A0));
+
+    // 1.4.3 verified UNetConnection::IsNetReady (1.4.4 0x347E110 -> 1.4.3 0x2B35390)
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x2B35390), reinterpret_cast<void*>(IsNetReadyHook), &OrigIsNetReady);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x2B35390));
+
+    // 1.4.3 verified UNetDriver::SetReplicationDriver (1.4.4 0x3491720 -> 1.4.3 0x2B6C770)
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x2B6C770), reinterpret_cast<void*>(SetReplicationDriverHook), &OrigSetReplicationDriver);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x2B6C770));
+
+    // 1.4.3 verified UNetConnection::ClientHasInitializedLevelFor (1.4.4 0x3458780 -> 1.4.3 0x2B243A0)
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x2B243A0), reinterpret_cast<void*>(IsLevelInitForActorHook), &OrigIsLevelInitForActor);
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x2B243A0));
+
     MH_CreateHook((void*)(Globals::BaseAddress + 0xE51230), PostLoginHook, &OrigPostLogin);
     MH_EnableHook((void*)(Globals::BaseAddress + 0xE51230));
 
@@ -1259,7 +1300,7 @@ void InitServerHooks() {
     // MH_CreateHook((void*)(Globals::BaseAddress + 0xFF1000), GetEscalationSeason, &OrigGetEscalationSeason);
     // MH_EnableHook((void*)(Globals::BaseAddress + 0xFF1000));
 
-    // GetPlayerStartForPlayer: medium-confidence candidate (0x1368660 -> 0xE55380).
+    // GetPlayerStartForPlayer: (1.4.4 0x1368660 -> 1.4.3 0xE55380).
     MH_CreateHook((void*)(Globals::BaseAddress + 0xE55380), GetStartSpotHook, &OrigGetStartSpot);
     MH_EnableHook((void*)(Globals::BaseAddress + 0xE55380));
 

@@ -53,7 +53,8 @@ namespace Networking {
                     continue;
                 }
 
-                reinterpret_cast<void(*)(AActor*, UNetDriver*)>(BaseAddress + 0x306B150)(Actor, Driver);
+                // 1.4.3 verified: AActor::CallPreReplication(UNetDriver*) = RVA 0x2757660 (FUN_142757660)
+                reinterpret_cast<void(*)(AActor*, UNetDriver*)>(BaseAddress + 0x2757660)(Actor, Driver);
 
                 Actors.push_back(Actor);
             }
@@ -84,7 +85,8 @@ namespace Networking {
                     continue;
                 }
                 
-                reinterpret_cast<void(*)(AActor*, UNetDriver*)>(BaseAddress + 0x306B150)(Actor, Driver);
+                // 1.4.3 verified: AActor::CallPreReplication(UNetDriver*) = RVA 0x2757660 (FUN_142757660)
+                reinterpret_cast<void(*)(AActor*, UNetDriver*)>(BaseAddress + 0x2757660)(Actor, Driver);
 
                 Actors.push_back(Actor);
             }
@@ -134,7 +136,7 @@ namespace Networking {
     static void* OriginalSetChannelActor = nullptr;
 
     static void SetChannelActorHook(UActorChannel* Channel, AActor* Actor, unsigned int Flags) {
-        // In 1.4.4, Connection is at 0x28 and SetChannelActor (0x3283450)
+        // In 1.4.3, Connection is at 0x28 and SetChannelActor (0x296D2B0)
         // assigns Actor at 0x70. Use the same signature as our existing call.
         // Capture the owner while Channel is live; never dereference Channel
         // after the engine call, which may run callbacks or release channels.
@@ -147,7 +149,8 @@ namespace Networking {
     }
 
     void InitChannelTracking(uintptr_t ImageBase) {
-        auto* Target = reinterpret_cast<void*>(ImageBase + 0x3283450);
+        // 1.4.3 verified: UActorChannel::SetChannelActor = RVA 0x296D2B0 (FUN_14296d2b0)
+        auto* Target = reinterpret_cast<void*>(ImageBase + 0x296D2B0);
         const auto Created = MH_CreateHook(Target, SetChannelActorHook, &OriginalSetChannelActor);
         const auto Enabled = Created == MH_OK ? MH_EnableHook(Target) : Created;
         if (Enabled == MH_OK) {
@@ -300,7 +303,8 @@ namespace Networking {
             reinterpret_cast<void(*)(FName*, const wchar_t*, int)>(BaseAddress + 0x1825D60)(&name, L"Actor", 1);
         }
 
-        ++ * (uint32_t*)((uintptr_t)NetDriver + 0x2AC);
+        // 1.4.3 verified: UNetDriver::ReplicationFrame is at +0x410 (read by FObjectReplicator::ReplicateProperties FUN_14299cf60; +0x2AC is bool bCollectNetStats)
+        ++ * (uint32_t*)((uintptr_t)NetDriver + 0x410);
 
         bool HasReadyConnection = false;
         for (UNetConnection* Connection : NetDriver->ClientConnections) {
@@ -312,6 +316,16 @@ namespace Networking {
         if (!HasReadyConnection) return;
 
         std::vector<AActor*> Actors = BuildConsiderList(UWorld::GetWorld(), NetDriver);
+        {
+            static bool LoggedFirstReplication = false;
+            if (!LoggedFirstReplication) {
+                LoggedFirstReplication = true;
+                char Line[160];
+                snprintf(Line, sizeof(Line), "TickNetworking: first ready client replication pass, considerActors=%zu conns=%d",
+                    Actors.size(), NetDriver->ClientConnections.Num());
+                NetBootLog(Line);
+            }
+        }
 
         for (UNetConnection* Connection : NetDriver->ClientConnections) {
             if (!Connection || !Connection->OwningActor || *(uint32_t*)((uintptr_t)Connection + 0x134) != 3)
@@ -337,7 +351,8 @@ namespace Networking {
                     else {
                         Connection->ViewTarget = ((APlayerController*)Actor)->GetViewTarget();
 
-                        reinterpret_cast<void(*)(APlayerController*)>(BaseAddress + 0x359F9D0)((APlayerController*)Actor);
+                        // 1.4.3 verified: APlayerController::SendClientAdjustment() = RVA 0x2C7A2B0 (FUN_142c7a2b0)
+                        reinterpret_cast<void(*)(APlayerController*)>(BaseAddress + 0x2C7A2B0)((APlayerController*)Actor);
                     }
                 }
 
@@ -346,10 +361,12 @@ namespace Networking {
                 UActorChannel* ActorChannel = GetActorChannelForConnectionAndActor(Connection, Actor, Channels);
 
                 if (!ActorChannel) {
-                    ActorChannel = reinterpret_cast<UActorChannel * (*)(UNetConnection*, FName*, unsigned int, int)>(BaseAddress + 0x3449E10)(Connection, &name, 1 << 1, -1);
+                    // 1.4.3 verified: UNetConnection::CreateChannelByName = RVA 0x2B29A30 (FUN_142b29a30)
+                    ActorChannel = reinterpret_cast<UActorChannel * (*)(UNetConnection*, FName*, unsigned int, int)>(BaseAddress + 0x2B29A30)(Connection, &name, 1 << 1, -1);
 
                     if (ActorChannel) {
-                        reinterpret_cast<void(*)(UActorChannel*, AActor*, unsigned int)>(BaseAddress + 0x3283450)(ActorChannel, Actor, 0);
+                        // 1.4.3 verified: UActorChannel::SetChannelActor = RVA 0x296D2B0 (FUN_14296d2b0)
+                        reinterpret_cast<void(*)(UActorChannel*, AActor*, unsigned int)>(BaseAddress + 0x296D2B0)(ActorChannel, Actor, 0);
                     }
                 }
 
@@ -358,7 +375,8 @@ namespace Networking {
                     if (!(*(int*)((uintptr_t)ActorChannel + 0x90) & 2u)) {
                         *(int*)((uintptr_t)ActorChannel + 0x90) |= 2u;
                     }
-                    if (reinterpret_cast<bool(*)(UActorChannel*)>(BaseAddress + 0x327E860)(ActorChannel)) {
+                    // 1.4.3 verified: UActorChannel::ReplicateActor = RVA 0x29686F0 (FUN_1429686f0)
+                    if (reinterpret_cast<bool(*)(UActorChannel*)>(BaseAddress + 0x29686F0)(ActorChannel)) {
                         //std::cout << ActorChannel->Actor->GetFullName() << std::endl;
                     }
                 }
