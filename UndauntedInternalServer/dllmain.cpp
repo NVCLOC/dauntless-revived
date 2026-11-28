@@ -1125,6 +1125,13 @@ void InitServerHooks() {
     // IsNetReady, SetReplicationDriver, GetNetDriverInternal, IsLevelInitForActor,
     // NetMode, and all binary byte patches are NOT installed on 1.4.3 yet.
 
+    // FCommandLine::Get = FUN_1417cb6b0 (RVA 0x17CB6B0): zero-arg helper returning
+    // the command-line buffer, called right before FParse::Param("NoEAC").
+    BootLog("before MH_CreateHook GetCommandLine");
+    MH_CreateHook((void*)(Globals::BaseAddress + 0x17CB6B0), reinterpret_cast<void*>(GetCommandLineHook), &OrigGetCommandLine);
+    BootLog("after MH_CreateHook GetCommandLine");
+    MH_EnableHook((void*)(Globals::BaseAddress + 0x17CB6B0));
+
     MH_CreateHook((void*)(Globals::BaseAddress + 0xE51230), PostLoginHook, &OrigPostLogin);
     MH_EnableHook((void*)(Globals::BaseAddress + 0xE51230));
 
